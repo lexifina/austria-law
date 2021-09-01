@@ -22,6 +22,178 @@ Siehe Anlage 1.
 
 ### A. Pflichtgegenstände
 
+## ETHIK
+
+### Bildungs- und Lehraufgabe
+
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+
+Bezugswissenschaften sind insbesondere Psychologie, Soziologie, Pädagogik, Religionswissenschaft, Theologie, Geschichte, Politologie, Rechtswissenschaft, Wirtschaftswissenschaft, Biologie.
+
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+
+### Zentrale fachliche Konzepte
+
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Aus den Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen religiösen, kulturellen und sozialen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf religiöse und kulturelle Traditionen betrachtet und reflektiert.
+
+### Didaktische Grundsätze
+
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+
+Diskursorientierung
+
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige Gesprächs- und Diskussionsformate einzusetzen.
+
+Diversitätsgebot
+
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+
+Fachdidaktische Aufbereitung
+
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche mit Expertinnen und Experten ermöglicht werden.
+
+### Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+
+### Wahrnehmen und Perspektiven einnehmen
+
+Die Schülerin/der Schüler kann
+
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten.
+
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+
+Analysieren und Reflektieren
+
+Die Schülerin/der Schüler kann
+
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen.
+
+- – Wissen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+
+Argumentieren und Urteilen
+
+Die Schülerin/der Schüler kann
+
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen und kulturellen Zusammenhänge verstehen.
+
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+
+Interagieren und Sich-Mitteilen
+
+Die Schülerin/der Schüler kann
+
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen.
+
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+
+Handlungsoptionen entwickeln
+
+Die Schülerin/der Schüler kann
+
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen.
+
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+
+### Anwendungsbereiche
+
+Die im Lehrplan angeführten Anwendungsbereiche sind verbindlich zu unterrichten. Darüber hinaus soll der Ethikunterricht Raum für aktuelle Themen bieten.
+
+Bei schulstufenübergreifenden Gruppen müssen in den gemeinsam geführten Schulstufen alle vorgesehenen Anwendungsbereiche unterrichtet werden. Die Reihung der Anwendungsbereiche obliegt der Lehrerin bzw. dem Lehrer.
+
+Bei der Behandlung der Anwendungsbereiche ist die Umsetzung in den jeweils möglichen beruflichen Handlungsfeldern zu berücksichtigen.
+
+I. Jahrgang
+
+1. Semester – Kompetenzmodul 1
+
+### Positionen und Begriffe der Ethik
+
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+
+### Moral und Recht
+
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage
+
+2. Semester – Kompetenzmodul 2
+
+### Religions- und Moralkritik
+
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+
+### Umgang mit Tieren
+
+moralischer Status von Tieren, Tierrechte, Tierschutz, Tierwohl, Fleischkonsum, Tierversuche
+
+II. Jahrgang
+
+3. Semester – Kompetenzmodul 3
+
+### Technik und Wissenschaft
+
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+
+### Positionen und Begriffe der Ethik
+
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+
+4. Semester – Kompetenzmodul 4
+
+### Krieg und Frieden
+
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, Friedenssicherung, Völkerrecht, Asyl, Flucht
+
+### Natur und Wirtschaft
+
+Globale und lokale Umweltthemen, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, KonsumentInnenethik, ethische Fragen in der Landwirtschaft, Gentechnologie
+
+III. Jahrgang – Kompetenzmodul 5
+
+5. Semester
+
+### Sport
+
+erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+
+### Humanismus
+
+säkulare Gesellschaft, humanistische Lebensgestaltung
+
+6. Semester
+
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
+
 ### GESCHICHTE UND POLITISCHE BILDUNG, RECHT
 
 II. Jahrgang:
@@ -34,31 +206,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Geschichte
 
-- - die Grundlagen und Aufgaben der Geschichtswissenschaft beschreiben;
+- – die Grundlagen und Aufgaben der Geschichtswissenschaft beschreiben;
 
-- - unterschiedliche Epochen nennen und ihre wesentlichen Merkmale identifizieren;
+- – unterschiedliche Epochen nennen und ihre wesentlichen Merkmale identifizieren;
 
-- - wesentliche historische Veränderungsprozesse in politischer, sozialer und kultureller Hinsicht beschreiben, deren Ursachen analysieren und erklären;
+- – wesentliche historische Veränderungsprozesse in politischer, sozialer und kultureller Hinsicht beschreiben, deren Ursachen analysieren und erklären;
 
-- - unterschiedliche Herrschaftsformen und Führungsstrukturen beschreiben und ihre Auswirkungen auf Individuum und Gesellschaft erörtern;
+- – unterschiedliche Herrschaftsformen und Führungsstrukturen beschreiben und ihre Auswirkungen auf Individuum und Gesellschaft erörtern;
 
-- - die Ursachen, die zur Entstehung von modernen Staaten und supranationalen Gebilden geführt haben erklären;
+- – die Ursachen, die zur Entstehung von modernen Staaten und supranationalen Gebilden geführt haben erklären;
 
-- - historische Geschlechterrollen, Lebenssituationen und Familienmodelle als solche begreifen und ihre Hintergründe und Entwicklungen beschreiben;
+- – historische Geschlechterrollen, Lebenssituationen und Familienmodelle als solche begreifen und ihre Hintergründe und Entwicklungen beschreiben;
 
-- - wesentliche Merkmale der wirkungsmächtigsten Ideologien des 19. Jahrhunderts beschreiben und dazu Stellung nehmen sowie ihre Entwicklungsgeschichte und ihre historischen Auswirkungen auf politische, wirtschaftliche und soziale Ordnungen darstellen;
+- – wesentliche Merkmale der wirkungsmächtigsten Ideologien des 19. Jahrhunderts beschreiben und dazu Stellung nehmen sowie ihre Entwicklungsgeschichte und ihre historischen Auswirkungen auf politische, wirtschaftliche und soziale Ordnungen darstellen;
 
-- - ausgewählte facheinschlägige Quellen und Medien zielgerichtet nutzen.
+- – ausgewählte facheinschlägige Quellen und Medien zielgerichtet nutzen.
 
 Bereich Politische Bildung
 
-- - sich mit politischen Programmen der Parteien auseinandersetzen, unterschiedliche Wertvorstellungen kritisch beurteilen und deren Auswirkungen auf Individuum und Gesellschaft einschätzen;
+- – sich mit politischen Programmen der Parteien auseinandersetzen, unterschiedliche Wertvorstellungen kritisch beurteilen und deren Auswirkungen auf Individuum und Gesellschaft einschätzen;
 
-- - politische und gesellschaftliche Herausforderungen analysieren;
+- – politische und gesellschaftliche Herausforderungen analysieren;
 
-- - die Entwicklung und Funktionsweise der österreichischen parlamentarischen Demokratie erklären und zu ihren Vorzügen begründet Stellung nehmen und auch mit anderen Demokratiemodellen und autoritären Systemen vergleichen;
+- – die Entwicklung und Funktionsweise der österreichischen parlamentarischen Demokratie erklären und zu ihren Vorzügen begründet Stellung nehmen und auch mit anderen Demokratiemodellen und autoritären Systemen vergleichen;
 
-- - sich aktiv auf Basis der Bürger- und Menschenrechte am politischen Geschehen beteiligen.
+- – sich aktiv auf Basis der Bürger- und Menschenrechte am politischen Geschehen beteiligen.
 
 ### Lehrstoff:
 
@@ -84,15 +256,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Geschichte
 
-- - wesentliche historische Veränderungsprozesse in politischer, sozialer und kultureller Hinsicht beschreiben, deren Ursachen analysieren und erklären;
+- – wesentliche historische Veränderungsprozesse in politischer, sozialer und kultureller Hinsicht beschreiben, deren Ursachen analysieren und erklären;
 
-- - unterschiedliche Herrschaftsformen und Führungsstrukturen beschreiben und ihre Auswirkungen auf Individuum, Staat und Gesellschaft erörtern;
+- – unterschiedliche Herrschaftsformen und Führungsstrukturen beschreiben und ihre Auswirkungen auf Individuum, Staat und Gesellschaft erörtern;
 
-- - wesentliche Merkmale der wirkungsmächtigsten Ideologien des 20. Jahrhunderts beschreiben, ihre Entwicklungsgeschichte und ihre historischen Auswirkungen auf politische, wirtschaftliche und soziale Ordnungen darstellen und dazu Stellung nehmen;
+- – wesentliche Merkmale der wirkungsmächtigsten Ideologien des 20. Jahrhunderts beschreiben, ihre Entwicklungsgeschichte und ihre historischen Auswirkungen auf politische, wirtschaftliche und soziale Ordnungen darstellen und dazu Stellung nehmen;
 
-- - Entstehungsbedingungen für autoritäre Systeme analysieren und Phänomene politischer Instrumentalisierung und deren Gefahren einschätzen;
+- – Entstehungsbedingungen für autoritäre Systeme analysieren und Phänomene politischer Instrumentalisierung und deren Gefahren einschätzen;
 
-- - die Qualität von Informationsquellen beurteilen, sich selbst zuverlässige Informationen beschaffen und diese nach der gängigen Praxis des wissenschaftlichen Arbeitens auswerten und bearbeiten.
+- – die Qualität von Informationsquellen beurteilen, sich selbst zuverlässige Informationen beschaffen und diese nach der gängigen Praxis des wissenschaftlichen Arbeitens auswerten und bearbeiten.
 
 ### Lehrstoff:
 
@@ -114,33 +286,33 @@ Die Schülerinnen und Schüler können im
 
 Bereich Politische Bildung
 
-- - die Entstehung und Entwicklung der europäischen Union, ihre Institutionen und Zuständigkeiten erklären und reflektieren;
+- – die Entstehung und Entwicklung der europäischen Union, ihre Institutionen und Zuständigkeiten erklären und reflektieren;
 
-- - die Bedeutung der europäischen Union für Österreich beschreiben und analysieren;
+- – die Bedeutung der europäischen Union für Österreich beschreiben und analysieren;
 
-- - wesentliche Konvergenzen und Divergenzen europäischer Staaten und Regionen identifizieren sowie ergriffene Entwicklungs- und Lösungskonzepte nennen;
+- – wesentliche Konvergenzen und Divergenzen europäischer Staaten und Regionen identifizieren sowie ergriffene Entwicklungs- und Lösungskonzepte nennen;
 
-- - als verantwortungsvolle EU-Bürgerinnen und -Bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
+- – als verantwortungsvolle EU-Bürgerinnen und -Bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
 
-- - sich für Menschen- und Minderheitenrechte begründet einsetzen;
+- – sich für Menschen- und Minderheitenrechte begründet einsetzen;
 
-- - historische und aktuelle politikrelevante Medienerzeugnisse auf ihre Intentionen hin untersuchen und beurteilen.
+- – historische und aktuelle politikrelevante Medienerzeugnisse auf ihre Intentionen hin untersuchen und beurteilen.
 
 Bereich Recht
 
-- - die Struktur und Funktionsweise des österreichischen Verfassungsaufbaues erklären;
+- – die Struktur und Funktionsweise des österreichischen Verfassungsaufbaues erklären;
 
-- - die unterschiedlichen Arten von Rechtsakten erkennen und verschiedenen staatlichen Institutionen zuordnen;
+- – die unterschiedlichen Arten von Rechtsakten erkennen und verschiedenen staatlichen Institutionen zuordnen;
 
-- - einfache Anträge vor allem im elektronischen Behördenweg selbstständig stellen;
+- – einfache Anträge vor allem im elektronischen Behördenweg selbstständig stellen;
 
-- - bei privaten und beruflichen Problemen gezielt Rechtsauskünfte einholen;
+- – bei privaten und beruflichen Problemen gezielt Rechtsauskünfte einholen;
 
-- - ausgewählte rechtliche Sachverhalte realistisch einschätzen, lösungsorientiert bearbeiten und die dafür erforderlichen Rechtsbegriffe verstehen;
+- – ausgewählte rechtliche Sachverhalte realistisch einschätzen, lösungsorientiert bearbeiten und die dafür erforderlichen Rechtsbegriffe verstehen;
 
-- - die jeweilige Rechtslage realistisch einschätzen und sich eine rechtskonforme Meinung bilden;
+- – die jeweilige Rechtslage realistisch einschätzen und sich eine rechtskonforme Meinung bilden;
 
-- - grundlegende Rechtsvorschriften und -quellen benennen.
+- – grundlegende Rechtsvorschriften und -quellen benennen.
 
 ### Lehrstoff:
 
@@ -162,23 +334,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Politische Bildung
 
-- - die Entstehung und Entwicklung internationaler Organisationen, ihre Institutionen und deren Aufgaben und Ziele erklären und reflektieren;
+- – die Entstehung und Entwicklung internationaler Organisationen, ihre Institutionen und deren Aufgaben und Ziele erklären und reflektieren;
 
-- - wesentliche Konvergenzen und Divergenzen europäischer und außereuropäischer Staaten identifizieren sowie ergriffene Entwicklungs- und Lösungskonzepte nennen;
+- – wesentliche Konvergenzen und Divergenzen europäischer und außereuropäischer Staaten identifizieren sowie ergriffene Entwicklungs- und Lösungskonzepte nennen;
 
-- - sich für Menschen- und Minderheitenrechte begründet einsetzen;
+- – sich für Menschen- und Minderheitenrechte begründet einsetzen;
 
-- - historische und aktuelle politikrelevante Medienerzeugnisse auf ihre Intentionen hin untersuchen und beurteilen.
+- – historische und aktuelle politikrelevante Medienerzeugnisse auf ihre Intentionen hin untersuchen und beurteilen.
 
 Bereich Recht
 
-- - die wichtigsten Schritte der Rechtsdurchsetzung im Verwaltungs- und Verwaltungsstrafverfahren sowie im arbeits- und sozialgerichtlichen Verfahren erklären;
+- – die wichtigsten Schritte der Rechtsdurchsetzung im Verwaltungs- und Verwaltungsstrafverfahren sowie im arbeits- und sozialgerichtlichen Verfahren erklären;
 
-- - die wichtigsten Inhalte des Insolvenzverfahrens sowie die Verfahrensschritte bei der Durchführung eines Konkursverfahrens benennen;
+- – die wichtigsten Inhalte des Insolvenzverfahrens sowie die Verfahrensschritte bei der Durchführung eines Konkursverfahrens benennen;
 
-- - die wichtigsten Schritte der Rechtsdurchsetzung im zivil- und strafgerichtlichen Verfahren erklären;
+- – die wichtigsten Schritte der Rechtsdurchsetzung im zivil- und strafgerichtlichen Verfahren erklären;
 
-- - auf die grundlegenden Rechtsvorschriften und -quellen der fachrichtungsbezogenen Rechtsbereiche verweisen.
+- – auf die grundlegenden Rechtsvorschriften und -quellen der fachrichtungsbezogenen Rechtsbereiche verweisen.
 
 ### Lehrstoff:
 
@@ -204,47 +376,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zuhören
 
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie aktiv zuhören.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie aktiv zuhören.
 
 Bereich Sprechen
 
-- - die Sprache situationsangemessen und partnergerecht verwenden, indem sie sprachsensibel formulieren;
+- – die Sprache situationsangemessen und partnergerecht verwenden, indem sie sprachsensibel formulieren;
 
-- - Gespräche führen, indem sie sich konstruktiv an Gesprächen und Diskussionen beteiligen sowie passende Gesprächsformen in beruflichen Sprechsituationen anwenden;
+- – Gespräche führen, indem sie sich konstruktiv an Gesprächen und Diskussionen beteiligen sowie passende Gesprächsformen in beruflichen Sprechsituationen anwenden;
 
-- - monologisch sprechen, indem sie Anliegen sprachlich differenziert vorbringen;
+- – monologisch sprechen, indem sie Anliegen sprachlich differenziert vorbringen;
 
-- - situationsadäquat präsentieren.
+- – situationsadäquat präsentieren.
 
 Bereich Lesen
 
-- - unterschiedliche Lesetechniken anwenden, indem sie sowohl sinnerfassend still als auch laut gestaltend lesen;
+- – unterschiedliche Lesetechniken anwenden, indem sie sowohl sinnerfassend still als auch laut gestaltend lesen;
 
-- - Texte formal und inhaltlich erschließen, indem sie Texten Informationen entnehmen.
+- – Texte formal und inhaltlich erschließen, indem sie Texten Informationen entnehmen.
 
 Bereich Schreiben
 
-- - Texte mit unterschiedlicher Intention verfassen und adressatenadäquat formulieren;
+- – Texte mit unterschiedlicher Intention verfassen und adressatenadäquat formulieren;
 
-- - Texte redigieren, indem sie Texte formal überarbeiten;
+- – Texte redigieren, indem sie Texte formal überarbeiten;
 
-- - Schreiben als Hilfsmittel einsetzen, indem sie relevante Informationen zusammenfassen und strukturiert schriftlich wiedergeben.
+- – Schreiben als Hilfsmittel einsetzen, indem sie relevante Informationen zusammenfassen und strukturiert schriftlich wiedergeben.
 
 Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
-- - Einblicke in unterschiedliche Lebenswelten gewinnen;
+- – Einblicke in unterschiedliche Lebenswelten gewinnen;
 
-- - über Aspekte der eigenen Lebenswelt reflektieren;
+- – über Aspekte der eigenen Lebenswelt reflektieren;
 
-- - typische Merkmale von literarischen Gattungen erfassen.
+- – typische Merkmale von literarischen Gattungen erfassen.
 
 Bereich Sprachbewusstsein
 
-- - grundlegende Sprachnormen sowie grundlegende Regeln der Orthografie und Zeichensetzung erkennen und anwenden;
+- – grundlegende Sprachnormen sowie grundlegende Regeln der Orthografie und Zeichensetzung erkennen und anwenden;
 
-- - einen umfassenden Wortschatz anwenden und Begriffe definieren, Wörterbücher und andere Hilfsmittel verwenden;
+- – einen umfassenden Wortschatz anwenden und Begriffe definieren, Wörterbücher und andere Hilfsmittel verwenden;
 
-- - mit Fehlern konstruktiv umgehen und häufige Fehlerquellen erkennen.
+- – mit Fehlern konstruktiv umgehen und häufige Fehlerquellen erkennen.
 
 ### Lehrstoff:
 
@@ -282,47 +454,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zuhören
 
-- - mündlichen Darstellungen sicher folgen und diese verstehen, indem sie Kerninformationen entnehmen.
+- – mündlichen Darstellungen sicher folgen und diese verstehen, indem sie Kerninformationen entnehmen.
 
 Bereich Sprechen
 
-- - Sprache situationsangemessen und partnergerecht gebrauchen, indem sie Stil- und Sprachebenen erkennen, sprachsensibel formulieren, Gestaltungsmittel angemessen einsetzen und Feedback geben;
+- – Sprache situationsangemessen und partnergerecht gebrauchen, indem sie Stil- und Sprachebenen erkennen, sprachsensibel formulieren, Gestaltungsmittel angemessen einsetzen und Feedback geben;
 
-- - Gespräche führen, indem sie praxisbezogene Informationen einholen und weitergeben, eigene Anliegen sprachlich differenziert vorbringen, Interessen vertreten und komplexe Inhalte unter Auswahl geeigneter Medien präsentieren;
+- – Gespräche führen, indem sie praxisbezogene Informationen einholen und weitergeben, eigene Anliegen sprachlich differenziert vorbringen, Interessen vertreten und komplexe Inhalte unter Auswahl geeigneter Medien präsentieren;
 
-- - Inhalte mit Medienunterstützung präsentieren.
+- – Inhalte mit Medienunterstützung präsentieren.
 
 Bereich Lesen
 
-- - Texte formal und inhaltlich erschließen, indem sie relevante und irrelevante Informationen unterscheiden, verschiedene Techniken der Texterfassung einsetzen sowie Textsorten und deren strukturelle Merkmale erkennen;
+- – Texte formal und inhaltlich erschließen, indem sie relevante und irrelevante Informationen unterscheiden, verschiedene Techniken der Texterfassung einsetzen sowie Textsorten und deren strukturelle Merkmale erkennen;
 
-- - sich in der Medienlandschaft sowohl rezeptiv als auch produktiv orientieren, indem sie Medienangebote nutzen und eine bedürfnisgerechte Auswahl treffen.
+- – sich in der Medienlandschaft sowohl rezeptiv als auch produktiv orientieren, indem sie Medienangebote nutzen und eine bedürfnisgerechte Auswahl treffen.
 
 Bereich Schreiben
 
-- - Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
 
-- - Texte themen-, adressaten- und situationsadäquat sowie sachlich richtig verfassen und gendersensibel formulieren;
+- – Texte themen-, adressaten- und situationsadäquat sowie sachlich richtig verfassen und gendersensibel formulieren;
 
-- - Texte redigieren, indem sie diese formal bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
+- – Texte redigieren, indem sie diese formal bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
 
 Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
-- - unterschiedliche Kulturen und Lebenswelten beschreiben;
+- – unterschiedliche Kulturen und Lebenswelten beschreiben;
 
-- - über die Aspekte der Berufs-, Lebens- und Arbeitswelt reflektieren;
+- – über die Aspekte der Berufs-, Lebens- und Arbeitswelt reflektieren;
 
-- - über Probleme aus Gesellschaft, Politik und Wirtschaft diskutieren;
+- – über Probleme aus Gesellschaft, Politik und Wirtschaft diskutieren;
 
-- - den Einfluss der Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht erkennen.
+- – den Einfluss der Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht erkennen.
 
 Bereich Sprachbewusstsein
 
-- - grundlegende Sprachnormen anwenden, indem sie fundierte Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre zeigen, Wortarten und Wortbildungsmuster sowie grundlegende Regeln der Orthografie und Zeichensetzung anwenden;
+- – grundlegende Sprachnormen anwenden, indem sie fundierte Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre zeigen, Wortarten und Wortbildungsmuster sowie grundlegende Regeln der Orthografie und Zeichensetzung anwenden;
 
-- - einen umfassenden Wortschatz einschließlich der relevanten Fachsprachen anwenden und Begriffe definieren sowie Wörterbücher und andere Hilfsmittel verwenden;
+- – einen umfassenden Wortschatz einschließlich der relevanten Fachsprachen anwenden und Begriffe definieren sowie Wörterbücher und andere Hilfsmittel verwenden;
 
-- - Strategien zur Fehlervermeidung anwenden.
+- – Strategien zur Fehlervermeidung anwenden.
 
 ### Lehrstoff:
 
@@ -364,45 +536,45 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zuhören
 
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen.
 
 Bereich Sprechen
 
-- - Sprache situationsangemessen, partnergerecht und sozial verantwortlich verwenden, indem sie Stil- und Sprachebenen unterscheiden und sachgerecht argumentieren;
+- – Sprache situationsangemessen, partnergerecht und sozial verantwortlich verwenden, indem sie Stil- und Sprachebenen unterscheiden und sachgerecht argumentieren;
 
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren.
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren.
 
 Bereich Lesen
 
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren;
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren;
 
-- - Texte verstehen, indem sie Bezüge zu anderen Texten herstellen.
+- – Texte verstehen, indem sie Bezüge zu anderen Texten herstellen.
 
 Bereich Schreiben
 
-- - Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
 
-- - Texte gemäß ihrer Funktion verfassen;
+- – Texte gemäß ihrer Funktion verfassen;
 
-- - Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
 
 Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
-- - unterschiedliche Lebenswelten und Kulturen beschreiben;
+- – unterschiedliche Lebenswelten und Kulturen beschreiben;
 
-- - über Aspekte der Berufs- und Arbeitswelt reflektieren und zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen;
+- – über Aspekte der Berufs- und Arbeitswelt reflektieren und zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen;
 
-- - durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen und zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
+- – durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen und zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
 
-- - den Einfluss von Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht bewerten.
+- – den Einfluss von Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht bewerten.
 
 Bereich Sprachbewusstsein
 
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
 
-- - Fachtermini text-, adressaten- und situationsadäquat einsetzen;
+- – Fachtermini text-, adressaten- und situationsadäquat einsetzen;
 
-- - Strategien zur Fehlervermeidung beherrschen.
+- – Strategien zur Fehlervermeidung beherrschen.
 
 ### Lehrstoff:
 
@@ -438,49 +610,49 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zuhören
 
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte zuordnen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte zuordnen.
 
 Bereich Sprechen
 
-- - Sprache situationsangemessen, partnergerecht und sozial verantwortlich gebrauchen, indem sie Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerichtet appellieren sowie Gestaltungsmittel angemessen einsetzen;
+- – Sprache situationsangemessen, partnergerecht und sozial verantwortlich gebrauchen, indem sie Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerichtet appellieren sowie Gestaltungsmittel angemessen einsetzen;
 
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel gezielt einsetzen.
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel gezielt einsetzen.
 
 Bereich Lesen
 
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren sowie Textaussagen bewerten;
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren sowie Textaussagen bewerten;
 
-- - Texte verstehen, indem sie Bezüge zu anderen Texten sowie zu ihren Erfahrungen herstellen.
+- – Texte verstehen, indem sie Bezüge zu anderen Texten sowie zu ihren Erfahrungen herstellen.
 
 Bereich Schreiben
 
-- - Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
 
-- - Texte redigieren, indem sie eigene und fremde Texte formal und inhaltlich überarbeiten und mit Hilfe informationstechnologischer Mittel gestalten;
+- – Texte redigieren, indem sie eigene und fremde Texte formal und inhaltlich überarbeiten und mit Hilfe informationstechnologischer Mittel gestalten;
 
-- - Texte gemäß ihrer Funktion erfassen und geschlechtersensibel verfassen.
+- – Texte gemäß ihrer Funktion erfassen und geschlechtersensibel verfassen.
 
 Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
-- - unterschiedliche Kulturen und Lebenswelten beschreiben und analysieren;
+- – unterschiedliche Kulturen und Lebenswelten beschreiben und analysieren;
 
-- - über Aspekte der Berufs- und Arbeitswelt reflektieren und gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen;
+- – über Aspekte der Berufs- und Arbeitswelt reflektieren und gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen;
 
-- - typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen;
+- – typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen;
 
-- - durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen und zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
+- – durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen und zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
 
-- - den Informations-, Bildungs- und Unterhaltungswert von Medien erkennen.
+- – den Informations-, Bildungs- und Unterhaltungswert von Medien erkennen.
 
 Bereich Sprachbewusstsein
 
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie in der Formenlehre umsetzen;
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie in der Formenlehre umsetzen;
 
-- - Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
+- – Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
 
-- - Begriffe und Fachtermini text- und situationsadäquat anwenden;
+- – Begriffe und Fachtermini text- und situationsadäquat anwenden;
 
-- - Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen.
+- – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen.
 
 ### Lehrstoff:
 
@@ -518,55 +690,55 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zuhören
 
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte ihrem Weltwissen zuordnen und Zusammenhänge herstellen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte ihrem Weltwissen zuordnen und Zusammenhänge herstellen.
 
 Bereich Sprechen
 
-- - Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerecht appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern;
+- – Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerecht appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern;
 
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel zielgruppenorientiert einsetzen.
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel zielgruppenorientiert einsetzen.
 
 Bereich Lesen
 
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten;
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten;
 
-- - Texte hinsichtlich ihrer sprachlichen Gestaltung analysieren und interpretieren;
+- – Texte hinsichtlich ihrer sprachlichen Gestaltung analysieren und interpretieren;
 
-- - Texte verstehen, indem sie Bezüge zu anderen Texten zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
+- – Texte verstehen, indem sie Bezüge zu anderen Texten zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
 
 Bereich Schreiben
 
-- - Texte mit unterschiedlichen Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
+- – Texte mit unterschiedlichen Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
 
-- - Texte gemäß ihrer Funktion verfassen und geschlechtersensibel formulieren;
+- – Texte gemäß ihrer Funktion verfassen und geschlechtersensibel formulieren;
 
-- - Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
 
-- - einfache wissenschaftliche Techniken anwenden, indem sie bibliographieren und zitieren.
+- – einfache wissenschaftliche Techniken anwenden, indem sie bibliographieren und zitieren.
 
 Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
-- - unterschiedliche Kultur- und Lebenswelten beschreiben und analysieren;
+- – unterschiedliche Kultur- und Lebenswelten beschreiben und analysieren;
 
-- - gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen;
+- – gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen;
 
-- - über den Informations-, Bildungs- und Unterhaltungswert von Medien reflektieren;
+- – über den Informations-, Bildungs- und Unterhaltungswert von Medien reflektieren;
 
-- - typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen;
+- – typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen;
 
-- - durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen und zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
+- – durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen und zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
 
-- - Medien, Kunst und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen und als Mittel der öffentlichen Meinungsbildung reflektieren.
+- – Medien, Kunst und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen und als Mittel der öffentlichen Meinungsbildung reflektieren.
 
 Bereich Sprachbewusstsein
 
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
 
-- - Begriffe und Fachtermini text-, adressaten- und situationsadäquat anwenden;
+- – Begriffe und Fachtermini text-, adressaten- und situationsadäquat anwenden;
 
-- - Strategien zur Fehlervermeidung beherrschen;
+- – Strategien zur Fehlervermeidung beherrschen;
 
-- - die deutsche Sprache und ihre Varietäten im Verhältnis zu anderen Sprachen betrachten.
+- – die deutsche Sprache und ihre Varietäten im Verhältnis zu anderen Sprachen betrachten.
 
 ### Lehrstoff:
 
@@ -602,47 +774,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zuhören
 
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte ihrem Welt-, Sach- und Fachwissen zuordnen und Zusammenhänge herstellen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte ihrem Welt-, Sach- und Fachwissen zuordnen und Zusammenhänge herstellen.
 
 Bereich Sprechen
 
-- - Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, sie mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen unterscheiden und differenziert einsetzen, in unterschiedlichen Gesprächsgruppen und -situationen sachgerecht argumentieren und zielgerichtet appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern;
+- – Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, sie mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen unterscheiden und differenziert einsetzen, in unterschiedlichen Gesprächsgruppen und -situationen sachgerecht argumentieren und zielgerichtet appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern;
 
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel zielgruppenorientiert einsetzen.
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel zielgruppenorientiert einsetzen.
 
 Bereich Lesen
 
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten;
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten;
 
-- - Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
+- – Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
 
 Bereich Schreiben
 
-- - Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
 
-- - Texte gemäß ihrer Funktion verfassen und geschlechtersensibel formulieren;
+- – Texte gemäß ihrer Funktion verfassen und geschlechtersensibel formulieren;
 
-- - Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
 
 Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
-- - typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen;
+- – typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen;
 
-- - durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen;
+- – durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen;
 
-- - zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
+- – zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen;
 
-- - Medien-, Kunst- und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen und als Mittel der öffentlichen Meinungsbildung reflektieren.
+- – Medien-, Kunst- und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen und als Mittel der öffentlichen Meinungsbildung reflektieren.
 
 Bereich Sprachbewusstsein
 
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
 
-- - Fachtermini text-, adressaten- und situations- und medienadäquat anwenden;
+- – Fachtermini text-, adressaten- und situations- und medienadäquat anwenden;
 
-- - Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen;
+- – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen;
 
-- - die deutsche Sprache und ihre Varietäten einordnen und in ihrem im Verhältnis zu anderen Sprachen betrachten.
+- – die deutsche Sprache und ihre Varietäten einordnen und in ihrem im Verhältnis zu anderen Sprachen betrachten.
 
 ### Lehrstoff:
 
@@ -680,17 +852,17 @@ I. Jahrgang:
 
 Die Schülerinnen und Schüler können
 
-- - in alltäglichen und vertrauten Situationen die gebräuchlichsten Wendungen und Wörter verstehen;
+- – in alltäglichen und vertrauten Situationen die gebräuchlichsten Wendungen und Wörter verstehen;
 
-- - den Hauptinhalt von einfachen, kurzen Hör- und Lesetexten zu vertrauten Themen aus dem Alltagsleben und berufsnahen Umfeld verstehen sowie konkrete, vorhersehbare Informationen herausfiltern;
+- – den Hauptinhalt von einfachen, kurzen Hör- und Lesetexten zu vertrauten Themen aus dem Alltagsleben und berufsnahen Umfeld verstehen sowie konkrete, vorhersehbare Informationen herausfiltern;
 
-- - kurze, einfache Texte zu vertrauten, konkreten Themen lesen und Ausschnitte in einfachen Sätzen mit eigener Wortwahl wiedergeben;
+- – kurze, einfache Texte zu vertrauten, konkreten Themen lesen und Ausschnitte in einfachen Sätzen mit eigener Wortwahl wiedergeben;
 
-- - sich in routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Tätigkeiten und Themen geht;
+- – sich in routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Tätigkeiten und Themen geht;
 
-- - mit einfachen Wendungen und Sätzen über Themen des täglichen Lebens sprechen und von Ereignissen und Erfahrungen berichten;
+- – mit einfachen Wendungen und Sätzen über Themen des täglichen Lebens sprechen und von Ereignissen und Erfahrungen berichten;
 
-- - einfache Texte zu vertrauten Themen verfassen und dabei die Sätze mit den häufigsten Konnektoren verbinden.
+- – einfache Texte zu vertrauten Themen verfassen und dabei die Sätze mit den häufigsten Konnektoren verbinden.
 
 ### Lehrstoff:
 
@@ -720,17 +892,17 @@ Eine einstündige Schularbeit.
 
 Die Schülerinnen und Schüler können
 
-- - die Hauptpunkte in Gesprächen und Hörtexten verstehen, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird und sowohl allgemeine Aussagen als auch spezifische Details erkennen;
+- – die Hauptpunkte in Gesprächen und Hörtexten verstehen, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird und sowohl allgemeine Aussagen als auch spezifische Details erkennen;
 
-- - die Bedeutung gelegentlich vorkommender unbekannter Wörter aus dem Zusammenhang erschließen und die Bedeutung des Satzes verstehen, wenn es sich um ein bekanntes Thema handelt;
+- – die Bedeutung gelegentlich vorkommender unbekannter Wörter aus dem Zusammenhang erschließen und die Bedeutung des Satzes verstehen, wenn es sich um ein bekanntes Thema handelt;
 
-- - Sachtexte zur Gänze verstehen, in denen einfache Alltags- oder Fachsprache vorkommt;
+- – Sachtexte zur Gänze verstehen, in denen einfache Alltags- oder Fachsprache vorkommt;
 
-- - zu Gesprächen über vertraute Themen aktiv beitragen und auch Meinungen, Pläne und Absichten darlegen;
+- – zu Gesprächen über vertraute Themen aktiv beitragen und auch Meinungen, Pläne und Absichten darlegen;
 
-- - in einfachen zusammenhängenden Sätzen Sachverhalte und Abläufe von vertrauten Situationen des Alltags und des Fachbereichs mündlich und schriftlich strukturiert beschreiben;
+- – in einfachen zusammenhängenden Sätzen Sachverhalte und Abläufe von vertrauten Situationen des Alltags und des Fachbereichs mündlich und schriftlich strukturiert beschreiben;
 
-- - die neuen Medien als Basis für einfache schriftliche Arbeiten nutzen.
+- – die neuen Medien als Basis für einfache schriftliche Arbeiten nutzen.
 
 ### Lehrstoff:
 
@@ -762,19 +934,19 @@ II. Jahrgang:
 
 Die Schülerinnen und Schüler können
 
-- - Sachinformationen über ein breites Spektrum alltags- und berufsbezogener Themen verstehen und dabei Hauptaussagen sowie Einzelinformationen erkennen, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird;
+- – Sachinformationen über ein breites Spektrum alltags- und berufsbezogener Themen verstehen und dabei Hauptaussagen sowie Einzelinformationen erkennen, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird;
 
-- - die Bedeutung einiger wesentlicher unbekannter Wörter aus dem Kontext erschließen, wenn die Thematik vertraut ist;
+- – die Bedeutung einiger wesentlicher unbekannter Wörter aus dem Kontext erschließen, wenn die Thematik vertraut ist;
 
-- - umfassendere Anweisungen, Fragen und Auskünfte wie auf Reisen sowie einfache technische Informationen wie in Bedienungsanleitungen verstehen;
+- – umfassendere Anweisungen, Fragen und Auskünfte wie auf Reisen sowie einfache technische Informationen wie in Bedienungsanleitungen verstehen;
 
-- - Sachverhalte und Prozesse aus dem Alltag wie auch aus dem Fachbereich schriftlich und mündlich erklären oder zusammenfassen;
+- – Sachverhalte und Prozesse aus dem Alltag wie auch aus dem Fachbereich schriftlich und mündlich erklären oder zusammenfassen;
 
-- - über vertraute Themenbereiche sprechen und dabei auch Gefühle und Reaktionen beschreiben sowie Zustimmung, Ablehnung und Meinungen zum Ausdruck bringen;
+- – über vertraute Themenbereiche sprechen und dabei auch Gefühle und Reaktionen beschreiben sowie Zustimmung, Ablehnung und Meinungen zum Ausdruck bringen;
 
-- - vorbereitete Kurzpräsentationen durchführen und in einfachen zusammenhängenden Sätzen Diagramme beschreiben und interpretieren;
+- – vorbereitete Kurzpräsentationen durchführen und in einfachen zusammenhängenden Sätzen Diagramme beschreiben und interpretieren;
 
-- - die neuen Medien zur alltäglichen und beruflichen Kommunikation in der Zielsprache nutzen.
+- – die neuen Medien zur alltäglichen und beruflichen Kommunikation in der Zielsprache nutzen.
 
 ### Lehrstoff:
 
@@ -804,23 +976,23 @@ Eine zweistündige Schularbeit.
 
 Die Schülerinnen und Schüler können
 
-- - längeren Redebeiträgen und komplexeren Argumentationen vertrauter Themen selbst bei gelegentlich auftretenden Hintergrundgeräuschen folgen, sofern der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist;
+- – längeren Redebeiträgen und komplexeren Argumentationen vertrauter Themen selbst bei gelegentlich auftretenden Hintergrundgeräuschen folgen, sofern der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist;
 
-- - Fachdiskussionen im eigenen Spezialgebiet verstehen und den wesentlichen Punkten von Vorträgen, Gesprächen und Berichten folgen;
+- – Fachdiskussionen im eigenen Spezialgebiet verstehen und den wesentlichen Punkten von Vorträgen, Gesprächen und Berichten folgen;
 
-- - Sendungen zu aktuellen Themen in Standardsprache verstehen;
+- – Sendungen zu aktuellen Themen in Standardsprache verstehen;
 
-- - komplexe Texte aus Print- und Digitalmedien zu vertrauten, allgemeinen und berufsspezifischen Themen im Wesentlichen verstehen und ihnen Informationen und Haltungen entnehmen;
+- – komplexe Texte aus Print- und Digitalmedien zu vertrauten, allgemeinen und berufsspezifischen Themen im Wesentlichen verstehen und ihnen Informationen und Haltungen entnehmen;
 
-- - in anspruchsvolleren Fachartikeln wichtige Einzelinformationen auffinden;
+- – in anspruchsvolleren Fachartikeln wichtige Einzelinformationen auffinden;
 
-- - Gespräche über viele Alltags- und Fachthemen oder über Interessensgebiete weitgehend fließend und spontan führen;
+- – Gespräche über viele Alltags- und Fachthemen oder über Interessensgebiete weitgehend fließend und spontan führen;
 
-- - ihren Standpunkt, Gedanken und Gefühle, Absichten und Wünsche klar zum Ausdruck bringen, auf Gegenargumente eingehen sowie verschiedene Vorschläge beurteilen;
+- – ihren Standpunkt, Gedanken und Gefühle, Absichten und Wünsche klar zum Ausdruck bringen, auf Gegenargumente eingehen sowie verschiedene Vorschläge beurteilen;
 
-- - vorbereitete Präsentationen gut strukturiert und sprachlich klar gestalten;
+- – vorbereitete Präsentationen gut strukturiert und sprachlich klar gestalten;
 
-- - klare und verständliche Mitschriften und Protokolle oder Berichte anfertigen.
+- – klare und verständliche Mitschriften und Protokolle oder Berichte anfertigen.
 
 ### Lehrstoff:
 
@@ -852,23 +1024,23 @@ III. Jahrgang – Kompetenzmodul 5:
 
 Die Schülerinnen und Schüler können
 
-- - im direkten Kontakt und in den Medien gesprochene Standardsprache in normaler Geschwindigkeit verstehen, wenn es um vertraute oder auch um weniger vertraute Themen des alltäglichen, gesellschaftlichen und beruflichen Lebens geht;
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache in normaler Geschwindigkeit verstehen, wenn es um vertraute oder auch um weniger vertraute Themen des alltäglichen, gesellschaftlichen und beruflichen Lebens geht;
 
-- - den wesentlichen Punkten von Vorträgen, Gesprächen und Berichten auch innerhalb des Fachgebietes mit komplexer Sprache folgen;
+- – den wesentlichen Punkten von Vorträgen, Gesprächen und Berichten auch innerhalb des Fachgebietes mit komplexer Sprache folgen;
 
-- - Aufnahmen aus diversen audiovisuellen Medien zu bekannten als auch unbekannten Themen in Standardsprache verstehen und auch Standpunkte und Einstellungen der Sprechenden erkennen;
+- – Aufnahmen aus diversen audiovisuellen Medien zu bekannten als auch unbekannten Themen in Standardsprache verstehen und auch Standpunkte und Einstellungen der Sprechenden erkennen;
 
-- - lange und komplexe Texte aus Print- und Digitalmedien zu vertrauten, allgemeinen und berufsspezifischen Themen im Detail verstehen und ihnen Informationen und Haltungen entnehmen;
+- – lange und komplexe Texte aus Print- und Digitalmedien zu vertrauten, allgemeinen und berufsspezifischen Themen im Detail verstehen und ihnen Informationen und Haltungen entnehmen;
 
-- - anspruchsvolle Fachartikel, die über das eigene Gebiet hinausgehen, unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen;
+- – anspruchsvolle Fachartikel, die über das eigene Gebiet hinausgehen, unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen;
 
-- - spontan und fließend über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und dabei als Sprachmittlerinnen und Sprachmittler fungieren;
+- – spontan und fließend über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und dabei als Sprachmittlerinnen und Sprachmittler fungieren;
 
-- - klar und strukturiert Alltags- und Fachthemen schriftlich und mündlich erörtern, eigene Absichten äußern sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben;
+- – klar und strukturiert Alltags- und Fachthemen schriftlich und mündlich erörtern, eigene Absichten äußern sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben;
 
-- - komplexe Abläufe klar und strukturiert beschreiben und Anleitungen erteilen;
+- – komplexe Abläufe klar und strukturiert beschreiben und Anleitungen erteilen;
 
-- - klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Alltags- und Fachthemen adressaten- und registeradäquat verfassen und dabei die für die jeweilige Textsorte geltenden Kriterien anwenden.
+- – klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Alltags- und Fachthemen adressaten- und registeradäquat verfassen und dabei die für die jeweilige Textsorte geltenden Kriterien anwenden.
 
 ### Lehrstoff:
 
@@ -898,23 +1070,23 @@ Eine dreistündige Schularbeit.
 
 Die Schülerinnen und Schüler können
 
-- - im direkten Kontakt und in den Medien gesprochene Standardsprache in normaler Geschwindigkeit verstehen, wenn es um vertraute oder auch um weniger vertraute Themen des alltäglichen, gesellschaftlichen, beruflichen Lebens geht;
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache in normaler Geschwindigkeit verstehen, wenn es um vertraute oder auch um weniger vertraute Themen des alltäglichen, gesellschaftlichen, beruflichen Lebens geht;
 
-- - den wesentlichen Punkten von Vorträgen, Gesprächen und Berichten auch innerhalb des Fachgebietes mit komplexer Sprache folgen;
+- – den wesentlichen Punkten von Vorträgen, Gesprächen und Berichten auch innerhalb des Fachgebietes mit komplexer Sprache folgen;
 
-- - Aufnahmen aus diversen audiovisuellen Medien zu bekannten als auch unbekannten Themen in Standardsprache verstehen und auch Standpunkte und Einstellungen der Sprechenden erkennen;
+- – Aufnahmen aus diversen audiovisuellen Medien zu bekannten als auch unbekannten Themen in Standardsprache verstehen und auch Standpunkte und Einstellungen der Sprechenden erkennen;
 
-- - lange und komplexe Texte aus Print- und Digitalmedien zu vertrauten, allgemeinen und berufsspezifischen Themen im Detail verstehen und ihnen Informationen und Haltungen entnehmen;
+- – lange und komplexe Texte aus Print- und Digitalmedien zu vertrauten, allgemeinen und berufsspezifischen Themen im Detail verstehen und ihnen Informationen und Haltungen entnehmen;
 
-- - anspruchsvolle Fachartikel, die über das eigene Gebiet hinausgehen, unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen;
+- – anspruchsvolle Fachartikel, die über das eigene Gebiet hinausgehen, unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen;
 
-- - spontan und fließend über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und dabei als Sprachmittlerinnen und Sprachmittler fungieren;
+- – spontan und fließend über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und dabei als Sprachmittlerinnen und Sprachmittler fungieren;
 
-- - klar und strukturiert Alltags- und Fachthemen schriftlich und mündlich erörtern, eigene Absichten äußern sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben;
+- – klar und strukturiert Alltags- und Fachthemen schriftlich und mündlich erörtern, eigene Absichten äußern sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben;
 
-- - komplexe Abläufe klar und strukturiert beschreiben und Anleitungen erteilen;
+- – komplexe Abläufe klar und strukturiert beschreiben und Anleitungen erteilen;
 
-- - klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Alltags- und Fachthemen adressaten- und registeradäquat verfassen und dabei die für die jeweilige Textsorte geltenden Kriterien anwenden.
+- – klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Alltags- und Fachthemen adressaten- und registeradäquat verfassen und dabei die für die jeweilige Textsorte geltenden Kriterien anwenden.
 
 ### Lehrstoff:
 
@@ -950,45 +1122,45 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundbegriffe und Arbeitsweise der Chemie
 
-- - Aufbau, Strukturen und Stoffeigenschaften von Materie beschreiben;
+- – Aufbau, Strukturen und Stoffeigenschaften von Materie beschreiben;
 
-- - einen Überblick über physikalische und chemische Trennverfahren geben und praktischen Anwendungen zuordnen.
+- – einen Überblick über physikalische und chemische Trennverfahren geben und praktischen Anwendungen zuordnen.
 
 Bereich Vom Atomaufbau zu den Stoffeigenschaften
 
-- - den Aufbau des Periodensystems beschreiben;
+- – den Aufbau des Periodensystems beschreiben;
 
-- - Eigenschaften der Elemente aus dem Periodensystem ableiten;
+- – Eigenschaften der Elemente aus dem Periodensystem ableiten;
 
-- - Bindungsarten und Nebenvalenzen beschreiben, Bindungstypen unterscheiden und Merkmale ableiten;
+- – Bindungsarten und Nebenvalenzen beschreiben, Bindungstypen unterscheiden und Merkmale ableiten;
 
-- - die Formelsprache der Chemie anwenden.
+- – die Formelsprache der Chemie anwenden.
 
 Bereich Mechanik und Wärmelehre
 
-- - das internationale Einheitensystem (SI-Einheiten) beschreiben;
+- – das internationale Einheitensystem (SI-Einheiten) beschreiben;
 
-- - Bewegungen (Kinematik) beschreiben;
+- – Bewegungen (Kinematik) beschreiben;
 
-- - die Kräfte und ihre Wirkungen (Dynamik) erklären;
+- – die Kräfte und ihre Wirkungen (Dynamik) erklären;
 
-- - die Erhaltungsgrößen der Mechanik beschreiben;
+- – die Erhaltungsgrößen der Mechanik beschreiben;
 
-- - mechanische Schwingungen und Wellen beschreiben;
+- – mechanische Schwingungen und Wellen beschreiben;
 
-- - die Thermodynamik sowie Wärme und Energie erklären;
+- – die Thermodynamik sowie Wärme und Energie erklären;
 
-- - die Hydro- und Aeromechanik beschreiben.
+- – die Hydro- und Aeromechanik beschreiben.
 
 Bereich Elektrizität
 
-- - den elektrischen Stromkreis erklären;
+- – den elektrischen Stromkreis erklären;
 
-- - die Messung elektrischer Größen beschreiben;
+- – die Messung elektrischer Größen beschreiben;
 
-- - die Elektrostatik erklären;
+- – die Elektrostatik erklären;
 
-- - den Elektromagnetismus erklären.
+- – den Elektromagnetismus erklären.
 
 ### Lehrstoff:
 
@@ -1022,29 +1194,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemische Reaktionen
 
-- - chemische Grundgesetze anwenden;
+- – chemische Grundgesetze anwenden;
 
-- - Begriffe wie Atommasse, Molekülmasse und Mol definieren;
+- – Begriffe wie Atommasse, Molekülmasse und Mol definieren;
 
-- - den pH-Wert definieren und in Beziehung zu chemischen Reaktionen setzen;
+- – den pH-Wert definieren und in Beziehung zu chemischen Reaktionen setzen;
 
-- - Reaktionsgleichungen für die einzelnen Reaktionstypen erstellen und praktischen Beispielen zuordnen.
+- – Reaktionsgleichungen für die einzelnen Reaktionstypen erstellen und praktischen Beispielen zuordnen.
 
 Bereich Elektrizität
 
-- - den elektrischen Stromkreis erklären;
+- – den elektrischen Stromkreis erklären;
 
-- - die Messung elektrischer Größen beschreiben;
+- – die Messung elektrischer Größen beschreiben;
 
-- - die Elektrostatik erklären;
+- – die Elektrostatik erklären;
 
-- - den Elektromagnetismus erklären.
+- – den Elektromagnetismus erklären.
 
 Bereich Geometrische Optik
 
-- - die Gesetze der geometrischen Optik erklären;
+- – die Gesetze der geometrischen Optik erklären;
 
-- - optische Bauteile und Geräte beschreiben.
+- – optische Bauteile und Geräte beschreiben.
 
 ### Lehrstoff:
 
@@ -1074,21 +1246,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Kohlenwasserstoffe und ihre Derivate
 
-- - die IUPAC Regeln bei der Benennung organischer Verbindungen anwenden;
+- – die IUPAC Regeln bei der Benennung organischer Verbindungen anwenden;
 
-- - Strukturformeln von Kohlenwasserstoffen und Derivaten darstellen und deren Eigenschaften ableiten;
+- – Strukturformeln von Kohlenwasserstoffen und Derivaten darstellen und deren Eigenschaften ableiten;
 
-- - grundlegende Reaktionstypen organischer Verbindungen erkennen und Reaktionsgleichungen formulieren;
+- – grundlegende Reaktionstypen organischer Verbindungen erkennen und Reaktionsgleichungen formulieren;
 
-- - Herstellungsverfahren von petrochemischen Produkten beschreiben;
+- – Herstellungsverfahren von petrochemischen Produkten beschreiben;
 
-- - Kunststoffsynthesen erläutern und Anwendungsbereiche von Kunststoffen nennen.
+- – Kunststoffsynthesen erläutern und Anwendungsbereiche von Kunststoffen nennen.
 
 Bereich Elektrizität
 
-- - das technische Stromnetz beschreiben;
+- – das technische Stromnetz beschreiben;
 
-- - Halbleiter und Halbleiterbauteile erklären.
+- – Halbleiter und Halbleiterbauteile erklären.
 
 ### Lehrstoff:
 
@@ -1110,27 +1282,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Naturstoffchemie
 
-- - Aufbau, Vorkommen, Verwendung und Eigenschaften von Ester, Fetten, Kohlenhydraten, Proteinen und organischen Stickstoffverbindungen beschreiben;
+- – Aufbau, Vorkommen, Verwendung und Eigenschaften von Ester, Fetten, Kohlenhydraten, Proteinen und organischen Stickstoffverbindungen beschreiben;
 
-- - Verseifung und Veresterung darstellen.
+- – Verseifung und Veresterung darstellen.
 
 Bereich Atom-, Kern- und Quantenphysik
 
-- - elektromagnetische Wellen beschreiben;
+- – elektromagnetische Wellen beschreiben;
 
-- - Strahlen- und Wellenoptik beschreiben;
+- – Strahlen- und Wellenoptik beschreiben;
 
-- - Kernkraft und Kernenergie erklären;
+- – Kernkraft und Kernenergie erklären;
 
-- - Radioaktivität erklären;
+- – Radioaktivität erklären;
 
-- - die Elementarteilchenphysik beschreiben.
+- – die Elementarteilchenphysik beschreiben.
 
 Bereich Relativitätstheorie
 
-- - die Spezielle Relativitätstheorie beschreiben;
+- – die Spezielle Relativitätstheorie beschreiben;
 
-- - die Allgemeine Relativitätstheorie beschreiben.
+- – die Allgemeine Relativitätstheorie beschreiben.
 
 ### Lehrstoff:
 
@@ -1158,33 +1330,33 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeitsweisen und Methoden in den Naturwissenschaften
 
-- - naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
+- – naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
 
-- - naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
+- – sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
 
-- - Organismen und Teile von Organismen konservieren und präparieren;
+- – Organismen und Teile von Organismen konservieren und präparieren;
 
-- - die naturwissenschaftliche Fachsprache anwenden.
+- – die naturwissenschaftliche Fachsprache anwenden.
 
 Bereich Vom Molekül zur Zelle zum Organismus
 
-- - die Kennzeichen des Lebens beschreiben und unterschiedliche Zelltypen vergleichen;
+- – die Kennzeichen des Lebens beschreiben und unterschiedliche Zelltypen vergleichen;
 
-- - die Zelle als Grundbaustein des Lebens und als geordnetes System beschreiben;
+- – die Zelle als Grundbaustein des Lebens und als geordnetes System beschreiben;
 
-- - die Bedeutung der Zellmembran für den aktiven und passiven Stofftransport erläutern und mit Beispielen in Beziehung setzen;
+- – die Bedeutung der Zellmembran für den aktiven und passiven Stofftransport erläutern und mit Beispielen in Beziehung setzen;
 
-- - Bau und Funktion von Organsystemen beschreiben;
+- – Bau und Funktion von Organsystemen beschreiben;
 
-- - Anatomie und Morphologie ausgewählter Lebewesen beschreiben und vergleichen.
+- – Anatomie und Morphologie ausgewählter Lebewesen beschreiben und vergleichen.
 
 Bereich Ökologie
 
-- - ausgewählte Lebewesen erkennen und mit Artnamen benennen;
+- – ausgewählte Lebewesen erkennen und mit Artnamen benennen;
 
-- - den Zusammenhang von Artenvielfalt und Stabilität in Ökosystemen erklären.
+- – den Zusammenhang von Artenvielfalt und Stabilität in Ökosystemen erklären.
 
 ### Lehrstoff:
 
@@ -1208,35 +1380,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeitsweisen und Methoden in den Naturwissenschaften
 
-- - naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
+- – naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
 
-- - naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
+- – sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
 
-- - Organismen und Teile von Organismen konservieren und präparieren;
+- – Organismen und Teile von Organismen konservieren und präparieren;
 
-- - die naturwissenschaftliche Fachsprache anwenden.
+- – die naturwissenschaftliche Fachsprache anwenden.
 
 Bereich Stoffwechsel, Steuer- und Regelmechanismen
 
-- - den Energiehaushalt erläutern und auf Systeme übertragen;
+- – den Energiehaushalt erläutern und auf Systeme übertragen;
 
-- - die grundlegenden Stoffwechselvorgänge autotropher und heterotropher Lebewesen erklären;
+- – die grundlegenden Stoffwechselvorgänge autotropher und heterotropher Lebewesen erklären;
 
-- - den Aufbau von Proteinen, Fetten und Kohlenhydraten und ihre wesentlichen Funktionen für Lebewesen beschreiben
+- – den Aufbau von Proteinen, Fetten und Kohlenhydraten und ihre wesentlichen Funktionen für Lebewesen beschreiben
 
-- - Aufbau und Funktionsweise von Enzymen erklären und biologischen Beispielen zuordnen.
+- – Aufbau und Funktionsweise von Enzymen erklären und biologischen Beispielen zuordnen.
 
 Bereich Ökologie
 
-- - Grundlagen der Ökologie und ausgewählte Ökosysteme beschreiben;
+- – Grundlagen der Ökologie und ausgewählte Ökosysteme beschreiben;
 
-- - ausgewählte Ökosysteme im Freiland erkunden, vergleichen und wesentliche Umweltfaktoren bestimmen;
+- – ausgewählte Ökosysteme im Freiland erkunden, vergleichen und wesentliche Umweltfaktoren bestimmen;
 
-- - den Zusammenhalt von Artenvielfalt und Stabilität in Ökosystemen erklären;
+- – den Zusammenhalt von Artenvielfalt und Stabilität in Ökosystemen erklären;
 
-- - ausgewählte Aspekte der Humanökologie darstellen und beurteilen.
+- – ausgewählte Aspekte der Humanökologie darstellen und beurteilen.
 
 ### Lehrstoff:
 
@@ -1262,33 +1434,33 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeitsweisen und Methoden in den Naturwissenschaften
 
-- - naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
+- – naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
 
-- - naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
+- – sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
 
-- - Organismen und Teile von Organismen konservieren und präparieren;
+- – Organismen und Teile von Organismen konservieren und präparieren;
 
-- - die naturwissenschaftliche Fachsprache anwenden.
+- – die naturwissenschaftliche Fachsprache anwenden.
 
 Bereich Stoffwechsel, Steuer- und Regelmechanismen
 
-- - Regulationssysteme von Lebewesen beschreiben;
+- – Regulationssysteme von Lebewesen beschreiben;
 
-- - Wachstums- und Entwicklungsvorgänge der Pflanzen beschreiben und erklären.
+- – Wachstums- und Entwicklungsvorgänge der Pflanzen beschreiben und erklären.
 
 Bereich Fortpflanzung und Vermehrung
 
-- - verschiedene Vermehrungs- und Fortpflanzungsstrategien erklären;
+- – verschiedene Vermehrungs- und Fortpflanzungsstrategien erklären;
 
-- - ausgewählte Verfahren der Reproduktionsbiologie erklären und vergleichen;
+- – ausgewählte Verfahren der Reproduktionsbiologie erklären und vergleichen;
 
-- - Methoden der Familienplanung erklären und verantwortungsvolles Verhalten in der Sexual-Partnerschaft erörtern.
+- – Methoden der Familienplanung erklären und verantwortungsvolles Verhalten in der Sexual-Partnerschaft erörtern.
 
 Bereich Ökologie
 
-- - ausgewählte Lebewesen erkennen und mit Artnamen benennen.
+- – ausgewählte Lebewesen erkennen und mit Artnamen benennen.
 
 ### Lehrstoff:
 
@@ -1316,49 +1488,49 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeitsweisen und Methoden in den Naturwissenschaften
 
-- - naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
+- – naturwissenschaftliche Fragestellungen erkennen und deren Inhalt den Bereichen der Naturwissenschaften zuordnen;
 
-- - naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
+- – sachgerecht, sorgsam und sicherheitsbewusst mit naturwissenschaftlichen Werkzeugen und Apparaturen umgehen;
 
-- - Organismen und Teile von Organismen konservieren und präparieren;
+- – Organismen und Teile von Organismen konservieren und präparieren;
 
-- - die naturwissenschaftliche Fachsprache anwenden.
+- – die naturwissenschaftliche Fachsprache anwenden.
 
 Bereich Genetik und Evolution
 
-- - Aufbau und Funktion von DNA und RNA erklären;
+- – Aufbau und Funktion von DNA und RNA erklären;
 
-- - den Zellzyklus einer eukaryotischen Zelle erklären;
+- – den Zellzyklus einer eukaryotischen Zelle erklären;
 
-- - die Genexpression erklären;
+- – die Genexpression erklären;
 
-- - Ablauf und Bedeutung der Meiose für die Fortpflanzung erklären;
+- – Ablauf und Bedeutung der Meiose für die Fortpflanzung erklären;
 
-- - die Prozesse der klassischen Genetik erklären und anwenden;
+- – die Prozesse der klassischen Genetik erklären und anwenden;
 
-- - die Grundmechanismen der Mutationen sowie deren Auswirkungen erklären;
+- – die Grundmechanismen der Mutationen sowie deren Auswirkungen erklären;
 
-- - grundlegende Prinzipien der Gentechnik erklären;
+- – grundlegende Prinzipien der Gentechnik erklären;
 
-- - Grundprinzipien der Evolution erklären.
+- – Grundprinzipien der Evolution erklären.
 
 Bereich Ethologie
 
-- - ethologische Grundbegriffe erklären;
+- – ethologische Grundbegriffe erklären;
 
-- - verschiedene Formen des Verhaltens erklären und tierisches Verhalten in Beziehung zur Umwelt setzen;
+- – verschiedene Formen des Verhaltens erklären und tierisches Verhalten in Beziehung zur Umwelt setzen;
 
-- - die Erkenntnisse der Verhaltensforschung für den artgerechten Umgang mit Tieren nutzen.
+- – die Erkenntnisse der Verhaltensforschung für den artgerechten Umgang mit Tieren nutzen.
 
 Bereich Bionik und Nanotechnologie
 
-- - die grundlegenden Erkenntnisse der Bionik und Nanotechnologie anhand von Beispielen erklären.
+- – die grundlegenden Erkenntnisse der Bionik und Nanotechnologie anhand von Beispielen erklären.
 
 Bereich Ökologie
 
-- - ausgewählte Lebewesen erkennen und mit Artnamen benennen.
+- – ausgewählte Lebewesen erkennen und mit Artnamen benennen.
 
 ### Lehrstoff:
 
@@ -1396,91 +1568,91 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zahlen und Maße
 
-- - den Mengenbegriff der anschaulichen Mengenlehre erfassen, die Symbolik und die grundlegenden Mengenoperationen einsetzen;
+- – den Mengenbegriff der anschaulichen Mengenlehre erfassen, die Symbolik und die grundlegenden Mengenoperationen einsetzen;
 
-- - die Zahlenmengen N, Z, Q und R und deren Eigenschaften und den Aufbau des Zahlensystems erfassen;
+- – die Zahlenmengen N, Z, Q und R und deren Eigenschaften und den Aufbau des Zahlensystems erfassen;
 
-- - Zahlen und Intervalle auf der Zahlengeraden veranschaulichen;
+- – Zahlen und Intervalle auf der Zahlengeraden veranschaulichen;
 
-- - den Betrag einer Zahl verstehen und anwenden;
+- – den Betrag einer Zahl verstehen und anwenden;
 
-- - Zahlen im Dezimalsystem in Fest- und Gleitkommadarstellung ausdrücken und grundlegende Rechenoperationen durchführen;
+- – Zahlen im Dezimalsystem in Fest- und Gleitkommadarstellung ausdrücken und grundlegende Rechenoperationen durchführen;
 
-- - reelle Zahlen als Maßzahlen von Größen verstehen und die Maßzahlen von verschiedenen Einheiten umrechnen;
+- – reelle Zahlen als Maßzahlen von Größen verstehen und die Maßzahlen von verschiedenen Einheiten umrechnen;
 
-- - Vielfache und Teile von Einheiten mit den entsprechenden Zehnerpotenzen darstellen;
+- – Vielfache und Teile von Einheiten mit den entsprechenden Zehnerpotenzen darstellen;
 
-- - Zahlenangaben in Prozent und Promille verstehen und anwenden sowie Ergebnisse in Prozentdarstellung kommunizieren;
+- – Zahlenangaben in Prozent und Promille verstehen und anwenden sowie Ergebnisse in Prozentdarstellung kommunizieren;
 
-- - Überschlagsrechnungen durchführen und kontextbezogen runden sowie Rechenergebnisse abschätzen.
+- – Überschlagsrechnungen durchführen und kontextbezogen runden sowie Rechenergebnisse abschätzen.
 
 Bereich Algebra und Geometrie
 
-- - Terme mit Klammern und Brüchen vereinfachen;
+- – Terme mit Klammern und Brüchen vereinfachen;
 
-- - Potenzgesetze mit ganzzahligen Exponenten verstehen, durch Beispiele veranschaulichen und anwenden;
+- – Potenzgesetze mit ganzzahligen Exponenten verstehen, durch Beispiele veranschaulichen und anwenden;
 
-- - Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis interpretieren;
+- – Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis interpretieren;
 
-- - lineare Gleichungen durch Äquivalenzumformungen nach einer Variablen auflösen und die Definitions- und Lösungsmenge bestimmen;
+- – lineare Gleichungen durch Äquivalenzumformungen nach einer Variablen auflösen und die Definitions- und Lösungsmenge bestimmen;
 
-- - lineare Gleichungen mit Technologieeinsatz lösen und das Ergebnis kontextbezogen deuten;
+- – lineare Gleichungen mit Technologieeinsatz lösen und das Ergebnis kontextbezogen deuten;
 
-- - Formeln nach beliebigen Größen umformen;
+- – Formeln nach beliebigen Größen umformen;
 
-- - Rechenregeln für das Operieren mit Ungleichungen ohne Fallunterscheidungen erfassen und diese anwenden;
+- – Rechenregeln für das Operieren mit Ungleichungen ohne Fallunterscheidungen erfassen und diese anwenden;
 
-- - lineare Gleichungssysteme mit zwei Variablen problembezogen aufstellen und durch Substituieren, Eliminieren und Gleichsetzen von Variablen lösen sowie grafisch in einem Koordinatensystem darstellen und lösen;
+- – lineare Gleichungssysteme mit zwei Variablen problembezogen aufstellen und durch Substituieren, Eliminieren und Gleichsetzen von Variablen lösen sowie grafisch in einem Koordinatensystem darstellen und lösen;
 
-- - die Lösbarkeit von linearen Gleichungssystemen mit zwei Variablen argumentieren, an Beispielen veranschaulichen und erläutern;
+- – die Lösbarkeit von linearen Gleichungssystemen mit zwei Variablen argumentieren, an Beispielen veranschaulichen und erläutern;
 
-- - lineare Gleichungssysteme mit mehreren Variablen modellieren, mit Hilfe von Technologieeinsatz lösen und das Ergebnis kontextbezogen deuten;
+- – lineare Gleichungssysteme mit mehreren Variablen modellieren, mit Hilfe von Technologieeinsatz lösen und das Ergebnis kontextbezogen deuten;
 
-- - den Lösungsbereich linearer Ungleichungen bestimmen und interpretieren;
+- – den Lösungsbereich linearer Ungleichungen bestimmen und interpretieren;
 
-- - Daten strukturiert in Matrizen und Vektoren (eindimensionale Matrizen) zusammenfassen;
+- – Daten strukturiert in Matrizen und Vektoren (eindimensionale Matrizen) zusammenfassen;
 
-- - Addition, Subtraktion, Multiplikation von Matrizen und Multiplikation von Matrizen mit Zahlen in wirtschaftlich relevantem Kontext vor allem mit Technologieeinsatz durchführen und die Ergebnisse interpretieren;
+- – Addition, Subtraktion, Multiplikation von Matrizen und Multiplikation von Matrizen mit Zahlen in wirtschaftlich relevantem Kontext vor allem mit Technologieeinsatz durchführen und die Ergebnisse interpretieren;
 
-- - die inverse Matrix mit Technologieeinsatz für die Lösung von Gleichungssystemen einsetzen.
+- – die inverse Matrix mit Technologieeinsatz für die Lösung von Gleichungssystemen einsetzen.
 
 Bereich Funktionale Zusammenhänge
 
-- - Funktionen als Modelle zur Beschreibung der Abhängigkeit zwischen Größen verstehen und interpretieren;
+- – Funktionen als Modelle zur Beschreibung der Abhängigkeit zwischen Größen verstehen und interpretieren;
 
-- - mit den Begriffen der Funktion und der Umkehrfunktion argumentieren;
+- – mit den Begriffen der Funktion und der Umkehrfunktion argumentieren;
 
-- - die Umkehrfunktion von im Lehrstoff angeführten Funktionen bestimmen;
+- – die Umkehrfunktion von im Lehrstoff angeführten Funktionen bestimmen;
 
-- - eine Gleichung mit zwei Unbekannten als lineare Funktion deuten;
+- – eine Gleichung mit zwei Unbekannten als lineare Funktion deuten;
 
-- - Funktionen (auch empirische Funktionen und Funktionen mit Sprungstellen) durch Wertetabellen und grafisch im rechtwinkeligen Koordinatensystem darstellen und interpretieren;
+- – Funktionen (auch empirische Funktionen und Funktionen mit Sprungstellen) durch Wertetabellen und grafisch im rechtwinkeligen Koordinatensystem darstellen und interpretieren;
 
-- - Funktionswerte aus gegebenen Argumenten und Argumente aus gegebenen Funktionswerten berechnen;
+- – Funktionswerte aus gegebenen Argumenten und Argumente aus gegebenen Funktionswerten berechnen;
 
-- - lineare Funktionen aus verschiedenen Angaben mittels Funktionsgleichung und Funktionsterm darstellen;
+- – lineare Funktionen aus verschiedenen Angaben mittels Funktionsgleichung und Funktionsterm darstellen;
 
-- - die Parameter einer linearen Funktion angeben, ablesen und erläutern;
+- – die Parameter einer linearen Funktion angeben, ablesen und erläutern;
 
-- - Zwischenwerte einer Funktion linear interpolieren;
+- – Zwischenwerte einer Funktion linear interpolieren;
 
-- - die Lage der Graphen zweier linearer Funktionen erläutern (Schnittpunkt, parallel und identisch);
+- – die Lage der Graphen zweier linearer Funktionen erläutern (Schnittpunkt, parallel und identisch);
 
-- - von vorgegebenen Funktionseigenschaften auf lineare Funktionen schließen;
+- – von vorgegebenen Funktionseigenschaften auf lineare Funktionen schließen;
 
-- - lineare Funktionen als Modell für Aufgabenstellungen aus Naturwissenschaft und Technik aufstellen und erklären;
+- – lineare Funktionen als Modell für Aufgabenstellungen aus Naturwissenschaft und Technik aufstellen und erklären;
 
-- - die Gleichungen der Umkehrfunktion berechnen;
+- – die Gleichungen der Umkehrfunktion berechnen;
 
-- - die Nullstelle(n) von im Lehrstoff angeführten Funktionen bestimmen (grafisch, rechnerisch, mit Technologieeinsatz) und als Lösung einer Gleichung deuten;
+- – die Nullstelle(n) von im Lehrstoff angeführten Funktionen bestimmen (grafisch, rechnerisch, mit Technologieeinsatz) und als Lösung einer Gleichung deuten;
 
-- - den Schnittpunkt zweier linearer Funktionen bestimmen und auch kontextbezogen erläutern.
+- – den Schnittpunkt zweier linearer Funktionen bestimmen und auch kontextbezogen erläutern.
 
 Bereich Wirtschafts- und Finanzmathematik
 
-- - Aufgaben der Zinsrechnung modellieren, berechnen und an Hand von Beispielen erklären;
+- – Aufgaben der Zinsrechnung modellieren, berechnen und an Hand von Beispielen erklären;
 
-- - lineare Funktionen als Modell für Aufgabenstellungen aus der Wirtschaft aus verschiedenen Angaben aufstellen und interpretieren.
+- – lineare Funktionen als Modell für Aufgabenstellungen aus der Wirtschaft aus verschiedenen Angaben aufstellen und interpretieren.
 
 ### Lehrstoff:
 
@@ -1512,51 +1684,51 @@ Die Schülerinnen und Schüler können im
 
 Bereich Algebra und Geometrie
 
-- - Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis interpretieren;
+- – Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis interpretieren;
 
-- - quadratische Gleichungen lösen und die verschiedenen Lösungsfälle argumentieren;
+- – quadratische Gleichungen lösen und die verschiedenen Lösungsfälle argumentieren;
 
-- - Potenzgesetze mit rationalen Exponenten verstehen, sie begründen und in Beispielen veranschaulichen und anwenden;
+- – Potenzgesetze mit rationalen Exponenten verstehen, sie begründen und in Beispielen veranschaulichen und anwenden;
 
-- - Potenz- und Wurzelschreibweise ineinander überführen;
+- – Potenz- und Wurzelschreibweise ineinander überführen;
 
-- - den Lösungsbereich linearer Ungleichungssysteme mit zwei Variablen bestimmen und interpretieren;
+- – den Lösungsbereich linearer Ungleichungssysteme mit zwei Variablen bestimmen und interpretieren;
 
-- - lineare Optimierung einer Zielfunktion mit geeignetem Technologieeinsatz durchführen, den Lösungsweg erklären und begründen sowie das Ergebnis interpretieren;
+- – lineare Optimierung einer Zielfunktion mit geeignetem Technologieeinsatz durchführen, den Lösungsweg erklären und begründen sowie das Ergebnis interpretieren;
 
-- - Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis erklären;
+- – Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis erklären;
 
-- - den Sinus, Kosinus und Tangens eines Winkels im rechtwinkeligen Dreieck als Seitenverhältnisse interpretieren und die entsprechenden Werte zu vorgegebenen Winkeln bestimmen und umgekehrt;
+- – den Sinus, Kosinus und Tangens eines Winkels im rechtwinkeligen Dreieck als Seitenverhältnisse interpretieren und die entsprechenden Werte zu vorgegebenen Winkeln bestimmen und umgekehrt;
 
-- - den Sinus- und Kosinussatz für allgemeine Dreiecke in der Ebene in facheinschlägigen Aufgabenstellungen anwenden und interpretieren;
+- – den Sinus- und Kosinussatz für allgemeine Dreiecke in der Ebene in facheinschlägigen Aufgabenstellungen anwenden und interpretieren;
 
-- - Abstände von Punkten in einem rechtwinkeligen Koordinatensystem berechnen;
+- – Abstände von Punkten in einem rechtwinkeligen Koordinatensystem berechnen;
 
-- - Flächen von ebenen Figuren mit unterschiedlichen Rechenmethoden berechnen und die Wahl der jeweiligen Rechenmethoden argumentieren.
+- – Flächen von ebenen Figuren mit unterschiedlichen Rechenmethoden berechnen und die Wahl der jeweiligen Rechenmethoden argumentieren.
 
 Bereich Funktionale Zusammenhänge
 
-- - die Umkehrfunktion von im Lehrstoff angeführten Funktionen bestimmen;
+- – die Umkehrfunktion von im Lehrstoff angeführten Funktionen bestimmen;
 
-- - Funktionswerte aus gegebenen Argumenten und Argumente aus gegebenen Funktionswerten berechnen;
+- – Funktionswerte aus gegebenen Argumenten und Argumente aus gegebenen Funktionswerten berechnen;
 
-- - die Nullstelle(n) von im Lehrstoff angeführten Funktionen bestimmen (grafisch, rechnerisch, mit Technologieeinsatz) und als Lösung einer Gleichung interpretieren;
+- – die Nullstelle(n) von im Lehrstoff angeführten Funktionen bestimmen (grafisch, rechnerisch, mit Technologieeinsatz) und als Lösung einer Gleichung interpretieren;
 
-- - Potenzfunktionen sowie daraus abgeleitete Funktionen darstellen und ihre Eigenschaften beschreiben;
+- – Potenzfunktionen sowie daraus abgeleitete Funktionen darstellen und ihre Eigenschaften beschreiben;
 
-- - den Schnittpunkt zweier Funktionen ohne und mit Technologieeinsatz bestimmen und interpretieren;
+- – den Schnittpunkt zweier Funktionen ohne und mit Technologieeinsatz bestimmen und interpretieren;
 
-- - von vorgegebenen Funktionseigenschaften auf Potenz- und Polynomfunktionen schließen;
+- – von vorgegebenen Funktionseigenschaften auf Potenz- und Polynomfunktionen schließen;
 
-- - trigonometrische Funktionen darstellen und anhand des Einheitskreises argumentieren;
+- – trigonometrische Funktionen darstellen und anhand des Einheitskreises argumentieren;
 
-- - im Lehrstoff angeführte Funktionen aus Natur, Technik und Wirtschaft aufstellen, anwenden und interpretieren.
+- – im Lehrstoff angeführte Funktionen aus Natur, Technik und Wirtschaft aufstellen, anwenden und interpretieren.
 
 Bereich Wirtschafts- und Finanzmathematik
 
-- - von vorgegebenen Funktionseigenschaften auf die Funktion schließen und Polynomfunktionen als Modell für Aufgabenstellungen aus der Wirtschaft aufstellen und interpretieren;
+- – von vorgegebenen Funktionseigenschaften auf die Funktion schließen und Polynomfunktionen als Modell für Aufgabenstellungen aus der Wirtschaft aufstellen und interpretieren;
 
-- - mit den Modellen der Kosten- und Preistheorie umgehen, sie erklären und Berechnungen zu Nachfrage, Erlös, Gewinnanalyse durchführen sowie die Ergebnisse interpretieren und dokumentieren.
+- – mit den Modellen der Kosten- und Preistheorie umgehen, sie erklären und Berechnungen zu Nachfrage, Erlös, Gewinnanalyse durchführen sowie die Ergebnisse interpretieren und dokumentieren.
 
 ### Lehrstoff:
 
@@ -1590,47 +1762,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Algebra und Geometrie
 
-- - die Rechengesetze für Logarithmen anwenden und durch Beispiele veranschaulichen und begründen;
+- – die Rechengesetze für Logarithmen anwenden und durch Beispiele veranschaulichen und begründen;
 
-- - Logarithmen mit Basis 10 und e umrechnen;
+- – Logarithmen mit Basis 10 und e umrechnen;
 
-- - Exponentialgleichungen in relevanten Anwendungsbereichen lösen;
+- – Exponentialgleichungen in relevanten Anwendungsbereichen lösen;
 
-- - Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis interpretieren.
+- – Sachverhalte in Form einer Gleichung darstellen, lösen und das Ergebnis interpretieren.
 
 Bereich Funktionale Zusammenhänge
 
-- - mit den Begriffen der Funktion und der Umkehrfunktion argumentieren;
+- – mit den Begriffen der Funktion und der Umkehrfunktion argumentieren;
 
-- - die Umkehrfunktion von im Lehrstoff angeführten Funktionen bestimmen;
+- – die Umkehrfunktion von im Lehrstoff angeführten Funktionen bestimmen;
 
-- - Funktionswerte aus gegebenen Argumenten und Argumente aus gegebenen Funktionswerten berechnen;
+- – Funktionswerte aus gegebenen Argumenten und Argumente aus gegebenen Funktionswerten berechnen;
 
-- - Exponential- und Logarithmusfunktionen darstellen und ihre Eigenschaften interpretieren;
+- – Exponential- und Logarithmusfunktionen darstellen und ihre Eigenschaften interpretieren;
 
-- - den Schnittpunkt zweier Funktionen mit Technologieeinsatz bestimmen und interpretieren;
+- – den Schnittpunkt zweier Funktionen mit Technologieeinsatz bestimmen und interpretieren;
 
-- - die Nullstelle(n) von im Lehrstoff angeführten Funktionen bestimmen (grafisch, rechnerisch, mit Technologieeinsatz) und als Lösung einer Gleichung interpretieren;
+- – die Nullstelle(n) von im Lehrstoff angeführten Funktionen bestimmen (grafisch, rechnerisch, mit Technologieeinsatz) und als Lösung einer Gleichung interpretieren;
 
-- - im Lehrstoff angeführte Funktionen aus Natur, Technik und Wirtschaft aufstellen, anwenden und interpretieren;
+- – im Lehrstoff angeführte Funktionen aus Natur, Technik und Wirtschaft aufstellen, anwenden und interpretieren;
 
-- - Änderungsprozesse (Wachstum, Abnahme, Abklingen und Sättigung) mit Hilfe der Exponentialfunktion und der logistischen Funktion modellieren, deren Parameter bestimmen und im Kontext einsetzen;
+- – Änderungsprozesse (Wachstum, Abnahme, Abklingen und Sättigung) mit Hilfe der Exponentialfunktion und der logistischen Funktion modellieren, deren Parameter bestimmen und im Kontext einsetzen;
 
-- - den Begriff von Folgen und Reihen erfassen;
+- – den Begriff von Folgen und Reihen erfassen;
 
-- - das Bildungsgesetz von geometrischen Folgen und Reihen wiedergeben und Berechnungen durchführen;
+- – das Bildungsgesetz von geometrischen Folgen und Reihen wiedergeben und Berechnungen durchführen;
 
-- - mit Hilfe geometrischer Folgen und Reihen Berechnungen durchführen.
+- – mit Hilfe geometrischer Folgen und Reihen Berechnungen durchführen.
 
 Bereich Analysis
 
-- - den Begriff des Grenzwertes einer Folge verstehen und diesen grafisch intuitiv bestimmen.
+- – den Begriff des Grenzwertes einer Folge verstehen und diesen grafisch intuitiv bestimmen.
 
 Bereich Wirtschafts- und Finanzmathematik
 
-- - Zinseszins auf Grundlage der geometrischen Folgen modellieren und interpretieren sowie Berechnungen durchführen;
+- – Zinseszins auf Grundlage der geometrischen Folgen modellieren und interpretieren sowie Berechnungen durchführen;
 
-- - Rentenrechnungen und Schuldtilgung auf der Grundlage geometrischer Reihen modellieren, ausführen und interpretieren sowie Berechnungen mit Technologieeinsatz durchführen.
+- – Rentenrechnungen und Schuldtilgung auf der Grundlage geometrischer Reihen modellieren, ausführen und interpretieren sowie Berechnungen mit Technologieeinsatz durchführen.
 
 ### Lehrstoff:
 
@@ -1664,41 +1836,41 @@ Die Schülerinnen und Schüler können im
 
 Bereich Analysis
 
-- - die Begriffe Grenzwert und Stetigkeit einer Funktion verstehen, den Grenzwert und das Stetigkeitsverhalten grafisch intuitiv bestimmen und auf den Übergang vom Differenzenquotienten auf den Differenzialquotienten anwenden;
+- – die Begriffe Grenzwert und Stetigkeit einer Funktion verstehen, den Grenzwert und das Stetigkeitsverhalten grafisch intuitiv bestimmen und auf den Übergang vom Differenzenquotienten auf den Differenzialquotienten anwenden;
 
-- - elementare Grundfunktionen differenzieren und die Ableitung von aus diesen zusammengesetzten Funktionen mit Hilfe der Ableitungsregeln bestimmen;
+- – elementare Grundfunktionen differenzieren und die Ableitung von aus diesen zusammengesetzten Funktionen mit Hilfe der Ableitungsregeln bestimmen;
 
-- - die Bedeutung von Ableitungsfunktionen erklären und sie zur Lösung von Aufgaben einsetzen;
+- – die Bedeutung von Ableitungsfunktionen erklären und sie zur Lösung von Aufgaben einsetzen;
 
-- - den Wert der Ableitungsfunktion einer beliebigen Funktion mit Technologieeinsatz berechnen;
+- – den Wert der Ableitungsfunktion einer beliebigen Funktion mit Technologieeinsatz berechnen;
 
-- - Graphen von Ableitungsfunktionen von beliebigen Funktionen mit Technologieeinsatz darstellen;
+- – Graphen von Ableitungsfunktionen von beliebigen Funktionen mit Technologieeinsatz darstellen;
 
-- - den Zusammenhang von lokalen Extremwerten und Wendepunkten mit der Ableitungsfunktion herstellen sowie Funktionsgraphen diskutieren und argumentieren (Definitionsmenge, Monotonie, Nullstellen und Krümmungsverhalten);
+- – den Zusammenhang von lokalen Extremwerten und Wendepunkten mit der Ableitungsfunktion herstellen sowie Funktionsgraphen diskutieren und argumentieren (Definitionsmenge, Monotonie, Nullstellen und Krümmungsverhalten);
 
-- - im Fachgebiet relevante Extremwertprobleme modellieren und transferieren, Rechnungen durchführen und Ergebnisse argumentieren;
+- – im Fachgebiet relevante Extremwertprobleme modellieren und transferieren, Rechnungen durchführen und Ergebnisse argumentieren;
 
-- - von vorgegebenen Funktionseigenschaften auf die Funktion schließen sowie Grundfunktionen als Modell für Aufgabenstellungen aus Naturwissenschaft und Technik aufstellen und interpretieren;
+- – von vorgegebenen Funktionseigenschaften auf die Funktion schließen sowie Grundfunktionen als Modell für Aufgabenstellungen aus Naturwissenschaft und Technik aufstellen und interpretieren;
 
-- - Stammfunktionen von Potenzfunktionen bestimmen;
+- – Stammfunktionen von Potenzfunktionen bestimmen;
 
-- - Graphen von Stammfunktionen von beliebigen Funktionen mit Technologieeinsatz darstellen;
+- – Graphen von Stammfunktionen von beliebigen Funktionen mit Technologieeinsatz darstellen;
 
-- - das bestimmte Integral einer beliebigen Funktion mit Technologieeinsatz berechnen;
+- – das bestimmte Integral einer beliebigen Funktion mit Technologieeinsatz berechnen;
 
-- - die Berechnung von bestimmten Integralen mit Hilfe von Stammfunktionen anhand des Flächeninhaltsproblems veranschaulichen;
+- – die Berechnung von bestimmten Integralen mit Hilfe von Stammfunktionen anhand des Flächeninhaltsproblems veranschaulichen;
 
-- - Integrale als multiplikative Größen aus Naturwissenschaft und Technik mit Grundfunktionen interpretieren sowie numerisch oder mit Technologieeinsatz berechnen;
+- – Integrale als multiplikative Größen aus Naturwissenschaft und Technik mit Grundfunktionen interpretieren sowie numerisch oder mit Technologieeinsatz berechnen;
 
-- - Verfahren der numerischen Integration (Trapez-, Kepler-, Simpsonregel) anwenden.
+- – Verfahren der numerischen Integration (Trapez-, Kepler-, Simpsonregel) anwenden.
 
 Bereich Wirtschafts- und Finanzmathematik
 
-- - von vorgegebenen Funktionseigenschaften auf die Funktion schließen und Polynomfunktionen als Modell für Aufgabenstellungen aus der Wirtschaft aufstellen und interpretieren;
+- – von vorgegebenen Funktionseigenschaften auf die Funktion schließen und Polynomfunktionen als Modell für Aufgabenstellungen aus der Wirtschaft aufstellen und interpretieren;
 
-- - mit den Modellen der Kosten- und Preistheorie umgehen, sie erklären und Berechnungen zu Nachfrage, Erlös, Gewinnanalyse, Betriebsoptimum, Kostenkehre, Grenzkosten und Stückkosten durchführen sowie die Ergebnisse interpretieren und dokumentieren;
+- – mit den Modellen der Kosten- und Preistheorie umgehen, sie erklären und Berechnungen zu Nachfrage, Erlös, Gewinnanalyse, Betriebsoptimum, Kostenkehre, Grenzkosten und Stückkosten durchführen sowie die Ergebnisse interpretieren und dokumentieren;
 
-- - Integrale für Aufgabenstellungen aus der Wirtschaft mit Grundfunktionen interpretieren sowie numerisch oder mit Technologieeinsatz berechnen.
+- – Integrale für Aufgabenstellungen aus der Wirtschaft mit Grundfunktionen interpretieren sowie numerisch oder mit Technologieeinsatz berechnen.
 
 ### Lehrstoff:
 
@@ -1726,35 +1898,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Stochastik
 
-- - Häufigkeitsverteilungen von eindimensionalen Daten grafisch darstellen sowie Zentralmaße und Streuungsmaße berechnen und interpretieren;
+- – Häufigkeitsverteilungen von eindimensionalen Daten grafisch darstellen sowie Zentralmaße und Streuungsmaße berechnen und interpretieren;
 
-- - für Zufallsexperimente und Ereignisse Beispiele angeben;
+- – für Zufallsexperimente und Ereignisse Beispiele angeben;
 
-- - die Definition der Wahrscheinlichkeit für Laplace-Experimente wiedergeben;
+- – die Definition der Wahrscheinlichkeit für Laplace-Experimente wiedergeben;
 
-- - den Zusammenhang zwischen relativer Häufigkeit und Wahrscheinlichkeit eines Ereignisses (Gesetz der großen Zahlen) erfassen;
+- – den Zusammenhang zwischen relativer Häufigkeit und Wahrscheinlichkeit eines Ereignisses (Gesetz der großen Zahlen) erfassen;
 
-- - die Wahrscheinlichkeit für Ereignisse in Verbindung mit Laplace-Experimenten bestimmen und die Additions- und Multiplikationsregel auf aufeinander ausschließende bzw. unabhängige Ereignisse anwenden;
+- – die Wahrscheinlichkeit für Ereignisse in Verbindung mit Laplace-Experimenten bestimmen und die Additions- und Multiplikationsregel auf aufeinander ausschließende bzw. unabhängige Ereignisse anwenden;
 
-- - die Wahrscheinlichkeit von Ereignissen in mehrstufigen unabhängigen und abhängigen Zufallsversuchen mit der Multiplikations- und Additionsregel für Baumdiagramme berechnen;
+- – die Wahrscheinlichkeit von Ereignissen in mehrstufigen unabhängigen und abhängigen Zufallsversuchen mit der Multiplikations- und Additionsregel für Baumdiagramme berechnen;
 
-- - Zufallsexperimente mit Hilfe der Binomialverteilung modellieren, daraus Wahrscheinlichkeiten berechnen, grafisch darstellen und die Ergebnisse interpretieren;
+- – Zufallsexperimente mit Hilfe der Binomialverteilung modellieren, daraus Wahrscheinlichkeiten berechnen, grafisch darstellen und die Ergebnisse interpretieren;
 
-- - den Erwartungswert und die Varianz der Binomialverteilung berechnen;
+- – den Erwartungswert und die Varianz der Binomialverteilung berechnen;
 
-- - die Normalverteilung als Grundmodell für die Beschreibung von stetigen Zufallsgrößen bestimmen;
+- – die Normalverteilung als Grundmodell für die Beschreibung von stetigen Zufallsgrößen bestimmen;
 
-- - die Werte einer Normalverteilung bestimmen und grafisch interpretieren;
+- – die Werte einer Normalverteilung bestimmen und grafisch interpretieren;
 
-- - Intervallgrenzen für die jeweilige normalverteilte Zufallsvariable sowie die Parameter der Normalverteilung bei gegebener Wahrscheinlichkeit bestimmen;
+- – Intervallgrenzen für die jeweilige normalverteilte Zufallsvariable sowie die Parameter der Normalverteilung bei gegebener Wahrscheinlichkeit bestimmen;
 
-- - die Auswirkung von Erwartungswert und Standardabweichung auf die Normalverteilungskurve erklären und damit argumentieren;
+- – die Auswirkung von Erwartungswert und Standardabweichung auf die Normalverteilungskurve erklären und damit argumentieren;
 
-- - stochastische Modelle auf Problemstellungen aus Naturwissenschaft, Technik und Wirtschaft anwenden;
+- – stochastische Modelle auf Problemstellungen aus Naturwissenschaft, Technik und Wirtschaft anwenden;
 
-- - die verschiedenen Schätzungen für Erwartungswert und Standardabweichung der Normalverteilung aus Einzelstichproben und Stichproben mit Klassenteilung berechnen und interpretieren;
+- – die verschiedenen Schätzungen für Erwartungswert und Standardabweichung der Normalverteilung aus Einzelstichproben und Stichproben mit Klassenteilung berechnen und interpretieren;
 
-- - die lineare Regression und Korrelation von zweidimensionalen Datenmengen anschaulich erklären, mit Technologieeinsatz bestimmen und die Ergebnisse interpretieren.
+- – die lineare Regression und Korrelation von zweidimensionalen Datenmengen anschaulich erklären, mit Technologieeinsatz bestimmen und die Ergebnisse interpretieren.
 
 ### Lehrstoff:
 
@@ -1780,11 +1952,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Wirtschafts- und Finanzmathematik
 
-- - für Aufgabenstellungen in fachlicher Vernetzung systematisch Modelle erstellen, mit diesen Modellen Berechnungen durchführen und die Ergebnisse interpretieren;
+- – für Aufgabenstellungen in fachlicher Vernetzung systematisch Modelle erstellen, mit diesen Modellen Berechnungen durchführen und die Ergebnisse interpretieren;
 
-- - verschiedene Rechenwege argumentieren;
+- – verschiedene Rechenwege argumentieren;
 
-- - mit den Modellen der Kosten- und Preistheorie umgehen, sie erklären und Berechnungen durchführen sowie die Ergebnisse interpretieren und dokumentieren.
+- – mit den Modellen der Kosten- und Preistheorie umgehen, sie erklären und Berechnungen durchführen sowie die Ergebnisse interpretieren und dokumentieren.
 
 ### Lehrstoff:
 
@@ -1810,29 +1982,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Informatiksysteme
 
-- - Hardware-Komponenten und deren Funktionen benennen und erklären, eine PC-Konfiguration bewerten und Anschaffungsentscheidungen treffen sowie einfache Fehler der Hardware erkennen, benennen und qualifizierte Supportmeldungen formulieren;
+- – Hardware-Komponenten und deren Funktionen benennen und erklären, eine PC-Konfiguration bewerten und Anschaffungsentscheidungen treffen sowie einfache Fehler der Hardware erkennen, benennen und qualifizierte Supportmeldungen formulieren;
 
-- - Vor- und Nachteile marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, benutzerdefinierte Einstellungen vornehmen, Daten verwalten, Software installieren und deinstallieren;
+- – Vor- und Nachteile marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, benutzerdefinierte Einstellungen vornehmen, Daten verwalten, Software installieren und deinstallieren;
 
-- - Netzwerksressourcen nutzen und Netzwerkkomponenten benennen und einsetzen und im Netzwerk auftretende Probleme erkennen, benennen und qualifizierte Supportmeldungen formulieren.
+- – Netzwerksressourcen nutzen und Netzwerkkomponenten benennen und einsetzen und im Netzwerk auftretende Probleme erkennen, benennen und qualifizierte Supportmeldungen formulieren.
 
 Bereich Publikation und Kommunikation
 
-- - Daten eingeben, bearbeiten, formatieren, drucken sowie Dokumente erstellen und bearbeiten;
+- – Daten eingeben, bearbeiten, formatieren, drucken sowie Dokumente erstellen und bearbeiten;
 
-- - Präsentationen erstellen;
+- – Präsentationen erstellen;
 
-- - das Internet nutzen, mittels E-Mail und über das Netz kommunizieren.
+- – das Internet nutzen, mittels E-Mail und über das Netz kommunizieren.
 
 Bereich Tabellenkalkulation
 
-- - für fachspezifische Aufgabenstellungen Tabellenkalkulationen verwenden;
+- – für fachspezifische Aufgabenstellungen Tabellenkalkulationen verwenden;
 
-- - als Entscheidungsgrundlage Tabellenkalkulationen nutzen;
+- – als Entscheidungsgrundlage Tabellenkalkulationen nutzen;
 
-- - Daten vorteilhaft eingeben, formatieren, bearbeiten und drucken;
+- – Daten vorteilhaft eingeben, formatieren, bearbeiten und drucken;
 
-- - Berechnungen durchführen, einfache Funktionen einsetzen, Diagramme erstellen.
+- – Berechnungen durchführen, einfache Funktionen einsetzen, Diagramme erstellen.
 
 ### Lehrstoff:
 
@@ -1856,49 +2028,49 @@ Die Schülerinnen und Schüler können im
 
 Bereich Tabellenkalkulation
 
-- - für komplexe Problemstellungen des Fachbereichs Tabellenkalkulationen anwenden;
+- – für komplexe Problemstellungen des Fachbereichs Tabellenkalkulationen anwenden;
 
-- - Datenbestände auswerten;
+- – Datenbestände auswerten;
 
-- - Daten austauschen;
+- – Daten austauschen;
 
-- - komplexe (Entscheidungs-)Funktionen einsetzen;
+- – komplexe (Entscheidungs-)Funktionen einsetzen;
 
-- - zur Automatisierung von Abläufen Tabellenkalkulationen nutzen.
+- – zur Automatisierung von Abläufen Tabellenkalkulationen nutzen.
 
 Bereich Publikation und Kommunikation
 
-- - umfangreiche Dokumente und Präsentationen unter Zuhilfenahme unterschiedlicher Programme erstellen;
+- – umfangreiche Dokumente und Präsentationen unter Zuhilfenahme unterschiedlicher Programme erstellen;
 
-- - Bilder erzeugen, bearbeiten, in verschiedenen Formaten speichern und bedarfsspezifisch auswählen;
+- – Bilder erzeugen, bearbeiten, in verschiedenen Formaten speichern und bedarfsspezifisch auswählen;
 
-- - Grundlagen der Online-Zusammenarbeit verstehen und wichtige Dienste für den Fachbereich nutzen;
+- – Grundlagen der Online-Zusammenarbeit verstehen und wichtige Dienste für den Fachbereich nutzen;
 
-- - soziale Netzwerke einsetzen, um mit Praxisbetrieben sowie Projektpartnern zusammenzuarbeiten;
+- – soziale Netzwerke einsetzen, um mit Praxisbetrieben sowie Projektpartnern zusammenzuarbeiten;
 
-- - im Web publizieren;
+- – im Web publizieren;
 
-- - verschiedene Webplattformen einschätzen.
+- – verschiedene Webplattformen einschätzen.
 
 Bereich Datenbank
 
-- - Einsatzbereiche von Datenbanken beschreiben;
+- – Einsatzbereiche von Datenbanken beschreiben;
 
-- - fachspezifische Aufgabenstellungen in Datenbanken abbilden;
+- – fachspezifische Aufgabenstellungen in Datenbanken abbilden;
 
-- - in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen, ändern und löschen.
+- – in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen, ändern und löschen.
 
 Bereich Informatiksysteme
 
-- - einfache Algorithmen verstehen und erstellen.
+- – einfache Algorithmen verstehen und erstellen.
 
 Bereich Informationstechnologie, Mensch und Gesellschaft
 
-- - Daten sichern, sie vor Beschädigung und unberechtigtem Zugriff schützen;
+- – Daten sichern, sie vor Beschädigung und unberechtigtem Zugriff schützen;
 
-- - sich über gesetzliche Rahmenbedingungen informieren und diese berücksichtigen;
+- – sich über gesetzliche Rahmenbedingungen informieren und diese berücksichtigen;
 
-- - zu aktuellen IT-Themen kritisch Stellung nehmen.
+- – zu aktuellen IT-Themen kritisch Stellung nehmen.
 
 ### Lehrstoff:
 
@@ -1936,11 +2108,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Forschung
 
-- - die Grundzüge des wissenschaftlichen Arbeitens erfassen;
+- – die Grundzüge des wissenschaftlichen Arbeitens erfassen;
 
-- - Versuche planen, auswerten und die Ergebnisse interpretieren;
+- – Versuche planen, auswerten und die Ergebnisse interpretieren;
 
-- - Methoden der wissenschaftlichen Informationsgewinnung erfassen und erklären.
+- – Methoden der wissenschaftlichen Informationsgewinnung erfassen und erklären.
 
 ### Lehrstoff:
 
@@ -1956,19 +2128,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Forschung
 
-- - selbstständig Ideen für einfache Forschungsfragen entwickeln, diese im Team planen und projektartig durchführen;
+- – selbstständig Ideen für einfache Forschungsfragen entwickeln, diese im Team planen und projektartig durchführen;
 
-- - Versuche planen, auswerten und die Ergebnisse interpretieren;
+- – Versuche planen, auswerten und die Ergebnisse interpretieren;
 
-- - einfache Forschungsberichte analysieren und interpretieren.
+- – einfache Forschungsberichte analysieren und interpretieren.
 
 Bereich Innovation
 
-- - die Merkmale einer Innovation erklären und deren Chancen und Risiken abschätzen;
+- – die Merkmale einer Innovation erklären und deren Chancen und Risiken abschätzen;
 
-- - die einzelnen Phasen eines Produktlebenszyklus beschreiben;
+- – die einzelnen Phasen eines Produktlebenszyklus beschreiben;
 
-- - einige Kreativitäts- und Problemlösungstechniken nennen und anwenden.
+- – einige Kreativitäts- und Problemlösungstechniken nennen und anwenden.
 
 ### Lehrstoff:
 
@@ -1996,13 +2168,13 @@ II. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-- - vertraute Wörter und einfache Sätze zur eigenen Person und zur Familie, die sich auf konkrete Sachverhalte beziehen, verstehen;
+- – vertraute Wörter und einfache Sätze zur eigenen Person und zur Familie, die sich auf konkrete Sachverhalte beziehen, verstehen;
 
-- - einzelne vertraute Namen, Wörter und ganz einfache Sätze sinnerfassend lesen und verstehen, wenn sie den Text mehrmals lesen;
+- – einzelne vertraute Namen, Wörter und ganz einfache Sätze sinnerfassend lesen und verstehen, wenn sie den Text mehrmals lesen;
 
-- - einfache Zahlen verstehen;
+- – einfache Zahlen verstehen;
 
-- - sich mit einfachen, überwiegend isolierten Wendungen über die eigene Person und andere Menschen äußern und diesbezüglich einfache Fragen stellen und beantworten.
+- – sich mit einfachen, überwiegend isolierten Wendungen über die eigene Person und andere Menschen äußern und diesbezüglich einfache Fragen stellen und beantworten.
 
 ### Lehrstoff:
 
@@ -2024,21 +2196,21 @@ Monologische und dialogische Gesprächssituationen wie Bitten, Bedanken und Ents
 
 Die Schülerinnen und Schüler können
 
-- - einzelne Sätze und vertraute Wörter wie einfache Informationen zur eigenen Person, zur Familie und zur näheren Umgebung verstehen;
+- – einzelne Sätze und vertraute Wörter wie einfache Informationen zur eigenen Person, zur Familie und zur näheren Umgebung verstehen;
 
-- - das Wesentliche von kurzen, klaren und relativ einfachen Mitteilungen verstehen;
+- – das Wesentliche von kurzen, klaren und relativ einfachen Mitteilungen verstehen;
 
-- - einfache Zahlen und Preisangaben verstehen;
+- – einfache Zahlen und Preisangaben verstehen;
 
-- - ganz kurze, einfache Texte oder Dialoge Satz für Satz lesen und verstehen und daraus die wichtigsten Informationen entnehmen;
+- – ganz kurze, einfache Texte oder Dialoge Satz für Satz lesen und verstehen und daraus die wichtigsten Informationen entnehmen;
 
-- - sich auf einfache Art verständigen, wenn der Gesprächspartner bereit ist, etwas langsamer zu wiederholen oder anders zu sagen und bei der Formulierung hilft;
+- – sich auf einfache Art verständigen, wenn der Gesprächspartner bereit ist, etwas langsamer zu wiederholen oder anders zu sagen und bei der Formulierung hilft;
 
-- - sich mit einfachen, überwiegend isolierten Wendungen über Menschen und Orte äußern;
+- – sich mit einfachen, überwiegend isolierten Wendungen über Menschen und Orte äußern;
 
-- - die gebräuchlichsten Höflichkeitsformeln einsetzen und sich der wichtigsten Höflichkeitskonventionen bewusst sein;
+- – die gebräuchlichsten Höflichkeitsformeln einsetzen und sich der wichtigsten Höflichkeitskonventionen bewusst sein;
 
-- - auf einfachen Formularen Namen, Adresse, Nationalität usw. eintragen und kurze einfache Nachrichten wie Feriengrüße und Wendungen sowie einfache Einträge in sozialen Netzwerken schreiben.
+- – auf einfachen Formularen Namen, Adresse, Nationalität usw. eintragen und kurze einfache Nachrichten wie Feriengrüße und Wendungen sowie einfache Einträge in sozialen Netzwerken schreiben.
 
 ### Lehrstoff:
 
@@ -2062,19 +2234,19 @@ III. Jahrgang – Kompetenzmodul 5:
 
 Die Schülerinnen und Schüler können
 
-- - bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
+- – bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
 
-- - das Wesentliche von kurzen, relativ einfachen Mitteilungen wie Wegbeschreibungen und Anweisungen verstehen;
+- – das Wesentliche von kurzen, relativ einfachen Mitteilungen wie Wegbeschreibungen und Anweisungen verstehen;
 
-- - Zahlen, Preis- und einfache Zeitangaben verstehen;
+- – Zahlen, Preis- und einfache Zeitangaben verstehen;
 
-- - sich auf einfache Art verständigen, wenn es um Themen von unmittelbarer Bedeutung geht;
+- – sich auf einfache Art verständigen, wenn es um Themen von unmittelbarer Bedeutung geht;
 
-- - eine einfache Beschreibung von Vorlieben oder Abneigungen geben;
+- – eine einfache Beschreibung von Vorlieben oder Abneigungen geben;
 
-- - eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden;
+- – eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden;
 
-- - kurze, einfache Notizen und Mitteilungen, E-Mails sowie Einträge in sozialen Netzwerken schreiben.
+- – kurze, einfache Notizen und Mitteilungen, E-Mails sowie Einträge in sozialen Netzwerken schreiben.
 
 ### Lehrstoff:
 
@@ -2096,23 +2268,23 @@ Persönliche Gespräche, Einkaufsgespräche, einfache Wegbeschreibungen und Situ
 
 Die Schülerinnen und Schüler können
 
-- - bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
+- – bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
 
-- - aus einfachen Tonaufnahmen Informationen über vertraute Themen verstehen;
+- – aus einfachen Tonaufnahmen Informationen über vertraute Themen verstehen;
 
-- - komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie mehrmals gehört werden;
+- – komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie mehrmals gehört werden;
 
-- - einfachen Alltagstexten zu vertrauten Themen die wichtigsten Informationen entnehmen;
+- – einfachen Alltagstexten zu vertrauten Themen die wichtigsten Informationen entnehmen;
 
-- - vertraute Alltagssituationen bewältigen wie Gespräche in Geschäfte, Restaurants und an Schaltern, über vertraute Dinge wie Wohnsituation, Ausbildung und Tätigkeiten berichten;
+- – vertraute Alltagssituationen bewältigen wie Gespräche in Geschäfte, Restaurants und an Schaltern, über vertraute Dinge wie Wohnsituation, Ausbildung und Tätigkeiten berichten;
 
-- - eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
+- – eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
 
-- - mündlich wie schriftlich eine kurze, einfache Beschreibung von Menschen, Vorlieben oder Abneigungen geben;
+- – mündlich wie schriftlich eine kurze, einfache Beschreibung von Menschen, Vorlieben oder Abneigungen geben;
 
-- - auf einfache Art ihre Meinung ausdrücken;
+- – auf einfache Art ihre Meinung ausdrücken;
 
-- - einfache Notizen und Mitteilungen, E-Mails, Grußkarten sowie Einträge in sozialen Netzwerken schreiben.
+- – einfache Notizen und Mitteilungen, E-Mails, Grußkarten sowie Einträge in sozialen Netzwerken schreiben.
 
 ### Lehrstoff:
 
@@ -2134,11 +2306,11 @@ Einfache Gespräche, einfache Beschreibungen und kurze Berichte, Vereinbarung vo
 
 Die Schülerinnen und Schüler können
 
-- - die im Unterricht der fachtheoretischen und fachpraktischen Pflichtgegenstände erworbenen Kenntnisse und Fertigkeiten auf die Berufspraxis anwenden und vertiefen;
+- – die im Unterricht der fachtheoretischen und fachpraktischen Pflichtgegenstände erworbenen Kenntnisse und Fertigkeiten auf die Berufspraxis anwenden und vertiefen;
 
-- - einen umfassenden Einblick in die Organisation von Betrieben und Bereichen der Fachrichtung gewinnen;
+- – einen umfassenden Einblick in die Organisation von Betrieben und Bereichen der Fachrichtung gewinnen;
 
-- - durch die Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Berufs– und Arbeitsleben erwerben.
+- – durch die Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Berufs– und Arbeitsleben erwerben.
 
 ### Organisationsform:
 
@@ -2160,9 +2332,9 @@ I. Jahrgang:
 
 Die Schülerinnen und Schüler können
 
-- - in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
+- – in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
 
-- - fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
+- – fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
 
 ### Lehrstoff:
 
@@ -2174,9 +2346,9 @@ Wie im Unterrichtsgegenstand Lebende Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
+- – in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
 
-- - fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
+- – fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
 
 ### Lehrstoff:
 
@@ -2190,9 +2362,9 @@ II. Jahrgang:
 
 Die Schülerinnen und Schüler können
 
-- - in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
+- – in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
 
-- - fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
+- – fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
 
 ### Lehrstoff:
 
@@ -2204,9 +2376,9 @@ Wie im Unterrichtsgegenstand Lebende Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
+- – in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
 
-- - fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
+- – fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
 
 ### Lehrstoff:
 
@@ -2220,9 +2392,9 @@ III. Jahrgang – Kompetenzmodul 5:
 
 Die Schülerinnen und Schüler können
 
-- - in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
+- – in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
 
-- - fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
+- – fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
 
 ### Lehrstoff:
 
@@ -2234,9 +2406,9 @@ Wie im Unterrichtsgegenstand Lebende Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
+- – in der jeweiligen lebenden Fremdsprache mündlich über ein breites Spektrum von alltäglich relevanten, allgemeinen, kulturellen und beruflichen Themen sprechen und kommunizieren;
 
-- - fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
+- – fachbezogene Texte unter Zuhilfenahme von geeigneten Nachschlagwerken lesen und verstehen.
 
 ### Lehrstoff:
 
@@ -2252,15 +2424,15 @@ I. Jahrgang:
 
 Die Schülerinnen und Schüler können
 
-- - vertraute Wörter und einfache Sätze, die sich auf konkrete Sachverhalte zur eigenen Person und zur Familie beziehen, verstehen;
+- – vertraute Wörter und einfache Sätze, die sich auf konkrete Sachverhalte zur eigenen Person und zur Familie beziehen, verstehen;
 
-- - einzelne vertraute Namen, Wörter und ganz einfache Sätze sinnerfassend lesen und verstehen, wenn sie den Text mehrmals lesen;
+- – einzelne vertraute Namen, Wörter und ganz einfache Sätze sinnerfassend lesen und verstehen, wenn sie den Text mehrmals lesen;
 
-- - einfache Zahlen verstehen;
+- – einfache Zahlen verstehen;
 
-- - sich auf einfache Art verständigen, wenn der Gesprächspartner bereit ist, etwas langsamer zu wiederholen oder anders zu sagen und bei der Formulierung hilft;
+- – sich auf einfache Art verständigen, wenn der Gesprächspartner bereit ist, etwas langsamer zu wiederholen oder anders zu sagen und bei der Formulierung hilft;
 
-- - sich mit einfachen, überwiegend isolierten Wendungen über die eigene Person und andere Menschen äußern und diesbezüglich einfache Fragen stellen und beantworten.
+- – sich mit einfachen, überwiegend isolierten Wendungen über die eigene Person und andere Menschen äußern und diesbezüglich einfache Fragen stellen und beantworten.
 
 ### Lehrstoff:
 
@@ -2282,21 +2454,21 @@ Monologische und dialogische Gesprächssituationen wie Bitten, Bedanken und Ents
 
 Die Schülerinnen und Schüler können
 
-- - einzelne Sätze und vertraute Wörter wie einfache Informationen zur eigenen Person, zur Familie und zur näheren Umgebung verstehen;
+- – einzelne Sätze und vertraute Wörter wie einfache Informationen zur eigenen Person, zur Familie und zur näheren Umgebung verstehen;
 
-- - das Wesentliche von kurzen, klaren und relativ einfachen Mitteilungen verstehen, wenn langsam und deutlich gesprochen wird;
+- – das Wesentliche von kurzen, klaren und relativ einfachen Mitteilungen verstehen, wenn langsam und deutlich gesprochen wird;
 
-- - einfache Zahlen und Preisangaben verstehen;
+- – einfache Zahlen und Preisangaben verstehen;
 
-- - ganz kurze, einfache Texte oder Dialoge Satz für Satz lesen und verstehen und daraus die wichtigsten Informationen entnehmen;
+- – ganz kurze, einfache Texte oder Dialoge Satz für Satz lesen und verstehen und daraus die wichtigsten Informationen entnehmen;
 
-- - sich auf einfache Art verständigen, wenn der Gesprächspartner bereit ist, etwas langsamer zu wiederholen oder anders zu sagen und bei der Formulierung hilft;
+- – sich auf einfache Art verständigen, wenn der Gesprächspartner bereit ist, etwas langsamer zu wiederholen oder anders zu sagen und bei der Formulierung hilft;
 
-- - sich mit einfachen, überwiegend isolierten Wendungen über Menschen und Orte äußern;
+- – sich mit einfachen, überwiegend isolierten Wendungen über Menschen und Orte äußern;
 
-- - die gebräuchlichsten Höflichkeitsformeln einsetzen und sich der wichtigsten Höflichkeitskonventionen bewusst sein;
+- – die gebräuchlichsten Höflichkeitsformeln einsetzen und sich der wichtigsten Höflichkeitskonventionen bewusst sein;
 
-- - auf einfachen Formularen Namen, Adresse, Nationalität usw. eintragen und kurze einfache Nachrichten wie Feriengrüße und Wendungen sowie einfache Einträge in sozialen Netzwerken schreiben.
+- – auf einfachen Formularen Namen, Adresse, Nationalität usw. eintragen und kurze einfache Nachrichten wie Feriengrüße und Wendungen sowie einfache Einträge in sozialen Netzwerken schreiben.
 
 ### Lehrstoff:
 
@@ -2320,19 +2492,19 @@ II. Jahrgang:
 
 Die Schülerinnen und Schüler können
 
-- - bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
+- – bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
 
-- - das Wesentliche von kurzen, relativ einfachen Mitteilungen wie Wegbeschreibungen und Anweisungen verstehen;
+- – das Wesentliche von kurzen, relativ einfachen Mitteilungen wie Wegbeschreibungen und Anweisungen verstehen;
 
-- - Zahlen, Preis- und einfache Zeitangaben verstehen;
+- – Zahlen, Preis- und einfache Zeitangaben verstehen;
 
-- - sich auf einfache Art verständigen, wenn es um Themen von unmittelbarer Bedeutung geht;
+- – sich auf einfache Art verständigen, wenn es um Themen von unmittelbarer Bedeutung geht;
 
-- - eine einfache Beschreibung von Vorlieben oder Abneigungen geben;
+- – eine einfache Beschreibung von Vorlieben oder Abneigungen geben;
 
-- - eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden;
+- – eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden;
 
-- - kurze, einfache Notizen und Mitteilungen, E-Mails sowie Einträge in sozialen Netzwerken schreiben.
+- – kurze, einfache Notizen und Mitteilungen, E-Mails sowie Einträge in sozialen Netzwerken schreiben.
 
 ### Lehrstoff:
 
@@ -2354,23 +2526,23 @@ Persönliche Gespräche, Einkaufsgespräche, einfache Wegbeschreibungen und Situ
 
 Die Schülerinnen und Schüler können
 
-- - bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
+- – bekannte Wörter, einfache Wendungen, einfache Aussagen und Fragen verstehen;
 
-- - aus einfachen Tonaufnahmen Informationen über vertraute Themen verstehen;
+- – aus einfachen Tonaufnahmen Informationen über vertraute Themen verstehen;
 
-- - komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie eventuell mehrmals gehört werden;
+- – komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie eventuell mehrmals gehört werden;
 
-- - einfachen Alltagstexten zu vertrauten Themen die wichtigsten Informationen entnehmen;
+- – einfachen Alltagstexten zu vertrauten Themen die wichtigsten Informationen entnehmen;
 
-- - vertraute Alltagssituationen bewältigen wie Gespräche in Geschäfte, Restaurants und an Schaltern, über vertraute Dinge wie Wohnsituation, Ausbildung und Tätigkeiten berichten;
+- – vertraute Alltagssituationen bewältigen wie Gespräche in Geschäfte, Restaurants und an Schaltern, über vertraute Dinge wie Wohnsituation, Ausbildung und Tätigkeiten berichten;
 
-- - eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
+- – eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
 
-- - mündlich wie schriftlich eine kurze, einfache Beschreibung von Menschen, Vorlieben oder Abneigungen geben;
+- – mündlich wie schriftlich eine kurze, einfache Beschreibung von Menschen, Vorlieben oder Abneigungen geben;
 
-- - auf einfache Art ihre Meinung ausdrücken;
+- – auf einfache Art ihre Meinung ausdrücken;
 
-- - einfache Notizen und Mitteilungen, E-Mails, Grußkarten sowie Einträge in sozialen Netzwerken schreiben.
+- – einfache Notizen und Mitteilungen, E-Mails, Grußkarten sowie Einträge in sozialen Netzwerken schreiben.
 
 ### Lehrstoff:
 
@@ -2394,25 +2566,25 @@ III. Jahrgang – Kompetenzmodul 5:
 
 Die Schülerinnen und Schüler können
 
-- - mündliche Kommunikation in alltäglichen und vertrauten Situationen verstehen;
+- – mündliche Kommunikation in alltäglichen und vertrauten Situationen verstehen;
 
-- - aus einfachen Tonaufnahmen Hauptpunkte über vertraute Themen verstehen;
+- – aus einfachen Tonaufnahmen Hauptpunkte über vertraute Themen verstehen;
 
-- - komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie mehrmals gehört werden;
+- – komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie mehrmals gehört werden;
 
-- - einfachen Alltagstexten und sehr einfachen Sachtexten zu vertrauten Themen konkrete Informationen entnehmen;
+- – einfachen Alltagstexten und sehr einfachen Sachtexten zu vertrauten Themen konkrete Informationen entnehmen;
 
-- - in einigen vertrauten, einfachen und routinemäßigen Situationen Informationen zu Familie, sozialen Beziehungen, Schule und Freizeit direkt austauschen sowie einfache Vereinbarungen treffen;
+- – in einigen vertrauten, einfachen und routinemäßigen Situationen Informationen zu Familie, sozialen Beziehungen, Schule und Freizeit direkt austauschen sowie einfache Vereinbarungen treffen;
 
-- - eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
+- – eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
 
-- - mündlich wie schriftlich eine einfache Beschreibung von Menschen, Lebensbedingungen, Alltagsroutinen, Vorlieben oder Abneigungen geben sowie auf einfache Art über Erlebnisse und Erfahrungen berichten;
+- – mündlich wie schriftlich eine einfache Beschreibung von Menschen, Lebensbedingungen, Alltagsroutinen, Vorlieben oder Abneigungen geben sowie auf einfache Art über Erlebnisse und Erfahrungen berichten;
 
-- - auf einfache Art ihre Meinung ausdrücken;
+- – auf einfache Art ihre Meinung ausdrücken;
 
-- - über die eigene Herkunft und Ausbildung mit einfachen sprachlichen Mitteln mündlich und schriftlich kommunizieren;
+- – über die eigene Herkunft und Ausbildung mit einfachen sprachlichen Mitteln mündlich und schriftlich kommunizieren;
 
-- - vorbereitete, einfache Präsentationen zu vertrauten Themen durchführen.
+- – vorbereitete, einfache Präsentationen zu vertrauten Themen durchführen.
 
 ### Lehrstoff:
 
@@ -2434,25 +2606,25 @@ Einfache Präsentationen, kurze Telefonate, einfache Beschreibungen, Reservierun
 
 Die Schülerinnen und Schüler können
 
-- - mündliche Kommunikation in alltäglichen und vertrauten Situationen verstehen;
+- – mündliche Kommunikation in alltäglichen und vertrauten Situationen verstehen;
 
-- - komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie mehrmals gehört werden;
+- – komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie mehrmals gehört werden;
 
-- - einfachen Alltagstexten und sehr einfache Sachtexten zu vertrauten Themen konkrete Informationen entnehmen;
+- – einfachen Alltagstexten und sehr einfache Sachtexten zu vertrauten Themen konkrete Informationen entnehmen;
 
-- - in einigen vertrauten, einfachen und routinemäßigen Situationen Informationen zu Familie, sozialen Beziehungen, Schule und Freizeit direkt austauschen sowie einfache Vereinbarungen treffen;
+- – in einigen vertrauten, einfachen und routinemäßigen Situationen Informationen zu Familie, sozialen Beziehungen, Schule und Freizeit direkt austauschen sowie einfache Vereinbarungen treffen;
 
-- - eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
+- – eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
 
-- - mündlich wie schriftlich eine einfache Beschreibung von Menschen, Lebensbedingungen, Alltagsroutinen, Vorlieben oder Abneigungen geben sowie auf einfache Art über Erlebnisse und Erfahrungen berichten;
+- – mündlich wie schriftlich eine einfache Beschreibung von Menschen, Lebensbedingungen, Alltagsroutinen, Vorlieben oder Abneigungen geben sowie auf einfache Art über Erlebnisse und Erfahrungen berichten;
 
-- - auf einfache Art ihre Meinung ausdrücken;
+- – auf einfache Art ihre Meinung ausdrücken;
 
-- - über die eigene Herkunft und Ausbildung mit einfachen sprachlichen Mitteln mündlich und schriftlich kommunizieren;
+- – über die eigene Herkunft und Ausbildung mit einfachen sprachlichen Mitteln mündlich und schriftlich kommunizieren;
 
-- - über ein begrenztes Repertoire an elementaren sprachlichen Mitteln und über einen begrenzten Wortschatz verfügen, um vertraute Alltagssituationen zu bewältigen;
+- – über ein begrenztes Repertoire an elementaren sprachlichen Mitteln und über einen begrenzten Wortschatz verfügen, um vertraute Alltagssituationen zu bewältigen;
 
-- - vorbereitete, einfache Präsentationen zu vertrauten Themen durchführen.
+- – vorbereitete, einfache Präsentationen zu vertrauten Themen durchführen.
 
 ### Lehrstoff:
 
@@ -2478,9 +2650,9 @@ III. Jahrgang – Kompetenzmodul 5:
 
 Die Schülerinnen und Schüler können
 
-- - Prozesse identifizieren und veranschaulichen, entwickeln und verbessern;
+- – Prozesse identifizieren und veranschaulichen, entwickeln und verbessern;
 
-- - die für einen konkreten Betrieb erforderlichen Dokumente erstellen.
+- – die für einen konkreten Betrieb erforderlichen Dokumente erstellen.
 
 ### Lehrstoff:
 
@@ -2510,11 +2682,11 @@ I. bis III. Jahrgang (Jahrgangsübergreifend):
 
 Die Schülerinnen und Schüler können
 
-- - musiktheoretische Grundlagen wiedergeben und anwenden;
+- – musiktheoretische Grundlagen wiedergeben und anwenden;
 
-- - sich einzeln und/oder gemeinsam musikalisch ausdrücken (Singen ein- und mehrstimmiger Lieder und Chorwerke);
+- – sich einzeln und/oder gemeinsam musikalisch ausdrücken (Singen ein- und mehrstimmiger Lieder und Chorwerke);
 
-- - verantwortungsvoll mit Instrumenten umgehen.
+- – verantwortungsvoll mit Instrumenten umgehen.
 
 ### Lehrstoff:
 
@@ -2542,25 +2714,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Lerntechnik
 
-- - den eigenen Lern- und Arbeitsprozess planen und organisieren;
+- – den eigenen Lern- und Arbeitsprozess planen und organisieren;
 
-- - Lern- und Kreativitätstechniken erarbeiten und diese auf den aktuellen Lehrstoff auswählen;
+- – Lern- und Kreativitätstechniken erarbeiten und diese auf den aktuellen Lehrstoff auswählen;
 
-- - ihr Leistungspotenzial im Hinblick auf eigenverantwortliches Lernen entwickeln;
+- – ihr Leistungspotenzial im Hinblick auf eigenverantwortliches Lernen entwickeln;
 
-- - Techniken zur Verbesserung der Merkfähigkeit und Konzentration identifizieren und gezielt einsetzen.
+- – Techniken zur Verbesserung der Merkfähigkeit und Konzentration identifizieren und gezielt einsetzen.
 
 Bereich Teambildung
 
-- - im Team arbeiten, Prozesse und Interaktionen in Gruppen erkennen und beschreiben;
+- – im Team arbeiten, Prozesse und Interaktionen in Gruppen erkennen und beschreiben;
 
-- - sich im Umgang mit anderen Personen wertschätzend, achtsam und gendergerecht verhalten und das eigene Verhalten sowie das anderer reflektieren;
+- – sich im Umgang mit anderen Personen wertschätzend, achtsam und gendergerecht verhalten und das eigene Verhalten sowie das anderer reflektieren;
 
-- - die Faktoren der Kommunikation und ihre psychologischen und sozialen Grundlagen wiedergeben;
+- – die Faktoren der Kommunikation und ihre psychologischen und sozialen Grundlagen wiedergeben;
 
-- - verbale und nonverbale Kommunikation gezielt einsetzen sowie sensible und gewaltfreie Kommunikation praktizieren;
+- – verbale und nonverbale Kommunikation gezielt einsetzen sowie sensible und gewaltfreie Kommunikation praktizieren;
 
-- - die unterschiedlichen Rollen in einer Lern- oder Arbeitsgruppe beschreiben sowie Aufgaben und Funktionen zuverlässig übernehmen.
+- – die unterschiedlichen Rollen in einer Lern- oder Arbeitsgruppe beschreiben sowie Aufgaben und Funktionen zuverlässig übernehmen.
 
 ### Lehrstoff:
 
@@ -2580,25 +2752,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Lerntechnik
 
-- - den eigenen Lern- und Arbeitsprozess planen und organisieren;
+- – den eigenen Lern- und Arbeitsprozess planen und organisieren;
 
-- - Lern- und Kreativitätstechniken erarbeiten und diese auf den aktuellen Lehrstoff auswählen;
+- – Lern- und Kreativitätstechniken erarbeiten und diese auf den aktuellen Lehrstoff auswählen;
 
-- - ihr Leistungspotenzial im Hinblick auf eigenverantwortliches Lernen entwickeln;
+- – ihr Leistungspotenzial im Hinblick auf eigenverantwortliches Lernen entwickeln;
 
-- - Techniken zur Verbesserung der Merkfähigkeit und Konzentration identifizieren und gezielt einsetzen.
+- – Techniken zur Verbesserung der Merkfähigkeit und Konzentration identifizieren und gezielt einsetzen.
 
 Bereich Teambildung
 
-- - im Team arbeiten, Prozesse und Interaktionen in Gruppen erkennen und beschreiben;
+- – im Team arbeiten, Prozesse und Interaktionen in Gruppen erkennen und beschreiben;
 
-- - sich im Umgang mit anderen Personen wertschätzend, achtsam und gendergerecht verhalten und das eigene Verhalten sowie das anderer reflektieren;
+- – sich im Umgang mit anderen Personen wertschätzend, achtsam und gendergerecht verhalten und das eigene Verhalten sowie das anderer reflektieren;
 
-- - die Faktoren der Kommunikation und ihre psychologischen und sozialen Grundlagen wiedergeben;
+- – die Faktoren der Kommunikation und ihre psychologischen und sozialen Grundlagen wiedergeben;
 
-- - verbale und nonverbale Kommunikation gezielt einsetzen sowie sensible und gewaltfreie Kommunikation praktizieren;
+- – verbale und nonverbale Kommunikation gezielt einsetzen sowie sensible und gewaltfreie Kommunikation praktizieren;
 
-- - die unterschiedlichen Rollen in einer Lern- oder Arbeitsgruppe beschreiben sowie Aufgaben und Funktionen zuverlässig übernehmen.
+- – die unterschiedlichen Rollen in einer Lern- oder Arbeitsgruppe beschreiben sowie Aufgaben und Funktionen zuverlässig übernehmen.
 
 ### Lehrstoff:
 

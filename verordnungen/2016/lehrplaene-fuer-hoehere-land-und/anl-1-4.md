@@ -14,7 +14,7 @@
 
 | I. | II. | III. | IV. | V. |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 |
+| 1. | Religion/Ethik9 | 2 | 2 | 2 | 2 | 2 | 10 |
 
 | 2. | Gesellschaft und Recht |
 
@@ -134,6 +134,8 @@ ________________________________
 
 8 Als Kurs für einen oder mehrere Jahrgänge – jedoch jeweils für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres im I. bis IV. Jahrgang. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für jeweils höchstens 16 Unterrichtseinheiten eingerichtet werden, die jeweils innerhalb möglichst kurzer Zeit anzusetzen sind.
 
+9 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 ### II. ALLGEMEINES BILDUNGSZIEL, DIDAKTISCHE GRUNDSÄTZE, SCHULAUTONOME LEHRPLANBESTIMMUNGEN UND LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
@@ -143,6 +145,10 @@ Siehe Anlage 1.
 ### A. Pflichtgegenstände
 
 ### 2. GESELLSCHAFT UND RECHT
+
+## 1. ETHIK
+
+Siehe Anlage 1.
 
 ### 2.1 GESCHICHTE UND POLITISCHE BILDUNG, RECHT
 
@@ -190,35 +196,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gartenbau in Österreich
 
-- - den Gartenbau in Österreich charakterisieren;
+- – den Gartenbau in Österreich charakterisieren;
 
-- - Produktionszweige und Absatzwege beschreiben;
+- – Produktionszweige und Absatzwege beschreiben;
 
-- - gartenbauliche Ausbildungswege in Österreich aufzeigen und deren Inhalte und Unterschiede erläutern;
+- – gartenbauliche Ausbildungswege in Österreich aufzeigen und deren Inhalte und Unterschiede erläutern;
 
-- - die für den Gartenbau in Österreich zuständigen Organisationen benennen und deren Aufgaben beschreiben;
+- – die für den Gartenbau in Österreich zuständigen Organisationen benennen und deren Aufgaben beschreiben;
 
-- - gartenbauliche Fachbegriffe erklären;
+- – gartenbauliche Fachbegriffe erklären;
 
-- - die wichtigsten gartenbaulichen Fachzeitschriften und wissenschaftlichen Forschungseinrichtungen im deutschsprachigen Raum nennen.
+- – die wichtigsten gartenbaulichen Fachzeitschriften und wissenschaftlichen Forschungseinrichtungen im deutschsprachigen Raum nennen.
 
 Bereich Betriebsmittelausstattung und Kulturverfahren
 
-- - die gängigsten Produktionsflächen und Kulturgefäße benennen und deren Aufbau, Verwendung und Eigenschaften gegenüberstellen;
+- – die gängigsten Produktionsflächen und Kulturgefäße benennen und deren Aufbau, Verwendung und Eigenschaften gegenüberstellen;
 
-- - die für die Pflanzenproduktion im Gartenbau gebräuchlichen Kulturverfahren und Pflegemaßnahmen darstellen;
+- – die für die Pflanzenproduktion im Gartenbau gebräuchlichen Kulturverfahren und Pflegemaßnahmen darstellen;
 
-- - den Platz- und Produktionsmittelbedarf ermitteln;
+- – den Platz- und Produktionsmittelbedarf ermitteln;
 
-- - den Einsatz von Betriebsmitteln nach ökologischen und wirtschaftlichen Gesichtspunkten beurteilen.
+- – den Einsatz von Betriebsmitteln nach ökologischen und wirtschaftlichen Gesichtspunkten beurteilen.
 
 Bereich Klimasteuerung und pflanzliche Entwicklungsprozesse
 
-- - die für die Pflanzenproduktion bedeutenden Wachstumsfaktoren nennen sowie deren Ermittlung erläutern;
+- – die für die Pflanzenproduktion bedeutenden Wachstumsfaktoren nennen sowie deren Ermittlung erläutern;
 
-- - den Einfluss der wichtigsten Wachstumsfaktoren auf Physiologie und Morphologie der Pflanzen diskutieren;
+- – den Einfluss der wichtigsten Wachstumsfaktoren auf Physiologie und Morphologie der Pflanzen diskutieren;
 
-- - die Betriebsmittel zur Steuerung diverser Wachstumsfaktoren in der Pflanzenproduktion beurteilen sowie über deren Einsatz entscheiden.
+- – die Betriebsmittel zur Steuerung diverser Wachstumsfaktoren in der Pflanzenproduktion beurteilen sowie über deren Einsatz entscheiden.
 
 ### Lehrstoff:
 
@@ -242,25 +248,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Klimasteuerung und pflanzliche Entwicklungsprozesse
 
-- - die für die Pflanzenproduktion bedeutenden Wachstumsfaktoren nennen sowie deren Ermittlung erläutern;
+- – die für die Pflanzenproduktion bedeutenden Wachstumsfaktoren nennen sowie deren Ermittlung erläutern;
 
-- - den Einfluss der wichtigsten Wachstumsfaktoren auf Physiologie und Morphologie der Pflanzen diskutieren;
+- – den Einfluss der wichtigsten Wachstumsfaktoren auf Physiologie und Morphologie der Pflanzen diskutieren;
 
-- - die Betriebsmittel zur Steuerung diverser Wachstumsfaktoren in der Pflanzenproduktion beurteilen sowie über deren Einsatz entscheiden.
+- – die Betriebsmittel zur Steuerung diverser Wachstumsfaktoren in der Pflanzenproduktion beurteilen sowie über deren Einsatz entscheiden.
 
 Bereich Vermehrung
 
-- - Methoden der generativen und vegetativen Vermehrung erläutern sowie deren Bedeutung für die Praxis darstellen;
+- – Methoden der generativen und vegetativen Vermehrung erläutern sowie deren Bedeutung für die Praxis darstellen;
 
-- - die Möglichkeiten der Saatgutgewinnung erklären;
+- – die Möglichkeiten der Saatgutgewinnung erklären;
 
-- - verschiedene Arten der Saatgutbehandlung erläutern und deren Vor- und Nachteile beurteilen;
+- – verschiedene Arten der Saatgutbehandlung erläutern und deren Vor- und Nachteile beurteilen;
 
-- - Maßnahmen zur Qualitätserhaltung des Saatguts erläutern;
+- – Maßnahmen zur Qualitätserhaltung des Saatguts erläutern;
 
-- - gartenbaulich relevante Aussaatgeräte und -methoden beschreiben;
+- – gartenbaulich relevante Aussaatgeräte und -methoden beschreiben;
 
-- - Methoden zur Überprüfung der Saatgutqualität erklären und beurteilen.
+- – Methoden zur Überprüfung der Saatgutqualität erklären und beurteilen.
 
 ### Lehrstoff:
 
@@ -282,51 +288,51 @@ Die Schülerinnen und Schüler können im
 
 Bereich Bewässerung und Bodenbearbeitung
 
-- - die verschiedenen Methoden der Bewässerung, Bewässerungssteuerung und Wasserentkeimung beschreiben und daraus eine situationsangepasste Auswahl treffen;
+- – die verschiedenen Methoden der Bewässerung, Bewässerungssteuerung und Wasserentkeimung beschreiben und daraus eine situationsangepasste Auswahl treffen;
 
-- - die im Gartenbau angewandten Methoden zur Bodenbearbeitung erklären und dafür notwendige Geräte und Maschinen beschreiben.
+- – die im Gartenbau angewandten Methoden zur Bodenbearbeitung erklären und dafür notwendige Geräte und Maschinen beschreiben.
 
 Bereich Phytohormone und Wachstumsregulatoren
 
-- - Wirkstoffe und Phytohormone unterscheiden;
+- – Wirkstoffe und Phytohormone unterscheiden;
 
-- - Einfluss und Wirkung verschiedener Wachstumsregulatoren auf die Pflanze erläutern;
+- – Einfluss und Wirkung verschiedener Wachstumsregulatoren auf die Pflanze erläutern;
 
-- - Einsatz, Wirkung und Umgang von Wachstumsregulatoren erläutern und Alternativen zu deren Einsatz diskutieren.
+- – Einsatz, Wirkung und Umgang von Wachstumsregulatoren erläutern und Alternativen zu deren Einsatz diskutieren.
 
 Bereich Aufbau des Bodens
 
-- - einen Überblick über die Bodenbestandteile und deren Funktionen geben;
+- – einen Überblick über die Bodenbestandteile und deren Funktionen geben;
 
-- - den Vorgang der Mineralneubildung erklären und den Aufbau der Tonminerale beschreiben;
+- – den Vorgang der Mineralneubildung erklären und den Aufbau der Tonminerale beschreiben;
 
-- - den Zusammenhang zwischen Wasserspannung und Wasserverfügbarkeit darlegen.
+- – den Zusammenhang zwischen Wasserspannung und Wasserverfügbarkeit darlegen.
 
 Bereich Bodeneigenschaften
 
-- - Zersetzungsprozesse wiedergeben und deren Einfluss auf die Huminstoffbildung erklären;
+- – Zersetzungsprozesse wiedergeben und deren Einfluss auf die Huminstoffbildung erklären;
 
-- - den Einfluss der biologischen Aktivität in der gärtnerischen Praxis erläutern;
+- – den Einfluss der biologischen Aktivität in der gärtnerischen Praxis erläutern;
 
-- - die Bedeutung der Humusbildung bezüglich Klimaveränderung diskutieren;
+- – die Bedeutung der Humusbildung bezüglich Klimaveränderung diskutieren;
 
-- - Maßnahmen zur Förderung des Bodenschutzes aufzeigen;
+- – Maßnahmen zur Förderung des Bodenschutzes aufzeigen;
 
-- - einen Überblick über Gefügeformen und deren Entstehung geben;
+- – einen Überblick über Gefügeformen und deren Entstehung geben;
 
-- - die Vor- und Nachteile der Bodenschwere für die gärtnerische Nutzung erörtern;
+- – die Vor- und Nachteile der Bodenschwere für die gärtnerische Nutzung erörtern;
 
-- - die Bedeutung von Austauschvorgängen im Boden erklären und einen Bezug zur Düngung herstellen;
+- – die Bedeutung von Austauschvorgängen im Boden erklären und einen Bezug zur Düngung herstellen;
 
-- - die Bedeutung des pH-Werts einschließlich der Ursachen der Bodenacidität für Boden und Pflanze beschreiben;
+- – die Bedeutung des pH-Werts einschließlich der Ursachen der Bodenacidität für Boden und Pflanze beschreiben;
 
-- - die Einflüsse von Pufferung und Redoxsysteme auf den Boden diskutieren.
+- – die Einflüsse von Pufferung und Redoxsysteme auf den Boden diskutieren.
 
 Bereich Bodensystematik
 
-- - die Entstehung und Entwicklung der Böden beschreiben und einen systematischen Überblick über die verschiedenen Bodentypen geben;
+- – die Entstehung und Entwicklung der Böden beschreiben und einen systematischen Überblick über die verschiedenen Bodentypen geben;
 
-- - das Prinzip der Bodenkartierung wiedergeben und die Bedeutung der Bodenbewertung aufzeigen.
+- – das Prinzip der Bodenkartierung wiedergeben und die Bedeutung der Bodenbewertung aufzeigen.
 
 ### Lehrstoff:
 
@@ -362,65 +368,65 @@ Die Schülerinnen und Schüler können im
 
 Bereich Phytohormone und Wachstumsregulatoren
 
-- - Einfluss und Wirkung von Wachstumsregulatoren auf die Pflanze erläutern;
+- – Einfluss und Wirkung von Wachstumsregulatoren auf die Pflanze erläutern;
 
-- - Einsatz, Wirkung und Umgang von Wachstumsregulatoren, Düngelösungen und Pflanzenschutzmitteln erläutern und Alternativen zu deren Einsatz diskutieren.
+- – Einsatz, Wirkung und Umgang von Wachstumsregulatoren, Düngelösungen und Pflanzenschutzmitteln erläutern und Alternativen zu deren Einsatz diskutieren.
 
 Bereich Entwicklungsprozesse
 
-- - die Physiologie pflanzlicher Entwicklungsprozesse erläutern;
+- – die Physiologie pflanzlicher Entwicklungsprozesse erläutern;
 
-- - Maßnahmen zur gezielten Steuerung pflanzlicher Entwicklungsprozesse aufzeigen;
+- – Maßnahmen zur gezielten Steuerung pflanzlicher Entwicklungsprozesse aufzeigen;
 
-- - Maßnahmen zur Qualitätserhaltung gartenbaulicher Produkte erläutern.
+- – Maßnahmen zur Qualitätserhaltung gartenbaulicher Produkte erläutern.
 
 Bereich Nährstoffe
 
-- - einen Überblick über die Funktionen der Makro- und Mikronährstoffe in der Pflanze geben;
+- – einen Überblick über die Funktionen der Makro- und Mikronährstoffe in der Pflanze geben;
 
-- - Möglichkeiten der Nährstoffaufnahme durch Pflanzen erklären;
+- – Möglichkeiten der Nährstoffaufnahme durch Pflanzen erklären;
 
-- - Zusammenhänge der Nährstoffdynamik im Boden darstellen;
+- – Zusammenhänge der Nährstoffdynamik im Boden darstellen;
 
-- - Nährstoffmangel- und Überschusserscheinungen an Pflanzen diagnostizieren.
+- – Nährstoffmangel- und Überschusserscheinungen an Pflanzen diagnostizieren.
 
 Bereich Gärtnerische Erden und Substrate
 
-- - einen Überblick über die Vielzahl gärtnerischer Erden und Substrate geben;
+- – einen Überblick über die Vielzahl gärtnerischer Erden und Substrate geben;
 
-- - die an gärtnerische Substrate, Boden- und Pflanzenhilfsstoffe gestellten Anforderungen erörtern;
+- – die an gärtnerische Substrate, Boden- und Pflanzenhilfsstoffe gestellten Anforderungen erörtern;
 
-- - die Notwendigkeit des Einsatzes von ressourcenschonenden Torfergänzungsstoffen darlegen und ihre Vor- und Nachteile im praktischen Einsatz diskutieren;
+- – die Notwendigkeit des Einsatzes von ressourcenschonenden Torfergänzungsstoffen darlegen und ihre Vor- und Nachteile im praktischen Einsatz diskutieren;
 
-- - die Einflüsse von Zuschlagstoffen, Boden- und Pflanzenhilfsstoffen auf Boden und Pflanze beschreiben.
+- – die Einflüsse von Zuschlagstoffen, Boden- und Pflanzenhilfsstoffen auf Boden und Pflanze beschreiben.
 
 Bereich Düngung
 
-- - einen Überblick über Mineraldünger und organischen Dünger geben, ihre Wirkung beschreiben und Einsatzmöglichkeiten aufzählen;
+- – einen Überblick über Mineraldünger und organischen Dünger geben, ihre Wirkung beschreiben und Einsatzmöglichkeiten aufzählen;
 
-- - die physiologische Wirkung von Düngern und unterschiedlichen Düngerformen auf den Boden interpretieren;
+- – die physiologische Wirkung von Düngern und unterschiedlichen Düngerformen auf den Boden interpretieren;
 
-- - die Bedeutung der Dünger bezüglich Nachhaltigkeit und Bodenschutz beurteilen;
+- – die Bedeutung der Dünger bezüglich Nachhaltigkeit und Bodenschutz beurteilen;
 
-- - die Parameter der Bodenanalyse erläutern und den Ablauf einer Probenahme beschreiben;
+- – die Parameter der Bodenanalyse erläutern und den Ablauf einer Probenahme beschreiben;
 
-- - Ergebnisse von Boden- und Substratanalysen bewerten;
+- – Ergebnisse von Boden- und Substratanalysen bewerten;
 
-- - Nährstoffberechnungen erstellen und Düngerbedarfsermittlungen und -empfehlungen für gärtnerische Kulturen entwickeln;
+- – Nährstoffberechnungen erstellen und Düngerbedarfsermittlungen und -empfehlungen für gärtnerische Kulturen entwickeln;
 
-- - die ökologische Bedeutung bedarfsgerechter Stickstoffdüngung im gärtnerischen Anbau darstellen;
+- – die ökologische Bedeutung bedarfsgerechter Stickstoffdüngung im gärtnerischen Anbau darstellen;
 
-- - rechtliche Grundlagen der Düngung wiedergeben.
+- – rechtliche Grundlagen der Düngung wiedergeben.
 
 Bereich Gießwasser und Nährlösung
 
-- - die Bedeutung der Qualitätskriterien für Gießwasser bei kulturspezifischem Einsatz erklären;
+- – die Bedeutung der Qualitätskriterien für Gießwasser bei kulturspezifischem Einsatz erklären;
 
-- - Prüfberichte von Gießwasseranalysen auswerten;
+- – Prüfberichte von Gießwasseranalysen auswerten;
 
-- - Wasseraufbereitungsmethoden beschreiben;
+- – Wasseraufbereitungsmethoden beschreiben;
 
-- - die Zusammensetzungen von Nährlösungen erarbeiten.
+- – die Zusammensetzungen von Nährlösungen erarbeiten.
 
 ### Lehrstoff:
 
@@ -464,33 +470,33 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gemüseproduktion und -handel
 
-- - den Gemüsebau nach Produktionsmethoden einteilen;
+- – den Gemüsebau nach Produktionsmethoden einteilen;
 
-- - den wirtschaftlichen Stellenwert der Gemüseproduktion in Österreich erläutern;
+- – den wirtschaftlichen Stellenwert der Gemüseproduktion in Österreich erläutern;
 
-- - Gemüsearten den typischen Anbaugebieten Österreichs zuordnen;
+- – Gemüsearten den typischen Anbaugebieten Österreichs zuordnen;
 
-- - die Anbaubedingungen der wichtigsten europäischen Anbauländer vergleichen.
+- – die Anbaubedingungen der wichtigsten europäischen Anbauländer vergleichen.
 
 Bereich Gesundheitliche Bedeutung von Gemüse
 
-- - die Wirkung der gesundheitlich relevanten Gemüse-Inhaltsstoffe wiedergeben;
+- – die Wirkung der gesundheitlich relevanten Gemüse-Inhaltsstoffe wiedergeben;
 
-- - die ernährungsphysiologische Bedeutung wichtiger Gemüsearten beurteilen.
+- – die ernährungsphysiologische Bedeutung wichtiger Gemüsearten beurteilen.
 
 Bereich Ökologische, technische und bauliche Voraussetzungen des Gemüsebaus
 
-- - die Auswirkung ökologischer Standortfaktoren im Gemüsebau beurteilen;
+- – die Auswirkung ökologischer Standortfaktoren im Gemüsebau beurteilen;
 
-- - die Qualität der Gemüseprodukte durch Einsatz technischer und baulicher Mittel beeinflussen;
+- – die Qualität der Gemüseprodukte durch Einsatz technischer und baulicher Mittel beeinflussen;
 
-- - die Funktions- und Bauweise relevanter Arbeitsgeräte und Hilfsmittel beschreiben.
+- – die Funktions- und Bauweise relevanter Arbeitsgeräte und Hilfsmittel beschreiben.
 
 Bereich Kulturführung marktbedeutender Gemüsearten
 
-- - Aussaat, Jungpflanzenanzucht und Pflanztechnik im Gemüsebau erläutern;
+- – Aussaat, Jungpflanzenanzucht und Pflanztechnik im Gemüsebau erläutern;
 
-- - die verschiedenen Aufleitsysteme und erdelosen Kulturverfahren für den geschützten Anbau beschreiben.
+- – die verschiedenen Aufleitsysteme und erdelosen Kulturverfahren für den geschützten Anbau beschreiben.
 
 ### Lehrstoff:
 
@@ -518,25 +524,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Kulturführung marktbedeutender Gemüsearten
 
-- - Materialien und Methoden zur Verfrühung von Gemüsekulturen diskutieren;
+- – Materialien und Methoden zur Verfrühung von Gemüsekulturen diskutieren;
 
-- - Ernte-, Aufbereitungs- und Lagerungsmethoden darstellen;
+- – Ernte-, Aufbereitungs- und Lagerungsmethoden darstellen;
 
-- - den Kulturablauf bedeutender Gemüsekulturen beschreiben.
+- – den Kulturablauf bedeutender Gemüsekulturen beschreiben.
 
 Bereich Kulturplanung und biologische Produktion
 
-- - Grundprinzipien des biologischen Gemüsebaus erläutern;
+- – Grundprinzipien des biologischen Gemüsebaus erläutern;
 
-- - die rechtlichen Grundlagen und den wirtschaftlichen Stellenwert der biologischen Gemüseproduktion in Österreich darstellen;
+- – die rechtlichen Grundlagen und den wirtschaftlichen Stellenwert der biologischen Gemüseproduktion in Österreich darstellen;
 
-- - die Bedeutung der Biodiversität erläutern.
+- – die Bedeutung der Biodiversität erläutern.
 
 Bereich Gemüseproduktion und -handel
 
-- - Vor- und Nachteile verschiedener Absatzwege beurteilen;
+- – Vor- und Nachteile verschiedener Absatzwege beurteilen;
 
-- - den Aufbau von Qualitätsnormen wiedergeben.
+- – den Aufbau von Qualitätsnormen wiedergeben.
 
 ### Lehrstoff:
 
@@ -562,17 +568,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Ökologische, technische und bauliche Voraussetzungen des Gemüsebaus
 
-- - Wachstumsprozesse im geschützten Gemüseanbau gezielt steuern.
+- – Wachstumsprozesse im geschützten Gemüseanbau gezielt steuern.
 
 Bereich Kulturführung marktbedeutender Gemüsearten
 
-- - den Kulturablauf bedeutender Gemüsekulturen beschreiben.
+- – den Kulturablauf bedeutender Gemüsekulturen beschreiben.
 
 Bereich Kulturplanung und biologische Produktion
 
-- - anhand gegebener Voraussetzungen die in Frage kommenden Anbauverfahren auswählen;
+- – anhand gegebener Voraussetzungen die in Frage kommenden Anbauverfahren auswählen;
 
-- - einen Pflegeplan für die gesamte Kulturdauer unterschiedlicher Gemüsearten erstellen.
+- – einen Pflegeplan für die gesamte Kulturdauer unterschiedlicher Gemüsearten erstellen.
 
 ### Lehrstoff:
 
@@ -596,13 +602,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Kulturführung marktbedeutender Gemüsearten
 
-- - den Kulturablauf bedeutender Gemüsekulturen beschreiben.
+- – den Kulturablauf bedeutender Gemüsekulturen beschreiben.
 
 Bereich Kulturplanung und biologische Produktion
 
-- - Anbau- und Erntepläne unter Berücksichtigung der Fruchtfolge und des Absatzweges erstellen;
+- – Anbau- und Erntepläne unter Berücksichtigung der Fruchtfolge und des Absatzweges erstellen;
 
-- - einen Pflegeplan für die gesamte Kulturdauer unterschiedlicher Gemüsearten erstellen.
+- – einen Pflegeplan für die gesamte Kulturdauer unterschiedlicher Gemüsearten erstellen.
 
 ### Lehrstoff:
 
@@ -628,25 +634,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzenproduktion im Inland
 
-- - die Hauptkulturen und ihre wirtschaftliche Bedeutung in Österreich beschreiben;
+- – die Hauptkulturen und ihre wirtschaftliche Bedeutung in Österreich beschreiben;
 
-- - die Betriebsmittelausstattung und den Arbeitskräfteeinsatz von Zierpflanzenproduktionsbetrieben erläutern;
+- – die Betriebsmittelausstattung und den Arbeitskräfteeinsatz von Zierpflanzenproduktionsbetrieben erläutern;
 
-- - Absatzwege und Vermarktungsstruktur des Zierpflanzenbaus in Österreich diskutieren.
+- – Absatzwege und Vermarktungsstruktur des Zierpflanzenbaus in Österreich diskutieren.
 
 Bereich Zierpflanzen
 
-- - einen Überblick über die Gefäßkultur geben;
+- – einen Überblick über die Gefäßkultur geben;
 
-- - die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen erläutern;
+- – die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen erläutern;
 
-- - Kulturpläne für die Produktion von Topfpflanzen erstellen;
+- – Kulturpläne für die Produktion von Topfpflanzen erstellen;
 
-- - Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen informieren;
+- – Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen informieren;
 
-- - Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen informieren;
+- – Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen informieren;
 
-- - die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
+- – die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
 
 ### Lehrstoff:
 
@@ -666,15 +672,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzen
 
-- - die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen erläutern;
+- – die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen erläutern;
 
-- - Kulturpläne für die Produktion von Topfpflanzen erstellen;
+- – Kulturpläne für die Produktion von Topfpflanzen erstellen;
 
-- - Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen informieren;
+- – Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen informieren;
 
-- - Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen informieren;
+- – Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen informieren;
 
-- - die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
+- – die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
 
 ### Lehrstoff:
 
@@ -692,17 +698,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzen
 
-- - die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen erläutern;
+- – die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen erläutern;
 
-- - Kulturpläne für die Produktion von Topfpflanzen erstellen;
+- – Kulturpläne für die Produktion von Topfpflanzen erstellen;
 
-- - verschiedene Produktionsverfahren vergleichen und beurteilen;
+- – verschiedene Produktionsverfahren vergleichen und beurteilen;
 
-- - Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen informieren;
+- – Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen informieren;
 
-- - Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen informieren;
+- – Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen informieren;
 
-- - die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
+- – die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
 
 ### Lehrstoff:
 
@@ -718,29 +724,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzen
 
-- - die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen und Schnittblumen erläutern;
+- – die Vermehrung und Produktion der unter Glas gezogenen Topfpflanzen und Schnittblumen erläutern;
 
-- - Kulturpläne für die Produktion von Topfpflanzen und Schnittblumen erstellen;
+- – Kulturpläne für die Produktion von Topfpflanzen und Schnittblumen erstellen;
 
-- - verschiedene Produktionsverfahren vergleichen und beurteilen;
+- – verschiedene Produktionsverfahren vergleichen und beurteilen;
 
-- - Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen und Schnittblumen informieren;
+- – Konsumenten über entsprechende Maßnahmen zur Qualitätserhaltung verschiedener Topfpflanzen und Schnittblumen informieren;
 
-- - Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen und Schnittblumen informieren;
+- – Konsumenten über Standort- und Pflegeansprüche von Topfpflanzen und Schnittblumen informieren;
 
-- - über die Vermehrung, Standortansprüche und Pflege von Kübelpflanzen Auskunft geben;
+- – über die Vermehrung, Standortansprüche und Pflege von Kübelpflanzen Auskunft geben;
 
-- - für einen vorgegebenen Standort eine Bepflanzung mit Kübelpflanzen planen;
+- – für einen vorgegebenen Standort eine Bepflanzung mit Kübelpflanzen planen;
 
-- - Kübelpflanzen erkennen.
+- – Kübelpflanzen erkennen.
 
 Bereich Innenraumbegrünung
 
-- - über die unterschiedlichen Arten und den Aufbau einer Innenraumbegrünung Auskunft geben;
+- – über die unterschiedlichen Arten und den Aufbau einer Innenraumbegrünung Auskunft geben;
 
-- - kleinräumige Innenraumbegrünungen planen;
+- – kleinräumige Innenraumbegrünungen planen;
 
-- - ein Pflegekonzept für eine Innenraumbegrünung erstellen.
+- – ein Pflegekonzept für eine Innenraumbegrünung erstellen.
 
 ### Lehrstoff:
 
@@ -762,49 +768,49 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzenproduktion im Ausland
 
-- - die gartenbauliche Situation ausgewählter Produktionsländer hinsichtlich des Zierpflanzenbaus mit Schwerpunkt Schnittblumen darstellen;
+- – die gartenbauliche Situation ausgewählter Produktionsländer hinsichtlich des Zierpflanzenbaus mit Schwerpunkt Schnittblumen darstellen;
 
-- - die Hauptkulturen, Absatzwege und Vermarktungsverhältnisse dieser Länder erläutern;
+- – die Hauptkulturen, Absatzwege und Vermarktungsverhältnisse dieser Länder erläutern;
 
-- - die wirtschaftliche Bedeutung des Zierpflanzenbaus dieser Länder diskutieren;
+- – die wirtschaftliche Bedeutung des Zierpflanzenbaus dieser Länder diskutieren;
 
-- - die Produktionsverhältnisse und Vermarktungsstrategien ausgewählter Länder mit Österreich vergleichen.
+- – die Produktionsverhältnisse und Vermarktungsstrategien ausgewählter Länder mit Österreich vergleichen.
 
 Bereich Zierpflanzen
 
-- - die Vermehrung und Produktion der unter Glas gezogenen Schnittblumen erläutern;
+- – die Vermehrung und Produktion der unter Glas gezogenen Schnittblumen erläutern;
 
-- - Kulturpläne für die Produktion von Schnittblumen erstellen;
+- – Kulturpläne für die Produktion von Schnittblumen erstellen;
 
-- - verschiedene Produktionsverfahren von Schnittblumen vergleichen und beurteilen;
+- – verschiedene Produktionsverfahren von Schnittblumen vergleichen und beurteilen;
 
-- - über Nacherntephysiologie, Aufbereitung und qualitätserhaltende Maßnahmen bei den jeweiligen Schnittblumen Auskunft geben;
+- – über Nacherntephysiologie, Aufbereitung und qualitätserhaltende Maßnahmen bei den jeweiligen Schnittblumen Auskunft geben;
 
-- - bei Sonderkulturen des Zierpflanzenbaus deren Vermehrung, Kultur und Standortansprüche erläutern.
+- – bei Sonderkulturen des Zierpflanzenbaus deren Vermehrung, Kultur und Standortansprüche erläutern.
 
 Bereich Innenraumbegrünung
 
-- - über die Wirkung einer Innenraumbegrünung Auskunft geben;
+- – über die Wirkung einer Innenraumbegrünung Auskunft geben;
 
-- - großräumige Innenraumbegrünungen planen;
+- – großräumige Innenraumbegrünungen planen;
 
-- - ein Pflegekonzept für diese Innenraumbegrünung erstellen;
+- – ein Pflegekonzept für diese Innenraumbegrünung erstellen;
 
-- - die zur Innenraumbegrünung verwendeten Pflanzen erkennen.
+- – die zur Innenraumbegrünung verwendeten Pflanzen erkennen.
 
 Bereich Biotechnologische Pflanzenproduktion
 
-- - Grundlagen der Gentechnik und deren Einsatzbereiche erklären;
+- – Grundlagen der Gentechnik und deren Einsatzbereiche erklären;
 
-- - die Gewinnung und Aufbereitung biotechnologischer Substanzen erläutern und über Einsatz sowie Verwendung dieser Substanzen informieren;
+- – die Gewinnung und Aufbereitung biotechnologischer Substanzen erläutern und über Einsatz sowie Verwendung dieser Substanzen informieren;
 
-- - die Hintergründe, Aufgaben und Einsatzbereiche ausgewählter biotechnologischer Pflanzenproduktionsverfahren erklären;
+- – die Hintergründe, Aufgaben und Einsatzbereiche ausgewählter biotechnologischer Pflanzenproduktionsverfahren erklären;
 
-- - Medien herstellen;
+- – Medien herstellen;
 
-- - die Betriebsmittel und Geräte in einem In Vitro-Labor erläutern und praktisch einsetzen;
+- – die Betriebsmittel und Geräte in einem In Vitro-Labor erläutern und praktisch einsetzen;
 
-- - Pflanzenmaterial für die biotechnologische Produktion auswählen, aufbereiten, etablieren und weitervermehren.
+- – Pflanzenmaterial für die biotechnologische Produktion auswählen, aufbereiten, etablieren und weitervermehren.
 
 ### Lehrstoff:
 
@@ -834,31 +840,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzen
 
-- - die Vermehrung und Produktion der unter Glas gezogenen Schnittblumen erläutern;
+- – die Vermehrung und Produktion der unter Glas gezogenen Schnittblumen erläutern;
 
-- - Kulturpläne für die Produktion von Schnittblumen erstellen;
+- – Kulturpläne für die Produktion von Schnittblumen erstellen;
 
-- - verschiedene Produktionsverfahren vergleichen und beurteilen;
+- – verschiedene Produktionsverfahren vergleichen und beurteilen;
 
-- - über die biologische Zierpflanzenproduktion informieren;
+- – über die biologische Zierpflanzenproduktion informieren;
 
-- - über Nacherntephysiologie, Aufbereitung und qualitätserhaltende Maßnahmen bei den jeweiligen Schnittblumen Auskunft geben;
+- – über Nacherntephysiologie, Aufbereitung und qualitätserhaltende Maßnahmen bei den jeweiligen Schnittblumen Auskunft geben;
 
-- - bei Sonderkulturen des Zierpflanzenbaus deren Vermehrung, Kultur und Standortansprüche erläutern;
+- – bei Sonderkulturen des Zierpflanzenbaus deren Vermehrung, Kultur und Standortansprüche erläutern;
 
-- - die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
+- – die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
 
 Bereich Biotechnologische Pflanzenproduktion
 
-- - die Betriebsmittel und Geräte eines In Vitro-Labors erläutern und praktisch einsetzen;
+- – die Betriebsmittel und Geräte eines In Vitro-Labors erläutern und praktisch einsetzen;
 
-- - Medien herstellen;
+- – Medien herstellen;
 
-- - Pflanzenmaterial für die biotechnologische Produktion auswählen, aufbereiten, etablieren und weitervermehren;
+- – Pflanzenmaterial für die biotechnologische Produktion auswählen, aufbereiten, etablieren und weitervermehren;
 
-- - in vitro wachsende Pflanzen in vivo überführen;
+- – in vitro wachsende Pflanzen in vivo überführen;
 
-- - spezielle biotechnologische Produktionstechniken erläutern und deren Anwendung diskutieren.
+- – spezielle biotechnologische Produktionstechniken erläutern und deren Anwendung diskutieren.
 
 ### Lehrstoff:
 
@@ -888,31 +894,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzproduktion
 
-- - wichtige Fachausdrücke zu Gehölzen erklären;
+- – wichtige Fachausdrücke zu Gehölzen erklären;
 
-- - die wichtigsten österreichischen und europäischen Baumschulen aufzählen;
+- – die wichtigsten österreichischen und europäischen Baumschulen aufzählen;
 
-- - die Anbaubedingungen der wichtigsten europäischen Anbauländer vergleichen;
+- – die Anbaubedingungen der wichtigsten europäischen Anbauländer vergleichen;
 
-- - Baumschulen nach Produktionsart und Absatzweg einteilen;
+- – Baumschulen nach Produktionsart und Absatzweg einteilen;
 
-- - die baulichen und technischen Einrichtungen einer Baumschule beschreiben;
+- – die baulichen und technischen Einrichtungen einer Baumschule beschreiben;
 
-- - die wichtigsten Methoden der Gehölzvermehrung unterscheiden.
+- – die wichtigsten Methoden der Gehölzvermehrung unterscheiden.
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen.
+- – die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen.
 
 Bereich Stauden – Fachbegriffe, Nomenklatur und ökologische Kompetenz
 
-- - Fachbegriffe zu Stauden und zur Staudenproduktion erklären und anwenden;
+- – Fachbegriffe zu Stauden und zur Staudenproduktion erklären und anwenden;
 
-- - mit Hilfe von einschlägiger Fachliteratur und Fachwebsites Daten zu Stauden sammeln und die Ergebnisse recherchieren;
+- – mit Hilfe von einschlägiger Fachliteratur und Fachwebsites Daten zu Stauden sammeln und die Ergebnisse recherchieren;
 
-- - Stauden mit korrekten wissenschaftlichen und deutschen Namen benennen und dabei die international gültigen Regeln der Nomenklatur anwenden;
+- – Stauden mit korrekten wissenschaftlichen und deutschen Namen benennen und dabei die international gültigen Regeln der Nomenklatur anwenden;
 
-- - die Kultur und Vermarktung von Staudenarten hinsichtlich ihrer ökologischen Auswirkungen und Verträglichkeit auf die Umwelt einschätzen, Maßnahmen zur Vermeidung von Umwelt- und Gesundheitsschäden erläutern und Alternativen nennen.
+- – die Kultur und Vermarktung von Staudenarten hinsichtlich ihrer ökologischen Auswirkungen und Verträglichkeit auf die Umwelt einschätzen, Maßnahmen zur Vermeidung von Umwelt- und Gesundheitsschäden erläutern und Alternativen nennen.
 
 ### Lehrstoff:
 
@@ -936,25 +942,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzproduktion
 
-- - die verschiedenen Qualitäten von Baumschulwaren unterscheiden und beurteilen;
+- – die verschiedenen Qualitäten von Baumschulwaren unterscheiden und beurteilen;
 
-- - die Arbeitsabläufe in der Vermehrung sowie im Produktions- und Vermarktungsablauf beschreiben;
+- – die Arbeitsabläufe in der Vermehrung sowie im Produktions- und Vermarktungsablauf beschreiben;
 
-- - unterschiedliche Produktionsverfahren vergleichen.
+- – unterschiedliche Produktionsverfahren vergleichen.
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen.
+- – die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen.
 
 Bereich Stauden – Krankheiten, Schädlinge und Pflanzenkenntnisse
 
-- - Krankheiten und Schädlinge von Stauden erkennen und notwendige Behandlungen erläutern;
+- – Krankheiten und Schädlinge von Stauden erkennen und notwendige Behandlungen erläutern;
 
-- - bei der Planung von Pflanzenschutzmaßnahmen in Staudenkulturen und der Auswahl von Produkten ökologische und ökonomische Fakten erkennen, ressourcen- und umweltschonende Maßnahmen vorschlagen und umsetzen;
+- – bei der Planung von Pflanzenschutzmaßnahmen in Staudenkulturen und der Auswahl von Produkten ökologische und ökonomische Fakten erkennen, ressourcen- und umweltschonende Maßnahmen vorschlagen und umsetzen;
 
-- - Stauden für Stein- und Kiesgärten sicher erkennen und Vermehrungsmethoden angeben;
+- – Stauden für Stein- und Kiesgärten sicher erkennen und Vermehrungsmethoden angeben;
 
-- - Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
+- – Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
 
 ### Lehrstoff:
 
@@ -982,31 +988,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzproduktion
 
-- - Anzucht und Kultur der wichtigsten Obstarten für den Hausgarten erklären;
+- – Anzucht und Kultur der wichtigsten Obstarten für den Hausgarten erklären;
 
-- - Pflegeempfehlungen für die wichtigsten Obstarten im Hausgarten abgeben;
+- – Pflegeempfehlungen für die wichtigsten Obstarten im Hausgarten abgeben;
 
-- - die wichtigsten Wildobstarten und seltene Obstarten für den Hausgarten sowie deren Verwertungsmöglichkeiten beschreiben und Pflegeempfehlungen abgeben.
+- – die wichtigsten Wildobstarten und seltene Obstarten für den Hausgarten sowie deren Verwertungsmöglichkeiten beschreiben und Pflegeempfehlungen abgeben.
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
+- – die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
 
-- - Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
+- – Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
 
 Bereich Stauden und Sommerblumen – Kultur, Vermehrung und Pflanzenkenntnisse
 
-- - Fachbegriffe zu Sommerblumen erklären und anwenden;
+- – Fachbegriffe zu Sommerblumen erklären und anwenden;
 
-- - wichtige Sommerblumen für sonnige und schattige Standorte sicher erkennen und beschreiben;
+- – wichtige Sommerblumen für sonnige und schattige Standorte sicher erkennen und beschreiben;
 
-- - Kulturbedingungen und Produktionsabläufe für Stauden und Sommerblumen überblicksartig angeben;
+- – Kulturbedingungen und Produktionsabläufe für Stauden und Sommerblumen überblicksartig angeben;
 
-- - Vermehrungsmethoden für Stauden und Sommerblumen erläutern und vergleichen;
+- – Vermehrungsmethoden für Stauden und Sommerblumen erläutern und vergleichen;
 
-- - Krankheiten und Schädlinge wichtiger Stauden und Sommerblumen erkennen;
+- – Krankheiten und Schädlinge wichtiger Stauden und Sommerblumen erkennen;
 
-- - Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
+- – Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
 
 ### Lehrstoff:
 
@@ -1032,25 +1038,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzproduktion
 
-- - selbstständig Neuheiten und Erkenntnisse aus Wissenschaft und Praxis im Bereich des Baumschulwesens recherchieren;
+- – selbstständig Neuheiten und Erkenntnisse aus Wissenschaft und Praxis im Bereich des Baumschulwesens recherchieren;
 
-- - die notwendigen Pflegemaßnahmen an Ziersträuchern darstellen.
+- – die notwendigen Pflegemaßnahmen an Ziersträuchern darstellen.
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
+- – die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
 
-- - Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
+- – Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
 
 Bereich Staudenproduktion und Pflanzenkenntnisse
 
-- - wichtige Leit-, Begleit- und bodendeckende Stauden für sonnige und schattige Standorte sicher erkennen und beschreiben sowie Vermehrungsmethoden angeben;
+- – wichtige Leit-, Begleit- und bodendeckende Stauden für sonnige und schattige Standorte sicher erkennen und beschreiben sowie Vermehrungsmethoden angeben;
 
-- - giftige Stauden, Duftstauden, essbare Stauden und Kräuter auflisten, beschreiben sowie Vermehrungsmethoden angeben;
+- – giftige Stauden, Duftstauden, essbare Stauden und Kräuter auflisten, beschreiben sowie Vermehrungsmethoden angeben;
 
-- - Krankheiten und Schädlinge wichtiger Stauden, giftiger, duftender und essbarer Stauden sowie Kräuter erkennen;
+- – Krankheiten und Schädlinge wichtiger Stauden, giftiger, duftender und essbarer Stauden sowie Kräuter erkennen;
 
-- - Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
+- – Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
 
 ### Lehrstoff:
 
@@ -1078,25 +1084,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzproduktion
 
-- - fachgerechte Beratungen zur Pflanzung und Pflege von Gehölzen durchführen.
+- – fachgerechte Beratungen zur Pflanzung und Pflege von Gehölzen durchführen.
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laubgehölze im belaubten und unbelaubten Zustand sowie die wichtigsten Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
+- – die wichtigsten Laubgehölze im belaubten und unbelaubten Zustand sowie die wichtigsten Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
 
-- - Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
+- – Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
 
 Bereich Staudenproduktion, Freilandschnittblumen und Pflanzenkenntnisse
 
-- - Schnittstauden und Schnittsommerblumen für die Freilandkultur sicher erkennen und beschreiben;
+- – Schnittstauden und Schnittsommerblumen für die Freilandkultur sicher erkennen und beschreiben;
 
-- - Produktionsabläufe und Vermehrungsmethoden für Freilandschnittblumen überblicksartig angeben;
+- – Produktionsabläufe und Vermehrungsmethoden für Freilandschnittblumen überblicksartig angeben;
 
-- - Daten zu Ernte und Haltbarkeit von Freilandschnittblumen erklären;
+- – Daten zu Ernte und Haltbarkeit von Freilandschnittblumen erklären;
 
-- - Krankheiten und Schädlinge erkennen und notwendige Behandlungen erläutern;
+- – Krankheiten und Schädlinge erkennen und notwendige Behandlungen erläutern;
 
-- - Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
+- – Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
 
 ### Lehrstoff:
 
@@ -1122,29 +1128,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzproduktion
 
-- - Schnittmaßnahmen bei Gehölzen beschreiben.
+- – Schnittmaßnahmen bei Gehölzen beschreiben.
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
+- – die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
 
-- - Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben;
+- – Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben;
 
-- - die Funktionen und Verwendungsmöglichkeiten wichtiger Gehölze in der Gartengestaltung und Ingenieurbiologie darstellen.
+- – die Funktionen und Verwendungsmöglichkeiten wichtiger Gehölze in der Gartengestaltung und Ingenieurbiologie darstellen.
 
 Bereich Staudenproduktion, Schnittstauden und Pflanzenkenntnisse
 
-- - Zwiebel- und Knollenpflanzen für Sonnen- und Schattenstandorte sicher erkennen;
+- – Zwiebel- und Knollenpflanzen für Sonnen- und Schattenstandorte sicher erkennen;
 
-- - die Vermehrung der Zwiebel- und Knollenpflanzen beschreiben und die Vermehrungsmethoden erklären;
+- – die Vermehrung der Zwiebel- und Knollenpflanzen beschreiben und die Vermehrungsmethoden erklären;
 
-- - Schnittstauden aus dem Sortiment der Zwiebel- und Knollenpflanzen beschreiben;
+- – Schnittstauden aus dem Sortiment der Zwiebel- und Knollenpflanzen beschreiben;
 
-- - Daten zu Ernte, Lagerung und Haltbarkeit für Schnittstauden überblicksartig angeben;
+- – Daten zu Ernte, Lagerung und Haltbarkeit für Schnittstauden überblicksartig angeben;
 
-- - Krankheiten und Schädlinge von Zwiebel- und Knollenpflanzen erkennen und notwendige Behandlungen erläutern;
+- – Krankheiten und Schädlinge von Zwiebel- und Knollenpflanzen erkennen und notwendige Behandlungen erläutern;
 
-- - Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
+- – Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
 
 ### Lehrstoff:
 
@@ -1174,21 +1180,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laubgehölze im belaubten und unbelaubten Zustand sowie die wichtigsten Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
+- – die wichtigsten Laubgehölze im belaubten und unbelaubten Zustand sowie die wichtigsten Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
 
-- - Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
+- – Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
 
 Bereich Staudenproduktion und Pflanzenkenntnisse
 
-- - Ziergräser und Bambusse in Arten und Sorten sicher erkennen;
+- – Ziergräser und Bambusse in Arten und Sorten sicher erkennen;
 
-- - die Vermehrung der Ziergräser und Bambusse beschreiben sowie die Vor- und Nachteile verschiedener Vermehrungsmethoden erklären;
+- – die Vermehrung der Ziergräser und Bambusse beschreiben sowie die Vor- und Nachteile verschiedener Vermehrungsmethoden erklären;
 
-- - das für den Gartenbau verfügbare Sortiment an Ziergräsern und Bambussen und ihre Eigenschaften überblicksartig beschreiben;
+- – das für den Gartenbau verfügbare Sortiment an Ziergräsern und Bambussen und ihre Eigenschaften überblicksartig beschreiben;
 
-- - Krankheiten und Schädlinge von Ziergräsern und Bambussen erkennen und notwendige Behandlungen erläutern;
+- – Krankheiten und Schädlinge von Ziergräsern und Bambussen erkennen und notwendige Behandlungen erläutern;
 
-- - Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
+- – Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
 
 ### Lehrstoff:
 
@@ -1210,25 +1216,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzproduktion
 
-- - kompetente Auskünfte über aktuelle Fachmessen, Spezialbaumschulen und Gehölzsammlungen erteilen.
+- – kompetente Auskünfte über aktuelle Fachmessen, Spezialbaumschulen und Gehölzsammlungen erteilen.
 
 Bereich Laub- und Nadelgehölze
 
-- - die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
+- – die wichtigsten Laub- und Nadelgehölzarten erkennen und mit korrekten wissenschaftlichen und deutschen Namen benennen;
 
-- - Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
+- – Kulturmaßnahmen, Wuchseigenschaften und Standortansprüche der wichtigsten in den Baumschulen produzierten Laub- und Nadelgehölzarten und -sorten wiedergeben.
 
 Bereich Staudenproduktion und Pflanzenkenntnisse
 
-- - Farne, Wasser- und Sumpfpflanzen in Arten und Sorten sicher erkennen;
+- – Farne, Wasser- und Sumpfpflanzen in Arten und Sorten sicher erkennen;
 
-- - die Vermehrung der Farne, Wasser- und Sumpfpflanzen beschreiben sowie die Vor- und Nachteile verschiedener Vermehrungsmethoden erklären;
+- – die Vermehrung der Farne, Wasser- und Sumpfpflanzen beschreiben sowie die Vor- und Nachteile verschiedener Vermehrungsmethoden erklären;
 
-- - das für den Gartenbau verfügbare Sortiment an Farnen, Wasser- und Sumpfpflanzen und ihre Eigenschaften überblicksartig beschreiben;
+- – das für den Gartenbau verfügbare Sortiment an Farnen, Wasser- und Sumpfpflanzen und ihre Eigenschaften überblicksartig beschreiben;
 
-- - Krankheiten und Schädlinge erkennen und notwendige Behandlungen erläutern;
+- – Krankheiten und Schädlinge erkennen und notwendige Behandlungen erläutern;
 
-- - Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
+- – Fachliteratur und Fachwebsites angeben und verwenden sowie wichtige Bezugsquellen nennen.
 
 ### Lehrstoff:
 
@@ -1260,33 +1266,33 @@ Die Schülerinnen und Schüler können im
 
 Bereich Versuchsplanung
 
-- - die Organisation des gartenbaulichen Versuchswesens in Österreich darstellen;
+- – die Organisation des gartenbaulichen Versuchswesens in Österreich darstellen;
 
-- - die verschiedenen Arten von Versuchen unterscheiden;
+- – die verschiedenen Arten von Versuchen unterscheiden;
 
-- - vollständige Versuchsfragen nach wissenschaftlichen Kriterien formulieren;
+- – vollständige Versuchsfragen nach wissenschaftlichen Kriterien formulieren;
 
-- - einen Versuchsplan für einen wissenschaftlichen pflanzenbaulichen Versuch erstellen;
+- – einen Versuchsplan für einen wissenschaftlichen pflanzenbaulichen Versuch erstellen;
 
-- - die erforderlichen Vorarbeiten zur Durchführung eines Versuchs planen.
+- – die erforderlichen Vorarbeiten zur Durchführung eines Versuchs planen.
 
 Bereich Versuchsdurchführung
 
-- - wichtige Parameter zur Auswahl geeigneter Versuchsflächen erläutern;
+- – wichtige Parameter zur Auswahl geeigneter Versuchsflächen erläutern;
 
-- - wesentliche Faktoren für einen fehlerfreien Ablauf von Versuchen berücksichtigen.
+- – wesentliche Faktoren für einen fehlerfreien Ablauf von Versuchen berücksichtigen.
 
 Bereich Versuchsauswertung
 
-- - Möglichkeiten der Datenerfassung bei pflanzenbaulichen Versuchen bewerten;
+- – Möglichkeiten der Datenerfassung bei pflanzenbaulichen Versuchen bewerten;
 
-- - die bei einem Versuch gewonnenen Daten rechnerisch und grafisch aufbereiten und interpretieren;
+- – die bei einem Versuch gewonnenen Daten rechnerisch und grafisch aufbereiten und interpretieren;
 
-- - statistisch fundierte Auswertungen zur rechnerischen Verarbeitung von Ergebnisdaten eines Versuchs durchführen;
+- – statistisch fundierte Auswertungen zur rechnerischen Verarbeitung von Ergebnisdaten eines Versuchs durchführen;
 
-- - grafisch und rechnerisch aufbereitete Versuchsergebnisse interpretieren und diskutieren;
+- – grafisch und rechnerisch aufbereitete Versuchsergebnisse interpretieren und diskutieren;
 
-- - umfassende schriftliche Zusammenfassungen von Versuchen nach wissenschaftlichen Kriterien erstellen.
+- – umfassende schriftliche Zusammenfassungen von Versuchen nach wissenschaftlichen Kriterien erstellen.
 
 ### Lehrstoff:
 
@@ -1310,23 +1316,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenzüchtung
 
-- - die Grundlagen der Pflanzenzüchtung erklären;
+- – die Grundlagen der Pflanzenzüchtung erklären;
 
-- - verschiedene Zuchtziele erläutern und geeignete Verfahren zur Erreichung dieser Zuchtziele erklären;
+- – verschiedene Zuchtziele erläutern und geeignete Verfahren zur Erreichung dieser Zuchtziele erklären;
 
-- - die pflanzenbaulichen Züchtungsverfahren beurteilen;
+- – die pflanzenbaulichen Züchtungsverfahren beurteilen;
 
-- - die Anwendung der Züchtungsverfahren bei gartenbaulichen Kulturen erklären;
+- – die Anwendung der Züchtungsverfahren bei gartenbaulichen Kulturen erklären;
 
-- - Verfahren zur Saatgutgewinnung erläutern;
+- – Verfahren zur Saatgutgewinnung erläutern;
 
-- - den Ablauf einer Sortenzulassung und Saatgutanerkennung erklären;
+- – den Ablauf einer Sortenzulassung und Saatgutanerkennung erklären;
 
-- - Prüfverfahren über Arten- und Sortenechtheit erläutern;
+- – Prüfverfahren über Arten- und Sortenechtheit erläutern;
 
-- - den Einsatz von Gentechnik und biotechnologischer Verfahren in der Pflanzenzüchtung erklären und diskutieren;
+- – den Einsatz von Gentechnik und biotechnologischer Verfahren in der Pflanzenzüchtung erklären und diskutieren;
 
-- - die Notwendigkeit der Erhaltung genetischer Ressourcen erläutern.
+- – die Notwendigkeit der Erhaltung genetischer Ressourcen erläutern.
 
 ### Lehrstoff:
 
@@ -1350,15 +1356,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Werkstoffkunde
 
-- - einfache Bestandsaufnahmen durchführen;
+- – einfache Bestandsaufnahmen durchführen;
 
-- - die Eigenschaften der in der Maschinen- und Gewächshaustechnik eingesetzten Werk-, Hilfs- und Betriebsstoffe beschreiben;
+- – die Eigenschaften der in der Maschinen- und Gewächshaustechnik eingesetzten Werk-, Hilfs- und Betriebsstoffe beschreiben;
 
-- - die gebräuchlichen Werkstoffe nach ihren Einsatzmöglichkeiten und Kosten charakterisieren;
+- – die gebräuchlichen Werkstoffe nach ihren Einsatzmöglichkeiten und Kosten charakterisieren;
 
-- - die erforderlichen spezifischen Ausstattungen der Stoffe nach technischen und wirtschaftlichen Gesichtspunkten wiedergeben;
+- – die erforderlichen spezifischen Ausstattungen der Stoffe nach technischen und wirtschaftlichen Gesichtspunkten wiedergeben;
 
-- - die umwelttechnischen Auswirkungen der Produktionstechniken, der Verwendung und der Entsorgung von Werkstoffen erläutern.
+- – die umwelttechnischen Auswirkungen der Produktionstechniken, der Verwendung und der Entsorgung von Werkstoffen erläutern.
 
 ### Lehrstoff:
 
@@ -1376,19 +1382,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Fahrzeugtechnik
 
-- - die Funktionsweisen der Maschinenelemente beschreiben und ihr Zusammenspiel in den Maschinen und technischen Einrichtungen darstellen;
+- – die Funktionsweisen der Maschinenelemente beschreiben und ihr Zusammenspiel in den Maschinen und technischen Einrichtungen darstellen;
 
-- - die Arbeitsweisen der gebräuchlichen Motoren, der Kraftübertragung und -übersetzung bis zum Fahrantrieb, Zapfwellenantrieb bzw. zur Hydraulik umreißen und Rückschlüsse auf eine korrekte Bedienung ziehen;
+- – die Arbeitsweisen der gebräuchlichen Motoren, der Kraftübertragung und -übersetzung bis zum Fahrantrieb, Zapfwellenantrieb bzw. zur Hydraulik umreißen und Rückschlüsse auf eine korrekte Bedienung ziehen;
 
-- - technische Vorkehrungen zur Kraftstoff- bzw. Schadstoffminimierung darstellen und Folgerungen auf Gebrauch und Wartung ziehen.
+- – technische Vorkehrungen zur Kraftstoff- bzw. Schadstoffminimierung darstellen und Folgerungen auf Gebrauch und Wartung ziehen.
 
 Bereich Energietechnik
 
-- - die fossilen und erneuerbaren Energieträger charakterisieren sowie ihre Eigenheiten und Verfügbarkeiten einschätzen;
+- – die fossilen und erneuerbaren Energieträger charakterisieren sowie ihre Eigenheiten und Verfügbarkeiten einschätzen;
 
-- - die energetischen Aufwendungen der Produktionsverfahren einschätzen und Konzepte für einen effizienten Energieeinsatz erarbeiten;
+- – die energetischen Aufwendungen der Produktionsverfahren einschätzen und Konzepte für einen effizienten Energieeinsatz erarbeiten;
 
-- - alternative Möglichkeiten recherchieren und Erfolgspotentiale ableiten.
+- – alternative Möglichkeiten recherchieren und Erfolgspotentiale ableiten.
 
 ### Lehrstoff:
 
@@ -1410,17 +1416,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gewächshausanlagen
 
-- - die üblichen Bauweisen von Gewächshausanlagen für Produktion und Verkauf beschreiben sowie kostenmäßig einschätzen;
+- – die üblichen Bauweisen von Gewächshausanlagen für Produktion und Verkauf beschreiben sowie kostenmäßig einschätzen;
 
-- - einen Gewächshausbetrieb nach vorgesehenen Kulturen konzipieren und den Bau abwickeln;
+- – einen Gewächshausbetrieb nach vorgesehenen Kulturen konzipieren und den Bau abwickeln;
 
-- - die Anforderungen für die Betriebssicherheit von Gewächshäusern und für ein sicheres Arbeiten in den Gewächshäusern wiedergeben.
+- – die Anforderungen für die Betriebssicherheit von Gewächshäusern und für ein sicheres Arbeiten in den Gewächshäusern wiedergeben.
 
 Bereich Energietechnik
 
-- - die energetischen Aufwendungen der Produktionsverfahren einschätzen und Konzepte für einen effizienten Energieeinsatz erarbeiten;
+- – die energetischen Aufwendungen der Produktionsverfahren einschätzen und Konzepte für einen effizienten Energieeinsatz erarbeiten;
 
-- - die Energieproblematik darstellen, alternative Möglichkeiten umreißen und Erfolgspotentiale ableiten.
+- – die Energieproblematik darstellen, alternative Möglichkeiten umreißen und Erfolgspotentiale ableiten.
 
 ### Lehrstoff:
 
@@ -1440,15 +1446,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gewächshausanlagen
 
-- - die üblichen Heizanlagen beschreiben und daraus sinnvolle Kombinationsmöglichkeiten ableiten;
+- – die üblichen Heizanlagen beschreiben und daraus sinnvolle Kombinationsmöglichkeiten ableiten;
 
-- - Sinnhaftigkeit und Automatisierungsgrad einer Klimasteuerung aus ökonomischer und ökologischer Sicht begründen.
+- – Sinnhaftigkeit und Automatisierungsgrad einer Klimasteuerung aus ökonomischer und ökologischer Sicht begründen.
 
 Bereich Kraftfahrzeuge des Gartenbaus
 
-- - die Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Maschinen und Geräte wiedergeben;
+- – die Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Maschinen und Geräte wiedergeben;
 
-- - den Einsatz der Maschinen und Geräte unter Beachtung der Kosten sowie der Sicherheits- und Rechtsvorschriften planen.
+- – den Einsatz der Maschinen und Geräte unter Beachtung der Kosten sowie der Sicherheits- und Rechtsvorschriften planen.
 
 ### Lehrstoff:
 
@@ -1472,11 +1478,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Diagnostik und Biologie von Schaderregern
 
-- - wesentliche Pilzkrankheiten an Schadbildern und mikroskopischen Merkmalen erkennen;
+- – wesentliche Pilzkrankheiten an Schadbildern und mikroskopischen Merkmalen erkennen;
 
-- - Pilzkrankheiten von saprophytischen Formen unterscheiden sowie ihre Biologie und Lebenszyklen erklären;
+- – Pilzkrankheiten von saprophytischen Formen unterscheiden sowie ihre Biologie und Lebenszyklen erklären;
 
-- - Bakteriosen und Virosen durch ihre Schadbilder von anderen Krankheitsursachen eindeutig unterscheiden und ihre Gefährlichkeit für die Kulturen einschätzen.
+- – Bakteriosen und Virosen durch ihre Schadbilder von anderen Krankheitsursachen eindeutig unterscheiden und ihre Gefährlichkeit für die Kulturen einschätzen.
 
 ### Lehrstoff:
 
@@ -1492,7 +1498,7 @@ Die Schülerinnen und Schüler können im
 
 Bereich Diagnostik und Biologie von Schädlingen, Nützlingen und Indifferenten
 
-- - alle im Gartenbau bedeutenden saugenden Schädlinge sowie ausgewählte Gruppen fressender Schädlinge eindeutig von harmlosen oder nützlichen Pflanzenbewohnern unterscheiden.
+- – alle im Gartenbau bedeutenden saugenden Schädlinge sowie ausgewählte Gruppen fressender Schädlinge eindeutig von harmlosen oder nützlichen Pflanzenbewohnern unterscheiden.
 
 ### Lehrstoff:
 
@@ -1510,13 +1516,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenschutzmittelkunde und Bekämpfung von Gemüsekrankheiten
 
-- - Haupt- und Nebenindikationen von Pflanzenschutzmitteln für den Gartenbau erklären sowie ihre Wirkung auf die Umwelt angeben;
+- – Haupt- und Nebenindikationen von Pflanzenschutzmitteln für den Gartenbau erklären sowie ihre Wirkung auf die Umwelt angeben;
 
-- - die Verträglichkeit von Pflanzenschutzmitteln bei der Anwendung in empfindlichen Zierpflanzen- oder Jungpflanzenkulturen einschätzen;
+- – die Verträglichkeit von Pflanzenschutzmitteln bei der Anwendung in empfindlichen Zierpflanzen- oder Jungpflanzenkulturen einschätzen;
 
-- - Pflanzenschutzmittel richtig lagern, anwenden und entsorgen;
+- – Pflanzenschutzmittel richtig lagern, anwenden und entsorgen;
 
-- - umweltgerechte Maßnahmen gegen Schaderreger in Gemüsekulturen setzen.
+- – umweltgerechte Maßnahmen gegen Schaderreger in Gemüsekulturen setzen.
 
 ### Lehrstoff:
 
@@ -1532,9 +1538,9 @@ Die Schülerinnen und Schüler können im
 
 Bereich Nützlingseinsatz und Bekämpfung von Problemen bei Zierpflanzen
 
-- - umweltschonende Maßnahmen gegen Schaderreger bei Zierpflanzen in der Baumschule, bei sonstigen Freilandkulturen und Schnittblumen sowie Topfpflanzen unter Glas setzen;
+- – umweltschonende Maßnahmen gegen Schaderreger bei Zierpflanzen in der Baumschule, bei sonstigen Freilandkulturen und Schnittblumen sowie Topfpflanzen unter Glas setzen;
 
-- - die Wirkung von Nützlingen im Freiland, insbesondere aber unter Glas einschätzen und Maßnahmen zu ihrer Förderung umsetzen.
+- – die Wirkung von Nützlingen im Freiland, insbesondere aber unter Glas einschätzen und Maßnahmen zu ihrer Förderung umsetzen.
 
 ### Lehrstoff:
 
@@ -1556,11 +1562,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Entwerfen im Garten
 
-- - Maßstäbe und Plansignaturen fachgerecht einsetzen und Darstellungsregeln anwenden;
+- – Maßstäbe und Plansignaturen fachgerecht einsetzen und Darstellungsregeln anwenden;
 
-- - einfache Bestandsaufnahmen durchführen;
+- – einfache Bestandsaufnahmen durchführen;
 
-- - die wesentlichen baulichen und pflanzlichen Entwurfselemente ansprechen, in Lageplänen zweidimensional darstellen und im Entwurf anwenden.
+- – die wesentlichen baulichen und pflanzlichen Entwurfselemente ansprechen, in Lageplänen zweidimensional darstellen und im Entwurf anwenden.
 
 ### Lehrstoff:
 
@@ -1576,9 +1582,9 @@ Die Schülerinnen und Schüler können im
 
 Bereich Entwerfen im Garten
 
-- - die wesentlichen Gestaltungsprinzipien der Garten- und Landschaftsarchitektur ansprechen und in einfachen Entwürfen anwenden;
+- – die wesentlichen Gestaltungsprinzipien der Garten- und Landschaftsarchitektur ansprechen und in einfachen Entwürfen anwenden;
 
-- - die wesentlichen baulichen und pflanzlichen Entwurfselemente und einfache Gartensituationen in verschiedenen Projektionen darstellen.
+- – die wesentlichen baulichen und pflanzlichen Entwurfselemente und einfache Gartensituationen in verschiedenen Projektionen darstellen.
 
 ### Lehrstoff:
 
@@ -1596,29 +1602,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Entwerfen im Garten
 
-- - die wesentlichen Darstellungsmethoden und -techniken der Garten- und Landschaftsgestaltung in einfachen Entwürfen anwenden;
+- – die wesentlichen Darstellungsmethoden und -techniken der Garten- und Landschaftsgestaltung in einfachen Entwürfen anwenden;
 
-- - die wichtigsten grafischen Elemente der Garten- und Landschaftsarchitektur in einfachen Entwürfen und Plänen anwenden;
+- – die wichtigsten grafischen Elemente der Garten- und Landschaftsarchitektur in einfachen Entwürfen und Plänen anwenden;
 
-- - beim formalen und inhaltlichen Ablauf einer Gartenplanung die wichtigsten Planungsschritte ansprechen und analysieren;
+- – beim formalen und inhaltlichen Ablauf einer Gartenplanung die wichtigsten Planungsschritte ansprechen und analysieren;
 
-- - Geländemodellierung, Wege und Treppen als Entwurfselemente der Garten- und Landschaftsgestaltung im Hausgarten technisch und gestalterisch ansprechen und analysieren sowie im Entwurf anwenden.
+- – Geländemodellierung, Wege und Treppen als Entwurfselemente der Garten- und Landschaftsgestaltung im Hausgarten technisch und gestalterisch ansprechen und analysieren sowie im Entwurf anwenden.
 
 Bereich Geschichte der Gärten
 
-- - historische Gärten hinsichtlich der formalen Merkmale und des geistigen Hintergrunds beschreiben und in ihre Epoche einordnen.
+- – historische Gärten hinsichtlich der formalen Merkmale und des geistigen Hintergrunds beschreiben und in ihre Epoche einordnen.
 
 Bereich Vermessung
 
-- - die in der Garten- und Landschaftsgestaltung üblichen Distanz- und Höhenmessgeräte fachgerecht einsetzen;
+- – die in der Garten- und Landschaftsgestaltung üblichen Distanz- und Höhenmessgeräte fachgerecht einsetzen;
 
-- - allgemein zugängliche Vermessungsdaten beschaffen und fachgerecht einsetzen;
+- – allgemein zugängliche Vermessungsdaten beschaffen und fachgerecht einsetzen;
 
-- - Lagen und Höhen im Gelände mittels in der Garten- und Landschaftsgestaltung üblicher Methoden fachgerecht einmessen und in Plänen darstellen;
+- – Lagen und Höhen im Gelände mittels in der Garten- und Landschaftsgestaltung üblicher Methoden fachgerecht einmessen und in Plänen darstellen;
 
-- - Inhalte eines Ausführungsplans im Gelände abstecken;
+- – Inhalte eines Ausführungsplans im Gelände abstecken;
 
-- - Flächenermittlungen durchführen.
+- – Flächenermittlungen durchführen.
 
 ### Lehrstoff:
 
@@ -1644,17 +1650,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Entwerfen im Garten
 
-- - Mauern, Treppen, Holz, Metall und Wasser als Entwurfselemente der Garten- und Landschaftsgestaltung im Hausgarten technisch und gestalterisch ansprechen und analysieren sowie im Entwurf anwenden;
+- – Mauern, Treppen, Holz, Metall und Wasser als Entwurfselemente der Garten- und Landschaftsgestaltung im Hausgarten technisch und gestalterisch ansprechen und analysieren sowie im Entwurf anwenden;
 
-- - die wichtigsten Pflanzenarten hinsichtlich ihrer funktionalen und gestalterischen Qualitäten ansprechen und in Entwürfen und Bepflanzungsplänen anwenden;
+- – die wichtigsten Pflanzenarten hinsichtlich ihrer funktionalen und gestalterischen Qualitäten ansprechen und in Entwürfen und Bepflanzungsplänen anwenden;
 
-- - einfache Entwürfe, Bepflanzungs- und Ausführungspläne zeichnen.
+- – einfache Entwürfe, Bepflanzungs- und Ausführungspläne zeichnen.
 
 Bereich Vermessung
 
-- - kombinierte Lage- und Höhenmessungen durchführen und einen maßstabsgerechten Plan anfertigen;
+- – kombinierte Lage- und Höhenmessungen durchführen und einen maßstabsgerechten Plan anfertigen;
 
-- - Inhalte eines Ausführungsplans unter Kombination verschiedener Methoden im Gelände abstecken.
+- – Inhalte eines Ausführungsplans unter Kombination verschiedener Methoden im Gelände abstecken.
 
 ### Lehrstoff:
 
@@ -1688,57 +1694,57 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gärtnerische Grundlagen, Gemüsebau und biologische Produktion
 
-- - die im Gemüsebau gebräuchlichen Werkzeuge und Geräte verwenden;
+- – die im Gemüsebau gebräuchlichen Werkzeuge und Geräte verwenden;
 
-- - einfache Pflanzenbedarfsberechnungen ausführen;
+- – einfache Pflanzenbedarfsberechnungen ausführen;
 
-- - bodenpflegende Maßnahmen ausführen;
+- – bodenpflegende Maßnahmen ausführen;
 
-- - Saatgut der wirtschaftlich bedeutenden Gemüsearten erkennen;
+- – Saatgut der wirtschaftlich bedeutenden Gemüsearten erkennen;
 
-- - die unterschiedlichen Saatgutformen unterscheiden;
+- – die unterschiedlichen Saatgutformen unterscheiden;
 
-- - Jungpflanzen von der Aussaat bzw. vegetativen Vermehrung bis zur Auspflanzung kultivieren;
+- – Jungpflanzen von der Aussaat bzw. vegetativen Vermehrung bis zur Auspflanzung kultivieren;
 
-- - alle erforderlichen Kulturpflegemaßnahmen bis zur Ernte der Kulturen durchführen;
+- – alle erforderlichen Kulturpflegemaßnahmen bis zur Ernte der Kulturen durchführen;
 
-- - Erntearbeiten ausführen und das Erntegut aufbereiten.
+- – Erntearbeiten ausführen und das Erntegut aufbereiten.
 
 Bereich Gärtnerische Grundlagen, Zierpflanzen und biotechnologische Produktion
 
-- - die im Zierpflanzenbau gebräuchlichen Werkzeuge und Geräte verwenden;
+- – die im Zierpflanzenbau gebräuchlichen Werkzeuge und Geräte verwenden;
 
-- - die wirtschaftlich bedeutenden Zierpflanzen erkennen;
+- – die wirtschaftlich bedeutenden Zierpflanzen erkennen;
 
-- - Substratmischungen herstellen;
+- – Substratmischungen herstellen;
 
-- - die generative und vegetative Vermehrung von Topf- und Schnittkulturen unter Glas ausführen;
+- – die generative und vegetative Vermehrung von Topf- und Schnittkulturen unter Glas ausführen;
 
-- - einfache Düngeberechnungen ausführen;
+- – einfache Düngeberechnungen ausführen;
 
-- - die im Zierpflanzenbau gebräuchlichen Düngemethoden ausführen;
+- – die im Zierpflanzenbau gebräuchlichen Düngemethoden ausführen;
 
-- - Erntearbeiten an Schnittblumen ausführen und das Erntegut aufbereiten;
+- – Erntearbeiten an Schnittblumen ausführen und das Erntegut aufbereiten;
 
-- - Schnittblumen sachgerecht lagern;
+- – Schnittblumen sachgerecht lagern;
 
-- - Gefäße (Blumenampeln, Balkonkästen) bepflanzen.
+- – Gefäße (Blumenampeln, Balkonkästen) bepflanzen.
 
 Bereich Staudenverwendung, Gehölz- und Staudenproduktion
 
-- - mit den benötigten Werkzeugen und Geräten umgehen, ihren Einsatz begründen und sie instand halten;
+- – mit den benötigten Werkzeugen und Geräten umgehen, ihren Einsatz begründen und sie instand halten;
 
-- - Bodenbearbeitung und -verbesserung sowie das Vorbereiten von Pflanzflächen ausführen;
+- – Bodenbearbeitung und -verbesserung sowie das Vorbereiten von Pflanzflächen ausführen;
 
-- - Abdeckmaterialien und Winterschutz im Freiland ausbringen und den Erfolg bewerten;
+- – Abdeckmaterialien und Winterschutz im Freiland ausbringen und den Erfolg bewerten;
 
-- - Kultur- und Pflegearbeiten im Freiland und im Gewächshaus ausführen;
+- – Kultur- und Pflegearbeiten im Freiland und im Gewächshaus ausführen;
 
-- - Vermehrungsmethoden von Stauden durchführen;
+- – Vermehrungsmethoden von Stauden durchführen;
 
-- - die Pflanzenqualität vergleichen und beurteilen;
+- – die Pflanzenqualität vergleichen und beurteilen;
 
-- - ökologische Zusammenhänge bei der Auswahl der Materialien, der Verwendung von Düngemitteln sowie beim Einsatz von Maschinen und Geräte erkennen und fachgerecht umsetzen.
+- – ökologische Zusammenhänge bei der Auswahl der Materialien, der Verwendung von Düngemitteln sowie beim Einsatz von Maschinen und Geräte erkennen und fachgerecht umsetzen.
 
 ### Lehrstoff:
 
@@ -1764,23 +1770,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzverwendung, Gehölz- und Staudenproduktion
 
-- - die in der Baumschule gebräuchlichen Werkzeuge verwenden;
+- – die in der Baumschule gebräuchlichen Werkzeuge verwenden;
 
-- - bodenpflegende Maßnahmen ausführen;
+- – bodenpflegende Maßnahmen ausführen;
 
-- - Saatgut ernten, stratifizieren und Vorbehandlungen für die Aussaat durchführen;
+- – Saatgut ernten, stratifizieren und Vorbehandlungen für die Aussaat durchführen;
 
-- - verschiedene vegetative Vermehrungsarten der Gehölze durchführen;
+- – verschiedene vegetative Vermehrungsarten der Gehölze durchführen;
 
-- - Gehölze wurzelnackt und als Ballenware graben und einschlagen;
+- – Gehölze wurzelnackt und als Ballenware graben und einschlagen;
 
-- - die wichtigsten Obstgehölze im unbelaubten Zustand erkennen.
+- – die wichtigsten Obstgehölze im unbelaubten Zustand erkennen.
 
 Bereich Technik und Energie
 
-- - die wichtigsten Techniken zur Bearbeitung der Materialien anwenden;
+- – die wichtigsten Techniken zur Bearbeitung der Materialien anwenden;
 
-- - die Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Maschinen und Geräte nachvollziehen und unter Aufsicht in Betrieb nehmen.
+- – die Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Maschinen und Geräte nachvollziehen und unter Aufsicht in Betrieb nehmen.
 
 ### Lehrstoff:
 
@@ -1800,29 +1806,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gehölzverwendung, Gehölz- und Staudenproduktion
 
-- - die in der Baumschule gebräuchlichen Werkzeuge verwenden;
+- – die in der Baumschule gebräuchlichen Werkzeuge verwenden;
 
-- - Jungpflanzen nach der Aussaat weiter kultivieren;
+- – Jungpflanzen nach der Aussaat weiter kultivieren;
 
-- - Auspflanzungen in den Baumschulquartieren ausführen;
+- – Auspflanzungen in den Baumschulquartieren ausführen;
 
-- - bodenpflegende Maßnahmen ausführen;
+- – bodenpflegende Maßnahmen ausführen;
 
-- - vegetative Vermehrung der Gehölze durchführen;
+- – vegetative Vermehrung der Gehölze durchführen;
 
-- - Erziehungsarbeiten an den Gehölzen ausführen;
+- – Erziehungsarbeiten an den Gehölzen ausführen;
 
-- - die wichtigsten Obstgehölze erkennen;
+- – die wichtigsten Obstgehölze erkennen;
 
-- - Schnittmaßnahmen an Obstgehölzen durchführen.
+- – Schnittmaßnahmen an Obstgehölzen durchführen.
 
 Bereich Technik und Energie
 
-- - die wichtigsten Techniken zur Bearbeitung der Materialien anwenden;
+- – die wichtigsten Techniken zur Bearbeitung der Materialien anwenden;
 
-- - die Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Maschinen und Geräte nachvollziehen und Rückschlüsse auf ihre Verwendung ziehen;
+- – die Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Maschinen und Geräte nachvollziehen und Rückschlüsse auf ihre Verwendung ziehen;
 
-- - Maschinen des Fachbereichs in Betrieb nehmen, warten und deren Funktion und Eignung beurteilen.
+- – Maschinen des Fachbereichs in Betrieb nehmen, warten und deren Funktion und Eignung beurteilen.
 
 ### Lehrstoff:
 
@@ -1844,67 +1850,67 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gemüsebau und biologische Produktion
 
-- - die im Gemüsebau gebräuchlichen Werkzeuge und Geräte verwenden;
+- – die im Gemüsebau gebräuchlichen Werkzeuge und Geräte verwenden;
 
-- - einfache Kulturfolgepläne erstellen;
+- – einfache Kulturfolgepläne erstellen;
 
-- - Saatgut- und Pflanzenbedarfsberechnungen durchführen;
+- – Saatgut- und Pflanzenbedarfsberechnungen durchführen;
 
-- - bodenpflegende Maßnahmen ausführen;
+- – bodenpflegende Maßnahmen ausführen;
 
-- - Hügel- und Hausgartenbeete anlegen;
+- – Hügel- und Hausgartenbeete anlegen;
 
-- - Jungpflanzen von der Aussaat bzw. vegetativen Vermehrung bis zur Auspflanzung kultivieren;
+- – Jungpflanzen von der Aussaat bzw. vegetativen Vermehrung bis zur Auspflanzung kultivieren;
 
-- - alle erforderlichen Kulturpflegemaßnahmen bis zur Ernte der Kulturen durchführen;
+- – alle erforderlichen Kulturpflegemaßnahmen bis zur Ernte der Kulturen durchführen;
 
-- - Erntearbeiten ausführen und das Erntegut aufbereiten.
+- – Erntearbeiten ausführen und das Erntegut aufbereiten.
 
 Bereich Zierpflanzen und biotechnologische Produktion
 
-- - die im Zierpflanzenbau gebräuchlichen Werkzeuge und Geräte verwenden;
+- – die im Zierpflanzenbau gebräuchlichen Werkzeuge und Geräte verwenden;
 
-- - die wirtschaftlich bedeutenden Zierpflanzen erkennen und benennen;
+- – die wirtschaftlich bedeutenden Zierpflanzen erkennen und benennen;
 
-- - Substratmischungen herstellen;
+- – Substratmischungen herstellen;
 
-- - die generative und vegetative Vermehrung von Topf- und Schnittkulturen unter Glas ausführen;
+- – die generative und vegetative Vermehrung von Topf- und Schnittkulturen unter Glas ausführen;
 
-- - Pflegemaßnahmen während der Kulturführung von Topf- und Schnittkulturen unter Glas durchführen;
+- – Pflegemaßnahmen während der Kulturführung von Topf- und Schnittkulturen unter Glas durchführen;
 
-- - Gefäße (Blumenampeln, Balkonkästen) bepflanzen;
+- – Gefäße (Blumenampeln, Balkonkästen) bepflanzen;
 
-- - die Pflege von Hydrokultursystemen durchführen;
+- – die Pflege von Hydrokultursystemen durchführen;
 
-- - die Pflege von Kübelpflanzen durchführen.
+- – die Pflege von Kübelpflanzen durchführen.
 
 Bereich Floristik
 
-- - Materialien technisch und gestalterisch richtig verarbeiten;
+- – Materialien technisch und gestalterisch richtig verarbeiten;
 
-- - die verwendeten Materialien auf ihre ökologische und nachhaltige Produktion hin überprüfen;
+- – die verwendeten Materialien auf ihre ökologische und nachhaltige Produktion hin überprüfen;
 
-- - die zu verarbeitenden Pflanzen benennen;
+- – die zu verarbeitenden Pflanzen benennen;
 
-- - Gestaltungsarten erkennen und entsprechend einsetzen;
+- – Gestaltungsarten erkennen und entsprechend einsetzen;
 
-- - Bewegungsformen des zu verarbeitenden Materials korrekt platzieren;
+- – Bewegungsformen des zu verarbeitenden Materials korrekt platzieren;
 
-- - die zur Verarbeitung erforderlichen Geräte fachgerecht bedienen;
+- – die zur Verarbeitung erforderlichen Geräte fachgerecht bedienen;
 
-- - Blumensträuße (dekorativ, formal-linear, reduziert), Tischgestecke und Kränze anfertigen;
+- – Blumensträuße (dekorativ, formal-linear, reduziert), Tischgestecke und Kränze anfertigen;
 
-- - Räumlichkeiten saisonal und anlassbezogen dekorieren;
+- – Räumlichkeiten saisonal und anlassbezogen dekorieren;
 
-- - Schalen und Gefäße bepflanzen;
+- – Schalen und Gefäße bepflanzen;
 
-- - Gestecke für Feste und Bälle anfertigen;
+- – Gestecke für Feste und Bälle anfertigen;
 
-- - die besondere Bedeutung der psychologischen Wirkung von Farben in den Werkstücken berücksichtigen;
+- – die besondere Bedeutung der psychologischen Wirkung von Farben in den Werkstücken berücksichtigen;
 
-- - Werkstücke ansprechend präsentieren;
+- – Werkstücke ansprechend präsentieren;
 
-- - das in der Natur Wahrgenommene in die Werkstücke einfließen lassen bzw. integrieren.
+- – das in der Natur Wahrgenommene in die Werkstücke einfließen lassen bzw. integrieren.
 
 ### Lehrstoff:
 
@@ -1928,63 +1934,63 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gemüsebau und biologische Produktion
 
-- - die im Gemüsebau gebräuchlichen Werkzeuge und Geräte verwenden;
+- – die im Gemüsebau gebräuchlichen Werkzeuge und Geräte verwenden;
 
-- - einfache Kulturfolgepläne erstellen;
+- – einfache Kulturfolgepläne erstellen;
 
-- - Saatgut- und Pflanzenbedarfsberechnungen durchführen;
+- – Saatgut- und Pflanzenbedarfsberechnungen durchführen;
 
-- - bodenpflegende Maßnahmen ausführen;
+- – bodenpflegende Maßnahmen ausführen;
 
-- - Hügel- und Hausgartenbeete anlegen;
+- – Hügel- und Hausgartenbeete anlegen;
 
-- - Jungpflanzen von der Aussaat bzw. vegetativen Vermehrung bis zur Auspflanzung kultivieren;
+- – Jungpflanzen von der Aussaat bzw. vegetativen Vermehrung bis zur Auspflanzung kultivieren;
 
-- - alle erforderlichen Kulturpflegemaßnahmen bis zur Ernte der Kulturen durchführen;
+- – alle erforderlichen Kulturpflegemaßnahmen bis zur Ernte der Kulturen durchführen;
 
-- - Erntearbeiten ausführen und das Erntegut aufbereiten;
+- – Erntearbeiten ausführen und das Erntegut aufbereiten;
 
-- - die unterschiedlichen Absatzwege beschreiben.
+- – die unterschiedlichen Absatzwege beschreiben.
 
 Bereich Zierpflanzen und biotechnologische Produktion
 
-- - die im Zierpflanzenbau gebräuchlichen Werkzeuge und Geräte verwenden;
+- – die im Zierpflanzenbau gebräuchlichen Werkzeuge und Geräte verwenden;
 
-- - die wirtschaftlich bedeutenden Zierpflanzen erkennen und benennen;
+- – die wirtschaftlich bedeutenden Zierpflanzen erkennen und benennen;
 
-- - Substratmischungen herstellen;
+- – Substratmischungen herstellen;
 
-- - Pflegemaßnahmen während der Kulturführung von Topf- und Schnittkulturen unter Glas durchführen;
+- – Pflegemaßnahmen während der Kulturführung von Topf- und Schnittkulturen unter Glas durchführen;
 
-- - Gefäße (Blumenampeln, Balkonkästen) bepflanzen;
+- – Gefäße (Blumenampeln, Balkonkästen) bepflanzen;
 
-- - die Pflege von Kübelpflanzen durchführen.
+- – die Pflege von Kübelpflanzen durchführen.
 
 Bereich Floristik
 
-- - Materialien technisch und gestalterisch richtig verarbeiten;
+- – Materialien technisch und gestalterisch richtig verarbeiten;
 
-- - die zu verarbeitenden Pflanzen benennen;
+- – die zu verarbeitenden Pflanzen benennen;
 
-- - Gestaltungsarten erkennen und entsprechend einsetzen;
+- – Gestaltungsarten erkennen und entsprechend einsetzen;
 
-- - Bewegungsformen des zu verarbeitenden Materials korrekt platzieren;
+- – Bewegungsformen des zu verarbeitenden Materials korrekt platzieren;
 
-- - die zur Verarbeitung erforderlichen Geräte fachgerecht bedienen;
+- – die zur Verarbeitung erforderlichen Geräte fachgerecht bedienen;
 
-- - Blumensträuße (dekorativ, formal-linear, reduziert), Tischgestecke und Kränze anfertigen;
+- – Blumensträuße (dekorativ, formal-linear, reduziert), Tischgestecke und Kränze anfertigen;
 
-- - Räumlichkeiten saisonal und anlassbezogen dekorieren;
+- – Räumlichkeiten saisonal und anlassbezogen dekorieren;
 
-- - Schalen und Gefäße bepflanzen;
+- – Schalen und Gefäße bepflanzen;
 
-- - Brautsträuße binden und wattieren;
+- – Brautsträuße binden und wattieren;
 
-- - die besondere Bedeutung der psychologischen Wirkung von Farben in den Werkstücken berücksichtigen;
+- – die besondere Bedeutung der psychologischen Wirkung von Farben in den Werkstücken berücksichtigen;
 
-- - Werkstücke ansprechend präsentieren;
+- – Werkstücke ansprechend präsentieren;
 
-- - das in der Natur Wahrgenommene in die Werkstücke einfließen lassen bzw. integrieren.
+- – das in der Natur Wahrgenommene in die Werkstücke einfließen lassen bzw. integrieren.
 
 ### Lehrstoff:
 
@@ -2010,35 +2016,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzen und biotechnologische Produktion
 
-- - unterschiedliche Frischhaltemittel anwenden und deren Einfluss auf Schnittblumen beurteilen;
+- – unterschiedliche Frischhaltemittel anwenden und deren Einfluss auf Schnittblumen beurteilen;
 
-- - qualitätserhaltende Maßnahmen an Schnittblumen praktisch anwenden;
+- – qualitätserhaltende Maßnahmen an Schnittblumen praktisch anwenden;
 
-- - Zimmerpflanzen für erdelose Kulturverfahren vermehren;
+- – Zimmerpflanzen für erdelose Kulturverfahren vermehren;
 
-- - Kulturmaßnahmen an diversen Sonderkulturen durchführen und beurteilen.
+- – Kulturmaßnahmen an diversen Sonderkulturen durchführen und beurteilen.
 
 Bereich Technik und Energie
 
-- - Kleinmaschinen und Geräte des Gartenbaus in Betrieb nehmen;
+- – Kleinmaschinen und Geräte des Gartenbaus in Betrieb nehmen;
 
-- - einfache Montage-, Wartungs- und Reparaturarbeiten durchführen;
+- – einfache Montage-, Wartungs- und Reparaturarbeiten durchführen;
 
-- - Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Kleinmaschinen nachvollziehen;
+- – Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Kleinmaschinen nachvollziehen;
 
-- - Kleinmaschinen und Geräte des Gartenbaus hinsichtlich Eignung beurteilen.
+- – Kleinmaschinen und Geräte des Gartenbaus hinsichtlich Eignung beurteilen.
 
 Bereich Pflanzenschutz
 
-- - Pflanzenschutzmittel sachkundig und nach Gebrauchsanweisung einsetzen;
+- – Pflanzenschutzmittel sachkundig und nach Gebrauchsanweisung einsetzen;
 
-- - technische Geräte zur Ausbringung von Pflanzenschutzmitteln auswählen, sachgerecht einsetzen, reinigen und ordnungsgemäß lagern;
+- – technische Geräte zur Ausbringung von Pflanzenschutzmitteln auswählen, sachgerecht einsetzen, reinigen und ordnungsgemäß lagern;
 
-- - wichtige und gesetzlich vorgeschriebene Schutzmaßnahmen zur Vermeidung gesundheitlicher Gefahren anwenden und die benötigte persönliche Schutzkleidung einschließlich Atemschutztechnik sachgerecht einsetzen, reinigen und lagern oder der schadlosen Entsorgung zuführen;
+- – wichtige und gesetzlich vorgeschriebene Schutzmaßnahmen zur Vermeidung gesundheitlicher Gefahren anwenden und die benötigte persönliche Schutzkleidung einschließlich Atemschutztechnik sachgerecht einsetzen, reinigen und lagern oder der schadlosen Entsorgung zuführen;
 
-- - Pflanzenschutzmittelreste und leere Gebinde fachgerecht handhaben und bis zur Entsorgung ordnungsgemäß zwischenlagern;
+- – Pflanzenschutzmittelreste und leere Gebinde fachgerecht handhaben und bis zur Entsorgung ordnungsgemäß zwischenlagern;
 
-- - wichtige und gesetzlich vorgeschriebene Maßnahmen zur Risikominimierung für Menschen, Nichtzielorganismen und Umwelt anwenden.
+- – wichtige und gesetzlich vorgeschriebene Maßnahmen zur Risikominimierung für Menschen, Nichtzielorganismen und Umwelt anwenden.
 
 ### Lehrstoff:
 
@@ -2062,31 +2068,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zierpflanzen und biotechnologische Produktion
 
-- - Kulturmaßnahmen an diversen Sonderkulturen durchführen und beurteilen;
+- – Kulturmaßnahmen an diversen Sonderkulturen durchführen und beurteilen;
 
-- - Zierpflanzen in erdelosen Substraten kultivieren und pflegen.
+- – Zierpflanzen in erdelosen Substraten kultivieren und pflegen.
 
 Bereich Technik und Energie
 
-- - Kleinmaschinen und Geräte des Gartenbaus in Betrieb nehmen;
+- – Kleinmaschinen und Geräte des Gartenbaus in Betrieb nehmen;
 
-- - einfache Montage-, Wartungs- und Reparaturarbeiten durchführen;
+- – einfache Montage-, Wartungs- und Reparaturarbeiten durchführen;
 
-- - Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Kleinmaschinen nachvollziehen;
+- – Funktionen und Arbeitsweisen der im Erwerbsgartenbau gebräuchlichen Kleinmaschinen nachvollziehen;
 
-- - Kleinmaschinen und Geräte des Gartenbaus hinsichtlich Eignung beurteilen.
+- – Kleinmaschinen und Geräte des Gartenbaus hinsichtlich Eignung beurteilen.
 
 Bereich Pflanzenschutz
 
-- - Pflanzenschutzmittel sachkundig und nach Gebrauchsanweisung einsetzen;
+- – Pflanzenschutzmittel sachkundig und nach Gebrauchsanweisung einsetzen;
 
-- - Nützlinge sachkundig ausbringen bzw. fördern;
+- – Nützlinge sachkundig ausbringen bzw. fördern;
 
-- - Pflanzenstärkungsmittel sachkundig anwenden;
+- – Pflanzenstärkungsmittel sachkundig anwenden;
 
-- - aufgrund der technischen Unterlagen, Prüfberichte und -plaketten die Notwendigkeit der gesetzlich vorgeschriebenen Geräteüberprüfung erkennen, die Gültigkeit der Prüfplakette feststellen und vorgesehene Maßnahmen der geltenden Geräteüberprüfungsverordnungen veranlassen;
+- – aufgrund der technischen Unterlagen, Prüfberichte und -plaketten die Notwendigkeit der gesetzlich vorgeschriebenen Geräteüberprüfung erkennen, die Gültigkeit der Prüfplakette feststellen und vorgesehene Maßnahmen der geltenden Geräteüberprüfungsverordnungen veranlassen;
 
-- - alle durchgeführten Pflanzenschutzmaßnahmen lückenlos und vollständig vorschriftsgemäß dokumentieren und das Dokument ordnungsgemäß aufbewahren.
+- – alle durchgeführten Pflanzenschutzmaßnahmen lückenlos und vollständig vorschriftsgemäß dokumentieren und das Dokument ordnungsgemäß aufbewahren.
 
 ### Lehrstoff:
 
@@ -2138,23 +2144,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Güterversand
 
-- - die gebräuchlichen Verpackungsmaterialien nach ihren Einsatzmöglichkeiten, Kosten und Umweltverträglichkeit beurteilen;
+- – die gebräuchlichen Verpackungsmaterialien nach ihren Einsatzmöglichkeiten, Kosten und Umweltverträglichkeit beurteilen;
 
-- - die zur Verfügung stehenden Transportsysteme vergleichen und nach Einsatzmöglichkeiten, Kosten und Umweltverträglichkeit prüfen;
+- – die zur Verfügung stehenden Transportsysteme vergleichen und nach Einsatzmöglichkeiten, Kosten und Umweltverträglichkeit prüfen;
 
-- - Liefertouren nach ökonomischen und ökologischen Gesichtspunkten anhand praktischer Beispiele entwerfen.
+- – Liefertouren nach ökonomischen und ökologischen Gesichtspunkten anhand praktischer Beispiele entwerfen.
 
 Bereich Güterannahme und -lagerung
 
-- - Lieferdokumente und Codesysteme identifizieren;
+- – Lieferdokumente und Codesysteme identifizieren;
 
-- - die relevanten Pfandsysteme benennen;
+- – die relevanten Pfandsysteme benennen;
 
-- - das Verhalten bei Lieferbeanstandungen darstellen;
+- – das Verhalten bei Lieferbeanstandungen darstellen;
 
-- - die Funktionsweisen der fahrerlosen Fördersysteme sowie der Transport- und Ladefahrzeuge beschreiben und ihr Zusammenspiel im innerbetrieblichen Transport erläutern;
+- – die Funktionsweisen der fahrerlosen Fördersysteme sowie der Transport- und Ladefahrzeuge beschreiben und ihr Zusammenspiel im innerbetrieblichen Transport erläutern;
 
-- - bauliche Vorrichtungen zum Verladen erläutern.
+- – bauliche Vorrichtungen zum Verladen erläutern.
 
 ### Lehrstoff:
 
@@ -2174,25 +2180,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Produktionskostenrechnung und -kalkulation
 
-- - Kostenerfassungsinstrumente für gartenbauliche Betriebe entwickeln und anwenden;
+- – Kostenerfassungsinstrumente für gartenbauliche Betriebe entwickeln und anwenden;
 
-- - Kostenrechnungen für gärtnerische Kulturen und Dienstleistungen erstellen;
+- – Kostenrechnungen für gärtnerische Kulturen und Dienstleistungen erstellen;
 
-- - Kalkulationen für gartenbauliche Kostenträger durchführen und beurteilen;
+- – Kalkulationen für gartenbauliche Kostenträger durchführen und beurteilen;
 
-- - gartenbauspezifische Kalkulationssoftware in Grundzügen anwenden.
+- – gartenbauspezifische Kalkulationssoftware in Grundzügen anwenden.
 
 Bereich Angewandtes Qualitätsmanagement
 
-- - Qualitätsparameter definieren;
+- – Qualitätsparameter definieren;
 
-- - Anforderungen an die qualitative Produktion von gärtnerischen Kulturen eruieren;
+- – Anforderungen an die qualitative Produktion von gärtnerischen Kulturen eruieren;
 
-- - Werkzeuge für das angewandte Qualitätsmanagement gärtnerischer Kulturen selbst erstellen;
+- – Werkzeuge für das angewandte Qualitätsmanagement gärtnerischer Kulturen selbst erstellen;
 
-- - Prozesse für die qualitative Produktion gartenbaulicher Kulturen darstellen und beurteilen;
+- – Prozesse für die qualitative Produktion gartenbaulicher Kulturen darstellen und beurteilen;
 
-- - normgerechte Prozess-Dokumentationen erstellen.
+- – normgerechte Prozess-Dokumentationen erstellen.
 
 ### Lehrstoff:
 
@@ -2214,15 +2220,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Spezieller Gemüsebau
 
-- - alternative Produktions- und Vermarkungskonzepte diskutieren;
+- – alternative Produktions- und Vermarkungskonzepte diskutieren;
 
-- - ausgewählte Qualitätsparameter bei unterschiedlichen Gemüsearten erheben und Ergebnisse interpretieren;
+- – ausgewählte Qualitätsparameter bei unterschiedlichen Gemüsearten erheben und Ergebnisse interpretieren;
 
-- - sensorische Analysemethoden anwenden;
+- – sensorische Analysemethoden anwenden;
 
-- - im Rahmen von Gemüseverkostungen Geschmackswahrnehmungen beschreiben;
+- – im Rahmen von Gemüseverkostungen Geschmackswahrnehmungen beschreiben;
 
-- - Verarbeitungs- und Konservierungstechniken von Gemüseprodukten erklären.
+- – Verarbeitungs- und Konservierungstechniken von Gemüseprodukten erklären.
 
 ### Lehrstoff:
 
@@ -2238,17 +2244,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Gentechnik und Biotechnologie
 
-- - den gentechnischen Einsatz bei gartenbaulichen und landwirtschaftlichen Kulturen erläutern;
+- – den gentechnischen Einsatz bei gartenbaulichen und landwirtschaftlichen Kulturen erläutern;
 
-- - mögliche Risiken transgener Pflanzen aufzeigen;
+- – mögliche Risiken transgener Pflanzen aufzeigen;
 
-- - DNA-Extraktionen eigenständig durchführen und deren Einsatzbereiche aufzeigen;
+- – DNA-Extraktionen eigenständig durchführen und deren Einsatzbereiche aufzeigen;
 
-- - ausgewählte biotechnologische Verfahren praktisch anwenden;
+- – ausgewählte biotechnologische Verfahren praktisch anwenden;
 
-- - über den weltweiten Einsatz gentechnisch veränderter Organismen informieren;
+- – über den weltweiten Einsatz gentechnisch veränderter Organismen informieren;
 
-- - die rechtliche Situation zur Herstellung und Freisetzung gentechnisch veränderter Organismen in Österreich darlegen und mit anderen Staaten vergleichen.
+- – die rechtliche Situation zur Herstellung und Freisetzung gentechnisch veränderter Organismen in Österreich darlegen und mit anderen Staaten vergleichen.
 
 ### Lehrstoff:
 

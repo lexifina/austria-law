@@ -14,7 +14,7 @@
 
 | I. | II. | III. | IV. | V. |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 |
+| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 |
 
 | 2. | Gesellschaft und Recht |
 
@@ -138,6 +138,8 @@ _____________________________
 
 10 Als Kurs für einen oder mehrere Jahrgänge – jedoch jeweils für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres im I. bis IV. Jahrgang. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für jeweils höchstens 16 Unterrichtseinheiten eingerichtet werden, die jeweils innerhalb möglichst kurzer Zeit anzusetzen sind.
 
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 ### II. ALLGEMEINES BILDUNGSZIEL, DIDAKTISCHE GRUNDSÄTZE, SCHULAUTONOME LEHRPLANBESTIMMUNGEN UND LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
@@ -147,6 +149,10 @@ Siehe Anlage 1.
 ### A. Pflichtgegenstände
 
 ### 2. GESELLSCHAFT UND RECHT
+
+## 1. ETHIK
+
+Siehe Anlage 1.
 
 ### 2.1 GESCHICHTE UND POLITISCHE BILDUNG, RECHT
 

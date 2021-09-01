@@ -14,7 +14,7 @@
 
 | I. | II. | III. | IV. | V. |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 |
 
 | 2. | Gesellschaft und Recht |
 
@@ -136,6 +136,8 @@ __________________________________
 
 9 Als Kurs für einen oder mehrere Jahrgänge – jedoch jeweils für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres im I. bis IV. Jahrgang. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für jeweils höchstens 16 Unterrichtseinheiten eingerichtet werden, die jeweils innerhalb möglichst kurzer Zeit anzusetzen sind.
 
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 ### II. ALLGEMEINES BILDUNGSZIEL, DIDAKTISCHE GRUNDSÄTZE, SCHULAUTONOME LEHRPLANBESTIMMUNGEN UND LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
@@ -145,6 +147,10 @@ Siehe Anlage 1.
 ### A. Pflichtgegenstände
 
 ### 2. GESELLSCHAFT UND RECHT
+
+## 1. ETHIK
+
+Siehe Anlage 1.
 
 ### 2.1 GESCHICHTE UND POLITISCHE BILDUNG, RECHT
 
@@ -182,19 +188,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Bedeutung der Mikroorganismen
 
-- - die Geschichte der Mikrobiologie und Experimente zur Entdeckung (Pasteur, Koch) wiedergeben;
+- – die Geschichte der Mikrobiologie und Experimente zur Entdeckung (Pasteur, Koch) wiedergeben;
 
-- - Lebensräume von Mikroorganismen beschreiben;
+- – Lebensräume von Mikroorganismen beschreiben;
 
-- - die Wechselbeziehung zu anderen Mikroorganismen, zu Pflanzen, Tieren und Menschen erkennen und deren Bedeutung aufzeigen.
+- – die Wechselbeziehung zu anderen Mikroorganismen, zu Pflanzen, Tieren und Menschen erkennen und deren Bedeutung aufzeigen.
 
 Bereich Systematik der Mikroorganismen
 
-- - die wichtigsten Eigenschaften von Bakterien, Viren, Pilzen, Parasiten, Prionen aufzählen und deren Unterschiede erkennen;
+- – die wichtigsten Eigenschaften von Bakterien, Viren, Pilzen, Parasiten, Prionen aufzählen und deren Unterschiede erkennen;
 
-- - Unterschiede zwischen Pro- und Eukaryoten gegenüberstellen;
+- – Unterschiede zwischen Pro- und Eukaryoten gegenüberstellen;
 
-- - die Stellung der Mikroorganismen im biologischen System erkennen und beurteilen.
+- – die Stellung der Mikroorganismen im biologischen System erkennen und beurteilen.
 
 ### Lehrstoff:
 
@@ -214,19 +220,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Wachstum von Mikroorganismen
 
-- - Entwicklungsbedingungen für Mikroorganismen festlegen und den Einfluss von Nährböden, pH-Wert, Sauerstoff- und Wassergehalt sowie Temperatur erkennen;
+- – Entwicklungsbedingungen für Mikroorganismen festlegen und den Einfluss von Nährböden, pH-Wert, Sauerstoff- und Wassergehalt sowie Temperatur erkennen;
 
-- - Wachstumskurven beurteilen und Teilungsraten berechnen;
+- – Wachstumskurven beurteilen und Teilungsraten berechnen;
 
-- - fördernde und hemmende Faktoren (Antibiotika) erkennen und deren Wirkung verstehen.
+- – fördernde und hemmende Faktoren (Antibiotika) erkennen und deren Wirkung verstehen.
 
 Bereich Vermehrung von Mikroorganismen
 
-- - Vor- und Nachteile der geschlechtlichen und ungeschlechtlichen Vermehrung erkennen;
+- – Vor- und Nachteile der geschlechtlichen und ungeschlechtlichen Vermehrung erkennen;
 
-- - kontinuierliche und diskontinuierliche Kulturen unterscheiden;
+- – kontinuierliche und diskontinuierliche Kulturen unterscheiden;
 
-- - die Fermentationstechnik beschreiben.
+- – die Fermentationstechnik beschreiben.
 
 ### Lehrstoff:
 
@@ -248,19 +254,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Stoffwechsel der Mikroorganismen
 
-- - Atmung und Gärung am Beispiel Metabolismus der Hefe unterscheiden;
+- – Atmung und Gärung am Beispiel Metabolismus der Hefe unterscheiden;
 
-- - Mikroorganismen und deren Stoffwechselleistungen und Wechselbeziehungen in Ökosystemen analysieren und beurteilen;
+- – Mikroorganismen und deren Stoffwechselleistungen und Wechselbeziehungen in Ökosystemen analysieren und beurteilen;
 
-- - technologische Nutzungen von Mikroorganismen in der Lebensmittelproduktion beschreiben und anwenden.
+- – technologische Nutzungen von Mikroorganismen in der Lebensmittelproduktion beschreiben und anwenden.
 
 Bereich Mikroorganismen und Gentechnik
 
-- - Grundlagen der Gentechnik wiedergeben und theoretisch einsetzen;
+- – Grundlagen der Gentechnik wiedergeben und theoretisch einsetzen;
 
-- - bio- und gentechnologische Nutzungen von Mikroorganismen in Medizin und Landwirtschaft beschreiben und bewerten;
+- – bio- und gentechnologische Nutzungen von Mikroorganismen in Medizin und Landwirtschaft beschreiben und bewerten;
 
-- - Chancen und Risiken der Gentechnik erkennen und bewerten.
+- – Chancen und Risiken der Gentechnik erkennen und bewerten.
 
 ### Lehrstoff:
 
@@ -280,19 +286,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Anwendung von Mikroorganismen
 
-- - Mikroorganismen als Pflanzenpathogene, Faktoren des Bodenlebens und Förderer der Nährstoffeffizienz erkennen;
+- – Mikroorganismen als Pflanzenpathogene, Faktoren des Bodenlebens und Förderer der Nährstoffeffizienz erkennen;
 
-- - die Einsatzmöglichkeiten von Mikroorganismen zur Abwasseraufbereitung, Bodensanierung und Kompostierung benennen und eine geeignete Anwendungsmethodik gegenüberstellen;
+- – die Einsatzmöglichkeiten von Mikroorganismen zur Abwasseraufbereitung, Bodensanierung und Kompostierung benennen und eine geeignete Anwendungsmethodik gegenüberstellen;
 
-- - die Stoffkreisläufe und Stoffwechselleistungen der Mikroorganismen für die Erhaltung der Umwelt erkennen.
+- – die Stoffkreisläufe und Stoffwechselleistungen der Mikroorganismen für die Erhaltung der Umwelt erkennen.
 
 Bereich Hygiene
 
-- - HACCP erklären und Maßnahmen setzen;
+- – HACCP erklären und Maßnahmen setzen;
 
-- - Vorkehrungen in Personal- und Betriebshygiene sowie Lebensmittelsicherheit treffen und Empfehlungen aussprechen;
+- – Vorkehrungen in Personal- und Betriebshygiene sowie Lebensmittelsicherheit treffen und Empfehlungen aussprechen;
 
-- - die hygienischen Voraussetzungen für die Lebensmittelerzeugung beurteilen.
+- – die hygienischen Voraussetzungen für die Lebensmittelerzeugung beurteilen.
 
 ### Lehrstoff:
 
@@ -326,21 +332,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau – Kulturmaßnahmen Fruchtfolge
 
-- - die Bedeutung der Fruchtfolge für die Bodenfruchtbarkeit und Pflanzengesundheit erklären;
+- – die Bedeutung der Fruchtfolge für die Bodenfruchtbarkeit und Pflanzengesundheit erklären;
 
-- - die verschiedenen Fruchtfolgesysteme verstehen und erklären.
+- – die verschiedenen Fruchtfolgesysteme verstehen und erklären.
 
 Bereich Pflanzenbau – Kulturmaßnahmen Pflanzenernährung und Düngung
 
-- - die Bedeutung der verschiedenen Pflanzennährstoffe erklären und ihre Dynamik im Boden beschreiben;
+- – die Bedeutung der verschiedenen Pflanzennährstoffe erklären und ihre Dynamik im Boden beschreiben;
 
-- - die grundlegenden Maßnahmen der Düngung beschreiben und erklären.
+- – die grundlegenden Maßnahmen der Düngung beschreiben und erklären.
 
 Bereich Pflanzenbau – Kulturmaßnahmen Pflanzenschutz
 
-- - die wichtigsten Krankheiten, Schädlinge und Schadpflanzen identifizieren und Strategien zu deren Vorbeugung und Regulierung unter Einbeziehung ökologischer und ökonomischer Kriterien sowie rechtlicher Bestimmungen umsetzen;
+- – die wichtigsten Krankheiten, Schädlinge und Schadpflanzen identifizieren und Strategien zu deren Vorbeugung und Regulierung unter Einbeziehung ökologischer und ökonomischer Kriterien sowie rechtlicher Bestimmungen umsetzen;
 
-- - die Auswirkungen unterschiedlicher Pflanzenschutzmaßnahmen abschätzen und Pflanzenschutzmittel sachkundig anwenden.
+- – die Auswirkungen unterschiedlicher Pflanzenschutzmaßnahmen abschätzen und Pflanzenschutzmittel sachkundig anwenden.
 
 ### Lehrstoff:
 
@@ -364,27 +370,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau – Kulturmaßnahmen Pflanzenschutz
 
-- - die wichtigsten Krankheiten, Schädlinge und Schadpflanzen identifizieren und Strategien zu deren Vorbeugung und Regulierung unter Einbeziehung ökologischer und ökonomischer Kriterien sowie rechtlicher Bestimmungen umsetzen;
+- – die wichtigsten Krankheiten, Schädlinge und Schadpflanzen identifizieren und Strategien zu deren Vorbeugung und Regulierung unter Einbeziehung ökologischer und ökonomischer Kriterien sowie rechtlicher Bestimmungen umsetzen;
 
-- - die Auswirkungen unterschiedlicher Pflanzenschutzmaßnahmen abschätzen und Pflanzenschutzmittel sachkundig anwenden.
+- – die Auswirkungen unterschiedlicher Pflanzenschutzmaßnahmen abschätzen und Pflanzenschutzmittel sachkundig anwenden.
 
 Bereich Pflanzenbau – Kulturmaßnahmen Saatgut
 
-- - standortspezifisch die richtige Kultur und Sorte auswählen sowie die Saatgutmenge berechnen;
+- – standortspezifisch die richtige Kultur und Sorte auswählen sowie die Saatgutmenge berechnen;
 
-- - einfache Saatgutuntersuchungen und den Anbau sachgerecht durchführen;
+- – einfache Saatgutuntersuchungen und den Anbau sachgerecht durchführen;
 
-- - die Sortenzulassung und Saatgutproduktion beschreiben.
+- – die Sortenzulassung und Saatgutproduktion beschreiben.
 
 Bereich Landwirtschaftliche Arbeits- und Produktionsverfahren – Pflanzenproduktion Ackerkulturen
 
-- - die allgemeinen Produktionsverfahren von Getreide und Hackfrüchten darstellen und analysieren.
+- – die allgemeinen Produktionsverfahren von Getreide und Hackfrüchten darstellen und analysieren.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher Produkte
 
-- - die allgemeinen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen Lebens- und Futtermitteln darstellen und deren Verwendung erläutern;
+- – die allgemeinen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen Lebens- und Futtermitteln darstellen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten pflanzlichen Produkte benennen, erfassen, dokumentieren, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
+- – konkrete Qualitätsparameter der wichtigsten pflanzlichen Produkte benennen, erfassen, dokumentieren, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
 
 ### Lehrstoff:
 
@@ -414,15 +420,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Landwirtschaftliche Arbeits- und Produktionsverfahren – Pflanzenproduktion Ackerkulturen und Grünland
 
-- - die allgemeinen Produktionsverfahren von Getreide und Hackfrüchten darstellen und analysieren;
+- – die allgemeinen Produktionsverfahren von Getreide und Hackfrüchten darstellen und analysieren;
 
-- - die Grundsätze der Grünlandbewirtschaftung als Basis für die Produktion von tierischen Lebensmitteln beschreiben und erklären.
+- – die Grundsätze der Grünlandbewirtschaftung als Basis für die Produktion von tierischen Lebensmitteln beschreiben und erklären.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher Produkte
 
-- - die allgemeinen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen Lebens- und Futtermitteln darstellen und deren Verwendung erläutern;
+- – die allgemeinen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen Lebens- und Futtermitteln darstellen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten pflanzlichen Produkte benennen, erfassen, dokumentieren, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
+- – konkrete Qualitätsparameter der wichtigsten pflanzlichen Produkte benennen, erfassen, dokumentieren, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
 
 ### Lehrstoff:
 
@@ -442,23 +448,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Landwirtschaftliche Arbeits- und Produktionsverfahren – Ackerkulturen und Grünland
 
-- - die allgemeinen Produktionsverfahren von Getreide und Hackfrüchten darstellen und analysieren;
+- – die allgemeinen Produktionsverfahren von Getreide und Hackfrüchten darstellen und analysieren;
 
-- - die Grundsätze der Grünlandbewirtschaftung als Basis für die Produktion von tierischen Lebensmitteln beschreiben und erklären.
+- – die Grundsätze der Grünlandbewirtschaftung als Basis für die Produktion von tierischen Lebensmitteln beschreiben und erklären.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher Produkte
 
-- - die allgemeinen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen Lebens- und Futtermitteln darstellen und deren Verwendung erläutern;
+- – die allgemeinen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen Lebens- und Futtermitteln darstellen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten pflanzlichen Produkte benennen, erfassen, dokumentieren, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
+- – konkrete Qualitätsparameter der wichtigsten pflanzlichen Produkte benennen, erfassen, dokumentieren, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
 
 Bereich Grundlagen der biologischen Pflanzenproduktion
 
-- - Grundsätze des Biolandbaus beschreiben, bewerten und situationsbezogen anwenden;
+- – Grundsätze des Biolandbaus beschreiben, bewerten und situationsbezogen anwenden;
 
-- - Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen;
+- – Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen;
 
-- - Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
+- – Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
 
 ### Lehrstoff:
 
@@ -484,15 +490,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Nutztierhaltung
 
-- - physiologische Vorgänge bei Tieren erklären;
+- – physiologische Vorgänge bei Tieren erklären;
 
-- - Aufbau und Wirkungsweise des Verdauungssystems aufzeigen;
+- – Aufbau und Wirkungsweise des Verdauungssystems aufzeigen;
 
-- - Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
+- – Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
 
-- - die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
+- – die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
 
-- - tiergerechte Futterrationen erstellen bzw. beurteilen.
+- – tiergerechte Futterrationen erstellen bzw. beurteilen.
 
 ### Lehrstoff:
 
@@ -508,31 +514,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Nutztierhaltung
 
-- - die Grundlagen der Vererbung benennen, erklären und situationsbezogen anwenden;
+- – die Grundlagen der Vererbung benennen, erklären und situationsbezogen anwenden;
 
-- - auf Grund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
+- – auf Grund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
 
-- - Ergebnisse der Zuchtwertschätzung und Tierbeurteilung interpretieren und einen Anpaarungsplan erstellen;
+- – Ergebnisse der Zuchtwertschätzung und Tierbeurteilung interpretieren und einen Anpaarungsplan erstellen;
 
-- - die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - die tierschutzgerechte Schlachtung beschreiben und erklären;
+- – die tierschutzgerechte Schlachtung beschreiben und erklären;
 
-- - verschiedene Haltungssysteme nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen.
+- – verschiedene Haltungssysteme nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen.
 
 Bereich Landwirtschaftliche Arbeits- und Produktionsverfahren – Tierproduktion
 
-- - unterschiedliche tierische Produktionsverfahren beschreiben;
+- – unterschiedliche tierische Produktionsverfahren beschreiben;
 
-- - Produktionsverfahren unter Berücksichtigung der Tiergerechtheit und der wirtschaftlichen und rechtlichen Rahmenbedingungen beurteilen und planen;
+- – Produktionsverfahren unter Berücksichtigung der Tiergerechtheit und der wirtschaftlichen und rechtlichen Rahmenbedingungen beurteilen und planen;
 
 Bereich Be- und Verarbeitung sowie Verwendung tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von tierischen Produkten darstellen, durchführen und deren Verwendung erläutern;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von tierischen Produkten darstellen, durchführen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
+- – konkrete Qualitätsparameter der wichtigsten tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
 
-- - sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
+- – sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
 
 ### Lehrstoff:
 
@@ -558,25 +564,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Nutztierhaltung
 
-- - den Gesundheitszustand von Tieren beurteilen und gegebenenfalls die entsprechenden Maßnahmen setzen und vorbeugen;
+- – den Gesundheitszustand von Tieren beurteilen und gegebenenfalls die entsprechenden Maßnahmen setzen und vorbeugen;
 
-- - Krankheiten, Stoffwechselstörungen, Mangelerscheinungen, Technopathien und einen Parasitenbefall erkennen und gegebenenfalls entsprechende Maßnahmen setzen und vorbeugen;
+- – Krankheiten, Stoffwechselstörungen, Mangelerscheinungen, Technopathien und einen Parasitenbefall erkennen und gegebenenfalls entsprechende Maßnahmen setzen und vorbeugen;
 
-- - situationsbezogen die passenden Pflegemaßnahmen durchführen.
+- – situationsbezogen die passenden Pflegemaßnahmen durchführen.
 
 Bereich Landwirtschaftliche Arbeits- und Produktionsverfahren – Tierproduktion
 
-- - unterschiedliche tierische Produktionsverfahren beschreiben;
+- – unterschiedliche tierische Produktionsverfahren beschreiben;
 
-- - Produktionsverfahren unter Berücksichtigung der Tiergerechtheit und der wirtschaftlichen und rechtlichen Rahmenbedingungen beurteilen und planen.
+- – Produktionsverfahren unter Berücksichtigung der Tiergerechtheit und der wirtschaftlichen und rechtlichen Rahmenbedingungen beurteilen und planen.
 
 Bereich Be- und Verarbeitung sowie Verwendung tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von tierischen Produkten darstellen, durchführen und deren Verwendung erläutern;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von tierischen Produkten darstellen, durchführen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
+- – konkrete Qualitätsparameter der wichtigsten tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
 
-- - sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
+- – sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
 
 ### Lehrstoff:
 
@@ -600,25 +606,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Landwirtschaftliche Arbeits- und Produktionsverfahren – Tierproduktion
 
-- - unterschiedliche tierische Produktionsverfahren beschreiben;
+- – unterschiedliche tierische Produktionsverfahren beschreiben;
 
-- - Produktionsverfahren unter Berücksichtigung der Tiergerechtheit und der wirtschaftlichen und rechtlichen Rahmenbedingungen beurteilen und planen.
+- – Produktionsverfahren unter Berücksichtigung der Tiergerechtheit und der wirtschaftlichen und rechtlichen Rahmenbedingungen beurteilen und planen.
 
 Bereich Be- und Verarbeitung sowie Verwendung tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von tierischen Produkten darstellen, durchführen und deren Verwendung erläutern;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von tierischen Produkten darstellen, durchführen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
+- – konkrete Qualitätsparameter der wichtigsten tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
 
-- - sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
+- – sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
 
 Bereich Grundlagen der biologischen Tierproduktion
 
-- - Grundsätze der Bio-Nutztierhaltung beschreiben, bewerten und situationsbezogen anwenden;
+- – Grundsätze der Bio-Nutztierhaltung beschreiben, bewerten und situationsbezogen anwenden;
 
-- - Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen;
+- – Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen;
 
-- - Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
+- – Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
 
 ### Lehrstoff:
 
@@ -648,13 +654,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Boden und Klima
 
-- - Bodeneigenschaften und -funktionen darstellen;
+- – Bodeneigenschaften und -funktionen darstellen;
 
-- - Bodenbestandteile erkennen und die beeinflussenden Faktoren für die Bodenfruchtbarkeit interpretieren;
+- – Bodenbestandteile erkennen und die beeinflussenden Faktoren für die Bodenfruchtbarkeit interpretieren;
 
-- - wichtige Bodentypen und deren Eigenschaften für die landwirtschaftliche Produktion beschreiben und bewerten;
+- – wichtige Bodentypen und deren Eigenschaften für die landwirtschaftliche Produktion beschreiben und bewerten;
 
-- - aus konkreten Bodendaten Schlüsse für die landwirtschaftliche Produktion ziehen.
+- – aus konkreten Bodendaten Schlüsse für die landwirtschaftliche Produktion ziehen.
 
 ### Lehrstoff:
 
@@ -670,11 +676,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Boden und Klima
 
-- - wichtige Bodentypen und deren Eigenschaften für die landwirtschaftliche Produktion beschreiben und bewerten;
+- – wichtige Bodentypen und deren Eigenschaften für die landwirtschaftliche Produktion beschreiben und bewerten;
 
-- - aus konkreten Boden- und Klimadaten Schlüsse für die landwirtschaftliche Produktion ziehen;
+- – aus konkreten Boden- und Klimadaten Schlüsse für die landwirtschaftliche Produktion ziehen;
 
-- - für die landwirtschaftliche Produktion relevante Klimafaktoren erklären und analysieren.
+- – für die landwirtschaftliche Produktion relevante Klimafaktoren erklären und analysieren.
 
 ### Lehrstoff:
 
@@ -692,23 +698,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Kulturmaßnahmen biogener Roh- und Grundstoffe – Bodenbearbeitung
 
-- - die Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte beschreiben;
+- – die Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte beschreiben;
 
-- - situationsbezogen das richtige Bodenbearbeitungssystem wählen.
+- – situationsbezogen das richtige Bodenbearbeitungssystem wählen.
 
 Bereich Luft und Wasser
 
-- - Qualitätsparameter für Luft und Wasser beschreiben;
+- – Qualitätsparameter für Luft und Wasser beschreiben;
 
-- - Rückschlüsse auf die landwirtschaftliche Produktion und die Umwelt treffen;
+- – Rückschlüsse auf die landwirtschaftliche Produktion und die Umwelt treffen;
 
-- - Maßnahmen zur Vermeidung bzw. Verringerung von Schadbelastungen in Luft und Wasser erklären und bewerten.
+- – Maßnahmen zur Vermeidung bzw. Verringerung von Schadbelastungen in Luft und Wasser erklären und bewerten.
 
 Bereich Biodiversität und Genreserven
 
-- - Grundbegriffe und Verfahren der Genetik und Züchtung benennen und sie hinsichtlich nachhaltiger Produktions- und Umweltprozesse beschreiben und beurteilen;
+- – Grundbegriffe und Verfahren der Genetik und Züchtung benennen und sie hinsichtlich nachhaltiger Produktions- und Umweltprozesse beschreiben und beurteilen;
 
-- - allgemeine Maßnahmen der Arterhaltung beschreiben und bewerten.
+- – allgemeine Maßnahmen der Arterhaltung beschreiben und bewerten.
 
 ### Lehrstoff:
 
@@ -732,23 +738,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Biodiversität und Genreserven
 
-- - Grundbegriffe und Verfahren der Genetik und Züchtung benennen und sie hinsichtlich nachhaltiger Produktions- und Umweltprozesse beschreiben und beurteilen;
+- – Grundbegriffe und Verfahren der Genetik und Züchtung benennen und sie hinsichtlich nachhaltiger Produktions- und Umweltprozesse beschreiben und beurteilen;
 
-- - allgemeine Maßnahmen der Arterhaltung beschreiben und bewerten.
+- – allgemeine Maßnahmen der Arterhaltung beschreiben und bewerten.
 
 Bereich Kulturmaßnahmen biogener Roh- und Grundstoffe – Fruchtfolge
 
-- - Grundlagen der Fruchtfolge benennen und erklären;
+- – Grundlagen der Fruchtfolge benennen und erklären;
 
-- - nachhaltige Fruchtfolgen unter spezieller Berücksichtigung von biogenen Roh- und Grundstoffen planen.
+- – nachhaltige Fruchtfolgen unter spezieller Berücksichtigung von biogenen Roh- und Grundstoffen planen.
 
 Bereich Kulturmaßnahmen biogener Roh- und Grundstoffe – Pflanzenernährung und Düngung
 
-- - Grundlagen der Pflanzenernährung und Düngung benennen und erklären;
+- – Grundlagen der Pflanzenernährung und Düngung benennen und erklären;
 
-- - die gebräuchlichsten organischen und anorganischen Düngemittel sowie biogene Reststoffe beschreiben, ökologisch bewerten, sachgerecht behandeln und anwenden;
+- – die gebräuchlichsten organischen und anorganischen Düngemittel sowie biogene Reststoffe beschreiben, ökologisch bewerten, sachgerecht behandeln und anwenden;
 
-- - Düngemaßnahmen erklären und anhand von Nährstoffkreisläufen ökologisch bewerten.
+- – Düngemaßnahmen erklären und anhand von Nährstoffkreisläufen ökologisch bewerten.
 
 ### Lehrstoff:
 
@@ -774,15 +780,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Ackerkulturen
 
-- - die unterschiedlichen nachwachsenden Rohstoffe (NAWAROS) beschreiben und situationsbezogen empfehlen;
+- – die unterschiedlichen nachwachsenden Rohstoffe (NAWAROS) beschreiben und situationsbezogen empfehlen;
 
-- - die Produktionsverfahren der gängigen NAWAROS darstellen und analysieren.
+- – die Produktionsverfahren der gängigen NAWAROS darstellen und analysieren.
 
 Bereich Verarbeitung und Verwertung nachwachsender Rohstoffe
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von NAWAROS darstellen und deren Verwendung erläutern;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von NAWAROS darstellen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten NAWAROS benennen, erfassen, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
+- – konkrete Qualitätsparameter der wichtigsten NAWAROS benennen, erfassen, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
 
 ### Lehrstoff:
 
@@ -802,19 +808,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Ackerkulturen
 
-- - die unterschiedlichen NAWAROS beschreiben und situationsbezogen empfehlen;
+- – die unterschiedlichen NAWAROS beschreiben und situationsbezogen empfehlen;
 
-- - die Produktionsverfahren der gängigen NAWAROS darstellen und analysieren.
+- – die Produktionsverfahren der gängigen NAWAROS darstellen und analysieren.
 
 Bereich Verarbeitung und Verwertung nachwachsender Rohstoffe
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von NAWAROS darstellen und deren Verwendung erläutern;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von NAWAROS darstellen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten NAWAROS benennen, erfassen, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
+- – konkrete Qualitätsparameter der wichtigsten NAWAROS benennen, erfassen, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Grünland
 
-- - die Produktion, Verwendung und Verwertung von Biomasse aus dem Grünland beschreiben, analysieren und verbessern.
+- – die Produktion, Verwendung und Verwertung von Biomasse aus dem Grünland beschreiben, analysieren und verbessern.
 
 ### Lehrstoff:
 
@@ -840,23 +846,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Ackerkulturen
 
-- - die unterschiedlichen NAWAROS beschreiben und situationsbezogen empfehlen;
+- – die unterschiedlichen NAWAROS beschreiben und situationsbezogen empfehlen;
 
-- - die Produktionsverfahren der gängigen NAWAROS darstellen und analysieren.
+- – die Produktionsverfahren der gängigen NAWAROS darstellen und analysieren.
 
 Bereich Verarbeitung und Verwertung nachwachsender Rohstoffe
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von NAWAROS darstellen und deren Verwendung erläutern;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von NAWAROS darstellen und deren Verwendung erläutern;
 
-- - konkrete Qualitätsparameter der wichtigsten NAWAROS benennen, erfassen, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
+- – konkrete Qualitätsparameter der wichtigsten NAWAROS benennen, erfassen, interpretieren und Schlussfolgerungen für die Produktion, Verwendung und Verarbeitung ziehen.
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Grünland
 
-- - die Produktion, Verwendung und Verwertung von Biomasse aus dem Grünland beschreiben, analysieren und verbessern.
+- – die Produktion, Verwendung und Verwertung von Biomasse aus dem Grünland beschreiben, analysieren und verbessern.
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Pflanzenernährung und Düngung
 
-- - unter Einbeziehung der Bodenuntersuchungsergebnisse und rechtlichen Vorgaben eine Nährstoffplanung und Humusbilanzierung für einen Betrieb erstellen und analysieren.
+- – unter Einbeziehung der Bodenuntersuchungsergebnisse und rechtlichen Vorgaben eine Nährstoffplanung und Humusbilanzierung für einen Betrieb erstellen und analysieren.
 
 ### Lehrstoff:
 
@@ -880,11 +886,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Grünland
 
-- - die Produktion, Verwendung und Verwertung von Biomasse aus dem Grünland beschreiben, analysieren und verbessern.
+- – die Produktion, Verwendung und Verwertung von Biomasse aus dem Grünland beschreiben, analysieren und verbessern.
 
 Bereich Arbeits- und Produktionsverfahren nachwachsender Rohstoffe – Pflanzenernährung und Düngung
 
-- - unter Einbeziehung der Bodenuntersuchungsergebnisse und rechtlichen Vorgaben eine Nährstoffplanung und Humusbilanzierung für einen Betrieb erstellen und analysieren.
+- – unter Einbeziehung der Bodenuntersuchungsergebnisse und rechtlichen Vorgaben eine Nährstoffplanung und Humusbilanzierung für einen Betrieb erstellen und analysieren.
 
 ### Lehrstoff:
 
@@ -910,25 +916,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Hydrologie und Hydrografie
 
-- - den Wasserkreislauf darstellen und Wasservorkommen vergleichen und einander gegenüberstellen;
+- – den Wasserkreislauf darstellen und Wasservorkommen vergleichen und einander gegenüberstellen;
 
-- - gewässerkundliche Messeinrichtungen der Hydrografie beschreiben und hydrografische Kenngrößen interpretieren;
+- – gewässerkundliche Messeinrichtungen der Hydrografie beschreiben und hydrografische Kenngrößen interpretieren;
 
-- - wichtige wasserrechtliche Sachverhalte beschreiben.
+- – wichtige wasserrechtliche Sachverhalte beschreiben.
 
 Bereich Hydrobiologie
 
-- - ökologische Grundbegriffe und ökologische Zusammenhänge von Gewässern wiedergeben und beurteilen;
+- – ökologische Grundbegriffe und ökologische Zusammenhänge von Gewässern wiedergeben und beurteilen;
 
-- - wichtige Gewässerorganismen erkennen und beschreiben;
+- – wichtige Gewässerorganismen erkennen und beschreiben;
 
-- - Güteklassen von Gewässern erklären und gegenüberstellen sowie anhand spezifischer Organismen Gewässergüteklassen bewerten.
+- – Güteklassen von Gewässern erklären und gegenüberstellen sowie anhand spezifischer Organismen Gewässergüteklassen bewerten.
 
 Bereich Wassernutzung und anthropogene Einflüsse auf die Gewässerökosysteme
 
-- - Herkunft, Qualitätskriterien und Schutzmaßnahmen des Trinkwassers erklären;
+- – Herkunft, Qualitätskriterien und Schutzmaßnahmen des Trinkwassers erklären;
 
-- - Problematik und Möglichkeiten der Brauchwassernutzung erläutern.
+- – Problematik und Möglichkeiten der Brauchwassernutzung erläutern.
 
 ### Lehrstoff:
 
@@ -952,23 +958,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Wassernutzung und anthropogene Einflüsse auf die Gewässerökosysteme
 
-- - Herkunft, Qualitätskriterien und Schutzmaßnahmen des Trinkwassers erklären;
+- – Herkunft, Qualitätskriterien und Schutzmaßnahmen des Trinkwassers erklären;
 
-- - Grundlagen der Hydraulik beschreiben;
+- – Grundlagen der Hydraulik beschreiben;
 
-- - Problematik und Möglichkeiten der Brauchwassernutzung erläutern;
+- – Problematik und Möglichkeiten der Brauchwassernutzung erläutern;
 
-- - das Abwasseraufkommen darstellen und Abwasserbehandlungen erörtern;
+- – das Abwasseraufkommen darstellen und Abwasserbehandlungen erörtern;
 
-- - den Schutzwasserbau beschreiben und dessen ökologische Auswirkungen bewerten und analysieren;
+- – den Schutzwasserbau beschreiben und dessen ökologische Auswirkungen bewerten und analysieren;
 
-- - einfache hydrologische Bemessungswerte (Nieder-, Hochwasser) erklären;
+- – einfache hydrologische Bemessungswerte (Nieder-, Hochwasser) erklären;
 
-- - Typen von Wasserkraftwerken benennen und deren ökologische Auswirkungen erklären;
+- – Typen von Wasserkraftwerken benennen und deren ökologische Auswirkungen erklären;
 
-- - Ursachen, Methoden und Auswirkungen von Be- und Entwässerung beschreiben;
+- – Ursachen, Methoden und Auswirkungen von Be- und Entwässerung beschreiben;
 
-- - die ökologische Bedeutung von Beschneiungsanlagen darstellen und beurteilen.
+- – die ökologische Bedeutung von Beschneiungsanlagen darstellen und beurteilen.
 
 ### Lehrstoff:
 
@@ -986,33 +992,33 @@ Die Schülerinnen und Schüler können im
 
 Bereich Wassernutzung und anthropogene Einflüsse auf die Gewässerökosysteme
 
-- - Herkunft, Qualitätskriterien und Schutzmaßnahmen des Trinkwassers erklären;
+- – Herkunft, Qualitätskriterien und Schutzmaßnahmen des Trinkwassers erklären;
 
-- - Grundlagen der Hydraulik beschreiben;
+- – Grundlagen der Hydraulik beschreiben;
 
-- - Problematik und Möglichkeiten der Brauchwassernutzung erläutern;
+- – Problematik und Möglichkeiten der Brauchwassernutzung erläutern;
 
-- - das Abwasseraufkommen darstellen und Abwasserbehandlungen erörtern;
+- – das Abwasseraufkommen darstellen und Abwasserbehandlungen erörtern;
 
-- - den Schutzwasserbau beschreiben und dessen ökologische Auswirkungen bewerten und analysieren;
+- – den Schutzwasserbau beschreiben und dessen ökologische Auswirkungen bewerten und analysieren;
 
-- - Typen von Wasserkraftwerken benennen und deren ökologische Auswirkungen erklären;
+- – Typen von Wasserkraftwerken benennen und deren ökologische Auswirkungen erklären;
 
-- - Ursachen, Methoden und Auswirkungen von Be- und Entwässerung beschreiben;
+- – Ursachen, Methoden und Auswirkungen von Be- und Entwässerung beschreiben;
 
-- - die ökologische Bedeutung von Beschneiungsanlagen darstellen und beurteilen.
+- – die ökologische Bedeutung von Beschneiungsanlagen darstellen und beurteilen.
 
 Bereich Klimatologie
 
-- - die Begriffe Wetter und Klima richtig einordnen, Grundbegriffe beschreiben und Messmethoden erklären;
+- – die Begriffe Wetter und Klima richtig einordnen, Grundbegriffe beschreiben und Messmethoden erklären;
 
-- - die Klimaentwicklung in der Vergangenheit diskutieren und interpretieren;
+- – die Klimaentwicklung in der Vergangenheit diskutieren und interpretieren;
 
-- - Klimaeinflüsse und Regelkreise erklären und Klimazonen beschreiben, lokalisieren und vergleichen.
+- – Klimaeinflüsse und Regelkreise erklären und Klimazonen beschreiben, lokalisieren und vergleichen.
 
 Bereich Klimawandel
 
-- - aktuelle Einflussfaktoren des Klimawandels charakterisieren und beurteilen.
+- – aktuelle Einflussfaktoren des Klimawandels charakterisieren und beurteilen.
 
 ### Lehrstoff:
 
@@ -1036,15 +1042,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Klimawandel
 
-- - aktuelle Einflussfaktoren des Klimawandels charakterisieren und beurteilen;
+- – aktuelle Einflussfaktoren des Klimawandels charakterisieren und beurteilen;
 
-- - Klimamodelle und wirksame Regelkreise erklären;
+- – Klimamodelle und wirksame Regelkreise erklären;
 
-- - Auswirkungen des Klimawandels auf das Ökosystem Erde erarbeiten, die Konsequenzen für den Menschen erläutern und Anpassungen an den Klimawandel darlegen, diskutieren und hinterfragen.
+- – Auswirkungen des Klimawandels auf das Ökosystem Erde erarbeiten, die Konsequenzen für den Menschen erläutern und Anpassungen an den Klimawandel darlegen, diskutieren und hinterfragen.
 
 Bereich Klimaschutz
 
-- - globale und lokale Schutzmaßnahmen des Klimas beurteilen und erarbeiten.
+- – globale und lokale Schutzmaßnahmen des Klimas beurteilen und erarbeiten.
 
 ### Lehrstoff:
 
@@ -1070,11 +1076,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundbegriffe und rechtliche Grundlagen
 
-- - Kennzahlen des österreichischen Waldes benennen;
+- – Kennzahlen des österreichischen Waldes benennen;
 
-- - ausgewählte Kapitel aus dem Forstgesetz wiedergeben;
+- – ausgewählte Kapitel aus dem Forstgesetz wiedergeben;
 
-- - ökologisch und wirtschaftlich wichtige Wirtschaftsbaumarten erkennen und beschreiben.
+- – ökologisch und wirtschaftlich wichtige Wirtschaftsbaumarten erkennen und beschreiben.
 
 ### Lehrstoff:
 
@@ -1090,17 +1096,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Waldpflege und Nutzung
 
-- - Bestandesentwicklungsphasen bzw. -stufen erkennen;
+- – Bestandesentwicklungsphasen bzw. -stufen erkennen;
 
-- - Maßnahmenplanung für unterschiedliche Bestandesentwicklungsphasen bzw. -stufen festlegen;
+- – Maßnahmenplanung für unterschiedliche Bestandesentwicklungsphasen bzw. -stufen festlegen;
 
-- - Betriebs- und Hiebformen unterscheiden.
+- – Betriebs- und Hiebformen unterscheiden.
 
 Bereich Forstschutz
 
-- - relevante Forstschäden erkennen;
+- – relevante Forstschäden erkennen;
 
-- - entsprechende Schutzmaßnahmen planen.
+- – entsprechende Schutzmaßnahmen planen.
 
 ### Lehrstoff:
 
@@ -1122,13 +1128,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Forstlicher Straßenbau
 
-- - selbstständig aktuelle forstliche Themenstellungen bearbeiten und bewerten;
+- – selbstständig aktuelle forstliche Themenstellungen bearbeiten und bewerten;
 
-- - Grundzüge des Forststraßenbaus sowie deren Erhaltung erklären und umsetzen.
+- – Grundzüge des Forststraßenbaus sowie deren Erhaltung erklären und umsetzen.
 
 Bereich Holzmarkt
 
-- - kritische Beurteilung des Holzmarktes durchführen und Nutzungschancen erkennen.
+- – kritische Beurteilung des Holzmarktes durchführen und Nutzungschancen erkennen.
 
 ### Lehrstoff:
 
@@ -1148,19 +1154,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Waldpflege und Nutzung
 
-- - Waldbestände taxieren;
+- – Waldbestände taxieren;
 
-- - Waldbestände und -flächen hinsichtlich ihres Wertes einschätzen.
+- – Waldbestände und -flächen hinsichtlich ihres Wertes einschätzen.
 
 Bereich Holzernte
 
-- - die Vorschriften der Unfallverhütung wiedergeben;
+- – die Vorschriften der Unfallverhütung wiedergeben;
 
-- - die wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung erklären;
+- – die wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung erklären;
 
-- - bestandesschonende Holzernteverfahren erläutern;
+- – bestandesschonende Holzernteverfahren erläutern;
 
-- - die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben und deren optimalen Einsatz bei der Waldarbeit planen.
+- – die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben und deren optimalen Einsatz bei der Waldarbeit planen.
 
 ### Lehrstoff:
 
@@ -1184,17 +1190,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Umweltrecht
 
-- - die rechtlichen Rahmenbedingungen des Umweltschutzes in der Land- und Forstwirtschaft benennen und wiedergeben;
+- – die rechtlichen Rahmenbedingungen des Umweltschutzes in der Land- und Forstwirtschaft benennen und wiedergeben;
 
-- - die relevanten Rechtsnormen identifizieren und wiedergeben und in die späteren beruflichen Tätigkeitsfelder integrieren;
+- – die relevanten Rechtsnormen identifizieren und wiedergeben und in die späteren beruflichen Tätigkeitsfelder integrieren;
 
-- - das Beziehungsgefüge zwischen Umweltschutz und Landwirtschaft anhand der Rechtsnormen interpretieren.
+- – das Beziehungsgefüge zwischen Umweltschutz und Landwirtschaft anhand der Rechtsnormen interpretieren.
 
 Bereich Reststoffverwertung in der Landwirtschaft
 
-- - die für die Landwirtschaft relevanten Reststoffe wie Klärschlamm, Kompost, Grünschnitt, Restholz, biogene Nebenprodukte aus Industrie und Gewerbe identifizieren;
+- – die für die Landwirtschaft relevanten Reststoffe wie Klärschlamm, Kompost, Grünschnitt, Restholz, biogene Nebenprodukte aus Industrie und Gewerbe identifizieren;
 
-- - die erforderlichen Rahmenbedingungen im Umgang mit Reststoffen wiedergeben.
+- – die erforderlichen Rahmenbedingungen im Umgang mit Reststoffen wiedergeben.
 
 ### Lehrstoff:
 
@@ -1214,11 +1220,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Emissions- und Immissionsschutz
 
-- - die Entstehung, Quellen, Wirkungsmechanismen und Vermeidungsstrategien von Emissionen identifizieren;
+- – die Entstehung, Quellen, Wirkungsmechanismen und Vermeidungsstrategien von Emissionen identifizieren;
 
-- - die Umweltrelevanz gasförmiger und partikelgetragener Stoffströme bewerten und interpretieren;
+- – die Umweltrelevanz gasförmiger und partikelgetragener Stoffströme bewerten und interpretieren;
 
-- - Vermeidungsstrategien darstellen und erläutern sowie deren Anwendungsbereiche benennen.
+- – Vermeidungsstrategien darstellen und erläutern sowie deren Anwendungsbereiche benennen.
 
 ### Lehrstoff:
 
@@ -1236,11 +1242,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Abfallrecht
 
-- - die Prinzipien, Leitlinien und Ziele der österreichischen Abfallwirtschaft erklären;
+- – die Prinzipien, Leitlinien und Ziele der österreichischen Abfallwirtschaft erklären;
 
-- - das österreichische Abfallwirtschaftsgesetz und seine relevanten Verordnungen und Inhalte erläutern sowie Folgerungen davon ableiten;
+- – das österreichische Abfallwirtschaftsgesetz und seine relevanten Verordnungen und Inhalte erläutern sowie Folgerungen davon ableiten;
 
-- - Abfälle nach Zusammensetzung und Gefährlichkeit klassifizieren.
+- – Abfälle nach Zusammensetzung und Gefährlichkeit klassifizieren.
 
 ### Lehrstoff:
 
@@ -1256,13 +1262,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Abfallrecht
 
-- - betriebliche Abfallwirtschaftskonzepte erstellen, anwenden und fortschreiben;
+- – betriebliche Abfallwirtschaftskonzepte erstellen, anwenden und fortschreiben;
 
-- - die Funktion und Aufgaben einer Abfallbeauftragten bzw. eines Abfallbeauftragten darstellen;
+- – die Funktion und Aufgaben einer Abfallbeauftragten bzw. eines Abfallbeauftragten darstellen;
 
-- - die Tätigkeiten einer Abfallbeauftragten bzw. eines Abfallbeauftragten ausüben;
+- – die Tätigkeiten einer Abfallbeauftragten bzw. eines Abfallbeauftragten ausüben;
 
-- - die Organisation der Abfallwirtschaft darstellen.
+- – die Organisation der Abfallwirtschaft darstellen.
 
 ### Lehrstoff:
 
@@ -1280,19 +1286,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Verarbeitung und Verwertung land- und forstwirtschaftlicher, stofflich bzw. energetisch verwertbarer Biomassen und sonstiger biogener Reststoffe
 
-- - Potenziale neuer Anwendungen erkennen und beschreiben;
+- – Potenziale neuer Anwendungen erkennen und beschreiben;
 
-- - die stoffliche Verwendung beschreiben;
+- – die stoffliche Verwendung beschreiben;
 
-- - die energetische Verwertung darstellen.
+- – die energetische Verwertung darstellen.
 
 Bereich Ökobilanzen
 
-- - Produktionssysteme mit Stoff- und Energiebilanzen (Schwerpunkt Land- und Forstwirtschaft) bewerten und darstellen;
+- – Produktionssysteme mit Stoff- und Energiebilanzen (Schwerpunkt Land- und Forstwirtschaft) bewerten und darstellen;
 
-- - Bewertungsverfahren und Modelle erläutern;
+- – Bewertungsverfahren und Modelle erläutern;
 
-- - Beratungs- und Umsetzungsstrategien vorstellen.
+- – Beratungs- und Umsetzungsstrategien vorstellen.
 
 ### Lehrstoff:
 
@@ -1312,23 +1318,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Verarbeitung und Verwertung land- und forstwirtschaftlicher, stofflich bzw. energetisch verwertbarer Biomassen und sonstiger biogener Reststoffe
 
-- - Potenziale neuer Anwendungen erkennen und beschreiben;
+- – Potenziale neuer Anwendungen erkennen und beschreiben;
 
-- - die stoffliche Verwendung beschreiben;
+- – die stoffliche Verwendung beschreiben;
 
-- - die energetische Verwertung darstellen;
+- – die energetische Verwertung darstellen;
 
-- - technische Zusammenhänge von Produktionsketten erkennen;
+- – technische Zusammenhänge von Produktionsketten erkennen;
 
-- - Rohstoffqualitäten beurteilen.
+- – Rohstoffqualitäten beurteilen.
 
 Bereich Ökobilanzen
 
-- - Produktionssysteme mit Stoff- und Energiebilanzen (Schwerpunkt Land- und Forstwirtschaft) bewerten und darstellen;
+- – Produktionssysteme mit Stoff- und Energiebilanzen (Schwerpunkt Land- und Forstwirtschaft) bewerten und darstellen;
 
-- - Bewertungsverfahren und Modelle erläutern;
+- – Bewertungsverfahren und Modelle erläutern;
 
-- - Beratungs- und Umsetzungsstrategien vorstellen.
+- – Beratungs- und Umsetzungsstrategien vorstellen.
 
 ### Lehrstoff:
 
@@ -1354,49 +1360,49 @@ Die Schülerinnen und Schüler können im
 
 Bereich Mechanik
 
-- - die wesentlichen Größen der Mechanik erklären;
+- – die wesentlichen Größen der Mechanik erklären;
 
-- - einfache statische Berechnungen durchführen;
+- – einfache statische Berechnungen durchführen;
 
-- - wesentliche Begriffe und Methoden der Festigkeitslehre erklären;
+- – wesentliche Begriffe und Methoden der Festigkeitslehre erklären;
 
-- - einfache Festigkeitsberechnungen durchführen.
+- – einfache Festigkeitsberechnungen durchführen.
 
 Bereich Werkstoffkunde
 
-- - die Eigenschaften der zum Einsatz kommenden wesentlichen Werkstoffe erklären;
+- – die Eigenschaften der zum Einsatz kommenden wesentlichen Werkstoffe erklären;
 
-- - den Einsatz verschiedener Werkstoffe anwendungsorientiert beurteilen;
+- – den Einsatz verschiedener Werkstoffe anwendungsorientiert beurteilen;
 
-- - die relevanten Eigenschaften von Treibstoffen und Schmiermitteln erklären und ausgewählte Herstellungsverfahren erläutern;
+- – die relevanten Eigenschaften von Treibstoffen und Schmiermitteln erklären und ausgewählte Herstellungsverfahren erläutern;
 
-- - die Ursachen der Werkstoffzerstörung erklären und Schutzmaßnahmen erläutern.
+- – die Ursachen der Werkstoffzerstörung erklären und Schutzmaßnahmen erläutern.
 
 Bereich Maschinenelemente
 
-- - wesentliche Maschinenelemente darstellen;
+- – wesentliche Maschinenelemente darstellen;
 
-- - grundlegende Berechnungen an Maschinenelementen durchführen.
+- – grundlegende Berechnungen an Maschinenelementen durchführen.
 
 Bereich Elektrik und Elektronik
 
-- - das Zusammenwirken elektrischer und elektronischer Bauelemente darstellen und erläutern;
+- – das Zusammenwirken elektrischer und elektronischer Bauelemente darstellen und erläutern;
 
-- - elektrische Größen messen, berechnen und auswerten.
+- – elektrische Größen messen, berechnen und auswerten.
 
 Bereich Motorentechnik
 
-- - verschiedene Kraftstoffe charakterisieren;
+- – verschiedene Kraftstoffe charakterisieren;
 
-- - die Kenndaten von Motoren interpretieren;
+- – die Kenndaten von Motoren interpretieren;
 
-- - die Arbeitsweise von Motoren erklären;
+- – die Arbeitsweise von Motoren erklären;
 
-- - die verschiedenen Bauteile darstellen und unterschiedliche Bauarten einordnen;
+- – die verschiedenen Bauteile darstellen und unterschiedliche Bauarten einordnen;
 
-- - die Funktionsweisen der Baugruppen erklären;
+- – die Funktionsweisen der Baugruppen erklären;
 
-- - Wartungsaufgaben durchführen.
+- – Wartungsaufgaben durchführen.
 
 ### Lehrstoff:
 
@@ -1428,45 +1434,45 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundbegriffe Thermodynamik
 
-- - die Grundbegriffe wie System, Prozess, Zustand erklären und anwenden;
+- – die Grundbegriffe wie System, Prozess, Zustand erklären und anwenden;
 
-- - die Hauptsätze der Thermodynamik erläutern und für praktische Beispiele anwenden;
+- – die Hauptsätze der Thermodynamik erläutern und für praktische Beispiele anwenden;
 
-- - grundlegende Prozesse für offene und geschlossene Systeme berechnen;
+- – grundlegende Prozesse für offene und geschlossene Systeme berechnen;
 
-- - extensive und intensive Zustandsgrößen benennen und Zustandsdiagramme interpretieren;
+- – extensive und intensive Zustandsgrößen benennen und Zustandsdiagramme interpretieren;
 
-- - Zustandsänderungen idealer Gase berechnen.
+- – Zustandsänderungen idealer Gase berechnen.
 
 Bereich Arbeitsmaschinen und Kreisprozesse
 
-- - grundlegende Eigenschaften von Kreisprozessen bewerten;
+- – grundlegende Eigenschaften von Kreisprozessen bewerten;
 
-- - den Unterschied von Arbeits- und Kraftmaschinen erklären;
+- – den Unterschied von Arbeits- und Kraftmaschinen erklären;
 
-- - grundlegende Vergleichsprozesse realer Maschinen benennen und erklären;
+- – grundlegende Vergleichsprozesse realer Maschinen benennen und erklären;
 
-- - die Wirkungsgrade von Kreisprozessen berechnen und Optimierungspotenziale ableiten.
+- – die Wirkungsgrade von Kreisprozessen berechnen und Optimierungspotenziale ableiten.
 
 Bereich Grundbegriffe Energietechnik und -wirtschaft
 
-- - grundlegende Begriffe der Energiewirtschaft wie Wirkungsgrad, Nutzungsgrad, Energieformen, Energiearten, Energieumsetzung, Exergie, Anergie, Erntefaktor normkonform erklären;
+- – grundlegende Begriffe der Energiewirtschaft wie Wirkungsgrad, Nutzungsgrad, Energieformen, Energiearten, Energieumsetzung, Exergie, Anergie, Erntefaktor normkonform erklären;
 
-- - die gebräuchlichsten physikalischen Einheiten der Energietechnik und -wirtschaft benennen und anwenden.
+- – die gebräuchlichsten physikalischen Einheiten der Energietechnik und -wirtschaft benennen und anwenden.
 
 Bereich Motorentechnik
 
-- - verschiedene Kraftstoffe charakterisieren;
+- – verschiedene Kraftstoffe charakterisieren;
 
-- - die Kenndaten von Motoren interpretieren;
+- – die Kenndaten von Motoren interpretieren;
 
-- - die Arbeitsweise von Motoren erklären;
+- – die Arbeitsweise von Motoren erklären;
 
-- - die verschiedenen Bauteile darstellen und unterschiedliche Bauarten einordnen;
+- – die verschiedenen Bauteile darstellen und unterschiedliche Bauarten einordnen;
 
-- - die Funktionsweisen der Baugruppen erklären;
+- – die Funktionsweisen der Baugruppen erklären;
 
-- - Wartungsaufgaben durchführen.
+- – Wartungsaufgaben durchführen.
 
 ### Lehrstoff:
 
@@ -1496,37 +1502,37 @@ Die Schülerinnen und Schüler können im
 
 Bereich Technik im Pflanzenbau
 
-- - die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS darstellen und erläutern;
+- – die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS darstellen und erläutern;
 
-- - Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS durchführen;
+- – Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS durchführen;
 
-- - Lösungskonzepte für den Technikeinsatz im Pflanzenbau unter Berücksichtigung von NAWAROS erarbeiten.
+- – Lösungskonzepte für den Technikeinsatz im Pflanzenbau unter Berücksichtigung von NAWAROS erarbeiten.
 
 Bereich Fahrwerkstechnik
 
-- - Bremsanlagen und Radaufhängungen darstellen und erklären;
+- – Bremsanlagen und Radaufhängungen darstellen und erklären;
 
-- - Bauarten und Bezeichnungen von Rädern auswerten;
+- – Bauarten und Bezeichnungen von Rädern auswerten;
 
-- - Prognosen über mögliche Bodenverdichtungen durch landwirtschaftliche Fahrzeuge erstellen.
+- – Prognosen über mögliche Bodenverdichtungen durch landwirtschaftliche Fahrzeuge erstellen.
 
 Bereich Erneuerbare Energietechnologien
 
-- - die erneuerbaren Energietechnologien einschließlich Energiespeicher benennen und erklären;
+- – die erneuerbaren Energietechnologien einschließlich Energiespeicher benennen und erklären;
 
-- - die verschiedenen Potenzialbegriffe wie theoretisches und technisches Potenzial erneuerbarer Energien erklären;
+- – die verschiedenen Potenzialbegriffe wie theoretisches und technisches Potenzial erneuerbarer Energien erklären;
 
-- - die Grundlagen erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher erklären;
+- – die Grundlagen erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher erklären;
 
-- - grundlegende technische Auslegung von erneuerbaren Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher durchführen;
+- – grundlegende technische Auslegung von erneuerbaren Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher durchführen;
 
-- - die Wirtschaftlichkeit erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher berechnen und beurteilen.
+- – die Wirtschaftlichkeit erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher berechnen und beurteilen.
 
 Bereich Hydraulische Einrichtungen, Fördertechnik
 
-- - den Aufbau, die Funktion und die Wartung hydraulischer Einrichtungen darstellen und erläutern;
+- – den Aufbau, die Funktion und die Wartung hydraulischer Einrichtungen darstellen und erläutern;
 
-- - hydraulische Berechnungen durchführen.
+- – hydraulische Berechnungen durchführen.
 
 ### Lehrstoff:
 
@@ -1554,37 +1560,37 @@ Die Schülerinnen und Schüler können im
 
 Bereich Technik im Pflanzenbau
 
-- - die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS darstellen und erläutern;
+- – die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS darstellen und erläutern;
 
-- - Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS durchführen;
+- – Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten für den Pflanzenbau unter Berücksichtigung von NAWAROS durchführen;
 
-- - Lösungskonzepte für den Technikeinsatz im Pflanzenbau unter Berücksichtigung von NAWAROS erarbeiten.
+- – Lösungskonzepte für den Technikeinsatz im Pflanzenbau unter Berücksichtigung von NAWAROS erarbeiten.
 
 Bereich Fahrwerkstechnik
 
-- - Bremsanlagen und Radaufhängungen darstellen und erklären;
+- – Bremsanlagen und Radaufhängungen darstellen und erklären;
 
-- - Bauarten und Bezeichnungen von Rädern auswerten;
+- – Bauarten und Bezeichnungen von Rädern auswerten;
 
-- - Prognosen über mögliche Bodenverdichtungen durch landwirtschaftliche Fahrzeuge erstellen.
+- – Prognosen über mögliche Bodenverdichtungen durch landwirtschaftliche Fahrzeuge erstellen.
 
 Bereich Erneuerbare Energietechnologien
 
-- - Beispiele dafür einschließlich Energiespeicher benennen und erklären;
+- – Beispiele dafür einschließlich Energiespeicher benennen und erklären;
 
-- - die verschiedenen Potenzialbegriffe wie theoretisches und technisches Potenzial erneuerbarer Energien erklären;
+- – die verschiedenen Potenzialbegriffe wie theoretisches und technisches Potenzial erneuerbarer Energien erklären;
 
-- - die Grundlagen erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher erklären;
+- – die Grundlagen erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher erklären;
 
-- - grundlegende technische Auslegung von erneuerbaren Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher durchführen;
+- – grundlegende technische Auslegung von erneuerbaren Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher durchführen;
 
-- - die Wirtschaftlichkeit erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher berechnen und beurteilen.
+- – die Wirtschaftlichkeit erneuerbarer Energietechnologien wie thermische Solaranlagen, Photovoltaik, Wind- und Wasserkraft, Biomasseanwendungen, Geothermie, Wärmepumpen, Energiespeicher berechnen und beurteilen.
 
 Bereich Hydraulische Einrichtungen, Fördertechnik
 
-- - den Aufbau, die Funktion und die Wartung hydraulischer Einrichtungen darstellen und erläutern;
+- – den Aufbau, die Funktion und die Wartung hydraulischer Einrichtungen darstellen und erläutern;
 
-- - hydraulische Berechnungen durchführen.
+- – hydraulische Berechnungen durchführen.
 
 ### Lehrstoff:
 
@@ -1614,73 +1620,73 @@ Die Schülerinnen und Schüler können im
 
 Bereich Biologische und thermische Biomassenutzung
 
-- - die energetischen Nutzungspfade von Biomasse benennen und deren Zweck sowie Vor- und Nachteile erklären;
+- – die energetischen Nutzungspfade von Biomasse benennen und deren Zweck sowie Vor- und Nachteile erklären;
 
-- - den Prozess der Biogasbildung erläutern;
+- – den Prozess der Biogasbildung erläutern;
 
-- - wichtige bzw. kritische Betriebsparameter bewerten;
+- – wichtige bzw. kritische Betriebsparameter bewerten;
 
-- - Bauteile und -arten von Biogasanlagen benennen;
+- – Bauteile und -arten von Biogasanlagen benennen;
 
-- - das Basic Engineering (Bemessen der wichtigsten Anlagenteile) einer Biogasanlage durchführen;
+- – das Basic Engineering (Bemessen der wichtigsten Anlagenteile) einer Biogasanlage durchführen;
 
-- - Möglichkeiten der Biogasnutzung erklären und bewerten;
+- – Möglichkeiten der Biogasnutzung erklären und bewerten;
 
-- - für die energetische Verwertung relevante Eigenschaften von Biomasse benennen und bewerten;
+- – für die energetische Verwertung relevante Eigenschaften von Biomasse benennen und bewerten;
 
-- - Teilprozesse der Verbrennung benennen und erklären;
+- – Teilprozesse der Verbrennung benennen und erklären;
 
-- - den Zusammenhang von Wassergehalt, Heizwert, Luftüberschuss, CO2- und O2-Gehalt im Rauchgas sowie Verbrennungstemperatur und Taupunkt des Rauchgases erklären;
+- – den Zusammenhang von Wassergehalt, Heizwert, Luftüberschuss, CO2- und O2-Gehalt im Rauchgas sowie Verbrennungstemperatur und Taupunkt des Rauchgases erklären;
 
-- - eine Verbrennungsrechnung durchführen;
+- – eine Verbrennungsrechnung durchführen;
 
-- - die unterschiedlichen Wirkungsgradbegriffe einer Feuerung benennen und erklären;
+- – die unterschiedlichen Wirkungsgradbegriffe einer Feuerung benennen und erklären;
 
-- - den Wirkungsgrad einer Feuerung berechnen und beurteilen und Optimierungspotenziale ableiten;
+- – den Wirkungsgrad einer Feuerung berechnen und beurteilen und Optimierungspotenziale ableiten;
 
-- - primäre und sekundäre Maßnahmen zur Emissionsreduktion erläutern;
+- – primäre und sekundäre Maßnahmen zur Emissionsreduktion erläutern;
 
-- - verschiedene Feuerungsanlagen beschreiben.
+- – verschiedene Feuerungsanlagen beschreiben.
 
 Bereich Wärmeübertragung
 
-- - Arten des Wärmetransportes benennen und erklären;
+- – Arten des Wärmetransportes benennen und erklären;
 
-- - praktisch relevante Wärmetransportprozesse (Wärmeleitung, -übergang, -durchgang) berechnen;
+- – praktisch relevante Wärmetransportprozesse (Wärmeleitung, -übergang, -durchgang) berechnen;
 
-- - Bauarten von Wärmetauschern benennen und beurteilen;
+- – Bauarten von Wärmetauschern benennen und beurteilen;
 
-- - Wärmetauscher berechnen.
+- – Wärmetauscher berechnen.
 
 Bereich Klima- und Trocknungstechnik
 
-- - grundlegende Größen wie Dampfdruck, relative Luftfeuchtigkeit, Wassergehalt, Taupunkt erklären;
+- – grundlegende Größen wie Dampfdruck, relative Luftfeuchtigkeit, Wassergehalt, Taupunkt erklären;
 
-- - das h-x-Diagramm (Mollier-Diagramm) erklären und anwenden;
+- – das h-x-Diagramm (Mollier-Diagramm) erklären und anwenden;
 
-- - Apparate der Trocknungstechnik erklären;
+- – Apparate der Trocknungstechnik erklären;
 
-- - Trocknungs- und Klimatisierungsprozesse berechnen.
+- – Trocknungs- und Klimatisierungsprozesse berechnen.
 
 Bereich Energieversorgung eines Gebäudes
 
-- - die Grundlagen der Bauphysik erklären;
+- – die Grundlagen der Bauphysik erklären;
 
-- - die Baustoffe benennen und bewerten;
+- – die Baustoffe benennen und bewerten;
 
-- - Wärmeverluste und -gewinne berechnen;
+- – Wärmeverluste und -gewinne berechnen;
 
-- - den Energieausweis für Gebäude erstellen, erklären und anwenden;
+- – den Energieausweis für Gebäude erstellen, erklären und anwenden;
 
-- - Technologien der Energieversorgung benennen und erklären.
+- – Technologien der Energieversorgung benennen und erklären.
 
 Bereich Baurecht und -konstruktion
 
-- - die erforderlichen Vorschriften, Normen und Gesetze angeben;
+- – die erforderlichen Vorschriften, Normen und Gesetze angeben;
 
-- - normgerechte Zeichnungen von Bauteilen erstellen und interpretieren;
+- – normgerechte Zeichnungen von Bauteilen erstellen und interpretieren;
 
-- - die gebräuchlichen bautechnischen Begriffe charakterisieren.
+- – die gebräuchlichen bautechnischen Begriffe charakterisieren.
 
 ### Lehrstoff:
 
@@ -1712,73 +1718,73 @@ Die Schülerinnen und Schüler können im
 
 Bereich Biologische und thermische Biomassenutzung
 
-- - die energetischen Nutzungspfade von Biomasse benennen und deren Zweck sowie Vor- und Nachteile erklären;
+- – die energetischen Nutzungspfade von Biomasse benennen und deren Zweck sowie Vor- und Nachteile erklären;
 
-- - den Prozess der Biogasbildung erläutern;
+- – den Prozess der Biogasbildung erläutern;
 
-- - wichtige (kritische) Betriebsparameter bewerten;
+- – wichtige (kritische) Betriebsparameter bewerten;
 
-- - Bauteile und -arten von Biogasanlagen benennen;
+- – Bauteile und -arten von Biogasanlagen benennen;
 
-- - das Basic Engineering (Bemessen der wichtigsten Anlagenteile) einer Biogasanlage durchführen;
+- – das Basic Engineering (Bemessen der wichtigsten Anlagenteile) einer Biogasanlage durchführen;
 
-- - Möglichkeiten der Biogasnutzung erklären und bewerten;
+- – Möglichkeiten der Biogasnutzung erklären und bewerten;
 
-- - für die energetische Verwertung relevante Eigenschaften von Biomasse benennen und bewerten;
+- – für die energetische Verwertung relevante Eigenschaften von Biomasse benennen und bewerten;
 
-- - Teilprozesse der Verbrennung benennen und erklären;
+- – Teilprozesse der Verbrennung benennen und erklären;
 
-- - den Zusammenhang von Wassergehalt, Heizwert, Luftüberschuss, CO2- und O2-Gehalt im Rauchgas sowie Verbrennungstemperatur und Taupunkt des Rauchgases erklären;
+- – den Zusammenhang von Wassergehalt, Heizwert, Luftüberschuss, CO2- und O2-Gehalt im Rauchgas sowie Verbrennungstemperatur und Taupunkt des Rauchgases erklären;
 
-- - eine Verbrennungsrechnung durchführen;
+- – eine Verbrennungsrechnung durchführen;
 
-- - die unterschiedlichen Wirkungsgradbegriffe einer Feuerung benennen und erklären;
+- – die unterschiedlichen Wirkungsgradbegriffe einer Feuerung benennen und erklären;
 
-- - den Wirkungsgrad einer Feuerung berechnen und beurteilen und Optimierungspotenziale ableiten;
+- – den Wirkungsgrad einer Feuerung berechnen und beurteilen und Optimierungspotenziale ableiten;
 
-- - primäre und sekundäre Maßnahmen zur Emissionsreduktion erläutern;
+- – primäre und sekundäre Maßnahmen zur Emissionsreduktion erläutern;
 
-- - verschiedene Feuerungsanlagen beschreiben.
+- – verschiedene Feuerungsanlagen beschreiben.
 
 Bereich Wärmeübertragung
 
-- - Arten den Wärmetransportes benennen und erklären;
+- – Arten den Wärmetransportes benennen und erklären;
 
-- - praktisch relevante Wärmetransportprozesse (Wärmeleitung, -übergang, -durchgang) berechnen;
+- – praktisch relevante Wärmetransportprozesse (Wärmeleitung, -übergang, -durchgang) berechnen;
 
-- - Bauarten von Wärmetauschern benennen und beurteilen;
+- – Bauarten von Wärmetauschern benennen und beurteilen;
 
-- - Wärmetauscher berechnen.
+- – Wärmetauscher berechnen.
 
 Bereich Klima- und Trocknungstechnik
 
-- - grundlegende Größen wie Dampfdruck, relative Luftfeuchtigkeit, Wassergehalt, Taupunkt erklären;
+- – grundlegende Größen wie Dampfdruck, relative Luftfeuchtigkeit, Wassergehalt, Taupunkt erklären;
 
-- - das h-x-Diagramm (Mollier-Diagramm) erklären und anwenden;
+- – das h-x-Diagramm (Mollier-Diagramm) erklären und anwenden;
 
-- - Apparate der Trocknungstechnik erklären;
+- – Apparate der Trocknungstechnik erklären;
 
-- - Trocknungs- und Klimatisierungsprozesse berechnen.
+- – Trocknungs- und Klimatisierungsprozesse berechnen.
 
 Bereich Energieversorgung eines Gebäudes
 
-- - die Grundlagen der Bauphysik erklären;
+- – die Grundlagen der Bauphysik erklären;
 
-- - die Baustoffe benennen und bewerten;
+- – die Baustoffe benennen und bewerten;
 
-- - Wärmeverluste und -gewinne berechnen;
+- – Wärmeverluste und -gewinne berechnen;
 
-- - den Energieausweis für Gebäude erklären und anwenden;
+- – den Energieausweis für Gebäude erklären und anwenden;
 
-- - Technologien der Energieversorgung benennen und erklären.
+- – Technologien der Energieversorgung benennen und erklären.
 
 Bereich Baurecht und -konstruktion
 
-- - die erforderlichen Vorschriften, Normen und Gesetze angeben;
+- – die erforderlichen Vorschriften, Normen und Gesetze angeben;
 
-- - normgerechte Zeichnungen von Bauteilen erstellen und interpretieren;
+- – normgerechte Zeichnungen von Bauteilen erstellen und interpretieren;
 
-- - die gebräuchlichen bautechnischen Begriffe charakterisieren.
+- – die gebräuchlichen bautechnischen Begriffe charakterisieren.
 
 ### Lehrstoff:
 
@@ -1824,37 +1830,37 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemie – Laborsicherheit und -technik
 
-- - während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
+- – während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
 
-- - beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
+- – beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
 
-- - die wichtigsten Laborgeräte und Hilfsmittel benennen;
+- – die wichtigsten Laborgeräte und Hilfsmittel benennen;
 
-- - Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
+- – Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
 
-- - Analyse- und Trennmethoden durchführen.
+- – Analyse- und Trennmethoden durchführen.
 
 Bereich Chemie – Probenahme und -vorbereitung
 
-- - Proben fachgerecht ziehen und aufbereiten.
+- – Proben fachgerecht ziehen und aufbereiten.
 
 Bereich Chemie – Stöchiometrie
 
-- - stöchiometrische Rechenaufgaben mit Hilfe von eigenen Aufzeichnungen selbstständig und gemäß Arbeitsvorschriften durchführen.
+- – stöchiometrische Rechenaufgaben mit Hilfe von eigenen Aufzeichnungen selbstständig und gemäß Arbeitsvorschriften durchführen.
 
 Bereich Chemie – Qualitative und quantitative physikalische und chemische Methoden
 
-- - Ionennachweise durchführen und dokumentieren;
+- – Ionennachweise durchführen und dokumentieren;
 
-- - Lösungen herstellen und verdünnen;
+- – Lösungen herstellen und verdünnen;
 
-- - verschiedene physikalische und chemische Methoden anwenden, die Prinzipien erklären und ihren Anwendungsbereichen zuordnen.
+- – verschiedene physikalische und chemische Methoden anwenden, die Prinzipien erklären und ihren Anwendungsbereichen zuordnen.
 
 Bereich Chemie – Dokumentation und Methodenbewertung
 
-- - chemische und physikalische Arbeitsmethoden vorschriftsgemäß anwenden und die Ergebnisse protokollieren, dokumentieren und interpretieren;
+- – chemische und physikalische Arbeitsmethoden vorschriftsgemäß anwenden und die Ergebnisse protokollieren, dokumentieren und interpretieren;
 
-- - stöchiometrische Berechnungen bei der Laborarbeit einsetzen.
+- – stöchiometrische Berechnungen bei der Laborarbeit einsetzen.
 
 ### Lehrstoff:
 
@@ -1884,19 +1890,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemie – Laborsicherheit und –technik
 
-- - beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
+- – beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
 
-- - die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
+- – die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
 
 Bereich Chemie – Instrumentalanalytik
 
-- - Messgeräte (Leitfähigkeit, pH-Meter, Photometer) für die Analyse benutzen und einsetzen.
+- – Messgeräte (Leitfähigkeit, pH-Meter, Photometer) für die Analyse benutzen und einsetzen.
 
 Bereich Chemie – Angewandte Analytik
 
-- - die notwendigen Geräte bedienen;
+- – die notwendigen Geräte bedienen;
 
-- - milchanalytische Untersuchungen selbstständig durchführen.
+- – milchanalytische Untersuchungen selbstständig durchführen.
 
 ### Lehrstoff:
 
@@ -1920,25 +1926,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemie – Laborsicherheit und –technik
 
-- - beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
+- – beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
 
-- - die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
+- – die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
 
 Bereich Chemie – Futtermittelanalytik
 
-- - die Grundlagen der Analyse wiedergeben und die Ergebnisse interpretieren;
+- – die Grundlagen der Analyse wiedergeben und die Ergebnisse interpretieren;
 
-- - Probennahme und -aufbereitung durchführen;
+- – Probennahme und -aufbereitung durchführen;
 
-- - Wassergehalt, Rohasche, -fett, -protein und -faser bestimmen und die Ergebnisse berechnen.
+- – Wassergehalt, Rohasche, -fett, -protein und -faser bestimmen und die Ergebnisse berechnen.
 
 Bereich Chemie – Umweltanalytik Boden
 
-- - die Grundlagen der Analyse wiedergeben und die Ergebnisse interpretieren;
+- – die Grundlagen der Analyse wiedergeben und die Ergebnisse interpretieren;
 
-- - Probennahme und -aufbereitung durchführen;
+- – Probennahme und -aufbereitung durchführen;
 
-- - Wassergehalt, Leitfähigkeit, pH-Wert, Glühverlust, Kalkgehalt, Gesamtstickstoff, Nmin, Phosphor, Kalium und Humusgehalt bestimmen und die Ergebnisse berechnen.
+- – Wassergehalt, Leitfähigkeit, pH-Wert, Glühverlust, Kalkgehalt, Gesamtstickstoff, Nmin, Phosphor, Kalium und Humusgehalt bestimmen und die Ergebnisse berechnen.
 
 ### Lehrstoff:
 
@@ -1964,59 +1970,59 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemie – Umweltanalytik Wasser
 
-- - die Grundlagen der Analyse wiedergeben und die Ergebnisse interpretieren;
+- – die Grundlagen der Analyse wiedergeben und die Ergebnisse interpretieren;
 
-- - Probennahme und -aufbereitung durchführen;
+- – Probennahme und -aufbereitung durchführen;
 
-- - Leitfähigkeit, pH-Wert, Phosphatgehalt, Wasserhärte, Sauerstoffgehalt, Nitrat bzw. Ammonium wahlweise bestimmen und die Ergebnisse interpretieren.
+- – Leitfähigkeit, pH-Wert, Phosphatgehalt, Wasserhärte, Sauerstoffgehalt, Nitrat bzw. Ammonium wahlweise bestimmen und die Ergebnisse interpretieren.
 
 Bereich Mikrobiologie – Laborsicherheit und -technik
 
-- - während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
+- – während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
 
-- - verantwortungsvoll mit Mikroorganismen und chemischen Stoffen umgehen;
+- – verantwortungsvoll mit Mikroorganismen und chemischen Stoffen umgehen;
 
-- - Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
+- – Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
 
-- - den anfallenden Abfall sachgerecht entsorgen;
+- – den anfallenden Abfall sachgerecht entsorgen;
 
-- - die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
+- – die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
 
 Bereich Mikrobiologie – Grundlagen des mikrobiologischen Arbeitens
 
-- - elementare mikrobiologische Arbeitsmethoden, insbesondere aseptisches Arbeiten, selbstständig durchführen;
+- – elementare mikrobiologische Arbeitsmethoden, insbesondere aseptisches Arbeiten, selbstständig durchführen;
 
-- - andere Personen in die mikrobiologische Arbeitsweise einführen;
+- – andere Personen in die mikrobiologische Arbeitsweise einführen;
 
-- - Nährmedien herstellen und anwenden;
+- – Nährmedien herstellen und anwenden;
 
-- - ausgewählte Kultivierungsmethoden und Keimzahlbestimmungsverfahren durchführen;
+- – ausgewählte Kultivierungsmethoden und Keimzahlbestimmungsverfahren durchführen;
 
-- - Verdünnungsreihen anlegen.
+- – Verdünnungsreihen anlegen.
 
 Bereich Mikrobiologie – Probenahme und -vorbereitung
 
-- - ausgewählte Proben fachgerecht für die mikrobiologischen Untersuchungen aufbereiten;
+- – ausgewählte Proben fachgerecht für die mikrobiologischen Untersuchungen aufbereiten;
 
-- - Verdünnungslösungen und -reihen auswählen sowie anwenden.
+- – Verdünnungslösungen und -reihen auswählen sowie anwenden.
 
 Bereich Mikrobiologie – Methoden zur Differenzierung von Mikroorganismen
 
-- - ausgewählte Differenzierungsmethoden erklären und anwenden;
+- – ausgewählte Differenzierungsmethoden erklären und anwenden;
 
-- - anhand verschiedener Methoden die Mikroorganismen erkennen und unterscheiden.
+- – anhand verschiedener Methoden die Mikroorganismen erkennen und unterscheiden.
 
 Bereich Mikrobiologie – Hemmstoffe
 
-- - ausgewählte Hemmstoff-Nachweismethoden selbstständig durchführen;
+- – ausgewählte Hemmstoff-Nachweismethoden selbstständig durchführen;
 
-- - die Wirkungsweise von Antibiotika erklären.
+- – die Wirkungsweise von Antibiotika erklären.
 
 Bereich Mikrobiologie – Dokumentation und Methodenbewertung
 
-- - Arbeitsmethoden nach Vorschrift anwenden sowie die Untersuchungsergebnisse protokollieren und interpretieren;
+- – Arbeitsmethoden nach Vorschrift anwenden sowie die Untersuchungsergebnisse protokollieren und interpretieren;
 
-- - über richtige und falsche Anwendung von Nachweismethoden Bescheid wissen.
+- – über richtige und falsche Anwendung von Nachweismethoden Bescheid wissen.
 
 ### Lehrstoff:
 
@@ -2056,53 +2062,53 @@ Die Schülerinnen und Schüler können im
 
 Bereich Mikrobiologie – Laborsicherheit und -technik
 
-- - während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
+- – während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
 
-- - verantwortungsvoll mit Mikroorganismen und chemischen Stoffen umgehen;
+- – verantwortungsvoll mit Mikroorganismen und chemischen Stoffen umgehen;
 
-- - Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
+- – Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
 
-- - den anfallenden Abfall sachgerecht entsorgen;
+- – den anfallenden Abfall sachgerecht entsorgen;
 
-- - die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
+- – die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
 
 Bereich Mikrobiologie – Grundlagen des mikrobiologischen Arbeitens
 
-- - elementare mikrobiologische Arbeitsmethoden, insbesondere aseptisches Arbeiten, selbstständig durchführen;
+- – elementare mikrobiologische Arbeitsmethoden, insbesondere aseptisches Arbeiten, selbstständig durchführen;
 
-- - Nährmedien herstellen und anwenden;
+- – Nährmedien herstellen und anwenden;
 
-- - ausgewählte Kultivierungsmethoden und Keimzahlbestimmungsverfahren durchführen;
+- – ausgewählte Kultivierungsmethoden und Keimzahlbestimmungsverfahren durchführen;
 
-- - Verdünnungsreihen anlegen.
+- – Verdünnungsreihen anlegen.
 
 Bereich Mikrobiologie – Probenahme und -vorbereitung
 
-- - ausgewählte Proben fachgerecht für die mikrobiologischen Untersuchungen aufbereiten;
+- – ausgewählte Proben fachgerecht für die mikrobiologischen Untersuchungen aufbereiten;
 
-- - Verdünnungslösungen und -reihen auswählen und anwenden.
+- – Verdünnungslösungen und -reihen auswählen und anwenden.
 
 Bereich Mikrobiologie – Methoden zur Differenzierung von Mikroorganismen
 
-- - ausgewählte Differenzierungsmethoden erklären und anwenden;
+- – ausgewählte Differenzierungsmethoden erklären und anwenden;
 
-- - anhand verschiedener Methoden die Mikroorganismen erkennen und unterscheiden.
+- – anhand verschiedener Methoden die Mikroorganismen erkennen und unterscheiden.
 
 Bereich Mikrobiologie – Hemmstoffe
 
-- - ausgewählte Hemmstoff-Nachweismethoden selbstständig durchführen;
+- – ausgewählte Hemmstoff-Nachweismethoden selbstständig durchführen;
 
-- - die Wirkungsweise von Antibiotika erklären.
+- – die Wirkungsweise von Antibiotika erklären.
 
 Bereich Mikrobiologie – Dokumentation und Methodenbewertung
 
-- - Arbeitsmethoden vorschriftsmäßig anwenden sowie die Untersuchungsergebnisse protokollieren und interpretieren;
+- – Arbeitsmethoden vorschriftsmäßig anwenden sowie die Untersuchungsergebnisse protokollieren und interpretieren;
 
-- - über richtige und falsche Anwendung von Nachweismethoden Bescheid wissen.
+- – über richtige und falsche Anwendung von Nachweismethoden Bescheid wissen.
 
 Bereich Mikrobiologie – Milch-, Wasser- und Bodenanalytik
 
-- - die relevanten Kennzahlen anhand geeigneter Untersuchungsmethoden bestimmen.
+- – die relevanten Kennzahlen anhand geeigneter Untersuchungsmethoden bestimmen.
 
 ### Lehrstoff:
 
@@ -2146,47 +2152,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzliche und tierische Produktionsgrundlagen
 
-- - Grundlagen des Pflanzen-, Obst- und Gemüsebaus wie Anbau, Pflege, Kulturführung, Ernte unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Kulturpflanzen benennen;
+- – Grundlagen des Pflanzen-, Obst- und Gemüsebaus wie Anbau, Pflege, Kulturführung, Ernte unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Kulturpflanzen benennen;
 
-- - verschiedene Bodenbearbeitungssysteme und Geräte benennen sowie situationsbezogen einsetzen;
+- – verschiedene Bodenbearbeitungssysteme und Geräte benennen sowie situationsbezogen einsetzen;
 
-- - die gebräuchlichsten Düngemittel charakterisieren, ökologisch bewerten, sachgerecht behandeln und anwenden;
+- – die gebräuchlichsten Düngemittel charakterisieren, ökologisch bewerten, sachgerecht behandeln und anwenden;
 
-- - die wichtigsten Kulturpflanzen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Kulturpflanzen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - naturschonende Bewirtschaftung und Pflege von Naturräumen durchführen;
+- – naturschonende Bewirtschaftung und Pflege von Naturräumen durchführen;
 
-- - Grundlagen der Tierhaltung wie Pflege, Fütterung, Haltung, Herdenmanagement unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Tieren benennen;
+- – Grundlagen der Tierhaltung wie Pflege, Fütterung, Haltung, Herdenmanagement unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Tieren benennen;
 
-- - die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
+- – die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
 
-- - verschiedene Haltungssysteme nach Tiergerechtigkeit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen;
+- – verschiedene Haltungssysteme nach Tiergerechtigkeit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen;
 
-- - den Gesundheitszustand von Tieren beurteilen.
+- – den Gesundheitszustand von Tieren beurteilen.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher und tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
 
-- - Qualitätssicherungsmaßnahmen, Hygienebestimmungen und gesetzliche Vorschriften für die Verarbeitung und Vermarktung anwenden und umsetzen.
+- – Qualitätssicherungsmaßnahmen, Hygienebestimmungen und gesetzliche Vorschriften für die Verarbeitung und Vermarktung anwenden und umsetzen.
 
 Bereich Werkstätte, Landmaschinen- und Verfahrenstechnik
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe anwenden;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe anwenden;
 
-- - Werkstoffe, Werkzeuge und Produkte erkennen, lagern und kennzeichnen;
+- – Werkstoffe, Werkzeuge und Produkte erkennen, lagern und kennzeichnen;
 
-- - Werk- und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
+- – Werk- und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
 
-- - einfache Bauteile, Werkstücke aus verschiedenen Werkstoffen mit entsprechenden Werkzeugen, Maschinen und Geräten herstellen.
+- – einfache Bauteile, Werkstücke aus verschiedenen Werkstoffen mit entsprechenden Werkzeugen, Maschinen und Geräten herstellen.
 
 Bereich Forstwirtschaft – Naturressource Holz
 
-- - Grundlagen der Forstwirtschaft wie Bestandesbegründung, Jungwuchspflege anwenden und wesentliche anatomische Merkmale von Forstpflanzen benennen.
+- – Grundlagen der Forstwirtschaft wie Bestandesbegründung, Jungwuchspflege anwenden und wesentliche anatomische Merkmale von Forstpflanzen benennen.
 
 ### Lehrstoff:
 
@@ -2218,77 +2224,77 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzliche und tierische Produktionsgrundlagen
 
-- - Grundlagen des Pflanzen-, Obst- und Gemüsebaus wie Anbau, Pflege, Kulturführung, Ernte unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Kulturpflanzen benennen;
+- – Grundlagen des Pflanzen-, Obst- und Gemüsebaus wie Anbau, Pflege, Kulturführung, Ernte unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Kulturpflanzen benennen;
 
-- - die wichtigsten Kulturpflanzen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Kulturpflanzen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - Kompost herstellen, den Kompostierungsprozess überwachen und die Qualität des Kompostes beurteilen;
+- – Kompost herstellen, den Kompostierungsprozess überwachen und die Qualität des Kompostes beurteilen;
 
-- - Grundlagen der Tierhaltung wie Pflege, Fütterung, Haltung, Herdenmanagement unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Tieren benennen;
+- – Grundlagen der Tierhaltung wie Pflege, Fütterung, Haltung, Herdenmanagement unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Tieren benennen;
 
-- - aufgrund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
+- – aufgrund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
 
-- - die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
+- – die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
 
-- - verschiedene Haltungssysteme nach Tiergerechtigkeit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen;
+- – verschiedene Haltungssysteme nach Tiergerechtigkeit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen;
 
-- - Tierbeurteilungen durchführen;
+- – Tierbeurteilungen durchführen;
 
-- - Untersuchungsergebnisse und Futterrationen interpretieren sowie entsprechende Schlussfolgerungen ableiten.
+- – Untersuchungsergebnisse und Futterrationen interpretieren sowie entsprechende Schlussfolgerungen ableiten.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher und tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
 
-- - Qualitätssicherungsmaßnahmen, Hygienebestimmungen und gesetzliche Vorschriften für die Verarbeitung und Vermarktung anwenden und umsetzen.
+- – Qualitätssicherungsmaßnahmen, Hygienebestimmungen und gesetzliche Vorschriften für die Verarbeitung und Vermarktung anwenden und umsetzen.
 
 Bereich Werkstätte, Land- und Energietechnik
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe anwenden;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe anwenden;
 
-- - Werkstoffe, Werkzeuge und Produkte erkennen, lagern und kennzeichnen;
+- – Werkstoffe, Werkzeuge und Produkte erkennen, lagern und kennzeichnen;
 
-- - Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
+- – Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
 
-- - Werk- und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
+- – Werk- und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
 
-- - Bauteile und Werkstücke aus verschiedenen Werkstoffen nach normgerechten Zeichnungen herstellen;
+- – Bauteile und Werkstücke aus verschiedenen Werkstoffen nach normgerechten Zeichnungen herstellen;
 
-- - Messmittel verwalten, kalibrieren, justieren und anwenden;
+- – Messmittel verwalten, kalibrieren, justieren und anwenden;
 
-- - Traktorfahrttheorie und -praxis im Sinne der Lenkerberechtigung Gruppe F anwenden;
+- – Traktorfahrttheorie und -praxis im Sinne der Lenkerberechtigung Gruppe F anwenden;
 
-- - energetische Größen messen, berechnen und auswerten;
+- – energetische Größen messen, berechnen und auswerten;
 
-- - energietechnische Maschinen und Geräte sachgerecht in Betrieb nehmen und einsetzen;
+- – energietechnische Maschinen und Geräte sachgerecht in Betrieb nehmen und einsetzen;
 
-- - Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten durchführen.
+- – Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten durchführen.
 
 Bereich Forstwirtschaft – Naturressource Holz
 
-- - bestehende Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – bestehende Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - Bestandesbegründung und -pflege planen und durchführen;
+- – Bestandesbegründung und -pflege planen und durchführen;
 
-- - bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung durchführen;
+- – bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung durchführen;
 
-- - die verschiedenen Holzsortimente erkennen und beurteilen;
+- – die verschiedenen Holzsortimente erkennen und beurteilen;
 
-- - die wichtigsten Regeln der Holzausformung anwenden;
+- – die wichtigsten Regeln der Holzausformung anwenden;
 
-- - die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben und deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
+- – die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben und deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
 
-- - die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten.
+- – die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten.
 
 Bereich Ökonomische und ökologische Aspekte der landwirtschaftlichen Produktion
 
-- - Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
+- – Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
 
-- - relevante Betriebsdaten führen und erheben;
+- – relevante Betriebsdaten führen und erheben;
 
-- - Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden.
+- – Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden.
 
 ### Lehrstoff:
 
@@ -2322,69 +2328,69 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzliche und tierische Produktionsgrundlagen
 
-- - die wichtigsten Kulturpflanzen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Kulturpflanzen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - Kompost herstellen, den Kompostierungsprozess überwachen und die Qualität des Kompostes beurteilen;
+- – Kompost herstellen, den Kompostierungsprozess überwachen und die Qualität des Kompostes beurteilen;
 
-- - Grundlagen der Tierhaltung wie Pflege, Fütterung, Haltung, Herdenmanagement unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Tieren beschreiben;
+- – Grundlagen der Tierhaltung wie Pflege, Fütterung, Haltung, Herdenmanagement unterscheiden und anwenden sowie wesentliche anatomische Merkmale von Tieren beschreiben;
 
-- - aufgrund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
+- – aufgrund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
 
-- - die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
+- – die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
 
-- - verschiedene Haltungssysteme nach Tiergerechtigkeit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen;
+- – verschiedene Haltungssysteme nach Tiergerechtigkeit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen;
 
-- - Tierbeurteilungen durchführen;
+- – Tierbeurteilungen durchführen;
 
-- - Untersuchungsergebnisse und Futterrationen interpretieren sowie entsprechende Schlussfolgerungen ableiten.
+- – Untersuchungsergebnisse und Futterrationen interpretieren sowie entsprechende Schlussfolgerungen ableiten.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher und tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten wie Milchgewinnung durchführen;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten wie Milchgewinnung durchführen;
 
-- - Qualitätssicherungsmaßnahmen, Hygienebestimmungen und gesetzliche Vorschriften für die Verarbeitung und Vermarktung anwenden und umsetzen.
+- – Qualitätssicherungsmaßnahmen, Hygienebestimmungen und gesetzliche Vorschriften für die Verarbeitung und Vermarktung anwenden und umsetzen.
 
 Bereich Werkstätte, Land- und Energietechnik
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe anwenden;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe anwenden;
 
-- - Werkstoffe, Werkzeuge und Produkte erkennen, lagern und kennzeichnen;
+- – Werkstoffe, Werkzeuge und Produkte erkennen, lagern und kennzeichnen;
 
-- - Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
+- – Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
 
-- - Werk- und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
+- – Werk- und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
 
-- - Bauteile und Werkstücke aus verschiedenen Werkstoffen nach normgerechten Zeichnungen herstellen;
+- – Bauteile und Werkstücke aus verschiedenen Werkstoffen nach normgerechten Zeichnungen herstellen;
 
-- - Messmittel verwalten, kalibrieren, justieren und anwenden;
+- – Messmittel verwalten, kalibrieren, justieren und anwenden;
 
-- - Traktorfahrttheorie und -praxis im Sinne der Lenkerberechtigung Gruppe F anwenden;
+- – Traktorfahrttheorie und -praxis im Sinne der Lenkerberechtigung Gruppe F anwenden;
 
-- - energetische Größen messen, berechnen und auswerten;
+- – energetische Größen messen, berechnen und auswerten;
 
-- - energietechnische Maschinen und Geräte sachgerecht in Betrieb nehmen und einsetzen;
+- – energietechnische Maschinen und Geräte sachgerecht in Betrieb nehmen und einsetzen;
 
-- - Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten durchführen.
+- – Einstell-, Wartungs- und Instandsetzungsarbeiten an Maschinen und Geräten durchführen.
 
 Bereich Forstwirtschaft – Naturressource Holz
 
-- - bestandespflegende und qualitätssteigernde Maßnahmen im Forst durchführen;
+- – bestandespflegende und qualitätssteigernde Maßnahmen im Forst durchführen;
 
-- - die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten;
+- – die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten;
 
-- - Werkzeuge, Maschinen und Geräte sachgerecht verwenden;
+- – Werkzeuge, Maschinen und Geräte sachgerecht verwenden;
 
-- - Be- und Verarbeitung sowie Anfertigen von einfachen Werkstücken aus der Ressource Holz.
+- – Be- und Verarbeitung sowie Anfertigen von einfachen Werkstücken aus der Ressource Holz.
 
 Bereich Ökonomische und ökologische Aspekte der landwirtschaftlichen Produktion
 
-- - Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
+- – Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
 
-- - relevante Betriebsdaten führen und erheben sowie Controlling-Maßnahmen umsetzen;
+- – relevante Betriebsdaten führen und erheben sowie Controlling-Maßnahmen umsetzen;
 
-- - Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden und Unterweisungen durchführen.
+- – Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden und Unterweisungen durchführen.
 
 ### Lehrstoff:
 
@@ -2420,45 +2426,45 @@ Die Schülerinnen und Schüler können im
 
 Bereich Umwelttechnologie – Mess- und Regeltechnik
 
-- - die Funktionsweise erneuerbarer Energietechnologien verstehen und anwenden;
+- – die Funktionsweise erneuerbarer Energietechnologien verstehen und anwenden;
 
-- - umwelttechnologische Modelle herstellen;
+- – umwelttechnologische Modelle herstellen;
 
-- - die Grundlagen der Mess- und Steuerungstechnik in der Energietechnik anwenden;
+- – die Grundlagen der Mess- und Steuerungstechnik in der Energietechnik anwenden;
 
-- - Lösungskonzepte für effizienten Energieeinsatz erarbeiten.
+- – Lösungskonzepte für effizienten Energieeinsatz erarbeiten.
 
 Bereich Werkstätte, Land- und Energietechnik
 
-- - Maschinen und Geräte bedienen, einstellen, warten und instand halten;
+- – Maschinen und Geräte bedienen, einstellen, warten und instand halten;
 
-- - einfache Reparaturarbeiten durchführen.
+- – einfache Reparaturarbeiten durchführen.
 
 Bereich Forstwirtschaft
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - Bestandesbegründung und -pflege planen und durchführen;
+- – Bestandesbegründung und -pflege planen und durchführen;
 
-- - bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung durchführen;
+- – bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung durchführen;
 
-- - die verschiedenen Holzsortimente erkennen und beurteilen;
+- – die verschiedenen Holzsortimente erkennen und beurteilen;
 
-- - die wichtigsten Regeln der Holzausformung anwenden;
+- – die wichtigsten Regeln der Holzausformung anwenden;
 
-- - die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben sowie deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
+- – die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben sowie deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
 
-- - die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten.
+- – die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten.
 
 Bereich Naturressource Holz
 
-- - den Werkstoff Holz be- und verarbeiten;
+- – den Werkstoff Holz be- und verarbeiten;
 
-- - den Rohstoff Holz für die Energienutzung aufbereiten;
+- – den Rohstoff Holz für die Energienutzung aufbereiten;
 
-- - Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
+- – Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
 
-- - Bauteile und Werkstücke aus der Ressource Holz nach normgerecht erstellten Zeichnungen fertigen.
+- – Bauteile und Werkstücke aus der Ressource Holz nach normgerecht erstellten Zeichnungen fertigen.
 
 ### Lehrstoff:
 
@@ -2486,47 +2492,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Umwelttechnologie Mess- und Regeltechnik
 
-- - die Funktionsweise erneuerbarer Energietechnologien verstehen und anwenden;
+- – die Funktionsweise erneuerbarer Energietechnologien verstehen und anwenden;
 
-- - umwelttechnologische Modelle herstellen;
+- – umwelttechnologische Modelle herstellen;
 
-- - die Grundlagen der Mess- und Steuerungstechnik in der Energietechnik anwenden;
+- – die Grundlagen der Mess- und Steuerungstechnik in der Energietechnik anwenden;
 
-- - Lösungskonzepte für effizienten Energieeinsatz erarbeiten;
+- – Lösungskonzepte für effizienten Energieeinsatz erarbeiten;
 
-- - Programme für Regelungsvorgänge entwickeln.
+- – Programme für Regelungsvorgänge entwickeln.
 
 Bereich Werkstätte, Land- und Energietechnik
 
-- - Maschinen und Geräte bedienen, einstellen, warten und instand halten;
+- – Maschinen und Geräte bedienen, einstellen, warten und instand halten;
 
-- - einfache Reparaturarbeiten durchführen.
+- – einfache Reparaturarbeiten durchführen.
 
 Bereich Forstwirtschaft
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - Bestandesbegründung und -pflege planen und durchführen;
+- – Bestandesbegründung und -pflege planen und durchführen;
 
-- - bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung durchführen;
+- – bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung durchführen;
 
-- - die verschiedenen Holzsortimente erkennen und beurteilen;
+- – die verschiedenen Holzsortimente erkennen und beurteilen;
 
-- - die wichtigsten Regeln der Holzausformung anwenden;
+- – die wichtigsten Regeln der Holzausformung anwenden;
 
-- - die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben sowie deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
+- – die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben sowie deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
 
-- - die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten.
+- – die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten.
 
 Bereich Naturressource Holz
 
-- - den Werkstoff Holz be- und verarbeiten;
+- – den Werkstoff Holz be- und verarbeiten;
 
-- - den Rohstoff Holz für die Energienutzung aufbereiten;
+- – den Rohstoff Holz für die Energienutzung aufbereiten;
 
-- - Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
+- – Werkzeuge, Maschinen und Geräte unter Einhaltung der Sicherheitsvorschriften sachgerecht bedienen;
 
-- - Bauteile und Werkstücke aus der Ressource Holz nach normgerecht erstellten Zeichnungen fertigen.
+- – Bauteile und Werkstücke aus der Ressource Holz nach normgerecht erstellten Zeichnungen fertigen.
 
 ### Lehrstoff:
 
@@ -2582,15 +2588,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Angewandte Physik und Angewandte Chemie
 
-- - aktuelle physikalische und chemische Fragestellungen sowie neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
+- – aktuelle physikalische und chemische Fragestellungen sowie neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
 
-- - einfache physikalische und chemische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – einfache physikalische und chemische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - biochemische Prozesse erarbeiten und darstellen;
+- – biochemische Prozesse erarbeiten und darstellen;
 
-- - spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
+- – spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
 
-- - mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen sowie die naturwissenschaftliche Fachsprache anwenden.
+- – mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen sowie die naturwissenschaftliche Fachsprache anwenden.
 
 ### Lehrstoff:
 
@@ -2608,15 +2614,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Angewandte Biologie und Ökologie
 
-- - aktuelle biologische und ökologische Fragestellungen sowie neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
+- – aktuelle biologische und ökologische Fragestellungen sowie neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
 
-- - einfache biologische und ökologische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – einfache biologische und ökologische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - ökologische Prozesse beschreiben, vergleichen und dazu Stellung nehmen;
+- – ökologische Prozesse beschreiben, vergleichen und dazu Stellung nehmen;
 
-- - spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
+- – spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
 
-- - mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen sowie die naturwissenschaftliche Fachsprache anwenden.
+- – mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen sowie die naturwissenschaftliche Fachsprache anwenden.
 
 ### Lehrstoff:
 
@@ -2636,19 +2642,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau und Nutztierhaltung
 
-- - die für den Pflanzenbau und die Nutztierhaltung bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
+- – die für den Pflanzenbau und die Nutztierhaltung bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
 
-- - die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen sowie entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
+- – die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen sowie entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
 
-- - Untersuchungs- und Forschungsergebnisse in der Nutztierhaltung und im Pflanzenbau verstehen, auswerten und interpretieren.
+- – Untersuchungs- und Forschungsergebnisse in der Nutztierhaltung und im Pflanzenbau verstehen, auswerten und interpretieren.
 
 Bereich Forstwirtschaft
 
-- - die für die Forstwirtschaft bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
+- – die für die Forstwirtschaft bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
 
-- - die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen sowie entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
+- – die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen sowie entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
 
-- - Untersuchungs- und Forschungsergebnisse in der Forstwirtschaft verstehen, auswerten und interpretieren.
+- – Untersuchungs- und Forschungsergebnisse in der Forstwirtschaft verstehen, auswerten und interpretieren.
 
 ### Lehrstoff:
 
@@ -2668,19 +2674,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau
 
-- - die für den Pflanzenbau und dessen Produktionsverfahren bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
+- – die für den Pflanzenbau und dessen Produktionsverfahren bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
 
-- - die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen und entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
+- – die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen und entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
 
-- - Untersuchungs- und Forschungsergebnisse im Pflanzenbau verstehen, auswerten und interpretieren.
+- – Untersuchungs- und Forschungsergebnisse im Pflanzenbau verstehen, auswerten und interpretieren.
 
 Bereich Nutztierhaltung
 
-- - die für die Nutztierhaltung und deren Produktionsverfahren bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
+- – die für die Nutztierhaltung und deren Produktionsverfahren bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
 
-- - die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen sowie entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
+- – die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen sowie entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
 
-- - Untersuchungs- und Forschungsergebnisse in der Nutztierhaltung verstehen, auswerten und interpretieren.
+- – Untersuchungs- und Forschungsergebnisse in der Nutztierhaltung verstehen, auswerten und interpretieren.
 
 ### Lehrstoff:
 
@@ -2702,23 +2708,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Umwelttechnologie – Wasser
 
-- - einschlägige Techniken und Technologien der Trinkwasserversorgung mit Trinkwassergewinnung und -aufbereitung erklären;
+- – einschlägige Techniken und Technologien der Trinkwasserversorgung mit Trinkwassergewinnung und -aufbereitung erklären;
 
-- - Techniken und Funktionsweisen von Abwasserbehandlungsanlagen erläutern;
+- – Techniken und Funktionsweisen von Abwasserbehandlungsanlagen erläutern;
 
-- - einschlägige Techniken der Abwasserreinigung und Schlammbehandlung und deren praktische Umsetzung erklären.
+- – einschlägige Techniken der Abwasserreinigung und Schlammbehandlung und deren praktische Umsetzung erklären.
 
 Bereich Umwelttechnologie – Abfall
 
-- - Technologien der Abfallbehandlung, -verwertung und -entsorgung beschreiben und erklären;
+- – Technologien der Abfallbehandlung, -verwertung und -entsorgung beschreiben und erklären;
 
-- - verschiedene Abfallsammel-, Abfalltrenn- und -behandlungssysteme unterscheiden und anwendungsbezogene Untersuchungen durchführen;
+- – verschiedene Abfallsammel-, Abfalltrenn- und -behandlungssysteme unterscheiden und anwendungsbezogene Untersuchungen durchführen;
 
-- - entsprechende Abfallanalysemethoden anwenden und bewerten;
+- – entsprechende Abfallanalysemethoden anwenden und bewerten;
 
-- - spezielle Behandlungs- und Entsorgungsmöglichkeiten identifizieren und deren Anwendung hinterfragen;
+- – spezielle Behandlungs- und Entsorgungsmöglichkeiten identifizieren und deren Anwendung hinterfragen;
 
-- - die Altlastenproblematik umreißen und diskutieren.
+- – die Altlastenproblematik umreißen und diskutieren.
 
 ### Lehrstoff:
 
@@ -2738,21 +2744,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Umwelttechnologie – Luft
 
-- - die wichtigsten Technologien und Techniken der Luftreinhaltung erklären und anwenden;
+- – die wichtigsten Technologien und Techniken der Luftreinhaltung erklären und anwenden;
 
-- - die Bedeutung der Abfallverbrennung, den technischen Aufbau und die Funktionsweise gängiger Verbrennungstechniken schlüssig erklären und darstellen;
+- – die Bedeutung der Abfallverbrennung, den technischen Aufbau und die Funktionsweise gängiger Verbrennungstechniken schlüssig erklären und darstellen;
 
-- - die relevanten Abgasparameter messen, bewerten und interpretieren.
+- – die relevanten Abgasparameter messen, bewerten und interpretieren.
 
 Bereich Umwelttechnologie – Innovationen
 
-- - Methoden der technischen Risikoanalyse beschreiben und anwenden;
+- – Methoden der technischen Risikoanalyse beschreiben und anwenden;
 
-- - neue innovative Techniken und Technologien im Umweltbereich nennen und deren Nutzen bewerten;
+- – neue innovative Techniken und Technologien im Umweltbereich nennen und deren Nutzen bewerten;
 
-- - den technischen Umweltschutz auf Produktions- und Produktebene erläutern und branchenspezifisch anwenden;
+- – den technischen Umweltschutz auf Produktions- und Produktebene erläutern und branchenspezifisch anwenden;
 
-- - Untersuchungen zu neuen Umwelttechnologien praktisch durchführen, Ergebnisse analysieren und bewerten.
+- – Untersuchungen zu neuen Umwelttechnologien praktisch durchführen, Ergebnisse analysieren und bewerten.
 
 ### Lehrstoff:
 

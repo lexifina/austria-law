@@ -14,7 +14,7 @@
 
 | I. | II. | III. | IV. | V. |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 |
+| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 |
 
 | 2. | Gesellschaft und Recht |
 
@@ -144,6 +144,8 @@ ___________________________
 
 10 Als Kurs für einen oder mehrere Jahrgänge – jedoch jeweils für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres im I. bis IV. Jahrgang. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für jeweils höchstens 16 Unterrichtseinheiten eingerichtet werden, die jeweils innerhalb möglichst kurzer Zeit anzusetzen sind.
 
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 ### II. ALLGEMEINES BILDUNGSZIEL, DIDAKTISCHE GRUNDSÄTZE, SCHULAUTONOME LEHRPLANBESTIMMUNGEN UND LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
@@ -153,6 +155,10 @@ Siehe Anlage 1.
 ### A. Pflichtgegenstände
 
 ### 2. GESELLSCHAFT UND RECHT
+
+## 1. ETHIK
+
+Siehe Anlage 1.
 
 ### 2.1 GESCHICHTE UND POLITISCHE BILDUNG, RECHT
 
@@ -182,35 +188,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Physikalische Grundkonzepte
 
-- - grundsätzliche Denk- und Arbeitsweisen in der Physik beschreiben;
+- – grundsätzliche Denk- und Arbeitsweisen in der Physik beschreiben;
 
-- - das Konzept der vier Fundamentalkräfte beschreiben;
+- – das Konzept der vier Fundamentalkräfte beschreiben;
 
-- - das internationale Einheitensystem (SI-Einheiten) beschreiben und ineinander umrechnen;
+- – das internationale Einheitensystem (SI-Einheiten) beschreiben und ineinander umrechnen;
 
-- - Bewegungen (Kinematik) beschreiben;
+- – Bewegungen (Kinematik) beschreiben;
 
-- - die Kräfte und ihre Wirkungen (Dynamik) erklären;
+- – die Kräfte und ihre Wirkungen (Dynamik) erklären;
 
-- - die Erhaltungsgrößen der Mechanik beschreiben;
+- – die Erhaltungsgrößen der Mechanik beschreiben;
 
-- - die Grenzen der Newtonschen Mechanik und die Erweiterung durch die Relativitätstheorie beschreiben;
+- – die Grenzen der Newtonschen Mechanik und die Erweiterung durch die Relativitätstheorie beschreiben;
 
-- - einfache Rechenbeispiele zur Mechanik lösen.
+- – einfache Rechenbeispiele zur Mechanik lösen.
 
 Bereich Elektrizität und Magnetismus
 
-- - das Zustandekommen von elektrischem Strom erklären;
+- – das Zustandekommen von elektrischem Strom erklären;
 
-- - den elektrischen Stromkreis erklären;
+- – den elektrischen Stromkreis erklären;
 
-- - die Messung elektrischer Größen beschreiben;
+- – die Messung elektrischer Größen beschreiben;
 
-- - den Zusammenhang zwischen Elektrizität und Magnetismus qualitativ darstellen;
+- – den Zusammenhang zwischen Elektrizität und Magnetismus qualitativ darstellen;
 
-- - Halbleiter und Halbleiterbauteile erklären;
+- – Halbleiter und Halbleiterbauteile erklären;
 
-- - einfache Rechenbeispiele zur Elektrizität lösen.
+- – einfache Rechenbeispiele zur Elektrizität lösen.
 
 ### Lehrstoff:
 
@@ -234,35 +240,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundbegriffe und Arbeitsweise der Chemie
 
-- - Aufbau, Strukturen und Stoffeigenschaften von Materie beschreiben;
+- – Aufbau, Strukturen und Stoffeigenschaften von Materie beschreiben;
 
-- - einen Überblick über physikalische bzw. chemische Trennverfahren geben und praktischen Anwendungen zuordnen.
+- – einen Überblick über physikalische bzw. chemische Trennverfahren geben und praktischen Anwendungen zuordnen.
 
 Bereich Vom Atomaufbau zu den Stoffeigenschaften
 
-- - den Aufbau des Periodensystems beschreiben;
+- – den Aufbau des Periodensystems beschreiben;
 
-- - Eigenschaften der Elemente aus dem Periodensystem ableiten;
+- – Eigenschaften der Elemente aus dem Periodensystem ableiten;
 
-- - Bindungsarten und Nebenvalenzen beschreiben, Bindungstypen unterscheiden und Merkmale ableiten;
+- – Bindungsarten und Nebenvalenzen beschreiben, Bindungstypen unterscheiden und Merkmale ableiten;
 
-- - die Formelsprache der Chemie anwenden;
+- – die Formelsprache der Chemie anwenden;
 
-- - chemische Formeln für anorganische Verbindungen erstellen.
+- – chemische Formeln für anorganische Verbindungen erstellen.
 
 Bereich Chemische Reaktionen
 
-- - chemische Grundgesetze anwenden;
+- – chemische Grundgesetze anwenden;
 
-- - Begriffe wie Atommasse, Molekülmasse und Mol definieren;
+- – Begriffe wie Atommasse, Molekülmasse und Mol definieren;
 
-- - Säure-Base-Reaktionsgleichungen aufstellen und die Bildung von Salzen darstellen;
+- – Säure-Base-Reaktionsgleichungen aufstellen und die Bildung von Salzen darstellen;
 
-- - den pH-Wert definieren, berechnen und in Beziehung zu chemischen Reaktionen setzen;
+- – den pH-Wert definieren, berechnen und in Beziehung zu chemischen Reaktionen setzen;
 
-- - Reaktionsgleichungen für die einzelnen Reaktionstypen erstellen und praktischen Beispielen zuordnen;
+- – Reaktionsgleichungen für die einzelnen Reaktionstypen erstellen und praktischen Beispielen zuordnen;
 
-- - den Energieumsatz chemischer Reaktionen interpretieren.
+- – den Energieumsatz chemischer Reaktionen interpretieren.
 
 ### Lehrstoff:
 
@@ -288,31 +294,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemische Reaktionen
 
-- - Reaktionsgleichungen für Redoxreaktionen erstellen und praktischen Beispielen zuordnen;
+- – Reaktionsgleichungen für Redoxreaktionen erstellen und praktischen Beispielen zuordnen;
 
-- - technische Anwendungen von Redoxreaktionen erklären und entsprechende Berechnungen durchführen.
+- – technische Anwendungen von Redoxreaktionen erklären und entsprechende Berechnungen durchführen.
 
 Bereich Kohlenwasserstoffe und ihre Derivate
 
-- - die IUPAC-Regeln bei der Benennung organischer Verbindungen anwenden;
+- – die IUPAC-Regeln bei der Benennung organischer Verbindungen anwenden;
 
-- - Strukturformeln von Kohlenwasserstoffen und Derivaten darstellen und deren Eigenschaften ableiten;
+- – Strukturformeln von Kohlenwasserstoffen und Derivaten darstellen und deren Eigenschaften ableiten;
 
-- - grundlegende Reaktionstypen organischer Verbindungen erkennen und Reaktionsgleichungen formulieren;
+- – grundlegende Reaktionstypen organischer Verbindungen erkennen und Reaktionsgleichungen formulieren;
 
-- - Herstellungsverfahren von petrochemischen Produkten beschreiben;
+- – Herstellungsverfahren von petrochemischen Produkten beschreiben;
 
-- - Kunststoffsynthesen erläutern und Anwendungsbereiche von Kunststoffen nennen.
+- – Kunststoffsynthesen erläutern und Anwendungsbereiche von Kunststoffen nennen.
 
 Bereich Naturstoffchemie
 
-- - Aufbau, Vorkommen und Verwendung von Fetten und fettähnlichen Stoffen beschreiben;
+- – Aufbau, Vorkommen und Verwendung von Fetten und fettähnlichen Stoffen beschreiben;
 
-- - Verseifung und Veresterung darstellen;
+- – Verseifung und Veresterung darstellen;
 
-- - Vorkommen, Gewinnung, Verwendung und Eigenschaften von Kohlenhydraten beschreiben;
+- – Vorkommen, Gewinnung, Verwendung und Eigenschaften von Kohlenhydraten beschreiben;
 
-- - Vorkommen, Verwendung und Eigenschaften von Proteinen beschreiben.
+- – Vorkommen, Verwendung und Eigenschaften von Proteinen beschreiben.
 
 ### Lehrstoff:
 
@@ -338,27 +344,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Mechanische Schwingungen und Wellen
 
-- - mechanische Schwingungen und Wellen auch mit Hilfe mathematischer Formalismen beschreiben;
+- – mechanische Schwingungen und Wellen auch mit Hilfe mathematischer Formalismen beschreiben;
 
-- - die Grundprinzipien der technischen Akustik und ihre Anwendung beschreiben;
+- – die Grundprinzipien der technischen Akustik und ihre Anwendung beschreiben;
 
-- - die Grundprinzipien der geometrischen Optik und technische Anwendungen beschreiben.
+- – die Grundprinzipien der geometrischen Optik und technische Anwendungen beschreiben.
 
 Bereich Atom-, Kern- und Quantenphysik
 
-- - elektromagnetische Wellen beschreiben;
+- – elektromagnetische Wellen beschreiben;
 
-- - die Kernkraft und Kernenergie erklären;
+- – die Kernkraft und Kernenergie erklären;
 
-- - die Radioaktivität erklären;
+- – die Radioaktivität erklären;
 
-- - die Allgemeine Relativitätstheorie beschreiben.
+- – die Allgemeine Relativitätstheorie beschreiben.
 
 Bereich Relativitätstheorie
 
-- - die Spezielle Relativitätstheorie beschreiben;
+- – die Spezielle Relativitätstheorie beschreiben;
 
-- - die Allgemeine Relativitätstheorie beschreiben.
+- – die Allgemeine Relativitätstheorie beschreiben.
 
 ### Lehrstoff:
 
@@ -382,21 +388,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemische Reaktionen
 
-- - stöchiometrische Berechnungen durchführen und ihre praktische Anwendung ableiten;
+- – stöchiometrische Berechnungen durchführen und ihre praktische Anwendung ableiten;
 
-- - Fällungs- und Komplexbildungsreaktionen erklären;
+- – Fällungs- und Komplexbildungsreaktionen erklären;
 
-- - Prinzip, Wirkung und Bedeutung von Pufferlösungen erklären.
+- – Prinzip, Wirkung und Bedeutung von Pufferlösungen erklären.
 
 Bereich Qualitative und quantitative Analyse
 
-- - die Aufgaben eines chemischen Labors sowie die Funktion von Grenzwerten im Zusammenhang mit Abwässern und Abluft auf Industrieanlagen und Kraftwerken beschreiben;
+- – die Aufgaben eines chemischen Labors sowie die Funktion von Grenzwerten im Zusammenhang mit Abwässern und Abluft auf Industrieanlagen und Kraftwerken beschreiben;
 
-- - die Vorgangsweise beim Durchführen qualitativer Analysen einschließlich der stattfindenden Reaktionen darstellen;
+- – die Vorgangsweise beim Durchführen qualitativer Analysen einschließlich der stattfindenden Reaktionen darstellen;
 
-- - die Durchführung einer klassischen quantitativen Analyse beschreiben und die dazu nötigen Berechnungen durchführen;
+- – die Durchführung einer klassischen quantitativen Analyse beschreiben und die dazu nötigen Berechnungen durchführen;
 
-- - moderne gerätetechnische Verfahren und ihre physikalischen und messtechnischen Grundlagen beschreiben.
+- – moderne gerätetechnische Verfahren und ihre physikalischen und messtechnischen Grundlagen beschreiben.
 
 ### Lehrstoff:
 
@@ -420,45 +426,45 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zahlen und Maße
 
-- - den Mengenbegriff und die grundlegenden Mengenoperationen zur Darstellung von mathematischen Sachverhalten einsetzen;
+- – den Mengenbegriff und die grundlegenden Mengenoperationen zur Darstellung von mathematischen Sachverhalten einsetzen;
 
-- - den Aufbau von Zahlensystemen wiedergeben und die Erweiterung der Zahlenbereiche argumentieren;
+- – den Aufbau von Zahlensystemen wiedergeben und die Erweiterung der Zahlenbereiche argumentieren;
 
-- - Zahlen auf der Zahlengeraden veranschaulichen, im Dezimalsystem in Fest- und Gleitkommadarstellung ausdrücken und damit grundlegende Rechenoperationen durchführen;
+- – Zahlen auf der Zahlengeraden veranschaulichen, im Dezimalsystem in Fest- und Gleitkommadarstellung ausdrücken und damit grundlegende Rechenoperationen durchführen;
 
-- - Zahlenangaben in Prozent verstehen, Ergebnisse in Prozentdarstellung kommunizieren und mit Grundwert, Prozentsatz und Prozentanteil arbeiten;
+- – Zahlenangaben in Prozent verstehen, Ergebnisse in Prozentdarstellung kommunizieren und mit Grundwert, Prozentsatz und Prozentanteil arbeiten;
 
-- - absolute und relative Fehler berechnen und interpretieren;
+- – absolute und relative Fehler berechnen und interpretieren;
 
-- - Maßzahlen von Größen in verschiedene Einheiten umrechnen, Vielfache und Teile von Einheiten mit den entsprechenden Zehnerpotenzen darstellen und Formeln des Fachgebietes numerisch auswerten;
+- – Maßzahlen von Größen in verschiedene Einheiten umrechnen, Vielfache und Teile von Einheiten mit den entsprechenden Zehnerpotenzen darstellen und Formeln des Fachgebietes numerisch auswerten;
 
-- - komplexe Zahlen multiplizieren, dividieren und unterschiedliche Darstellungen komplexer Zahlen verstehen und anwenden.
+- – komplexe Zahlen multiplizieren, dividieren und unterschiedliche Darstellungen komplexer Zahlen verstehen und anwenden.
 
 Bereich Komplexe Zahlen und Geometrie
 
-- - die Grundrechnungsarten mit komplexen Zahlen ausführen und die Ergebnisse in der Gauß'schen Zahlenebene interpretieren.
+- – die Grundrechnungsarten mit komplexen Zahlen ausführen und die Ergebnisse in der Gauß'schen Zahlenebene interpretieren.
 
 Bereich Algebra und Geometrie
 
-- - die Potenzgesetze verstehen, sie begründen und durch Beispiele veranschaulichen;
+- – die Potenzgesetze verstehen, sie begründen und durch Beispiele veranschaulichen;
 
-- - Terme vereinfachen, Formeln aus dem Fachgebiet nach vorgegebenen Größen umformen und die grundlegenden Rechenoperationen für Zahlen und Funktionen anwenden;
+- – Terme vereinfachen, Formeln aus dem Fachgebiet nach vorgegebenen Größen umformen und die grundlegenden Rechenoperationen für Zahlen und Funktionen anwenden;
 
-- - lineare Gleichungen und Ungleichungen nach einer Variablen auflösen;
+- – lineare Gleichungen und Ungleichungen nach einer Variablen auflösen;
 
-- - lineare Gleichungssysteme in Matrizenform angeben;
+- – lineare Gleichungssysteme in Matrizenform angeben;
 
-- - Vektoren in rechtwinkeligen Koordinatensystemen darstellen, Linearkombinationen bestimmen und interpretieren.
+- – Vektoren in rechtwinkeligen Koordinatensystemen darstellen, Linearkombinationen bestimmen und interpretieren.
 
 Bereich Funktionale Zusammenhänge
 
-- - grundlegende Berechnungen an geometrischen Objekten durchführen;
+- – grundlegende Berechnungen an geometrischen Objekten durchführen;
 
-- - den Sinus, Cosinus und Tangens eines Winkels im rechtwinkeligen Dreieck als Seitenverhältnisse interpretieren, die entsprechenden Werte zu vorgegebenen Winkeln bestimmen und in facheinschlägigen Aufgabenstellungen anwenden;
+- – den Sinus, Cosinus und Tangens eines Winkels im rechtwinkeligen Dreieck als Seitenverhältnisse interpretieren, die entsprechenden Werte zu vorgegebenen Winkeln bestimmen und in facheinschlägigen Aufgabenstellungen anwenden;
 
-- - Funktionen als Mittel zur Beschreibung von Zusammenhängen verstehen sowie Funktionen durch Wertetabellen und grafisch im rechtwinkeligen Koordinatensystem, auch mit technischen Hilfsmitteln, darstellen;
+- – Funktionen als Mittel zur Beschreibung von Zusammenhängen verstehen sowie Funktionen durch Wertetabellen und grafisch im rechtwinkeligen Koordinatensystem, auch mit technischen Hilfsmitteln, darstellen;
 
-- - die Gleichung einer Geraden in expliziter und impliziter Form aufstellen, deren Parameter berechnen und interpretieren, lineare Gleichungssysteme aufstellen und lösen, die Lösbarkeit argumentieren und die Lösungsfälle anhand von Beispielen veranschaulichen.
+- – die Gleichung einer Geraden in expliziter und impliziter Form aufstellen, deren Parameter berechnen und interpretieren, lineare Gleichungssysteme aufstellen und lösen, die Lösbarkeit argumentieren und die Lösungsfälle anhand von Beispielen veranschaulichen.
 
 ### Lehrstoff:
 
@@ -522,21 +528,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zahlen und Funktionen
 
-- - den Begriff der Funktion und der Umkehrfunktion erklären, Eigenschaften von Funktionen erkennen und an Beispielen veranschaulichen;
+- – den Begriff der Funktion und der Umkehrfunktion erklären, Eigenschaften von Funktionen erkennen und an Beispielen veranschaulichen;
 
-- - die Gleichungen und Eigenschaften der elementaren Funktionen (lineare Funktion, Potenzfunktionen, Polynomfunktionen, trigonometrische Funktionen, Exponentialfunktionen, Logarithmusfunktionen) verstehen und die Funktionsparameter interpretieren und die Funktionsgraphen skizzieren;
+- – die Gleichungen und Eigenschaften der elementaren Funktionen (lineare Funktion, Potenzfunktionen, Polynomfunktionen, trigonometrische Funktionen, Exponentialfunktionen, Logarithmusfunktionen) verstehen und die Funktionsparameter interpretieren und die Funktionsgraphen skizzieren;
 
-- - Polynomfunktionen aufstellen und zur Interpolation verwenden;
+- – Polynomfunktionen aufstellen und zur Interpolation verwenden;
 
-- - die trigonometrischen Funktionen anhand des Einheitskreises erklären und die Parameter der allgemeinen Sinusfunktion interpretieren;
+- – die trigonometrischen Funktionen anhand des Einheitskreises erklären und die Parameter der allgemeinen Sinusfunktion interpretieren;
 
-- - quadratische Gleichungen lösen und die verschiedenen Lösungsfälle unterscheiden sowie Gleichungen mit trigonometrischen, Exponential- und Logarithmusfunktionen lösen;
+- – quadratische Gleichungen lösen und die verschiedenen Lösungsfälle unterscheiden sowie Gleichungen mit trigonometrischen, Exponential- und Logarithmusfunktionen lösen;
 
-- - die Rechengesetze für Potenzen und Logarithmen begründen und anwenden.
+- – die Rechengesetze für Potenzen und Logarithmen begründen und anwenden.
 
 Bereich Funktionale Zusammenhänge
 
-- - logarithmische Skalierungen verstehen und anwenden.
+- – logarithmische Skalierungen verstehen und anwenden.
 
 ### Lehrstoff:
 
@@ -568,31 +574,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Zahlen und Maße
 
-- - komplexe Zahlen multiplizieren, dividieren und unterschiedliche Darstellungen komplexer Zahlen verstehen und anwenden.
+- – komplexe Zahlen multiplizieren, dividieren und unterschiedliche Darstellungen komplexer Zahlen verstehen und anwenden.
 
 Bereich Komplexe Zahlen und Geometrie
 
-- - die Grundrechnungsarten mit komplexen Zahlen ausführen und die Ergebnisse in der Gauß'schen Zahlenebene interpretieren;
+- – die Grundrechnungsarten mit komplexen Zahlen ausführen und die Ergebnisse in der Gauß'schen Zahlenebene interpretieren;
 
-- - Vektoren in rechtwinkeligen Koordinatensystemen darstellen, Linearkombinationen und Skalarprodukt bestimmen und interpretieren sowie das vektorielle Produkt von Vektoren im Raum bilden und es geometrisch interpretieren;
+- – Vektoren in rechtwinkeligen Koordinatensystemen darstellen, Linearkombinationen und Skalarprodukt bestimmen und interpretieren sowie das vektorielle Produkt von Vektoren im Raum bilden und es geometrisch interpretieren;
 
-- - Problemstellungen mit Hilfe von allgemeinen Dreiecken modellieren und lösen (Längen, Winkel, Flächeninhalte);
+- – Problemstellungen mit Hilfe von allgemeinen Dreiecken modellieren und lösen (Längen, Winkel, Flächeninhalte);
 
-- - aus Stichprobenwerten Häufigkeitsverteilungen tabellarisch und grafisch darstellen, Lage- und Streuungsmaße bestimmen und interpretieren und ihre Auswahl argumentieren;
+- – aus Stichprobenwerten Häufigkeitsverteilungen tabellarisch und grafisch darstellen, Lage- und Streuungsmaße bestimmen und interpretieren und ihre Auswahl argumentieren;
 
-- - Parameterdarstellungen in einfachen Fällen problembezogen anwenden.
+- – Parameterdarstellungen in einfachen Fällen problembezogen anwenden.
 
 Bereich Differentialrechnung
 
-- - die Bildungsgesetze von arithmetischen und geometrischen Folgen verstehen, diese anwenden und finanzmathematische Berechnungen durchführen;
+- – die Bildungsgesetze von arithmetischen und geometrischen Folgen verstehen, diese anwenden und finanzmathematische Berechnungen durchführen;
 
-- - die Begriffe Grenzwert einer Folge, Konvergenz und Divergenz von Folgen und Reihen verstehen;
+- – die Begriffe Grenzwert einer Folge, Konvergenz und Divergenz von Folgen und Reihen verstehen;
 
-- - die elementaren Funktionen differenzieren und die Ableitung von zusammengesetzten Funktionen bestimmen.
+- – die elementaren Funktionen differenzieren und die Ableitung von zusammengesetzten Funktionen bestimmen.
 
 Bereich Integralrechnung
 
-- - Stammfunktionen von grundlegenden und im Fachgebiet relevanten Funktionen ermitteln, das bestimmte Integral berechnen und als orientierten Flächeninhalt interpretieren.
+- – Stammfunktionen von grundlegenden und im Fachgebiet relevanten Funktionen ermitteln, das bestimmte Integral berechnen und als orientierten Flächeninhalt interpretieren.
 
 ### Lehrstoff:
 
@@ -650,15 +656,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Differentialrechnung
 
-- - die Bildungsgesetze von arithmetischen und geometrischen Folgen verstehen, diese anwenden und finanzmathematische Berechnungen durchführen;
+- – die Bildungsgesetze von arithmetischen und geometrischen Folgen verstehen, diese anwenden und finanzmathematische Berechnungen durchführen;
 
-- - die Begriffe Grenzwert einer Folge, Konvergenz und Divergenz von Folgen und Reihen verstehen;
+- – die Begriffe Grenzwert einer Folge, Konvergenz und Divergenz von Folgen und Reihen verstehen;
 
-- - die elementaren Funktionen differenzieren und die Ableitung von zusammengesetzten Funktionen bestimmen;
+- – die elementaren Funktionen differenzieren und die Ableitung von zusammengesetzten Funktionen bestimmen;
 
-- - mit Hilfe der Ableitungen lokale Extremwerte und Wendepunkte bestimmen, Funktionen lokal durch lineare Funktionen approximieren sowie Funktionsgraphen hinsichtlich Monotonie, Konvexität, Nullstellen, Extremwerte, Wendepunkte und Polstellen interpretieren und beschreiben;
+- – mit Hilfe der Ableitungen lokale Extremwerte und Wendepunkte bestimmen, Funktionen lokal durch lineare Funktionen approximieren sowie Funktionsgraphen hinsichtlich Monotonie, Konvexität, Nullstellen, Extremwerte, Wendepunkte und Polstellen interpretieren und beschreiben;
 
-- - in Natur und Technik auftretende Änderungsraten mit dem Differentialquotient darstellen und die Differentialrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen.
+- – in Natur und Technik auftretende Änderungsraten mit dem Differentialquotient darstellen und die Differentialrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen.
 
 ### Lehrstoff:
 
@@ -686,15 +692,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Integralrechnung
 
-- - Stammfunktionen von grundlegenden und im Fachgebiet relevanten Funktionen ermitteln, das bestimmte Integral berechnen und als orientierten Flächeninhalt interpretieren;
+- – Stammfunktionen von grundlegenden und im Fachgebiet relevanten Funktionen ermitteln, das bestimmte Integral berechnen und als orientierten Flächeninhalt interpretieren;
 
-- - die Differential- und Integralrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen;
+- – die Differential- und Integralrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen;
 
-- - Methoden der numerischen Mathematik mit unterstützenden technischen Hilfsmitteln zur näherungsweisen Bestimmung der Nullstellen von Funktionen und zur näherungsweisen Berechnung von bestimmten Integralen einsetzen.
+- – Methoden der numerischen Mathematik mit unterstützenden technischen Hilfsmitteln zur näherungsweisen Bestimmung der Nullstellen von Funktionen und zur näherungsweisen Berechnung von bestimmten Integralen einsetzen.
 
 Bereich Analysis
 
-- - Integralmittelwerte verstehen und anwenden.
+- – Integralmittelwerte verstehen und anwenden.
 
 ### Lehrstoff:
 
@@ -724,17 +730,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Analysis
 
-- - Funktionen in zwei Variablen geometrisch als Flächen im Raum interpretieren und anhand von Beispielen veranschaulichen;
+- – Funktionen in zwei Variablen geometrisch als Flächen im Raum interpretieren und anhand von Beispielen veranschaulichen;
 
-- - partielle Ableitungen berechnen und mit Hilfe des Differentials Fehler abschätzen;
+- – partielle Ableitungen berechnen und mit Hilfe des Differentials Fehler abschätzen;
 
-- - Funktionen in Taylorreihen und periodische Funktionen in Fourierreihen entwickeln;
+- – Funktionen in Taylorreihen und periodische Funktionen in Fourierreihen entwickeln;
 
-- - einfache Differenzengleichungen erster Ordnung lösen.
+- – einfache Differenzengleichungen erster Ordnung lösen.
 
 Bereich Fehlerrechnung
 
-- - die Grundlagen der Fehlerfortpflanzung verstehen und anwenden.
+- – die Grundlagen der Fehlerfortpflanzung verstehen und anwenden.
 
 ### Lehrstoff:
 
@@ -758,17 +764,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Matrizen und Stochastik
 
-- - den Begriff Zufallsexperiment verstehen und die Wahrscheinlichkeit zufälliger Ereignisse mit Hilfe der Definition für Wahrscheinlichkeiten nach Laplace bestimmen und die Additions- und Multiplikationsregel anwenden;
+- – den Begriff Zufallsexperiment verstehen und die Wahrscheinlichkeit zufälliger Ereignisse mit Hilfe der Definition für Wahrscheinlichkeiten nach Laplace bestimmen und die Additions- und Multiplikationsregel anwenden;
 
-- - Daten strukturiert in Vektoren und Matrizen zusammenfassen und Berechnungen im Fachgebiet durchführen, den Begriff der Determinante und deren Bedeutung umreißen.
+- – Daten strukturiert in Vektoren und Matrizen zusammenfassen und Berechnungen im Fachgebiet durchführen, den Begriff der Determinante und deren Bedeutung umreißen.
 
 Bereich Analysis
 
-- - lineare Differentialgleichungen erster und zweiter Ordnung aufstellen und lösen.
+- – lineare Differentialgleichungen erster und zweiter Ordnung aufstellen und lösen.
 
 Bereich Algebra und Geometrie
 
-- - Gleichungssysteme in Matrixform darstellen und mit Hilfe der inversen Matrix lösen.
+- – Gleichungssysteme in Matrixform darstellen und mit Hilfe der inversen Matrix lösen.
 
 ### Lehrstoff:
 
@@ -802,11 +808,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Stochastik
 
-- - Zufallsexperimente mit Hilfe der Binomialverteilung modellieren;
+- – Zufallsexperimente mit Hilfe der Binomialverteilung modellieren;
 
-- - die Normalverteilung als Grundmodell zur Beschreibung der Variation von metrischen Variablen ermitteln, Werte der Verteilungsfunktion bestimmen und zu vorgegebenen Verteilungsfunktionswerten die entsprechenden Quantile bestimmen;
+- – die Normalverteilung als Grundmodell zur Beschreibung der Variation von metrischen Variablen ermitteln, Werte der Verteilungsfunktion bestimmen und zu vorgegebenen Verteilungsfunktionswerten die entsprechenden Quantile bestimmen;
 
-- - Schätzwerte für Verteilungsparameter bestimmen und Konfidenzintervalle für den Mittelwert und die Standardabweichung einer normalverteilten Zufallsvariable berechnen und interpretieren.
+- – Schätzwerte für Verteilungsparameter bestimmen und Konfidenzintervalle für den Mittelwert und die Standardabweichung einer normalverteilten Zufallsvariable berechnen und interpretieren.
 
 ### Lehrstoff:
 
@@ -830,9 +836,9 @@ Die Schülerinnen und Schüler können im
 
 Bereich Stochastik
 
-- - die Methode der kleinsten Quadrate verstehen und aus vorgegebenen Punkten eine passende Ausgleichsfunktion mittels Technologieeinsatz ermitteln und das Ergebnis interpretieren;
+- – die Methode der kleinsten Quadrate verstehen und aus vorgegebenen Punkten eine passende Ausgleichsfunktion mittels Technologieeinsatz ermitteln und das Ergebnis interpretieren;
 
-- - die Methode der linearen Regression anwenden.
+- – die Methode der linearen Regression anwenden.
 
 ### Lehrstoff:
 
@@ -856,11 +862,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundlagen der Darstellenden Geometrie
 
-- - geeignete Abbildungsverfahren für die Darstellung von geometrischen Elementen und Körpern auswählen;
+- – geeignete Abbildungsverfahren für die Darstellung von geometrischen Elementen und Körpern auswählen;
 
-- - mit geometrischen Elementen konstruktive Probleme lösen;
+- – mit geometrischen Elementen konstruktive Probleme lösen;
 
-- - die Lage von geometrischen Elementen und Körpern im Raum verstehen und analysieren.
+- – die Lage von geometrischen Elementen und Körpern im Raum verstehen und analysieren.
 
 ### Lehrstoff:
 
@@ -882,17 +888,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Darstellung von Körpern
 
-- - die Eigenschaften von Körpern verstehen und analysieren;
+- – die Eigenschaften von Körpern verstehen und analysieren;
 
-- - Körper in allgemeinen und speziellen Lagen darstellen.
+- – Körper in allgemeinen und speziellen Lagen darstellen.
 
 Bereich Körperschnitte, Durchdringung und deren Abwicklung
 
-- - die Schnittflächen von Körpern mit Ebenen darstellen und interpretieren;
+- – die Schnittflächen von Körpern mit Ebenen darstellen und interpretieren;
 
-- - die Schnittkurven von Körperdurchdringungen darstellen und interpretieren;
+- – die Schnittkurven von Körperdurchdringungen darstellen und interpretieren;
 
-- - Abwicklungen für den Zuschnitt von Teilen anfertigen.
+- – Abwicklungen für den Zuschnitt von Teilen anfertigen.
 
 ### Lehrstoff:
 
@@ -916,11 +922,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Darstellende Geometrie und computerunterstütztes Konstruieren
 
-- - geometrische Elemente und Körper konstruieren;
+- – geometrische Elemente und Körper konstruieren;
 
-- - Schnitte und Durchdringungen anfertigen;
+- – Schnitte und Durchdringungen anfertigen;
 
-- - komplexe Körper konstruieren und analysieren.
+- – komplexe Körper konstruieren und analysieren.
 
 ### Lehrstoff:
 
@@ -952,11 +958,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Statik
 
-- - den Begriff Kraft und Moment erklären und die Wirkung dieser Größen auf einen Bauteil analysieren sowie Verfahren zur Bestimmung von resultierenden und unbekannten Kräften (Auflagerreaktionen) anwenden;
+- – den Begriff Kraft und Moment erklären und die Wirkung dieser Größen auf einen Bauteil analysieren sowie Verfahren zur Bestimmung von resultierenden und unbekannten Kräften (Auflagerreaktionen) anwenden;
 
-- - Systeme der Statik definieren und in Teilsysteme zerlegen;
+- – Systeme der Statik definieren und in Teilsysteme zerlegen;
 
-- - Schnittgrößen für statisch bestimmt gelagerte Bauteile berechnen.
+- – Schnittgrößen für statisch bestimmt gelagerte Bauteile berechnen.
 
 ### Lehrstoff:
 
@@ -976,15 +982,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Statik
 
-- - die Grundgesetze der Statik auf räumliche Kraftsysteme anwenden;
+- – die Grundgesetze der Statik auf räumliche Kraftsysteme anwenden;
 
-- - die Gesetze der Reibung erklären und die Reibungskräfte in statischen Berechnungen berücksichtigen.
+- – die Gesetze der Reibung erklären und die Reibungskräfte in statischen Berechnungen berücksichtigen.
 
 Bereich Festigkeitslehre
 
-- - die einfachen Grundbeanspruchungsarten erkennen und darstellen;
+- – die einfachen Grundbeanspruchungsarten erkennen und darstellen;
 
-- - einfache Normal- und Schubspannungen mit Hilfe der Hauptgleichungen berechnen.
+- – einfache Normal- und Schubspannungen mit Hilfe der Hauptgleichungen berechnen.
 
 ### Lehrstoff:
 
@@ -1010,11 +1016,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Festigkeitslehre
 
-- - die Grundbeanspruchungsarten erkennen und darstellen;
+- – die Grundbeanspruchungsarten erkennen und darstellen;
 
-- - Normal- und Schubspannungen mit Hilfe der Hauptgleichungen berechnen;
+- – Normal- und Schubspannungen mit Hilfe der Hauptgleichungen berechnen;
 
-- - Querkraft- und Biegemomentverläufe berechnen, darstellen und interpretieren.
+- – Querkraft- und Biegemomentverläufe berechnen, darstellen und interpretieren.
 
 ### Lehrstoff:
 
@@ -1034,21 +1040,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Festigkeitslehre
 
-- - zusammengesetzte Beanspruchungen erkennen und mit Hilfe der entsprechenden Festigkeitshypothesen Vergleichsspannungen berechnen;
+- – zusammengesetzte Beanspruchungen erkennen und mit Hilfe der entsprechenden Festigkeitshypothesen Vergleichsspannungen berechnen;
 
-- - Bauteile hinsichtlich Knickung dimensionieren.
+- – Bauteile hinsichtlich Knickung dimensionieren.
 
 Bereich Statik
 
-- - die Grundgesetze der Statik mit Problemstellungen der Festigkeitslehre verknüpfen.
+- – die Grundgesetze der Statik mit Problemstellungen der Festigkeitslehre verknüpfen.
 
 Bereich Kinematik und Dynamik
 
-- - Bewegungen mathematisch beschreiben;
+- – Bewegungen mathematisch beschreiben;
 
-- - Erhaltungsgrößen im Zusammenhang mit Bewegungen berechnen;
+- – Erhaltungsgrößen im Zusammenhang mit Bewegungen berechnen;
 
-- - die Auswirkung von Kräften und Momenten auf die Bewegung eines starren Körpers berechnen.
+- – die Auswirkung von Kräften und Momenten auf die Bewegung eines starren Körpers berechnen.
 
 ### Lehrstoff:
 
@@ -1078,7 +1084,7 @@ Die Schülerinnen und Schüler können im
 
 Bereich Fluidmechanik
 
-- - die Erhaltungssätze auf den Bereich der Fluidmechanik anwenden und die wichtigsten physikalischen Größen dazu berechnen.
+- – die Erhaltungssätze auf den Bereich der Fluidmechanik anwenden und die wichtigsten physikalischen Größen dazu berechnen.
 
 ### Lehrstoff:
 
@@ -1098,15 +1104,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Fluidmechanik
 
-- - Gesetze der Fluidmechanik auf reale Strömungen anwenden;
+- – Gesetze der Fluidmechanik auf reale Strömungen anwenden;
 
-- - Druckverluste in Rohrleitungen berechnen.
+- – Druckverluste in Rohrleitungen berechnen.
 
 Bereich Thermodynamik
 
-- - die in realen Prozessen auftretenden Zustandsänderungen analysieren und im Rahmen eines thermodynamischen Modells abbilden;
+- – die in realen Prozessen auftretenden Zustandsänderungen analysieren und im Rahmen eines thermodynamischen Modells abbilden;
 
-- - Zustandsgrößen auf Basis vorgegebener Zustandsänderungen berechnen.
+- – Zustandsgrößen auf Basis vorgegebener Zustandsänderungen berechnen.
 
 ### Lehrstoff:
 
@@ -1134,15 +1140,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Spanende Fertigung
 
-- - die wesentlichen Fertigungsverfahren nach wirtschaftlichen und technologischen Kriterien beurteilen;
+- – die wesentlichen Fertigungsverfahren nach wirtschaftlichen und technologischen Kriterien beurteilen;
 
-- - die Funktion und Wirkungsweise von Fertigungsmaschinen und Werkzeugen beschreiben sowie die wesentlichen Parameter bestimmen.
+- – die Funktion und Wirkungsweise von Fertigungsmaschinen und Werkzeugen beschreiben sowie die wesentlichen Parameter bestimmen.
 
 Bereich Thermische Verbindungs- und Trennverfahren
 
-- - das für den entsprechenden Einsatz passende Verbindungs- bzw. Trennverfahren auswählen;
+- – das für den entsprechenden Einsatz passende Verbindungs- bzw. Trennverfahren auswählen;
 
-- - die konstruktiven Auswirkungen der Verfahren berücksichtigen.
+- – die konstruktiven Auswirkungen der Verfahren berücksichtigen.
 
 ### Lehrstoff:
 
@@ -1164,15 +1170,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Metallische Werkstoffe
 
-- - Erzeugungs- und Veredelungsverfahren von Eisen und Stahl beschreiben;
+- – Erzeugungs- und Veredelungsverfahren von Eisen und Stahl beschreiben;
 
-- - Eisen- und Stahlwerkstoffe normgemäß benennen;
+- – Eisen- und Stahlwerkstoffe normgemäß benennen;
 
-- - Modifikationen und Ausscheidungsvorgänge mit Hilfe von Phasendiagrammen darstellen und interpretieren;
+- – Modifikationen und Ausscheidungsvorgänge mit Hilfe von Phasendiagrammen darstellen und interpretieren;
 
-- - den Einfluss von Legierungselementen auf die Werkstoffeigenschaften bewerten;
+- – den Einfluss von Legierungselementen auf die Werkstoffeigenschaften bewerten;
 
-- - den Einfluss von Wärmebehandlungsverfahren auf die Werkstoffeigenschaften bewerten und das dem Einsatz entsprechende Verfahren auswählen.
+- – den Einfluss von Wärmebehandlungsverfahren auf die Werkstoffeigenschaften bewerten und das dem Einsatz entsprechende Verfahren auswählen.
 
 ### Lehrstoff:
 
@@ -1188,27 +1194,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Nichteisenmetalle und Kunststoffe
 
-- - Erzeugung, Eigenschaften und Einsatzbereich von Leicht- und Schwermetallen und deren Legierungen beschreiben;
+- – Erzeugung, Eigenschaften und Einsatzbereich von Leicht- und Schwermetallen und deren Legierungen beschreiben;
 
-- - Eigenschaften und Verarbeitung von Kunststoffen erklären.
+- – Eigenschaften und Verarbeitung von Kunststoffen erklären.
 
 Bereich Werkstoffprüfung und Oberflächenbehandlung
 
-- - die Ursachen von Korrosion erklären und geeignete Schutzmaßnahmen auswählen;
+- – die Ursachen von Korrosion erklären und geeignete Schutzmaßnahmen auswählen;
 
-- - Verfahren für die statische und dynamische Festigkeitsprüfung beschreiben sowie die entsprechenden Messgrößen erklären;
+- – Verfahren für die statische und dynamische Festigkeitsprüfung beschreiben sowie die entsprechenden Messgrößen erklären;
 
-- - Verfahren für die Härteprüfung sowie für die zerstörungsfreie Werkstoffprüfung beschreiben.
+- – Verfahren für die Härteprüfung sowie für die zerstörungsfreie Werkstoffprüfung beschreiben.
 
 Bereich Spanlose Fertigung
 
-- - die unterschiedlichen Gießverfahren und deren Anwendung darstellen und erklären;
+- – die unterschiedlichen Gießverfahren und deren Anwendung darstellen und erklären;
 
-- - die Grundlagen der gussgerechten Konstruktion umreißen;
+- – die Grundlagen der gussgerechten Konstruktion umreißen;
 
-- - moderne Verfahren des Rapid Prototyping erklären und deren Einsatzbereich aufzeigen;
+- – moderne Verfahren des Rapid Prototyping erklären und deren Einsatzbereich aufzeigen;
 
-- - die unterschiedlichen Umformverfahren und deren Anwendung beschreiben.
+- – die unterschiedlichen Umformverfahren und deren Anwendung beschreiben.
 
 ### Lehrstoff:
 
@@ -1236,19 +1242,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Toleranzen und Passungen
 
-- - Maßtoleranzen und Passungen anwendungsspezifisch auswählen und berechnen;
+- – Maßtoleranzen und Passungen anwendungsspezifisch auswählen und berechnen;
 
-- - Rauheitstoleranzen fertigungsgerecht festlegen;
+- – Rauheitstoleranzen fertigungsgerecht festlegen;
 
-- - geeignete Form- und Lagetoleranzen für Bauteile wählen.
+- – geeignete Form- und Lagetoleranzen für Bauteile wählen.
 
 Bereich Verbindungstechnik
 
-- - Schraubverbindungen berechnen und skizzieren;
+- – Schraubverbindungen berechnen und skizzieren;
 
-- - Bolzenverbindungen berechnen und skizzieren;
+- – Bolzenverbindungen berechnen und skizzieren;
 
-- - Stiftverbindungen berechnen und skizzieren.
+- – Stiftverbindungen berechnen und skizzieren.
 
 ### Lehrstoff:
 
@@ -1268,13 +1274,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Verbindungstechnik
 
-- - Nietverbindungen berechnen und skizzieren;
+- – Nietverbindungen berechnen und skizzieren;
 
-- - Welle-Nabe-Verbindungen berechnen und skizzieren;
+- – Welle-Nabe-Verbindungen berechnen und skizzieren;
 
-- - Schweißverbindungen normgerecht darstellen und berechnen;
+- – Schweißverbindungen normgerecht darstellen und berechnen;
 
-- - nicht schaltbare Kupplungen anwendungsspezifisch auswählen.
+- – nicht schaltbare Kupplungen anwendungsspezifisch auswählen.
 
 ### Lehrstoff:
 
@@ -1292,13 +1298,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Maschinenelemente
 
-- - Wälzlager anwendungsspezifisch auswählen und berechnen;
+- – Wälzlager anwendungsspezifisch auswählen und berechnen;
 
-- - Lagerungskonzepte erstellen und skizzieren;
+- – Lagerungskonzepte erstellen und skizzieren;
 
-- - Achsen und Wellen gestalten und berechnen;
+- – Achsen und Wellen gestalten und berechnen;
 
-- - Kettentriebe berechnen.
+- – Kettentriebe berechnen.
 
 ### Lehrstoff:
 
@@ -1314,9 +1320,9 @@ Die Schülerinnen und Schüler können im
 
 Bereich Maschinenelemente
 
-- - gerad- und schrägverzahnte Stirnradgetriebe berechnen;
+- – gerad- und schrägverzahnte Stirnradgetriebe berechnen;
 
-- - Kegelradgetriebe auslegen.
+- – Kegelradgetriebe auslegen.
 
 ### Lehrstoff:
 
@@ -1334,21 +1340,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Traktorenbau
 
-- - verschiedene Traktorbauarten und deren spezifische Eigenschaften erklären;
+- – verschiedene Traktorbauarten und deren spezifische Eigenschaften erklären;
 
-- - statistische Traktordaten analysieren und interpretieren.
+- – statistische Traktordaten analysieren und interpretieren.
 
 Bereich Motorentechnik
 
-- - Bezeichnungen am Hubkolbenmotor wiedergeben;
+- – Bezeichnungen am Hubkolbenmotor wiedergeben;
 
-- - dimensionslose Kennzahlen berechnen, analysieren und interpretieren;
+- – dimensionslose Kennzahlen berechnen, analysieren und interpretieren;
 
-- - unterschiedliche Leistungsbegriffe erklären;
+- – unterschiedliche Leistungsbegriffe erklären;
 
-- - Hauptabmessungen eines Hubkolbenmotors berechnen;
+- – Hauptabmessungen eines Hubkolbenmotors berechnen;
 
-- - kinematische Größen am Kurbeltrieb berechnen.
+- – kinematische Größen am Kurbeltrieb berechnen.
 
 ### Lehrstoff:
 
@@ -1368,21 +1374,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Motorentechnik
 
-- - Bauteile der Kolbenmaschine und deren Anforderungen beschreiben;
+- – Bauteile der Kolbenmaschine und deren Anforderungen beschreiben;
 
-- - Ventilsteuerungen erklären;
+- – Ventilsteuerungen erklären;
 
-- - Einspritzsysteme für landwirtschaftliche Motoren vergleichen;
+- – Einspritzsysteme für landwirtschaftliche Motoren vergleichen;
 
-- - Abgasnachbehandlungssysteme erklären;
+- – Abgasnachbehandlungssysteme erklären;
 
-- - Systeme zur Aufladung vergleichen.
+- – Systeme zur Aufladung vergleichen.
 
 Bereich Hydraulik
 
-- - Aufbau und Bestandteile einer Hydraulikanlage erklären;
+- – Aufbau und Bestandteile einer Hydraulikanlage erklären;
 
-- - einen hydraulischen Schaltplan analysieren und interpretieren.
+- – einen hydraulischen Schaltplan analysieren und interpretieren.
 
 ### Lehrstoff:
 
@@ -1404,11 +1410,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Getriebetechnik
 
-- - die Anforderungen an ein Traktorgetriebe erklären;
+- – die Anforderungen an ein Traktorgetriebe erklären;
 
-- - die Funktion von Traktorgetrieben erklären;
+- – die Funktion von Traktorgetrieben erklären;
 
-- - Baugruppen eines Traktorgetriebes konzipieren.
+- – Baugruppen eines Traktorgetriebes konzipieren.
 
 ### Lehrstoff:
 
@@ -1424,19 +1430,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Hybridantriebe
 
-- - künftige Anforderungen an Traktorantriebe abschätzen;
+- – künftige Anforderungen an Traktorantriebe abschätzen;
 
-- - hybride Grundstrukturen erklären;
+- – hybride Grundstrukturen erklären;
 
-- - ausgeführte Beispiele erklären.
+- – ausgeführte Beispiele erklären.
 
 Bereich Fahrmechanik
 
-- - Zusammenhänge zwischen Bereifung, Bodendruck und Bodenverdichtung erläutern;
+- – Zusammenhänge zwischen Bereifung, Bodendruck und Bodenverdichtung erläutern;
 
-- - Fahrwerksbegriffe wiedergeben;
+- – Fahrwerksbegriffe wiedergeben;
 
-- - Lenkungs- und Fahrwerksarten analysieren.
+- – Lenkungs- und Fahrwerksarten analysieren.
 
 ### Lehrstoff:
 
@@ -1460,15 +1466,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Technische Kommunikation
 
-- - Bauteile freihändig skizzieren;
+- – Bauteile freihändig skizzieren;
 
-- - Zeichnungen von Einzelteilen normgerecht lesen und erklären;
+- – Zeichnungen von Einzelteilen normgerecht lesen und erklären;
 
-- - Einzelteile in den Ansichten normgerecht darstellen.
+- – Einzelteile in den Ansichten normgerecht darstellen.
 
 Bereich Normgerechte Darstellung von Einzelteilen und einfachen Baugruppen
 
-- - Bauteile konstruieren und normgerecht bemaßen.
+- – Bauteile konstruieren und normgerecht bemaßen.
 
 ### Lehrstoff:
 
@@ -1490,11 +1496,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Normgerechte Darstellung von Einzelteilen und einfachen Baugruppen
 
-- - Bauteile mit Hilfe eines 3D-CAD Systems konstruieren und normgerecht bemaßen;
+- – Bauteile mit Hilfe eines 3D-CAD Systems konstruieren und normgerecht bemaßen;
 
-- - die Bedeutung von Toleranzen erklären und geeignete Toleranzen anwendungsspezifisch auswählen;
+- – die Bedeutung von Toleranzen erklären und geeignete Toleranzen anwendungsspezifisch auswählen;
 
-- - Zusammenstellungszeichnungen und Stücklisten von Baugruppen mit Hilfe eines 3D-CAD Systems erstellen.
+- – Zusammenstellungszeichnungen und Stücklisten von Baugruppen mit Hilfe eines 3D-CAD Systems erstellen.
 
 ### Lehrstoff:
 
@@ -1510,13 +1516,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Normgerechte Darstellung von Maschinenelementen und Baugruppen
 
-- - Bauteile mit Hilfe eines 3D-CAD Systems konstruieren;
+- – Bauteile mit Hilfe eines 3D-CAD Systems konstruieren;
 
-- - einfache Baugruppen (Bottom up Design) kreieren;
+- – einfache Baugruppen (Bottom up Design) kreieren;
 
-- - Konstruktionszeichnungen aus der 3D-Konstruktion ableiten;
+- – Konstruktionszeichnungen aus der 3D-Konstruktion ableiten;
 
-- - Bauteilverbindungen konstruieren.
+- – Bauteilverbindungen konstruieren.
 
 ### Lehrstoff:
 
@@ -1534,15 +1540,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Konstruktion und Berechnung von einfachen Baugruppen
 
-- - werkstoff-, fertigungs- und montagegerecht Bauteile konstruieren;
+- – werkstoff-, fertigungs- und montagegerecht Bauteile konstruieren;
 
-- - Festigkeitsberechnungen von Wellen durchführen;
+- – Festigkeitsberechnungen von Wellen durchführen;
 
-- - Berechnungen von Fest- und Loslagern durchführen;
+- – Berechnungen von Fest- und Loslagern durchführen;
 
-- - einfache Baugruppen mit Hilfe von CAD aufbauen;
+- – einfache Baugruppen mit Hilfe von CAD aufbauen;
 
-- - Zusammenstellungszeichnungen von einfachen Baugruppen mit Hilfe eines 3D-CAD Systems erstellen.
+- – Zusammenstellungszeichnungen von einfachen Baugruppen mit Hilfe eines 3D-CAD Systems erstellen.
 
 ### Lehrstoff:
 
@@ -1558,17 +1564,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Konstruktion und Berechnung von einfachen Baugruppen
 
-- - werkstoff-, fertigungs- und montagegerecht Bauteile mit Hilfe eines 3D-CAD Systems konstruieren;
+- – werkstoff-, fertigungs- und montagegerecht Bauteile mit Hilfe eines 3D-CAD Systems konstruieren;
 
-- - einfache Getriebe auslegen und gestalten;
+- – einfache Getriebe auslegen und gestalten;
 
-- - die Dimensionierung von Wellen, Lagerungen und Zahnrädern durchführen;
+- – die Dimensionierung von Wellen, Lagerungen und Zahnrädern durchführen;
 
-- - einfache Getriebegehäuse mit Hilfe eines 3D-CAD Systems gestalten;
+- – einfache Getriebegehäuse mit Hilfe eines 3D-CAD Systems gestalten;
 
-- - Blechteile mit Hilfe eines 3D-CAD Systems erstellen;
+- – Blechteile mit Hilfe eines 3D-CAD Systems erstellen;
 
-- - Baugruppen aus Blechteilen aus dem Bereich Stahlbau mit Hilfe eines 3D-CAD Systems erstellen.
+- – Baugruppen aus Blechteilen aus dem Bereich Stahlbau mit Hilfe eines 3D-CAD Systems erstellen.
 
 ### Lehrstoff:
 
@@ -1586,13 +1592,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Konstruktion und Berechnung von Stahlbaubaugruppen
 
-- - technische Aufgabenstellungen aus dem Bereich der Landtechnik mit Hilfe eines 3D-CAD Systems selbstständig bewältigen;
+- – technische Aufgabenstellungen aus dem Bereich der Landtechnik mit Hilfe eines 3D-CAD Systems selbstständig bewältigen;
 
-- - grundlegende Entwurfsberechnungen eigenständig durchführen;
+- – grundlegende Entwurfsberechnungen eigenständig durchführen;
 
-- - Stahlbaubaugruppen mit Hilfe des Top Down Designs entwickeln;
+- – Stahlbaubaugruppen mit Hilfe des Top Down Designs entwickeln;
 
-- - Schweißzeichnungen mit Hilfe eines 3D-CAD Systems erstellen.
+- – Schweißzeichnungen mit Hilfe eines 3D-CAD Systems erstellen.
 
 ### Lehrstoff:
 
@@ -1608,11 +1614,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Konstruktion und Berechnung von komplexen Baugruppen
 
-- - technische Aufgabenstellungen aus dem Bereich der Bodenbearbeitungs- bzw. der Düngetechnik selbstständig bearbeiten und mit Hilfe eines 3D-CAD Systems konstruktiv ausführen;
+- – technische Aufgabenstellungen aus dem Bereich der Bodenbearbeitungs- bzw. der Düngetechnik selbstständig bearbeiten und mit Hilfe eines 3D-CAD Systems konstruktiv ausführen;
 
-- - grundlegende Entwurfsberechnungen der Antriebselemente eigenständig durchführen;
+- – grundlegende Entwurfsberechnungen der Antriebselemente eigenständig durchführen;
 
-- - alternative Lagerkonzepte (X- und O-Anordnung) berechnen und mit Hilfe eines 3D-CAD Systems konstruktiv ausführen.
+- – alternative Lagerkonzepte (X- und O-Anordnung) berechnen und mit Hilfe eines 3D-CAD Systems konstruktiv ausführen.
 
 ### Lehrstoff:
 
@@ -1630,19 +1636,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Konstruktion und Berechnung von komplexen Baugruppen
 
-- - werkstoff-, fertigungs- und montagegerecht Bauteile konstruieren;
+- – werkstoff-, fertigungs- und montagegerecht Bauteile konstruieren;
 
-- - komplexe Baugruppen aus dem Bereich der Landmaschinentechnik analysieren sowie die erforderlichen Anforderungen und Systemparameter definieren;
+- – komplexe Baugruppen aus dem Bereich der Landmaschinentechnik analysieren sowie die erforderlichen Anforderungen und Systemparameter definieren;
 
-- - komplexe Baugruppen aus dem Bereich der Landmaschinentechnik mit Hilfe von CAD selbstständig konstruktiv lösen;
+- – komplexe Baugruppen aus dem Bereich der Landmaschinentechnik mit Hilfe von CAD selbstständig konstruktiv lösen;
 
-- - die Wirtschaftlichkeit von Konstruktionen beurteilen.
+- – die Wirtschaftlichkeit von Konstruktionen beurteilen.
 
 Bereich Projektmanagement
 
-- - unterschiedliche Projektorganisationen erklären und im Team arbeiten;
+- – unterschiedliche Projektorganisationen erklären und im Team arbeiten;
 
-- - projektorientiert und strukturiert unter Anwendung von Projektmanagementtools arbeiten.
+- – projektorientiert und strukturiert unter Anwendung von Projektmanagementtools arbeiten.
 
 ### Lehrstoff:
 
@@ -1662,23 +1668,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Konstruktion und Berechnung von komplexen Baugruppen
 
-- - werkstoff-, fertigungs- und montagegerecht Bauteile konstruieren;
+- – werkstoff-, fertigungs- und montagegerecht Bauteile konstruieren;
 
-- - komplexe Baugruppen aus dem Bereich der Antriebstechnik und Traktoren (Getriebe, Hydraulik) analysieren sowie die erforderlichen Anforderungen und Systemparameter definieren;
+- – komplexe Baugruppen aus dem Bereich der Antriebstechnik und Traktoren (Getriebe, Hydraulik) analysieren sowie die erforderlichen Anforderungen und Systemparameter definieren;
 
-- - komplexe Baugruppen aus dem Bereich der Antriebstechnik und Traktoren mit Hilfe von CAD selbstständig konstruktiv lösen;
+- – komplexe Baugruppen aus dem Bereich der Antriebstechnik und Traktoren mit Hilfe von CAD selbstständig konstruktiv lösen;
 
-- - die Wirtschaftlichkeit von Konstruktionen beurteilen.
+- – die Wirtschaftlichkeit von Konstruktionen beurteilen.
 
 Bereich Projektmanagement
 
-- - auf aktuelle Anforderungen im Projekt reagieren und Leitungsfunktion übernehmen;
+- – auf aktuelle Anforderungen im Projekt reagieren und Leitungsfunktion übernehmen;
 
-- - den eigenen und den Beitrag anderer Projektbeteiligten analysieren;
+- – den eigenen und den Beitrag anderer Projektbeteiligten analysieren;
 
-- - Maßnahmen zur Leistungsentwicklung im Projekt treffen;
+- – Maßnahmen zur Leistungsentwicklung im Projekt treffen;
 
-- - projektorientiert und strukturiert unter Anwendung von Projektmanagementtools arbeiten.
+- – projektorientiert und strukturiert unter Anwendung von Projektmanagementtools arbeiten.
 
 ### Lehrstoff:
 
@@ -1704,7 +1710,7 @@ Die Schülerinnen und Schüler können im
 
 Bereich Elektrotechnik
 
-- - die elementaren elektrotechnischen Grundgesetze auf Gleichstromnetzwerke anwenden sowie Grundgrößen wie Spannungen, Stromstärken und Widerstände berechnen.
+- – die elementaren elektrotechnischen Grundgesetze auf Gleichstromnetzwerke anwenden sowie Grundgrößen wie Spannungen, Stromstärken und Widerstände berechnen.
 
 ### Lehrstoff:
 
@@ -1720,11 +1726,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Elektrotechnik
 
-- - das Zustandekommen des Elektromagnetismus erklären;
+- – das Zustandekommen des Elektromagnetismus erklären;
 
-- - das Zustandekommen der Induktion erklären;
+- – das Zustandekommen der Induktion erklären;
 
-- - einfache Berechnungen in Wechselstromnetzwerken durchführen.
+- – einfache Berechnungen in Wechselstromnetzwerken durchführen.
 
 ### Lehrstoff:
 
@@ -1742,13 +1748,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Elektrotechnik
 
-- - mit Hilfe von komplexen Zeigern Berechnungen in Wechselstromnetzwerken durchführen;
+- – mit Hilfe von komplexen Zeigern Berechnungen in Wechselstromnetzwerken durchführen;
 
-- - die wesentlichen Grundkonzepte der Schutzmaßnahmen in Verbrauchernetzwerken (einschließlich Not- und Ersatzstromversorgungen) erklären;
+- – die wesentlichen Grundkonzepte der Schutzmaßnahmen in Verbrauchernetzwerken (einschließlich Not- und Ersatzstromversorgungen) erklären;
 
-- - das physikalische Prinzip von Leitungsschutz-Schaltern und RCDs (FI-Schutzschaltern) erklären;
+- – das physikalische Prinzip von Leitungsschutz-Schaltern und RCDs (FI-Schutzschaltern) erklären;
 
-- - den Aufbau von Niederspannungsnetzwerken erklären.
+- – den Aufbau von Niederspannungsnetzwerken erklären.
 
 ### Lehrstoff:
 
@@ -1764,13 +1770,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Elektrische Maschinen und Antriebe
 
-- - den Aufbau und die Funktionsweise von Transformatoren erklären sowie Berechnungen am idealen und nicht idealen Transformator durchführen.
+- – den Aufbau und die Funktionsweise von Transformatoren erklären sowie Berechnungen am idealen und nicht idealen Transformator durchführen.
 
 Bereich Automatisierungstechnik
 
-- - die wichtigsten Sensoren in landtechnischen Maschinen in ihrer Funktion beschreiben;
+- – die wichtigsten Sensoren in landtechnischen Maschinen in ihrer Funktion beschreiben;
 
-- - einfache Schaltpläne auf Basis elektromechanischer Kontaktsteuerungen lesen und erstellen.
+- – einfache Schaltpläne auf Basis elektromechanischer Kontaktsteuerungen lesen und erstellen.
 
 ### Lehrstoff:
 
@@ -1792,19 +1798,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Automatisierungstechnik
 
-- - mit Hilfe digitaltechnischer Methoden Funktionspläne für speicherprogrammierbare Steuerungen (SPS) erstellen;
+- – mit Hilfe digitaltechnischer Methoden Funktionspläne für speicherprogrammierbare Steuerungen (SPS) erstellen;
 
-- - die Funktion und Bedeutung moderner regeltechnischer Systeme und ihre Anwendung im Bereich der Landtechnik erklären.
+- – die Funktion und Bedeutung moderner regeltechnischer Systeme und ihre Anwendung im Bereich der Landtechnik erklären.
 
 Bereich Elektrische Maschinen und Antriebe
 
-- - den Aufbau und die Funktionsweise von Elektromotoren und Generatoren verschiedener Bauart (Asynchron- bzw. Synchronmaschine) skizzieren und erklären;
+- – den Aufbau und die Funktionsweise von Elektromotoren und Generatoren verschiedener Bauart (Asynchron- bzw. Synchronmaschine) skizzieren und erklären;
 
-- - Berechnungen von Kenngrößen auf Grund von Angaben am Typenschild durchführen;
+- – Berechnungen von Kenngrößen auf Grund von Angaben am Typenschild durchführen;
 
-- - den Einsatz von elektrischen Antrieben in der Landtechnik darstellen;
+- – den Einsatz von elektrischen Antrieben in der Landtechnik darstellen;
 
-- - Aufbau und Anwendungsmöglichkeiten von Hybridantrieben in der Landtechnik erklären.
+- – Aufbau und Anwendungsmöglichkeiten von Hybridantrieben in der Landtechnik erklären.
 
 ### Lehrstoff:
 
@@ -1824,13 +1830,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Automatisierungstechnik
 
-- - die Funktion und Bedeutung moderner kommunikations- und regeltechnischer Systeme und ihre Anwendung im Bereich der Landtechnik erklären.
+- – die Funktion und Bedeutung moderner kommunikations- und regeltechnischer Systeme und ihre Anwendung im Bereich der Landtechnik erklären.
 
 Bereich Elektronik
 
-- - Aufbau und Anwendung einfacher elektronischer Bauelemente erklären;
+- – Aufbau und Anwendung einfacher elektronischer Bauelemente erklären;
 
-- - den Einsatz leistungselektronischer Bauteile bei Regelungen beschreiben.
+- – den Einsatz leistungselektronischer Bauteile bei Regelungen beschreiben.
 
 ### Lehrstoff:
 
@@ -1854,27 +1860,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundlagen
 
-- - technisch-wirtschaftliche Zusammenhänge erklären;
+- – technisch-wirtschaftliche Zusammenhänge erklären;
 
-- - den Entwicklungs- und Konstruktionsprozess beschreiben und erklären;
+- – den Entwicklungs- und Konstruktionsprozess beschreiben und erklären;
 
-- - technisch wichtige Normen anwenden;
+- – technisch wichtige Normen anwenden;
 
-- - den Zusammenhang von Zugkraft, Achsbelastung, Reifendruck und Bodenverdichtung darstellen und erläutern;
+- – den Zusammenhang von Zugkraft, Achsbelastung, Reifendruck und Bodenverdichtung darstellen und erläutern;
 
-- - Sicherheiten, Stoßfaktoren und Rollreibungswerte an landwirtschaftlichen Maschinen und Geräten festlegen.
+- – Sicherheiten, Stoßfaktoren und Rollreibungswerte an landwirtschaftlichen Maschinen und Geräten festlegen.
 
 Bereich Bodenbearbeitung – Pflug
 
-- - die unterschiedlichen Bodenbearbeitungssysteme beschreiben und erklären;
+- – die unterschiedlichen Bodenbearbeitungssysteme beschreiben und erklären;
 
-- - die Arbeitsweise des Pfluges und dessen Einsatzbereiche erläutern;
+- – die Arbeitsweise des Pfluges und dessen Einsatzbereiche erläutern;
 
-- - die Bauteile und den Aufbau von Pflügen wiedergeben und konstruktive Details analysieren und beurteilen;
+- – die Bauteile und den Aufbau von Pflügen wiedergeben und konstruktive Details analysieren und beurteilen;
 
-- - die auftretenden Kräfte und erforderlichen Zugleistungen berechnen;
+- – die auftretenden Kräfte und erforderlichen Zugleistungen berechnen;
 
-- - die Funktion von erforderlichen Hilfssystemen wie Hydraulik darstellen und erklären.
+- – die Funktion von erforderlichen Hilfssystemen wie Hydraulik darstellen und erklären.
 
 ### Lehrstoff:
 
@@ -1894,31 +1900,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Bodenbearbeitung – Pflugfolge- und Ersatzgeräte
 
-- - die Arbeitsweise und Funktion von gezogenen Pflugfolge- und Ersatzgeräten und von zapfwellenbetriebener Bearbeitungstechnik beschreiben und erklären;
+- – die Arbeitsweise und Funktion von gezogenen Pflugfolge- und Ersatzgeräten und von zapfwellenbetriebener Bearbeitungstechnik beschreiben und erklären;
 
-- - die wesentlichen Komponenten der Bearbeitungsgeräte analysieren und auslegen;
+- – die wesentlichen Komponenten der Bearbeitungsgeräte analysieren und auslegen;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - auftretende Kräfte und Leistungen berechnen;
+- – auftretende Kräfte und Leistungen berechnen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 Bereich Sätechnik
 
-- - die unterschiedlichen Säverfahren erklären;
+- – die unterschiedlichen Säverfahren erklären;
 
-- - die Auswirkungen des Bodenbearbeitungssystems auf die erforderliche Sätechnik beschreiben und erklären;
+- – die Auswirkungen des Bodenbearbeitungssystems auf die erforderliche Sätechnik beschreiben und erklären;
 
-- - die Funktionsweise der unterschiedlichen Dosier- und Ablagesysteme wiedergeben und analysieren;
+- – die Funktionsweise der unterschiedlichen Dosier- und Ablagesysteme wiedergeben und analysieren;
 
-- - die wesentlichen Baugruppen auslegen;
+- – die wesentlichen Baugruppen auslegen;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
+- – satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 ### Lehrstoff:
 
@@ -1940,19 +1946,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Düngertechnik
 
-- - die Anforderungen an eine umweltgerechte und pflanzenverträgliche Düngung erklären;
+- – die Anforderungen an eine umweltgerechte und pflanzenverträgliche Düngung erklären;
 
-- - Aufbau und die Funktionsweise der verschiedenen Techniken beschreiben und erklären;
+- – Aufbau und die Funktionsweise der verschiedenen Techniken beschreiben und erklären;
 
-- - die wesentlichen Komponenten und Baugruppen auslegen und dimensionieren;
+- – die wesentlichen Komponenten und Baugruppen auslegen und dimensionieren;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
+- – satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
 
-- - die Auswirkungen auf die Umwelt beurteilen;
+- – die Auswirkungen auf die Umwelt beurteilen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 ### Lehrstoff:
 
@@ -1968,39 +1974,39 @@ Die Schülerinnen und Schüler können im
 
 Bereich Düngertechnik
 
-- - die Anforderungen an eine umweltgerechte und pflanzenverträgliche Düngung erklären;
+- – die Anforderungen an eine umweltgerechte und pflanzenverträgliche Düngung erklären;
 
-- - Aufbau und die Funktionsweise der verschiedenen Techniken beschreiben und erklären;
+- – Aufbau und die Funktionsweise der verschiedenen Techniken beschreiben und erklären;
 
-- - die wesentlichen Komponenten und Baugruppen auslegen und dimensionieren;
+- – die wesentlichen Komponenten und Baugruppen auslegen und dimensionieren;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
+- – satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
 
-- - die Auswirkungen auf die Umwelt beurteilen;
+- – die Auswirkungen auf die Umwelt beurteilen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 Bereich Pflanzenschutztechnik
 
-- - Anwendung und Methoden von mechanischem und chemischem Pflanzenschutz erklären;
+- – Anwendung und Methoden von mechanischem und chemischem Pflanzenschutz erklären;
 
-- - Aufbau und die Funktionsweise von mechanischer und chemischer Pflanzenschutztechnik erklären und analysieren;
+- – Aufbau und die Funktionsweise von mechanischer und chemischer Pflanzenschutztechnik erklären und analysieren;
 
-- - die erforderlichen Pumpen auslegen und die Düsen auswählen;
+- – die erforderlichen Pumpen auslegen und die Düsen auswählen;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - die Anforderungen an die Benetzung und die Abdrift wiedergeben und technisch lösen;
+- – die Anforderungen an die Benetzung und die Abdrift wiedergeben und technisch lösen;
 
-- - die Anforderungen an die Bestandsschonung bezüglich der Gestängeführung und Fahrwerkslenkungen erläutern und technisch lösen;
+- – die Anforderungen an die Bestandsschonung bezüglich der Gestängeführung und Fahrwerkslenkungen erläutern und technisch lösen;
 
-- - satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
+- – satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
 
-- - die Auswirkungen auf die Umwelt beurteilen;
+- – die Auswirkungen auf die Umwelt beurteilen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 ### Lehrstoff:
 
@@ -2022,31 +2028,31 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grünlandtechnik
 
-- - die Verfahrenstechnik zur Heu- und Silageernte beschreiben;
+- – die Verfahrenstechnik zur Heu- und Silageernte beschreiben;
 
-- - die Anforderungen an die Grünlandtechnik erklären;
+- – die Anforderungen an die Grünlandtechnik erklären;
 
-- - Aufbau und Funktion der Geräte analysieren;
+- – Aufbau und Funktion der Geräte analysieren;
 
-- - die wesentlichen Prozessparameter bestimmen;
+- – die wesentlichen Prozessparameter bestimmen;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 Bereich Erntetechnik
 
-- - die Funktionsweise und den Aufbau beschreiben und erklären;
+- – die Funktionsweise und den Aufbau beschreiben und erklären;
 
-- - die wesentlichen Prozessparameter zur Ernteoptimierung definieren;
+- – die wesentlichen Prozessparameter zur Ernteoptimierung definieren;
 
-- - die wesentlichen Baugruppen technisch beschreiben und auslegen;
+- – die wesentlichen Baugruppen technisch beschreiben und auslegen;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
+- – satellitengestützte Anwendungen zur Verfahrensoptimierung erklären und beurteilen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 ### Lehrstoff:
 
@@ -2066,17 +2072,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Transport- und Fördertechnik und innerbetriebliche Logistik
 
-- - geeignete Fördertechnik für die logistischen Anforderungen auswählen;
+- – geeignete Fördertechnik für die logistischen Anforderungen auswählen;
 
-- - Aufbau und die Funktionsweise der Fördertechnik erklären und auslegen;
+- – Aufbau und die Funktionsweise der Fördertechnik erklären und auslegen;
 
-- - konstruktive Details analysieren und beurteilen;
+- – konstruktive Details analysieren und beurteilen;
 
-- - Grundlagen der Trocknungstechnik und die erforderlichen Prozessparameter definieren;
+- – Grundlagen der Trocknungstechnik und die erforderlichen Prozessparameter definieren;
 
-- - technische Lösungen im Bereich der Tierhaltung darstellen und beurteilen;
+- – technische Lösungen im Bereich der Tierhaltung darstellen und beurteilen;
 
-- - aktuelle Entwicklungen analysieren und beurteilen.
+- – aktuelle Entwicklungen analysieren und beurteilen.
 
 ### Lehrstoff:
 
@@ -2096,27 +2102,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Rahmenbedingungen und Grundlagen
 
-- - Potenziale für erneuerbare Energien erkennen und wiedergeben;
+- – Potenziale für erneuerbare Energien erkennen und wiedergeben;
 
-- - einschlägige Fachbegriffe erklären und anwenden;
+- – einschlägige Fachbegriffe erklären und anwenden;
 
-- - ausgewählte Energiepflanzen bzw. agrarische Nebenprodukte bewerten;
+- – ausgewählte Energiepflanzen bzw. agrarische Nebenprodukte bewerten;
 
-- - Eigenschaften Nachwachsender Rohstoffe definieren;
+- – Eigenschaften Nachwachsender Rohstoffe definieren;
 
-- - in anerkannten Datenbanken recherchieren.
+- – in anerkannten Datenbanken recherchieren.
 
 Bereich Energie aus fester Biomasse
 
-- - einschlägige Definitionen erklären und relevante Normen identifizieren;
+- – einschlägige Definitionen erklären und relevante Normen identifizieren;
 
-- - die Grundlagen der Verbrennung erklären;
+- – die Grundlagen der Verbrennung erklären;
 
-- - Anforderungen an Heizungsanlagen wiedergeben;
+- – Anforderungen an Heizungsanlagen wiedergeben;
 
-- - die Typenprüfung von Biomassefeuerungen veranschaulichen;
+- – die Typenprüfung von Biomassefeuerungen veranschaulichen;
 
-- - den Aufbau verschiedener Heizkessel erklären.
+- – den Aufbau verschiedener Heizkessel erklären.
 
 ### Lehrstoff:
 
@@ -2136,35 +2142,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Energie aus flüssiger Biomasse
 
-- - die Produktion von Pflanzenölen erklären;
+- – die Produktion von Pflanzenölen erklären;
 
-- - die Qualität von Pflanzenölen beurteilen;
+- – die Qualität von Pflanzenölen beurteilen;
 
-- - eine geeignete Motorumrüstung für den Betrieb mit Pflanzenöl auswählen;
+- – eine geeignete Motorumrüstung für den Betrieb mit Pflanzenöl auswählen;
 
-- - die Wirtschaftlichkeit von Pflanzenölblockheizkraftwerken beurteilen;
+- – die Wirtschaftlichkeit von Pflanzenölblockheizkraftwerken beurteilen;
 
-- - die Produktion und Einsatzmöglichkeiten von Biodiesel erklären.
+- – die Produktion und Einsatzmöglichkeiten von Biodiesel erklären.
 
 Bereich Windkraftanlagen
 
-- - die Bauarten von Windkraftanlagen skizzieren, bewerten und unterscheiden;
+- – die Bauarten von Windkraftanlagen skizzieren, bewerten und unterscheiden;
 
-- - erzielbare Leistungen berechnen;
+- – erzielbare Leistungen berechnen;
 
-- - Arten von Anlagenregelungen vergleichen;
+- – Arten von Anlagenregelungen vergleichen;
 
-- - Standortanforderungen definieren.
+- – Standortanforderungen definieren.
 
 Bereich Photovoltaikanlagen
 
-- - den Aufbau und die Funktion von Photovoltaikanlagen veranschaulichen;
+- – den Aufbau und die Funktion von Photovoltaikanlagen veranschaulichen;
 
-- - zwischen netzgebundenen Anlagen und Inselanlagen unterscheiden;
+- – zwischen netzgebundenen Anlagen und Inselanlagen unterscheiden;
 
-- - verschiedene Arten von Solarzellen unterscheiden;
+- – verschiedene Arten von Solarzellen unterscheiden;
 
-- - Begriffe wie Solarkonstante, Airmass, Globalstrahlung erklären.
+- – Begriffe wie Solarkonstante, Airmass, Globalstrahlung erklären.
 
 ### Lehrstoff:
 
@@ -2192,41 +2198,41 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau
 
-- - aus konkreten Bodeneigenschaften und Klimadaten Schlüsse für die landwirtschaftliche Produktion ziehen;
+- – aus konkreten Bodeneigenschaften und Klimadaten Schlüsse für die landwirtschaftliche Produktion ziehen;
 
-- - Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte beschreiben und situationsbezogen die richtigen Entscheidungen treffen;
+- – Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte beschreiben und situationsbezogen die richtigen Entscheidungen treffen;
 
-- - die Bedeutung der Fruchtfolge für die Bodenfruchtbarkeit und Pflanzengesundheit erklären und einen nachhaltigen Fruchtfolgeplan unter Berücksichtigung ökonomischer und ökologischer Aspekte erstellen;
+- – die Bedeutung der Fruchtfolge für die Bodenfruchtbarkeit und Pflanzengesundheit erklären und einen nachhaltigen Fruchtfolgeplan unter Berücksichtigung ökonomischer und ökologischer Aspekte erstellen;
 
-- - die Bedeutung der verschiedenen Pflanzennährstoffe erklären und ihre Dynamik im Boden beschreiben;
+- – die Bedeutung der verschiedenen Pflanzennährstoffe erklären und ihre Dynamik im Boden beschreiben;
 
-- - die gebräuchlichsten organischen und anorganischen Düngemitteln beschreiben, ökologisch bewerten, sachgerecht behandeln und anwenden.
+- – die gebräuchlichsten organischen und anorganischen Düngemitteln beschreiben, ökologisch bewerten, sachgerecht behandeln und anwenden.
 
 Bereich Nutztierhaltung
 
-- - wesentliche anatomische Merkmale von Tieren benennen;
+- – wesentliche anatomische Merkmale von Tieren benennen;
 
-- - auf Grund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
+- – auf Grund anatomischer Merkmale die Eignung für Züchtung und Nutzung einschätzen und beurteilen;
 
-- - physiologische Vorgänge bei Tieren erklären;
+- – physiologische Vorgänge bei Tieren erklären;
 
-- - Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
+- – Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
 
-- - die Qualität von Futtermitteln beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
+- – die Qualität von Futtermitteln beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
 
-- - die Futterwertmaßstäbe für die einzelnen Nutztierarten anwenden;
+- – die Futterwertmaßstäbe für die einzelnen Nutztierarten anwenden;
 
-- - die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - tiergerechte Futterrationen erstellen und beurteilen;
+- – tiergerechte Futterrationen erstellen und beurteilen;
 
-- - unterschiedliche tierische Produktionsverfahren beschreiben und nach ihrer Leistungsfähigkeit beurteilen;
+- – unterschiedliche tierische Produktionsverfahren beschreiben und nach ihrer Leistungsfähigkeit beurteilen;
 
-- - den Gesundheitszustand von Tieren beurteilen;
+- – den Gesundheitszustand von Tieren beurteilen;
 
-- - Krankheiten und Technopathien erkennen und gegebenenfalls entsprechende Maßnahmen setzen und vorbeugen;
+- – Krankheiten und Technopathien erkennen und gegebenenfalls entsprechende Maßnahmen setzen und vorbeugen;
 
-- - situationsbezogen die passenden Pflegemaßnahmen durchführen.
+- – situationsbezogen die passenden Pflegemaßnahmen durchführen.
 
 ### Lehrstoff:
 
@@ -2248,17 +2254,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau
 
-- - die wichtigsten Krankheiten, Schädlinge und Schadpflanzen identifizieren und Strategien zu deren Vorbeugung und Regulierung unter Einbeziehung ökologischer und ökonomischer Kriterien sowie rechtlicher Bestimmungen umsetzen;
+- – die wichtigsten Krankheiten, Schädlinge und Schadpflanzen identifizieren und Strategien zu deren Vorbeugung und Regulierung unter Einbeziehung ökologischer und ökonomischer Kriterien sowie rechtlicher Bestimmungen umsetzen;
 
-- - die Auswirkungen unterschiedlicher Pflanzenschutzmaßnahmen abschätzen und Pflanzenschutzmittel sachkundig anwenden.
+- – die Auswirkungen unterschiedlicher Pflanzenschutzmaßnahmen abschätzen und Pflanzenschutzmittel sachkundig anwenden.
 
 Bereich Nutztierhaltung
 
-- - verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen;
+- – verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen;
 
-- - die tierschutzgerechte Schlachtung beschreiben und erklären;
+- – die tierschutzgerechte Schlachtung beschreiben und erklären;
 
-- - landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen.
+- – landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen.
 
 ### Lehrstoff:
 
@@ -2278,15 +2284,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau
 
-- - die Produktionsverfahren der gängigen Getreidearten und Mais darstellen und analysieren.
+- – die Produktionsverfahren der gängigen Getreidearten und Mais darstellen und analysieren.
 
 Bereich Nutztierhaltung
 
-- - verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen;
+- – verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen;
 
-- - die tierschutzgerechte Schlachtung beschreiben und erklären;
+- – die tierschutzgerechte Schlachtung beschreiben und erklären;
 
-- - landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen.
+- – landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen.
 
 ### Lehrstoff:
 
@@ -2308,21 +2314,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau
 
-- - die Produktionsverfahren der gängigen Hackfrüchte darstellen und analysieren.
+- – die Produktionsverfahren der gängigen Hackfrüchte darstellen und analysieren.
 
 Bereich Nutztierhaltung
 
-- - die tierschutzgerechte Schlachtung beschreiben und erklären;
+- – die tierschutzgerechte Schlachtung beschreiben und erklären;
 
-- - verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen.
+- – verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen.
 
 Bereich Grundlagen der biologischen Pflanzenproduktion
 
-- - Grundsätze des Biolandbaus beschreiben, bewerten und situationsbezogen anwenden;
+- – Grundsätze des Biolandbaus beschreiben, bewerten und situationsbezogen anwenden;
 
-- - Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen.
+- – Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen.
 
-- - Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
+- – Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
 
 ### Lehrstoff:
 
@@ -2346,23 +2352,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau
 
-- - die Nutzungsformen von Dauergrünland und Feldfutter darstellen, analysieren und verbessern;
+- – die Nutzungsformen von Dauergrünland und Feldfutter darstellen, analysieren und verbessern;
 
-- - die Produktionsverfahren der gängigen Öl- und Eiweißpflanzen darstellen und analysieren.
+- – die Produktionsverfahren der gängigen Öl- und Eiweißpflanzen darstellen und analysieren.
 
 Bereich Nutztierhaltung
 
-- - die tierschutzgerechte Schlachtung beschreiben und erklären;
+- – die tierschutzgerechte Schlachtung beschreiben und erklären;
 
-- - verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen.
+- – verschiedene Produktionsverfahren nach Tiergerechtheit, arbeitswirtschaftlichen und rechtlichen Aspekten sowie der Leistungsfähigkeit beurteilen und planen.
 
 Bereich Grundlagen der biologischen Tierproduktion
 
-- - Grundsätze der Bio-Nutztierhaltung beschreiben, bewerten und situationsbezogen anwenden;
+- – Grundsätze der Bio-Nutztierhaltung beschreiben, bewerten und situationsbezogen anwenden;
 
-- - Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen;
+- – Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen;
 
-- - Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
+- – Produktionsmaßnahmen in Bezug auf eine nachhaltige und ökologische Produktion beschreiben und bewerten.
 
 ### Lehrstoff:
 
@@ -2396,23 +2402,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Landtechnik
 
-- - Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
+- – Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
 
-- - geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
+- – geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
 
-- - die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
+- – die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
 
-- - Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
+- – Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
 
 Bereich Erneuerbare Energie
 
-- - selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
+- – selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
 
-- - die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
+- – die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
 
-- - im Laboratorium die erforderlichen Sicherheitsmaßnahmen treffen und bei Unfällen Erste Hilfe leisten;
+- – im Laboratorium die erforderlichen Sicherheitsmaßnahmen treffen und bei Unfällen Erste Hilfe leisten;
 
-- - die wichtigsten Geräte und Hilfsmittel zur Untersuchung verfahrenstechnischer Prozesse variieren und kombinieren sowie geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen.
+- – die wichtigsten Geräte und Hilfsmittel zur Untersuchung verfahrenstechnischer Prozesse variieren und kombinieren sowie geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen.
 
 ### Lehrstoff:
 
@@ -2432,23 +2438,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Landtechnik
 
-- - Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
+- – Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
 
-- - geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
+- – geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
 
-- - die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
+- – die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
 
-- - Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
+- – Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
 
 Bereich Erneuerbare Energie
 
-- - selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
+- – selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
 
-- - die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
+- – die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
 
-- - im Laboratorium die erforderlichen Sicherheitsmaßnahmen treffen und bei Unfällen Erste Hilfe leisten;
+- – im Laboratorium die erforderlichen Sicherheitsmaßnahmen treffen und bei Unfällen Erste Hilfe leisten;
 
-- - die wichtigsten Geräte und Hilfsmittel zur Untersuchung verfahrenstechnischer Prozesse variieren und kombinieren sowie geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen.
+- – die wichtigsten Geräte und Hilfsmittel zur Untersuchung verfahrenstechnischer Prozesse variieren und kombinieren sowie geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen.
 
 ### Lehrstoff:
 
@@ -2470,29 +2476,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Landtechnik
 
-- - Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
+- – Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
 
-- - geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
+- – geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
 
-- - die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
+- – die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
 
-- - Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
+- – Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
 
 Bereich Erneuerbare Energie
 
-- - selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
+- – selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
 
-- - die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
+- – die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
 
-- - die Bedeutung des interdisziplinären Charakters der Verfahrenstechnik einschätzen und die Ergebnisse von Untersuchungen in berufsfeldrelevanten Anwendungsfragen interpretieren;
+- – die Bedeutung des interdisziplinären Charakters der Verfahrenstechnik einschätzen und die Ergebnisse von Untersuchungen in berufsfeldrelevanten Anwendungsfragen interpretieren;
 
-- - geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen und ihre Funktion in bestehenden Prozesssteuerungen nachvollziehen und erklären.
+- – geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen und ihre Funktion in bestehenden Prozesssteuerungen nachvollziehen und erklären.
 
 Bereich Fertigungstechnik
 
-- - die wesentlichen Aspekte des Einsatzes aktueller Technologien in der industriellen Fertigung nennen und erklären;
+- – die wesentlichen Aspekte des Einsatzes aktueller Technologien in der industriellen Fertigung nennen und erklären;
 
-- - anhand überschaubarer Aufgabenstellungen den wirtschaftlichen Einsatz computerunterstützter Fertigung zeigen und selbstständig CNC-Programmiertätigkeiten durchführen.
+- – anhand überschaubarer Aufgabenstellungen den wirtschaftlichen Einsatz computerunterstützter Fertigung zeigen und selbstständig CNC-Programmiertätigkeiten durchführen.
 
 ### Lehrstoff:
 
@@ -2516,29 +2522,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Landtechnik
 
-- - Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
+- – Mess- und Prüfaufgaben an land- und forstwirtschaftlichen Maschinen, Geräten und Anlagen sowie deren Komponenten selbstständig planen, ausführen und auswerten;
 
-- - geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
+- – geeignete Methoden und Geräte unter Beachtung der Sicherheits- und Qualitätserfordernisse auswählen;
 
-- - die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
+- – die gestellten Aufgaben unter Beachtung ökonomischer und ökologischer Gesichtspunkte ausführen;
 
-- - Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
+- – Untersuchungsberichte bzw. -protokolle erstellen und die Ergebnisse interpretieren.
 
 Bereich Erneuerbare Energie
 
-- - selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
+- – selbstständig chemische, physikalische und biotechnologische Untersuchungen an ausgewählten Beispielen verfahrenstechnischer Prozesse durchführen und die Ergebnisse dokumentieren und interpretieren;
 
-- - die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
+- – die Arbeitsqualität richtig einschätzen und verlässlich, sauber, sparsam und rationell arbeiten;
 
-- - die Bedeutung des interdisziplinären Charakters der Verfahrenstechnik einschätzen und die Ergebnisse von Untersuchungen in berufsfeldrelevanten Anwendungsfragen interpretieren;
+- – die Bedeutung des interdisziplinären Charakters der Verfahrenstechnik einschätzen und die Ergebnisse von Untersuchungen in berufsfeldrelevanten Anwendungsfragen interpretieren;
 
-- - geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen und ihre Funktion in bestehenden Prozesssteuerungen nachvollziehen und erklären.
+- – geeignete Sensoren für die Bestimmung physikalischer und chemischer Parameter auswählen und ihre Funktion in bestehenden Prozesssteuerungen nachvollziehen und erklären.
 
 Bereich Fertigungstechnik
 
-- - die wesentlichen Aspekte des Einsatzes aktueller Technologien in der industriellen Fertigung nennen und erklären;
+- – die wesentlichen Aspekte des Einsatzes aktueller Technologien in der industriellen Fertigung nennen und erklären;
 
-- - anhand überschaubarer Aufgabenstellungen den wirtschaftlichen Einsatz computerunterstützter Fertigung zeigen und selbstständig CNC-Programmiertätigkeiten durchführen.
+- – anhand überschaubarer Aufgabenstellungen den wirtschaftlichen Einsatz computerunterstützter Fertigung zeigen und selbstständig CNC-Programmiertätigkeiten durchführen.
 
 ### Lehrstoff:
 
@@ -2566,25 +2572,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Werkstättenorganisation
 
-- - den Arbeitsplatz strukturieren und sauber halten;
+- – den Arbeitsplatz strukturieren und sauber halten;
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - typische Prozessabläufe erkennen und abarbeiten;
+- – typische Prozessabläufe erkennen und abarbeiten;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
 
-- - Messmittel verwalten, kalibrieren und pflegen;
+- – Messmittel verwalten, kalibrieren und pflegen;
 
-- - Arbeits- und Prüfdokumentationen durchführen;
+- – Arbeits- und Prüfdokumentationen durchführen;
 
-- - Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen.
+- – Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen.
 
 Bereich Grundausbildung in der Fertigung
 
-- - Werkstoffe und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
+- – Werkstoffe und Hilfsstoffe für den beabsichtigten Verwendungszweck auswählen;
 
-- - einfache Bauteile mit spanabhebenden und nicht spanabhebenden Werkzeugen und Werkzeugmaschinen erzeugen.
+- – einfache Bauteile mit spanabhebenden und nicht spanabhebenden Werkzeugen und Werkzeugmaschinen erzeugen.
 
 ### Lehrstoff:
 
@@ -2606,47 +2612,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Werkstättenorganisation
 
-- - den Arbeitsplatz strukturieren und sauber halten;
+- – den Arbeitsplatz strukturieren und sauber halten;
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - typische Prozessabläufe erkennen und abarbeiten;
+- – typische Prozessabläufe erkennen und abarbeiten;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
 
-- - Messmittel verwalten, kalibrieren und pflegen;
+- – Messmittel verwalten, kalibrieren und pflegen;
 
-- - Arbeits- und Prüfdokumentationen durchführen;
+- – Arbeits- und Prüfdokumentationen durchführen;
 
-- - Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
+- – Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
 
-- - Werkzeuge und Maschinen pflegen.
+- – Werkzeuge und Maschinen pflegen.
 
 Bereich Spanende Fertigung
 
-- - die Arbeitsgänge in richtiger Fachsprache beschreiben;
+- – die Arbeitsgänge in richtiger Fachsprache beschreiben;
 
-- - Werkstücke und Werkzeuge aufspannen und einrichten;
+- – Werkstücke und Werkzeuge aufspannen und einrichten;
 
-- - verschiedene Werkstoffe mit Werkzeugmaschinen nach normgerechten Zeichnungen mit Anriss und auf Maß unter Einhaltung gegebener Toleranzen bearbeiten.
+- – verschiedene Werkstoffe mit Werkzeugmaschinen nach normgerechten Zeichnungen mit Anriss und auf Maß unter Einhaltung gegebener Toleranzen bearbeiten.
 
 Bereich Spanlose Fertigung
 
-- - Schmiedefeuer führen und Schmiedestücke warm machen;
+- – Schmiedefeuer führen und Schmiedestücke warm machen;
 
-- - an verschiedenen Werkstücken Freiform- und Gesenkschmiedetechniken anwenden;
+- – an verschiedenen Werkstücken Freiform- und Gesenkschmiedetechniken anwenden;
 
-- - einfache Glüh- und Härtearbeiten sowie Anlassen durchführen.
+- – einfache Glüh- und Härtearbeiten sowie Anlassen durchführen.
 
 Bereich Thermische Verbindungs- und Trennverfahren
 
-- - Stumpf-, Kehl- und Ecknähte an verschiedenen Werkstücken und in waagrechter Position schweißen;
+- – Stumpf-, Kehl- und Ecknähte an verschiedenen Werkstücken und in waagrechter Position schweißen;
 
-- - Schweißnähte mit verschiedenen Schweißverfahren an Stahl und Nichteisenwerkstoffen normgerecht ausführen;
+- – Schweißnähte mit verschiedenen Schweißverfahren an Stahl und Nichteisenwerkstoffen normgerecht ausführen;
 
-- - Schweißnahtvor- und -nachbereitung durchführen;
+- – Schweißnahtvor- und -nachbereitung durchführen;
 
-- - Brennschneidearbeiten im Zuge der Materialvorbereitung durchführen.
+- – Brennschneidearbeiten im Zuge der Materialvorbereitung durchführen.
 
 ### Lehrstoff:
 
@@ -2674,47 +2680,47 @@ Die Schülerinnen und Schüler können im
 
 Bereich Werkstättenorganisation
 
-- - den Arbeitsplatz strukturieren und sauber halten;
+- – den Arbeitsplatz strukturieren und sauber halten;
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - typische Prozessabläufe erkennen und abarbeiten;
+- – typische Prozessabläufe erkennen und abarbeiten;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
 
-- - Messmittel verwalten, kalibrieren und pflegen;
+- – Messmittel verwalten, kalibrieren und pflegen;
 
-- - Arbeits- und Prüfdokumentationen durchführen;
+- – Arbeits- und Prüfdokumentationen durchführen;
 
-- - Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
+- – Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
 
-- - Werkzeuge und Maschinen pflegen.
+- – Werkzeuge und Maschinen pflegen.
 
 Bereich Spanende Fertigung
 
-- - die Arbeitsgänge in richtiger Fachsprache beschreiben;
+- – die Arbeitsgänge in richtiger Fachsprache beschreiben;
 
-- - Werkstücke und Werkzeuge aufspannen und einrichten;
+- – Werkstücke und Werkzeuge aufspannen und einrichten;
 
-- - verschiedene Werkstoffe mit Werkzeugmaschinen nach normgerechten Zeichnungen mit Anriss und auf Maß unter Einhaltung gegebener Toleranzen bearbeiten.
+- – verschiedene Werkstoffe mit Werkzeugmaschinen nach normgerechten Zeichnungen mit Anriss und auf Maß unter Einhaltung gegebener Toleranzen bearbeiten.
 
 Bereich Spanlose Fertigung
 
-- - Schmiedefeuer führen und Schmiedestücke warm machen;
+- – Schmiedefeuer führen und Schmiedestücke warm machen;
 
-- - an verschiedenen Werkstücken Freiform- und Gesenkschmiedetechniken anwenden;
+- – an verschiedenen Werkstücken Freiform- und Gesenkschmiedetechniken anwenden;
 
-- - einfache Glüh- und Härtearbeiten sowie Anlassen durchführen.
+- – einfache Glüh- und Härtearbeiten sowie Anlassen durchführen.
 
 Bereich Thermische Verbindungs- und Trennverfahren
 
-- - Stumpf-, Kehl- und Ecknähte an verschiedenen Werkstücken und in waagrechter Position schweißen;
+- – Stumpf-, Kehl- und Ecknähte an verschiedenen Werkstücken und in waagrechter Position schweißen;
 
-- - Schweißnähte mit verschiedenen Schweißverfahren an Stahl und Nichteisenwerkstoffen normgerecht ausführen;
+- – Schweißnähte mit verschiedenen Schweißverfahren an Stahl und Nichteisenwerkstoffen normgerecht ausführen;
 
-- - Schweißnahtvor- und -nachbereitung durchführen;
+- – Schweißnahtvor- und -nachbereitung durchführen;
 
-- - Brennschneidearbeiten im Zuge der Materialvorbereitung durchführen.
+- – Brennschneidearbeiten im Zuge der Materialvorbereitung durchführen.
 
 ### Lehrstoff:
 
@@ -2744,53 +2750,53 @@ Die Schülerinnen und Schüler können im
 
 Bereich Werkstättenorganisation
 
-- - den Arbeitsplatz strukturieren und sauber halten;
+- – den Arbeitsplatz strukturieren und sauber halten;
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - typische Prozessabläufe erkennen und abarbeiten;
+- – typische Prozessabläufe erkennen und abarbeiten;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
 
-- - Messmittel verwalten, kalibrieren und pflegen;
+- – Messmittel verwalten, kalibrieren und pflegen;
 
-- - Arbeits- und Prüfdokumentationen durchführen;
+- – Arbeits- und Prüfdokumentationen durchführen;
 
-- - Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
+- – Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
 
-- - Werkzeuge und Maschinen pflegen.
+- – Werkzeuge und Maschinen pflegen.
 
 Bereich Mechanische Fertigung
 
-- - Zusatzeinrichtungen an Werkzeugmaschinen einsetzen und verwenden;
+- – Zusatzeinrichtungen an Werkzeugmaschinen einsetzen und verwenden;
 
-- - Werkstücke mit computergesteuerten Werkzeugmaschinen herstellen;
+- – Werkstücke mit computergesteuerten Werkzeugmaschinen herstellen;
 
-- - Passungen auswählen und herstellen.
+- – Passungen auswählen und herstellen.
 
 Bereich Thermische Verbindungsverfahren
 
-- - Schweißverfahren auswählen und die jeweiligen Geräte bedienen;
+- – Schweißverfahren auswählen und die jeweiligen Geräte bedienen;
 
-- - Stumpf-, Kehl- und Ecknähte mit verschiedenen Materialien an Werkstücken in verschiedenen Positionen schweißen.
+- – Stumpf-, Kehl- und Ecknähte mit verschiedenen Materialien an Werkstücken in verschiedenen Positionen schweißen.
 
 Bereich Elektroinstallation
 
-- - Leitungen zurichten und verlegen;
+- – Leitungen zurichten und verlegen;
 
-- - Draht- und Kabelformen anfertigen;
+- – Draht- und Kabelformen anfertigen;
 
-- - Verteileinrichtungen montieren und in Betrieb setzen;
+- – Verteileinrichtungen montieren und in Betrieb setzen;
 
-- - Sicherungs- und Schalteinrichtungen montieren.
+- – Sicherungs- und Schalteinrichtungen montieren.
 
 Bereich Automatisierte Zerspanung
 
-- - CNC-Maschinen in Betrieb nehmen, bedienen und Programme abarbeiten.
+- – CNC-Maschinen in Betrieb nehmen, bedienen und Programme abarbeiten.
 
 Bereich Qualitätssicherung
 
-- - die gängigen Mess- und Prüftechniken zur Bewertung eines gefertigten Werkstückes anwenden.
+- – die gängigen Mess- und Prüftechniken zur Bewertung eines gefertigten Werkstückes anwenden.
 
 ### Lehrstoff:
 
@@ -2826,53 +2832,53 @@ Die Schülerinnen und Schüler können im
 
 Bereich Werkstättenorganisation
 
-- - den Arbeitsplatz strukturieren und sauber halten;
+- – den Arbeitsplatz strukturieren und sauber halten;
 
-- - Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
+- – Verhaltens-, Sicherheits- und Unfallverhütungsvorschriften einhalten und anwenden;
 
-- - typische Prozessabläufe erkennen und abarbeiten;
+- – typische Prozessabläufe erkennen und abarbeiten;
 
-- - die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
+- – die wichtigsten Fertigungsverfahren für metallische und nichtmetallische Werkstoffe nennen und entsprechend zuordnen;
 
-- - Messmittel verwalten, kalibrieren und pflegen;
+- – Messmittel verwalten, kalibrieren und pflegen;
 
-- - Arbeits- und Prüfdokumentationen durchführen;
+- – Arbeits- und Prüfdokumentationen durchführen;
 
-- - Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
+- – Werkstoffe, Werkzeuge und Produkte lagern und kennzeichnen;
 
-- - Werkzeuge und Maschinen pflegen.
+- – Werkzeuge und Maschinen pflegen.
 
 Bereich Mechanische Fertigung
 
-- - Zusatzeinrichtungen an Werkzeugmaschinen einsetzen und verwenden;
+- – Zusatzeinrichtungen an Werkzeugmaschinen einsetzen und verwenden;
 
-- - Werkstücke mit computergesteuerten Werkzeugmaschinen herstellen;
+- – Werkstücke mit computergesteuerten Werkzeugmaschinen herstellen;
 
-- - Passungen auswählen und herstellen.
+- – Passungen auswählen und herstellen.
 
 Bereich Thermische Verbindungsverfahren
 
-- - Schweißverfahren auswählen und die jeweiligen Geräte bedienen;
+- – Schweißverfahren auswählen und die jeweiligen Geräte bedienen;
 
-- - Stumpf-, Kehl- und Ecknähte mit verschiedenen Materialien an Werkstücken in verschiedenen Positionen schweißen.
+- – Stumpf-, Kehl- und Ecknähte mit verschiedenen Materialien an Werkstücken in verschiedenen Positionen schweißen.
 
 Bereich Elektroinstallation
 
-- - Leitungen zurichten und verlegen;
+- – Leitungen zurichten und verlegen;
 
-- - Draht- und Kabelformen anfertigen;
+- – Draht- und Kabelformen anfertigen;
 
-- - Verteileinrichtungen montieren und in Betrieb setzen;
+- – Verteileinrichtungen montieren und in Betrieb setzen;
 
-- - Sicherungs- und Schalteinrichtungen montieren.
+- – Sicherungs- und Schalteinrichtungen montieren.
 
 Bereich Automatisierte Zerspanung
 
-- - CNC-Maschinen in Betrieb nehmen, bedienen und Programme abarbeiten.
+- – CNC-Maschinen in Betrieb nehmen, bedienen und Programme abarbeiten.
 
 Bereich Qualitätssicherung
 
-- - die gängigen Mess- und Prüftechniken zur Bewertung eines gefertigten Werkstückes anwenden.
+- – die gängigen Mess- und Prüftechniken zur Bewertung eines gefertigten Werkstückes anwenden.
 
 ### Lehrstoff:
 
@@ -2912,67 +2918,67 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzliche und tierische Produktionsgrundlagen
 
-- - passende Pflege- und Kulturmaßnahmen durchführen;
+- – passende Pflege- und Kulturmaßnahmen durchführen;
 
-- - die wichtigsten Krankheiten, Schädlinge und Unkräuter im Pflanzenbau erkennen und Strategien zu deren Vorbeugung und Regulierung umsetzen;
+- – die wichtigsten Krankheiten, Schädlinge und Unkräuter im Pflanzenbau erkennen und Strategien zu deren Vorbeugung und Regulierung umsetzen;
 
-- - für einen bestimmten Standort die richtige Kultur und Sorte auswählen, die Saatgutmenge berechnen, einfache Saatgutuntersuchungen und den Anbau sachgerecht durchführen;
+- – für einen bestimmten Standort die richtige Kultur und Sorte auswählen, die Saatgutmenge berechnen, einfache Saatgutuntersuchungen und den Anbau sachgerecht durchführen;
 
-- - die gebräuchlichsten organischen und anorganischen Düngemittel charakterisieren, ökologisch bewerten, sachgerecht behandeln und anwenden;
+- – die gebräuchlichsten organischen und anorganischen Düngemittel charakterisieren, ökologisch bewerten, sachgerecht behandeln und anwenden;
 
-- - die Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte erkennen und diese situationsbezogen einsetzen;
+- – die Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte erkennen und diese situationsbezogen einsetzen;
 
-- - wesentliche anatomische Merkmale von Pflanzen und Tieren benennen;
+- – wesentliche anatomische Merkmale von Pflanzen und Tieren benennen;
 
-- - die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
+- – Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
 
-- - die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
+- – die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
 
-- - tiergerechte Futterrationen erstellen und beurteilen;
+- – tiergerechte Futterrationen erstellen und beurteilen;
 
-- - verschiedene Haltungssysteme nach Tiergerechtheit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen und planen.
+- – verschiedene Haltungssysteme nach Tiergerechtheit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen und planen.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher und tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
 
-- - konkrete Qualitätsparameter der wichtigsten pflanzlichen und tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
+- – konkrete Qualitätsparameter der wichtigsten pflanzlichen und tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
 
-- - sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
+- – sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
 
 Bereich Ökonomische und ökologische Aspekte der landwirtschaftlichen Produktion
 
-- - landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch beurteilen;
+- – landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch beurteilen;
 
-- - Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
+- – Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
 
-- - relevante Betriebsdaten führen und erheben;
+- – relevante Betriebsdaten führen und erheben;
 
-- - Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden und Unterweisungen durchführen.
+- – Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden und Unterweisungen durchführen.
 
 Bereich Werkstätte, Landmaschinen- und Verfahrenstechnik
 
-- - die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau, den Obstbau, die Tierhaltung und die Forstwirtschaft erläutern und diese bedienen;
+- – die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau, den Obstbau, die Tierhaltung und die Forstwirtschaft erläutern und diese bedienen;
 
-- - Maschinen und Geräte pflegen, warten, instand halten und diverse Reparaturen durchführen;
+- – Maschinen und Geräte pflegen, warten, instand halten und diverse Reparaturen durchführen;
 
-- - Lösungskonzepte für den Technikeinsatz in Pflanzen- und Obstbau, Tierhaltung und Forstwirtschaft erarbeiten;
+- – Lösungskonzepte für den Technikeinsatz in Pflanzen- und Obstbau, Tierhaltung und Forstwirtschaft erarbeiten;
 
-- - unterschiedliche Mechanisierungsmodelle für einen Betrieb entwerfen;
+- – unterschiedliche Mechanisierungsmodelle für einen Betrieb entwerfen;
 
-- - Elektroinstallationen zurichten und verlegen, Draht- und Kabelformen anfertigen, Beleuchtungen an Maschinen und Geräten installieren und reparieren.
+- – Elektroinstallationen zurichten und verlegen, Draht- und Kabelformen anfertigen, Beleuchtungen an Maschinen und Geräten installieren und reparieren.
 
 Bereich Forstwirtschaft
 
-- - bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung im Schwachholz und Starkholz durchführen;
+- – bestandesschonende Holzernteverfahren unter Berücksichtigung der wesentlichen Faktoren einer ergonomischen Arbeitsgestaltung im Schwachholz und Starkholz durchführen;
 
-- - die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben und deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
+- – die Funktionsweise der wichtigsten forsttechnischen Geräte beschreiben und deren optimalen Einsatz bei der Waldarbeit planen und anwenden;
 
-- - die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten;
+- – die wichtigsten forsttechnischen Geräte warten, pflegen und instand halten;
 
-- - die wichtigsten Regeln der Holzausformung anwenden.
+- – die wichtigsten Regeln der Holzausformung anwenden.
 
 ### Lehrstoff:
 
@@ -3006,55 +3012,55 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzliche und tierische Produktionsgrundlagen
 
-- - passende Pflege- und Kulturmaßnahmen durchführen;
+- – passende Pflege- und Kulturmaßnahmen durchführen;
 
-- - die wichtigsten Krankheiten, Schädlinge und Unkräuter im Pflanzenbau erkennen und Strategien zu deren Vorbeugung und Regulierung umsetzen;
+- – die wichtigsten Krankheiten, Schädlinge und Unkräuter im Pflanzenbau erkennen und Strategien zu deren Vorbeugung und Regulierung umsetzen;
 
-- - für einen bestimmten Standort die richtige Kultur und Sorte auswählen, die Saatgutmenge berechnen, einfache Saatgutuntersuchungen und den Anbau sachgerecht durchführen;
+- – für einen bestimmten Standort die richtige Kultur und Sorte auswählen, die Saatgutmenge berechnen, einfache Saatgutuntersuchungen und den Anbau sachgerecht durchführen;
 
-- - die gebräuchlichsten organischen und anorganischen Düngemittel charakterisieren, ökologisch bewerten, sachgerecht behandeln und anwenden;
+- – die gebräuchlichsten organischen und anorganischen Düngemittel charakterisieren, ökologisch bewerten, sachgerecht behandeln und anwenden;
 
-- - die Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte erkennen und diese situationsbezogen einsetzen;
+- – die Vor- und Nachteile der verschiedenen Bodenbearbeitungssysteme und Geräte erkennen und diese situationsbezogen einsetzen;
 
-- - wesentliche anatomische Merkmale von Pflanzen und Tieren benennen;
+- – wesentliche anatomische Merkmale von Pflanzen und Tieren benennen;
 
-- - die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
+- – die wichtigsten Nutztierrassen erkennen und ihre Eignung für die verschiedenen Produktionsverfahren beurteilen;
 
-- - Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
+- – Untersuchungsergebnisse interpretieren und entsprechende Schlussfolgerungen ableiten;
 
-- - die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
+- – die Futtermittelqualität beurteilen und die Bedeutung der Inhaltsstoffe in der Tierernährung erklären;
 
-- - tiergerechte Futterrationen erstellen und beurteilen;
+- – tiergerechte Futterrationen erstellen und beurteilen;
 
-- - verschiedene Haltungssysteme nach Tiergerechtheit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen und planen.
+- – verschiedene Haltungssysteme nach Tiergerechtheit, arbeitswirtschaftlichen Aspekten und Leistungsfähigkeit beurteilen und planen.
 
 Bereich Be- und Verarbeitung sowie Verwendung pflanzlicher und tierischer Produkte
 
-- - die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
+- – die einzelnen Be- und Verarbeitungsschritte bei der Erzeugung von pflanzlichen und tierischen Produkten durchführen;
 
-- - konkrete Qualitätsparameter der wichtigsten pflanzlichen und tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
+- – konkrete Qualitätsparameter der wichtigsten pflanzlichen und tierischen Produkte benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen für die Verwendung und Verarbeitung ziehen;
 
-- - sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
+- – sich über die jeweils geltenden Qualitätssicherungssysteme und Hygienebestimmungen informieren und diese umsetzen.
 
 Bereich Ökonomische und ökologische Aspekte der landwirtschaftlichen Produktion
 
-- - landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch beurteilen;
+- – landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch beurteilen;
 
-- - Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
+- – Versuche anlegen, durchführen, auswerten und die Ergebnisse interpretieren;
 
-- - relevante Betriebsdaten führen und erheben;
+- – relevante Betriebsdaten führen und erheben;
 
-- - Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden und Unterweisungen durchführen.
+- – Arbeitssicherheits- und Unfallverhütungsvorschriften in der landwirtschaftlichen Produktion anwenden und Unterweisungen durchführen.
 
 Bereich Werkstätte, Landmaschinen- und Verfahrenstechnik
 
-- - die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau, den Obstbau, die Tierhaltung und die Forstwirtschaft erläutern und diese bedienen;
+- – die Bauarten, den Aufbau und die Funktionsweise von Maschinen und Geräten für den Pflanzenbau, den Obstbau, die Tierhaltung und die Forstwirtschaft erläutern und diese bedienen;
 
-- - Maschinen und Geräte pflegen, warten, instand halten und diverse Reparaturen durchführen;
+- – Maschinen und Geräte pflegen, warten, instand halten und diverse Reparaturen durchführen;
 
-- - Lösungskonzepte für den Technikeinsatz in Pflanzen- und Obstbau, Tierhaltung und Forstwirtschaft erarbeiten;
+- – Lösungskonzepte für den Technikeinsatz in Pflanzen- und Obstbau, Tierhaltung und Forstwirtschaft erarbeiten;
 
-- - unterschiedliche Mechanisierungsmodelle für einen Betrieb entwerfen.
+- – unterschiedliche Mechanisierungsmodelle für einen Betrieb entwerfen.
 
 ### Lehrstoff:
 
@@ -3090,27 +3096,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Geografie
 
-- - kartografische Darstellungsformen benennen, interpretieren und für unterschiedliche Frage- und Problemstellungen anwenden;
+- – kartografische Darstellungsformen benennen, interpretieren und für unterschiedliche Frage- und Problemstellungen anwenden;
 
-- - topografische Grundkenntnisse für unterschiedliche Anwendungen nutzen und sich weltweit topografisch orientieren;
+- – topografische Grundkenntnisse für unterschiedliche Anwendungen nutzen und sich weltweit topografisch orientieren;
 
-- - Grundlagen der Klimageografie erklären und die Nutzung landschaftsökologischer Zonen analysieren;
+- – Grundlagen der Klimageografie erklären und die Nutzung landschaftsökologischer Zonen analysieren;
 
-- - Ursachen und Folgen des anthropogen bedingten Klimawandels als problemhaft einschätzen und in alltagsrelevanten Situationen entsprechend verantwortungsbewusst handeln;
+- – Ursachen und Folgen des anthropogen bedingten Klimawandels als problemhaft einschätzen und in alltagsrelevanten Situationen entsprechend verantwortungsbewusst handeln;
 
-- - ökologische und gesellschaftliche Auswirkungen von endogenen und exogenen Kräften erklären;
+- – ökologische und gesellschaftliche Auswirkungen von endogenen und exogenen Kräften erklären;
 
-- - naturräumliche Nutzungspotenziale Österreichs und ihre Differenzierung erklären.
+- – naturräumliche Nutzungspotenziale Österreichs und ihre Differenzierung erklären.
 
 Bereich Lebens- und Wirtschaftsraum Österreichs
 
-- - sozioökonomische Disparitäten Österreichs erkennen und deren Bedeutung für die unterschiedlichen Lebenswelten bewerten;
+- – sozioökonomische Disparitäten Österreichs erkennen und deren Bedeutung für die unterschiedlichen Lebenswelten bewerten;
 
-- - demografische Strukturen und Prozesse Österreichs und ihre Auswirkungen erläutern;
+- – demografische Strukturen und Prozesse Österreichs und ihre Auswirkungen erläutern;
 
-- - die Wechselwirkungen zwischen städtischem und ländlichem Raum darstellen;
+- – die Wechselwirkungen zwischen städtischem und ländlichem Raum darstellen;
 
-- - die Wirtschaftssektoren Österreichs bewerten.
+- – die Wirtschaftssektoren Österreichs bewerten.
 
 ### Lehrstoff:
 
@@ -3130,25 +3136,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Lebens- und Wirtschaftsraum Österreichs
 
-- - sozioökonomische Disparitäten Österreichs erkennen und deren Bedeutung für die unterschiedlichen Lebenswelten bewerten;
+- – sozioökonomische Disparitäten Österreichs erkennen und deren Bedeutung für die unterschiedlichen Lebenswelten bewerten;
 
-- - demografische Strukturen und Prozesse Österreichs und ihre Auswirkungen erläutern;
+- – demografische Strukturen und Prozesse Österreichs und ihre Auswirkungen erläutern;
 
-- - die Wechselwirkungen zwischen städtischem und ländlichem Raum darstellen;
+- – die Wechselwirkungen zwischen städtischem und ländlichem Raum darstellen;
 
-- - die Wirtschaftssektoren Österreichs bewerten;
+- – die Wirtschaftssektoren Österreichs bewerten;
 
-- - wichtige Meilensteine in der Entwicklung der Europäischen Union, ihre wichtigsten Institutionen und die Bedeutung für Österreich erklären.
+- – wichtige Meilensteine in der Entwicklung der Europäischen Union, ihre wichtigsten Institutionen und die Bedeutung für Österreich erklären.
 
 Bereich Globale Entwicklung
 
-- - demografische Prozesse und ihre Auswirkungen auf unterschiedliche Gesellschaften analysieren;
+- – demografische Prozesse und ihre Auswirkungen auf unterschiedliche Gesellschaften analysieren;
 
-- - Unterschiede in der wirtschaftlichen und gesellschaftlichen Entwicklung sowie ihre Ursachen auf globaler Ebene erklären;
+- – Unterschiede in der wirtschaftlichen und gesellschaftlichen Entwicklung sowie ihre Ursachen auf globaler Ebene erklären;
 
-- - Probleme von Entwicklungs- und Schwellenländern analysieren;
+- – Probleme von Entwicklungs- und Schwellenländern analysieren;
 
-- - Aspekte der Globalisierung und ihre Auswirkungen auf einzelne Länder beurteilen und deren Bedeutung für die eigene Lebenswelt einschätzen.
+- – Aspekte der Globalisierung und ihre Auswirkungen auf einzelne Länder beurteilen und deren Bedeutung für die eigene Lebenswelt einschätzen.
 
 ### Lehrstoff:
 
@@ -3170,25 +3176,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundlagen der Volkswirtschaft
 
-- - volkswirtschaftliche Grundbegriffe und einfache volkswirtschaftliche Zusammenhänge erklären;
+- – volkswirtschaftliche Grundbegriffe und einfache volkswirtschaftliche Zusammenhänge erklären;
 
-- - volkswirtschaftliche Kennzahlen darstellen;
+- – volkswirtschaftliche Kennzahlen darstellen;
 
-- - volkswirtschaftliche Produktionsfaktoren benennen und deren Auswirkungen auf die Gesellschaft beschreiben.
+- – volkswirtschaftliche Produktionsfaktoren benennen und deren Auswirkungen auf die Gesellschaft beschreiben.
 
 Bereich Wirtschaftssysteme und -ordnungen, Markt und Preisbildung
 
-- - verschiedene Wirtschaftssysteme und -ordnungen erläutern und erklären;
+- – verschiedene Wirtschaftssysteme und -ordnungen erläutern und erklären;
 
-- - den sektorialen Wandel und seine wirtschaftlichen, sozialen und ökologischen Auswirkungen untersuchen;
+- – den sektorialen Wandel und seine wirtschaftlichen, sozialen und ökologischen Auswirkungen untersuchen;
 
-- - die Grenzen des Wirtschaftswachstums umreißen;
+- – die Grenzen des Wirtschaftswachstums umreißen;
 
-- - die Einflussfaktoren auf Markt, Marktformen und Preisbildung sowie Gründe für Marktversagen erläutern.
+- – die Einflussfaktoren auf Markt, Marktformen und Preisbildung sowie Gründe für Marktversagen erläutern.
 
 Bereich Arbeit und Soziales
 
-- - die Rahmenbedingungen des Arbeitsmarkts und der Sozialpolitik erläutern und bewerten.
+- – die Rahmenbedingungen des Arbeitsmarkts und der Sozialpolitik erläutern und bewerten.
 
 ### Lehrstoff:
 
@@ -3212,23 +3218,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Konjunktur, Budget, Geld- und Währungspolitik
 
-- - den Konjunkturverlauf beschreiben;
+- – den Konjunkturverlauf beschreiben;
 
-- - Auswirkungen konjunktureller Veränderungen auf nationaler und globaler Ebene erläutern;
+- – Auswirkungen konjunktureller Veränderungen auf nationaler und globaler Ebene erläutern;
 
-- - die Rahmenbedingungen des Budgets erklären;
+- – die Rahmenbedingungen des Budgets erklären;
 
-- - die Grundlagen des Geld- und Währungswesens beschreiben und erklären;
+- – die Grundlagen des Geld- und Währungswesens beschreiben und erklären;
 
-- - die Zusammenhänge und Wechselwirkungen im magischen Vieleck sowie deren Auswirkungen auf die gesamtwirtschaftliche und gesellschaftliche Situation erläutern;
+- – die Zusammenhänge und Wechselwirkungen im magischen Vieleck sowie deren Auswirkungen auf die gesamtwirtschaftliche und gesellschaftliche Situation erläutern;
 
-- - die Auswirkungen wirtschaftspolitischer Maßnahmen auf private Haushalte und Unternehmen aufzeigen.
+- – die Auswirkungen wirtschaftspolitischer Maßnahmen auf private Haushalte und Unternehmen aufzeigen.
 
 Bereich Außereuropäische/Internationale Wirtschaftsräume
 
-- - die außenwirtschaftlichen Verflechtungen erklären;
+- – die außenwirtschaftlichen Verflechtungen erklären;
 
-- - die Stellung des Europäischen Wirtschaftsraums in der Weltwirtschaft darstellen.
+- – die Stellung des Europäischen Wirtschaftsraums in der Weltwirtschaft darstellen.
 
 ### Lehrstoff:
 
@@ -3252,35 +3258,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Grundlagen der Betriebswirtschaft
 
-- - die Begriffe Unternehmen, Betrieb und Markt beschreiben;
+- – die Begriffe Unternehmen, Betrieb und Markt beschreiben;
 
-- - die wesentlichen Merkmale der Rechtsformen von Unternehmen nennen;
+- – die wesentlichen Merkmale der Rechtsformen von Unternehmen nennen;
 
-- - Geschäfte anbahnen sowie Kaufverträge abschließen und abwickeln;
+- – Geschäfte anbahnen sowie Kaufverträge abschließen und abwickeln;
 
-- - das Grundbuch und das Firmenbuch beschreiben.
+- – das Grundbuch und das Firmenbuch beschreiben.
 
 Bereich Marketing
 
-- - Grundbegriffe des Marketings erklären;
+- – Grundbegriffe des Marketings erklären;
 
-- - Instrumente der Marktforschung charakterisieren;
+- – Instrumente der Marktforschung charakterisieren;
 
-- - Marketingkonzept und Businessplan beschreiben und verstehen.
+- – Marketingkonzept und Businessplan beschreiben und verstehen.
 
 Bereich Steuern und Abgaben
 
-- - die Regelbesteuerung im Bereich der Umsatzsteuer in einem Unternehmen erklären und deren Auswirkungen beurteilen;
+- – die Regelbesteuerung im Bereich der Umsatzsteuer in einem Unternehmen erklären und deren Auswirkungen beurteilen;
 
-- - die wesentlichen Steuern und Abgaben für land- und forstwirtschaftliche und gewerbliche Unternehmen berechnen und erklären.
+- – die wesentlichen Steuern und Abgaben für land- und forstwirtschaftliche und gewerbliche Unternehmen berechnen und erklären.
 
 Bereich Buchführung und Controlling
 
-- - die Aufgaben, rechtlichen Grundlagen und die Bedeutung des Rechnungswesens für die betriebliche Praxis erklären;
+- – die Aufgaben, rechtlichen Grundlagen und die Bedeutung des Rechnungswesens für die betriebliche Praxis erklären;
 
-- - den Gewinn und Verlust von Unternehmen mit Hilfe der Einnahmen-Ausgabenrechnung ermitteln;
+- – den Gewinn und Verlust von Unternehmen mit Hilfe der Einnahmen-Ausgabenrechnung ermitteln;
 
-- - das System der Doppelten Buchführung verstehen und einfache Geschäftsfälle verarbeiten.
+- – das System der Doppelten Buchführung verstehen und einfache Geschäftsfälle verarbeiten.
 
 ### Lehrstoff:
 
@@ -3314,25 +3320,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Buchführung und Controlling
 
-- - die Grundstruktur der Bilanz und der Gewinn- und Verlustrechnung anhand von Fallbeispielen darstellen;
+- – die Grundstruktur der Bilanz und der Gewinn- und Verlustrechnung anhand von Fallbeispielen darstellen;
 
-- - laufende Geschäftsfälle in der Doppelten Buchführung anhand von Originalbelegen im buchführungspflichtigen Unternehmen verbuchen und deren Auswirkungen auf Bilanz und GuV-Rechnung darstellen.
+- – laufende Geschäftsfälle in der Doppelten Buchführung anhand von Originalbelegen im buchführungspflichtigen Unternehmen verbuchen und deren Auswirkungen auf Bilanz und GuV-Rechnung darstellen.
 
 Bereich Steuern und Abgaben
 
-- - die Sonderregelung der Umsatzsteuer in der Land- und Forstwirtschaft erklären und deren Auswirkungen beurteilen;
+- – die Sonderregelung der Umsatzsteuer in der Land- und Forstwirtschaft erklären und deren Auswirkungen beurteilen;
 
-- - Umsatzsteuervoranmeldungen und Umsatzsteuerjahreserklärungen durchführen;
+- – Umsatzsteuervoranmeldungen und Umsatzsteuerjahreserklärungen durchführen;
 
-- - lohn- und gehaltsabhängige Abgaben des Dienstgebers berechnen.
+- – lohn- und gehaltsabhängige Abgaben des Dienstgebers berechnen.
 
 Bereich Entrepreneurship und Management
 
-- - die Risiken in einem Unternehmen erkennen und Versicherungen dazu benennen.
+- – die Risiken in einem Unternehmen erkennen und Versicherungen dazu benennen.
 
 Bereich Personalmanagement
 
-- - den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären sowie Löhne und Gehälter abrechnen und verbuchen.
+- – den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären sowie Löhne und Gehälter abrechnen und verbuchen.
 
 ### Lehrstoff:
 
@@ -3368,59 +3374,59 @@ Die Schülerinnen und Schüler können im
 
 Bereich Buchführung und Controlling
 
-- - einen einfachen Jahresabschluss (Steuerbilanz) für ein Einzelunternehmen erstellen;
+- – einen einfachen Jahresabschluss (Steuerbilanz) für ein Einzelunternehmen erstellen;
 
-- - ausgewählte Kennzahlen anhand konkreter Daten unter Verwendung einer Formelsammlung berechnen und interpretieren.
+- – ausgewählte Kennzahlen anhand konkreter Daten unter Verwendung einer Formelsammlung berechnen und interpretieren.
 
 Bereich Steuern und Abgaben
 
-- - einfache Einkommensteuerberechnungen für Einzelunternehmen durchführen.
+- – einfache Einkommensteuerberechnungen für Einzelunternehmen durchführen.
 
 Bereich Kosten- und Planungsrechnung
 
-- - Kosten und Leistungen charakterisieren;
+- – Kosten und Leistungen charakterisieren;
 
-- - einfache Betriebsüberleitungen anhand vorgegebener Daten durchführen;
+- – einfache Betriebsüberleitungen anhand vorgegebener Daten durchführen;
 
-- - mit gegebenen Daten einfache Kosten- und Preiskalkulationen durchführen.
+- – mit gegebenen Daten einfache Kosten- und Preiskalkulationen durchführen.
 
 Bereich Personalmanagement
 
-- - Löhne und Gehälter (Gewerbe und Land-und Forstwirtschaft) abrechnen;
+- – Löhne und Gehälter (Gewerbe und Land-und Forstwirtschaft) abrechnen;
 
-- - die Zusammensetzung der Jahrespersonalkosten erfassen und auf Arbeitsstunden umlegen.
+- – die Zusammensetzung der Jahrespersonalkosten erfassen und auf Arbeitsstunden umlegen.
 
 Bereich Angewandte Unternehmensführung, personale und soziale Kompetenzen (Übungsfirma)
 
-- - grundlegende betriebswirtschaftliche Aufgabenstellungen inhaltlich und formal richtig, termingerecht, zielorientiert und eigenverantwortlich entsprechend ihrer Rolle innerhalb der betrieblichen Organisation bearbeiten und erledigen;
+- – grundlegende betriebswirtschaftliche Aufgabenstellungen inhaltlich und formal richtig, termingerecht, zielorientiert und eigenverantwortlich entsprechend ihrer Rolle innerhalb der betrieblichen Organisation bearbeiten und erledigen;
 
-- - eine Geschäfts- bzw. Produktidee entwickeln und auf ihre Realisierbarkeit beurteilen;
+- – eine Geschäfts- bzw. Produktidee entwickeln und auf ihre Realisierbarkeit beurteilen;
 
-- - einen vereinfachten Businessplan erstellen;
+- – einen vereinfachten Businessplan erstellen;
 
-- - die Möglichkeiten der Aufbauorganisation von Unternehmen beschreiben und betriebliche Abläufe planen und organisieren;
+- – die Möglichkeiten der Aufbauorganisation von Unternehmen beschreiben und betriebliche Abläufe planen und organisieren;
 
-- - operative Methoden des Qualitätsmanagements anwenden;
+- – operative Methoden des Qualitätsmanagements anwenden;
 
-- - unternehmensrelevante Informationen beschaffen, bewerten, vernetzt verarbeiten und nachvollziehbar dokumentieren;
+- – unternehmensrelevante Informationen beschaffen, bewerten, vernetzt verarbeiten und nachvollziehbar dokumentieren;
 
-- - sich selbst und ihr Arbeitsumfeld organisieren;
+- – sich selbst und ihr Arbeitsumfeld organisieren;
 
-- - Arbeitsergebnisse situationsbezogen und zielgruppenorientiert präsentieren und argumentieren;
+- – Arbeitsergebnisse situationsbezogen und zielgruppenorientiert präsentieren und argumentieren;
 
-- - Personalabrechnungen durchführen;
+- – Personalabrechnungen durchführen;
 
-- - die laufenden Geschäftsfälle im Bereich Beschaffung und Absatz, Personalverrechnung und Zahlungsverkehr anhand von vorgegebenen Ablaufprozessen selbstständig verbuchen;
+- – die laufenden Geschäftsfälle im Bereich Beschaffung und Absatz, Personalverrechnung und Zahlungsverkehr anhand von vorgegebenen Ablaufprozessen selbstständig verbuchen;
 
-- - Finanzplanung und Finanzmanagement durchführen;
+- – Finanzplanung und Finanzmanagement durchführen;
 
-- - Bewerbungsschreiben verfassen und sich auf Bewerbungsgespräche vorbereiten;
+- – Bewerbungsschreiben verfassen und sich auf Bewerbungsgespräche vorbereiten;
 
-- - Geschäfte anbahnen sowie Kaufverträge abschließen und abwickeln;
+- – Geschäfte anbahnen sowie Kaufverträge abschließen und abwickeln;
 
-- - durch die erworbenen Sozial- und Personalkompetenzen Mitarbeiterinnen und Mitarbeiter führen und in betriebliche Prozesse integrieren;
+- – durch die erworbenen Sozial- und Personalkompetenzen Mitarbeiterinnen und Mitarbeiter führen und in betriebliche Prozesse integrieren;
 
-- - durch den Einsatz von Fallstudien ihre erworbenen Fach-, Methoden-, Sozial- und Selbstkompetenzen vernetzt anwenden.
+- – durch den Einsatz von Fallstudien ihre erworbenen Fach-, Methoden-, Sozial- und Selbstkompetenzen vernetzt anwenden.
 
 ### Lehrstoff:
 
@@ -3456,45 +3462,45 @@ Die Schülerinnen und Schüler können im
 
 Bereich Kosten- und Planungsrechnung
 
-- - Voll- und Teilkostenrechnung für unternehmerische Entscheidungen nutzen (Betriebsplanung, Break-even-Point-Analyse, Zusatzauftragsbeurteilung, Investitionsentscheidungen).
+- – Voll- und Teilkostenrechnung für unternehmerische Entscheidungen nutzen (Betriebsplanung, Break-even-Point-Analyse, Zusatzauftragsbeurteilung, Investitionsentscheidungen).
 
 Bereich Investitions- und Finanzierungsrechnung
 
-- - grundlegende Formen der Finanzierung im Einzelunternehmen charakterisieren;
+- – grundlegende Formen der Finanzierung im Einzelunternehmen charakterisieren;
 
-- - die Wirtschaftlichkeit und Finanzierbarkeit von Investitionen berechnen und beurteilen;
+- – die Wirtschaftlichkeit und Finanzierbarkeit von Investitionen berechnen und beurteilen;
 
-- - Investitionsentscheidungen nach objektiven Kriterien begründen;
+- – Investitionsentscheidungen nach objektiven Kriterien begründen;
 
-- - einen Finanzplan erstellen.
+- – einen Finanzplan erstellen.
 
 Bereich Angewandte Unternehmensführung, personale und soziale Kompetenzen (Übungsfirma)
 
-- - grundlegende betriebswirtschaftliche Aufgabenstellungen inhaltlich und formal richtig, termingerecht, zielorientiert und eigenverantwortlich entsprechend ihrer Rolle innerhalb der betrieblichen Organisation bearbeiten und erledigen;
+- – grundlegende betriebswirtschaftliche Aufgabenstellungen inhaltlich und formal richtig, termingerecht, zielorientiert und eigenverantwortlich entsprechend ihrer Rolle innerhalb der betrieblichen Organisation bearbeiten und erledigen;
 
-- - einen vereinfachten Businessplan analysieren;
+- – einen vereinfachten Businessplan analysieren;
 
-- - betriebliche Abläufe planen, organisieren und kontrollieren;
+- – betriebliche Abläufe planen, organisieren und kontrollieren;
 
-- - die Wirksamkeit operativer Methoden des Qualitätsmanagements evaluieren;
+- – die Wirksamkeit operativer Methoden des Qualitätsmanagements evaluieren;
 
-- - unternehmensrelevante Informationen beschaffen, bewerten, vernetzt verarbeiten und nachvollziehbar dokumentieren;
+- – unternehmensrelevante Informationen beschaffen, bewerten, vernetzt verarbeiten und nachvollziehbar dokumentieren;
 
-- - sich selbst und ihr Arbeitsumfeld organisieren;
+- – sich selbst und ihr Arbeitsumfeld organisieren;
 
-- - Arbeitsergebnisse situationsbezogen und zielgruppenorientiert präsentieren und argumentieren;
+- – Arbeitsergebnisse situationsbezogen und zielgruppenorientiert präsentieren und argumentieren;
 
-- - Personalabrechnungen durchführen;
+- – Personalabrechnungen durchführen;
 
-- - die laufenden Geschäftsfälle im Bereich Beschaffung und Absatz, Personalverrechnung und Zahlungsverkehr anhand von vorgegebenen Ablaufprozessen selbstständig verbuchen;
+- – die laufenden Geschäftsfälle im Bereich Beschaffung und Absatz, Personalverrechnung und Zahlungsverkehr anhand von vorgegebenen Ablaufprozessen selbstständig verbuchen;
 
-- - Finanzplanung und Finanzmanagement durchführen;
+- – Finanzplanung und Finanzmanagement durchführen;
 
-- - Geschäfte anbahnen sowie Kaufverträge abschließen und abwickeln;
+- – Geschäfte anbahnen sowie Kaufverträge abschließen und abwickeln;
 
-- - durch die erworbenen Sozial- und Personalkompetenzen Mitarbeiterinnen und Mitarbeiter führen und in betriebliche Prozesse integrieren;
+- – durch die erworbenen Sozial- und Personalkompetenzen Mitarbeiterinnen und Mitarbeiter führen und in betriebliche Prozesse integrieren;
 
-- - durch den Einsatz von Fallstudien ihre erworbenen Fach-, Methoden-, Sozial- und Selbstkompetenzen vernetzt anwenden.
+- – durch den Einsatz von Fallstudien ihre erworbenen Fach-, Methoden-, Sozial- und Selbstkompetenzen vernetzt anwenden.
 
 ### Lehrstoff:
 
@@ -3528,13 +3534,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Qualitätsmanagement
 
-- - die Gründe für die Einführung eines Qualitätsmanagementsystems auflisten;
+- – die Gründe für die Einführung eines Qualitätsmanagementsystems auflisten;
 
-- - Regelwerke darstellen und operative Methoden anwenden;
+- – Regelwerke darstellen und operative Methoden anwenden;
 
-- - Prozesse identifizieren und veranschaulichen;
+- – Prozesse identifizieren und veranschaulichen;
 
-- - Beispiele für aktuelle Normen geben und diskutieren.
+- – Beispiele für aktuelle Normen geben und diskutieren.
 
 ### Lehrstoff:
 
@@ -3550,13 +3556,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Qualitätsmanagement
 
-- - Teilbereiche eines Qualitätsmanagementsystems für ein Unternehmen planen;
+- – Teilbereiche eines Qualitätsmanagementsystems für ein Unternehmen planen;
 
-- - notwendige Dokumentationen erstellen;
+- – notwendige Dokumentationen erstellen;
 
-- - die Bedeutung von Audits und Qualitätszertifikaten anhand von Beispielen erläutern;
+- – die Bedeutung von Audits und Qualitätszertifikaten anhand von Beispielen erläutern;
 
-- - Qualitätskriterien für wissenschaftliche Arbeiten anwenden.
+- – Qualitätskriterien für wissenschaftliche Arbeiten anwenden.
 
 ### Lehrstoff:
 
@@ -3586,19 +3592,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Angewandte Naturwissenschaften
 
-- - aktuelle naturwissenschaftliche Fragestellungen und neue Entwicklungen in der Landtechnik erkennen und deren Inhalte den Bereichen der Naturwissenschaft zuordnen;
+- – aktuelle naturwissenschaftliche Fragestellungen und neue Entwicklungen in der Landtechnik erkennen und deren Inhalte den Bereichen der Naturwissenschaft zuordnen;
 
-- - den Aufbau und die physikalische Funktionsweise von Messgeräten für die Bestimmung nicht elektrischer Größen wie Länge, Kraft, Drehmoment, Temperatur erklären und darstellen sowie die Einsatzbereiche der Messgeräte angeben;
+- – den Aufbau und die physikalische Funktionsweise von Messgeräten für die Bestimmung nicht elektrischer Größen wie Länge, Kraft, Drehmoment, Temperatur erklären und darstellen sowie die Einsatzbereiche der Messgeräte angeben;
 
-- - einfache naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – einfache naturwissenschaftliche Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - naturwissenschaftliche Prozesse erarbeiten und darstellen und dazu Stellung nehmen;
+- – naturwissenschaftliche Prozesse erarbeiten und darstellen und dazu Stellung nehmen;
 
-- - spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
+- – spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
 
-- - mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen und die naturwissenschaftliche Fachsprache anwenden;
+- – mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen und die naturwissenschaftliche Fachsprache anwenden;
 
-- - die begrenzte Genauigkeit von Messdaten abschätzen sowie Messdaten interpretieren.
+- – die begrenzte Genauigkeit von Messdaten abschätzen sowie Messdaten interpretieren.
 
 ### Lehrstoff:
 
@@ -3622,11 +3628,11 @@ Die Schülerinnen und Schüler können im
 
 Bereich Automatisierung in der Landwirtschaft
 
-- - einfache Schaltpläne auf Basis elektromechanischer Kontaktsteuerungen lesen und erstellen;
+- – einfache Schaltpläne auf Basis elektromechanischer Kontaktsteuerungen lesen und erstellen;
 
-- - mit Hilfe digitaltechnischer Methoden Funktionspläne für speicherprogrammierbare Steuerungen (SPS) erstellen;
+- – mit Hilfe digitaltechnischer Methoden Funktionspläne für speicherprogrammierbare Steuerungen (SPS) erstellen;
 
-- - die Funktion und Bedeutung moderner kommunikationstechnischer Systeme wie etwa ISOBUS im Bereich der Landtechnik erklären.
+- – die Funktion und Bedeutung moderner kommunikationstechnischer Systeme wie etwa ISOBUS im Bereich der Landtechnik erklären.
 
 ### Lehrstoff:
 
@@ -3646,35 +3652,35 @@ Die Schülerinnen und Schüler können im
 
 Bereich Regenerative Energietechnik – Biogasanlagen
 
-- - den Biogasprozess durch ein Beispiel erläutern;
+- – den Biogasprozess durch ein Beispiel erläutern;
 
-- - die Grundauslegung einer landwirtschaftlichen Biogasanlage durchführen;
+- – die Grundauslegung einer landwirtschaftlichen Biogasanlage durchführen;
 
-- - ein grundlegendes Rohrleitungs- und Instrumentenfließschema (RI-Schema) einer landwirtschaftlichen Biogasanlage erstellen;
+- – ein grundlegendes Rohrleitungs- und Instrumentenfließschema (RI-Schema) einer landwirtschaftlichen Biogasanlage erstellen;
 
-- - Verfahren zur Substrataufbereitung vergleichen;
+- – Verfahren zur Substrataufbereitung vergleichen;
 
-- - Fermentertypen auswählen und anwendungsspezifisch beurteilen;
+- – Fermentertypen auswählen und anwendungsspezifisch beurteilen;
 
-- - Rührwerkstypen beschreiben und substratspezifisch anwenden;
+- – Rührwerkstypen beschreiben und substratspezifisch anwenden;
 
-- - Isolierungen auslegen;
+- – Isolierungen auslegen;
 
-- - Verfahren zur Entschwefelung und Trocknung von Biogas unterscheiden;
+- – Verfahren zur Entschwefelung und Trocknung von Biogas unterscheiden;
 
-- - Verfahren der Fest-Flüssig-Trennung vergleichen;
+- – Verfahren der Fest-Flüssig-Trennung vergleichen;
 
-- - Aufbau und Funktionsweise einer Kraft-Wärmekopplung veranschaulichen.
+- – Aufbau und Funktionsweise einer Kraft-Wärmekopplung veranschaulichen.
 
 Bereich Regenerative Energietechnik – Biomasse-Heizwerke
 
-- - den grundsätzlichen Aufbau eines Biomasse-Heizwerkes skizzieren und beschreiben;
+- – den grundsätzlichen Aufbau eines Biomasse-Heizwerkes skizzieren und beschreiben;
 
-- - Kesseltypen benennen und beurteilen;
+- – Kesseltypen benennen und beurteilen;
 
-- - Rauchgasaufbereitungssysteme erklären;
+- – Rauchgasaufbereitungssysteme erklären;
 
-- - den Aufbau eines Fernwärmesystems erklären und skizzieren.
+- – den Aufbau eines Fernwärmesystems erklären und skizzieren.
 
 ### Lehrstoff:
 
@@ -3694,19 +3700,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Regenerative Energietechnik – Wasserkraftanlagen
 
-- - die Funktionsweise eines Laufwasser- und Speicherkraftwerkes erklären;
+- – die Funktionsweise eines Laufwasser- und Speicherkraftwerkes erklären;
 
-- - die Bedeutung der Kleinwasserkraft umreißen;
+- – die Bedeutung der Kleinwasserkraft umreißen;
 
-- - eine Abschätzung der hydraulischen Leistung vornehmen;
+- – eine Abschätzung der hydraulischen Leistung vornehmen;
 
-- - Rohrleitungssysteme in Wasserkraftanlagen berechnen und gestalten;
+- – Rohrleitungssysteme in Wasserkraftanlagen berechnen und gestalten;
 
-- - geeignete Wasserturbinen anhand errechneter Eckdaten auswählen;
+- – geeignete Wasserturbinen anhand errechneter Eckdaten auswählen;
 
-- - die Funktionsweise unterschiedlicher Wasserturbinen und ihrer Funktionsbaugruppen darstellen und vergleichen;
+- – die Funktionsweise unterschiedlicher Wasserturbinen und ihrer Funktionsbaugruppen darstellen und vergleichen;
 
-- - Regelungskonzepte unterschiedlicher Turbinenbauarten beurteilen.
+- – Regelungskonzepte unterschiedlicher Turbinenbauarten beurteilen.
 
 ### Lehrstoff:
 

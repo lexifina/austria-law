@@ -14,7 +14,7 @@
 
 | I. | II. | III. |
 
-| 1. | Religion | 2 | 2 | 2 | 6 |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 6 |
 
 | 2. | Gesellschaft und Recht |
 
@@ -128,6 +128,8 @@ ________________________________
 
 9 Als Kurs für einen oder mehrere Jahrgänge – jedoch jeweils für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres im I. und II. Jahrgang. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für jeweils höchstens 16 Unterrichtseinheiten eingerichtet werden, die jeweils innerhalb möglichst kurzer Zeit anzusetzen sind.
 
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 ### II. ALLGEMEINES BILDUNGSZIEL, DIDAKTISCHE GRUNDSÄTZE, SCHULAUTONOME LEHRPLANBESTIMMUNGEN UND LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
@@ -137,6 +139,10 @@ Siehe Anlage 1.
 ### A. Pflichtgegenstände
 
 ### 2. GESELLSCHAFT UND RECHT
+
+## 1. ETHIK
+
+Siehe Anlage 1.
 
 ### 2.1 GESCHICHTE UND POLITISCHE BILDUNG, RECHT
 
@@ -1338,41 +1344,41 @@ Die Schülerinnen und Schüler können im
 
 Bereich Bedeutung der Mikroorganismen
 
-- - die Wichtigkeit der Mikroorganismen im biologischen System beurteilen und die Wechselbeziehung zu anderen Mikroorganismen, Pflanzen, Tieren und Menschen erkennen;
+- – die Wichtigkeit der Mikroorganismen im biologischen System beurteilen und die Wechselbeziehung zu anderen Mikroorganismen, Pflanzen, Tieren und Menschen erkennen;
 
-- - den nützlichen Einsatz der Mikroorganismen darstellen;
+- – den nützlichen Einsatz der Mikroorganismen darstellen;
 
-- - Verderbnis- und Krankheitserreger sowie Indikatororganismen erklären, unterscheiden und zuordnen.
+- – Verderbnis- und Krankheitserreger sowie Indikatororganismen erklären, unterscheiden und zuordnen.
 
 Bereich Morphologie und Systematik der Mikroorganismen
 
-- - den Zellaufbau von Pro- und Eukaryoten darstellen und zuordnen;
+- – den Zellaufbau von Pro- und Eukaryoten darstellen und zuordnen;
 
-- - den Aufbau der Systematik erklären;
+- – den Aufbau der Systematik erklären;
 
-- - die Morphologie von lebensmittelrelevanten Mikroorganismen beschreiben und unterscheiden;
+- – die Morphologie von lebensmittelrelevanten Mikroorganismen beschreiben und unterscheiden;
 
-- - das Vorkommen und den Einsatz von Mikroorganismen darstellen.
+- – das Vorkommen und den Einsatz von Mikroorganismen darstellen.
 
 Bereich Stoffwechsel der Mikroorganismen
 
-- - die Atmung, Gärung und anaerobe Atmung beschreiben;
+- – die Atmung, Gärung und anaerobe Atmung beschreiben;
 
-- - die verschiedenen Stoffwechselwege beschreiben und Mikroorganismen zuordnen;
+- – die verschiedenen Stoffwechselwege beschreiben und Mikroorganismen zuordnen;
 
-- - die Bedeutung der Enzyme des Zellstoffwechsels und ihre Regulation erklären.
+- – die Bedeutung der Enzyme des Zellstoffwechsels und ihre Regulation erklären.
 
 Bereich Wachstum und Vermehrung der Mikroorganismen
 
-- - die allgemeinen Wachstumsbedingungen und die Vermehrung von Mikroorganismen darstellen;
+- – die allgemeinen Wachstumsbedingungen und die Vermehrung von Mikroorganismen darstellen;
 
-- - Entwicklungsbedingungen der Mikroorganismen erklären und zuordnen.
+- – Entwicklungsbedingungen der Mikroorganismen erklären und zuordnen.
 
 Bereich Biotechnologische Verfahren
 
-- - die Produktion von Antibiotika, Enzymen und Hormonen darstellen;
+- – die Produktion von Antibiotika, Enzymen und Hormonen darstellen;
 
-- - die Wirkungsweise und den Einfluss von Antibiotika auf die Mikroorganismen erklären.
+- – die Wirkungsweise und den Einfluss von Antibiotika auf die Mikroorganismen erklären.
 
 ### Lehrstoff:
 
@@ -1404,27 +1410,27 @@ Die Schülerinnen und Schüler können im
 
 Bereich Hygiene
 
-- - Hygiene-Monitoring für Personal, Anlagen und Gerätschaften planen und Hygienekonzepte entwickeln;
+- – Hygiene-Monitoring für Personal, Anlagen und Gerätschaften planen und Hygienekonzepte entwickeln;
 
-- - relevante Hygienemaßnahmen auswählen und umsetzen.
+- – relevante Hygienemaßnahmen auswählen und umsetzen.
 
 Bereich Qualitätssicherung
 
-- - eine Risikoanalyse für die Herstellung ausgewählter Produkte erstellen;
+- – eine Risikoanalyse für die Herstellung ausgewählter Produkte erstellen;
 
-- - gesetzliche Vorgaben und Normen zur Beurteilung der hygienischen Unbedenklichkeit von Lebensmitteln anwenden;
+- – gesetzliche Vorgaben und Normen zur Beurteilung der hygienischen Unbedenklichkeit von Lebensmitteln anwenden;
 
-- - HACCP-Konzepte entwickeln und qualitätssichernde Maßnahmen setzen;
+- – HACCP-Konzepte entwickeln und qualitätssichernde Maßnahmen setzen;
 
-- - Lebensmittelsicherheits- und Prozesshygienekriterien sowie Spezifikationen erklären und für die Lebensmittelbeurteilung anwenden.
+- – Lebensmittelsicherheits- und Prozesshygienekriterien sowie Spezifikationen erklären und für die Lebensmittelbeurteilung anwenden.
 
 Bereich Lebensmittelvergiftungen
 
-- - Ursachen und Auswirkungen von mikrobiell assoziierten Vergiftungen erklären;
+- – Ursachen und Auswirkungen von mikrobiell assoziierten Vergiftungen erklären;
 
-- - Lebensmittelkontaminationen und Prävention ableiten;
+- – Lebensmittelkontaminationen und Prävention ableiten;
 
-- - die wichtigsten Mikroorganismen den Risikogruppen zuordnen.
+- – die wichtigsten Mikroorganismen den Risikogruppen zuordnen.
 
 ### Lehrstoff:
 
@@ -1460,39 +1466,39 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemie – Laborsicherheit und -technik
 
-- - während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
+- – während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
 
-- - beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
+- – beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
 
-- - die wichtigsten Laborgeräte und Hilfsmittel benennen;
+- – die wichtigsten Laborgeräte und Hilfsmittel benennen;
 
-- - Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
+- – Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
 
-- - Analyse- und Trennmethoden durchführen;
+- – Analyse- und Trennmethoden durchführen;
 
-- - die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
+- – die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
 
 Bereich Chemie – Probenahme und -vorbereitung
 
-- - Proben fachgerecht ziehen und aufbereiten.
+- – Proben fachgerecht ziehen und aufbereiten.
 
 Bereich Chemie – Stöchiometrie
 
-- - stöchiometrische Rechenaufgaben mit Hilfe eigener Aufzeichnungen selbstständig und den Arbeitsvorschriften entsprechend durchführen.
+- – stöchiometrische Rechenaufgaben mit Hilfe eigener Aufzeichnungen selbstständig und den Arbeitsvorschriften entsprechend durchführen.
 
 Bereich Chemie – Qualitative und quantitative physikalische und chemische Methoden
 
-- - Ionennachweise durchführen und dokumentieren;
+- – Ionennachweise durchführen und dokumentieren;
 
-- - Lösungen herstellen und verdünnen;
+- – Lösungen herstellen und verdünnen;
 
-- - verschiedene physikalische und chemische Methoden anwenden, die Prinzipien erklären und ihre Anwendungsbereiche zuordnen.
+- – verschiedene physikalische und chemische Methoden anwenden, die Prinzipien erklären und ihre Anwendungsbereiche zuordnen.
 
 Bereich Chemie – Dokumentation und Methodenbewertung
 
-- - Arbeitsmethoden vorschriftsgemäß anwenden und die Ergebnisse protokollieren, dokumentieren und interpretieren;
+- – Arbeitsmethoden vorschriftsgemäß anwenden und die Ergebnisse protokollieren, dokumentieren und interpretieren;
 
-- - stöchiometrische Berechnungen bei der Laborarbeit einsetzen.
+- – stöchiometrische Berechnungen bei der Laborarbeit einsetzen.
 
 ### Lehrstoff:
 
@@ -1524,29 +1530,29 @@ Die Schülerinnen und Schüler können im
 
 Bereich Chemie – Laborsicherheit und -technik
 
-- - während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
+- – während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
 
-- - beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
+- – beim verantwortungsvollen, sauberen und rationellen Umgang mit chemischen Stoffen gesundheitliche, ökologische und ökonomische Aspekte beachten;
 
-- - Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
+- – Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
 
-- - die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
+- – die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
 
 Bereich Chemie – Probenahme und -vorbereitung
 
-- - Proben fachgerecht ziehen und aufbereiten.
+- – Proben fachgerecht ziehen und aufbereiten.
 
 Bereich Chemie – Qualitative und quantitative physikalische und chemische Methoden
 
-- - chemische und physikalische Untersuchungen vorschriftsgemäß durchführen und die Ergebnisse interpretieren;
+- – chemische und physikalische Untersuchungen vorschriftsgemäß durchführen und die Ergebnisse interpretieren;
 
-- - verschiedene physikalische und chemische Methoden anwenden, die Prinzipien erklären und ihre Anwendungsbereiche zuordnen.
+- – verschiedene physikalische und chemische Methoden anwenden, die Prinzipien erklären und ihre Anwendungsbereiche zuordnen.
 
 Bereich Chemie – Dokumentation und Methodenbewertung
 
-- - chemische und physikalische Arbeitsmethoden vorschriftsgemäß anwenden und die Ergebnisse protokollieren, dokumentieren und interpretieren;
+- – chemische und physikalische Arbeitsmethoden vorschriftsgemäß anwenden und die Ergebnisse protokollieren, dokumentieren und interpretieren;
 
-- - stöchiometrische Berechnungen bei der Laborarbeit einsetzen.
+- – stöchiometrische Berechnungen bei der Laborarbeit einsetzen.
 
 ### Lehrstoff:
 
@@ -1576,49 +1582,49 @@ Die Schülerinnen und Schüler können im
 
 Bereich Mikrobiologie – Laborsicherheit und -technik
 
-- - während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
+- – während des Laborbetriebes notwendige Sicherheitsmaßnahmen treffen;
 
-- - verantwortungsvoll mit Mikroorganismen und chemischen Stoffen umgehen;
+- – verantwortungsvoll mit Mikroorganismen und chemischen Stoffen umgehen;
 
-- - Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
+- – Laborgeräte handhaben, warten und Fehlfunktionen erkennen;
 
-- - den anfallenden Abfall sachgerecht entsorgen;
+- – den anfallenden Abfall sachgerecht entsorgen;
 
-- - die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
+- – die Aufgabenerfüllung von Gift-, Abfall-, Abwasser- oder Umweltbeauftragten als wichtig identifizieren, um sachkundig und vorschriftgemäß zu arbeiten.
 
 Bereich Mikrobiologie – Grundlagen des mikrobiologischen Arbeitens
 
-- - elementare mikrobiologische Arbeitsmethoden, insbesondere aseptisches Arbeiten, selbstständig durchführen;
+- – elementare mikrobiologische Arbeitsmethoden, insbesondere aseptisches Arbeiten, selbstständig durchführen;
 
-- - Nährmedien herstellen und anwenden;
+- – Nährmedien herstellen und anwenden;
 
-- - ausgewählte Kultivierungsmethoden und Keimzahlbestimmungsverfahren durchführen;
+- – ausgewählte Kultivierungsmethoden und Keimzahlbestimmungsverfahren durchführen;
 
-- - Verdünnungsreihen anlegen.
+- – Verdünnungsreihen anlegen.
 
 Bereich Mikrobiologie – Probenahme und -vorbereitung
 
-- - ausgewählte Proben fachgerecht für mikrobiologischen Untersuchungen aufbereiten;
+- – ausgewählte Proben fachgerecht für mikrobiologischen Untersuchungen aufbereiten;
 
-- - Verdünnungslösungen und -reihen auswählen und anwenden.
+- – Verdünnungslösungen und -reihen auswählen und anwenden.
 
 Bereich Mikrobiologie – Methoden zur Differenzierung von Mikroorganismen
 
-- - ausgewählte Differenzierungsmethoden erklären und anwenden;
+- – ausgewählte Differenzierungsmethoden erklären und anwenden;
 
-- - anhand verschiedener Methoden die Mikroorganismen erkennen und unterscheiden.
+- – anhand verschiedener Methoden die Mikroorganismen erkennen und unterscheiden.
 
 Bereich Mikrobiologie – Hemmstoffe
 
-- - ausgewählte Hemmstoff-Nachweismethoden selbstständig durchführen;
+- – ausgewählte Hemmstoff-Nachweismethoden selbstständig durchführen;
 
-- - die Wirkungsweise von Antibiotika erklären.
+- – die Wirkungsweise von Antibiotika erklären.
 
 Bereich Mikrobiologie – Dokumentation und Methodenbewertung
 
-- - Arbeitsmethoden vorschriftsgemäß anwenden und die Untersuchungsergebnisse protokollieren und interpretieren;
+- – Arbeitsmethoden vorschriftsgemäß anwenden und die Untersuchungsergebnisse protokollieren und interpretieren;
 
-- - über richtige und falsche Anwendung von Nachweismethoden Bescheid wissen.
+- – über richtige und falsche Anwendung von Nachweismethoden Bescheid wissen.
 
 ### Lehrstoff:
 
@@ -1676,29 +1682,29 @@ Bereich Mikrobiologie – Grundlagen des mikrobiologischen Arbeitens
 
 Bereich Mikrobiologie – Probenahme und -vorbereitung
 
-- - ausgewählte Proben fachgerecht für die mikrobiologischen Untersuchungen aufbereiten;
+- – ausgewählte Proben fachgerecht für die mikrobiologischen Untersuchungen aufbereiten;
 
-- - Verdünnungslösungen und -reihen auswählen und anwenden.
+- – Verdünnungslösungen und -reihen auswählen und anwenden.
 
 Bereich Mikrobiologie – Mikrobiologische Untersuchungen
 
-- - diverse Lebensmittel und Getränke auf ausgewählte mikrobiologische Parameter selbstständig untersuchen;
+- – diverse Lebensmittel und Getränke auf ausgewählte mikrobiologische Parameter selbstständig untersuchen;
 
-- - mikrobiologische Untersuchungsmethoden erfassen und auswählen.
+- – mikrobiologische Untersuchungsmethoden erfassen und auswählen.
 
 Bereich Mikrobiologie – Methoden zur Kontrolle der Personal- und Betriebshygiene
 
-- - Hygienekontrollen für Personal und Anlagen sowie Gerätschaften selbstständig durchführen;
+- – Hygienekontrollen für Personal und Anlagen sowie Gerätschaften selbstständig durchführen;
 
-- - Schnelltests und Vor-Ort-Untersuchungen anwenden und interpretieren.
+- – Schnelltests und Vor-Ort-Untersuchungen anwenden und interpretieren.
 
 Bereich Mikrobiologie – Dokumentation und Methodenbewertung
 
-- - Arbeitsmethoden vorschriftsgemäß anwenden;
+- – Arbeitsmethoden vorschriftsgemäß anwenden;
 
-- - über richtige und falsche Anwendung von Nachweismethoden informieren;
+- – über richtige und falsche Anwendung von Nachweismethoden informieren;
 
-- - die Untersuchungsergebnisse protokollieren, entsprechend den Normen und gesetzlichen Vorgaben interpretieren.
+- – die Untersuchungsergebnisse protokollieren, entsprechend den Normen und gesetzlichen Vorgaben interpretieren.
 
 ### Lehrstoff:
 
@@ -1762,15 +1768,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Angewandte Physik und Angewandte Chemie
 
-- - aktuelle physikalische und chemische Fragestellungen und neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
+- – aktuelle physikalische und chemische Fragestellungen und neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
 
-- - einfache physikalische und chemische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – einfache physikalische und chemische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - biochemische Prozesse erarbeiten und darstellen;
+- – biochemische Prozesse erarbeiten und darstellen;
 
-- - spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
+- – spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
 
-- - mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen und die naturwissenschaftliche Fachsprache anwenden.
+- – mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen und die naturwissenschaftliche Fachsprache anwenden.
 
 ### Lehrstoff:
 
@@ -1788,15 +1794,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Angewandte Biologie und Ökologie
 
-- - aktuelle biologische und ökologische Fragestellungen und neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
+- – aktuelle biologische und ökologische Fragestellungen und neue Entwicklungen erkennen und deren Inhalt den Bereichen der Naturwissenschaft zuordnen;
 
-- - einfache biologische und ökologische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
+- – einfache biologische und ökologische Untersuchungen planen und durchführen, Arbeitsmethoden nach Vorschriften anwenden sowie Ergebnisse dokumentieren, präsentieren und interpretieren;
 
-- - ökologische Prozesse beschreiben, vergleichen und dazu Stellung nehmen;
+- – ökologische Prozesse beschreiben, vergleichen und dazu Stellung nehmen;
 
-- - spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
+- – spezielle naturwissenschaftliche Messtechniken und Datenverarbeitungslösungen erklären und anwenden;
 
-- - mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen und die naturwissenschaftliche Fachsprache anwenden.
+- – mit naturwissenschaftlichen Werkzeugen und Geräten sachgerecht, sorgsam und sicherheitsbewusst umgehen und die naturwissenschaftliche Fachsprache anwenden.
 
 ### Lehrstoff:
 
@@ -1816,19 +1822,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Pflanzenbau und Nutztierhaltung
 
-- - die für den Pflanzenbau und die Nutztierhaltung bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
+- – die für den Pflanzenbau und die Nutztierhaltung bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
 
-- - die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen und entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
+- – die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen und entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
 
-- - Untersuchungs- und Forschungsergebnisse in der Nutztierhaltung und im Pflanzenbau verstehen, auswerten und interpretieren.
+- – Untersuchungs- und Forschungsergebnisse in der Nutztierhaltung und im Pflanzenbau verstehen, auswerten und interpretieren.
 
 Bereich Gartenbau und Forstwirtschaft
 
-- - die für den Gartenbau und die Forstwirtschaft bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
+- – die für den Gartenbau und die Forstwirtschaft bedeutenden neuen Entwicklungen, Trends und Innovationen nach regionalen Aspekten einschätzen und beurteilen;
 
-- - die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen und entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
+- – die Notwendigkeit der Vernetzung des ökologischen und ökonomischen Systems erkennen und entsprechende Maßnahmen im Sinne der Nachhaltigkeit aufzeigen und umsetzen;
 
-- - Untersuchungs- und Forschungsergebnisse im Gartenbau und in der Forstwirtschaft verstehen, auswerten und interpretieren.
+- – Untersuchungs- und Forschungsergebnisse im Gartenbau und in der Forstwirtschaft verstehen, auswerten und interpretieren.
 
 ### Lehrstoff:
 
@@ -1848,17 +1854,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Ernährungsinformation und -management
 
-- - theoretische Kenntnisse und praktische Fertigkeiten in angemessene Handlungsstrategien entsprechend einer gesunden und nachhaltigen Ernährung transferieren;
+- – theoretische Kenntnisse und praktische Fertigkeiten in angemessene Handlungsstrategien entsprechend einer gesunden und nachhaltigen Ernährung transferieren;
 
-- - anspruchsvolle Gesundheits-, Medien- und Ressourcenaspekte transdisziplinär darlegen;
+- – anspruchsvolle Gesundheits-, Medien- und Ressourcenaspekte transdisziplinär darlegen;
 
-- - das Ernährungsverhalten in unterschiedlichen Zielgruppen analysieren und Lösungsansätze zur Minimierung ernährungsmitbedingte Erkrankungen und ihrer Folgekosten entwickeln;
+- – das Ernährungsverhalten in unterschiedlichen Zielgruppen analysieren und Lösungsansätze zur Minimierung ernährungsmitbedingte Erkrankungen und ihrer Folgekosten entwickeln;
 
-- - vertiefend fachspezifische Informationen und Beratungsleistungen organisieren und beurteilen;
+- – vertiefend fachspezifische Informationen und Beratungsleistungen organisieren und beurteilen;
 
-- - Formen des Zeit-, Stress- und Konfliktmanagements auswählen und situationsgerecht anwenden;
+- – Formen des Zeit-, Stress- und Konfliktmanagements auswählen und situationsgerecht anwenden;
 
-- - präventions- und gesundheitsfördernde Maßnahmen in außerschulischen Settings planen und umsetzen.
+- – präventions- und gesundheitsfördernde Maßnahmen in außerschulischen Settings planen und umsetzen.
 
 Bereich Ernährung in Prävention und Therapie
 
