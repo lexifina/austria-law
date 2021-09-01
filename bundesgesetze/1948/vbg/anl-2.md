@@ -24,6 +24,8 @@
 
 - 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
 
+(4a) Bei einem Wechsel der Hochschule oder der Universität während eines Studiums können die in Abs. 3 Z 1 bis 4 oder Abs. 4 Z 1 bis 4 festgelegten ECTS-Anrechnungspunkte um bis zu 10 ECTS-Anrechnungspunkte unterschritten werden. Das Gesamtausmaß der für die Absolvierung des Lehramtsstudiums vorgesehenen ECTS-Anrechnungspunkte ändert sich dadurch nicht.
+
 (5) Im Rahmen der allgemeinen bildungswissenschaftlichen Grundlagen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind nachweislich angemessene Kenntnisse über jedenfalls folgende Wissensgebiete zu erwerben:
 
 - 1. Erziehungs- und bildungswissenschaftliche Grundlagen,
