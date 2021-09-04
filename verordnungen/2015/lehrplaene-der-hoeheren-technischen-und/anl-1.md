@@ -250,19 +250,17 @@ Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das
 
 ### Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff
 
-Durch schulautonome Lehrplanbestimmungen können im Bereich der Pflichtgegenstände „Angewandte Mathematik“, „Angewandte Informatik“ und „Naturwissenschaften“ sowie im Bereich der Verbindlichen Übung „Soziale und personale Kompetenz“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorgenommen werden.
+Durch schulautonome Lehrplanbestimmungen können Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden (ausgenommen Pflichtgegenstand Religion) und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorgenommen werden.
+
+Der Beschluss schulautonomer Lehrplanbestimmungen hat unter der Maßgabe der Beibehaltung der Gesamtwochenstundenzahl der Ausbildung zu erfolgen.
 
 Anstelle des Pflichtgegenstandes Englisch kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen auf diese lebende Fremdsprache.
 
 Durch schulautonome Lehrplanbestimmungen können im Bereich der fachtheoretischen und fachpraktischen Pflichtgegenstände Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben und nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
 
-- 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorzunehmen.
+- 1. Das Stundenausmaß der betreffenden Pflichtgegenstände kann insgesamt um bis zu fünf Wochenstunden im Verlauf der Ausbildung reduziert werden, um im Ausmaß der Reduktionen entweder zusätzliche Pflichtgegenstände einzuführen oder das Stundenausmaß von vorgesehenen Pflichtgegenständen zu erhöhen. Die Reduktionen unterliegen der Beschränkung, dass sie nicht zum gänzlichen Entfall der betroffenen Pflichtgegenstände führen dürfen.
 
-- 2. Das Stundenausmaß der betreffenden Pflichtgegenstände kann insgesamt um bis zu fünf Wochenstunden im Verlauf der Ausbildung reduziert werden, um im Ausmaß der Reduktionen entweder zusätzliche Pflichtgegenstände einzuführen oder das Stundenausmaß von vorgesehenen Pflichtgegenständen zu erhöhen.
-
-- 3. Bei Anwendung der in Z 1 und Z 2 genannten Maßnahmen ist zu beachten, dass die Gesamtwochenstundenzahl der Ausbildung erhalten bleibt. Die Reduktionen gemäß Z 2 unterliegen der Beschränkung, dass sie nicht zum gänzlichen Entfall der betroffenen Pflichtgegenstände führen dürfen.
-
-Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und Unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, Unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+- 2. Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und Unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, Unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
 
 ### Bestimmungen über Ausbildungsschwerpunkte und schulautonome Schwerpunktsetzungen
 
@@ -396,15 +394,15 @@ Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen 
 
 - 1. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idgF.
 
 - 2. Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 395/2019 idgF.
 
 - 3. Altkatholischer Religionsunterricht
 
-Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemein bildenden höheren Schulen anzuwenden.
+Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 
 - 4. Islamischer Religionsunterricht
 
@@ -416,7 +414,7 @@ Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinnge
 
 - 6. Neuapostolischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 82/2006.
+Siehe die Bekanntmachung BGBl. Nr. 108/2016.
 
 - 7. Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 
@@ -428,19 +426,19 @@ Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 
 - 9. Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 225/2011.
+Siehe die Bekanntmachung BGBl. II Nr. 114/2016.
 
 - 10. Buddhistischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
 
-- 11. Syrisch-orthodoxer Religionsunterricht
-
-Siehe die Bekanntmachung BGBl. Nr. 467/1988.
-
-- 12. Freikirchlicher Religionsunterricht
+- 11. Freikirchlicher Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 194/2014.
+
+- 12. Alevitischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 14/2014.
 
 ### VI. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE
 

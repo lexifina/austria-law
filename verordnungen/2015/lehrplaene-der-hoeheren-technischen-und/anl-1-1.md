@@ -614,7 +614,91 @@ Siehe BGBl. Nr. 37/1989 idgF.
 
 ### 7. ANGEWANDTE MATHEMATIK
 
-Siehe Anlage 1 mit folgenden Ergänzungen:
+### Bildungs- und Lehraufgabe aller Bereiche:
+
+Die Schülerinnen und Schüler können
+
+- – quantitative Aufgabenstellungen auf dem jeweiligen Wissensstand mathematisch modellieren, numerische Ergebnisse ermitteln und zeitgemäße CAS-fähige Technologie einsetzen;
+
+- – Aufgabenstellungen des Fachgebietes unter Anwendung der aus dem begleitenden fachtheoretischen Unterricht bekannten Gesetze durch Gleichungen und Funktionen modellieren.
+
+### Lehrstoff aller Bereiche:
+
+Anwendungen aus dem Fachgebiet unter Verwendung CAS-fähiger Technologie.
+
+I. Jahrgang (1. und 2. Semester):
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Zahlen und Maße
+
+- – den Mengenbegriff und die grundlegenden Mengenoperationen zur Darstellung von mathematischen Sachverhalten einsetzen;
+
+- – den Aufbau von Zahlensystemen wiedergeben und die Erweiterung der Zahlenbereiche argumentieren;
+
+- – Zahlen auf der Zahlengerade veranschaulichen, im Dezimalsystem in Fest- und Gleitkommadarstellung ausdrücken und damit grundlegende Rechenoperationen durchführen;
+
+- – Zahlenangaben in Prozent verstehen, Ergebnisse in Prozentdarstellung kommunizieren und mit Grundwert, Prozentsatz und Prozentanteil arbeiten;
+
+- – absolute und relative Fehler berechnen und interpretieren;
+
+- – Maßzahlen von Größen in verschiedene Einheiten umrechnen, Vielfache und Teile von Einheiten mit den entsprechenden Zehnerpotenzen darstellen und Formeln des Fachgebietes numerisch auswerten.
+
+Bereich Algebra und Geometrie
+
+- – die Potenzgesetze verstehen, sie begründen und durch Beispiele veranschaulichen;
+
+- – Terme vereinfachen, Formeln aus dem Fachgebiet nach vorgegebenen Größen umformen und die grundlegenden Rechenoperationen für Zahlen und Funktionen anwenden;
+
+- – lineare Gleichungen und Ungleichungen nach einer Variablen auflösen.
+
+Bereich Funktionale Zusammenhänge
+
+- – grundlegende Berechnungen an geometrischen Objekten durchführen;
+
+- – den Sinus, Cosinus und Tangens eines Winkels im rechtwinkeligen Dreieck als Seitenverhältnisse interpretieren, die entsprechenden Werte zu vorgegebenen Winkeln bestimmen und in facheinschlägigen Aufgabenstellungen anwenden;
+
+- – Funktionen als Mittel zur Beschreibung von Zusammenhängen verstehen sowie Funktionen durch Wertetabellen und grafisch im rechtwinkeligen Koordinatensystem, auch mit technischen Hilfsmitteln, darstellen;
+
+- – die Gleichung einer Geraden in expliziter und impliziter Form aufstellen, deren Parameter berechnen und interpretieren, lineare Gleichungssysteme aufstellen und lösen, die Lösbarkeit argumentieren und die Lösungsfälle anhand von Beispielen veranschaulichen.
+
+### Lehrstoff:
+
+Reelle Zahlen:
+
+Mengenbegriff, Mengenoperationen; Zahlenbereiche; Dezimalsystem, Festkomma- und Gleitkommadarstellung; Potenzen und Wurzeln; Zahlensysteme.
+
+Rechnen mit Zahlen und Größen:
+
+Überschlagsrechnung; Prozentrechnung; Umrechnung von Maßeinheiten;
+
+absoluter und relativer Fehler.
+
+Terme und Gleichungen:
+
+Rechnen mit Termen.
+
+Gleichungen und Ungleichungen:
+
+Äquivalenzumformungen, Formelumwandlung; lineare Gleichungssysteme (Lösbarkeit, Lösungsmethoden).
+
+Elementare Geometrie:
+
+Ähnlichkeit, Dreieck, Viereck, Satz von Pythagoras, Kreis; elementare Körper.
+
+Trigonometrie:
+
+Trigonometrie des rechtwinkeligen Dreiecks.
+
+Funktionen:
+
+Funktionsbegriff, Definitions- und Wertemenge; lineare Funktion, direkte und indirekte Proportionalität.
+
+Interpolation:
+
+Lineare Interpolation.
 
 II. Jahrgang:
 
@@ -624,17 +708,37 @@ II. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Zahlen und Funktionen
+Bereich Algebra und Funktionen
 
-- – Polynomfunktionen zur anwendungsbezogenen Modellierung verwenden und mittels Technologie berechnen, die Ergebnisse interpretieren und damit argumentieren;
+- – den Begriff der Funktion und der Umkehrfunktion erklären, Eigenschaften von Funktionen erkennen und an Beispielen veranschaulichen;
 
-- – die Nullstellen von Polynomfunktionen mittels Technologie berechnen;
+- – Eigenschaften der elementaren Funktionen (quadratische Funktion, Potenzfunktionen, Polynomfunktionen maximal 3. Grades, trigonometrische Funktionen) erkennen, die Funktionsparameter interpretieren und die Funktionsgraphen skizzieren und die zugehörigen Gleichungen lösen;
 
-- – Schnittpunkte berechnen.
+- – Polynomfunktionen aufstellen und zur Interpolation verwenden;
+
+- – die trigonometrischen Funktionen anhand des Einheitskreises erklären;
+
+- – quadratische Gleichungen lösen und die verschiedenen Lösungsfälle unterscheiden sowie Gleichungen mit trigonometrischen Funktionen lösen;
+
+- – die Rechengesetze für Potenzen begründen und anwenden.
 
 ### Lehrstoff:
 
-Nullstellen von Polynomfunktionen; Aufgabenstellungen des Fachgebiets.
+Funktionen und entsprechende Gleichungen:
+
+Quadratische Funktionen, Potenzfunktionen, Polynomfunktionen maximal 3. Grades, trigonometrische Funktionen, Schnittpunkte.
+
+Eigenschaften von Funktionen:
+
+Monotonie, Symmetrie, Periodizität, Nullstellen, asymptotisches Verhalten, Polstellen.
+
+Rechnen mit Zahlen und Größen:
+
+Potenzen mit rationalen Hochzahlen.
+
+Interpolation und Extrapolation:
+
+Quadratische Interpolation und Extrapolation.
 
 4. Semester – Kompetenzmodul 4:
 
@@ -642,15 +746,81 @@ Nullstellen von Polynomfunktionen; Aufgabenstellungen des Fachgebiets.
 
 Die Schülerinnen und Schüler können im
 
-Bereich Komplexe Zahlen und Geometrie
+Bereich Geometrie
 
-- – rechtwinkelige und schiefwinkelige Dreiecke im anwendungsbezogenen Kontext modellieren, lösen, interpretieren und erklären.
+- – Vektoren in rechtwinkeligen Koordinatensystemen darstellen, Linearkombinationen und Skalarprodukt bestimmen und interpretieren, Winkel zwischen Vektoren berechnen;
+
+- – Problemstellungen in allgemeinen Dreiecken modellieren und lösen (Längen, Winkel, Flächeninhalte).
+
+Bereich Algebra und Funktionen
+
+- – Eigenschaften der Exponentialfunktionen und Logarithmusfunktionen verstehen, die Funktionsparameter interpretieren und die Funktionsgraphen skizzieren und die zugehörigen Gleichungen lösen;
+
+- – Gleichungen mit Exponential- und Logarithmusfunktionen lösen;
+
+- – die Rechengesetze für Logarithmen begründen und anwenden.
 
 ### Lehrstoff:
 
+Vektoren:
+
+Addition, Multiplikation mit einem Skalar, Skalarprodukt, Ortsvektor, Betrag, Einheitsvektor, Normalvektor, Gegenvektor, Orthogonalität.
+
 Trigonometrie:
 
-Fachbezogene Anwendungen der Trigonometrie (im allgemeinen Dreieck).
+Trigonometrie des allgemeinen Dreiecks.
+
+Funktionen, Umkehrfunktionen und entsprechende Gleichungen:
+
+Exponentialfunktionen, Logarithmusfunktionen, Rechengesetze für Logarithmen.
+
+III. Jahrgang:
+
+5. Semester – Kompetenzmodul 5:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Differentialrechnung
+
+- – Grenzwerte von Funktionen intuitiv erfassen;
+
+- – die elementaren Funktionen differenzieren und die Ableitung von zusammengesetzten Funktionen bestimmen;
+
+- – mit Hilfe der Ableitungen lokale Extremwerte und Wendepunkte bestimmen, Funktionen lokal durch lineare Funktionen approximieren sowie Funktionsgraphen hinsichtlich Monotonie, Konvexität, Nullstellen, Extremwerte, Wendepunkte und Polstellen interpretieren und beschreiben;
+
+- – in Natur und Technik auftretende Änderungsraten mit dem Differentialquotienten darstellen und die Differentialrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen.
+
+### Lehrstoff:
+
+Grenzwert und Stetigkeit:
+
+Grenzwert von Funktionen, Stetigkeit, Unstetigkeitsstellen.
+
+Differentialrechnung:
+
+Differenzen- und Differentialquotient, Differenzierbarkeit; Ableitungsfunktion, Ableitungsregeln, höhere Ableitungen; Extremwerte, Wendepunkte.
+
+6. Semester – Kompetenzmodul 6:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Differential- und Integralrechnung
+
+– Stammfunktionen von grundlegenden und im Fachgebiet relevanten Funktionen ermitteln, das bestimmte Integral berechnen und als orientierten Flächeninhalt interpretieren;
+
+- – die Differential- und Integralrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen.
+
+### Lehrstoff:
+
+Differential- und Integralrechnung:
+
+Stammfunktion und bestimmtes Integral, Grundintegrale, Integrationsregeln.
+
+Fachbezogene Anwendungen der Differential- und Integralrechnung.
 
 IV. Jahrgang:
 
@@ -660,27 +830,77 @@ IV. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Integralrechnung
+Bereich Statistik
 
-- – die Differential- und Integralrechnung anwendungsbezogen verwenden;
+- – aus Stichprobenwerten Häufigkeitsverteilungen tabellarisch und grafisch darstellen, Lage- und Streuungsmaße bestimmen und interpretieren und ihre Auswahl argumentieren.
 
-- – Kurvendiskussionen und Umkehraufgaben von Polynomfunktionen anwendungsbezogen modellieren, berechnen und interpretieren;
+Bereich Differential- und Integralrechnung
 
-- – Aufgabenstellungen, die das Maximieren und Minimieren von Größen behandeln, aufstellen, berechnen und interpretieren;
-
-- – das Volumen um die x-Achse mit Funktionen in expliziter Darstellung anwenden.
+- – die Differential- und Integralrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen.
 
 ### Lehrstoff:
 
-Differentialrechnung:
+Eindimensionale Datenbeschreibung:
 
-Fachbezogene Anwendungen der Differentialrechnung; Kurvendiskussion und Umkehraufgaben von Polynomfunktionen; Extremwertaufgaben (Nebenbedingung: elementar, Strahlensatz, pythagoreischer Lehrsatz).
+Häufigkeitsverteilung, Lage- und Streuungsmaße, Boxplot.
 
-Anwendung der Integralrechnung:
+Differential- und Integralrechnung:
 
-Fachbezogene Anwendungen der Integralrechnung; Volumen.
+Fachbezogene Anwendungen der Differential- und Integralrechnung.
+
+8. Semester – Kompetenzmodul 8:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Stochastik
+
+- – den Begriff Zufallsexperiment verstehen, die Wahrscheinlichkeit zufälliger Ereignisse mit Hilfe der Definition für Wahrscheinlichkeiten nach Laplace bestimmen und die Additions- und Multiplikationsregel anwenden;
+
+- – Zufallsexperimente mit Hilfe der Binomialverteilung modellieren;
+
+- – die Normalverteilung als Grundmodell zur Beschreibung der Variation von metrischen Variablen ermitteln, Werte der Verteilungsfunktion bestimmen und zu vorgegebenen Verteilungsfunktionswerten die entsprechenden Quantile bestimmen.
+
+### Lehrstoff:
+
+Wahrscheinlichkeitsrechnung:
+
+Zufallsexperimente, Laplace-Wahrscheinlichkeit, Additions- und Multiplikationssatz für einander ausschließende bzw. unabhängige Ereignisse, Baumdiagramm;
+
+bedingte Wahrscheinlichkeit.
+
+Wahrscheinlichkeitsverteilungen:
+
+Binomialverteilung;
+
+Normalverteilung, Zufallsstreubereich, Verteilung von Stichprobenmittelwerten, Zusammenhang von Dichte- und Verteilungsfunktion.
 
 V. Jahrgang – Kompetenzmodul 9:
+
+9. Semester:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Stochastik
+
+- – aus vorgegebenen Punkten eine passende Ausgleichsfunktion mittels Technologieeinsatz ermitteln und das Ergebnis interpretieren;
+
+- – die Methode der linearen Regression anwenden.
+
+Bereich Wiederholung und Vorbereitung auf die sRDP
+
+- – ausgewählte Aufgabenstellungen aus dem Kompetenzkatalog der sRDP bearbeiten.
+
+### Lehrstoff:
+
+Ausgleichsrechnung:
+
+Ausgleichsfunktionen, lineare Regression, Korrelationskoeffizient.
+
+Anwendungsbezogene Wiederholung und Festigung von mathematischen Methoden und Verfahren ( I. bis V. Jahrgang)
 
 10. Semester:
 
@@ -688,15 +908,21 @@ V. Jahrgang – Kompetenzmodul 9:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Integralrechnung
+Bereich Wiederholung und Vorbereitung auf die sRDP
 
-- – die für das Fachgebiet relevanten mathematischen Methoden anwenden.
+- – ausgewählte Aufgabenstellungen aus dem Kompetenzkatalog der sRDP bearbeiten.
 
 ### Lehrstoff:
 
-Relevante mathematische Methoden:
+Anwendungsbezogene Wiederholung und Festigung von mathematischen Methoden und Verfahren (I. bis V. Jahrgang)
 
-Differentialrechnung; Integralrechnung.
+### Schularbeiten:
+
+I. Jahrgang: Zwei bis vier einstündige Schularbeiten.
+
+II. bis IV. Jahrgang: Ein bis zwei Schularbeiten pro Semester, nach Bedarf auch zweistündig.
+
+V. Jahrgang: Zwei bis drei Schularbeiten, mindestens eine Schularbeit mehrstündig.
 
 ### B. Fachtheorie und Fachpraxis
 
