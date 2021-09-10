@@ -1,79 +1,41 @@
-### Anhang E
+### Anlage E
 
-## Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 4 für
+## Ermittlung der Toxizitätsäquivalente von Dioxinen und Furanen
 
-## ANLAGEN ZUR VERBRENNUNG VON GEMISCHTEM SIEDLUNGSABFALL
+In die Ermittlung der Dioxin- und Furan-Toxizitätsäquivalente (TE) sind die nachstehend genannten Einzelverbindungen mit ihren Toxizitätsäquivalent – Faktoren (TEF) einzubeziehen. Das Toxizitätsäquivalent einer Einzelverbindung ergibt sich durch Multiplikation der Massenkonzentration der Einzelverbindung mit ihrem TEF.
 
-## bezogen auf die Tonne installierte Verbrennungskapazität für gemischten Siedlungsabfall
+| Einzelverbindung | TEF |
 
-| 5. | Antimon | 60 mg/t |
+| 2,3,7,8 – | Tetrachlordibenzodioxin (TCDD) | 1 |
 
-| ber. als Sb |
+| 1,2,3,7,8 – | Pentachlordibenzodioxin (PeCDD) | 0,5 |
 
-| 6. | Arsen | 30 mg/t |
+| 1,2,3,4,7,8 – | Hexachlordibenzodioxin (HxCDD) | 0,1 |
 
-| ber. als As |
+| 1,2,3,7,8,9 – | Hexachlordibenzodioxin (HxCDD) | 0,1 |
 
-| 7. | Blei | 30 mg/t |
+| 1,2,3,6,7,8 – | Hexachlordibenzodioxin (HxCDD) | 0,1 |
 
-| ber. als Pb |
+| 1,2,3,4,6,7,8 – | Heptachlordibenzodioxin (HpCDD) | 0,01 |
 
-| 8. | Cadmium | 15 mg/t |
+| – | Octachlordibenzodioxin (OCDD) | 0,001 |
 
-| ber. als Cd |
+| 2,3,7,8 – | Tetrachlordibenzofuran (TCDF) | 0,1 |
 
-| 9. | Chrom – Gesamt | 150 mg/t |
+| 2,3,4,7,8 – | Pentachlordibenzofuran (PeCDF) | 0,5 |
 
-| ber. als Cr |
+| 1,2,3,7,8 – | Pentachlordibenzofuran (PeCDF) | 0,05 |
 
-| 10. | Cobalt | 150 mg/t |
+| 1,2,3,4,7,8 – | Hexachlordibenzofuran (HxCDF) | 0,1 |
 
-| ber. als Co |
+| 1,2,3,6,7,8 – | Hexachlordibenzofuran (HxCDF) | 0,1 |
 
-| 11. | Kupfer | 150 mg/t |
+| 1,2,3,7,8,9 – | Hexachlordibenzofuran (HxCDF) | 0,1 |
 
-| ber. als Cu |
+| 2,3,4,6,7,8 – | Hexachlordibenzofuran (HxCDF) | 0,1 |
 
-| 12. | Mangan | 300 mg/t |
+| 1,2,3,4,6,7,8 – | Heptachlordibenzofuran (HpCDF) | 0,01 |
 
-| ber. als Mn |
+| 1,2,3,4,7,8,9 – | Heptachlordibenzofuran (HpCDF) | 0,01 |
 
-| 13. | Nickel | 150 mg/t |
-
-| ber. als Ni |
-
-| 14. | Quecksilber | 3 mg/t |
-
-| ber. als Hg |
-
-| 15. | Thallium | 30 mg/t |
-
-| ber. als Tl |
-
-| 16. | Vanadium | 150 mg/t |
-
-| ber. als V |
-
-| 17. | Zink | 300 mg/t |
-
-| ber. als Zn |
-
-| 18. | Zinn | 150 mg/t |
-
-| ber. als Sn |
-
-| 26. | Sulfid | 60 mg/t |
-
-| ber. als S |
-
-| 30. | Extrahierbare. org. | 30 mg/t |
-
-| geb. Halogene EOX |
-
-| ber. als Cl a) |
-
-| 32. | Dioxine und Furane | 90 ng/t |
-
-| ber. als Toxizitätsäquivalente TE |
-
-- a) Entsprechend Anhang A Fußnote o)
+| – | Octachlordibenzofuran (OCDF) | 0,001 |

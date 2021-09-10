@@ -1,39 +1,39 @@
-### Anhang C
+### Anlage C
 
-## Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 2 für
+## Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 1 für Anlagen zur Verbrennung von gemischtem Siedlungsabfall bezogen auf die Tonne installierte Verbrennungskapazität für gemischten Siedlungsabfall
 
-## STEINKOHLEKRAFTWERKE
+| Antimon ber. als Sb | 60 mg/t |
 
-## bezogen auf die Tonne installierte Verbrennungskapazität für Steinkohle
+| Arsen ber. als As | 30 mg/t |
 
-| 7. | Blei | 4 mg/t |
+| Blei ber. als Pb | 30 mg/t |
 
-| ber. als Pb |
+| Cadmium ber. als Cd | 15 mg/t |
 
-| 8. | Cadmium | 2 mg/t |
+| Chrom – Gesamt ber. als Cr | 150 mg/t |
 
-| ber. als Cd |
+| Cobalt ber. als Co | 150 mg/t |
 
-| 9. | Chrom – Gesamt | 20 mg/t |
+| Kupfer ber. als Cu | 150 mg/t |
 
-| ber. als Cr |
+| Mangan ber. als Mn | 300 mg/t |
 
-| 11. | Kupfer | 20 mg/t |
+| Nickel ber. als Ni | 150 mg/t |
 
-| ber. als Cu |
+| Quecksilber ber. als Hg | 3 mg/t |
 
-| 13. | Nickel | 20 mg/t |
+| Thallium ber. als Tl | 30 mg/t |
 
-| ber. als Ni |
+| Vanadium ber. als V | 150 mg/t |
 
-| 14. | Quecksilber | 2 mg/t |
+| Zink ber. als Zn | 300 mg/t |
 
-| ber. als Hg |
+| Zinn ber. als Sn | 150 mg/t |
 
-| 17. | Zink | 40 mg/t |
+| Sulfid ber. als S | 60 mg/t |
 
-| ber. als Zn |
+| Extrahierbare organisch gebundene Halogene EOX ber. als Cl a) | 30 mg/t |
 
-| 26. | Sulfid | 8 mg/t |
+| Dioxine und Furane ber. als Toxizitätsäquivalente TE | 90 ng/t |
 
-| ber. als S |
+- a) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.

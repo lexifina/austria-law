@@ -1,43 +1,45 @@
-### Anhang D
+### Anlage D
 
-## Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 3 für
+## Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 2 für Anlagen zur Verbrennung von Abfall ausgenommen gemischter Siedlungsabfall
 
-## HEIZÖLKRAFTWERKE
+| I a) | II b) |
 
-## bezogen auf die Tonne installierte Verbrennungskapazität für Heizöl
+| Antimon ber. als Sb | 60 mg/t | 8 mg/kg |
 
-| 7. | Blei | 20 mg/t |
+| Arsen ber. als As | 30 mg/t | 4 mg/kg |
 
-| ber. als Pb |
+| Blei ber. als Pb | 30 mg/t | 4 mg/kg |
 
-| 8. | Cadmium | 10 mg/t |
+| Cadmium ber. als Cd | 15 mg/t | 2 mg/kg |
 
-| ber. als Cd |
+| Chrom – Gesamt ber.als Cr | 150 mg/t | 20 mg/kg |
 
-| 9. | Chrom – Gesamt | 100 mg/t |
+| Cobalt ber. als Co | 150 mg/t | 20 mg/kg |
 
-| ber. als Cr |
+| Kupfer ber. als Cu | 150 mg/t | 20 mg/kg |
 
-| 11. | Kupfer | 100 mg/t |
+| Mangan ber. als Mn | 300 mg/t | 40 mg/kg |
 
-| ber. als Cu |
+| Nickel ber. als Ni | 150 mg/t | 20 mg/kg |
 
-| 13. | Nickel | 100 mg/t |
+| Quecksilber ber. als Hg | 3 mg/t | 0,4 mg/kg |
 
-| ber. als Ni |
+| Thallium ber. als Tl | 30 mg/t | 4 mg/kg |
 
-| 14. | Quecksilber | 10 mg/t |
+| Vanadium ber. als V | 150 mg/t | 20 mg/kg |
 
-| ber. als Hg |
+| Zink ber.als Zn | 300 mg/t | 40 mg/kg |
 
-| 16. | Vanadium | 100 mg/t |
+| Zinn ber. als Sn | 150 mg/t | 20 mg/kg |
 
-| ber. als V |
+| Sulfid ber. als S | 60 mg/t | 8 mg/kg |
 
-| 17. | Zink | 200 mg/t |
+| Extrahierbare. organisch gebundene Halogene EOX ber. als Cl c) | 30 mg/t | 4 mg/kg |
 
-| ber. als Zn |
+| Dioxine und Furane ber. als Toxizitätsäquivalente TE | 90 ng/t | 12 ng/kg |
 
-| 26. | Sulfid | 40 mg/t |
+- a) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Verbrennungskapazität für Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von nicht größer als 0,75 Masseprozent. Der mittlere Chloridgehalt des Abfalls wird bestimmt als Quotient aus dem Gesamtchloridausstoß über Abwasser, Verbrennungsgas und feste Rückstände einer Verbrennungsanlage gemäß § 1 Abs. 3 Z 2 innerhalb jener sieben Tage, die dem Probenahmetag vorausgegangen sind, und der in diesem Zeitraum von sieben Tagen verbrannten Menge an Abfall.
 
-| ber. als S |
+- b) Die Emissionsbegrenzung bezieht sich auf die mit dem Abwasser bei maximaler Verbrennungskapazität aus dem Wäscher von Verbrennungsgas abzuziehende Chloridmenge in Kilogramm. Sie gilt für die Verbrennung von Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von größer als 0,75 Masseprozent.
+
+- c) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.

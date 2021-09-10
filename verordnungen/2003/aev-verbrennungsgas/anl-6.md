@@ -1,89 +1,63 @@
-### Anhang F
+### Anlage F
 
-## Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 5 für
+## Anwendungsbereich der Regelungen betreffend Großfeuerungsanlagen
 
-## ANLAGEN ZUR VERBRENNUNG VON ABFALL
+Die Regelungen über Großfeuerungsanlagen sind auf folgende Tätigkeiten anzuwenden:
 
-## AUSGENOMMEN GEMISCHTER SIEDLUNGSABFALL
+- 1. Verbrennung von Brennstoffen in Anlagen mit einer Brennstoffwärmeleistung von 50 MW oder mehr (nur wenn diese Tätigkeit in Verbrennungsanlagen mit einer Brennstoffwärmeleistung von 50 MW oder mehr erfolgt).
 
-| I | II |
+- 2. Vergasung oder Verflüssigung von Kohle oder anderen Brennstoffen in Anlagen mit einer Brennstoffwärmeleistung von 20 MW oder mehr (nur wenn diese Tätigkeit unmittelbar mit einer Verbrennungsanlage verbunden ist).
 
-| a) | b) |
+- 3. Beseitigung oder Verwertung von Abfällen in Anlagen für die Mitverbrennung nicht gefährlicher Abfälle mit einer Kapazität von über 3 t pro Stunde oder in Anlagen für die Mitverbrennung gefährlicher Abfälle mit einer Kapazität von über 10 t pro Tag (nur wenn diese Tätigkeit in einer der unter Ziffer 1 erfassten Anlagen erfolgt).
 
-| 5. | Antimon | 60 mg/t | 8 mg/kg |
+In den Anwendungsbereich fallen insbesondere vorgelagerte und nachgelagerte Tätigkeiten, die unmittelbar mit den vorstehend genannten Tätigkeiten verbunden sind, wie angewandte Emissionsvermeidungs- und Emissionsminderungstechniken.
 
-| ber. als Sb |
+In den Anwendungsbereich fallen folgende Brennstoffe:
 
-| 6. | Arsen | 30 mg/t | 4 mg/kg |
+- – feste Brennstoffe (zB Steinkohle, Braunkohle, Torf);
 
-| ber. als As |
+- – Biomasse (im Sinne des Artikels 3 Absatz 31 der Richtlinie 2010/75/EU);
 
-| 7. | Blei | 30 mg/t | 4 mg/kg |
+- – flüssige Brennstoffe (zB Schweröl und Gasöl);
 
-| ber. als Pb |
+- – gasförmige Brennstoffe (zB Erdgas, wasserstoffhaltiges Gas und Synthesegas);
 
-| 8. | Cadmium | 15 mg/t | 2 mg/kg |
+- – industriespezifische Brennstoffe (zB Nebenprodukte aus der chemischen Industrie oder der Eisen- und Stahlindustrie);
 
-| ber. als Cd |
+- – Abfälle mit Ausnahme gemischter Siedlungsabfälle im Sinne des Artikels 3 Nummer 39 und anderer Abfälle gemäß Artikel 42 Absatz 2 Buchstabe a Ziffern ii und iii der Richtlinie 2010/75/EU.
 
-| 9. | Chrom – Gesamt | 150 mg/t | 20 mg/kg |
+Nicht in den Anwendungsbereich fällt:
 
-| ber.als Cr |
+- – die Verbrennung von Brennstoffen in Einheiten mit einer Brennstoffwärmeleistung von weniger als 15 MW;
 
-| 10. | Cobalt | 150 mg/t | 20 mg/kg |
+- – die Vergasung von Brennstoffen, wenn diese nicht unmittelbar mit der Verbrennung des entstehenden Synthesegases in Zusammenhang steht;
 
-| ber. als Co |
+- – die Vergasung von Brennstoffen und die anschließende Verbrennung von Synthesegas, wenn diese unmittelbar mit der Raffination von Mineralöl und Gas in Zusammenhang stehen;
 
-| 11. | Kupfer | 150 mg/t | 20 mg/kg |
+- – die vor- und nachgelagerten Tätigkeiten, die nicht unmittelbar mit Verbrennungs- oder Vergasungstätigkeiten in Zusammenhang stehen;
 
-| ber. als Cu |
+- – die Verbrennung in Nachverbrennungsanlagen;
 
-| 12. | Mangan | 300 mg/t | 40 mg/kg |
+- – die Verbrennung in Prozessöfen oder Prozessfeuerung;
 
-| ber. als Mn |
+- – Abfackeln;
 
-| 13. | Nickel | 150 mg/t | 20 mg/kg |
+- – die Verbrennung in Ablaugekesseln und Geruchsgaskesseln innerhalb von Anlagen zur Herstellung von Zellstoff und Papier (AEV Zellstoff und Papier, BGBl. II Nr. 62/2018);
 
-| ber. als Ni |
+- – die Verbrennung von Raffineriebrennstoffen am Standort der Raffinerie (AEV Erdölverarbeitung, BGBl. II Nr. 344/1997, der Fassung der Verordnung BGBl. II Nr. 128/2019);
 
-| 14. | Quecksilber | 3 mg/t | 0,4 mg/kg |
+- – die Beseitigung oder Verwertung von Abfällen in:
 
-| ber. als Hg |
+  - – Abfallverbrennungsanlagen (im Sinne des Artikels 3 Nummer 40 der Richtlinie 2010/75/EU),
 
-| 15. | Thallium | 30 mg/t | 4 mg/kg |
+  - – Abfallmitverbrennungsanlagen, in denen mehr als 40 % der freigesetzten Wärme mit gefährlichen Abfällen erzeugt werden,
 
-| ber. als Tl |
+  - – Abfallmitverbrennungsanlagen, in denen nur Abfälle verbrannt werden, es sei denn, diese Abfälle bestehen zumindest teilweise aus Biomasse im Sinne des Artikels 3 Nummer 31 Buchstabe b der Richtlinie 2010/75/EU.
 
-| 16. | Vanadium | 150 mg/t | 20 mg/kg |
+Eine Kombination aus
 
-| ber. als V |
+- – zwei oder mehr gesonderten Verbrennungsanlagen, deren Verbrennungsgase durch einen gemeinsamen Schornstein abgeleitet werden, oder
 
-| 17. | Zink | 300 mg/t | 40 mg/kg |
+- – aus gesonderten Verbrennungsanlagen, für die am oder nach dem 1. Juli 1987 erstmals eine Genehmigung erteilt wurde oder von deren Betreiber zu diesem Zeitpunkt oder danach ein vollständiger Genehmigungsantrag eingereicht wurde und die so konzipiert sind, dass ihre Verbrennungsgase unter Berücksichtigung technischer und wirtschaftlicher Faktoren nach dem Ermessen der zuständigen Behörde über einen gemeinsamen Schornstein abgeleitet werden könnten,
 
-| ber.als Zn |
-
-| 18. | Zinn | 150 mg/t | 20 mg/kg |
-
-| ber. als Sn |
-
-| 26. | Sulfid | 60 mg/t | 8 mg/kg |
-
-| ber. als S |
-
-| 30. | Extrahierbare. org. | 30 mg/t | 4 mg/kg |
-
-| geb. Halogene EOX |
-
-| ber. als Cl |
-
-| c) |
-
-| 32. | Dioxine und Furane | 90 ng/t | 12 ng/kg |
-
-| ber. als Toxizitätsäquivalente TE |
-
-- a) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Verbrennungskapazität für Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von nicht größer als 0,75 Masseprozent. Der mittlere Chloridgehalt des Abfalls wird bestimmt als Quotient aus dem Gesamtchloridausstoß über Abwasser, Verbrennungsgas und feste Rückstände einer Anlage gemäß § 1 Abs. 3 Z 5 innerhalb jener sieben Tage, die dem Probenahmetag (Anhang G, Z 1 und 2) vorausgegangen sind, und der in diesem Zeitraum von sieben Tagen verbrannten Menge an Abfall.
-
-- b) Die Emissionsbegrenzung bezieht sich auf die mit dem Abwasser bei maximaler Verbrennungskapazität aus dem Gaswäscher abzuziehende Chloridmenge in Kilogramm. Sie gilt für die Verbrennung von Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von größer als 0,75 Masseprozent.
-
-- c) Entsprechend Anhang A Fußnote o).
+gilt als eine einzige Verbrennungsanlage (Aggregationsregel). Für die Berechnung der Brennstoffwärmeleistung einer solchen Kombination werden die Kapazitäten aller einzelnen Verbrennungsanlagen mit einer Brennstoffwärmeleistung von mindestens 15 MW zusammenaddiert.
