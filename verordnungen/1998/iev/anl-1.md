@@ -14,7 +14,7 @@ Die in Klammern gesetzte Ziffernfolge nach einem Herkunftsbereich ist identisch 
 
 - 4. Kühlsysteme und Dampferzeuger, wenn halogenhaltige oder halogenabspaltende Biozide eingesetzt werden (4.1)
 
-- 5. Reinigung von Verbrennungsgas (4.2)
+- 5. Behandlung von Verbrennungsgas aus Kraftwerken, Abfallverbrennungsanlagen und Abfallmitverbrennungsanlagen (4.2)
 
 - 6. Waschprozesse von Textilien oder Teppichen unter Einsatz von halogenabspaltenden Wasch- oder Desinfektionsmitteln (4.5)
 
