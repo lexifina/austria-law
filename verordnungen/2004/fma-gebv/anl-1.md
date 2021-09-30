@@ -24,9 +24,9 @@
 
 | Bankwesengesetz und CRR (Capital Requirements Regulation – Verordnung (EU) Nr. 575/2013) | Euro |
 
-| I.B.1. | Erteilung der Konzession zum Betrieb von Bankgeschäften gemäß § 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 | 10 000 |
+| I.B.1. | Erteilung der Konzession zum Betrieb von Bankgeschäften gemäß § 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 | 10 000 |
 
-| I.B.2 | Erweiterung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 und 2 BWG) | 2 000 |
+| I.B.2. | Erweiterung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 und 2 BWG) | 2 000 |
 
 | I.B.3. | Bewilligung für die Überschreitung der Mandatsobergrenze für Geschäftsleiter gemäß § 5 Abs. 1 Z 9a BWG | 1 000 |
 
@@ -34,167 +34,167 @@
 
 | I.B.5. | Bewilligung für die Verschmelzung oder Vereinigung von Kreditinstituten oder in einem Mitgliedstaat zugelassenen CRR-Kreditinstituten (§ 1a Abs. 1 Z 1 BWG), bei denen zumindest eines der beteiligten Kreditinstitute oder CRR-Kreditinstitute ein Kreditinstitut gemäß § 1 Abs. 1 BWG ist (§ 21 Abs. 1 Z 1 BWG); Bewilligung für die Änderung der Rechtsform (§ 21 Abs. 1 Z 3 BWG); Bewilligung für die Errichtung von Zweigstellen in einem Drittland (§ 21 Abs. 1 Z 5 BWG); Bewilligung für die Spaltung von Kreditinstituten (§ 21 Abs. 1 Z 6 BWG); Bewilligung für die Verschmelzung oder Vereinigung mit Nichtbanken (§ 21 Abs. 1 Z 7 BWG) | 1 500 |
 
-| I.B.6 | Bewilligung für das Erreichen, Überschreiten oder Unterschreiten der Grenzen der Stimmrechte oder des Kapitals (§ 21 Abs. 1 Z 2 BWG); Bewilligung für die Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO (§ 21 Abs. 1 Z 8 BWG); Bewilligung für die Erweiterung des Geschäftsgegenstandes durch in Österreich zugelassene Kreditinstitute gemäß § 21 Abs. 1 Z 9 BWG | 500 |
+| I.B.6. | Bewilligung für das Erreichen, Überschreiten oder Unterschreiten der Grenzen der Stimmrechte oder des Kapitals (§ 21 Abs. 1 Z 2 BWG); Bewilligung für die Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO (§ 21 Abs. 1 Z 8 BWG); Bewilligung für die Erweiterung des Geschäftsgegenstandes durch in Österreich zugelassene Kreditinstitute gemäß § 21 Abs. 1 Z 9 BWG | 500 |
 
-| I.B.7 | Bewilligung für die Erstreckung der Frist zur Einreichung des Kapitalerhaltungsplans gemäß § 24a Abs. 1 BWG | 2 000 |
+| (Anm.: I.B.7. aufgehoben durch BGBl. II Nr. 409/2021) |
 
-| I.B.8 | Bewilligung des Kapitalerhaltungsplans gemäß § 24a Abs. 3 BWG | 3 000 |
+| I.B.8. | Bewilligung des Kapitalerhaltungsplans gemäß § 24a Abs. 3 BWG | 3 000 |
 
 | I.B.9. | Bewilligung für die Überschreitung der Mandatsobergrenze für Aufsichtsräte gemäß § 28a Abs. 5 Z 5 BWG | 1 000 |
 
-| I.B.10 | Bewilligung der Bildung eines Kreditinstitute-Verbundes (§ 30a Abs. 3 BWG) | 3 000 |
+| I.B.10. | Bewilligung der Bildung eines Kreditinstitute-Verbundes (§ 30a Abs. 3 BWG) | 3 000 |
 
-| I.B.11 | Bewilligung der Freistellung von gruppenangehörigen Kreditinstituten und Wertpapierfirmen gemäß Art. 7 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013, S. 1, auf institutsspezifischer Ebene (§ 30b BWG) | 3 000 |
+| I.B.11. | Bewilligung der Freistellung von gruppenangehörigen Kreditinstituten und Wertpapierfirmen gemäß Art. 7 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013, S. 1, auf institutsspezifischer Ebene (§ 30b BWG) | 3 000 |
 
-| I.B.12 | Bewilligung der Freistellung von gruppenangehörigen Kreditinstituten und Wertpapierfirmen und von Kreditinstituten und Wertpapierfirmen, die institutsbezogenen Sicherheitssystemen angehören, gemäß Art. 8 der Verordnung (EU) Nr. 575/2013 und der Überwachung als Liquiditätsgruppe (§ 30c BWG) | 3 000 |
+| I.B.12. | Bewilligung der Freistellung von gruppenangehörigen Kreditinstituten und Wertpapierfirmen und von Kreditinstituten und Wertpapierfirmen, die institutsbezogenen Sicherheitssystemen angehören, gemäß Art. 8 der Verordnung (EU) Nr. 575/2013 und der Überwachung als Liquiditätsgruppe (§ 30c BWG) | 3 000 |
 
-| I.B.13 | Feststellung, dass eine gemäß § 21a Abs. 1 BWG oder § 103e Z 2 BWG erteilte Bewilligung der Ermittlung der Bemessungsgrundlage für das Kreditrisiko gemäß Art. 107 Abs. 1 der Verordnung (EU) Nr. 575/2013 nach dem auf internen Beurteilungen basierenden Ansatz gemäß Art. 143 Abs. 1 der Verordnung (EU) Nr. 575/2013 entspricht (§ 103q Z 2 BWG) | 3 000 |
+| I.B.13. | Feststellung, dass eine gemäß § 21a Abs. 1 BWG oder § 103e Z 2 BWG erteilte Bewilligung der Ermittlung der Bemessungsgrundlage für das Kreditrisiko gemäß Art. 107 Abs. 1 der Verordnung (EU) Nr. 575/2013 nach dem auf internen Beurteilungen basierenden Ansatz gemäß Art. 143 Abs. 1 der Verordnung (EU) Nr. 575/2013 entspricht (§ 103q Z 2 BWG) | 3 000 |
 
-| I.B.14 | Bewilligung der Ausnahme von der Anwendung der Aufsichtsanforderungen auf das Mutterinstitut gemäß Art. 7 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.14. | Bewilligung der Ausnahme von der Anwendung der Aufsichtsanforderungen auf das Mutterinstitut gemäß Art. 7 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.15 | Bewilligung für die Ausnahme von der Anwendung der Liquiditätsanforderungen auf Einzelbasis gemäß Art. 8 Abs. 3 in Verbindung mit Art. 8 Abs. 1 der Verordnung (EU) Nr. 575/2013 (grenzüberschreitend) | 7 000 |
+| I.B.15. | Bewilligung für die Ausnahme von der Anwendung der Liquiditätsanforderungen auf Einzelbasis gemäß Art. 8 Abs. 3 in Verbindung mit Art. 8 Abs. 1 der Verordnung (EU) Nr. 575/2013 (grenzüberschreitend) | 7 000 |
 
-| I.B.16 | Bewilligung der gemeinsamen Anwendung der Kriterien des Teils 3, Titel II, Kapitel 3, Abschnitt 6 der Verordnung (EU) Nr. 575/2013 (auf internen Beurteilungen beruhender Ansatz, IRB-Ansatz) durch ein CRR-Mutterinstitut und seine Tochterunternehmen gemäß Art. 20 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 12 000 |
+| I.B.16. | Bewilligung der gemeinsamen Anwendung der Kriterien des Teils 3, Titel II, Kapitel 3, Abschnitt 6 der Verordnung (EU) Nr. 575/2013 (auf internen Beurteilungen beruhender Ansatz, IRB-Ansatz) durch ein CRR-Mutterinstitut und seine Tochterunternehmen gemäß Art. 20 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 12 000 |
 
-| I.B.17 | Bewilligung der gemeinsamen Anwendung der Kriterien der Art. 321 und 322 der Verordnung (EU) Nr. 575/2013 (fortgeschrittener Messansatz) durch Mutter und Töchter gemäß Art. 20 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 18 000 |
+| I.B.17. | Bewilligung der gemeinsamen Anwendung der Kriterien der Art. 321 und 322 der Verordnung (EU) Nr. 575/2013 (fortgeschrittener Messansatz) durch Mutter und Töchter gemäß Art. 20 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 18 000 |
 
-| I.B.18 | Bewilligung der Rückkehr zu einem weniger komplizierten Ansatz für das operationelle Risiko gemäß Art. 313 Abs. 3 lit. b der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.18. | Bewilligung der Rückkehr zu einem weniger komplizierten Ansatz für das operationelle Risiko gemäß Art. 313 Abs. 3 lit. b der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.19 | Bewilligung der Verwendung eines alternativen maßgeblichen Indikators für die Geschäftsfelder „Privatkundengeschäft“ und „Firmenkundengeschäft“ (Art. 312 Abs. 1 der Verordnung (EU) Nr. 575/2013) | 5 500 |
+| I.B.19. | Bewilligung der Verwendung eines alternativen maßgeblichen Indikators für die Geschäftsfelder „Privatkundengeschäft“ und „Firmenkundengeschäft“ (Art. 312 Abs. 1 der Verordnung (EU) Nr. 575/2013) | 5 500 |
 
-| I.B.20 | Bewilligung für die Ausnahme von der Anwendung der Anforderungen auf der Ebene der zusammengefassten Liquiditätsuntergruppe gemäß Art. 8 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.20. | Bewilligung für die Ausnahme von der Anwendung der Anforderungen auf der Ebene der zusammengefassten Liquiditätsuntergruppe gemäß Art. 8 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.21 | Bewilligung der Einbeziehung von Tochterunternehmen in die Berechnung der Aufsichtsanforderungen durch Mutterinstitute auf Einzelbasis gemäß Art. 9 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.21. | Bewilligung der Einbeziehung von Tochterunternehmen in die Berechnung der Aufsichtsanforderungen durch Mutterinstitute auf Einzelbasis gemäß Art. 9 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.22 | Bewilligung für die Ausnahme der Zentralorganisation auf Einzelbasis von den Anforderungen gemäß den Teilen 2 bis 8 der Verordnung (EU) Nr. 575/2013 gemäß Art. 10 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.22. | Bewilligung für die Ausnahme der Zentralorganisation auf Einzelbasis von den Anforderungen gemäß den Teilen 2 bis 8 der Verordnung (EU) Nr. 575/2013 gemäß Art. 10 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.23 | Bewilligung für die Ausnahme von der Anwendung der Eigenmittelanforderungen auf konsolidierter Basis für Wertpapierfirmengruppen gemäß Art. 15 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.23. | Bewilligung für die Ausnahme von der Anwendung der Eigenmittelanforderungen auf konsolidierter Basis für Wertpapierfirmengruppen gemäß Art. 15 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.24 | Bewilligung für die anteilmäßige Konsolidierung gemäß Art. 18 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| (Anm.: I.B.24. aufgehoben durch BGBl. II Nr. 409/2021) |
 
-| I.B.25 | Bewilligung für die Nichteinbeziehung von Unternehmen in die Konsolidierung gemäß Art. 19 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.25. | Bewilligung für die Nichteinbeziehung von Unternehmen in die Konsolidierung gemäß Art. 19 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.26 | Bewilligung für die Einstufung von Instrumenten als hartes Kernkapital gemäß Art. 26 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.26. | Bewilligung für die Einstufung von Instrumenten als hartes Kernkapital gemäß Art. 26 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.27 | Bewilligung für die Einstufung von im Notfall gezeichneten Kapitalinstrumenten als hartes Kernkapital gemäß Art. 31 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.27. | Bewilligung für die Einstufung von im Notfall gezeichneten Kapitalinstrumenten als hartes Kernkapital gemäß Art. 31 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.28 | Bewilligung für die Verringerung der Abzüge aus Vermögenswerten aus Pensionsfonds mit Leistungszusage gemäß Art. 41 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013 | 1 500 |
+| I.B.28. | Bewilligung für die Verringerung der Abzüge aus Vermögenswerten aus Pensionsfonds mit Leistungszusage gemäß Art. 41 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013 | 1 500 |
 
-| I.B.29 | Bewilligung für die Ausnahme vom Abzugserfordernis im Falle von Konsolidierung oder zusätzlicher Beaufsichtigung gemäß Art. 49 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.29. | Bewilligung für die Ausnahme vom Abzugserfordernis im Falle von Konsolidierung oder zusätzlicher Beaufsichtigung gemäß Art. 49 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.30 | Bewilligung für die Ausnahme vom Abzugserfordernis im Falle von institutsbezogenen Sicherungssystemen gemäß Art. 49 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.30. | Bewilligung für die Ausnahme vom Abzugserfordernis im Falle von institutsbezogenen Sicherungssystemen gemäß Art. 49 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.31 | Bewilligung für die Einstufung von Kapitalinstrumenten als Instrumente des harten Kernkapitals, des zusätzlichen Kernkapitals oder des Ergänzungskapitals gemäß Art. 73 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.31. | Bewilligung für die Einstufung von Kapitalinstrumenten als Instrumente des harten Kernkapitals, des zusätzlichen Kernkapitals oder des Ergänzungskapitals gemäß Art. 73 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.32 | Bewilligung für die konservative Schätzung der Risikoposition aus in Indizes enthaltenen Kapitalinstrumenten gemäß Art. 76 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.32. | Bewilligung für die konservative Schätzung der Risikoposition aus in Indizes enthaltenen Kapitalinstrumenten gemäß Art. 76 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.33 | Bewilligung für Handlungen gemäß Art. 77 in Verbindung mit Art. 78 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.33. | Bewilligung für Handlungen gemäß Art. 77 in Verbindung mit Art. 78 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.34 | Bewilligung für die befristete Ausnahme vom Abzug von Eigenmitteln im Falle einer finanziellen Stützungsaktion für die Sanierung und Rettung eines Unternehmens gemäß Art. 79 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.34. | Bewilligung für die befristete Ausnahme vom Abzug von Eigenmitteln im Falle einer finanziellen Stützungsaktion für die Sanierung und Rettung eines Unternehmens gemäß Art. 79 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.35 | Bewilligung für die Einstufung eines qualifizierten Instruments einer Zweckgesellschaft als Eigenmittelinstrument gemäß Art. 83 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.35. | Bewilligung für die Einstufung eines qualifizierten Instruments einer Zweckgesellschaft als Eigenmittelinstrument gemäß Art. 83 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.36 | Bewilligung für die Ausnahme einer Mutterfinanzholdinggesellschaft von der Anwendung der Regelungen zu Minderheitsbeteiligungen gemäß Art. 84 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.36. | Bewilligung für die Ausnahme einer Mutterfinanzholdinggesellschaft von der Anwendung der Regelungen zu Minderheitsbeteiligungen gemäß Art. 84 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.37 | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb einer Kreditinstitutsgruppe gemäß Art. 113 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.37. | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb einer Kreditinstitutsgruppe gemäß Art. 113 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.38 | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.38. | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.39 | Bewilligung der Verwendung interner Modelle für die Berechnung des vollständig angepassten Risikopositionswerts (Art. 221 Abs. 1 der Verordnung (EU) Nr. 575/2013); sowie für Lombardgeschäfte (Art. 221 Abs. 2 der Verordnung (EU) Nr. 575/2013) | 5 500 |
+| I.B.39. | Bewilligung der Verwendung interner Modelle für die Berechnung des vollständig angepassten Risikopositionswerts (Art. 221 Abs. 1 der Verordnung (EU) Nr. 575/2013); sowie für Lombardgeschäfte (Art. 221 Abs. 2 der Verordnung (EU) Nr. 575/2013) | 5 500 |
 
-| I.B.40 | Bewilligung der Verwendung eigener Volatilitätsschätzungen für Sicherheiten und Forderungen (Art. 225 Abs. 1 der Verordnung (EU) Nr. 575/2013) | 5 500 |
+| I.B.40. | Bewilligung der Verwendung eigener Volatilitätsschätzungen für Sicherheiten und Forderungen (Art. 225 Abs. 1 der Verordnung (EU) Nr. 575/2013) | 5 500 |
 
-| I.B.41 | Bewilligung der Berechnung der risikogewichteten Positionsbeträge anhand des auf internen Beurteilungen basierenden Ansatzes (IRB-Ansatz) gemäß Art. 143 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 6 000 |
+| I.B.41. | Bewilligung der Berechnung der risikogewichteten Positionsbeträge anhand des auf internen Beurteilungen basierenden Ansatzes (IRB-Ansatz) gemäß Art. 143 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 6 000 |
 
-| I.B.42 | Bewilligung wesentlicher Änderungen im gemäß Art. 143 Abs. 1 Verordnung (EU) Nr. 575/2013 genehmigten, auf internen Beurteilungen basierenden Ansatz oder in dessen Anwendung (Art. 143 Abs. 3 der Verordnung EU Nr. 575/2013) | 4 000 |
+| I.B.42. | Bewilligung wesentlicher Änderungen im gemäß Art. 143 Abs. 1 Verordnung (EU) Nr. 575/2013 genehmigten, auf internen Beurteilungen basierenden Ansatz oder in dessen Anwendung (Art. 143 Abs. 3 der Verordnung EU Nr. 575/2013) | 4 000 |
 
-| I.B.43 | Bewilligung des Übergangs vom auf internen Beurteilungen basierenden Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013 auf den Kreditrisiko-Standardansatz gemäß Teil 3, Titel II, Kapitel 2 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013) | 2 000 |
+| I.B.43. | Bewilligung des Übergangs vom auf internen Beurteilungen basierenden Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013 auf den Kreditrisiko-Standardansatz gemäß Teil 3, Titel II, Kapitel 2 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013) | 2 000 |
 
-| I.B.44 | Bewilligung der Beendigung der Verwendung von eigenen Schätzungen der Verlustquote und der Umrechnungsfaktoren gemäß Art. 151 Abs. 9 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 2 lit. b der Verordnung (EU) Nr. 575/2013) | 2 000 |
+| I.B.44. | Bewilligung der Beendigung der Verwendung von eigenen Schätzungen der Verlustquote und der Umrechnungsfaktoren gemäß Art. 151 Abs. 9 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 2 lit. b der Verordnung (EU) Nr. 575/2013) | 2 000 |
 
-| I.B.45 | Bewilligung für eine dauerhafte Teilanwendung des Standardansatzes gemäß Art. 150 Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.45. | Bewilligung für eine dauerhafte Teilanwendung des Standardansatzes gemäß Art. 150 Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.46 | Bewilligung für die Berechnung der risikogewichteten Positionsbeträge für das Kreditrisiko nach dem Ansatz nach Art. 155 Abs. 3 gemäß Art. 151 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.46. | Bewilligung für die Berechnung der risikogewichteten Positionsbeträge für das Kreditrisiko nach dem Ansatz nach Art. 155 Abs. 3 gemäß Art. 151 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.47 | Bewilligung für die Berechnung der risikogewichteten Positionsbeträge für das Kreditrisiko nach dem Ansatz nach Art. 155 Abs. 4 gemäß Art. 151 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.47. | Bewilligung für die Berechnung der risikogewichteten Positionsbeträge für das Kreditrisiko nach dem Ansatz nach Art. 155 Abs. 4 gemäß Art. 151 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.48 | Bewilligung für die Befreiung von der Berechnung und Anerkennung risikogewichteter Positionsbeträge für das Verwässerungsrisikos gemäß Art. 157 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.48. | Bewilligung für die Befreiung von der Berechnung und Anerkennung risikogewichteter Positionsbeträge für das Verwässerungsrisikos gemäß Art. 157 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.49 | Bewilligung der Anerkennung einer Besicherung ohne Sicherheitsleistung durch Anpassung der Ausfallswahrscheinlichkeit (PD) oder der Verlustquote bei Ausfall (LGD) gemäß Art. 161 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.49. | Bewilligung der Anerkennung einer Besicherung ohne Sicherheitsleistung durch Anpassung der Ausfallswahrscheinlichkeit (PD) oder der Verlustquote bei Ausfall (LGD) gemäß Art. 161 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.50 | Bewilligung der Anerkennung einer Absicherung ohne Sicherheitsleistung zur Unterlegung einer einzelnen Risikoposition oder eines Risikopositionen-Pools durch Anpassung der PD- oder LGD-Schätzungen gemäß Art. 164 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.50. | Bewilligung der Anerkennung einer Absicherung ohne Sicherheitsleistung zur Unterlegung einer einzelnen Risikoposition oder eines Risikopositionen-Pools durch Anpassung der PD- oder LGD-Schätzungen gemäß Art. 164 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.51 | Bewilligung für die Verwendung von Sachsicherheiten im auf internen Beurteilungen basierten Ansatz als Sicherheit gemäß Art. 199 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.51. | Bewilligung für die Verwendung von Sachsicherheiten im auf internen Beurteilungen basierten Ansatz als Sicherheit gemäß Art. 199 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.52 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (traditionelle Verbriefungen), gemäß Art. 243 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.52. | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (traditionelle Verbriefungen), gemäß Art. 243 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.53 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (synthetische Verbriefungen), gemäß Art. 244 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.53. | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (synthetische Verbriefungen), gemäß Art. 244 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.54 | Bewilligung für die Bestimmung des Umrechnungsfaktors bei Verbriefungen mit vorzeitiger Rückzahlungsklausel (Mengengeschäft) gemäß Art. 256 Abs. 7 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.54. | Bewilligung für die Bestimmung des Umrechnungsfaktors bei Verbriefungen mit vorzeitiger Rückzahlungsklausel (Mengengeschäft) gemäß Art. 256 Abs. 7 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.55 | Bewilligung für die Verwendung des aufsichtlichen Formelansatzes für Institute, die keine Originatoren sind, gemäß Art. 259 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.55. | Bewilligung für die Verwendung des aufsichtlichen Formelansatzes für Institute, die keine Originatoren sind, gemäß Art. 259 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.56 | Bewilligung der Verwendung des internen Bemessungsansatzes gemäß Art. 259 Abs. 1 lit. c der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.56. | Bewilligung der Verwendung des internen Bemessungsansatzes gemäß Art. 259 Abs. 1 lit. c der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.57 | Bewilligung der Berechnung des Risikogewichts einer unbeurteilten Position in einem besicherten Geldmarktpapierprogramm (ABCP-Programm) gemäß Art. 259 Abs. 1 lit. e der Verordnung (EU) Nr. 575/2013 (EU) | 2 000 |
+| I.B.57. | Bewilligung der Berechnung des Risikogewichts einer unbeurteilten Position in einem besicherten Geldmarktpapierprogramm (ABCP-Programm) gemäß Art. 259 Abs. 1 lit. e der Verordnung (EU) Nr. 575/2013 (EU) | 2 000 |
 
-| I.B.58 | Bewilligung für die Rückkehr zu anderen Methoden für ein Institut, dem die Verwendung des internen Bemessungsansatzes gestattet wurde, gemäß Art. 259 Abs. 5 lit. b der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.58. | Bewilligung für die Rückkehr zu anderen Methoden für ein Institut, dem die Verwendung des internen Bemessungsansatzes gestattet wurde, gemäß Art. 259 Abs. 5 lit. b der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.59 | Bewilligung für die Verwendung des vereinfachten aufsichtlichen Formelansatzes bei Verbriefungen (Mengengeschäft) gemäß Art. 262 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.59. | Bewilligung für die Verwendung des vereinfachten aufsichtlichen Formelansatzes bei Verbriefungen (Mengengeschäft) gemäß Art. 262 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.60 | Bewilligung für die vorübergehende alternative Methode zur Berechnung von risikogewichteten Positionsbeträgen für die verbrieften Risikopositionen im Rahmen von Liquiditätsfazilitäten gemäß Art. 263 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.60. | Bewilligung für die vorübergehende alternative Methode zur Berechnung von risikogewichteten Positionsbeträgen für die verbrieften Risikopositionen im Rahmen von Liquiditätsfazilitäten gemäß Art. 263 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.61 | Bewilligung der auf einem internen Modell beruhenden Methode (IMM) zur Berechnung des Risikopositionswerts gemäß Art. 283 Abs. 1 der Verordnung (EU) Nr. 575/2013) | 6 000 |
+| I.B.61. | Bewilligung der auf einem internen Modell beruhenden Methode (IMM) zur Berechnung des Risikopositionswerts gemäß Art. 283 Abs. 1 der Verordnung (EU) Nr. 575/2013) | 6 000 |
 
-| I.B.62 | Bewilligung der Beendung der Verwendung des gemäß Art. 283 Abs. 1 und 2 der Verordnung (EU) Nr. 575/2013 genehmigten IMM gemäß Art. 283 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.62. | Bewilligung der Beendung der Verwendung des gemäß Art. 283 Abs. 1 und 2 der Verordnung (EU) Nr. 575/2013 genehmigten IMM gemäß Art. 283 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.63 | Bewilligung für die alternative Behandlung von Handelsrisikopositionen und Beiträgen zum Ausfallfonds einer zentralen Gegenpartei (ZGP) gemäß Art. 311 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.63. | Bewilligung für die alternative Behandlung von Handelsrisikopositionen und Beiträgen zum Ausfallfonds einer zentralen Gegenpartei (ZGP) gemäß Art. 311 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.64 | Bewilligung der Berechnung des Mindesteigenmittelerfordernisses für das operationelle Risiko nach dem fortgeschrittenen Ansatz gemäß Teil 3, Titel III, Kapitel 4 der Verordnung (EU) Nr. 575/2013 durch ein Kreditinstitut gemäß Art. 312 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 12 000 |
+| I.B.64. | Bewilligung der Berechnung des Mindesteigenmittelerfordernisses für das operationelle Risiko nach dem fortgeschrittenen Ansatz gemäß Teil 3, Titel III, Kapitel 4 der Verordnung (EU) Nr. 575/2013 durch ein Kreditinstitut gemäß Art. 312 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 12 000 |
 
-| I.B.65 | Bewilligung wesentlicher Änderungen im gemäß Art. 312 Abs. 2 der Verordnung (EU) Nr. 575/2013 genehmigten fortgeschrittenen Ansatz gemäß Art. 312 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.65. | Bewilligung wesentlicher Änderungen im gemäß Art. 312 Abs. 2 der Verordnung (EU) Nr. 575/2013 genehmigten fortgeschrittenen Ansatz gemäß Art. 312 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.66 | Bewilligung für die modifizierte Berechnung des Basisindikatoransatzes gemäß Art. 315 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.66. | Bewilligung für die modifizierte Berechnung des Basisindikatoransatzes gemäß Art. 315 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.67 | Bewilligung für die modifizierte Berechnung des Standardansatzes gemäß Art. 317 Abs. 4 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.67. | Bewilligung für die modifizierte Berechnung des Standardansatzes gemäß Art. 317 Abs. 4 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.68 | Bewilligung der Aufrechnung von Positionen innerhalb der Institutsgruppe auf konsolidierter Basis gemäß Art. 325 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.68. | Bewilligung der Aufrechnung von Positionen innerhalb der Institutsgruppe auf konsolidierter Basis gemäß Art. 325 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.69 | Bewilligung für die eigenständige Berechnung des Delta-Faktors im Rahmen von Optionen und Optionsscheinen gemäß Art. 329 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.69. | Bewilligung für die eigenständige Berechnung des Delta-Faktors im Rahmen von Optionen und Optionsscheinen gemäß Art. 329 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.70 | Bewilligung für die Verwendung von Sensitivitätsmodellen betreffend das Zinsrisiko von Derivaten gemäß Art. 331 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.70. | Bewilligung für die Verwendung von Sensitivitätsmodellen betreffend das Zinsrisiko von Derivaten gemäß Art. 331 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.71 | Bewilligung des Ausschlusses bestimmter Positionen bei der Berechnung der offenen Netto-Fremdwährungspositionen gemäß Art. 352 Abs. 2 der Verordnung (EU) Nr. 575/2013 sowie sämtlicher Änderungen der Bedingungen für ihren Ausschluss | 2 000 |
+| I.B.71. | Bewilligung des Ausschlusses bestimmter Positionen bei der Berechnung der offenen Netto-Fremdwährungspositionen gemäß Art. 352 Abs. 2 der Verordnung (EU) Nr. 575/2013 sowie sämtlicher Änderungen der Bedingungen für ihren Ausschluss | 2 000 |
 
-| I.B.72 | Bewilligung der Nullgewichtung bei perfekt positiv korrelierenden Währungen gemäß Art. 354 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.72. | Bewilligung der Nullgewichtung bei perfekt positiv korrelierenden Währungen gemäß Art. 354 Abs. 6 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.73 | Bewilligung der Berechnung der Eigenmittelanforderungen für Risikokategorien mit Hilfe eines internen Modells gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 6 000 |
+| I.B.73. | Bewilligung der Berechnung der Eigenmittelanforderungen für Risikokategorien mit Hilfe eines internen Modells gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 6 000 |
 
-| I.B.74 | Bewilligung wesentlicher Änderungen im gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 genehmigten internen Modell gemäß Art. 363 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.74. | Bewilligung wesentlicher Änderungen im gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 genehmigten internen Modell gemäß Art. 363 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.75 | Bewilligung für die Berechnung der Eigenmittelanforderung für das Risiko in Zusammenhang mit der Anpassung der Kreditbewertung (CVA-Risiko) für die Nicht-IMM-Netting-Sätze gemäß Art. 383 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
+| I.B.75. | Bewilligung für die Berechnung der Eigenmittelanforderung für das Risiko in Zusammenhang mit der Anpassung der Kreditbewertung (CVA-Risiko) für die Nicht-IMM-Netting-Sätze gemäß Art. 383 Abs. 4 der Verordnung (EU) Nr. 575/2013 | 4 000 |
 
-| I.B.76 | Bewilligung für die alternative Berechnung der Eigenmittelanforderung für das CVA-Risiko gemäß Art. 385 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.76. | Bewilligung für die alternative Berechnung der Eigenmittelanforderung für das CVA-Risiko gemäß Art. 385 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.77 | Bewilligung der Überschreitung der Großkreditobergrenze nach Art. 395 Abs. 1 gemäß Art. 396 Abs. 1 Unterabs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.77. | Bewilligung der Überschreitung der Großkreditobergrenze nach Art. 395 Abs. 1 gemäß Art. 396 Abs. 1 Unterabs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.78 | Bewilligung für die Überschreitung der Obergrenze von 100% in Bezug auf die anrechenbaren Eigenmittel des Instituts gemäß Art. 396 Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.78. | Bewilligung für die Überschreitung der Obergrenze von 100% in Bezug auf die anrechenbaren Eigenmittel des Instituts gemäß Art. 396 Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.79 | Bewilligung für die Berücksichtigung der Wirkung von Finanzsicherheiten auf die Berechnung des Risikopositionswerts für die Zwecke von Art. 395 Abs. 1 gemäß Art. 401 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.79. | Bewilligung für die Berücksichtigung der Wirkung von Finanzsicherheiten auf die Berechnung des Risikopositionswerts für die Zwecke von Art. 395 Abs. 1 gemäß Art. 401 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.80 | Bewilligung für die weniger häufigen Meldungen der Liquiditätspositionen gemäß Art. 414 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.80. | Bewilligung für die weniger häufigen Meldungen der Liquiditätspositionen gemäß Art. 414 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.81 | Bewilligung für die Ansetzung eines niedrigeren Abfluss-Prozentsatzes gemäß Art. 422 Abs. 8 oder 9 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.81. | Bewilligung für die Ansetzung eines niedrigeren Abfluss-Prozentsatzes gemäß Art. 422 Abs. 8 oder 9 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.82 | Bewilligung für die Ausnahme von der Regelung für die Begrenzung der Zuflüsse auf 75% der Liquiditätsabflüsse gemäß Art. 425 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.82. | Bewilligung für die Ausnahme von der Regelung für die Begrenzung der Zuflüsse auf 75% der Liquiditätsabflüsse gemäß Art. 425 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.83 | Bewilligung für die Ansetzung höherer Zuflüsse für Kredit- und Liquiditätsfazilitäten gemäß Art. 425 Abs. 4 und 5 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.83. | Bewilligung für die Ansetzung höherer Zuflüsse für Kredit- und Liquiditätsfazilitäten gemäß Art. 425 Abs. 4 und 5 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.84 | Bewilligung für die Berechnung der Verschuldensquote zum Quartalsende gemäß Art. 499 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.B.84. | Bewilligung für die Berechnung der Verschuldensquote zum Quartalsende gemäß Art. 499 Abs. 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 
-| I.B.85 | Bewilligung für die alternative Einhaltung der Eigenmittelerfordernisse im Rahmen der Basel-I-Untergrenze gemäß Art. 500 Abs. 2 und 3 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.85. | Bewilligung für die alternative Einhaltung der Eigenmittelerfordernisse im Rahmen der Basel-I-Untergrenze gemäß Art. 500 Abs. 2 und 3 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
-| I.B.86 | Bewilligung für die Ausnahme von den Anforderungen nach Art. 500 Abs. 1 lit. b Eigenmittelerfordernisse im Rahmen der Basel-I-Untergrenze gemäß Art. 500 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 3 000 |
+| I.B.86. | Bewilligung für die Ausnahme von den Anforderungen nach Art. 500 Abs. 1 lit. b Eigenmittelerfordernisse im Rahmen der Basel-I-Untergrenze gemäß Art. 500 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 3 000 |
 
 | I.B.87. | Bewilligung des Austritts eines Mitgliedes des Kreditinstitute-Verbundes aus dem Kreditinstitute-Verbund (§ 30a Abs. 5a BWG) | 3 000 |
 
@@ -205,6 +205,34 @@
 | I.B.90. | Bewilligung einer Ausnahme von der Anforderung zur Leitung der Risikomanagementabteilung durch eine eigens für diese Funktion zuständige Führungskraft gemäß § 39 Abs. 5 BWG | 1 500 |
 
 | I.B.91. | Bewilligung einer Ausnahme von der Anforderung zur Einrichtung einer eigenen internen Revision gemäß § 42 Abs. 6 BWG | 1 000 |
+
+| I.B.92. | Vorschlag auf Zulassung zur Aufnahme der Tätigkeit als CRR-Kreditinstitut (§ 1a Abs. 1 Z 1 BWG) gemäß § 4 Abs. 1 BWG im Rahmen des Verfahrens gemäß Art. 14 der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82 | 10 000 |
+
+| I.B.93. | Vorschlag auf Zulassung zur Aufnahme weiterer Tätigkeiten gemäß § 1 Abs. 1 BWG durch ein zugelassenes CRR-Kreditinstitut (§ 1a Abs. 1 Z 1 BWG) gemäß § 4 Abs. 1 und 2 BWG im Rahmen des Verfahrens gemäß Art. 14 der Verordnung (EU) Nr. 1024/2013 | 2 000 |
+
+| I.B.94. | Erteilung der Konzession für eine Finanzholdinggesellschaft oder gemischte Finanzholdinggesellschaft gemäß § 7b Abs. 1 BWG | 3 000 |
+
+| I.B.95. | Befreiung von der Konzessionspflicht von Finanzholdinggesellschaften und gemischten Finanzholdinggesellschaften gemäß § 7b Abs. 6 BWG | 1 000 |
+
+| I.B.96. | Prüfung der Errichtung einer Zweigstelle in einem anderen Mitgliedstaat durch ein Kreditinstitut gemäß § 10 Abs. 3 BWG | 500 |
+
+| I.B.97. | Prüfung der Errichtung einer Zweigstelle in einem anderen Mitgliedstaat durch ein CRR-Finanzinstitut gemäß § 13a Abs. 4 BWG | 500 |
+
+| I.B.98. | Prüfung der Errichtung einer Zweigstelle in einem anderen Mitgliedstaat durch ein Tochterunternehmen eines österreichischen CRR-Finanzinstitutes gemäß § 14 Abs. 3 BWG | 500 |
+
+| I.B.99. | Genehmigung von Abweichungen von Art. 12 Abs. 1 Buchstabe b Z ii und iii der Delegierten Verordnung (EU) 2015/61 zur Ergänzung der Verordnung (EU) Nr. 575/2013 in Bezug auf die Liquiditätsdeckungsanforderung an Kreditinstitute, ABl. Nr. L 11 vom 17.01.2015 S. 1, in der Fassung der Delegierten Verordnung (EU) 2018/1620, ABl. Nr. L 271 vom 30.10.2018 S. 10, im Falle von Kreditinstituten, die laut ihrer Gründungsurkunde aus Gründen der Glaubenslehre keine zinsbringenden Aktiva halten dürfen, gemäß Art. 12 Abs. 3 der Delegierten Verordnung (EU) 2015/61 | 1 000 |
+
+| I.B.100. | Erlaubnis, den Betrag der stabilen Privatkundeneinlagen, die nach Art. 6 Abs. 1 der Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, in der Fassung der Berichtigung ABl. Nr. L 309 vom 30.10.2014 S. 37, bis zu einem Höchstwert von 100 000 Euro durch ein Einlagensicherungssystem im Sinne der genannten Richtlinie gedeckt sind, mit 3% zu multiplizieren, gemäß Art. 24 Abs. 4 der Delegierten Verordnung (EU) 2015/61 | 4 000 |
+
+| I.B.101 | Erlaubnis, den Betrag der stabilen Privatkundeneinlagen, die durch ein gleichwertiges Einlagensicherungssystem in einem Drittland gedeckt sind, wenn das Drittland dies erlaubt, mit 3% zu multiplizieren, gemäß Art. 24 Abs. 6 der Delegierten Verordnung (EU) 2015/61 | 4 000 |
+
+| I.B.102. | Erlaubnis zur Aufrechnung von mit Zuflüssen einhergehenden Abflüssen gemäß Art. 26 der Delegierten Verordnung (EU) 2015/61 | 2 000 |
+
+| I.B.103. | Genehmigung der Anwendung einer niedrigeren Abflussrate bei nicht in Anspruch genommenen Kredit- oder Liquiditätsfazilitäten gemäß Art. 29 Abs. 1 der Delegierten Verordnung (EU) 2015/61 | 1 000 |
+
+| I.B.104. | Genehmigung einer Ausnahme von der Obergrenze für Zuflüsse gemäß Art. 33 Abs. 2, 3 oder 4 der Delegierten Verordnung (EU) 2015/61 | 1 000 |
+
+| I.B.105. | Genehmigung der Anwendung einer höheren Zuflussrate bei nicht in Anspruch genommenen Kredit- oder Liquiditätsfazilitäten gemäß Art. 34 Abs. 1 oder 3 der Delegierten Verordnung (EU) 2015/61 | 1 000 |
 
 | Bausparkassengesetz | Euro |
 
@@ -478,7 +506,7 @@
 
 | Investmentfondsgesetz 2011 | Euro |
 
-| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 | 10 000 |
+| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 | 10 000 |
 
 | III.C.2. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) | 2 000 |
 
@@ -504,7 +532,7 @@
 
 | III.C.13. | Bewilligung der Beendigung der Verwaltung eines OGAW durch Übertragung oder Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) | 250 |
 
-| III.C.14. | Bewilligung der Master-Feeder-Struktur (§ 95 Abs. 1 InvFG 2011) | 1 250 |
+| III.C.14 | Bewilligung der Master-Feeder-Struktur (§ 95 Abs. 1 InvFG 2011) | 1 500 |
 
 | III.C.15. | Bewilligung der Anlage des Vermögens eines Feeder-OGAW in Anteile eines anderen Master-OGAW im Falle einer Abwicklung des Master-OGAW (§ 101 Abs. 1 Z 1 InvFG 2011) | 1 250 |
 
