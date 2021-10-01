@@ -104,7 +104,7 @@ Die Schülerin/der Schüler kann
 
 Argumentieren und Urteilen
 
-Die Schülerin/der Schüler kann
+Die –Schülerin/der Schüler kann
 
 - – moralische und ethische Grundkonzepte darstellen, ihre historischen und kulturellen Zusammenhänge verstehen.
 
@@ -214,7 +214,7 @@ Bereich Geschichte
 
 - – unterschiedliche Herrschaftsformen und Führungsstrukturen beschreiben und ihre Auswirkungen auf Individuum und Gesellschaft erörtern;
 
-- – die Ursachen, die zur Entstehung von modernen Staaten und supranationalen Gebilden geführt haben erklären;
+- – die Ursachen, die zur Entstehung von modernen Staaten und supranationalen Gebilden geführt haben, erklären;
 
 - – historische Geschlechterrollen, Lebenssituationen und Familienmodelle als solche begreifen und ihre Hintergründe und Entwicklungen beschreiben;
 
@@ -246,7 +246,7 @@ Zeitalter des Imperialismus, Europäisierung der Welt.
 
 Politische Bildung:
 
-Politische Parteien und deren ideologischen Grundsätze, Wertevorstellungen und Wertekonflikte, Politische Willensbildung in der Demokratie, Funktionen der Parteien in der Demokratie, direkte und indirekte Demokratie, Nutzung medialer Möglichkeiten der Partizipation, Parlamentarismus und politische Debatte, Wahlen, Interessenvertretungen, Alternativbewegungen, Lobbyismus, Populismus und Politik, Medien.
+Politische Parteien und deren ideologische Grundsätze, Wertevorstellungen und Wertekonflikte, Politische Willensbildung in der Demokratie, Funktionen der Parteien in der Demokratie, direkte und indirekte Demokratie, Nutzung medialer Möglichkeiten der Partizipation, Parlamentarismus und politische Debatte, Wahlen, Interessenvertretungen, Alternativbewegungen, Lobbyismus, Populismus und Politik, Medien.
 
 4. Semester – Kompetenzmodul 4:
 
@@ -286,13 +286,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Politische Bildung
 
-- – die Entstehung und Entwicklung der europäischen Union, ihre Institutionen und Zuständigkeiten erklären und reflektieren;
+- – die Entstehung und Entwicklung der Europäischen Union, ihre Institutionen und Zuständigkeiten erklären und reflektieren;
 
-- – die Bedeutung der europäischen Union für Österreich beschreiben und analysieren;
+- – die Bedeutung der Europäischen Union für Österreich beschreiben und analysieren;
 
 - – wesentliche Konvergenzen und Divergenzen europäischer Staaten und Regionen identifizieren sowie ergriffene Entwicklungs- und Lösungskonzepte nennen;
 
-- – als verantwortungsvolle EU-Bürgerinnen und -Bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
+- – als verantwortungsvolle Unionsbürgerinnen und -bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
 
 - – sich für Menschen- und Minderheitenrechte begründet einsetzen;
 
@@ -318,7 +318,7 @@ Bereich Recht
 
 Politische Bildung:
 
-Europäisches Parlament, Europa-Wahl, Europäische Parteien, EU-Einigungsprozess und Erweiterung, Menschenrechte, Freiheits- und Bürgerechte, Rassismus, Fundamentalismus, Medien.
+Europäisches Parlament, Wahlen zum Parlament der Europäischen Union, Europäische Parteien, Einigungsprozess und Erweiterung der Europäischen Union, Menschenrechte, Freiheits- und Bürgerechte, Rassismus, Fundamentalismus, Medien.
 
 Recht:
 
@@ -420,9 +420,11 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
 
 Kommunikation auf verschiedenen Sprachebenen, Sprechen in Standardsprache, Darstellung von einfachen Sachverhalten, einfaches Präsentieren, freies Sprechen und Erzählen, gendersensible Formulierung.
 
@@ -498,15 +500,21 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Fragetechniken.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Fragetechniken.
 
 Grundlagen der Rhetorik wie Sprech- und Redetechnik, Präsentationsarten, Aufbau und Inhalt einer Präsentation, Auswahl und Einsatz von Präsentationsmedien.
 
 Lesen:
 
-Lesetraining, Steigerung des Textverständnisses, Rezeption von Sach- und Gebrauchstexten sowie literarischen Texten (lineare und nichtlineare Texte), Entwicklung eines Bewusstseins für Textsorten, Erkennen, Filtern, Sammeln, Festhalten und Strukturieren relevanter Inhalte und Kernaussagen. Wahrnehmen von Textintention und Textwirkung, Erkennen von Textsorten und Textgattungen, Sammeln und Verarbeiten von Informationen aus verschiedenen Medien.
+Lesetraining, Steigerung des Textverständnisses, Rezeption von Sach- und Gebrauchstexten sowie literarischen Texten (lineare und nichtlineare Texte), Entwicklung eines Bewusstseins für Textsorten, Erkennen, Filtern, Sammeln, Festhalten und Strukturieren relevanter Inhalte und Kernaussagen.
+
+Wahrnehmen von Textintention und Textwirkung, Erkennen von Textsorten und Textgattungen, Sammeln und Verarbeiten von Informationen aus verschiedenen Medien.
 
 Schreiben:
 
@@ -578,9 +586,13 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Anwendung von rhetorischen Kenntnissen in Sprech- und Präsentationssituationen unter besonderer Berücksichtigung von para- und nonverbalen Äußerungen.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Anwendung von rhetorischen Kenntnissen in Sprech- und Präsentationssituationen unter besonderer Berücksichtigung von para- und nonverbalen Äußerungen.
 
 Lesen:
 
@@ -630,7 +642,9 @@ Bereich Schreiben
 
 - – Texte redigieren, indem sie eigene und fremde Texte formal und inhaltlich überarbeiten und mit Hilfe informationstechnologischer Mittel gestalten;
 
-- – Texte gemäß ihrer Funktion erfassen und geschlechtersensibel verfassen.
+- – Texte gemäß ihrer Funktion erfassen und geschlechtersensibel verfassen;
+
+- – einfache wissenschaftliche Techniken anwenden, indem sie bibliographieren und zitieren.
 
 Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
@@ -656,7 +670,11 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
+
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
 
 Einsatz unterschiedlicher Stil- und Sprachebenen als Gestaltungsmittel, angemessene Reaktion auf Gesprächsbeiträge, Unterscheidung von Sach- und Beziehungsebene, Vorbringen und Verteidigen von gegensätzlichen Standpunkten.
 
@@ -666,7 +684,7 @@ Sicherung der Lese- und Textsortenkompetenz, Texterschließung, Lesestrategien, 
 
 Schreiben:
 
-Prozessorientiertes Schreiben, Portfoliotechniken, informierende und meinungsbildende Textsorten wie Kommentar, Textanalyse, kreative Textformen, Redigieren eigener und fremder Texte.
+Prozessorientiertes Schreiben, Portfoliotechniken, informierende und meinungsbildende Textsorten wie Kommentar, Textanalyse, kreative Textformen, Redigieren eigener und fremder Texte, Literatur- und Quellenangaben, Einführung in das wissenschaftliche Schreiben (Fachsprache, Zitierregeln, elaborierte Schreibstrategien).
 
 Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien:
 
@@ -708,11 +726,11 @@ Bereich Lesen
 
 Bereich Schreiben
 
-- – Texte mit unterschiedlichen Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
 
 - – Texte gemäß ihrer Funktion verfassen und geschlechtersensibel formulieren;
 
-- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten.
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und mit Hilfe informationstechnologischer Mittel gestalten;
 
 - – einfache wissenschaftliche Techniken anwenden, indem sie bibliographieren und zitieren.
 
@@ -742,9 +760,13 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituation und bei der Rezeption von Medien, Einsatz unterschiedlicher Stil- und Sprachebenen als Gestaltungsmittel, Nützen und gezieltes Einsetzen des sprachlichen Registers (Standard-, Umgangssprache, Dialekte, Soziolekte), Unterscheidung von Sach- und Beziehungsebene, Abwägen von Argumenten, Entwicklung und Anwendung von Kommunikations- und Argumentationsstrategien.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Einsatz unterschiedlicher Stil- und Sprachebenen als Gestaltungsmittel, Nützen und gezieltes Einsetzen des sprachlichen Registers (Standard-, Umgangssprache, Dialekte, Soziolekte), Unterscheidung von Sach- und Beziehungsebene, Abwägen von Argumenten, Entwicklung und Anwendung von Kommunikations- und Argumentationsstrategien.
 
 Lesen:
 
@@ -752,7 +774,7 @@ Sicherung der Lese- und Textsortenkompetenz, Texterschließung, Erkennen struktu
 
 Schreiben:
 
-Prozessorientiertes Schreiben, Portfoliotechniken, informierende und meinungsbildende Textsorten wie Textanalyse, Textinterpretation, Mitschrift, Exzerpt, kreative Textformen, Literatur- und Quellenangaben, Einführung in das wissenschaftliche Schreiben (Fachsprache, Zitierregeln, elaborierter Schreibstrategien), Redigieren eigener und fremder Texte.
+Prozessorientiertes Schreiben, Portfoliotechniken, informierende und meinungsbildende Textsorten wie Textanalyse, Textinterpretation, Mitschrift, Exzerpt, kreative Textformen, Literatur- und Quellenangaben, Einführung in das wissenschaftliche Schreiben (Fachsprache, Zitierregeln, elaborierte Schreibstrategien), Redigieren eigener und fremder Texte.
 
 Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien:
 
@@ -810,17 +832,21 @@ Bereich Sprachbewusstsein
 
 - – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
 
-- – Fachtermini text-, adressaten- und situations- und medienadäquat anwenden;
+- – Fachtermini text-, adressaten-, situations- und medienadäquat anwenden;
 
 - – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen;
 
-- – die deutsche Sprache und ihre Varietäten einordnen und in ihrem im Verhältnis zu anderen Sprachen betrachten.
+- – die deutsche Sprache und ihre Varietäten einordnen und in ihrem Verhältnis zu anderen Sprachen betrachten.
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Argumentationsstrategien sowie gezielter Einsatz von Kommunikations- und Präsentationstechniken.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Argumentationsstrategien sowie gezielter Einsatz von Kommunikations- und Präsentationstechniken.
 
 Lesen:
 
@@ -1324,7 +1350,7 @@ I. Jahrgang:
 
 1. Semester – Kompetenzmodul 1:
 
-### Bildungs- und Lehraufgabe:
+Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
@@ -1396,7 +1422,7 @@ Bereich Stoffwechsel, Steuer- und Regelmechanismen
 
 - – die grundlegenden Stoffwechselvorgänge autotropher und heterotropher Lebewesen erklären;
 
-- – den Aufbau von Proteinen, Fetten und Kohlenhydraten und ihre wesentlichen Funktionen für Lebewesen beschreiben
+- – den Aufbau von Proteinen, Fetten und Kohlenhydraten und ihre wesentlichen Funktionen für Lebewesen beschreiben;
 
 - – Aufbau und Funktionsweise von Enzymen erklären und biologischen Beispielen zuordnen.
 
@@ -1422,7 +1448,7 @@ ATP, Energieformen, Assimilationen, Dissimilationen, Aufbau und Funktionen von P
 
 Ökologie:
 
-Biotop, Biozönose, Stoffkreisläufe, Energie-und Biomassepyramide, Biodiversität, Nachhaltigkeit, Humanökologie, abiotische und biotische Umweltfaktoren, Artenkenntnis.
+Biotop, Biozönose, Stoffkreisläufe, Energie- und Biomassepyramide, Biodiversität, Nachhaltigkeit, Humanökologie, abiotische und biotische Umweltfaktoren, Artenkenntnis.
 
 II. Jahrgang:
 
@@ -1814,7 +1840,7 @@ Funktionale Zusammenhänge:
 
 Exponentialfunktion, Logarithmusfunktion.
 
-Folgenbegriff, geometrische Folge und Reihe.
+Folgenbegriff, geometrische Folgen und Reihen.
 
 Analysis:
 
@@ -1986,7 +2012,7 @@ Bereich Informatiksysteme
 
 - – Vor- und Nachteile marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, benutzerdefinierte Einstellungen vornehmen, Daten verwalten, Software installieren und deinstallieren;
 
-- – Netzwerksressourcen nutzen und Netzwerkkomponenten benennen und einsetzen und im Netzwerk auftretende Probleme erkennen, benennen und qualifizierte Supportmeldungen formulieren.
+- – Netzwerkressourcen nutzen und Netzwerkkomponenten benennen und einsetzen und im Netzwerk auftretende Probleme erkennen, benennen und qualifizierte Supportmeldungen formulieren.
 
 Bereich Publikation und Kommunikation
 
@@ -2166,7 +2192,7 @@ II. Jahrgang:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können im
+Die Schülerinnen und Schüler können
 
 - – vertraute Wörter und einfache Sätze zur eigenen Person und zur Familie, die sich auf konkrete Sachverhalte beziehen, verstehen;
 

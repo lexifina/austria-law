@@ -14,7 +14,7 @@
 
 | I. | II. | III. | IV. | V. |
 
-| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 |
 
 | 2. | Gesellschaft und Recht |
 
@@ -106,7 +106,7 @@
 
 | Lerntechnik und Teambildung | 2 | - | - | - | - | 2 |
 
-| F. | Förderunterricht10 |
+| F. | Förderunterricht |
 
 | Deutsch |
 
@@ -136,9 +136,7 @@ _____________________________
 
 9 Vier Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
 
-10 Als Kurs für einen oder mehrere Jahrgänge – jedoch jeweils für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres im I. bis IV. Jahrgang. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für jeweils höchstens 16 Unterrichtseinheiten eingerichtet werden, die jeweils innerhalb möglichst kurzer Zeit anzusetzen sind.
-
-11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 ### II. ALLGEMEINES BILDUNGSZIEL, DIDAKTISCHE GRUNDSÄTZE, SCHULAUTONOME LEHRPLANBESTIMMUNGEN UND LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
@@ -148,11 +146,11 @@ Siehe Anlage 1.
 
 ### A. Pflichtgegenstände
 
-### 2. GESELLSCHAFT UND RECHT
-
-## 1. ETHIK
+### 1. ETHIK
 
 Siehe Anlage 1.
+
+### 2. GESELLSCHAFT UND RECHT
 
 ### 2.1 GESCHICHTE UND POLITISCHE BILDUNG, RECHT
 
@@ -262,7 +260,7 @@ ATP, Energieformen, Assimilationen, Dissimilationen, Proteine, Fette, Kohlenhydr
 
 Ökologie:
 
-Biotop, Biozönose, Stoffkreisläufe, Energie-und Biomassepyramide, Biodiversität, Nachhaltigkeit, Humanökologie, abiotische und biotische Umweltfaktoren, Artenkenntnis.
+Biotop, Biozönose, Stoffkreisläufe, Energie- und Biomassepyramide, Biodiversität, Nachhaltigkeit, Humanökologie, abiotische und biotische Umweltfaktoren, Artenkenntnis.
 
 Bionik und Nanotechnologie:
 
@@ -338,7 +336,7 @@ Grundlagen der Ethologie, Beispiele arttypischen Verhaltens.
 
 Ökologie:
 
-Artenkenntnis, Zeigerpflanzen, Biodiversität, Pflanzensoziologie, abiotische und biotische Umweltfaktoren ausgewählte Themenbereiche aus der Humanökologie.
+Artenkenntnis, Zeigerpflanzen, Biodiversität, Pflanzensoziologie, abiotische und biotische Umweltfaktoren ausgewählter Themenbereiche aus der Humanökologie.
 
 4. Semester – Kompetenzmodul 4:
 
@@ -528,7 +526,7 @@ Gärtnerische Erden und Substrate:
 
 Einteilung der Substrate und gärtnerischen Erden, Kultursubstrate, Merkmale, Einsatzmöglichkeiten, Qualitätsanforderungen an Substrate, Boden- und Pflanzenhilfsstoffe.
 
-Dünger:
+Düngung:
 
 Einteilung der Mineraldünger, organische Dünger und organisch-mineralische Dünger, Einsatzbereiche im Gartenbau, physiologische Wirkung von Düngern, Düngerformen.
 
@@ -548,7 +546,7 @@ Bereich Gemüsebau
 
 - – die wichtigsten Gemüse und Kräuter je Familie erkennen sowie die Vermehrung, Anzucht, Kultur und Standortansprüche dieser Pflanzen erläutern;
 
-- – über Ernte, Lagerung Aufbereitung und Vermarktung von Gemüse und Kräutern Auskunft geben;
+- – über Ernte, Lagerung, Aufbereitung und Vermarktung von Gemüse und Kräutern Auskunft geben;
 
 - – Konsumenten über die verschiedenen Möglichkeiten des Gemüse- und Kräuteranbaus im Hausgarten informieren;
 
@@ -584,7 +582,7 @@ Pflanzenfamilien – Vermehrung, Anzucht, Kultur, Pflegemaßnahmen, Standortansp
 
 Vermarktung von Gemüse in Österreich, Qualitätsklassen, Konservierungsmöglichkeiten von Gemüse und Kräutern.
 
-Möglichkeiten des Gemüseanbau – Hoch-, Hügelbeet, Kräuterspirale, Gefäßkulturen, Anbauplan, Mischkultur, Fruchtfolge.
+Möglichkeiten des Gemüseanbaus – Hoch-, Hügelbeet, Kräuterspirale, Gefäßkulturen, Anbauplan, Mischkultur, Fruchtfolge.
 
 Grundlagen der biologischen Produktion, Biodiversität.
 
@@ -624,7 +622,7 @@ Bereich Innenraumbegrünung
 
 - – die zur Innenraumbegrünung verwendeten Zierpflanzen erkennen.
 
-### Lehrstoff:
+### Lehrstoff:–
 
 Zierpflanzen:
 
@@ -688,7 +686,7 @@ Maßnahmen gegen Schaderreger:
 
 Lösungsvorschläge für Hauptprobleme an Ziergehölzen, Stauden und Sommerblumen, Balkonpflanzen und Aussetzware sowie Hydrokulturen und Grünflächen wie Park- und Golfrasen.
 
-Das Ausmaß der Übungen beträgt im IV. Jahrgang 2 Wochenstunden.
+Das Ausmaß der Übungen beträgt im V. Jahrgang 2 Wochenstunden.
 
 ### 5.2 GEHÖLZVERWENDUNG
 
@@ -778,7 +776,7 @@ Gehölzkunde:
 
 Obst- und Wildobstarten – Ansprüche, Pflege und Verwendung.
 
-Laub-und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
+Laub- und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
 
 6. Semester – Kompetenzmodul 6:
 
@@ -806,7 +804,7 @@ Pflanzung und Pflege von Gehölzen, Neuheiten und Erkenntnisse aus Wissenschaft 
 
 Gehölzkunde:
 
-Laub-und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
+Laub- und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
 
 IV. Jahrgang:
 
@@ -834,7 +832,7 @@ Pflanzung und Pflege von Gehölzen, Sortenspektrum der in Baumschulen angebotene
 
 Gehölzkunde:
 
-Laub-und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
+Laub- und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
 
 8. Semester – Kompetenzmodul 8:
 
@@ -862,7 +860,7 @@ Pflanzung und Pflege von Gehölzen, Funktion und Verwendung von Gehölzen in der
 
 Gehölzkunde:
 
-Laub-und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
+Laub- und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -882,7 +880,7 @@ Bereich Gehölzverwendung und -kunde
 
 Gehölzverwendung und -kunde:
 
-Laub-und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
+Laub- und Nadelgehölzarten und -sorten – Wuchseigenschaften, Standortansprüche, Verwendung.
 
 10. Semester:
 
@@ -900,7 +898,7 @@ Bereich Gehölzverwendung und -kunde
 
 Gehölzverwendung und -kunde:
 
-Laub-und Nadelgehölzarten und -sorten –Wuchseigenschaften, Standortansprüche, Verwendung.
+Laub- und Nadelgehölzarten und -sorten –Wuchseigenschaften, Standortansprüche, Verwendung.
 
 Das Ausmaß der Übungen beträgt im II., III., IV. und V. Jahrgang je 1 Wochenstunde.
 
@@ -956,7 +954,7 @@ Bereich Pflanzplanung, Standort, Verwendung und Pflanzenkenntnisse
 
 ### Lehrstoff:
 
-Pflanzenplanung, Standort, Verwendung und Pflanzenkenntnisse:
+Pflanzplanung, Standort, Verwendung und Pflanzenkenntnisse:
 
 Lebensbereiche der Stauden nach HANSEN SIEBER, Charakter- und Funktionstypen von Staudenpflanzungen, statische und dynamische Bepflanzungstypen, Stauden für Stein-, Wüsten-, Dach- und Steppengärten, Pflanzkombinationen, gute Pflanzennachbarn.
 
@@ -992,7 +990,7 @@ Bereich Pflanzplanung, Staudenpflege, Verwendung und Pflanzenkenntnisse
 
 ### Lehrstoff:
 
-Pflanzenplanung, Staudenpflege, Verwendung und Pflanzenkenntnisse:
+Pflanzplanung, Staudenpflege, Verwendung und Pflanzenkenntnisse:
 
 Darstellung von Stauden im Pflanzplan, Bepflanzungstypen und empfohlene Pflanzdichte, Pflegearten und -stufen, Maßnahmen zur Unkrautkontrolle und Vitalisierung, Umwelt und natürliche Ressourcen, ökologische Strategietypen nach GRIME.
 
@@ -1128,7 +1126,7 @@ Pflanzenkenntnisse und Staudenverwendung:
 
 Ziergräser für Garten- und Parkanlagen – Wachstumszeiten, Blattfarben, Blütentypen, Ausbreitungstypen, Wuchsformen und -höhen, Pflanzenbreite, Verwendung der Ziergräser (Standort, Lebensbereiche, Pflanzdichte), Pflegemaßnahmen und -aufwand, Pflanzkombinationen mit Ziergräsern, gute Pflanzennachbarn, Gartenwert und ökologische Strategietypen.
 
-Bambusse für Garten- und Parkanlagen – Halme, Blattfarben und -größen, Blüte und Blührhythmus, Ausbreitungstypen und Rhizomsperre, Wuchsformen und -höhen, Pflanzenbreite, Verwendung der Bambusse (Standort, Lebensbereiche, Pflanzung und Pflanzzeit, Pflanzabstand), Pflegemaßnahmen und -aufwand (Düngung, Bewässerung, Winterschutz, Schnittmaßnahmen, Schädlinge und Krankheiten), Staudensichtung und Gartenwert, Pflanzkombinationen mit Bambussen, gute Pflanzennachbarn.
+Bambusse für Garten- und Parkanlagen – Halme, Blattfarben und -größen, Blüte und Blührhythmus, Ausbreitungstypen und Rhizomsperre, Wuchsformen und -höhen, Pflanzenbreite, Verwendung der Bambusse (Standort, Lebensbereiche, Pflanzung und Pflanzzeit, Pflanzabstand), Pflegemaßnahmen und aufwand (Düngung, Bewässerung, Winterschutz, Schnittmaßnahmen, Schädlinge und Krankheiten), Staudensichtung und Gartenwert, Pflanzkombinationen mit Bambussen, gute Pflanzennachbarn.
 
 Fachbücher, Websites, Bezugsquellen.
 
@@ -1160,7 +1158,7 @@ Bereich Pflanzenkenntnisse und Staudenverwendung
 
 Pflanzenkenntnisse und Staudenverwendung:
 
-Farne für Garten- und Parkanlagen – Wedeltypen, Winterbild, Ausbreitungstypen, Wuchsformen und Pflanzenhöhen, Pflanzenbreite, Verwendung der Farne (Standort, Lebensbereiche, Pflanzdichte), Pflegemaßnahmen und –aufwand (Schnittmaßnahmen, Düngung, Schädlinge und Krankheiten).
+Farne für Garten- und Parkanlagen – Wedeltypen, Winterbild, Ausbreitungstypen, Wuchsformen und Pflanzenhöhen, Pflanzenbreite, Verwendung der Farne (Standort, Lebensbereiche, Pflanzdichte), Pflegemaßnahmen und -aufwand (Schnittmaßnahmen, Düngung, Schädlinge und Krankheiten).
 
 Wasser- und Sumpfpflanzen für Garten- und Schwimmteiche – Blütenfarbe und Blütezeit, Blattform, Wuchs und Höhe, Verwendung der Wasser- und Sumpfpflanzen (Standort, Pflanzzonen und Wassertiefe, Pflanzung und Pflanzzeit, Ausbreitung, Platzbedarf und Pflanzabstand), Pflegemaßnahmen und -aufwand (Schnittmaßnahmen, Düngung, Winterschutz, Schädlinge und Krankheiten), Gartenwert und ökologische Strategietypen.
 
@@ -1394,7 +1392,7 @@ Bereich Grundlagen der Landschaftsplanung
 
 - – die grundlegenden Aufgaben und Instrumente der Landschaftsplanung in Österreich benennen;
 
-- – die unterschiedliche Theorien und Methoden der Landschaftsplanung erörtern, diese vergleichen und analysieren;
+- – die unterschiedlichen Theorien und Methoden der Landschaftsplanung erörtern, diese vergleichen und analysieren;
 
 - – die Aufgaben der Landschaftsplanung als Beitrag zu anderen Fachplanungen benennen.
 
@@ -1828,7 +1826,7 @@ Nivelliergerät, Tachymeter, GPS, branchenübliche elektronische Geräte und Sof
 
 Umsetzung:
 
-Komplexere Vermessungsaufgaben unter Verwendung branchenüblicher Software sowie Geräte wie Lage- und Höhenaufnahme, Absteckung, Fehleranalyse, Planerstellung.
+Komplexere Vermessungsaufgaben unter Verwendung branchenüblicher Software sowie Geräte zur Lage- und Höhenaufnahme, Absteckung, Fehleranalyse, Planerstellung.
 
 Das Ausmaß der Übungen beträgt im III. Jahrgang 1,5 Wochenstunden.
 
@@ -1940,7 +1938,7 @@ CAD:
 
 Grafik und Visualisierung:
 
-Planbearbeitung mit Grafik-, Layout-, Präsentations- und Modellierungsprogrammen, Plandruck, Luftbilder, Beleuchtungspläne, Import von CAD-Dateien, Präsentationstechnik, 3D-Modellierung (Zeichnen, Editieren, Extrusion, Rotation, Orbit), Perspektiven, Axonometrien, Exportieren der 3DModelle in andere Formate, Kollagen aus digitalisierten analogen Konzeptskizzen, Fotografien, CAD und 3D-Modellen.
+Planbearbeitung mit Grafik-, Layout-, Präsentations- und Modellierungsprogrammen, Plandruck, Luftbilder, Beleuchtungspläne, Import von CAD-Dateien, Präsentationstechnik, 3D-Modellierung (Zeichnen, Editieren, Extrusion, Rotation, Orbit), Perspektiven, Axonometrien, Exportieren der 3D-Modelle in andere Formate, Kollagen aus digitalisierten analogen Konzeptskizzen, Fotografien, CAD- und 3D-Modellen.
 
 8. Semester – Kompetenzmodul 8:
 
@@ -2184,7 +2182,7 @@ Bereich Gärtnerische Grundlagen sowie Zierpflanzen und biotechnologische Produk
 
 Bereich Staudenverwendung sowie Gehölz- und Staudenproduktion
 
-- – mit den benötigten Werkzeugen und Geräten umgehen, ihren Einsatz begründen und sie instand halten;
+- – mit den benötigten Werkzeugen und Geräten umgehen, ihren Einsatz begründen und sie instandhalten;
 
 - – Bodenbearbeitung und -verbesserung sowie das Vorbereiten von Pflanzflächen ausführen;
 
@@ -2196,7 +2194,7 @@ Bereich Staudenverwendung sowie Gehölz- und Staudenproduktion
 
 - – die Pflanzenqualität vergleichen und beurteilen;
 
-- – ökologische Zusammenhänge bei der Auswahl der Materialien, der Verwendung von Düngemitteln sowie beim Einsatz von Maschinen und Geräte erkennen und fachgerecht umsetzen.
+- – ökologische Zusammenhänge bei der Auswahl der Materialien, der Verwendung von Düngemitteln sowie beim Einsatz von Maschinen und Geräten erkennen und fachgerecht umsetzen.
 
 ### Lehrstoff:
 
@@ -2484,7 +2482,7 @@ Bereich Grundlagen der Betriebswirtschaft
 
 Bereich Buchführung und Controlling
 
-- – die Aufgaben, rechtlichen Grundlagen und die Bedeutung des Rechnungswesens für die betriebliche Praxis erklären;
+- – die Aufgaben, rechtliche Grundlagen und die Bedeutung des Rechnungswesens für die betriebliche Praxis erklären;
 
 - – die Grundstruktur der Bilanz und der Gewinn- und Verlustrechnung (GuV) anhand von Fallbeispielen darstellen;
 
@@ -2632,7 +2630,7 @@ Marketing:
 
 Grundbegriffe, Elemente der Wirtschaftspsychologie, Marktforschung.
 
-Angewandte Unternehmensführung, personale und soziale Kompetenzen:
+Angewandte Unternehmensführung, personale und soziale Kompetenzen (Übungsfirma):
 
 Businesstraining, Projektmanagement, Fallstudien.
 
@@ -2668,7 +2666,7 @@ Bereich Marketing
 
 - – Marktmechanismen, im Besonderen von Agrarmärkten, beschreiben und deren Auswirkungen beurteilen;
 
-- – den Absatzmarkt und Absatzformen beschreiben und Schlüsse für die Unternehmung ziehen;
+- – den Absatzmarkt und die Absatzformen beschreiben und Schlüsse für die Unternehmung ziehen;
 
 - – die Funktionsweise der marketingpolitischen Instrumente beschreiben und ein Marketingkonzept erstellen.
 
@@ -2722,7 +2720,7 @@ Entrepreneurship und Management:
 
 Versicherungswesen, Risikomanagement.
 
-Angewandte Unternehmensführung, personale und soziale Kompetenzen:
+Angewandte Unternehmensführung, personale und soziale Kompetenzen (Übungsfirma):
 
 Businesstraining, Projektmanagement, Fallstudien.
 

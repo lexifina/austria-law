@@ -4,9 +4,9 @@
 
 ### I. ALLGEMEINES BILDUNGSZIEL
 
-Die höheren land- und forstwirtschaftlichen Lehranstalten dienen im Rahmen der Aufgabe der österreichischen Schule (§§ 2 und 9 Land- und forstwirtschaftliches Bundesschulgesetz) dem Erwerb höherer allgemeiner und fachlicher Bildung, die zur Ausübung einer gehobenen Berufstätigkeit auf land- und forstwirtschaftlichem oder verwandtem Gebiet befähigt und zur Universitätsreife führt.
+Die höheren land- und forstwirtschaftlichen Lehranstalten dienen im Rahmen der Aufgabe der österreichischen Schule (§§ 2 und 9 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. I Nr. 175/1966) dem Erwerb höherer allgemeiner und fachlicher Bildung, die zur Ausübung einer gehobenen Berufstätigkeit auf land- und forstwirtschaftlichem oder verwandtem Gebiet befähigt und zur Universitätsreife führt.
 
-Diesem zweifachen Bildungsauftrag entsprechend sind in den Lehrplänen für die einzelnen Fachrichtungen der Höheren land- und forstwirtschaftlichen Lehranstalten neben den allgemeinbildenden Pflichtgegenständen fremdsprachliche, mathematische, naturwissenschaftliche, fachtheoretische, praktische, wirtschaftliche und rechtliche Pflichtgegenstände sowie Pflichtpraktika vorgesehen (§ 17 land- und forstwirtschaftliches Bundesschulgesetz). Im Rahmen dieser Pflichtgegenstände erwerben die Schülerinnen und Schüler
+Diesem zweifachen Bildungsauftrag entsprechend sind in den Lehrplänen für die einzelnen Fachrichtungen der höheren land- und forstwirtschaftlichen Lehranstalten neben den allgemeinbildenden Pflichtgegenständen fremdsprachliche, mathematische, naturwissenschaftliche, fachtheoretische, praktische, wirtschaftliche und rechtliche Pflichtgegenstände sowie Pflichtpraktika vorgesehen (§ 17 Land- und forstwirtschaftliches Bundesschulgesetz). Im Rahmen dieser Pflichtgegenstände erwerben die Schülerinnen und Schüler
 
 - – das für weiterführende Studien und für die eigenständige Weiterbildung erforderliche vertiefte, allgemeine und konzeptionelle Wissen sowie spezielle Kenntnisse und das zur Berufsausübung erforderliche Verständnis von Fachtheorie und Fachpraxis (Fachkompetenz);
 
@@ -16,13 +16,13 @@ Diesem zweifachen Bildungsauftrag entsprechend sind in den Lehrplänen für die 
 
 - – die Kompetenz, Sachverhalte des Alltags- und Berufslebens in Deutsch und mindestens einer Fremdsprache in Wort und Schrift auszudrücken, zu argumentieren und situationsadäquat zu kommunizieren;
 
-- – durch integriertes Fremdsprachenlernen insbesondere im Fachbereich (Content and Language Integrated Learning – CLIL) das für das selbstständige und unselbständige Berufsleben erforderliche Sprachwissen und die Fähigkeit der korrekten Sprachanwendung (Fremdsprachenkompetenz).
+- – durch integriertes Fremdsprachenlernen insbesondere im Fachbereich (Content and Language Integrated Learning – CLIL) das für das selbstständige und unselbstständige Berufsleben erforderliche Sprachwissen und die Fähigkeit der praxisgerechten Sprachanwendung (Fremdsprachenkompetenz).
 
 Die Absolventinnen und Absolventen der höheren land- und forstwirtschaftlichen Lehranstalten verfügen im Besonderen über
 
 - – umfassende und spezialisierte Kenntnisse und Fertigkeiten in den Handlungsfeldern der Land- und Forstwirtschaft und deren Fachdisziplinen einschließlich der Informationstechnologie;
 
-- – umfassende Kenntnisse von produktions-, verarbeitungs- und softwaretechnische Methoden und praktische Fertigkeiten zur Lösung von Aufgaben der Ingenieurpraxis; sie können unter Beachtung der jeweiligen Voraussetzungen und Grenzen ihrer Einsatzmöglichkeiten auswählen und damit Ergebnisse und Lösungen erzielen;
+- – umfassende Kenntnisse von produktions-, verarbeitungs- und softwaretechnischen Methoden und praktische Fertigkeiten zur Lösung von Aufgaben der Ingenieurpraxis; sie können unter Beachtung der jeweiligen Voraussetzungen und Grenzen ihrer Einsatzmöglichkeiten auswählen und damit Ergebnisse und Lösungen erzielen;
 
 - – betriebs-, volks- und globalwirtschaftliche Kenntnisse und besitzen die Fähigkeit zum unternehmerischen Denken und Handeln (Entrepreneurship); sie können die Anliegen der Menschen im ländlichen Raum erkennen und die Wertschöpfung nachhaltig entwickeln sowie die Rechtsvorschriften der Berufspraxis anwenden;
 
@@ -36,7 +36,7 @@ Die Absolventinnen und Absolventen der höheren land- und forstwirtschaftlichen 
 
 - – umfassende Kenntnisse, um marktadäquate Leistungen zu erbringen; sie können Mitarbeiterinnen und Mitarbeiter verantwortlich führen, sind befähigt, Projekte zu planen und zu leiten, innovative Lösungen im jeweiligen Fachbereich zu erarbeiten, komplexe fachliche oder berufliche Tätigkeiten – auch unter nicht vorhersehbaren wechselnden Rahmenbedingungen – in einem spezifischen Fachbereich zu beaufsichtigen und zu steuern sowie Entscheidungsverantwortung zu übernehmen;
 
-- – ein Basiswissen, um komplexe soziale Situationen wahrzunehmen, sich mit dem eigenen Handeln und dem Handeln anderer kritisch und verantwortungsbewusst auseinanderzusetzen, Aufgaben im Lern- und Arbeitsumfeld selbständig und im Team auszuführen, zur Entwicklung der eigenen Potenziale und der anderer Menschen beizutragen sowie Arbeitsprozesse zu koordinieren und zu leiten.
+- – ein Basiswissen, um komplexe soziale Situationen wahrzunehmen, sich mit dem eigenen Handeln und dem Handeln anderer kritisch und verantwortungsbewusst auseinanderzusetzen, Aufgaben im Lern- und Arbeitsumfeld selbstständig und im Team auszuführen, zur Entwicklung der eigenen Potenziale und der anderer Menschen beizutragen sowie Arbeitsprozesse zu koordinieren und zu leiten.
 
 ### LERNERGEBNISSE DER LEHRPLANBEREICHE UND EINZELNER PFLICHTGEGENSTÄNDE
 
@@ -64,7 +64,7 @@ Sie können
 
 - – die Sprache situationsangemessen gebrauchen, indem sie sich konstruktiv an Gesprächen und Diskussionen beteiligen sowie passende Gesprächsformen in allen Sprechsituationen anwenden;
 
-- – Texte formal und inhaltlich erschließen und analysieren, die grundlegenden Sprachnormen anwenden; sieverfügen über einen umfassenden Wortschatz;
+- – Texte formal und inhaltlich erschließen und analysieren, die grundlegenden Sprachnormen anwenden; sie verfügen über einen umfassenden Wortschatz;
 
 - – Texte mit unterschiedlicher Intention verfassen und die jeweils spezifischen Textmerkmale gezielt einsetzen;
 
@@ -82,7 +82,7 @@ Sie können
 
 - – die Fremdsprache dem Niveau entsprechend fließend, korrekt und wirkungsvoll einsetzen, die Fachsprache verstehen und sich in den für das Fachgebiet wesentlichen Bereichen schriftlich und mündlich praxisgerecht ausdrücken; sie können sich angemessen auf die jeweiligen Adressatinnen und Adressaten beziehen.
 
-Sie zeigen interkulturelle Kompetenz, indem sie sich der wesentlichen Gemeinsamkeiten und Unterschiede der eigenen und anderer Kulturen bewusst sind; sie können Unterschiede reflektieren und in beruflichen Situationen nutzen.
+Sie zeigen interkulturelle Kompetenz, indem sie sich der wesentlichen Gemeinsamkeiten und Unterschiede der eigenen Kultur und anderer Kulturen bewusst sind; sie können Unterschiede reflektieren und in beruflichen Situationen nutzen.
 
 Die Absolventinnen und Absolventen können im Alternativen Pflichtgegenstand Zweite lebende Fremdsprache auf dem Niveau A2 gemäß GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen) in vertrauten Situationen kommunizieren.
 
@@ -96,7 +96,7 @@ Sie können
 
 Die Lernergebnisse der Angewandten Physik und Angewandten Chemie sowie der Angewandten Biologie und Ökologie beinhalten grundlegende Kenntnisse der Fakten, Gesetze und Methoden. Sie bilden eine solide Grundlage für die fachspezifische Ausbildung und befähigen die Absolventinnen und Absolventen, sich kritisch mit relevanten Themen der Gesellschaft auseinander zu setzen und für den Schutz der Umwelt und des ökologischen Gleichgewichtes beizutragen.
 
-Sie können
+Die Absolventinnen und Absolventen können
 
 - – Vorgänge und Erscheinungsformen in der Natur und in der Land- und Forstwirtschaft beobachten, bewerten und beschreiben und die Ergebnisse auf Plausibilität prüfen;
 
@@ -114,9 +114,7 @@ Sie können
 
 - – die Konsequenzen von naturwissenschaftlichen Ergebnissen in Bezug auf Nachhaltigkeit und gesellschaftliche Verantwortung abschätzen und daraus Schlussfolgerungen für ihr Handeln ziehen, darstellen und begründen.
 
-Die Lernergebnisse der Angewandten Mathematik zielen auf die Schaffung der theoretischen Grundlagen für die jeweiligen Fachgegenstände ab.
-
-Die Absolventinnen und Absolventen können zur Bearbeitung von Problemstellungen die erforderlichen Begriffe und Methoden anwenden, Sachverhalte beschreiben und analysieren. Sie können Vorgänge und Erscheinungsformen mittels Formeln, Größen und Einheiten beschreiben und durch einfache Modelle darstellen und erläutern.
+Die Lernergebnisse der Angewandten Mathematik zielen auf die Schaffung der theoretischen Grundlagen für die jeweiligen Fachgegenstände ab. Die Absolventinnen und Absolventen können zur Bearbeitung von Problemstellungen die erforderlichen Begriffe und Methoden anwenden, Sachverhalte beschreiben und analysieren. Sie können Vorgänge und Erscheinungsformen mittels Formeln, Größen und Einheiten beschreiben und durch einfache Modelle darstellen und erläutern.
 
 Sie können
 
@@ -130,7 +128,7 @@ Sie können
 
 Die Lernergebnisse der Angewandten Informatik befähigen die Absolventinnen und Absolventen, moderne Informationstechnologien sicher und kompetent im beruflichen Alltag anzuwenden und an den technologischen Entwicklungen einer vernetzten Gesellschaft teilzuhaben.
 
-Sie können
+Die Absolventinnen und Absolventen können
 
 - – im Bereich der „Informationssysteme“ Betriebssysteme konfigurieren, Standardsoftware installieren und Netzwerkressourcen nutzen sowie gesetzliche Rahmenbedingungen und Datensicherheit berücksichtigen;
 
@@ -152,13 +150,13 @@ Sie können
 
 - – die Folgen der Globalisierung auf ökologische, gesellschaftliche und wirtschaftliche Systeme beurteilen;
 
-- - grundlegende volkswirtschaftliche Grundbegriffe erklären und verschiedene Wirtschaftssysteme vergleichen sowie volkswirtschaftliche Zusammenhänge analysieren;
+- – grundlegende volkswirtschaftliche Grundbegriffe erklären und verschiedene Wirtschaftssysteme vergleichen sowie volkswirtschaftliche Zusammenhänge analysieren;
 
 - – Veränderungsprozesse der Wirtschaftsräume und deren wirtschaftliche, soziale und ökologische Auswirkungen beurteilen;
 
-- – die Grundfreiheiten der Europäischen Union sowie die wesentlichen Konvergenzen und Divergenzen erläutern.
+- – die Grundfreiheiten der Europäischen Union (EU) sowie die wesentlichen Konvergenzen und Divergenzen erläutern.
 
-Die Absolventinnen und Absolventen können im Pflichtgegenstand Betriebswirtschaft und Rechnungswesen die Struktur des Jahresabschlusses beschreiben, aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen, eine einfache Einnahmen-Ausgabenrechnung durchführen und die Ergebniswirksamkeit von einfachen Geschäftsfällen auf den Jahresabschluss beurteilen.
+Die Absolventinnen und Absolventen können im Pflichtgegenstand Betriebswirtschaft und Rechnungswesen die Struktur des Jahresabschlusses beschreiben, aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen, eine Einnahmen-Ausgaben-Rechnung durchführen und die Ergebniswirksamkeit von Geschäftsfällen auf den Jahresabschluss beurteilen.
 
 Sie können
 
@@ -190,11 +188,11 @@ Sie können
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH LANDWIRTSCHAFT
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Landwirtschaft können im Pflichtgegenstand Pflanzenbau
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Landwirtschaft können im Pflichtgegenstand Pflanzenbau
 
 - – die pflanzliche Nahrungs- und Futtermittel-, Energie- und Rohstoffproduktion sowie die Kulturlandschaftspflege entsprechend den gültigen Standards planen und ausführen;
 
-- – Boden- und Pflanzenanalysen sowie Dünge-, Fruchtfolge und Bodennutzungspläne erstellen und bei Bedarf den sachgerechten Einsatz von Pflanzenschutzmitteln umsetzen.
+- – Boden- und Pflanzenanalysen sowie Dünge-, Fruchtfolge- und Bodennutzungspläne erstellen und bei Bedarf den sachgerechten Einsatz von Pflanzenschutzmitteln umsetzen.
 
 Sie können im Pflichtgegenstand Nutztierhaltung
 
@@ -206,17 +204,17 @@ Sie können im Pflichtgegenstand Biologische Landwirtschaft
 
 Sie können im Pflichtgegenstand Landtechnik und Bauen
 
-- – landwirtschaftliche und technische Einrichtungen planen, optimal einsetzen, Reparatur- und Wartungsarbeiten durchführen und hinsichtlich Funktion und Eignung beurteilen.
+- – landwirtschaftliche und technische Einrichtungen planen und optimal einsetzen sowie Reparatur- und Wartungsarbeiten durchführen und hinsichtlich Funktion und Eignung beurteilen.
 
 Sie können agrarische Rohstoffe nach Qualitäts- und Hygienestandards verarbeiten sowie veredeln und dabei den aktuellen Stand der Technologie in der Landwirtschaft einsetzen.
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH WEIN- UND OBSTBAU, TECHNOLOGIE
 
-Die Absolventinnen und Absolventen der höheren Lehr- und Forschungsanstalt für Wein- und Obstbau können
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Wein- und Obstbau können
 
 - – die ökologische und ökonomische Bedeutung des Wein- und Obstbaues sowie die biologischen, biochemischen und physiologischen Grundlagen zum Aufbau und Stoffwechsel von Rebstöcken und Obstpflanzen erklären und beschreiben;
 
-- – Boden- und Pflanzenanalysen interpretieren sowie Pflanz- Dünge-, und Bewirtschaftungspläne erstellen;
+- – Boden- und Pflanzenanalysen interpretieren sowie Pflanz-, Dünge- und Bewirtschaftungspläne erstellen;
 
 - – Pflegemaßnahmen durchführen und den umweltgerechten, wirkungsvollen Pflanzenschutz gezielt und nachhaltig anwenden;
 
@@ -230,7 +228,7 @@ Die Absolventinnen und Absolventen der höheren Lehr- und Forschungsanstalt für
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH GARTEN- UND LANDSCHAFTSGESTALTUNG
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Garten- und Landschaftsgestaltung können
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Garten- und Landschaftsgestaltung können
 
 - – die in der Garten- und Landschaftsgestaltung wichtigen Pflanzenarten und -sorten korrekt benennen und standortgerecht verwenden;
 
@@ -250,7 +248,7 @@ Die Absolventinnen und Absolventen der höheren Lehranstalt für Garten- und Lan
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH GARTENBAU
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Gartenbau können
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Gartenbau können
 
 - – den Aufbau des Bodens sowie die physikalisch-chemischen Bodeneigenschaften für die Gehölz-, Stauden-, Zierpflanzen- und Gemüseproduktion erläutern;
 
@@ -270,7 +268,7 @@ Die Absolventinnen und Absolventen der höheren Lehranstalt für Gartenbau könn
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH LANDTECHNIK
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Landtechnik können
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Landtechnik können
 
 - – landwirtschaftliche Maschinen, Geräte und Anlagen entwickeln und konstruieren sowie maschinenbauliche Komponenten und Systeme berechnen und konstruieren;
 
@@ -284,11 +282,11 @@ Die Absolventinnen und Absolventen der höheren Lehranstalt für Landtechnik kö
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH FORSTWIRTSCHAFT UND NATURRAUMMANAGEMENT
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Forstwirtschaft können
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Forstwirtschaft können
 
 - – multifunktionale Waldökosysteme unter unterschiedlicher Zielsetzung und unter Berücksichtigung anderer Landnutzungsformen nachhaltig bewirtschaften;
 
-- – Waldwirtschaftspläne erstellen und Waldbewertungen durchführen sowie die Waldverjüngung, Waldpflege und die Holzernte planen, durchführen und kontrollieren sowie den Holzeinkauf und Holzhandel durchführen;
+- – Waldwirtschaftspläne erstellen und Waldbewertungen durchführen, die Waldverjüngung, Waldpflege und Holzernte planen, durchführen und kontrollieren sowie den Holzeinkauf und Holzhandel durchführen;
 
 - – Forstschäden erheben und kartieren sowie Forstschutzmaßnahmen zu deren Vermeidung und Behebung planen und durchführen;
 
@@ -302,11 +300,11 @@ Die Absolventinnen und Absolventen der höheren Lehranstalt für Forstwirtschaft
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH LANDWIRTSCHAFT UND ERNÄHRUNG
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Landwirtschaft und Ernährung können im Bereich der Landwirtschaft im Pflichtgegenstand Pflanzen- und Gartenbau
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Landwirtschaft und Ernährung können im Bereich der Landwirtschaft im Pflichtgegenstand Pflanzen- und Gartenbau
 
 - – die pflanzliche Nahrungs- und Futtermittel-, Energie- und Rohstoffproduktion sowie die Kulturlandschaftspflege entsprechend den gültigen Standards planen und ausführen;
 
-- – Boden- und Pflanzenanalysen sowie Dünge-, Fruchtfolge und Bodennutzungspläne erstellen und bei Bedarf den sachgerechten Einsatz von Pflanzenschutzmitteln umsetzen;
+- – Boden- und Pflanzenanalysen sowie Dünge-, Fruchtfolge- und Bodennutzungspläne erstellen und bei Bedarf den sachgerechten Einsatz von Pflanzenschutzmitteln umsetzen;
 
 - – gartenbauliche Produkte vermehren, kultivieren und vermarkten;
 
@@ -314,7 +312,7 @@ Die Absolventinnen und Absolventen der höheren Lehranstalt für Landwirtschaft 
 
 Sie können im Pflichtgegenstand Nutztierhaltung
 
-- – die Züchtung von Nutztieren, die artgerechte Haltung, die Tiergesundheit und den Tiertransport nach Berücksichtigung ökologischer und ethischer Prinzipien planen und sachgerecht nach den gültigen Standards ausführen.
+- – die Züchtung von Nutztieren, deren artgerechte Haltung, die Tiergesundheit und den Tiertransport nach Berücksichtigung ökologischer und ethischer Prinzipien planen und sachgerecht nach den gültigen Standards ausführen.
 
 Sie können im Pflichtgegenstand Biologische Landwirtschaft
 
@@ -322,11 +320,11 @@ Sie können im Pflichtgegenstand Biologische Landwirtschaft
 
 Die Absolventinnen und Absolventen können im Bereich der Ernährung in den Pflichtgegenständen Ernährung und Lebensmitteltechnologie sowie Lebensmittelverarbeitung
 
-- – Speisen und Getränke nach ernährungsphysiologischen, lebensmitteltechnologischen und ökologisch-ökonomischen Grundsätzen planen, bewerten und ihre Einsatzmöglichkeiten aufzeigen;
+- – Speisen und Getränke nach ernährungsphysiologischen, lebensmitteltechnologischen und ökologisch-ökonomischen Grundsätzen planen, bewerten und deren Einsatzmöglichkeiten aufzeigen;
 
 - – Verfahren der Lebensmittelherstellung, -verarbeitung und -konservierung unter Berücksichtigung qualitätssichernder Maßnahmen und rechtlicher Grundlagen unterscheiden und anwenden;
 
-- – Produkte aus agrarischen Rohstoffen, industrieller, gewerblicher und haushaltsmäßiger Erzeugung ernährungsphysiologisch, qualitativ, ökologisch und ökonomisch vergleichen und Folgerungen für eine bedarfsgerechte und nachhaltige Beschaffung ableiten;
+- – Produkte aus agrarischen Rohstoffen und aus industrieller, gewerblicher und haushaltsmäßiger Erzeugung ernährungsphysiologisch, qualitativ, ökologisch und ökonomisch vergleichen sowie Folgerungen für eine bedarfsgerechte und nachhaltige Beschaffung ableiten;
 
 - – Ernährungskonzepte, zielgruppenspezifische Speisepläne sowie Arbeits- und Hygienepläne unter Zugrundelegung fachspezifischer Software erstellen;
 
@@ -334,11 +332,11 @@ Die Absolventinnen und Absolventen können im Bereich der Ernährung in den Pfli
 
 - – ausgewählte Labormethoden in der Chemie, Biotechnologie und Mikrobiologie durchführen.
 
-Sie können agrarische Rohstoffe nach Qualitäts- und Hygienestandards verarbeiten sowie veredeln und dabei den aktuellen Stand der Technologie in der Lebensmitteltechnologie einsetzen.
+Sie können agrarische Rohstoffe nach Qualitäts- und Hygienestandards verarbeiten und veredeln und dabei den aktuellen Stand der Technologie in der Lebensmitteltechnologie einsetzen.
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH LEBENSMITTEL- UND BIOTECHNOLOGIE
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Lebensmittel- und Biotechnologie können
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Lebensmittel- und Biotechnologie können
 
 - – konkrete Qualitätsparameter von agrarischen Rohstoffen benennen, messen, dokumentieren, interpretieren und Schlussfolgerungen zur Verwendung und Verarbeitung ziehen;
 
@@ -348,13 +346,13 @@ Die Absolventinnen und Absolventen der höheren Lehranstalt für Lebensmittel- u
 
 - – technische Instandhaltung von einschlägigen Einrichtungen, Werkzeugen, Maschinen und Anlagen praktizieren;
 
-- – pflanzliche und tierische Lebensmittel nach lebensmitteltechnologischen Kriterien verarbeiten, Milch und Milchprodukte entwickeln, herstellen und vermarkten;
+- – pflanzliche und tierische Lebensmittel nach lebensmitteltechnologischen Kriterien verarbeiten sowie Milch und Milchprodukte entwickeln, herstellen und vermarkten;
 
 - – Lebensmittel chemisch, mikrobiologisch, physikalisch sowie sensorisch analysieren und prüfen.
 
 ### LERNERGEBNISSE IM LEHRPLANBEREICH UMWELT- UND RESSOURCENMANAGEMENT
 
-Die Absolventinnen und Absolventen der höheren Lehranstalt für Umwelt- und Ressourcenmanagement können
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Umwelt- und Ressourcenmanagement können
 
 - – Strukturen, Zusammenhänge und Wechselwirkungen als Grundelemente eines naturwissenschaftlichen Weltverständnisses erkennen und darstellen;
 
@@ -366,23 +364,49 @@ Die Absolventinnen und Absolventen der höheren Lehranstalt für Umwelt- und Res
 
 - – alternative Konzepte zur natürlichen Energiegewinnung identifizieren;
 
-- – umwelttechnologische Untersuchungsmethoden auswählen und selbständig Untersuchungs- und Messvorgänge durchführen;
+- – umwelttechnologische Untersuchungsmethoden auswählen und selbstständig Untersuchungs- und Messvorgänge durchführen;
 
-- – analytisch Daten aus den Bereichen Boden, Wasser, Luft erfassen und beurteilen sowie auf ihre Umweltverträglichkeit überprüfen.
+- – analytisch Daten aus den Bereichen Boden, Wasser und Luft erfassen und beurteilen sowie auf ihre Umweltverträglichkeit überprüfen.
+
+### LERNERGEBNISSE IM LEHRPLANBEREICH INFORMATIONSTECHNOLOGIE IN DER LANDWIRTSCHAFT
+
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Informationstechnologie in der Landwirtschaft können
+
+- – landwirtschaftliche Produktionsverfahren ökonomisch und ökologisch vergleichen und beurteilen sowie landwirtschaftliche Produktionsmaßnahmen planen, durchführen und bewerten;
+
+- – die Abläufe und Anforderungen der pflanzlichen und tierischen Rohstoffproduktion sowie der Kulturlandschaftspflege für die Mechanisierung, Automatisierung und Digitalisierung beurteilen und in agrarischen Informations- und Systemtechniken umsetzen;
+
+- – Algorithmen, Datenstrukturen und Software für landwirtschaftliche Zwecke entwerfen, analysieren und implementieren;
+
+- – Grundgesetze, Bauelemente, Grundschaltungen, Messverfahren und Schutzmaßnahmen der Elektrotechnik und Elektronik erklären und anwenden;
+
+- – Komponenten der Elektro- und Automatisierungstechnik in landwirtschaftlichen Maschinen auslegen, in das Gesamtsystem der Steuerung und Regelung einbinden sowie technische Untersuchungen und Prüfaufgaben durchführen;
+
+- – Computersysteme assemblieren und aufrüsten sowie deren Komponenten und ihr Zusammenwirken beschreiben;
+
+- – Betriebssysteme in ihrer Konzeption beurteilen, auswählen, installieren und warten;
+
+- – Sicherheitskonzepte umsetzen, ausfallsichere, auch heterogene Systemarchitekturen realisieren und Netzwerkmanagement fachgerecht einsetzen;
+
+- – den Aufbau und die Funktionsweise von netzwerk- und echtzeitfähigen Mikrocontrollersystemen sowie technischen Bussystemen darstellen und für typische Problemstellungen der agrarischen Informationstechnik und Prozessdatenverarbeitung Lösungen entwickeln;
+
+- – Daten des landwirtschaftlichen Betriebes mit Datenbanken verwalten und analysieren; Datenbankarchitekturmodelle entwerfen, Abfragen mit standardisierten und strukturierten Abfragesprachen entwickeln sowie Schnittstellen und Contentmanagementsysteme installieren, konfigurieren und einsetzen;
+
+- – Methoden des Projekt- und Qualitätsmanagements im Rahmen informationstechnischer Projekte anwenden sowie notwendige Planungs- und Integrationsstrategien entwickeln und umsetzen.
 
 ### II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 ### Lehr- und Lernziele:
 
-Grundlage für die Unterrichtsplanung sind das allgemeine Bildungsziel sowie die Bildungs- und Lehraufgaben und die Lehrstoffe der einzelnen Unterrichtsgegenstände. Der Unterricht ist auf Lernergebnisse hin ausgerichtet und so zu konkretisieren, dass aktuelle Herausforderungen in der Gesellschaft, Wirtschaft, Wissenschaft und Kultur berücksichtigt werden können. Es sind Werthaltungen, Einstellungen und kreative Fähigkeiten zu fördern, um bestehende und zukünftige kulturelle, gesellschaftliche und technische Entwicklungen in der Land- und Forstwirtschaft innovativ gestalten zu können. Die einzelnen Lehrplaninhalte sind den schulspezifischen Zielsetzungen gemäß zu gewichten und auf regionale Besonderheiten ist Bedacht zu nehmen.
+Grundlage für die Unterrichtsplanung sind das allgemeine Bildungsziel sowie die Bildungs- und Lehraufgaben und die Lehrstoffe der einzelnen Unterrichtsgegenstände. Der Unterricht ist auf Lernergebnisse hin ausgerichtet und so zu konkretisieren, dass aktuelle Herausforderungen in der Gesellschaft, Wirtschaft, Wissenschaft und Kultur berücksichtigt werden können. Es sind Werthaltungen, Einstellungen und kreative Fähigkeiten zu fördern, um bestehende und zukünftige kulturelle, gesellschaftliche und technische Entwicklungen in der Land- und Forstwirtschaft innovativ gestalten zu können. Die einzelnen Lehrplaninhalte sind den schulspezifischen Zielsetzungen gemäß zu gewichten und es ist dabei auf regionale Besonderheiten Bedacht zu nehmen.
 
-Die lernergebnisorientierte Formulierung der Bildungs- und Lehraufgabe ermöglicht die Einordnung in das Qualifikationsprofil des Nationalen und Europäischen Qualifikationsrahmen.
+Die lernergebnisorientierte Formulierung der Bildungs- und Lehraufgabe ermöglicht die Einordnung in das Qualifikationsprofil des Nationalen Qualifikationsrahmens gemäß dem Bundesgesetz über den Nationalen Qualifikationsrahmen (NQR-Gesetz), BGBl. I Nr. 14/2016, und des Europäischen Qualifikationsrahmens (Empfehlung des Rates 2017/C 189/03 zur Einrichtung des Europäischen Qualifikationsrahmens für lebenslanges Lernen, ABl. Nr. C 111 vom 06.05.2008 S. 1).
 
 Die im Lehrplan angeführten zu erreichenden Bildungs- und Lehraufgaben der Unterrichtsgegenstände sind über die Schulstufen systematisch, vernetzend und nachhaltig aufzubauen. Die Reflexion ist als zentrales Instrument für Lehr- und Lernprozesse in allen Unterrichtsgegenständen zu fördern.
 
 In der Umsetzung der Bildungs- und Lehraufgaben ist der Erarbeitung von grundlegenden Erkenntnissen und Fertigkeiten der Vorzug gegenüber oberflächlicher Vielfalt zu geben. Diese Grundhaltung erfordert unter anderem exemplarisches Lehren und Lernen. Bei der Erreichung des allgemeinen Bildungsziels ist von der Vorbildung der Schülerinnen und Schüler auszugehen sowie eine praxisnahe Unterrichtsgestaltung anzustreben.
 
-Die Anpassung des Unterrichts an den aktuellen Stand der Land- und Forstwirtschaft, Technik und Wirtschaft, Gesellschaft, Kultur und Wissenschaft verlangt, dass die Lehrenden ihre fachlichen und didaktischen Kompetenzen stets eigenverantwortlich weiterentwickeln.
+Die Anpassung des Unterrichts an den aktuellen Stand der Land- und Forstwirtschaft, Technik, Wirtschaft, Gesellschaft, Kultur und Wissenschaft verlangt, dass die Lehrenden ihre fachlichen und didaktischen Kompetenzen stets eigenverantwortlich weiterentwickeln.
 
 Für den situationsadäquaten Einsatz von Sprache – insbesondere der Unterrichtssprache – und deren Weiterentwicklung in Wort und Schrift sind alle Lehrkräfte verantwortlich.
 
@@ -390,7 +414,7 @@ Um gesellschaftlichen und globalen Entwicklungen Rechnung zu tragen, sind berufs
 
 Der Entwicklung der sozialen und personalen Kompetenzen der Schülerinnen und Schüler ist in allen Unterrichtsgegenständen, vor allem bei gruppen- und projektorientierten Unterrichtsformen, besonderes Augenmerk zu schenken. Konstruktive Rückmeldungen sowie eine gezielte Steuerung der gruppendynamischen Prozesse sollen diese Entwicklung fördern.
 
-Für die Vorbereitung auf die Diplomarbeit sind auf die Methoden der wissenschaftlichen Informationsgewinnung, eine Einführung in die Grundzüge des wissenschaftlichen Arbeitens und eine korrekte Zitierweise von schriftlichen Quellen in allen betroffenen Unterrichtsgegenständen zu achten.
+Für die Vorbereitung auf die Diplomarbeit ist auf die Methoden der wissenschaftlichen Informationsgewinnung, eine Einführung in die Grundzüge des wissenschaftlichen Arbeitens und eine korrekte Zitierweise von schriftlichen Quellen in allen betroffenen Unterrichtsgegenständen zu achten.
 
 ### Unterrichtsqualität:
 
@@ -404,7 +428,7 @@ Zur Erreichung des Bildungsziels und bei den didaktischen Planungen ist von der 
 
 Die Schülerinnen und Schüler sind in allen Unterrichtsgegenständen ihren Fähigkeiten gemäß zu fördern und zu fordern. Dazu tragen Unterrichtsformen bei, die von den Stärken und Ressourcen der Schülerinnen und Schüler ausgehen. Die Möglichkeiten individueller Fördermaßnahmen sollen verstärkt in Anspruch genommen werden. Dabei sind, nach Erfordernis, Informationsfeststellungen (Lernstandserhebungen, Lernfortschrittsanalysen) einzusetzen. Unterrichtskonzepte, in denen die Schülerinnen und Schüler ihre eigenen Lernwege dokumentieren und reflektieren können, wie beispielsweise Portfoliotechniken, unterstützen die Entwicklung zu selbstständigem Lernen und Arbeiten.
 
-Praxisorientierte Aufgabenstellungen sowie problem- und handlungsorientierter Unterricht (zB Durchführung von Projekten, Fallstudien, Simulationen) führen die Schülerinnen und Schüler – einzeln und im Team – zu logischem, kreativem und vernetztem Denken, zu genauem und ausdauerndem Arbeiten sowie zu verantwortungsbewusstem Entscheiden und Handeln. Dabei sollen neben der Vermittlung von Expertenwissen individuelle und selbstgesteuerte Lernprozesse ermöglicht und beratend begleitet werden. Die Lehrenden sind in diesem Prozess Wissensvermittlerinnen und Wissensvermittler sowie Lernbegleiterinnen und Lernbegleiter gleichermaßen.
+Praxisorientierte Aufgabenstellungen sowie problem- und handlungsorientierter Unterricht (zB Durchführung von Projekten, Fallstudien, Simulationen) führen die Schülerinnen und Schüler – einzeln und im Team – zu logischem, kreativem und vernetztem Denken, zu genauem und ausdauerndem Arbeiten sowie zu verantwortungsbewusstem Entscheiden und Handeln. Dabei sollen neben der Vermittlung von Expertenwissen individuelle und selbstgesteuerte Lernprozesse ermöglicht und beratend begleitet werden. Die Lehrenden sind in diesem Prozess Wissensvermittlerinnen und Wissensvermittler.
 
 Die zeitliche und inhaltliche Abstimmung der Lehr- und Lernziele zwischen den Unterrichtsgegenständen erfordert regelmäßige pädagogische Beratungen und die Koordination aller Lehrenden. Offene Lehr- und Lernformen sowie projektorientiertes Arbeiten und integriertes Fremdsprachenlernen sind zu forcieren.
 
@@ -416,7 +440,7 @@ Zur Optimierung der Unterrichtsqualität und des Unterrichtsertrags sollen unter
 
 Die Vielfalt von Unterrichtsmethoden erfordert größtmögliche Flexibilität in der Unterrichtsorganisation und organisatorische Unterstützung auf allen Ebenen (fächerübergreifender Unterricht, Projektunterricht und andere offene Lehr- und Lernformen). Exkursionen und Lehrausgänge dienen in Ergänzung des lehrplanmäßigen Unterrichts durch unmittelbaren und anschaulichen Kontakt zum wirtschaftlichen und kulturellen Leben der Vorbereitung auf die berufliche Tätigkeit.
 
-Unter Bedachtnahme auf das Stundenausmaß und die Lehrplaninhalte können pädagogisch sinnvolle Blockungen vorgesehen werden. Zusätzlich können verschiedene Kompetenz- oder Themenbereiche eines Unterrichtsgegenstandes durch verschiedene Lehrkräfte entsprechend ihrer Qualifikation unterrichtet werden. Eine enge Kooperation dieser Lehrkräfte hinsichtlich der Abstimmung der Lehrinhalte und gemeinsamen Beurteilung der Leistungen der Schülerinnen und Schüler ist erforderlich.
+Unter Bedachtnahme auf das Stundenausmaß und die Lehrplaninhalte können pädagogisch sinnvolle Blockungen vorgesehen werden. Zusätzlich können verschiedene Kompetenz- oder Themenbereiche eines Unterrichtsgegenstandes durch verschiedene Lehrkräfte entsprechend ihrer Qualifikation unterrichtet werden. Eine enge Kooperation dieser Lehrkräfte hinsichtlich der Abstimmung der Lehrinhalte und der Leistungsbeurteilung ist erforderlich.
 
 Der Unterricht ist in allen Unterrichtsgegenständen auf das allgemeine Bildungsziel der Schulart auszurichten. Um fächerübergreifende Kenntnisse und Fertigkeiten zu gewährleisten, sind pädagogische Beratungen aller Lehrenden eines Jahrganges bzw. des Ausbildungsganges zweckmäßig. Pädagogische Abstimmungen – hinsichtlich der Jahresplanungen, Kriterien der Leistungsbeurteilung – ermöglichen Synergien, verhindern unerwünschte Redundanzen und tragen zur Vergleichbarkeit der Anforderungen und Transparenz des Unterrichts bei. Besondere Bedeutung kommt auch der Abstimmung des fachtheoretischen und fachpraktischen Unterrichts zu.
 
@@ -432,7 +456,7 @@ Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen 
 
 ### Didaktische Grundsätze des Pflichtgegenstandes Deutsch:
 
-Grundlage der Bildungs- und Lehraufgabe sind die Lernergebnisse des Pflichtgegenstandes Deutsch und das ihnen zugrundeliegende Kompetenzmodell, insbesondere die Differenzierung der Bereiche „Zuhören und Sprechen“, „Lesen“, sowie „Schreiben“. In der Einbeziehung der Ebenen von Rezeption, Interaktion und Produktion erfahren die Bereiche eine Erweiterung und Vertiefung. Rezeptive, produktive und interaktive Fertigkeiten sind in allen Bereichen integrativ zu fördern.
+Grundlage der Bildungs- und Lehraufgabe sind die Lernergebnisse des Pflichtgegenstandes Deutsch und das ihnen zugrundeliegende Kompetenzmodell, insbesondere die Differenzierung der Bereiche „Zuhören“, „Sprechen“, „Lesen“ sowie „Schreiben“. In der Einbeziehung der Ebenen von Rezeption, Interaktion und Produktion erfahren die Bereiche eine Erweiterung und Vertiefung. Rezeptive, produktive und interaktive Fertigkeiten sind in allen Bereichen integrativ zu fördern.
 
 Die sprachlichen Fertigkeiten der Schülerinnen und Schüler sind durchgängig in unterschiedlichen Schwierigkeitsgraden und in Progression im Sinne eines nachhaltigen Kompetenzerwerbs zu trainieren. Schreibhandlungen spiegeln sich in verschiedenen Textformen (Textsortenkatalog) wider, die in der Unterrichtsarbeit umzusetzen sind.
 
@@ -456,19 +480,19 @@ Zur Bearbeitung von Aufgabenstellungen sind zeitgemäße Technologien sowohl als
 
 ### Allgemeine Bestimmungen:
 
-Schulautonome Lehrplanbestimmungen (§ 5 Abs. 1 des land- und forstwirtschaftlichen Bundesschulgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume in den Bereichen der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (kompetenzorientierte Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Unterrichtsorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Ausrichtung nach dem jeweiligen Handlungsbedarf in der Schule oder in einer Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- und Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume soll sich in diesem Sinne nicht in isolierten Einzelmaßnahmen erschöpfen, sondern es bedarf eines Konzeptes, das sich an den Bedürfnissen der Schülerinnen und Schüler, der anderen Schulpartner sowie am schulischen, allgemein-kulturellen, wirtschaftlichen und regionalen Umfeld orientiert.
+Schulautonome Lehrplanbestimmungen (§ 5 Abs. 1b Land- und forstwirtschaftliches Bundesschulgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume in den Bereichen der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (kompetenzorientierte Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Unterrichtsorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Ausrichtung nach dem jeweiligen Handlungsbedarf in der Schule oder in einer Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- und Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume soll sich in diesem Sinne nicht in isolierten Einzelmaßnahmen erschöpfen. Vielmehr bedarf es eines Konzeptes, das sich an den Bedürfnissen der Schülerinnen und Schüler, der anderen Schulpartner sowie am schulischen, allgemein-kulturellen, wirtschaftlichen und regionalen Umfeld orientiert.
 
-Schulautonome Lehrplanbestimmungen haben auf das allgemeinbildende, das fachtheoretische und praktische Ausbildungsziel des Lehrplanes und auf die damit verbundenen gewerblichen, land- und forstwirtschaftlichen Berechtigungen, auf die Durchlässigkeit im Rahmen des Schulwesens und auf facheinschlägige Studienangebote Bedacht zu nehmen sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
+Schulautonome Lehrplanbestimmungen haben auf das allgemeinbildende, das fachtheoretische und praktische Ausbildungsziel des Lehrplanes und auf die damit verbundenen gewerblichen sowie land- und forstwirtschaftlichen Berechtigungen, auf die Durchlässigkeit im Rahmen des Schulwesens und auf facheinschlägige Studienangebote Bedacht zu nehmen sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 
 ### Schulautonome Abweichungen von der Stundentafel:
 
 Durch schulautonome Lehrplanbestimmungen können bei den Pflichtgegenständen sowie bei den alternativen Pflichtgegenständen Abweichungen von der Stundentafel – ausgenommen ist der Pflichtgegenstand „Religion“ – unter Beachtung der folgenden Bestimmungen vorgenommen werden:
 
-- 1. Das Stundenausmaß von insgesamt 15 Wochenstunden kann anders verteilt werden, wobei ein Pflichtgegenstand um nicht mehr als drei Wochenstunden und auf nicht weniger als zwei Wochenstunden reduziert werden darf. Ausgenommen davon ist das Laboratorium, dieses kann auch einstündig geführt werden.
+- 1. Im gesamten Ausbildungsgang darf im Ausmaß von 15 Wochenstunden von der Stundentafel abgewichen werden, wobei ein Pflichtgegenstand um nicht mehr als drei Wochenstunden erhöht und auf nicht weniger als zwei Wochenstunden reduziert werden darf. Ausgenommen davon ist das Laboratorium, dieses kann auch einstündig geführt werden.
 
-- 2. Die Gesamtstundenzahl der in den Lehrplanbereichen „Gesellschaft und Recht“, „Sprache und Kommunikation“, „Natur- und Formalwissenschaften“ festgelegten Pflichtgegenstände sowie des Pflichtgegenstandes „Bewegung und Sport“ kann insgesamt um bis zu drei Wochenstunden reduziert werden, um – im Ausmaß der Reduktion – in den genannten Lehrplanbereichen einen zusätzlichen Pflichtgegenstand einzuführen und das Stundenausmaß dieser Pflichtgegenstände sowie des Pflichtgegenstandes „Bewegung und Sport“ zu erhöhen.
+- 2. Die Gesamtstundenzahl der in den Lehrplanbereichen „Gesellschaft und Recht“, „Sprache und Kommunikation“, „Natur- und Formalwissenschaften“ sowie „Wirtschaft und Unternehmensführung, Personale und soziale Kompetenzen“ festgelegten Pflichtgegenstände kann insgesamt um bis zu drei Wochenstunden reduziert werden, um – im Ausmaß der Reduktion – in den genannten Lehrplanbereichen einen zusätzlichen Pflichtgegenstand einzuführen und das Stundenausmaß dieser Pflichtgegenstände zu erhöhen.
 
-- 3. Vom Lehrplanbereich Punkt 5 können maximal vier Wochenstunden zu den natur- und formalwissenschaftlichen Pflichtgegenständen des Lehrplanbereiches Punkt 4 sowie für den 3-jährigen Aufbaulehrgang zusätzlich zu den Pflichtgegenständen des Lehrplanbereiches Punkt 3 verschoben werden.
+- 3. Vom Lehrplanbereich Punkt 5 können in der 5-jährigen Regelform maximal vier Wochenstunden in den Lehrplanbereich des Punktes 4, im 3-jährigen Aufbaulehrgang zusätzlich auch in den Lehrplanbereich des Punktes 3 verschoben werden.
 
 - 4. In den Lehrplanbereichen der Punkte 5 und 6 können in jedem Jahrgang zwei zusätzliche Pflichtgegenstände mit mindestens zwei Wochenstunden – auch alternative Pflichtgegenstände – eingeführt und das Wochenstundenausmaß bestehender Pflichtgegenstände erhöht werden.
 
@@ -476,39 +500,39 @@ Durch schulautonome Lehrplanbestimmungen können bei den Pflichtgegenständen so
 
 - 6. In jedem (alternativen) Pflichtgegenstand ist es zulässig, die Aufteilung der Wochenstunden sowie der Bildungs- und Lehraufgabe und des Lehrstoffes auf die Jahrgänge abweichend vorzunehmen.
 
-- 7. Die alternativen Pflichtgegenstände „Zweite lebende Fremdsprache“ und „Spezialgebiete“ können bei parallel geführten Jahrgängen übergreifend ab dem III. Jahrgang der 5-jährigen Regelform sowie ab dem II. Jahrgang des 3-jährigen Aufbaulehrganges mit jeweils bis zu drei Wahlmöglichkeiten geführt werden. In „Spezialgebiete“ können diese Wahlmöglichkeiten in der 5-jährigen Regelform mit bis zu vier Wochenstunden ab dem IV. Jahrgang sowie im 3-jährigen Aufbaulehrgang mit zwei Wochenstunden im III. Jahrgang geführt werden.
+- 7. Die alternativen Pflichtgegenstände „Zweite lebende Fremdsprache“ und „Spezialgebiete“ können bei parallel geführten Jahrgängen innerhalb der 5-jährigen Regelform bzw. des 3-jährigen Aufbaulehrganges sowie auch zwischen der 5-jährigen Regelform und dem 3-jährigen Aufbaulehrgang übergreifend mit Wahlmöglichkeiten geführt werden. In „Spezialgebieten“ können pro Jahrgang mehrere Wahlmöglichkeiten (= Module) geführt werden, wobei in einem Jahrgang naturwissenschaftliche Schwerpunkte zu setzen sind. Die Bezeichnung des gewählten Moduls/der gewählten Module kann in Amtsschriften in Klammern gesondert angeführt werden.
 
-- 8. Die Gesamtzahl der in den Lehrplanbereichen (Punkte 2 bis 6) angeführten Pflichtgegenstände einschließlich alternativer Pflichtgegenstände und 1 Verbindlichen Übung darf nicht mehr als 24 Unterrichtsgegenstände betragen.
+- 8. Die Gesamtzahl aller in den Lehrplanbereichen (Punkte 2 bis 6) angeführten Pflichtgegenstände einschließlich alternativer Pflichtgegenstände und der Verbindlichen Übung darf nicht mehr als 24 betragen.
 
-- 9. Die Gesamtwochenstundenzahl aller Pflichtgegenstände einschließlich alternativer Pflichtgegenstände und 1 Verbindlichen Übung darf in jedem Jahrgang 38 Wochenstunden nicht überschreiten und 32 Wochenstunden nicht unterschreiten.
+- 9. Die Gesamtwochenstundenzahl aller Pflichtgegenstände einschließlich der alternativen Pflichtgegenstände und der Verbindlichen Übung darf in jedem Jahrgang 38 Wochenstunden nicht überschreiten und 32 Wochenstunden nicht unterschreiten.
 
-- 10. Die Summe der Gesamtwochenstunden des Ausbildungsganges einschließlich 1 Verbindlichen Übung darf nicht über- oder unterschritten werden.
+- 10. Die Summe der Gesamtwochenstunden des Ausbildungsganges einschließlich der Verbindlichen Übung darf nicht über- oder unterschritten werden.
 
 - 11. Die schulautonomen Abweichungen von der Stundentafel sind für einen gesamten Ausbildungsgang der 5-jährigen Regelform sowie des 3-jährigen Aufbaulehrganges festzulegen.
 
 ### Festlegung der Pflichtgegenstände betreffend Integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL):
 
-Als fremdsprachiger Schwerpunkt sind in einzelnen Pflichtgegenständen (vorzugsweise in fachtheoretischen Pflichtgegenständen, aber auch in allgemein bildenden und praktischen Pflichtgegenständen, ausgenommen jedoch die Pflichtgegenstände „Religion“, „Deutsch“, „Englisch“ und „Zweite lebende Fremdsprache“) ab dem III. Jahrgang der 5-jährigen Regelform sowie ab dem II. Jahrgang des 3-jährigen Aufbaulehrganges mindestens 36 Unterrichtsstunden pro Jahrgang in Abstimmung mit dem Pflichtgegenstand „Englisch“ in englischer Sprache zu unterrichten. Die Festlegung der einzelnen Pflichtgegenstände im Jahrgang sowie deren Stundenausmaß hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Als fremdsprachiger Schwerpunkt sind in einzelnen Pflichtgegenständen (vorzugsweise in fachtheoretischen Pflichtgegenständen, aber auch in allgemein bildenden und praktischen Pflichtgegenständen, ausgenommen jedoch die Pflichtgegenstände „Religion“, „Deutsch“, „Englisch“ und „Zweite lebende Fremdsprache“) ab dem III. Jahrgang der 5-jährigen Regelform sowie ab dem II. Jahrgang des 3-jährigen Aufbaulehrganges mindestens 36 Unterrichtsstunden pro Jahrgang in Abstimmung mit dem Pflichtgegenstand „Englisch“ gleichmäßig über das Schuljahr verteilt in englischer Sprache zu unterrichten. Im I. und II. Jahrgang der 5-jährigen Regelform sowie im I. Jahrgang des 3jährigen Aufbaulehrganges können bis zu 36 Unterrichtsstunden pro Jahrgang in Abstimmung mit dem Pflichtgegenstand „Englisch“ gleichmäßig über das Schuljahr verteilt in englischer Sprache unterrichtet werden. Die Festlegung der einzelnen Pflichtgegenstände im jeweiligen Jahrgang sowie deren Stundenausmaß hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
 
-Unberührt davon bleibt gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes die Möglichkeit, eine lebende Fremdsprache als Unterrichtssprache (Arbeitssprache) anzuordnen.
+Unberührt davon bleibt gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, die Möglichkeit, eine lebende Fremdsprache als Unterrichtssprache (Arbeitssprache) anzuordnen.
 
 ### Verbindliche Übung:
 
-Durch schulautonome Lehrplanbestimmungen kann im I. Jahrgang der 5-jährigen Regelform 1 Verbindliche Übung in Abstimmung mit einem oder mehreren angeführten Pflichtgegenständen im Ausmaß von höchstens zwei Wochenstunden vorgesehen werden.
+Durch schulautonome Lehrplanbestimmungen kann im I. Jahrgang der 5-jährigen Regelform eine Verbindliche Übung in Abstimmung mit einem oder mehreren angeführten Pflichtgegenständen im Ausmaß von höchstens zwei Wochenstunden vorgesehen werden.
 
 ### Freigegenstände, Unverbindliche Übungen:
 
-Durch schulautonome Lehrplanbestimmungen können weitere Freigegenstände und Unverbindliche Übungen sowie ein geändertes Wochenstundenausmaß für bestehende Freigegenstände und Unverbindliche Übungen vorgesehen werden.
+Durch schulautonome Lehrplanbestimmungen können zusätzlich zu den bestehenden Freigegenständen und Unverbindlichen Übungen weitere Freigegenstände und Unverbindliche Übungen sowie ein geändertes Wochenstundenausmaß für bestehende Freigegenstände und Unverbindliche Übungen vorgesehen werden.
 
 ### Schulautonome Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes sowie Festlegung der besonderen didaktischen Grundsätze:
 
-Die Bildungs- und Lehraufgabe und der Lehrstoff bestehender Unterrichtsgegenstände können zwischen den Jahrgängen bzw. Semestern verschoben werden. Werden neue Unterrichtsgegenstände geschaffen, sind jedenfalls die Bildungs- und Lehraufgabe sowie der Lehrstoff festzulegen. Wird das Stundenausmaß bestehender Unterrichtsgegenstände um mehr als eine Wochenstunde erhöht, sind zusätzliche Bildungs- und Lehraufgaben sowie Lehrstoffe festzulegen. Bei um mehr als eine Wochenstunde reduzierten Unterrichtsgegenständen sind die Bildungs- und Lehraufgaben sowie Lehrstoffe an das neu festgelegte Wochenstundenausmaß anzupassen. Die schulautonome Aufteilung bzw. Abänderung der Bildungs- und Lehraufgabe hat auf Querverbindungen zwischen den einzelnen Unterrichtsgegenständen, auf die Durchlässigkeit des österreichischen Schulwesens, auf die Bildungsaufgabe der Schulart (§§ 2 und 9 des land- und forstwirtschaftlichen Bundesschulgesetzes), auf das allgemeine Bildungsziel, auf die zentralen Lernergebnisse sowie auf das fachbezogene Qualifikationsprofil des Lehrplanes Bedacht zu nehmen.
+Die Bildungs- und Lehraufgabe und der Lehrstoff bestehender Unterrichtsgegenstände können zwischen den Jahrgängen bzw. Semestern verschoben werden. Werden neue Unterrichtsgegenstände geschaffen, sind jedenfalls die Bildungs- und Lehraufgabe sowie der Lehrstoff festzulegen. Wird das Stundenausmaß bestehender Unterrichtsgegenstände um mehr als eine Wochenstunde erhöht, sind zusätzliche Bildungs- und Lehraufgaben sowie Lehrstoffe festzulegen. Bei um mehr als eine Wochenstunde reduzierten Unterrichtsgegenständen sind die Bildungs- und Lehraufgaben sowie Lehrstoffe an das neu festgelegte Wochenstundenausmaß anzupassen. Die schulautonome Aufteilung bzw. Abänderung der Bildungs- und Lehraufgabe hat auf Querverbindungen zwischen den einzelnen Unterrichtsgegenständen, auf die Durchlässigkeit des österreichischen Schulwesens, auf die Bildungsaufgabe der Schulart (§§ 2 und 9 Land- und forstwirtschaftliches Bundesschulgesetz), auf das allgemeine Bildungsziel, auf die zentralen Lernergebnisse sowie auf das fachbezogene Qualifikationsprofil des Lehrplanes Bedacht zu nehmen.
 
 Durch schulautonome Lehrplanbestimmungen können erforderlichenfalls für einzelne Unterrichtsgegenstände besondere didaktische Grundsätze festgelegt werden.
 
 ### Übungsteile von Unterrichtsgegenständen:
 
-Die im Lehrplan enthaltene Verteilung der Übungsstunden auf die einzelnen Jahrgänge oder das vorgesehene Stundenausmaß der Übungen pro Jahrgang kann schulautonom abgeändert werden, wobei jedoch die Übungen in den einzelnen Pflichtgegenständen nicht zur Gänze entfallen dürfen.
+Die im Lehrplan enthaltene Verteilung der Übungsstunden auf die einzelnen Jahrgänge oder das im Lehrplan vorgesehene Stundenausmaß der Übungen pro Jahrgang kann schulautonom abgeändert werden, wobei jedoch die Übungen in den einzelnen Pflichtgegenständen nicht zur Gänze entfallen dürfen.
 
 ### IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
@@ -518,7 +542,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der jeweils geltenden Fassung.
 
 b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der jeweils geltenden Fassung.
 
 c) Altkatholischer Religionsunterricht
 
@@ -632,41 +656,41 @@ Wahrnehmen und Perspektiven einnehmen
 
 Die Schülerin/der Schüler kann
 
-- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten.
+- - Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten.
 
-- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+- - sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
 
 Analysieren und Reflektieren
 
 Die Schülerin/der Schüler kann
 
-- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen.
+- - ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen.
 
-- – Wissen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+- - Wissen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
 
 Argumentieren und Urteilen
 
 Die Schülerin/der Schüler kann
 
-- – moralische und ethische Grundkonzepte darstellen, ihre historischen und kulturellen Zusammenhänge verstehen.
+- - moralische und ethische Grundkonzepte darstellen, ihre historischen und kulturellen Zusammenhänge verstehen.
 
-- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+- - Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
 
 Interagieren und Sich-Mitteilen
 
 Die Schülerin/der Schüler kann
 
-- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen.
+- - eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen.
 
-- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+- - Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
 
 Handlungsoptionen entwickeln
 
 Die Schülerin/der Schüler kann
 
-- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen.
+- - durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen.
 
-- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+- - die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
 
 ### Anwendungsbereiche
 
@@ -946,7 +970,7 @@ Geschichte:
 
 Erster Weltkrieg (humanitäres Völkerrecht), Russische Revolution, Neuordnung Europas, Entwicklungen in der Innen- und Außenpolitik in der 1. Republik in Österreich.
 
-Totalitäre Ideologien und Systeme, Nationalsozialismus und Faschismus (Politik, Verfolgung, Antisemitismus und Holocaust, Widerstand), Zweiter Weltkrieg, Neuordnung Europas, Kommunismus (Ost-West-Konflikt), Staatsvertrag, Neutralität, Entwicklungen in der Innen- und Außenpolitik in der 2. Republik in Österreich .
+Totalitäre Ideologien und Systeme, Nationalsozialismus und Faschismus (Politik, Verfolgung, Antisemitismus und Holocaust, Widerstand), Zweiter Weltkrieg, Neuordnung Europas, Kommunismus (Ost-West-Konflikt), Staatsvertrag, Neutralität, Entwicklungen in der Innen- und Außenpolitik in der 2. Republik in Österreich.
 
 IV. Jahrgang:
 
@@ -966,7 +990,7 @@ Bereich Politische Bildung
 
 - – sich aktiv auf Basis der Bürger- und Menschenrechte am politischen Geschehen beteiligen;
 
-- – als verantwortungsvolle EU-Bürgerinnen und -Bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
+- – als verantwortungsvolle Unionsbürgerinnen und -bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
 
 - – sich für Minderheiten- und Menschenrechte begründet einsetzen;
 
@@ -978,7 +1002,7 @@ Bereich Recht
 
 - – die unterschiedlichen Arten von Rechtsakten erkennen und verschiedenen staatlichen Institutionen zuordnen;
 
-- – einfache Anträge vor allem im elektronischen Behördenweg selbständig stellen;
+- – einfache Anträge vor allem im elektronischen Behördenweg selbstständig stellen;
 
 - – bei privaten und beruflichen Problemen gezielt Rechtsauskünfte einholen;
 
@@ -992,7 +1016,7 @@ Bereich Recht
 
 Politische Bildung:
 
-Europäisches Parlament, Europa-Wahl, EU-Einigungsprozess und Erweiterung, Europäische Parteien, Menschenrechte, Freiheits- und Bürgerechte, Rassismus, Migration.
+Europäisches Parlament, Wahlen zum Parlament der Europäischen Union, Einigungsprozess und Erweiterung der Europäischen Union, Europäische Parteien, Menschenrechte, Freiheits- und Bürgerrechte, Rassismus, Migration.
 
 Recht:
 
@@ -1012,7 +1036,7 @@ Bereich Politische Bildung
 
 - – wesentliche Konvergenzen und Divergenzen europäischer und außereuropäischer Staaten identifizieren sowie ergriffene Entwicklungs- und Lösungskonzepte nennen;
 
-- – als verantwortungsvolle EU-Bürgerinnen und -Bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
+- – als verantwortungsvolle Unionsbürgerinnen und -bürger handeln und Einblicke in aktuelle politische Entwicklungen nehmen;
 
 - – sich für Minderheiten- und Menschenrechte begründet einsetzen;
 
@@ -1096,9 +1120,11 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
 
 Kommunikation auf verschiedenen Sprachebenen, Sprechen in Standardsprache, Darstellung von einfachen Sachverhalten, einfaches Präsentieren, freies Sprechen und Erzählen, gendersensible Formulierung.
 
@@ -1174,9 +1200,11 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
 
 Grundlagen der Rhetorik wie Sprech- und Redetechnik, Präsentationsarten, Aufbau und Inhalt einer Präsentation, Auswahl und Einsatz von Präsentationsmedien.
 
@@ -1252,9 +1280,13 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Fragetechniken, Planung, Durchführung und Nachbereitung einer Präsentation, Auswahl und Einsatz von Präsentationsmedien.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Fragetechniken, Planung, Durchführung und Nachbereitung einer Präsentation, Auswahl und Einsatz von Präsentationsmedien.
 
 Lesen:
 
@@ -1330,9 +1362,13 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Anwendung von rhetorischen Kenntnissen in Sprech- und Präsentationssituationen unter besonderer Berücksichtigung von para- und nonverbalen Äußerungen.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Anwendung von rhetorischen Kenntnissen in Sprech- und Präsentationssituationen unter besonderer Berücksichtigung von para- und nonverbalen Äußerungen.
 
 Lesen:
 
@@ -1408,7 +1444,11 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
+
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
 
 Einsatz unterschiedlicher Stil- und Sprachebenen als Gestaltungsmittel, angemessene Reaktionen auf Gesprächsbeiträge, Unterscheidung von Sach- und Beziehungsebene, Vorbringen und Verteidigen von gegensätzlichen Standpunkten.
 
@@ -1482,15 +1522,19 @@ Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
 Bereich Sprachbewusstsein
 
-- – Sprachnormen anwenden, indem die Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie in der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln in der Orthografie und Zeichensetzung einsetzen;
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie in der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln in der Orthografie und Zeichensetzung einsetzen;
 
 - – Begriffe und Fachtermini text-, adressaten- und situationsadäquat anwenden.
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituation und bei der Rezeption von Medien, Einsatz unterschiedlicher Stil- und Sprachebenen als Gestaltungsmittel, Nützen des sprachlichen Registers (Standard-, Umgangssprache, Dialekte, Soziolekte), Unterscheidung von Sach- und Beziehungsebene, Abwägen von Argumenten, Entwicklung von Argumentationsstrategien.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Einsatz unterschiedlicher Stil- und Sprachebenen als Gestaltungsmittel, Nützen des sprachlichen Registers (Standard-, Umgangssprache, Dialekte, Soziolekte), Unterscheidung von Sach- und Beziehungsebene, Abwägen von Argumenten, Entwicklung von Argumentationsstrategien.
 
 Lesen:
 
@@ -1536,7 +1580,7 @@ Bereich Lesen
 
 Bereich Schreiben
 
-- – Texte mit unterschiedlichen Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen;
 
 - – Texte gemäß ihrer Funktion verfassen und geschlechtersensibel formulieren;
 
@@ -1550,7 +1594,7 @@ Bereich Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien
 
 - – durch die Beschäftigung mit Kunstwerken Einblicke in unterschiedliche Kunstformen gewinnen;
 
-- – Medien, Kunst und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen und als Mittel der öffentlichen Meinungsbildung reflektieren.
+- – Medien, Kunst- und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen und als Mittel der öffentlichen Meinungsbildung reflektieren.
 
 Bereich Sprachbewusstsein
 
@@ -1564,9 +1608,13 @@ Bereich Sprachbewusstsein
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, gezielter Einsatz sprachlicher Register (Standard-, Umgangssprache, Dialekte, Soziolekte), Anwendung von Kommunikations- und Argumentationsstrategien.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Gezielter Einsatz sprachlicher Register (Standard-, Umgangssprache, Dialekte, Soziolekte), Anwendung von Kommunikations- und Argumentationsstrategien.
 
 Lesen:
 
@@ -1574,7 +1622,7 @@ Sicherung der Lese- und Textsortenkompetenz, Texterschließung, Recherche, Quell
 
 Schreiben:
 
-Prozessorientiertes Schreiben, Portfoliotechniken, informierende und meinungsbildende Textsorten wie Textinterpretation, Einführung in das wissenschaftliche Schreiben (Fachsprache, Zitierregeln, elaborierter Schreibstrategien), Redigieren eigener und fremder Texte.
+Prozessorientiertes Schreiben, Portfoliotechniken, informierende und meinungsbildende Textsorten wie Textinterpretation, Einführung in das wissenschaftliche Schreiben (Fachsprache, Zitierregeln, elaborierte Schreibstrategien), Redigieren eigener und fremder Texte.
 
 Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien:
 
@@ -1638,13 +1686,17 @@ Bereich Sprachbewusstsein
 
 - – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen;
 
-- – die deutsche Sprache und ihre Varietäten einordnen und in ihrem im Verhältnis zu anderen Sprachen betrachten.
+- – die deutsche Sprache und ihre Varietäten einordnen und in ihrem Verhältnis zu anderen Sprachen betrachten.
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, gezielter Einsatz von Argumentationsstrategien.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Gezielter Einsatz von Argumentationsstrategien.
 
 Lesen:
 
@@ -1714,17 +1766,21 @@ Bereich Sprachbewusstsein
 
 - – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthografie und Zeichensetzung anwenden;
 
-- – Fachtermini text-, adressaten- und situations- und medienadäquat anwenden;
+- – Fachtermini text-, adressaten-, situations- und medienadäquat anwenden;
 
 - – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen;
 
-- – die deutsche Sprache und ihre Varietäten einordnen und in ihrem im Verhältnis zu anderen Sprachen betrachten.
+- – die deutsche Sprache und ihre Varietäten einordnen und in ihrem Verhältnis zu anderen Sprachen betrachten.
 
 ### Lehrstoff:
 
-Zuhören und Sprechen:
+Zuhören:
 
-Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, gezielter Einsatz von Kommunikations- und Präsentationstechniken.
+Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien.
+
+Sprechen:
+
+Gezielter Einsatz von Kommunikations- und Präsentationstechniken.
 
 Lesen:
 
@@ -1838,7 +1894,7 @@ Eine einstündige Schularbeit.
 
 Die Schülerinnen und Schüler können
 
-- – die Hauptpunkte in Gesprächen und Hörtexten verstehen, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird und sowohl allgemeine Aussagen als auch spezifische Details erkennen;
+- – die Hauptpunkte in Gesprächen und Hörtexten verstehen, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird, und sowohl allgemeine Aussagen als auch spezifische Details erkennen;
 
 - – die Bedeutung unbekannter Wörter aus dem Zusammenhang erschließen und die Bedeutung des Satzes verstehen, wenn es sich um ein bekanntes Thema handelt;
 
@@ -1882,7 +1938,7 @@ Die Schülerinnen und Schüler können
 
 - – Sachinformationen über alltags- und berufsbezogene Themen verstehen und dabei Hauptaussagen sowie Einzelinformationen erkennen, sofern klar artikuliert und in der Standardsprache oder mit vertrautem Akzent gesprochen wird, wobei die Bedeutung wesentlicher unbekannter Wörter aus dem Kontext erschlossen werden kann;
 
-- – Lese- und Hörtexte zu aktuellen Ereignissen und Themen aus Alltags- und Berufssituationen verstehen, die auch die Beschreibung von Emotionen mit einschließen;
+- – Lese- und Hörtexte zu aktuellen Ereignissen und Themen aus Alltags- und Berufssituationen verstehen, die auch die Beschreibung von Emotionen miteinschließen;
 
 - – Alltags- und Berufssituationen sprachlich bewältigen, auch wenn hin und wieder eine Wiederholung oder Erklärung einzelner Wörter notwendig ist und dabei auch als Sprachmittlerinnen und Sprachmittler auftreten;
 
@@ -2002,7 +2058,7 @@ Eine zweistündige Schularbeit.
 
 Die Schülerinnen und Schüler können
 
-- – längeren Redebeiträgen und komplexeren Argumentationen vertrauter Themen, sofern der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist;
+- – längeren Redebeiträgen und komplexeren Argumentationen vertrauter Themen, sofern der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist, folgen;
 
 - – Fachdiskussionen im eigenen Spezialgebiet verstehen und den wesentlichen Punkten von Vorträgen, Gesprächen und Berichten folgen;
 
@@ -2012,7 +2068,7 @@ Die Schülerinnen und Schüler können
 
 - – in anspruchsvolleren Fachartikeln wichtige Einzelinformationen auffinden;
 
-- – Gespräche über viele Alltags- und Fachthemen oder über Interessensgebiete weitgehend fließend und spontan führen;
+- – Gespräche über viele Alltags- und Fachthemen oder über Interessengebiete weitgehend fließend und spontan führen;
 
 - – ihren Standpunkt, Gedanken und Gefühle, Absichten und Wünsche klar zum Ausdruck bringen, auf Gegenargumente eingehen sowie verschiedene Vorschläge beurteilen;
 
@@ -2024,7 +2080,7 @@ Die Schülerinnen und Schüler können
 
 Allgemeine Kommunikationsthemen:
 
-Kulturelle, gesellschaftspolitische, aktuelle Themen wie globale soziale und wirtschaftliche Entwicklungen, wissenschaftliche Innovationen und neue Technologien.
+Kulturelle, gesellschaftspolitische, aktuelle Themen wie globale, soziale und wirtschaftliche Entwicklungen, wissenschaftliche Innovationen und neue Technologien.
 
 Beruflich relevante Kommunikationsthemen:
 
@@ -2434,7 +2490,7 @@ Bereich Stoffwechsel, Steuer- und Regelmechanismen
 
 - – die grundlegenden Stoffwechselvorgänge autotropher und heterotropher Lebewesen erklären;
 
-- – den Aufbau von Proteinen, Fetten und Kohlenhydraten und ihre wesentlichen Funktionen für Lebewesen beschreiben
+- – den Aufbau von Proteinen, Fetten und Kohlenhydraten und ihre wesentlichen Funktionen für Lebewesen beschreiben;
 
 - – Aufbau und Funktionsweise von Enzymen erklären und biologischen Beispielen zuordnen.
 
@@ -2470,7 +2526,7 @@ ATP, Energieformen, Assimilationen, Dissimilationen, Proteine, Fette, Kohlenhydr
 
 Ökologie:
 
-Biotop, Biozönose, Stoffkreisläufe, Energie-und Biomassepyramide, Biodiversität, Nachhaltigkeit, Humanökologie, abiotische und biotische Umweltfaktoren, Artenkenntnis.
+Biotop, Biozönose, Stoffkreisläufe, Energie- und Biomassepyramide, Biodiversität, Nachhaltigkeit, Humanökologie, abiotische und biotische Umweltfaktoren, Artenkenntnis.
 
 Bionik und Nanotechnologie:
 
@@ -2542,7 +2598,7 @@ Grundlagen der Ethologie, Beispiele arttypischen Verhaltens.
 
 Ökologie:
 
-Artenkenntnis, Zeigerpflanzen, Biodiversität, Pflanzensoziologie, abiotische und biotische Umweltfaktoren ausgewählte Themenbereiche aus der Humanökologie.
+Artenkenntnis, Zeigerpflanzen, Biodiversität, Pflanzensoziologie, abiotische und biotische Umweltfaktoren, ausgewählte Themenbereiche aus der Humanökologie.
 
 4. Semester – Kompetenzmodul 4:
 
@@ -2876,7 +2932,7 @@ Bereich Funktionale Zusammenhänge
 
 - – Änderungsprozesse (Wachstum, Abnahme, Abklingen und Sättigung) mit Hilfe der Exponentialfunktion und der logistischen Funktion modellieren, deren Parameter bestimmen und im Kontext einsetzen;
 
-- – diskrete begrenzte und unbegrenzte Zu- und Abnahmeprozesse mit den Begriffen der Systemdynamik beschreiben und die Auswirkungen der zugrunde liegenden Parameter interpretieren.
+- – diskrete begrenzte und unbegrenzte Zu- und Abnahmeprozesse mit den Begriffen der Systemdynamik beschreiben und die Auswirkungen der zugrundeliegenden Parameter interpretieren.
 
 ### Lehrstoff:
 
@@ -2920,7 +2976,7 @@ Bereich Wirtschafts- und Finanzmathematik
 
 Funktionale Zusammenhänge:
 
-Folgenbegriff, geometrische Folge und Reihe.
+Folgenbegriff, geometrische Folgen und Reihen.
 
 Analysis:
 
@@ -3122,7 +3178,7 @@ Bereich Informatiksysteme
 
 - – Vor- und Nachteile marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, benutzerdefinierte Einstellungen vornehmen, Daten verwalten, Software installieren und deinstallieren;
 
-- – Netzwerksressourcen nutzen und Netzwerkkomponenten benennen und einsetzen und im Netzwerk auftretende Probleme erkennen, benennen und qualifizierte Supportmeldungen formulieren.
+- – Netzwerkressourcen nutzen und Netzwerkkomponenten benennen und einsetzen und im Netzwerk auftretende Probleme erkennen, benennen und qualifizierte Supportmeldungen formulieren.
 
 Bereich Publikation und Kommunikation
 
@@ -3448,7 +3504,7 @@ Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
 ### B. Alternative Pflichtgegenstände
 
-Siehe Anlagen 1.1. bis 1.9.
+Siehe Anlagen 1.1. bis 1.10.
 
 ### C. Pflichtpraktikum
 
@@ -3460,9 +3516,9 @@ Die Schülerinnen und Schüler können
 
 - – einen umfassenden Einblick in die Organisation von Betrieben und Bereichen der Fachrichtung gewinnen;
 
-- - Pflichten und Rechte der Arbeitnehmerinnen und Arbeitnehmer umreißen und diese auf die unmittelbare berufliche Situation hin reflektieren;
+- – Pflichten und Rechte der Arbeitnehmerinnen und Arbeitnehmer umreißen und diese auf die unmittelbare berufliche Situation hin reflektieren;
 
-- - sich Vorgesetzten sowie Mitarbeiterinnen und Mitarbeitern gegenüber korrekt und selbstsicher verhalten;
+- – sich Vorgesetzten sowie Mitarbeiterinnen und Mitarbeitern gegenüber korrekt und selbstsicher verhalten;
 
 - – durch die Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Berufs– und Arbeitsleben erwerben.
 
@@ -3734,7 +3790,7 @@ Die Schülerinnen und Schüler können
 
 - – einfachen Alltagstexten zu vertrauten Themen die wichtigsten Informationen entnehmen;
 
-- – vertraute Alltagssituationen bewältigen wie Gespräche in Geschäfte, Restaurants und an Schaltern, über vertraute Dinge wie Wohnsituation, Ausbildung und Tätigkeiten berichten;
+- – vertraute Alltagssituationen bewältigen wie Gespräche in Geschäften, Restaurants und an Schaltern, über vertraute Dinge wie Wohnsituation, Ausbildung und Tätigkeiten berichten;
 
 - – eine Reihe einfacher Wendungen und Sätze zu einem kurzen Text verbinden und ein kurzes Gespräch führen;
 
@@ -3810,7 +3866,7 @@ Die Schülerinnen und Schüler können
 
 - – komplexere Zahlen, Preis- und Zeitangaben verstehen, wenn sie mehrmals gehört werden;
 
-- – einfachen Alltagstexten und sehr einfache Sachtexten zu vertrauten Themen konkrete Informationen entnehmen;
+- – einfachen Alltagstexten und sehr einfachen Sachtexten zu vertrauten Themen konkrete Informationen entnehmen;
 
 - – in einigen vertrauten, einfachen und routinemäßigen Situationen Informationen zu Familie, sozialen Beziehungen, Schule und Freizeit direkt austauschen sowie einfache Vereinbarungen treffen;
 
