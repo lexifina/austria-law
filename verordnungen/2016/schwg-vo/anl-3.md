@@ -60,7 +60,7 @@ Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 
 1. Nach jedem Einstellen in die oder Verbringen aus der Freilandhaltung sind die dazu eingesetzten Gerätschaften zu reinigen und zu desinfizieren.
 
-2. Betriebseigene Fahrzeuge sind unmittelbar nach Abschluss von Tiertransporten vollständig auf einem befestigten Platz zu reinigen.
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 405/2021)
 
 3. Fahrzeuge, Maschinen und sonstige Gerätschaften, die unmittelbar in der Schweinehaltung von verschiedenen Betrieben gemeinsam benutzt werden, sind jeweils im abgebenden Betrieb zu reinigen und zu desinfizieren, bevor sie in einem anderen Betrieb eingesetzt werden.
 
@@ -74,7 +74,7 @@ b) Schutzkleidung, sofern es sich nicht um Einwegschutzkleidung handelt, regelm�
 
 c) Einstreu sicher vor Wildschweinen geschützt gelagert wird.
 
-5. Im Rahmen der Reinigung und Desinfektion anfallende Flüssigkeiten sind schadlos zu entsorgen.
+5. Reinigung und Desinfektion sind entsprechend den Herstellerangaben (Produktinformation und Sicherheitsdatenblatt) durchzuführen. Bei der Entsorgung sind die geltenden toxikologischen und ökologischen Rechtsvorschriften und Normen zu beachten.
 
 ## Abschnitt IV
 

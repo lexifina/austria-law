@@ -40,7 +40,7 @@ Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 
 2. im Betrieb jederzeit ausreichend Einwegkleidung oder betriebseigene und gereinigte Schutzkleidung zur Verfügung steht,
 
-3. Futter und Einstreu am Betrieb vor Wildschweinen geschützt gelagert werden kann und
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 405/2021)
 
 4. über die Eintragung in das nach der Tierkennzeichnungsverordnung erforderliche Bestandsregister hinaus in eine sonstige Bestandsdokumentation unverzüglich die Zahl der täglichen Todesfälle, bei Saugferkeln die Zahl der Saugferkelverluste je Wurf, die Zahl der Aborte und Totgeburten eingetragen werden.
 
@@ -50,7 +50,7 @@ Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 
 1. Nach jeder Einstallung oder Ausstallung von Schweinen sind die dazu eingesetzten Gerätschaften und der Verladeplatz zu reinigen. Zwischen der Ausstallung und der Wiederbelegung ist der freigewordene Stall einschließlich der vorhandenen Einrichtungen und Gegenstände zu reinigen.
 
-2. Betriebseigene Fahrzeuge sind unmittelbar nach Abschluss von Tiertransporten vollständig zu reinigen.
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 405/2021)
 
 3. Fahrzeuge, Maschinen und sonstige Gerätschaften, die unmittelbar in der Schweinehaltung von verschiedenen Betrieben gemeinsam benutzt werden, sind jeweils im abgebenden Betrieb zu reinigen und zu desinfizieren, bevor sie in einem anderen Betrieb eingesetzt werden.
 
