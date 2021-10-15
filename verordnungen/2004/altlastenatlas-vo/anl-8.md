@@ -73,3 +73,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST V7: Bäckerei Kopf |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Dornbirn Dornbirn (92001) 8568/5, 8569/4, 8570/2, 8571/3, 8571/4, .1143/1, .1143/2, .2305 |
+
+| Art der Altlast: | Altlast |
+
+| Datum der Altlastausweisung: | 15.10.2021 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |

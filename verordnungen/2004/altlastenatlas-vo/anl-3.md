@@ -192,11 +192,9 @@
 
 | Datum der Altlastausweisung: | 2.9.1991 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 20.4.1992 |
-
-| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST N13: Gipsdeponie Jungbunzlauer |
 
@@ -430,17 +428,15 @@
 
 | Katastralgemeinde: | Neunkirchen (23321) |
 
-| Grundstücksnummern*): | 314/3, 397/12 |
+| Grundstücksnummern: | 314/3, 397/12 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 11.12.1997 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 13.5.1998 |
-
-| *) Mit der Verordnung BGBl. II Nr. 188/2014 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 397/12 wurde ergänzt. |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST N28: Linoleumfabrik Brunn am Gebirge |
 
@@ -548,15 +544,15 @@
 
 | Katastralgemeinde: | Viehofen (19594) |
 
-| Grundstücksnummern: | 315/1, 316, 317/1, 318/2, 318/5, 318/6 |
+| Grundstücksnummern: | 315/1, 316, 317/1, 318/2, 318/5 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 30.11.1999 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST N36: Deponie Deutsch Wagram – Spindler |
 
@@ -1126,7 +1122,7 @@
 
 | Prioritätenklasse*): | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.7.2018“ |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST N69: Stolllack |
 
@@ -1505,3 +1501,39 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 01.04.2021 |
+
+| ALTLAST N93: Holzimprägnierung Rütgers Amstetten Werk I |
+
+| Bezirk: | Amstetten |
+
+| Gemeinde: | Amstetten |
+
+| Katastralgemeinde: | Amstetten (3003) |
+
+| Grundstücksnummern: | 1843/3, 1843/11, 1843/12, 1843/13, 1843/14, 2028/1 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.10.2021 |
+
+| Prioritätenklasse: | - |
+
+| Datum der Prioritätenklassifizierung: | - |
+
+| ALTLAST N94: Hirschwanger Accumulatorenfabrik |
+
+| Bezirk: | Neunkirchen |
+
+| Gemeinde: | Reichenau an der Rax |
+
+| Katastralgemeinde: | Hirschwang (23116) |
+
+| Grundstücksnummern: | 14/2, 14/7, 17/1, 18/3, 18/4, 18/8, 18/12, .128/1, .128/4, .130, .149, .170, .171, .172, .192 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.10.2021 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |

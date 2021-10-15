@@ -286,9 +286,9 @@
 
 | Datum der Altlastausweisung: | 26.2.1998 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 13.5.1998 |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST ST20: Gaswerk Rudersdorf |
 
@@ -469,3 +469,21 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
+
+| ALTLAST ST33: Teerteiche Trieben |
+
+| Bezirk: | Liezen |
+
+| Gemeinde: | Trieben |
+
+| Katastralgemeinde: | Trieben (67517) |
+
+| Grundstücksnummern: | 937 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.10.2021 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |

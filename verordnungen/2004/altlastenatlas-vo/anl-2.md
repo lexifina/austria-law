@@ -188,15 +188,15 @@
 
 | Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
 
-| Grundstücksnummern: | 941 |
+| Grundstücksnummern: | 941/1, 941/2 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 27.6.1994 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 22.3.2002 |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST K13: ÖCW Weißenstein |
 
@@ -274,15 +274,15 @@
 
 | Katastralgemeinde: | St. Michael (76017) |
 
-| Grundstücksnummern: | 1114, 1123, 1124 |
+| Grundstücksnummern: | 1123 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 21.1.1998 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 22.3.2002 |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST K18: Deponie Hart |
 
@@ -452,15 +452,15 @@
 
 | ALTLAST K28: Jungfer Akkumulatorenfabrik |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt-Land Feistritz im Rosental Feistritz im Rosental (72001) .49/1, .49/2, .51/1, .51/2, .53, .56, .57, 514/1, 517/1, 518/1, 518/2, 518/3, 521/1, 525/1, 527, 549/30, 733 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt-Land Feistritz im Rosental Feistritz im Rosental (72001) 527/1, 527/2, .49/2 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.11.2010 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2010 |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST K29: BBU Miniumfabrik Saag |
 

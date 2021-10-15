@@ -1210,17 +1210,15 @@
 
 | Katastralgemeinde: | Gallneukirchen (45624) |
 
-| Grundstücksnummern*): | 104/1, 105/4 |
+| Grundstücksnummern: | 104/1, 105/4 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.11.2006 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2006 |
-
-| *) Mit der Verordnung BGBl. II Nr. 25/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 93 wurde gestrichen, die Grundstücksnummern 104/1 und 105/4 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 | ALTLAST O73: Tankstelle Stiglechner |
 
@@ -1407,3 +1405,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
+
+| ALTLAST O85: Ölverunreinigung Ennskai |
+
+| Bezirk: | Steyr |
+
+| Gemeinde: | Steyr |
+
+| Katastralgemeinde: | Steyr (49233) |
+
+| Grundstücksnummern: | .46, .47, .49, .51, 1313/1, 1397/3 |
+
+| Art der Altlast: | Altlast |
+
+| Datum der Altlastausweisung: | 15.10.2021 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |

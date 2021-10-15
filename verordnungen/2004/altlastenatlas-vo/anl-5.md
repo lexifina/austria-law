@@ -287,3 +287,39 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
+
+| ALTLAST S21: CKW-Kontamination Schattauergasse Altenmarkt |
+
+| Bezirk: | Sankt Johann im Pongau |
+
+| Gemeinde: | Altenmarkt im Pongau |
+
+| Katastralgemeinde: | Altenmarkt (55301) |
+
+| Grundstücksnummern: | 576/1, 582 |
+
+| Art der Altlast: | Altlast |
+
+| Datum der Altlastausweisung: | 15.10.2021 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.10.2021 |
+
+| ALTLAST S22: Chemische Reinigung Wührer |
+
+| Bezirk: | Sankt Johann im Pongau |
+
+| Gemeinde: | Radstadt |
+
+| Katastralgemeinde: | Radstadt (55317) |
+
+| Grundstücksnummern: | 16 |
+
+| Art der Altlast: | Altlast |
+
+| Datum der Altlastausweisung: | 15.10.2021 |
+
+| Prioritätenklasse: | - |
+
+| Datum der Prioritätenklassifizierung: | - |
