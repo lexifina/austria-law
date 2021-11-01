@@ -242,9 +242,7 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 
   - 6.2.4 Änderungen der für die Förderungsgewährung maßgeblichen Verhältnisse unverzüglich der COFAG schriftlich bekannt zu geben;
 
-  - 6.2.5 das Bundesgesetz betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (COVID-19-Maßnahmengesetz – COVID-19-MG), BGBl. I Nr. 12/2020 und die auf seiner Basis ergangenen Verordnungen zu beachten;
-
-  - 6.2.6 die COFAG über alle gegen das Unternehmen anhängigen Verfahren gemäß § 8 Abs. 3, Abs. 4 und Abs. 6 COVID-19-MG zu informieren und im Falle einer rechtskräftigen Verurteilung den gewährten Lockdown-Umsatzersatz II an die COFAG zurückzuzahlen.
+(Anm.: Punkte 6.2.5 und 6.2.6 aufgehoben durch BGBl. II Nr. 518/2021)
 
 Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragsteller dem Antragseinbringer mittels Beauftragung, dass er sich gemäß den Punkten 6.2.1 bis 6.2.6 verpflichtet.
 
