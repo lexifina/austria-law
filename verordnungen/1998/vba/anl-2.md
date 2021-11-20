@@ -1,12 +1,12 @@
 ### Anhang 2
 
-### ORGANISMENLISTEN
+## Anhang 2
 
-### A: Bakterien
+## ORGANISMENLISTEN
+
+A: Bakterien
 
 | Bakterien und ähnliche Organismen | Risikogruppe | Hinweis |
-
-| Actinobacillus actinomycetemcomitans | 2 |
 
 | Actinomadura madurae | 2 |
 
@@ -16,27 +16,35 @@
 
 | Actinomyces israelii | 2 |
 
-| Actinomyces pyogenes | 2 |
+| Actinomyces spp. | 2 |
 
-| Actinomyces spp | 2 |
+| Aggregatibacter actinomycetemcomitans (Actinobacillus actinomycetemcomitans) | 2 |
+
+| Anaplasma spp. | 2 |
 
 | Arcanobacterium haemolyticum (Corynebacterium haemolyticum) | 2 |
 
-| Bacillus anthracis | 3 |
+| Arcobacter butzleri | 2 |
+
+| Bacillus anthracis | 3 | T |
 
 | Bacteroides fragilis | 2 |
 
-| Bartonella acilliformis | 2 |
+| Bacteroides spp. | 2 |
 
-| Bartonella (Rochalimea) spp | 2 |
+| Bartonella bacilliformis | 2 |
 
 | Bartonella quintana (Rochalimaea quintana) | 2 |
+
+| Bartonella (Rochalimea) spp. | 2 |
 
 | Bordetella bronchiseptica | 2 |
 
 | Bordetella parapertussis | 2 |
 
-| Bordetella pertussis | 2 | V |
+| Bordetella pertussis | 2 | T, V |
+
+| Bordetella spp. | 2 |
 
 | Borrelia burgdorferi | 2 |
 
@@ -44,127 +52,179 @@
 
 | Borrelia recurrentis | 2 |
 
-| Borrelia spp | 2 |
+| Borrelia spp. | 2 |
+
+| Brachyspira spp. | 2 |
 
 | Brucella abortus | 3 |
 
 | Brucella canis | 3 |
 
+| Brucella inopinata | 3 |
+
 | Brucella melitensis | 3 |
 
 | Brucella suis | 3 |
+
+| Burkholderia cepacia | 2 |
 
 | Burkholderia mallei (Pseudomonas mallei) | 3 |
 
 | Burkholderia pseudomallei (Pseudomonas pseudomallei) | 3 |
 
-| Campylobacter fetus | 2 |
+| Campylobacter fetus subsp. fetus | 2 |
 
-| Campylobacter jejuni | 2 |
+| Campylobacter fetus subsp. venerealis | 2 |
 
-| Campylobacter spp | 2 |
+| Campylobacter jejuni subsp. doylei | 2 |
+
+| Campylobacter jejuni subsp. jejuni | 2 |
+
+| Campylobacter spp. | 2 |
 
 | Cardiobacterium hominis | 2 |
 
-| Chlamydia pneumoniae | 2 |
+| Cardiobacterium valvarum | 2 |
 
-| Chlamydia trachomatis | 2 |
+| Chlamydia abortus (Chlamydophila abortus) | 2 |
 
-| Chlamydia psittaci (aviaere Stämme) | 3 |
+| Chlamydia caviae (Chlamydophila caviae) | 2 |
 
-| Chlamydia psittaci (sonstige Stämme) | 2 |
+| Chlamydia felis (Chlamydophila felis) | 2 |
+
+| Chlamydia pneumoniae (Chlamydophila pneumoniae) | 2 |
+
+| Chlamydia psittaci (Chlamydophila psittaci) (aviäre Stämme) | 3 |
+
+| Chlamydia psittaci (Chlamydophila psittaci) (sonstige Stämme) | 2 |
+
+| Chlamydia trachomatis (Chlamydophila trachomatis) | 2 |
 
 | Clostridium botulinum | 2 | T |
 
-| Clostridium perfringens | 2 |
+| Clostridium difficile | 2 | T |
+
+| Clostridium perfringens | 2 | T |
 
 | Clostridium tetani | 2 | T, V |
 
-| Clostridium spp | 2 |
+| Clostridium spp. | 2 |
 
 | Corynebacterium diphtheriae | 2 | T, V |
 
 | Corynebacterium minutissimum | 2 |
 
-| Corynebacterium pseudotuberculosis | 2 |
+| Corynebacterium pseudotuberculosis | 2 | T |
 
-| Corynebacterium spp | 2 |
+| Corynebacterium ulcerans | 2 | T |
+
+| Corynebacterium spp. | 2 |
 
 | Coxiella burnetii | 3 |
 
 | Edwardsiella tarda | 2 |
 
-| Ehrlichia sennetsu (Rickettsia Sennetsu) | 2 |
-
-| Ehrlichia spp | 2 |
+| Ehrlichia spp. | 2 |
 
 | Eikenella corrodens | 2 |
 
-| Enterobacter aerogenes/cloacae | 2 |
+| Elizabethkingia meningoseptica (Flavobacterium meningosepticum) | 2 |
 
-| Enterobacter spp | 2 |
+| Enterobacter aerogenes (Klebsiella mobilis) | 2 |
 
-| Enterococcus spp | 2 |
+| Enterobacter cloacae subsp. cloacae (Enterobacter cloacae) | 2 |
+
+| Enterobacter spp. | 2 |
+
+| Enterococcus spp. | 2 |
 
 | Erysipelothrix rhusiopathiae | 2 |
 
-| Escherichia coli (außer nichtpathogene Staemme) | 2 |
+| Escherichia coli (außer nichtpathogene Stämme) | 2 |
 
-| Escherichia coli, verotoxinbildende Stämme (zB 0157: H7 |
-
-| oder 0103), (EHEC) | 3 (**) | T |
-
-| Flavobacterium meningosepticum | 2 |
+| Escherichia coli, verotoxinbildende Stämme (zB 0157: H7 oder 0103) | 3 (**) | T |
 
 | Fluoribacter bozemanae (Legionella) | 2 |
 
-| Francisella tularensis (Typ A) | 3 |
+| Francisella hispaniensis | 2 |
 
-| Francisella tularensis (Typ B) | 2 |
+| Francisella tularensis subsp. holarctica | 2 |
 
-| Fusobacterium necrophorum | 2 |
+| Francisella tularensis subsp. mediasiatica | 2 |
+
+| Francisella tularensis subsp. novicida | 2 |
+
+| Francisella tularensis subsp. tularensis | 3 |
+
+| Fusobacterium necrophorum subsp. funduliforme | 2 |
+
+| Fusobacterium necrophorum subsp. necrophorum | 2 |
 
 | Gardnerella vaginalis | 2 |
 
 | Haemophilus ducreyi | 2 |
 
-| Haemophilus influenzae | 2 |
+| Haemophilus influenzae | 2 | V |
 
-| Haemophilus spp | 2 |
+| Haemophilus spp. | 2 |
 
 | Helicobacter pylori | 2 |
 
+| Helicobacter spp. | 2 |
+
 | Klebsiella oxytoca | 2 |
 
-| Klebsiella pneumoniae | 2 |
+| Klebsiella pneumoniae subsp. ozaenae | 2 |
 
-| Klebsiella spp | 2 |
+| Klebsiella pneumoniae subsp. pneumoniae | 2 |
 
-| Legionella pneumophila | 2 |
+| Klebsiella pneumoniae subsp. rhinoscleromatis | 2 |
 
-| Legionella spp | 2 |
+| Klebsiella spp. | 2 |
+
+| Legionella pneumophila subsp. fraseri | 2 |
+
+| Legionella pneumophila subsp. pascullei | 2 |
+
+| Legionella pneumophila subsp. pneumophila | 2 |
+
+| Legionella spp. | 2 |
 
 | Leptospira interrogans (alle Serotypen) | 2 |
 
+| Leptospira interrogans spp. | 2 |
+
 | Listeria monocytogenes | 2 |
 
-| Listeria ivanovii | 2 |
+| Listeria ivanovii subsp. ivanovii | 2 |
 
-| Micoplasma hominis | 2 |
+| Listeria ivanovii subsp. londoniensis | 2 |
 
-| Micoplasma caviae | 2 |
+| Morganella morganii subsp. morganii (Proteus morganii) | 2 |
 
-| Morganella morganii | 2 |
+| Morganella morganii subsp. sibonii | 2 |
+
+| Mycobacterium abscessus subsp. abscessus | 2 |
 
 | Mycobacterium africanum | 3 | V |
 
-| Mycobacterium avium/intracellulare | 2 |
+| Mycobacterium avium subsp. avium (Mycobacterium avium) | 2 |
 
-| Mycobacterium bovis (außer BCG-Stamm) | 3 | V |
+| Mycobacterium avium subsp. paratuberculosis (Mycobacterium paratuberculosis) | 2 |
+
+| Mycobacterium avium subsp. silvaticum | 2 |
+
+| Mycobacterium bovis | 3 | V |
+
+| Mycobacterium caprae (Mycobacterium tuberculosis subsp. caprae) | 3 |
 
 | Mycobacterium chelonae | 2 |
 
+| Mycobacterium chimaera | 2 |
+
 | Mycobacterium fortuitum | 2 |
+
+| Mycobacterium intracellulare | 2 |
 
 | Mycobacterium kansasii | 2 |
 
@@ -176,7 +236,7 @@
 
 | Mycobacterium microti | 3 (**) |
 
-| Mycobacterium paratuberculosis | 2 |
+| Mycobacterium pinnipedii | 3 |
 
 | Mycobacterium scrofulaceum | 2 |
 
@@ -190,11 +250,17 @@
 
 | Mycobacterium xenopi | 2 |
 
+| Mycoplasma hominis | 2 |
+
 | Mycoplasma pneumoniae | 2 |
+
+| Mycoplasma spp. | 2 |
 
 | Neisseria gonorrhoeae | 2 |
 
 | Neisseria meningitidis | 2 | V |
+
+| Neorickettsia sennetsu (Rickettsia sennetsu, Ehrlichia sennetsu) | 2 |
 
 | Nocardia asteroides | 2 |
 
@@ -206,17 +272,25 @@
 
 | Nocardia otitidiscaviarum | 2 |
 
-| Pasteurella multocida | 2 |
+| Nocardia spp. | 2 |
 
-| Pasteurella spp | 2 |
+| Orientia tsutsugamushi (Rickettsia tsutsugamushi) | 3 |
+
+| Pasteurella multocida subsp.gallicida (Pasteurella gallicida) | 2 |
+
+| Pasteurella multocida subsp.multocida | 2 |
+
+| Pasteurella multocida subsp.septica | 2 |
+
+| Pasteurella spp. | 2 |
 
 | Peptostreptococcus anaerobius | 2 |
 
 | Plesiomonas shigelloides | 2 |
 
-| Porphyromonas spp | 2 |
+| Porphyromonas spp. | 2 |
 
-| Prevotella spp | 2 |
+| Prevotella spp. | 2 |
 
 | Proteus mirabilis | 2 |
 
@@ -224,69 +298,79 @@
 
 | Proteus vulgaris | 2 |
 
-| Providencia alcalifaciens | 2 |
+| Providencia alcalifaciens (Proteus inconstans) | 2 |
 
-| Providencia rettgeri | 2 |
+| Providencia rettgeri (Proteus rettgeri) | 2 |
 
-| Providencia spp | 2 |
+| Providencia spp. | 2 |
 
-| Pseudomonas aeruginosa | 2 |
+| Pseudomonas aeruginosa | 2 | T |
 
-| Rhodococcus equi | 2 |
+| Rhodococcus hoagii (Corynebacterium equi) | 2 |
+
+| Rickettsia africae | 3 |
 
 | Rickettsia akari | 3 (**) |
 
-| Rickettsia canada | 3 (**) |
+| Rickettsia australis | 3 |
+
+| Rickettsia canadensis | 2 |
 
 | Rickettsia conorii | 3 |
 
-| Rickettsia montana | 3 (**) |
+| Rickettsia heilongjiangensis | 3 (**) |
 
-| Rickettsia typhi (Rickettsia mooseri) | 3 |
+| Rickettsia japonica | 3 |
+
+| Rickettsia montanensis | 2 |
+
+| Rickettsia typhi | 3 |
 
 | Rickettsia prowazekii | 3 |
 
 | Rickettsia rickettsii | 3 |
 
-| Rickettsia tsutsugamushi | 3 |
+| Rickettsia sibirica | 3 |
 
-| Rickettsia spp | 2 |
+| Rickettsia spp. | 2 |
 
-| Salmonella Arizonae | 2 |
+| Salmonella enterica (choleraesuis) subsp. arizonae | 2 |
 
 | Salmonella Enteritidis | 2 |
-
-| Salmonella Typhimurium | 2 |
 
 | Salmonella Paratyphi A, B, C | 2 | V |
 
 | Salmonella Typhi | 3 (**) | V |
 
-| Salmonella (sonstige Serovarietaeten) | 2 |
+| Salmonella Typhimurium | 2 |
 
-| Serpulina spp | 2 |
+| Salmonella (sonstige Serotypen) | 2 |
 
 | Shigella boydii | 2 |
 
-| Shigella dysenteriae (Typ 1) | 3 (**) | T |
+| Shigella dysenteriae (Serotyp 1) | 3 (**) | T |
 
-| Shigella dysenteriae außer Typ 1 | 2 |
+| Shigella dysenteriae, außer Serotyp 1 | 2 |
 
 | Shigella flexneri | 2 |
 
 | Shigella sonnei | 2 |
 
-| Staphylococcus aureus | 2 |
+| Staphylococcus aureus | 2 | T |
 
 | Streptobacillus moniliformis | 2 |
 
-| Streptococcus pneumoniae | 2 |
+| Streptococcus agalactiae | 2 |
 
-| Streptococcus pyogenes | 2 |
+| Streptococcus dysgalactiae subsp. equisimilis | 2 |
 
-| Streptococcus spp | 2 |
+| Streptococcus pneumoniae | 2 | T, V |
+
+| Streptococcus pyogenes | 2 | T |
 
 | Streptococcus suis | 2 |
+
+| Streptococcus spp. | 2 |
 
 | Treponema carateum | 2 |
 
@@ -294,291 +378,507 @@
 
 | Treponema pertenue | 2 |
 
-| Treponema spp | 2 |
+| Treponema spp. | 2 |
 
-| Vibrio cholerae (einschließlich El Tor) | 2 |
+| Trueperella pyogenes | 2 |
 
-| Vibrio parahaemolyticus | 2 |
+| Ureaplasma parvum | 2 |
 
-| Vibrio spp | 2 |
+| Ureaplasma urealyticum | 2 |
 
-| Yersinia enterocolitica | 2 |
+| Vibrio cholerae (einschließlich El Tor) | 2 | T, V |
 
-| Yersinia pestis | 3 | V |
+| Vibrio parahaemolyticus (Benecka parahaemolytica) | 2 |
+
+| Vibrio spp. | 2 |
+
+| Yersinia enterocolitica subsp. enterolitica | 2 |
+
+| Yersinia enterocolitica subsp. palearctica | 2 |
+
+| Yersinia pestis | 3 |
 
 | Yersinia pseudotuberculosis | 2 |
 
-| Yersinia spp | 2 |
+| Yersinia spp. | 2 |
 
-### B: Viren
+B: Viren
 
 | Viren | Risikogruppe | Hinweis |
 
-| Adenoviridae | 2 |
+| (Ordnungen) |
 
-| Arenaviridae |
+| (Familien) |
 
-| Gruppe LCM-LASV-Komplex (Altwelt-Arenaviren): |
+| (Gattungen) |
 
-| Lassa Virus | 4 |
+| Bunyavirales |
 
-| Virus der Lymphozytaeren Choriomeningitis (neurotrope | 3 |
+| Hantaviridae |
 
-| Stämme) |
+| Orthohantavirus |
 
-| Virus der Lymphozytaeren Choriomeningitis (sonstige Stämme) | 2 |
+| Andes-Orthohantavirus (Hantavirusarten, die das Hantavirus-induzierte Pulmonale Syndrom [HPS] hervorrufen) | 3 |
 
-| Mopeia-Virus | 2 |
+| Bayou-Orthohantavirus | 3 |
 
-| sonstige LCM-LASV-Komplex-Viren | 2 |
+| Black-Creek-Canal-Orthohantavirus | 3 |
 
-| Tacaribe-Virus-Komplex (Neuwelt-Arenaviren): |
+| Cano-Delgadito-Orthohantavirus | 3 |
 
-| Guanarito-Virus | 4 |
+| Choclo-Orthohantavirus | 3 |
 
-| Junin-Virus | 4 |
+| Dobrava-Belgrade-Orthohantavirus (Hantavirusarten, die Hämorrhagisches Fieber mit renalem Syndrom [HFRS] hervorrufen) | 3 |
 
-| Sabia-Virus | 4 |
+| El-Moro-Canyon-Orthohantavirus | 3 |
 
-| Machupo-Virus | 4 |
+| Hantaan-Orthohantavirus (Hantavirusarten, die Hämorrhagisches Fieber mit renalem Syndrom [HFRS] hervorrufen) | 3 |
 
-| Flexal-Virus | 3 |
+| Laguna-Negra-Orthohantavirus | 3 |
 
-| sonstige Tacaribe-Komplex-Viren | 2 |
+| Prospect-Hill-Orthohantavirus | 2 |
 
-| Astroviridae | 2 |
+| Puumala-Orthohantavirus (Hantavirusarten, die Nephropathia Epidemica [NE] hervorrufen) | 2 |
 
-| Bunyaviridae |
+| Seoul-Orthohantavirus (Hantavirusarten, die Hämorrhagisches Fieber mit renalem Syndrom [HFRS] hervorrufen) | 3 |
 
-| Bhanja | 2 |
+| Sin-Nombre-Orthohantavirus (Hantavirusarten, die das Hantavirale Pulmonale Syndrom [HPS] hervorrufen) | 3 |
 
-| Belgrade (auch bekannt als Dobrava) | 3 |
+| Sonstige als pathogen bekannte Hantaviren | 2 |
 
-| Bunyamwera-Virus | 2 |
+| Nairoviridae |
 
-| Germiston | 2 |
+| Orthonairovirus |
 
-| Oropouche-Virus | 3 |
+| Orthonairovirus des Hämorrhagischen Kongo-Krim-Fiebers | 4 |
 
-| Virus der Kalifornischen Enzephalitis | 2 |
+| Dugbe-Orthonairovirus | 2 |
 
-| Sin Nombre (vormals Muerto Canyon) | 3 |
+| Hazara-Orthonairovirus | 2 |
 
-| Hantaviren |
+| Nairobi-Sheep-Disease-Orthonairovirus | 2 |
 
-| Hantaan (Virus des Koreanischen Haemorrhagischen Fiebers) | 3 |
+| Sonstige als pathogen bekannte Nairoviren | 2 |
 
-| Seoul-Virus | 3 |
+| Peribunyaviridae |
 
-| Puumala-Virus | 2 |
+| Orthobunyavirus |
 
-| Prospect-Hill-Virus | 2 |
+| Bunyamwera-Orthobunyavirus (Germiston-Virus) | 2 |
 
-| Sonstige Hantaviren | 2 |
+| Orthobunyavirus der Kalifornischen Enzephalitis | 2 |
 
-| Nairoviren |
+| Oropouche-Orthobunyavirus | 3 |
 
-| Virus des Haemorrhagischen Kongo-Krim-Fiebers | 4 |
+| Sonstige als pathogen bekannte Orthobunyaviren | 2 |
 
-| Hazara-Virus | 2 |
+| Phenuiviridae |
 
-| Phleboviren |
+| Phlebovirus |
 
-| Rift-Valley-Fieber-Virus | 3 | V |
+| Bhanja-Phlebovirus | 2 |
 
-| Papatacifieber-Virus | 2 |
+| Punta-Toro-Phlebovirus | 2 |
 
-| Toscana-Virus | 2 |
+| Rift-Valley-Fieber-Phlebovirus | 3 |
 
-| Sonstige als pathogen bekannte Bunyaviren | 2 |
+| Sandfliegen-Fieber-Naples-Phlebovirus (Toscana-Virus) | 2 |
 
-| Caliciviridae |
+| SFTS-Phlebovirus (Severe Fever with Thrombocytopenia Syndrome) | 3 |
 
-| Hepatitis-E-Virus | 3 (**) |
+| Sonstige als pathogen bekannte Phleboviren | 2 |
 
-| Norwalk-Virus | 2 |
-
-| Sonstige Caliciviridae | 2 |
-
-| Coronaviridae |
-
-| Severe-Acute-Respiratory-Syndrome-Related-Coronavirus-2 (SARS-CoV-2)(1) | 3 |
-
-| Sonstige Coronaviridae | 2 |
-
-| (1) Nichtproliferative diagnostische Laborarbeiten an SARS-CoV-2 sind in einer Einrichtung unter Anwendung von Verfahren durchzuführen, bei denen mindestens die Schutzmaßnahmen nach Anhang 1.RG2 getroffen werden. Proliferative Arbeiten an SARS-CoV-2 sind in einem Hochsicherheitslabor, in dem mindestens die Schutzmaßnahmen nach Anhang 1.RG3 getroffen werden, mit Unterdruck zur Atmosphäre durchzuführen. |
-
-| Filoviridae |
-
-| Ebola-Virus | 4 |
-
-| Marburg-Virus | 4 |
-
-| Flaviviridae |
-
-| Australische X-Enzephalitis (Murray-Valley-Enzephalitis) | 3 |
-
-| Zentraleuropaeisches Zeckenenzephalitis-Virus | 3 (**) | V |
-
-| Absettarov | 3 |
-
-| Hanzalova | 3 |
-
-| Hepatitis G | 3 (**) |
-
-| Hypr | 3 |
-
-| Kumlinge | 3 |
-
-| Denguevirus Typ 1–4 | 3 |
-
-| Hepatitis-C-Virus | 3 (**) |
-
-| Japan-B-Enzephalitis | 3 | V |
-
-| Kyasanur-Forest-Virus | 3 | V |
-
-| Louping-ill-Virus | 3 (**) |
-
-| Virus des Omsker Haemorrhagischen Fiebers (a) | 3 | V |
-
-| Powassan-Virus | 3 |
-
-| Rocio | 3 |
-
-| Virus der Russischen Frühsommer-Enzephalitis (a) | 3 | V |
-
-| St.-Louis-Enzephalitis | 3 |
-
-| Wesselbron-Virus | 3 (**) |
-
-| West-Nil-Fieber-Virus | 3 |
-
-| Gelbfieber | 3 | V |
-
-| Sonstige als pathogen bekannte Flaviviren | 2 |
-
-| Hepadnaviridae |
-
-| Hepatitis-B-Virus | 3 (**) | V |
-
-| Hepatitis-D-Virus (Deltavirus) (b) | 3 (**) | V |
+| Herpesvirales |
 
 | Herpesviridae |
 
-| Zytomegalievirus | 2 |
+| Cytomegalovirus |
 
-| Epstein-Barr-Virus | 2 |
+| Humanes Betaherpesvirus 5 (Zytomegalievirus) | 2 |
 
-| Herpes-Virus hominis 7 | 2 |
+| Lymphocryptovirus |
 
-| Herpes-Virus hominis 8 | 2 |
+| Humanes Gammaherpesvirus 4 (Epstein-Barr-Virus) | 2 |
 
-| Herpesvirus simiae (Herpes-B-Virus) | 3 |
+| Rhadinovirus |
 
-| Herpes-simplex-Virus 1 und 2 | 2 |
+| Humanes Gammaherpesvirus 8 | 2 |
 
-| Varicella-Zoster-Virus | 2 |
+| Roseolovirus |
 
-| Human B-lymphotropic virus (HBLV – HHV6) | 2 |
+| Humanes Betaherpesvirus 6A (Humanes B-lymphotropes Virus) | 2 |
 
-| Orthomyxoviridae |
+| Humanes Betaherpesvirus 6B | 2 |
 
-| Influenzaviren Typ A, B, C | 2 | V (c) |
+| Humanes Betaherpesvirus 7 | 2 |
 
-| durch Zecken übertragbare Orthomyxoviridae: |
+| Simplexvirus |
 
-| Dhori- und Thogotovirus | 2 |
+| Macacines Alphaherpesvirus 1 (Herpesvirus simiae, Herpes-B-Virus) | 3 |
 
-| Papovaviridae |
+| Humanes Alphaherpesvirus 1 (Humanes Herpesvirus 1, Herpes-simplex-Virus Typ 1) | 2 |
 
-| BK- und JC-Virus | 2 | (d) |
+| Humanes Alphaherpesvirus 2 (Humanes Herpesvirus 2, Herpes-simplex-Virus Typ 2) | 2 |
 
-| Humanes Papillomavirus | 2 | (d) |
+| Varicellovirus |
+
+| Humanes Alphaherpesvirus 3 (Varicella-Zoster-Virus) | 2 | V |
+
+| Mononegavirales |
+
+| Filoviridae |
+
+| Ebolavirus | 4 |
+
+| Marburgvirus |
+
+| Marburg-Marburgvirus | 4 |
 
 | Paramyxoviridae |
 
-| Masernvirus | 2 | V |
-
-| Mumpsvirus | 2 | V |
+| Avulavirus |
 
 | Newcastle-Disease-Virus | 2 |
 
-| Parainfluenzaviren Typ 1 bis 4 | 2 |
+| Henipavirus |
 
-| Respiratory-Syncytial-Virus | 2 |
+| Hendra-Henipavirus | 4 |
 
-| Parvoviridae |
+| Nipah-Henipavirus | 4 |
 
-| Parvovirus des Menschen (B 19) | 2 |
+| Morbillivirus |
 
-| Picornaviridae |
+| Masern-Morbillivirus | 2 | V |
 
-| Acute haemorrhagicconjunctivitis virus (AHC) | 2 |
+| Respirovirus |
 
-| Coxsackie-Viren | 2 |
+| Humanes Respirovirus 1 (Parainfluenzavirus 1) | 2 |
 
-| ECHO-Viren | 2 |
+| Humanes Respirovirus 3 (Parainfluenzavirus 3) | 2 |
 
-| Hepatitis-A-Virus (Typ 72 der humanen Enteroviren) | 2 | V |
+| Rubulavirus |
 
-| Poliomyelitis-Virus | 2 | V |
+| Mumps-Rubulavirus | 2 | V |
 
-| Rhinoviren | 2 |
+| Humanes Rubulavirus 2 (Parainfluenzavirus 2) | 2 |
 
-| Poxviridae |
+| Humanes Rubulavirus 4 (Parainfluenzavirus 4) | 2 |
 
-| Büffelpockenvirus (e) | 2 |
+| Pneumoviridae |
 
-| Kuhpockenvirus | 2 |
+| Metapneumovirus |
 
-| Elefantenpockenvirus (f) | 2 |
+| Orthopneumovirus |
 
-| Melkerknoten-Virus | 2 |
-
-| Molluscum-contagiosum-Virus | 2 |
-
-| Affenpockenvirus | 3 | V |
-
-| Orf-Virus | 2 |
-
-| Kaninchenpockenvirus (g) | 2 |
-
-| Vacciniavirus | 2 |
-
-| Variola-major- und Variola-minor-Virus | 4 | V |
-
-| Weisse-Pocken-Virus (variola virus) | 4 | V |
-
-| Yatapox virus (Tana Yaba) | 2 |
-
-| Reoviridae |
-
-| Coltiviren | 2 |
-
-| Humane Rotaviren | 2 |
-
-| Orbiviren | 2 |
-
-| Reoviren | 2 |
-
-| Retroviridae |
-
-| Immundefizienz-Viren des Menschen | 3 (**) |
-
-| Viren der humanen T-Zell-Leukaemien (HTLV-1 und HTLV-2) | 3 (**) |
-
-| SIV (h) | 3 (**) |
+| Humanes Orthopneumovirus (Respiratory-Syncytial-Virus) | 2 |
 
 | Rhabdoviridae |
 
-| Tollwutvirus | 3 (**) | V |
+| Lyssavirus |
 
-| Virus der vesikulaeren Stomatitis | 2 |
+| Australisches Fledermaus-Lyssavirus | 3 (**) | V |
+
+| Duvenhage-Lyssavirus | 3 (**) | V |
+
+| Europäisches Fledermaus-Lyssavirus 1 | 3 (**) | V |
+
+| Europäisches Fledermaus-Lyssavirus 2 | 3 (**) | V |
+
+| Lagos-Fledermaus-Lyssavirus | 3 (**) |
+
+| Mokola-Lyssavirus | 3 |
+
+| Rabies-Lyssavirus | 3 (**) | V |
+
+| Vesiculovirus |
+
+| Virus der vesikulären Stomatitis, Alagoas-Vesiculovirus | 2 |
+
+| Virus der vesikulären Stomatitis, Indiana-Vesiculovirus | 2 |
+
+| Virus der vesikulären Stomatitis, New-Jersey-Vesiculovirus | 2 |
+
+| Piry-Vesiculovirus (Piry-Virus) | 2 |
+
+| Nidovirales |
+
+| Coronaviridae |
+
+| Betacoronavirus |
+
+| Severe-Acute-Respiratory-Syndrome-Related-Virus (SARS-Coronavirus) | 3 |
+
+| Severe-Acute-Respiratory-Syndrome-Related-Coronavirus-2 (SARS-CoV-2) (a) | 3 |
+
+| Middle East respiratory syndrome coronavirus (MERS-Coronavirus) | 3 |
+
+| Sonstige als pathogen bekannte Coronaviridae | 2 |
+
+| Picornavirales |
+
+| Picornaviridae |
+
+| Cardiovirus |
+
+| Saffoldvirus | 2 |
+
+| Cosavirus |
+
+| Cosavirus A | 2 |
+
+| Enterovirus |
+
+| Enterovirus A | 2 |
+
+| Enterovirus B | 2 |
+
+| Enterovirus C | 2 |
+
+| Enterovirus D Humanes Enterovirus Typ 70 (Acute-Haemorrhagic-Conjunctivitis-Virus) | 2 |
+
+| Rhinoviren | 2 |
+
+| Poliovirus, Typ 1 und 3 | 2 | V |
+
+| Poliovirus, Typ 2 | 3 | V |
+
+| Hepatovirus |
+
+| Hepatovirus A (Hepatitis-A-Virus, Humanes Enterovirus Typ 72) | 2 | V |
+
+| Kobuvirus |
+
+| Aichivirus A (Aichivirus 1) | 2 |
+
+| Parechovirus |
+
+| Parechovirus A (Humanes Parechovirus) | 2 |
+
+| Parechovirus B (Ljunganvirus) | 2 |
+
+| Sonstige als pathogen bekannte Picornaviridae | 2 |
+
+| Nicht zugewiesen |
+
+| Adenoviridae | 2 |
+
+| Astroviridae | 2 |
+
+| Arenaviridae |
+
+| Mammarenavirus |
+
+| Brazilian-Mammarenavirus | 4 |
+
+| Chapare-Mammarenavirus | 4 |
+
+| Flexal-Mammarenavirus | 3 |
+
+| Guanarito-Mammarenavirus | 4 |
+
+| Junín-Mammarenavirus | 4 |
+
+| Lassa-Mammarenavirus | 4 |
+
+| Lujo-Mammarenavirus | 4 |
+
+| Mammarenavirus der Lymphozytären Choriomeningitis (neurotrope Stämme) | 2 |
+
+| Mammarenavirus der Lymphozytären Choriomeningitis (sonstige Stämme) | 2 |
+
+| Machupo-Mammarenavirus | 4 |
+
+| Mobala-Mammarenavirus | 2 |
+
+| Mopeia-Mammarenavirus | 2 |
+
+| Tacaribe-Mammarenavirus | 2 |
+
+| Whitewater-Arroyo-Mammarenavirus | 3 |
+
+| Caliciviridae |
+
+| Norovirus |
+
+| Norovirus (Norwalkvirus) | 2 |
+
+| Sonstige als pathogen bekannte Caliciviridae | 2 |
+
+| Hepadnaviridae |
+
+| Orthohepadnavirus |
+
+| Hepatitis-B-Virus | 3 (**) | V |
+
+| Hepeviridae |
+
+| Orthohepevirus |
+
+| Orthohepevirus A (Hepatitis-E-Virus) | 2 |
+
+| Flaviviridae |
+
+| Flavivirus |
+
+| Denguevirus | 3 |
+
+| Virus der Japanischen Enzephalitis | 3 | V |
+
+| Kyasanur-Forest-Disease-Virus | 3 | V |
+
+| Louping-ill-Virus | 3 (**) |
+
+| Murray-Valley-Enzephalitisvirus (Virus der Australischen Enzephalitis) | 3 |
+
+| Virus des Omsker Hämorrhagischen Fiebers | 3 |
+
+| Powassan-Virus | 3 |
+
+| Rocio-Virus | 3 |
+
+| St.-Louis-Enzephalitisvirus | 3 |
+
+| Zeckenenzephalitisvirus |
+
+| Absettarovvirus | 3 |
+
+| Fernöstlicher Subtyp des Zeckenenzephalitisvirus | 3 |
+
+| Hanzalovavirus | 3 |
+
+| Hyprvirus | 3 |
+
+| Kumlingevirus | 3 |
+
+| Negishivirus | 3 |
+
+| Sibirischer Subtyp des Zeckenenzephalitisvirus | 3 | V |
+
+| Virus der Russischen Frühsommer-Enzephalitis (b) | 3 | V |
+
+| Zentraleuropäischer Subtyp des Zeckenenzephalitisvirus | 3 (**) | V |
+
+| Wesselsbronvirus | 3 (**) |
+
+| West-Nil-Fieber-Virus | 3 |
+
+| Gelbfiebervirus | 3 | V |
+
+| Zikavirus | 2 |
+
+| Sonstige als pathogen bekannte Flaviviren | 2 |
+
+| Hepacivirus |
+
+| Hepacivirus C (Hepatitis-C-Virus) | 3 (**) |
+
+| Orthomyxoviridae |
+
+| Gammainfluenzavirus |
+
+| Influenza-C-Virus | 2 |
+
+| Influenzavirus A |
+
+| Hoch pathogene aviäre Influenzaviren HPAIV (H5), z. B. H5N1 | 3 |
+
+| Hoch pathogene aviäre Influenzaviren HPAIV (H7), z. B. H7N7, H7N9 | 3 |
+
+| Influenza-A-Virus | 2 | V |
+
+| Influenza-A-Virus A/New York/1/18 (H1N1) (Spanische Grippe 1918) | 3 |
+
+| Influenza-A-Virus A/Singapore/1/57 (H2N2) | 3 |
+
+| Niedrig pathogene aviäre Influenzaviren (LPAIV) H7N9 | 3 |
+
+| Influenzavirus B |
+
+| Influenza-B-Virus | 2 | V |
+
+| Thogotovirus |
+
+| Dhori-Virus (von Zecken übertragene Orthomyxoviridae: Dhori) | 2 |
+
+| Thogoto-Virus (von Zecken übertragene Orthomyxoviridae: Thogoto) | 2 |
+
+| Papillomaviridae | 2 |
+
+| Parvoviridae |
+
+| Erythroparvovirus |
+
+| Erythroparvovirus der Primaten 1 (Humanes Parvovirus, Parvovirus B 19) | 2 |
+
+| Polyomaviridae |
+
+| Betapolyomavirus |
+
+| Humanes Polyomavirus 1 (BK-Virus) | 2 |
+
+| Humanes Polyomavirus 2 (JC-Virus) | 2 |
+
+| Poxviridae |
+
+| Molluscipoxvirus |
+
+| Molluscum-contagiosum-Virus | 2 |
+
+| Orthopoxvirus |
+
+| Affenpockenvirus | 3 | V |
+
+| Kuhpockenvirus | 2 |
+
+| Vacciniavirus (inkl. Büffelpockenvirus (c), Elefantenpockenvirus (d), Kaninchenpockenvirus (e)) | 2 |
+
+| Variola-major- und Variola-minor-Virus | 4 | V |
+
+| Parapoxvirus |
+
+| Orf-Virus | 2 |
+
+| Pseudo-Kuhpockenvirus (Melkerknoten-Virus, Parapoxvirus bovis) | 2 |
+
+| Yatapoxvirus |
+
+| Tanapockenvirus | 2 |
+
+| Yaba-Affentumor-Virus | 2 |
+
+| Reoviridae |
+
+| Seadornavirus |
+
+| Banna-Virus | 2 |
+
+| Coltivirus | 2 |
+
+| Rotavirus | 2 |
+
+| Orbivirus | 2 |
+
+| Retroviridae |
+
+| Deltaretrovirus |
+
+| T-Lymphotropes Virus der Primaten 1 (Humanes T-Zell-Leukämievirus, Typ 1) | 3 (**) |
+
+| T-Lymphotropes Virus der Primaten 2 (Humanes T-Zell-Leukämievirus, Typ 2) | 3 (**) |
+
+| Lentivirus |
+
+| Humanes Immundefizienz-Virus 1 | 3 (**) |
+
+| Humanes Immundefizienz-Virus 2 | 3 (**) |
+
+| Immundefizienz-Virus des Affen (SIV) (f) | 2 |
 
 | Togaviridae |
 
-| Alphavirus: |
+| Alphavirus |
+
+| Cabassouvirus | 3 |
 
 | Eastern-Equine-Encephalitis-Virus | 3 | V |
 
@@ -592,7 +892,7 @@
 
 | Mucambovirus | 3 (**) |
 
-| Ndumuvirus | 3 |
+| Ndumuvirus | 3 (**) |
 
 | O’nyong-nyong-Virus | 2 |
 
@@ -608,53 +908,49 @@
 
 | Western-Equine-Encephalitis-Virus | 3 | V |
 
-| Sonstige bekannte Alphaviren | 2 |
+| Sonstige als pathogen bekannte Alphaviren | 2 |
 
-| Rubivirus(Rubellavirus) | 2 | V |
+| Rubivirus |
 
-| Toroviridae | 2 |
+| Rubellavirus | 2 | V |
 
-| Unklassifizierte Viren |
+| Nicht zugewiesen |
 
-| Equine morbillivirus | 4 |
+| Deltavirus |
 
-| Noch nicht identifizierte Hepatitis-Viren | 3 (**) |
+| Hepatitis-Deltavirus (g) | 2 | V |
 
-| Unkonventionelle Agenzien, die assoziiert sind mit |
+- (a) Nichtproliferative diagnostische Laborarbeiten an SARS-CoV-2 sind in einer Einrichtung unter Anwendung von Verfahren durchzuführen, bei denen mindestens die Schutzmaßnahmen nach Anhang 1.RG2 getroffen werden. Proliferative Arbeiten an SARS-CoV-2 sind in einem Hochsicherheitslabor, in dem mindestens die Schutzmaßnahmen nach Anhang 1.RG3 getroffen werden, mit Unterdruck zur Atmosphäre durchzuführen.
 
-| Transmissiblen Spongiformen Enzephalopathien (TSE) |
+- (b) Zeckenenzephalitis.
 
-| Creutzfeldt-Jakob-Krankheit | 3 (**) | (d) |
+- (c) Unter dieser Bezeichnung können zwei Viren identifiziert werden: ein Typ des Büffelpockenvirus und eine Variante des Vacciniavirus.
 
-| Variante der Creutzfeldt-Jakob-Krankheit | 3 (**) | (d) |
+- (d) Variante des Kuhpockenvirus.
 
-| Bovine Spongiforme Enzephalopathie (BSE) und andere |
+- (e) Variante des Vacciniavirus.
 
-| verwandte tierische TSE (i) | 3 (**) | (d) |
+- (f) Derzeit gibt es keinen Beweis für eine Erkrankung von Menschen durch die übrigen Retroviren von Affen. Als Vorsichtsmaßnahme werden für Arbeiten, die gegenüber diesen Viren exponieren, die Schutzmaßnahmen für Risikogruppe 3 empfohlen.
 
-| Gerstmann-Straeussler-Scheinker-Syndrom | 3 (**) | (d) |
+- (g) Eine Infektion mit dem Hepatitis-Deltavirus wirkt nur bei Simultan- oder Sekundärinfektion der Arbeitnehmerin oder des Arbeitnehmers mit dem Hepatitis-B-Virus pathogen. Die Impfung gegen das Hepatitis-B-Virus schützt daher Arbeitnehmerinnen und Arbeitnehmer, die nicht mit dem Hepatitis-B-Virus infiziert sind, gegen das Hepatitis-Deltavirus.
 
-| Kuru | 3 (**) | (d) |
+C: Prionen als Krankheitserreger
 
-- (a) Zeckenenzephalitis.
+| Prionen als Krankheitserreger | Risikogruppe | Hinweis |
 
-- (b) Eine Infektion mit dem Hepatitis-D-Virus wirkt nur dann bei Arbeitnehmer/innen pathogen, wenn sie gleichzeitig mit oder nach einer Infektion mit dem Hepatitis-B-Virus erfolgt. Die Impfung gegen den Hepatitis-B-Virus schützt daher die Arbeitnehmer/innen, die nicht mit dem Hepatitis-B-Virus infiziert sind, gegen den Hepatitis-D-Virus (Deltavirus).
+| Agens der Creutzfeldt-Jakob-Krankheit | 3 (**) |
 
-- (c) Nur für die Typen A und B.
+| Variante des Agens der Creutzfeldt-Jakob-Krankheit | 3 (**) |
 
-- (d) Für Arbeiten, bei denen ein direkter Kontakt mit diesen Arbeitsstoffen gegeben ist.
+| Agens der Bovinen Spongiformen Enzephalopathie (BSE) und andere verwandte tierische TSE | 3 (**) |
 
-- (e) Unter dieser Bezeichnung können zwei Viren identifiziert werden; eine Art „Büffelpocken“-Virus und eine Variante des „Vaccinia“-Virus.
+| Agens des Gerstmann-Sträussler-Scheinker-Syndroms | 3 (**) |
 
-- (f) Variante des „Kuhpocken“-Virus.
+| Agens der Kuru | 3 (**) |
 
-- (g) Variante von „Vaccinia“.
+| Agens der Traberkrankheit (Scrapie) | 2 |
 
-- (h) Derzeit gibt es keinerlei Beweis für eine Erkrankung des Menschen durch die übrigen Retroviren von Affen. Als Vorsichtsmaßnahme werden für Arbeiten, die gegenüber diesen Viren exponieren, die Schutzmaßnahmen für Risikogruppe 3 empfohlen.
-
-- (i) Es gibt keinen Beweis für eine Infektion des Menschen mit Erregern anderer tierischer TSE. Gleichwohl werden für Arbeiten im Labor die Schutzmaßnahmen für Risikogruppe 3 (**) empfohlen. Eine Ausnahme bilden Laborarbeiten mit einem identifizierten Erreger der Traberkrankheit (Scrapie), für die Schutzmaßnahmen für Risikogruppe 2 ausreichend sind.
-
-### C: Parasiten
+D: Parasiten
 
 | Parasiten | Risikogruppe | Hinweis |
 
@@ -666,6 +962,8 @@
 
 | Angiostrongylus costaricensis | 2 |
 
+| Anisakis simplex | 2 | A |
+
 | Ascaris lumbricoides | 2 | A |
 
 | Ascaris suum | 2 | A |
@@ -674,25 +972,31 @@
 
 | Babesia microti | 2 |
 
+| Balamuthia mandrillaris | 3 |
+
 | Balantidium coli | 2 |
 
 | Brugia malayi | 2 |
 
 | Brugia pahangi | 2 |
 
-| Capillariaphilippinensis | 2 |
+| Brugia timori | 2 |
 
-| Capillaria spp | 2 |
+| Capillaria philippinensis | 2 |
 
-| Clonorchis sinensis | 2 |
+| Capillaria spp. | 2 |
 
-| Clonorchis viverrini | 2 |
+| Clonorchis sinensis (Opisthorchis sinensis) | 2 |
+
+| Clonorchis viverrini (Opisthirchis viverrini) | 2 |
+
+| Cryptosporidium hominis | 2 |
 
 | Cryptosporidium parvum | 2 |
 
-| Cryptosporidium spp | 2 |
-
 | Cyclospora cayetanensis | 2 |
+
+| Dicrocoelium dentriticum | 2 |
 
 | Dipetalonema streptocerca | 2 |
 
@@ -704,9 +1008,15 @@
 
 | Echinococcus multilocularis | 3 (**) |
 
+| Echinococcus oligarthrus | 3 (**) |
+
 | Echinococcus vogeli | 3 (**) |
 
 | Entamoeba histolytica | 2 |
+
+| Enterobius vermicularis | 2 |
+
+| Enterocytozoon bieneusi | 2 |
 
 | Fasciola gigantica | 2 |
 
@@ -714,33 +1024,45 @@
 
 | Fasciolopsis buski | 2 |
 
-| Giardialamblia (Giardia intestinalis) | 2 |
+| Giardia lamblia (Giardia duodenalis, Giardia intestinalis) | 2 |
+
+| Heterophyes spp. | 2 |
 
 | Hymenolepis diminuta | 2 |
 
 | Hymenolepis nana | 2 |
 
-| Leishmania brasiliensis | 3 (**) |
+| Leishmania aethiopica | 2 |
+
+| Leishmania braziliensis | 3 (**) |
 
 | Leishmania donovani | 3 (**) |
 
-| Leishmania ethiopica | 2 |
+| Leishmania guyanensis (Viannia guyanensis) | 3 (**) |
+
+| Leishmania infantum (Leishmania chagasi) | 3 (**) |
+
+| Leishmania major | 2 |
 
 | Leishmania mexicana | 2 |
+
+| Leishmania panamensis (Viannia panamensis) | 3 (**) |
 
 | Leishmania peruviana | 2 |
 
 | Leishmania tropica | 2 |
 
-| Leishmania major | 2 |
-
-| Leishmania spp | 2 |
+| Leishmania spp. | 2 |
 
 | Loa loa | 2 |
 
 | Mansonella ozzardi | 2 |
 
 | Mansonella perstans | 2 |
+
+| Mansonella streptocerca | 2 |
+
+| Metagonimus spp. | 2 |
 
 | Naegleria fowleri | 3 |
 
@@ -750,13 +1072,17 @@
 
 | Opisthorchis felineus | 2 |
 
-| Opisthorchis spp | 2 |
+| Opisthorchis spp. | 2 |
 
 | Paragonimus westermani | 2 |
 
+| Paragonimus spp. | 2 |
+
 | Plasmodium falciparum | 3 (**) |
 
-| Plasmodium spp (des Menschen und von Affen) | 2 |
+| Plasmodium knowlesi | 3 (**) |
+
+| Plasmodium spp. (des Menschen und von Affen) | 2 |
 
 | Sarcocystis suihominis | 2 |
 
@@ -772,7 +1098,7 @@
 
 | Strongyloides stercoralis | 2 |
 
-| Strongyloides spp | 2 |
+| Strongyloides spp. | 2 |
 
 | Taenia saginata | 2 |
 
@@ -780,9 +1106,23 @@
 
 | Toxocara canis | 2 |
 
+| Toxocara cati | 2 |
+
 | Toxoplasma gondii | 2 |
 
+| Trichinella nativa | 2 |
+
+| Trichinella nelsoni | 2 |
+
+| Trichinella pseudospiralis | 2 |
+
 | Trichinella spiralis | 2 |
+
+| Trichomonas vaginalis | 2 |
+
+| Trichostrongylus orientalis | 2 |
+
+| Trichostrongylus spp. | 2 |
 
 | Trichuris trichiura | 2 |
 
@@ -792,33 +1132,47 @@
 
 | Trypanosoma brucei rhodesiense | 3 (**) |
 
-| Trypanosoma cruzi | 3 |
+| Trypanosoma cruzi | 3 (**) |
 
 | Wuchereria bancrofti | 2 |
 
-### D: Pilze
+E: Pilze
 
 | Pilze | Risikogruppe | Hinweis |
 
+| Aspergillus flavus | 2 | A |
+
 | Aspergillus fumigatus | 2 | A |
+
+| Aspergillus spp. | 2 |
 
 | Blastomyces dermatitidis (Ajellomyces dermatitidis) | 3 |
 
+| Blastomyces gilchristii | 3 |
+
 | Candida albicans | 2 | A |
+
+| Candida dubliniensis | 2 |
+
+| Candida glabrata | 2 |
+
+| Candida parapsilosis | 2 |
 
 | Candida tropicalis | 2 |
 
-| Cladophialophora bantiana (vormals Xylohypha bantiana, |
+| Cladophialophora bantiana (Xylohypha bantiana, Cladosporium bantianum, Cladosporium trichoides) | 3 |
 
-| Cladosporium bantianum o trichoides) | 3 |
+| Cladophialophora modesta | 3 |
+
+| Cladophialophora spp. | 2 |
 
 | Coccidioides immitis | 3 | A |
 
-| Cryptococcus neoformans var. neoformans (Filobasidiella | 2 | A |
+| Coccidioides posadasii | 3 | A |
 
-| neoformans var. neoformans) |
+| Cryptococcus gattii (Filobasidiella neoformans var. bacillispora) | 2 | A |
 
-| Cryptococcus neoformans var. gattii (Filobasidiella bacillispora) | 2 | A |
+| Cryptococcus neoformans (Filobasidiella neoformans var. neoformans) | 2 | A |
 
 | Emmonsia parva var. parva | 2 |
 
@@ -826,32 +1180,44 @@
 
 | Epidermophyton floccosum | 2 | A |
 
-| Fonsecaea compacta | 2 |
+| Epidermophyton spp. | 2 |
 
 | Fonsecaea pedrosoi | 2 |
 
-| Histoplasma capsulatum var capsulatum (Ajellomyces capsulatus) | 3 |
+| Histoplasma capsulatum | 3 |
 
-| Histoplasma capsulatum duboisii | 3 |
+| Histoplasma capsulatum var. farciminosum | 3 |
+
+| Histoplasma duboisii | 3 |
 
 | Madurella grisea | 2 |
 
 | Madurella mycetomatis | 2 |
 
-| Microsporum spp | 2 | A |
+| Microsporum spp. | 2 | A |
+
+| Nannizzia spp, | 2 |
 
 | Neotestudina rosatii | 2 |
 
-| Paracoccidioides brasiliensis | 3 |
+| Paracoccidioides brasiliensis | 3 | A |
 
-| Penicillium marneffei | 2 | A |
+| Paracoccidioides lutzii | 3 |
 
-| Scedosporium apiospermum (Pseudallescheria boydii) | 2 |
+| Paraphyton spp. | 2 |
+
+| Rhinocladiella mackenziei | 3 |
+
+| Scedosporium apiospermum | 2 |
 
 | Scedosporium prolificans (inflatum) | 2 |
 
 | Sporothrix schenckii | 2 |
 
-| Trichophyton rubrum | 2 |
+| Talaromyces marneffei (Penicillium marneffei) | 2 | A |
 
-| Trichophyton spp | 2 |
+| Trichophyton rubrum | 2 | A |
+
+| Trichophyton tonsurans | 2 | A |
+
+| Trichophyton spp. | 2 |
