@@ -200,9 +200,9 @@ Im Antrag hat der Antragsteller zuzustimmen, dass die Höhe des Verlustersatzes 
 
 - (a) Die erste Tranche umfasst 70% des voraussichtlichen Verlustersatzes. Die Auszahlung der ersten Tranche kann ab 16. Dezember 2020 und muss bis 30. Juni 2021 beantragt werden.
 
-- (b) Die Auszahlung der zweiten Tranche kann ab 1. Juli 2021 und muss bis 31. Dezember 2021 beantragt werden. Mit ihr kommt der gesamte noch nicht ausbezahlte Verlustersatz zur Auszahlung. Im Zuge der Antragstellung für die zweite Tranche sind nötigenfalls auch inhaltliche Korrekturen zum Erstantrag (tatsächliche Kosten und Umsatzausfälle) vorzunehmen. Bei der Beantragung der zweiten Tranche können auch noch die gewählten Betrachtungszeiträume gemäß Punkt 4.4.2 durch den Antragsteller geändert werden. Eine bereits ausgezahlte erste Tranche ist bei Auszahlung der zweiten Tranche gegenzurechnen.
+- (b) Die Auszahlung der zweiten Tranche kann ab 1. Juli 2021 und muss bis 31. März 2022 beantragt werden. Mit ihr kommt der gesamte noch nicht ausbezahlte Verlustersatz zur Auszahlung. Im Zuge der Antragstellung für die zweite Tranche sind nötigenfalls auch inhaltliche Korrekturen zum Erstantrag (tatsächliche Kosten und Umsatzausfälle) vorzunehmen. Bei der Beantragung der zweiten Tranche können auch noch die gewählten Betrachtungszeiträume gemäß Punkt 4.4.2 durch den Antragsteller geändert werden. Eine bereits ausgezahlte erste Tranche ist bei Auszahlung der zweiten Tranche gegenzurechnen.
 
-- (c) Eine Endabrechnung hat bis 31. Dezember 2021 zu erfolgen und ist im Zuge der Beantragung der zweiten Tranche vorzunehmen.
+- (c) Eine Endabrechnung hat bis 31. März 2022 zu erfolgen und ist im Zuge der Beantragung der zweiten Tranche vorzunehmen.
 
 - 5.4 Der Antrag auf Gewährung des Verlustersatzes hat eine Darstellung der geschätzten beziehungsweise tatsächlichen Verluste gemäß Punkt 4.2 und Umsatzausfälle gemäß Punkt 4.4.5 in den antragsgegenständlichen Betrachtungszeiträumen zu enthalten.
 
