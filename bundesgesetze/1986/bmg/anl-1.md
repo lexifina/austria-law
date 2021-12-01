@@ -62,7 +62,7 @@ Koordination in Angelegenheiten der umfassenden Landesverteidigung.
 
 Koordination des Nationalen Sicherheitsrates.
 
-Auskunftsrecht für den Bundeskanzler und den Vizekanzler beim Heeresnachrichtenamt, beim Abwehramt und beim Bundesamt für Verfassungsschutz und Terrorismusbekämpfung.
+Auskunftsrecht für den Bundeskanzler und den Vizekanzler beim Heeresnachrichtenamt, beim Abwehramt und bei der Direktion Staatsschutz und Nachrichtendienst.
 
 Anlassbezogene Koordination innerstaatlicher Maßnahmen zur Bewältigung überregionaler oder internationaler Krisen oder Katastrophen.
 
