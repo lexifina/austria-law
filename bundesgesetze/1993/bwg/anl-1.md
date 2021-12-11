@@ -30,7 +30,7 @@
 
   - b) wird die Risikoposition im Handelsbuch gehalten, finden die Eigenmittelanforderungen für das spezifische Risiko gemäß Teil 3 Titel IV Kapitel 2 der Verordnung (EU) Nr. 575/2013 oder für das zusätzliche Ausfall- und Migrationsrisiko gemäß Teil 3 Titel IV Kapitel 5 der Verordnung (EU) Nr. 575/2013 Anwendung,
 
-  - c) handelt es sich bei der Risikoposition um eine Verbriefung, so finden die Eigenmittelanforderungen gemäß Teil 3 Titel II Kapitel 55 der Verordnung (EU) Nr. 575/2013 Anwendung.
+  - c) handelt es sich bei der Risikoposition um eine Verbriefung, so finden die Eigenmittelanforderungen gemäß Teil 3 Titel II Kapitel 5 der Verordnung (EU) Nr. 575/2013 Anwendung.
 
 - 6. Die Kreditinstitute und Kreditinstitutsgruppen haben den Belegenheitsort einer wesentlichen Kreditrisikoposition zu ermitteln und dabei einschlägige EBA-Vorgaben zu berücksichtigen.
 
