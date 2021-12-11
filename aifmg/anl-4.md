@@ -16,4 +16,8 @@ Unterlagen und Angaben, die im Falle eines beabsichtigten Vertriebs in anderen M
 
   - g) die Angabe des Mitgliedstaats, in dem Anteile des AIF an professionelle Anleger vertrieben werden sollen;
 
-  - h) Angaben zu den Vorkehrungen für den Vertrieb des AIF und, sofern zutreffend, Angaben zu den Vorkehrungen, die getroffen wurden, um zu verhindern, dass Anteile des AIF an Privatkunden vertrieben werden, auch falls ein AIFM für die Erbringung von Wertpapierdienstleistungen für den AIF auf unabhängige Unternehmen zurückgreift.
+  - h) Angaben zu den Vorkehrungen für den Vertrieb des AIF und, sofern zutreffend, Angaben zu den Vorkehrungen, die getroffen wurden, um zu verhindern, dass Anteile des AIF an Privatkunden vertrieben werden, auch falls ein AIFM für die Erbringung von Wertpapierdienstleistungen für den AIF auf unabhängige Unternehmen zurückgreift;
+
+  - i) die Angaben und die Anschrift, die für die Inrechnungstellung oder die Mitteilung etwaiger geltender behördlicher Gebühren und Entgelte durch die zuständigen Behörden des Aufnahmemitgliedstaates erforderlich sind;
+
+  - j) Angaben zu den Einrichtungen, die für die Erfüllung der in § 48a genannten Aufgaben zuständig sind.
