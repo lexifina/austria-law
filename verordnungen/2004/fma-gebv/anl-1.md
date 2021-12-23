@@ -506,7 +506,7 @@
 
 | Investmentfondsgesetz 2011 | Euro |
 
-| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 | 10 000 |
+| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 | 10 000 |
 
 | III.C.2. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) | 2 000 |
 
@@ -550,6 +550,8 @@
 
 | III.C.22. | Zulassung eines OGAW als Geldmarktfonds gemäß Art. 4 Abs. 2 erster oder zweiter Unterabs. der Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8, in der Fassung der Delegierten Verordnung (EU) 2018/990, ABl. Nr. L 177 vom 13.07.2018 S. 1, unbeschadet TP III.C.3., TP III.C.5. und TP III.C.7. | 300 |
 
+| III.C.23 | Bearbeitung der Anzeige des Widerrufs der getroffenen Vorkehrungen für den Vertrieb in Bezug auf Anteile oder Gattungen von Anteilscheinen eines im Inland bewilligten OGAW (§ 139a Abs. 4 InvFG 2011) | 200 |
+
 | Immobilien-Investmentfondsgesetz | Euro |
 
 | III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019) | 250 |
@@ -566,7 +568,7 @@
 
 | Alternative Investmentfonds Manager-Gesetz | Euro |
 
-| III.E.1. | Bearbeitung der Registrierung eines Alternative Investmentfonds Managers (AIFM) gemäß § 1 Abs. 5 Z 1 des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 | 3 000 |
+| III.E.1. | Bearbeitung der Registrierung eines Alternative Investmentfonds Managers (AIFM) gemäß § 1 Abs. 5 Z 1 des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 | 3 000 |
 
 | III.E.2. | Bearbeitung der Registrierung ab dem zweiten Alternativen Investmentfonds (AIF) für jeden AIF (§ 1 Abs. 5 Z 2 AIFMG) | 400 |
 
@@ -611,6 +613,8 @@
 | III.E.23. | Genehmigung eines gemäß der Richtlinie 2011/61/EU konzessionierten (internen) AIFM zur Verwaltung eines europäischen langfristigen Investmentfonds (ELTIF), der Vertragsbedingungen oder Satzung des Fonds und der Wahl der Verwahrstelle gemeinsam mit der Zulassung des ELTIF (Art. 6 Abs. 1 Buchstabe b in Verbindung mit Art. 5 Abs. 1 oder 5 der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015 S. 98) | 960 |
 
 | III.E.24. | Zulassung eines AIF als Geldmarktfonds und Genehmigung eines AIFM, der bereits im Einklang mit der Richtlinie 2011/61/EU zugelassen wurde, auf Verwaltung dieses AIF-Geldmarktfonds, der Vertragsbedingungen dieses Fonds und der Wahl der Verwahrstelle gemäß Art. 5 Abs. 1 der Verordnung (EU) 2017/1131 | 960 |
+
+| III.E.25 | Bearbeitung der Anzeige des Widerrufs der getroffenen Vorkehrungen für den Vertrieb von Anteilen einiger oder aller EU-AIF durch einen in Österreich konzessionierten AIFM (§ 33a Abs. 4 AIFMG) | 200 |
 
 | Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz | Euro |
 
