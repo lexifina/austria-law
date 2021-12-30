@@ -8,7 +8,7 @@ Nach Maßgabe von gemäß Art. 9 und 10 der Richtlinie 94/62/EG über Verpackung
 
 - – Verpackungen sind so herzustellen, dass das Verpackungsvolumen und -gewicht auf das Mindestmaß begrenzt werden, das zur Erhaltung der erforderlichen Sicherheit und Hygiene des verpackten Produkts und zu dessen Akzeptanz für den Verbraucher angemessen ist.
 
-- – Verpackungen sind so auszulegen, zu fertigen und zu vertreiben, dass ihre Wiederverwendung oder -verwertung, einschließlich des Recyclings, möglich ist und ihre Umweltauswirkungen bei der Beseitigung von Verpackungsabfällen oder von bei der Verpackungsabfallbewirtschaftung anfallenden Rückständen auf ein Mindestmaß beschränkt sind.
+- – Verpackungen sind so auszulegen, zu fertigen und zu vertreiben, dass ihre Wiederverwendung oder -verwertung, einschließlich des Recyclings, im Einklang mit der Abfallhierachie möglich ist und ihre Umweltauswirkungen bei der Beseitigung von Verpackungsabfällen oder von bei der Verpackungsabfallbewirtschaftung anfallenden Rückständen auf ein Mindestmaß beschränkt sind.
 
 - – Verpackungen sind so herzustellen, dass schädliche und gefährliche Stoffe und Materialien in Verpackungen oder Verpackungsbestandteilen auf ein Mindestmaß beschränkt sind, was ihr Vorhandensein in Emissionen, Asche oder Sickerwasser betrifft, wenn die Verpackungen oder Rückstände aus der Entsorgung oder Verpackungsabfälle verbrannt oder deponiert werden.
 
@@ -34,11 +34,11 @@ Verpackungsabfälle, die zum Zweck der thermischen Verwertung aufbereitet werden
 
 - c) Verwertung in Form der biologischen Verwertung:
 
-Zum Zwecke der biologischen Verwertung aufbereitete Verpackungsabfälle müssen getrennt gesammelt werden und so biologisch abbaubar sein, dass sie den Vorgang der biologischen Verwertung nicht beeinträchtigen.
+Zum Zwecke der biologischen Verwertung aufbereitete Verpackungsabfälle müssen separat sammelbar und so biologisch abbaubar sein, dass der Vorgang der biologischen Verwertung nicht beinträchtigt wird.
 
 - d) Biologisch abbaubare Verpackungen:
 
-Biologisch abbaubare Verpackungsabfälle müssen durch physikalische, chemische, wärmetechnische oder biologische Prozesse so zersetzt werden können, dass der Großteil des Endproduktes sich in Kohlendioxid, Biomasse und Wasser aufspaltet.
+Biologisch abbaubare Verpackungsabfälle müssen durch physikalische, chemische, wärmetechnische oder biologische Prozesse so zersetzt werden können, dass sich der Großteil des Endproduktes in Kohlendioxid, Biomasse und Wasser aufspaltet. Oxo-abbaubare Kunststoffverpackungen gelten nicht als biologisch abbaubar.
 
 ### 4. Kennzeichnung
 
