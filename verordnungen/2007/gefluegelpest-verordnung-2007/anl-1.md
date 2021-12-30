@@ -942,7 +942,9 @@ Graz
 
 - 1. Deutschlandsberg
 
-- 2. Leibnitz
+- 2. Hartberg-Fürstenfeld
+
+- 3. Leibnitz
 
 ### im Bezirk Graz-Umgebung die Gemeinden:
 
@@ -1069,6 +1071,16 @@ Graz
 - 8. Gleisdorf
 
 - 9. Sankt Ruprecht an der Raab
+
+- 10. Puch bei Weiz
+
+- 11. Sinabelkirchen
+
+- 12. Gersdorf an der Feistritz
+
+- 13. Ilztal
+
+- 14. Pischelsdorf am Kulm
 
 ### im Bezirk Murtal die Gemeinden:
 
