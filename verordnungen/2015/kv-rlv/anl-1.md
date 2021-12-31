@@ -1,12 +1,10 @@
-### Anlage
+### Anlage 1 zur kV-RLV
 
 ## Formblatt 1
 
 ## (Bilanz von kleinen Versicherungsvereinen gemäß § 1 Abs. 1 Z 2)
 
-### BILANZ
-
-Aktivseite
+### Aktivseite
 
 - 1. Kassenbestand und Schecks
 
@@ -62,7 +60,7 @@ Summe andere Vermögenswerte
 
 Gesamtsumme der Aktivseite
 
-Passivseite
+### Passivseite
 
 - 1. Rücklagen
 
@@ -74,55 +72,57 @@ Passivseite
 
 Summe Rücklagen
 
-- 2. Versicherungstechnische Rückstellungen
+- 2. Gründungsfonds
+
+- 3. Versicherungstechnische Rückstellungen im Eigenbehalt
 
   - 2.1 Prämienüberträge
 
-Anteil der Rückversicherer
+    - 3.1.1 Anteil der Rückversicherer
 
-Eigenbehalt
+    - 3.1.2 Eigenbehalt
 
-  - 2.2 Rückstellung für schwebende (offene) Versicherungsleistungen
+  - 3.2 Rückstellung für schwebende (offene) Versicherungsleistungen
 
-Anteil der Rückversicherer
+    - 3.2.1 Anteil der Rückversicherer
 
-Eigenbehalt
+    - 3.2.2 Eigenbehalt
 
-  - 2.3 Rückstellung für Prämienrückerstattung
+  - 3.3 Rückstellung für Prämienrückerstattung
 
-Anteil der Rückversicherer
+    - 3.3.1 Anteil der Rückversicherer
 
-Eigenbehalt
+    - 3.3.2 Eigenbehalt
 
 Summe versicherungstechnische Rückstellungen im Eigenbehalt
 
-- 3. Andere Rückstellungen
+- 4. Andere Rückstellungen
 
-  - 3.1 Vorsorge für Abfertigungen
+  - 4.1 Vorsorge für Abfertigungen
 
-  - 3.2 Vorsorge für Pensionen
+  - 4.2 Vorsorge für Pensionen
 
-  - 3.3 Sonstige Rückstellungen
+  - 4.3 Sonstige Rückstellungen
 
 Summe andere Rückstellungen
 
-- 4. Verbindlichkeiten
+- 5. Verbindlichkeiten
 
-  - 4.1 gegenüber Mitgliedern aus Prämienvorauszahlungen
+  - 5.1 gegenüber Mitgliedern aus Prämienvorauszahlungen
 
-  - 4.2 gegenüber Versicherungsunternehmen
+  - 5.2 gegenüber Versicherungsunternehmen
 
-    - 4.2.1 aus dem Rückversicherungsgeschäft
+    - 5.2.1 aus dem Rückversicherungsgeschäft
 
-    - 4.2.2 aus indirekter wie direkter Beteiligung
+    - 5.2.2 aus indirekter wie direkter Beteiligung
 
-    - 4.2.3 aus echter Mitversicherung
+    - 5.2.3 aus echter Mitversicherung
 
-  - 4.3 Sonstige Verbindlichkeiten
+  - 5.3 Sonstige Verbindlichkeiten
 
 Summe Verbindlichkeiten
 
-- 5. Rechnungsabgrenzungsposten
+- 6. Rechnungsabgrenzungsposten
 
 Gesamtsumme der Passivseite
 
@@ -130,33 +130,31 @@ Gesamtsumme der Passivseite
 
 ## (Gewinn- und Verlustrechnung von kleinen Versicherungsvereinen gemäß § 1 Abs. 1 Z 2)
 
-### GEWINN- UND VERLUSTRECHNUNG
+- 1. Abgegrenzte Prämien
 
-- 1. Prämien
+  - 1.1 Gesamtrechnung
 
-  - 1.1 Abgegrenzte Prämien (einschließlich Nebenleistungen)
+  - 1.2 Anteil indirekt wie direkt
 
-  - 1.2 Anteil indirekte wie direkte Beteiligung
-
-  - 1.3 Anteil echte Mitversicherung
+  - 1.3 Anteil der Mitversicherer
 
   - 1.4 Anteil der Rückversicherer
 
-Abgegrenzte Eigenbehaltsprämien
+Abgegrenzte Prämien im Eigenbehalt
 
-- 2. Versicherungsleistungen
+- 2. Abgegrenzte Versicherungsleistungen
 
-  - 2.1 Abgegrenzte Versicherungsleistungen (einschließlich Erhebung und Abwehr, Schadenbearbeitung sowie Schadenverhütung)
+  - 2.1 Gesamtrechnung
 
-  - 2.2 Anteil indirekte wie direkte Beteiligung
+  - 2.2 Anteil indirekt wie direkt
 
-  - 2.3 Anteil echte Mitversicherung
+  - 2.3 Anteil der Mitversicherer
 
   - 2.4 Anteil der Rückversicherer
 
 Abgegrenzte Versicherungsleistungen im Eigenbehalt
 
-- 3. Feuerschutzsteuer – Anteil des kleinen Versicherungsvereins
+- 3. Feuerschutzsteuer
 
 - 4. Aufwendungen für den Versicherungsbetrieb
 
@@ -176,7 +174,7 @@ Saldo
 
 Saldo
 
-- 7. Technischer Erfolg (Eigenbehalt)
+- 7. Technischer Erfolg im Eigenbehalt
 
 - 8. Finanzerfolg
 
@@ -218,9 +216,7 @@ Saldo
 
 ## (Vermögensübersicht von kleinen Versicherungsvereinen, die gemäß § 1 Abs. 1 Z 1 ausschließlich die Tierversicherung zum Gegenstand haben)
 
-### VERMÖGENSÜBERSICHT
-
-Aktivseite
+### Aktivseite
 
 - 1. Kassenbestand
 
@@ -250,7 +246,7 @@ Aktivseite
 
 Gesamtsumme der Aktivseite
 
-Passivseite
+### Passivseite
 
 - 1. Sicherheitsrücklage
 
@@ -288,64 +284,68 @@ Gesamtsumme der Passivseite
 
 ## (Erfolgsrechnung von kleinen Versicherungsvereinen, die gemäß § 1 Abs. 1 Z 1 ausschließlich die Tierversicherung zum Gegenstand haben)
 
-### ERFOLGSRECHNUNG
+- 1. Versicherungstechnische Einnahmen
 
-- 1. verrechnete Prämien (einschließlich Nebenleistungen der Mitglieder)
+  - 1.1 Abgegrenzte Prämien
 
-- 2. abzüglich Prämienrückerstattungen
+    - 1.1.1 verrechnete Prämien (einschließlich Nebenleistungen der Mitglieder), Gesamtrechnung
 
-- 3. Rückversicherungsprämien
+    - 1.1.2 abzüglich Prämienrückerstattungen, Gesamtrechnung
 
-- 4. Zwischensumme
+    - 1.1.3 Veränderung durch Prämienabgrenzung, Gesamtrechnung
 
-- 5. Nachschüsse
+Abgegrenzte Prämien, Gesamtrechnung
 
-- 6. Erlöse aus der Tierverwertung
+    - 1.1.4 abzüglich Rückversicherungsprämien aus Rückversicherungsabgabe
 
-- 7. Sonstige versicherungstechnische Einnahmen
+Abgegrenzte Prämien im Eigenbehalt
 
-- 8. Versicherungstechnische Einnahmen (Summe 4 bis 7)
+  - 1.2. Nachschüsse
 
-- 9. Schadenzahlungen (für Tierverlust)
+  - 1.3. Erlöse aus der Tierverwertung
 
-- 10. Tierarztvergütungen
+  - 1.4. Sonstige versicherungstechnische Einnahmen
 
-- 11. Schadenerhebungskosten
+Versicherungstechnische Einnahmen im Eigenbehalt
 
-- 12. Schadenaufwandssumme (Summe 9 bis 11)
+- 2. Schadenaufwand
 
-- 13. abzüglich Schadenvergütung der Rückversicherer
+  - 2.1 Schadenaufwand, Gesamtrechnung
 
-- 14. Summe des eigenen Schadenaufwandes
+    - 2.1.1 Schadenzahlungen (für Tierverlust)
 
-- 15. Zwischensumme (8 abzüglich 14)
+    - 2.1.2 Tierarztvergütungen
 
-- 16. Verwaltungskosten
+    - 2.1.3 Schadenerhebungskosten
 
-- 17. Steuern
+Schadenaufwand im Eigenbehalt
 
-- 18. Sonstige Ausgaben
+- 3. Ausgaben
 
-- 19. Summe der Ausgaben (Summe 16 bis 18)
+  - 3.1 Verwaltungskosten
 
-- 20. Technisches Ergebnis (15 abzüglich 19)
+  - 3.2 Steuern
 
-- 21. Zinsenerträge
+  - 3.3 Sonstige Ausgaben
 
-- 22. Sonstige nichttechnische Erträge
+Summe der Ausgaben
 
-- 23. Summe der nichttechnischen Erträge
+- 4. Technisches Ergebnis (15 abzüglich 19)
 
-(Summe 21 und 22)
+- 5. Nichttechnische Erträge
 
-- 24. Gesamtergebnis (Überschuss/Abgang)
+  - 5.1 Zinsenerträge
 
-(Summe 20 und 23)
+  - 5.2. Sonstige nichttechnische Erträge
 
-- 25. Zuführung zur Risikorücklage
+Summe der nichttechnischen Erträge
 
-- 26. Zuführung zur Sicherheitsrücklage
+Gesamtergebnis (Überschuss/Abgang)
 
-- 27. Auflösung der Risikorücklage
+- 7. Zuführung zur Risikorücklage
 
-- 28. Auflösung der Sicherheitsrücklage
+- 8. Zuführung zur Sicherheitsrücklage
+
+- 9. Auflösung der Risikorücklage
+
+- 10. Auflösung der Sicherheitsrücklage
