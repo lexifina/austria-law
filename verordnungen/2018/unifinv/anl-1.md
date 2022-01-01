@@ -218,7 +218,11 @@
 
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 2 |
 
+| 0613 | Software- und Applikationsentwicklung und -analyse | 2 |
+
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 2 |
+
+| 0711 | Chemie und Verfahrenstechnik | 3 |
 
 | 0713 | Elektrizität und Energie | 3 |
 
@@ -248,11 +252,15 @@
 
 | Medizinische Universität Graz |
 
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 4 |
+
 | 0911 | Zahnmedizin | 4 |
 
 | 0912 | Humanmedizin | 4 |
 
 | 0913 | Krankenpflege und Geburtshilfe | 1 |
+
+| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 3 |
 
 | Medizinische Universität Innsbruck |
 
@@ -263,6 +271,8 @@
 | Universität Salzburg |
 
 | 0111 | Erziehungswissenschaft | 1 |
+
+| 0200 | Geisteswissenschaften und Künste nicht näher definiert | 1 |
 
 | 0213 | Bildende Kunst | 1 |
 
@@ -289,6 +299,8 @@
 | 0321 | Journalismus und Berichterstattung | 1 |
 
 | 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 1 |
+
+| 0413 | Management und Verwaltung | 1 |
 
 | 0421 | Recht | 1 |
 
@@ -346,6 +358,8 @@
 
 | 0711 | Chemie und Verfahrenstechnik | 3 |
 
+| 0712 | Umweltschutztechnologien | 3 |
+
 | 0713 | Elektrizität und Energie | 3 |
 
 | 0714 | Elektronik und Automation | 3 |
@@ -359,6 +373,8 @@
 | 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 3 |
 
 | Technische Universität Graz |
+
+| 0213 | Bildende Kunst | 1 |
 
 | 0231 | Spracherwerb | 2 |
 
@@ -490,6 +506,8 @@
 
 | 0111 | Erziehungswissenschaft | 1 |
 
+| 0200 | Geisteswissenschaften und Künste nicht näher definiert | 1 |
+
 | 0211 | Audiovisuelle Techniken und Medienproduktion | 1 |
 
 | 0213 | Bildende Kunst | 1 |
@@ -538,7 +556,7 @@
 
 | 0542 | Statistik | 2 |
 
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 2 |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 3 |
 
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 2 |
 
@@ -546,11 +564,15 @@
 
 | 0613 | Software- und Applikationsentwicklung und -analyse | 2 |
 
+| 0619 | Informatik und Kommunikationstechnologie nicht näher definiert | 2 |
+
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 2 |
 
 | 0711 | Chemie und Verfahrenstechnik | 3 |
 
 | 0714 | Elektronik und Automation | 3 |
+
+| 0715 | Maschinenbau und Metallverarbeitung | 3 |
 
 | 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 3 |
 
@@ -572,6 +594,10 @@
 
 | 0232 | Literatur und Linguistik | 1 |
 
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 1 |
+
+| 0312 | Politikwissenschaft und politische Bildung | 1 |
+
 | 0313 | Psychologie | 2 |
 
 | 0314 | Soziologie und Kulturwissenschaften | 1 |
@@ -580,7 +606,11 @@
 
 | 0322 | Bibliothek, Informationswesen, Archiv | 1 |
 
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 1 |
+
 | 0413 | Management und Verwaltung | 1 |
+
+| 0421 | Recht | 1 |
 
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 1 |
 
@@ -594,9 +624,13 @@
 
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 2 |
 
+| 0613 | Software- und Applikationsentwicklung und -analyse | 2 |
+
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 2 |
 
 | 0714 | Elektronik und Automation | 3 |
+
+| 1014 | Sport | 2 |
 
 | Universität für angewandte Kunst Wien |
 
@@ -633,6 +667,8 @@
 | Universität für Musik und darstellende Kunst Graz |
 
 | 0212 | Mode, Innenarchitektur und industrielles Design | 6 |
+
+| 0213 | Bildende Kunst | 6 |
 
 | 0215 | Musik und darstellende Kunst | 7 |
 
