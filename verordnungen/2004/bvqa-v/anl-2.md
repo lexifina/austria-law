@@ -1,5 +1,11 @@
 ### Anlage 2
 
-## Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 BMSVG) für das Betriebliche Vorsorgekassengeschäft – Gesamtdarstellung
+## zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Quartalsausweise für Betriebliche Vorsorgekassen
+
+## (Betriebliche Vorsorgekassen-Quartalsausweisverordnung – BVQA-V)
+
+## Betriebliches Vorsorgekassengeschäft – Angaben zu Einzelwertpapieren
+
+## gemäß § 2 Z 2 BVQA-V
 
 (Anm.: Anlage 2 als PDF dokumentiert)
