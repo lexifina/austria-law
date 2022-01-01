@@ -250,6 +250,8 @@
 
 | I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
 
+| I.E.2. | Bewilligung eines Programms gedeckter Schuldverschreibungen gemäß § 30 Abs. 1 des Pfandbriefgesetzes – PfandBG, BGBl. I Nr. 199/2021 | 5 750 |
+
 | Zahlungsdienstegesetz 2018 |
 
 | I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten gemäß § 7 Abs. 1 in Verbindung mit § 10 Abs. 3 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 | 8 000 |
