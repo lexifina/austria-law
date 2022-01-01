@@ -1,295 +1,65 @@
 ### Anhang 3
 
-## Meldungen betreffend gewerbliche Verpackungen von Herstellern, Importeuren, Abpackern, Vertreibern, Letztvertreibern, Großanfallstellen und Eigenimporteuren
+## Aufzeichnungen und Meldungen von Betreibern von Großanfallstellen und Eigenimporteuren
 
-### Allgemeines
+### 1. Allgemeines
 
-Die Massen sind packstoffspezifisch nachvollziehbar zu erheben und unter Angabe der Masse in kg aufzuzeichnen.
+Die Massen sind nachvollziehbar zu erheben und in Kilogramm (kg) aufzuzeichnen.
 
 Die Meldungen sind jeweils jährlich unter Angabe des Meldezeitraumes (Kalenderjahr) abzugeben.
 
 In sämtlichen Meldungen sind nur jene Verpackungen anzugeben, für die nicht an einem Sammel- und Verwertungssystem teilgenommen wird.
 
-Für alle Tabellen gilt, dass die unterlegten Stellen je nach Bedarf zu wiederholen sind.
+### 2. Betreiber einer Großanfallstelle
 
-### 1. Meldung für Hersteller, Importeure, Abpacker und Vertreiber von gewerblichen Verpackungen (Selbsterfüller)
+Betreiber einer Großanfallstelle haben für jedes Kalenderjahr bis spätestens Ende März des Folgejahres folgende Daten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch im Wege des Registers gemäß § 22 AWG 2002 zu melden:
 
-Es besteht eine Meldepflicht gemäß § 10 Abs. 2 und 5.
+- 1. die Massen der von den Lieferanten übernommenen Verpackungen je Packstoff sowie zusätzlich die Masse der übernommenen Verbundverpackungen;
 
-Hier einzutragen ist die im vorangegangenen Kalenderjahr in Verkehr gesetzte (an andere Rechtspersonen übergebene) Masse an Verpackungen gegliedert nach Packstoffen.
+- 2. die Massen der von den Lieferanten übernommenen Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der übernommenen Verbundverpackungen;
 
-Einzutragen ist weiters die zurückgenommene oder von Kunden zurückgelassene (erfasste) Masse an Verpackungen (nicht eingerechnet werden darf jene Verpackungsmasse, die von Lieferanten stammt und die vom Unternehmen selbst ausgepackt wurde und dadurch im Betrieb anfällt). Als erfasst gelten Verpackungen auch, wenn eine nachfolgende Handelsstufe diese Verpackungen nach Maßgabe des § 3 Z 10 in Verbindung mit § 14 oder des § 3 Z 11 und 12 in Anlagen nach dem Stand der Technik verwertet und dies dem im § 10 Abs. 2 genannten Verpflichteten schriftlich mitgeteilt wird.
+- 3. die Massen der in der Betriebsstätte angefallenen Verpackungen je Packstoff sowie zusätzlich die Masse der angefallenen Verbundverpackungen;
 
-Anzugeben ist der Prozentsatz der Rücklaufquote, der sich aus den Angaben der in Verkehr gesetzten sowie der zurückgenommenen Masse ergibt.
+- 4. die Massen der in der Betriebsstätte angefallenen Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der betroffenen Verbundverpackungen;
 
-Bezüglich der Komplementärmengen muss innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres eine Teilnahme an einem dafür bestehenden Sammel- und Verwertungssystem erfolgen, das im sachlichen und räumlichen Zusammenhang zu den Anfallstellen Sammel- und Verwertungsleistungen anbietet.
+- 5. die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie zusätzlich die übergebene Masse der Verbundverpackungen und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
 
-Einzutragen sind der oder die Übernehmer (genauer Firmenwortlaut und Angabe, ob rücknahmepflichtiger Lieferant, Sammler oder Verwerter) der Massen an Verpackungen. Die diese Angaben belegenden Unterlagen (die jeweiligen Verpackungsmassen gegliedert nach Packstoffen unter Angabe des Übernehmers; Lieferscheine, Übernahmebestätigungen, Rechnungen etc.) sind im Betrieb sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen.
+Die jeweiligen, diese Meldungen betreffenden Unterlagen und Berechnungen sind sieben Jahre aufzubewahren und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Verlangen vorzulegen.
 
-| Selbsterfüllermeldung |
+Hinweis: Für importierte Verpackungen, die im Unternehmen anfallen, ist eine gesonderte Meldung als Eigenimporteur abzugeben. Als Summe einzutragen sind jene Massen an Verpackungen, die aus Lieferungen inländischer Lieferanten stammen und die auf eigene Verantwortung und Rechnung einer Verwertung übergeben werden.
 
-| Hersteller / Importeur / Abpacker / Vertreiber |
+### 3. Eigenimporteur
 
-| GLN | Name |
+Eigenimporteure haben für jedes Kalenderjahr bis spätestens Ende März des Folgejahres folgende Daten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch im Wege des Registers gemäß § 22 AWG 2002 zu melden:
 
-| Straße | Nr. |
+- 1. die Massen der eigenimportierten Verpackungen je Packstoff sowie die Masse der eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der eigenimportierten Verbundverpackungen;
 
-| PLZ | Ort | Staat |
+- 2. die Massen der eigenimportierten Verkaufsverpackungen je Packstoff sowie die Masse der eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der eigenimportierten Verbundverpackungen;
 
-| Packstoff | nicht lizenzierte in Verkehr gesetzte Verpackungsmasse in kg | zurückgenommene (erfasste) Masse in kg | errechnete Rücklaufquote in Prozent |
+- 3. die Massen der im Unternehmen angefallenen eigenimportierten Verpackungen je Packstoff sowie die Masse der angefallenen eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der angefallenen eigenimportierten Verbundverpackungen;
 
-| Papier, Karton, Pappe, Wellpappe |
+- 4. die Massen der als Abfall angefallenen eigenimportierten Verkaufsverpackungen je Packstoff sowie die Masse der angefallenen eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der angefallenen eigenimportierten Verbundverpackungen;
 
-| Glas |
+- 5. die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie die Masse der angefallenen eigenimportierten Getränkeverbundkartons sowie zusätzlich die übergebene Masse der Verbundverpackungen und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
 
-| Keramik |
+Die jeweiligen, diese Meldungen betreffenden Unterlagen und Berechnungen sind sieben Jahre aufzubewahren und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Verlangen vorzulegen.
 
-| Metalle |
+Hinweise: Zu melden sind jene Verpackungsmassen, die von selbst importierten Produkten stammen und aus dem Ge- oder Verbrauch dieser Produkte oder aus dem Umstand, dass Verpackungsanteile dieser Produkte vom Unternehmen selbst ausgepackt werden, resultieren. Nicht anzugeben ist jene Masse, die anderen Rechtspersonen übergeben wird und für die deshalb eine Teilnahme an einem Sammel- und Verwertungssystem erforderlich ist.
 
-| Kunststoffe |
+Für Einwegkunststoffprodukte gemäß Anhang 6 besteht ab 1. Jänner 2023 jedenfalls eine Teilnahmepflicht an einem Sammel- und Verwertungssystem für Haushaltsverpackungen vgl. die Verpflichtung gemäß § 17 Abs. 1a in Verbindung mit § 18a.
 
-| Textile Faserstoffe |
+4. Primärverpflichtete, die ausschließlich wiederverwendbare Verpackungen gemäß § 6 Abs. 1 in Verkehr setzen
 
-| Getränkeverbundkarton |
+Primärverpflichtete, die ausschließlich wiederverwendbare Verpackungen gemäß § 6 Abs. 1 in Verkehr setzen, haben für jedes Kalenderjahr bis spätestens Ende März des Folgejahres folgende Daten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch, im Wege des Registers gemäß § 22 AWG 2002 zu melden:
 
-| Sonstige Materialverbunde |
+- 1. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verpackungen je Packstoff sowie zusätzlich die Masse der erstmals in Verkehr gesetzten wiederverwendbaren Verbundverpackungen,
 
-| Holz |
+- 2. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der erstmals in Verkehr gesetzten wiederverwendbaren Verbundverpackungen,
 
-| Sonstige Verpackungen, insb. auf biologischer Basis |
+- 3. die Massen der wiederverwendbaren Verpackungen je Packstoff sowie zusätzlich die Masse wiederverwendbaren Verbundverpackungen (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verpackungen je Tarifkategorie mal Umläufe im Kalenderjahr),
 
-| Summe |
+- 4. die Massen der wiederverwendbaren Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der betroffenen Verbundverpackungen (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie mal Umläufe im Kalenderjahr),
 
-| Verwertungsmassen |
+- 5. die Massen der in ihrem Unternehmen als Abfall angefallenen wiederverwendbaren Verpackungen (§ 6 Abs. 1) je Packstoff sowie zusätzlich die Masse angefallenen wiederverwendbaren Verbundverpackungen,
 
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler, Verwerter oder Rücknahmepflichtiger | PLZ | Ort | Staat |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler, Verwerter oder Rücknahmepflichtiger | PLZ | Ort | Staat |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler, Verwerter oder Rücknahmepflichtiger | PLZ | Ort | Staat |
-
-### 2. Meldung für Großanfallstellen
-
-Es besteht eine Meldepflicht gemäß § 15 Abs. 3.
-
-Als Summe einzutragen sind jene Massen an Verpackungen, die aus Lieferungen inländischer Lieferanten stammen und die auf eigene Verantwortung und Rechnung einer Verwertung übergeben werden.
-
-Hinweis:
-
-Für die importierten Verpackungen, die im Unternehmen anfallen, ist eine gesonderte Meldung als Eigenimporteur abzugeben.
-
-Für jene Verpackungen, die aufgrund der Rücknahmepflicht zurückgenommen wurden, ist eine Meldung als Selbsterfüller abzugeben.
-
-Einzutragen sind der oder die Übernehmer (genauer Firmenwortlaut und Angabe der Rolle, ob Sammler oder Verwerter) sowie die Massen an Verpackungen. Die diese Angaben belegenden Unterlagen (die jeweiligen Verpackungsmassen gegliedert nach Packstoffen unter Angabe des Übernehmers; Lieferscheine, Übernahmebestätigungen, Rechnungen etc.) sind im Betrieb sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen oder zu übermitteln.
-
-| Großanfallstellen Verwertungsnachweis |
-
-| Betreiber der Großanfallstelle |
-
-| GLN | Name |
-
-| Straße | Nr. |
-
-| PLZ | Ort | Staat |
-
-| Packstoff | angefallene Masse in kg |
-
-| Papier, Karton, Pappe, Wellpappe |
-
-| Glas |
-
-| Keramik |
-
-| Metalle |
-
-| Kunststoffe |
-
-| Textile Faserstoffe |
-
-| Getränkeverbundkarton |
-
-| Sonstige Materialverbunde |
-
-| Holz |
-
-| Sonstige Verpackungen, insb. auf biologischer Basis |
-
-| Summe |
-
-| Verwertungsmassen |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-
-### 3. Meldung für Eigenimporteure betreffend Verpackungen
-
-Es bestehen Meldepflichten gemäß § 17 Abs. 1 Z 1 lit. d.
-
-Einzutragen ist jene Verpackungsmasse an Verpackungen, die von selbst importierten Produkten stammt. Diese resultiert aus dem Ge- oder Verbrauch dieser Produkte oder aus dem Umstand, dass Verpackungsanteile dieser Produkte vom Unternehmen selbst ausgepackt werden. (Nicht anzugeben ist jene Masse, für die eine Teilnahme an einem Sammel- und Verwertungssystem erfolgt und die einem im Auftrag eines Systems tätigen Sammler oder Verwerter übergeben wird.)
-
-Einzutragen sind der oder die Übernehmer (genauer Firmenwortlaut und Angabe der Rolle, ob Sammler oder Verwerter) der Massen an Verpackungen. Hinweis: Die diese Angaben belegenden Unterlagen (die jeweiligen Verpackungsmassen gegliedert nach Packstoffen unter Angabe des Übernehmers; Lieferscheine, Übernahmebestätigungen, Rechnungen etc.) sind im Betrieb sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen oder zu übermitteln.
-
-| Eigenimporteure Verwertungsmassennachweis |
-
-| Eigenimporteur |
-
-| GLN | Name |
-
-| Straße | Nr. |
-
-| PLZ | Ort | Staat |
-
-| Packstoff | nicht entpflichtete importierte Masse in kg |
-
-| Papier, Karton, Pappe, Wellpappe |
-
-| Glas |
-
-| Keramik |
-
-| Metalle |
-
-| Kunststoffe |
-
-| Textile Faserstoffe |
-
-| Getränkeverbundkarton |
-
-| Sonstige Materialverbunde |
-
-| Holz |
-
-| Sonstige Verpackungen, insb. auf biologischer Basis |
-
-| Summe |
-
-| Verwertungsmassen |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-
-| Übernehmer | Packstoff | kg |
-
-| GLN | Name |
-
-| Rolle* | Straße | Nr. |
-
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-
-### 4. Meldung für Lieferanten an Großanfallstellen
-
-Es hat eine Darstellung der an Großanfallstellen gelieferten Verpackungen gemäß § 10 Abs. 1 letzter Satz zu erfolgen.
-
-Soweit nicht eine Teilnahme an einem Sammel- und Verwertungssystem erfolgt, ist in dieser Tabelle die insgesamt an Großanfallstellen gelieferte Masse an Verpackungen gegliedert nach Packstoffen sowie gegliedert nach Großanfallstelle anzugeben.
-
-| Meldung der Lieferanten an Großanfallstellen |
-
-| Lieferant der Großanfallstelle |
-
-| GLN | Name |
-
-| Straße | Nr. |
-
-| PLZ | Ort | Staat |
-
-| Packstoff | gesamte an Großanfallstellen gelieferte Masse in kg |
-
-| Papier, Karton, Pappe, Wellpappe |
-
-| Glas |
-
-| Keramik |
-
-| Metalle |
-
-| Kunststoffe |
-
-| Textile Faserstoffe |
-
-| Getränkeverbundkarton |
-
-| Sonstige Materialverbunde |
-
-| Holz |
-
-| Sonstige Verpackungen, insb. auf biologischer Basis |
-
-| Summe |
-
-| Gelieferte Masse je Großanfallstelle |
-
-| Großanfallstelle | Packstoff | kg |
-
-| GLN | Name |
-
-| Straße | Nr. |
-
-| PLZ | Ort | Staat |
-
-| Großanfallstelle | Packstoff | kg |
-
-| GLN | Name |
-
-| Straße | Nr. |
-
-| PLZ | Ort | Staat |
-
-| Großanfallstelle | Packstoff | kg |
-
-| GLN | Name |
-
-| Straße | Nr. |
-
-| PLZ | Ort | Staat |
+- 6. die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie zusätzlich die übergebene Masse der Verbundverpackungen und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
