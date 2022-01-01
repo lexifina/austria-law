@@ -8,7 +8,7 @@
 
 - 3. Kultur
 
-- 4. Arbeitsmarkt
+- 4. Arbeitsmarkt und Unternehmen
 
 - 5. Einkommen, Konsum und Vermögen ausgenommen Finanzvermögen
 
@@ -30,7 +30,7 @@
 
 - 14. Wasserversorgung und Abwasserbeseitigung
 
-- 15. Umwelt und Energie
+- 15. Klimaschutz, Umwelt und Energie
 
 - 16. Gebarungen
 
