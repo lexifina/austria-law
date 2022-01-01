@@ -254,7 +254,7 @@
 
 | Medizinische Universität Graz |
 
-| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 19 – Humanmedizin (mit Klinikbereich) |
 
 | 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 
@@ -262,7 +262,7 @@
 
 | 0913 | Krankenpflege und Geburtshilfe | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 
-| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 19 – Humanmedizin (mit Klinikbereich) |
+| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 
 | Medizinische Universität Innsbruck |
 
@@ -558,7 +558,7 @@
 
 | 0542 | Statistik | 12 – Mathematik, Statistik |
 
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
 
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
 
