@@ -4,7 +4,7 @@
 
 - a) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21.04.1993 S. 29, zuletzt geändert durch die Richtlinie 2011/83/EU, ABl. Nr. L 304 vom 22.11.2011 S. 64;
 
-- b) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 07.07.1999 S. 12, zuletzt geändert durch die Richtlinie 2011/83/EU, ABl. Nr. L 304 vom 22.11.2011 S. 64;
+(Anm.: lit. b mit Ablauf des 31.12.2021 außer Kraft getreten)
 
 - c) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr), ABl. Nr. L 178 vom 17.07.2000 S. 1;
 
@@ -26,7 +26,9 @@
 
 - l) Verordnung (EU) 2017/1128 zur grenzüberschreitenden Portabilität von Online-Inhaltediensten im Binnenmarkt, ABl. Nr. L 168 vom 30.06.2017 S. 1, in der Fassung der Berichtigung ABl. Nr. L. 198 vom 28.07.2017 S. 42;
 
-(Anm.: lit. m und n treten mit 1.1.2022 in Kraft)
+- m) Richtlinie (EU) 2019/770 über bestimmte Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.05.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 305 vom 26.11.2019 S. 62;
+
+- n) Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 20.05.2019 S. 28, in der Fassung der Berichtigung ABl. Nr. L 305 vom 26.11.2019 S. 28;
 
 ## 2. Verordnungen gemäß § 3 Abs. 1 Z 2:
 
