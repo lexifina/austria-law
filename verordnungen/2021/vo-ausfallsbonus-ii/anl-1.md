@@ -218,9 +218,7 @@ Zuwendungen von Bundesländern, Gemeinden oder regionalen Wirtschafts- und Touri
 
 - 6.2.4 Änderungen der für die Förderungsgewährung maßgeblichen Verhältnisse unverzüglich der COFAG schriftlich bekannt zu geben;
 
-- 6.2.5 das Bundesgesetz betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (COVID-19-Maßnahmengesetz – COVID-19-MG), BGBl. I Nr. 12/2020 und die auf seiner Basis ergangenen Verordnungen zu beachten;
-
-- 6.2.6 die COFAG über alle gegen das Unternehmen anhängigen Verfahren gemäß § 8 Abs. 3, Abs. 4 und Abs. 6 COVID-19-MG zu informieren und im Falle einer rechtskräftigen Verurteilung den gewährten Ausfallsbonus II an die COFAG zurückzuzahlen;
+(Anm.: Punkte 6.2.5 und 6.2.6 aufgehoben durch BGBl. II Nr. 518/2021)
 
 - 6.2.7 die Entnahmen des Inhabers des Unternehmens beziehungsweise Gewinnausschüttungen an Eigentümer im Zeitraum vom 1. Juli 2021 bis 31. Dezember 2021 an die wirtschaftlichen Verhältnisse anzupassen. Insbesondere stehen daher der Gewährung eines Ausfallsbonus II folgende Maßnahmen entgegen, wenn sie im Zeitraum vom 1. Juli 2021 bis zum 31. Dezember 2021 erfolgen:
 
