@@ -444,7 +444,7 @@ Neudörfl
 
 - 28. Droß
 
-### im Bezirk Lilienfeld dieGemeinden:
+### im Bezirk Lilienfeld die Gemeinden:
 
 - 1. Eschenau
 
@@ -674,9 +674,13 @@ Neudörfl
 
 - 2. Ried im Innkreis
 
-- 3. Schärding
+- 3. Rohrbach
 
-- 4. Vöcklabruck
+- 4. Schärding
+
+- 5. Urfahr-Umgebung
+
+- 6. Vöcklabruck
 
 ### im Bezirk Eferding die Gemeinden:
 
@@ -806,20 +810,6 @@ Neudörfl
 
 - 10. Waldhausen im Strudengau
 
-### im Bezirk Rohrbach die Gemeinden:
-
-- 1. Hofkirchen im Mühlkreis
-
-- 2. Kirchberg ob der Donau
-
-- 3. Niederkappel
-
-- 4. Pfarrkirchen im Mühlkreis
-
-- 5. Neustift im Mühlkreis
-
-- 6. St. Martin im Mühlkreis
-
 ### im Bezirk Steyr-Land die Gemeinden:
 
 - 1. Adlwang
@@ -837,26 +827,6 @@ Neudörfl
 - 7. Sierning
 
 - 8. Waldneukirchen
-
-### im Bezirk Urfahr-Umgebung die Gemeinden:
-
-- 1. Eidenberg
-
-- 2. Feldkirchen an der Donau
-
-- 3. Goldwörth
-
-- 4. Gramastetten
-
-- 5. Oberneukirchen
-
-- 6. Ottensheim
-
-- 7. Puchenau
-
-- 8. Steyregg
-
-- 9. Walding
 
 ### im Bezirk Wels-Land die Gemeinden:
 
