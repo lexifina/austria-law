@@ -14,6 +14,8 @@ Die Gemeinden: Loipersdorf, Fürstenfeld, Söchau, Großwilfersdorf, Ilz, Ottend
 
 Leitsorten: Sauvignon blanc, Weissburgunder
 
+Feldbach mit den Katastralgemeinden nördlich der Raab (Raabau, Gniebing, Auersbach) und Edelsbach bei Feldbach mit der Katastralgemeinde Edelsbach.
+
 ## Kapfenstein:
 
 Die Gemeide Kapfenstein und Fehring mit den Katastralgemeinden südlich der Raab (Pertlstein, Höflach, Fehring, Schiefer, Petersdorf I, Petzelsdorf und Burgfeld)
@@ -56,6 +58,6 @@ Leitsorten: Sauvignon blanc, Weissburgunder
 
 ## Gleichenberg
 
-Die Katastralgemeinden Gnas, Fischa, Maierdorf, Kohlberg II und Obergnas, die Gemeinde Gnas, die Katastralgemeinden Gossendorf, Mühldorf, Leitersdorf, Feldbach, Weißenbach und Oedt, die Gemeinde Feldbach, sowie die Katastralgemeinde Perlsdorf der Gemeinde Paldau.
+Die Gemeinde Bad Gleichenberg, die Katastralgemeinden Gnas, Fischa, Hirsdorf, Maierdorf, Kohlberg II und Obergnas (Gemeinde Gnas), die Katastralgemeinden Gossendorf, Mühldorf, Leitersdorf, Feldbach, Weißenbach und Oedt (Gemeinde Feldbach), sowie die Katastralgemeinde Perlsdorf (Gemeinde Paldau).
 
 Leitsorten: Chardonnay und Sauvignon Blanc.
