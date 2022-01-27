@@ -12,4 +12,4 @@ Petronell – Carnuntum: Hollern, Petronell – Carnuntum, Wildungsmauer, Haslau
 
 Prellenkirchen: Berg, Deutsch Haslau, Hundsheim, Prellenkirchen, Schönabrunn
 
-Stixneusiedl: Enzersdorf, Karlsdorf, Sarasdorf, Gallbrunn
+Stixneusiedl: Enzersdorf, Karlsdorf, Sarasdorf, Gallbrunn, Stixneusiedl
