@@ -12,4 +12,4 @@ Das Sonderfach Anästhesiologie und Intensivmedizin umfasst die allgemeine, regi
 
 - 2. 36 Monate Sonderfach– Grundausbildung
 
-- 3. 27 Monate Sonderfach–Schwerpunktausbildung, gegliedert in sechs Module und ein wissenschaftliches Modul, wobei aus den sieben Modulen drei Module zu wählen sind.
+- 3. 27 Monate Sonderfach–Schwerpunktausbildung, gegliedert in sechs Module und ein wissenschaftliches Modul, wobei aus den sieben Modulen das Modul 1 (Fachspezifische Intensivmedizin) verpflichtend zu absolvieren ist und aus den verbleibenden sechs Modulen zwei Module zu wählen sind.
