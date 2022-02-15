@@ -113,3 +113,5 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 34. § 13 Abs. 1 und § 43 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 - 35. § 16 Abs. 1a und § 17 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 sind erstmals auf Einbringungen anzuwenden, die nach dem 31. Dezember 2019 beschlossen oder vertraglich unterfertigt werden.
+
+- 36. § 9 Abs. 1 Z 3 letzter Teilstrich in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 tritt mit 1. Jänner 2023 in Kraft und ist erstmalig anwendbar für Umwandlungsstichtage nach dem 31. Dezember 2022.
