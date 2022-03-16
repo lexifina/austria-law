@@ -110,6 +110,8 @@ Anm. 1: Z 4 der Novelle BGBl. II Nr. 72/2021 lautet: „…und die nachfolgende 
 
   - 4.1.2 Von den Fixkosten sind Versicherungsleistungen, die diese Fixkosten im Versicherungsfall abdecken, in Abzug zu bringen.
 
+  - 4.1.3 Werden Fixkosten nach Punkt 4.1.1 lit. a für Zeiträume geltend gemacht, in denen das antragstellende Unternehmen direkt von einem behördlichen Betretungsverbot betroffen war, sind diese Fixkosten bei der Berechnung des Fixkostenzuschusses nur insoweit zu berücksichtigen, als das jeweilige Bestandsobjekt in den relevanten Zeiträumen tatsächlich für die vertraglich bedungenen betrieblichen Zwecke nutzbar war. Das Ausmaß der tatsächlichen Nutzbarkeit ist anhand geeigneter Aufzeichnungen vom antragstellenden Unternehmen nachzuweisen. Als Nachweis können zwischen Bestandsgeber und Bestandsnehmer rechtswirksam abgeschlossene Vereinbarungen herangezogen werden, die den Grundsätzen des Fremdvergleichs entsprechen und eine endgültige Einigung auf eine aufgrund der eingeschränkten tatsächlichen Nutzbarkeit sachgerechte (ex ante Betrachtung) Bestandszinsminderung beinhalten. Liegt keine diese Voraussetzungen erfüllende Vereinbarung vor, kann die tatsächliche Nutzbarkeit auch vereinfachend anhand des dem Bestandsobjekt zuzurechnenden Umsatzausfalls ermittelt werden; dabei ist der für die Beantragung des Fixkostenzuschusses nach Punkt 4.2 ermittelte Prozentsatz des Umsatzausfalls als Ausgangspunkt der Berechnung heranzuziehen. Insoweit der Umsatzausfall dem Bestandsobjekt zuzurechnen ist, entspricht der sich daraus ergebende Prozentsatz dem prozentuellen Anteil der im Bestandsvertrag vereinbarten Bestandszinsen, der aufgrund der eingeschränkten tatsächlichen Nutzbarkeit des Bestandsobjektes nicht als Fixkosten geltend gemacht werden kann. Sind nur Teile eines Bestandsobjektes von einem behördlichen Betretungsverbot betroffen, so können die von einem behördlichen Betretungsverbot nicht betroffenen Flächen bei der Berechnung der tatsächlichen Nutzbarkeit außer Ansatz bleiben, wenn diesen Flächen aufgrund eines gesonderten Ausweises im Bestandsvertrag ein konkreter Teil des Bestandszinses zugeordnet werden kann.
+
 - 4.2 Definition Umsatzausfall
 
   - 4.2.1 Für die Berechnung des Umsatzausfalls im Sinne dieser Richtlinien ist auf die für die Einkommen- oder Körperschaftsteuerveranlagung maßgebenden Waren- und/oder Leistungserlöse abzustellen. Dabei sind die maßgebenden Werte des 2. Quartals 2020 jenen des 2. Quartals 2019 gegenüberzustellen. Müssen solche Aufzeichnungen nicht geführt werden, sind andere geeignete Aufzeichnungen des Förderwerbers, welche jedoch nicht Vorschriften für verpflichtende Aufzeichnungen erfüllen müssen, oder sonstige Belege heranzuziehen.
@@ -218,7 +220,11 @@ Im Antrag hat der Antragsteller zuzustimmen, dass die Höhe des Fixkostenzuschus
 
   - 6.1.3 die Fixkosten nicht mehrfach durch Versicherungen oder anderweitige Unterstützung der öffentlichen Hand betreffend die wirtschaftlichen Auswirkungen in Folge der Ausbreitung von COVID-19 gedeckt werden; im Rahmen der rechtlichen Möglichkeiten die Vergütungen des Inhabers des Unternehmens des Antragstellers bzw. der Organe, Mitarbeiter und wesentlichen Erfüllungsgehilfen des Antragstellers so bemessen wurden, dass diesen keine unangemessenen Entgelte, Entgeltbestandteile oder sonstige Zuwendungen geleistet werden; insbesondere im Jahr 2020 keine Bonuszahlungen an Vorstände oder Geschäftsführer in Höhe von mehr als 50% ihrer Bonuszahlung für das vorangegangene Wirtschaftsjahr ausgezahlt werden;
 
-  - 6.1.4 der Antragsteller zur Kenntnis nimmt, dass der ihm gewährte Fixkostenzuschuss in der Transparenzdatenbank erfasst wird. Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragsteller dem Antragseinbringer mittels Beauftragung, dass die Punkte 6.1.1 bis 6.1.4 der Richtlinie zutreffen.
+  - 6.1.4 der Antragsteller zur Kenntnis nimmt, dass der ihm gewährte Fixkostenzuschuss in der Transparenzdatenbank erfasst wird;
+
+  - 6.1.5 eine Vereinbarung, die nach Punkt 4.1.3 als Nachweis für nach Punkt 4.1.1 lit. a geltend gemachte Fixkosten herangezogen wird und bei der die abschließenden beziehungsweise betroffenen Parteien keine zueinander fremden Dritte sind, den Grundsätzen des Fremdvergleichs entspricht. Wurde eine solche Bestätigung nicht im Rahmen des Antrags abgegeben, kann sie im Rahmen einer nachträglichen Überprüfung abverlangt werden.
+
+Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragsteller dem Antragseinbringer mittels Beauftragung, dass die Punkte 6.1.1 bis 6.1.5 der Richtlinien zutreffen.
 
 - 6.2 Der Antragseinbringer hat sich im Antrag insbesondere zu verpflichten:
 
@@ -258,9 +264,11 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 
 - 8.3 Die COFAG hat Fixkostenzuschüsse insoweit zurückzufordern, als sich zu einem späteren Zeitpunkt herausstellt, dass die dem Zuschuss zu Grunde liegenden Verhältnisse nicht den tatsächlichen Verhältnissen entsprechen.
 
-- 8.4 Die COFAG hat im Rahmen der privatrechtlichen Fördervereinbarung eine Vertragsstrafe vorzusehen, deren Höhe vom beantragten Zuschuss abhängt.
+- 8.4 Wurde von der COFAG ein (anteiliger) Fixkostenzuschuss für Fixkosten nach Punkt 4.1.1 lit. a gewährt, die für Zeiträume, in denen das Unternehmen direkt von einem behördlichen Betretungsverbot betroffen war, geltend gemacht wurden und unterschreitet der gemäß Punkt 4.1.3 zu berücksichtigende Betrag den von der COFAG für diese Fixkosten im Rahmen der Berechnung des gewährten Fixkostenzuschusses herangezogenen Betrag, hat eine anteilige Rückforderung des Fixkostenzuschusses durch die COFAG, in dem Ausmaß, in dem für den Differenzbetrag ein Fixkostenzuschuss gewährt wurde, zu erfolgen. Überschreitet der von der COFAG für diese Fixkosten gewährte (anteilige) Fixkostenzuschuss die betragliche Grenze (Relevanzgrenze) des § 3b Abs. 5 ABBAG-Gesetz, BGBl. I Nr. 51/2014, zuletzt geändert durch BGBl. I Nr. 228/2021, nicht, hat eine Rückforderung nur zu erfolgen, wenn es nachträglich zu einer tatsächlichen Aufwandsminderung beim Unternehmen hinsichtlich der geltend gemachten Fixkosten nach Punkt 4.1.1 lit. a kommt. Nach Punkt 6.2.6 hat der Antragsteller eine entsprechende tatsächliche Aufwandsminderung der COFAG unverzüglich schriftlich bekannt zu geben.
 
-- 8.5 Ein Förderungsmissbrauch zieht strafrechtliche Konsequenzen nach sich.
+- 8.5 Die COFAG hat im Rahmen der privatrechtlichen Fördervereinbarung eine Vertragsstrafe vorzusehen, deren Höhe vom beantragten Zuschuss abhängt.
+
+- 8.6 Ein Förderungsmissbrauch zieht strafrechtliche Konsequenzen nach sich.
 
 - 9 Berichtspflicht der COFAG
 
