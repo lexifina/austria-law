@@ -2,11 +2,19 @@
 
 ### (zu § 8)
 
+### Teil A
+
+### Gebiete mit stark erhöhtem Geflügelpest-Risiko
+
+(dzt. keine Gebiete)
+
+### Teil B
+
 ### Gebiete mit erhöhtem Geflügelpest-Risiko
 
 Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
 
-### A. Burgenland
+### I. Burgenland
 
 ### Die Bezirke:
 
@@ -38,7 +46,7 @@ Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
 
 Neudörfl
 
-### B. Kärnten
+### II. Kärnten
 
 ### Der Bezirk:
 
@@ -186,7 +194,7 @@ Neudörfl
 
 - 6. Steuerberg
 
-### C. Niederösterreich
+### III. Niederösterreich
 
 ### Die Städte:
 
@@ -310,7 +318,7 @@ Neudörfl
 
 - 13. Ringelsdorf-Niederabsdorf
 
-- 14 Weiden an der March
+- 14. Weiden an der March
 
 ### im Bezirk Gmünd die Gemeinden:
 
@@ -658,7 +666,7 @@ Neudörfl
 
 - 10. Zwettl-Niederösterreich
 
-### D. Oberösterreich
+### IV. Oberösterreich
 
 ### Die Städte:
 
@@ -862,7 +870,7 @@ Neudörfl
 
 - 16. Weißkirchen an der Traun
 
-### E. Salzburg
+### V. Salzburg
 
 ### Die Stadt:
 
@@ -902,7 +910,7 @@ Salzburg
 
 - 16. Wals-Siezenheim
 
-### F. Steiermark
+### VI. Steiermark
 
 ### Die Stadt
 
@@ -1140,11 +1148,11 @@ Graz
 
 - 24. Straden
 
-### G. Tirol
+### VII. Tirol
 
 (dzt. keine Gebiete)
 
-### H. Vorarlberg
+### VIII. Vorarlberg
 
 ### Im Bezirk Bregenz die Gemeinden:
 
@@ -1208,6 +1216,6 @@ Graz
 
 - 5. Meiningen
 
-### I. Wien
+### IX. Wien
 
 Das gesamte Bundesland
