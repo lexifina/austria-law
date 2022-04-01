@@ -1,0 +1,11 @@
+### Anlage B
+
+EUROPÄISCHE UNION
+
+REPUBLIK ÖSTERREICH
+
+NOTPASS
+
+EMERGENCY PASSPORT
+
+(Anm.: Anlage B als PDF dokumentiert)
