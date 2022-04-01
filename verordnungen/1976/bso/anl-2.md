@@ -10,99 +10,107 @@
 
 - 3. Die Schiffahrtszeichen können bei Nacht angeleuchtet werden.
 
+- 4. Gelbe Bojen zur Kennzeichnung der Grenzen von Wasserflächen weisen einen Durchmesser von mindestens 40 cm auf. End- oder Eckbojen müssen einen um 20 cm größeren Durchmesser aufweisen als die übrigen Bojen.
+
+- 5. Anstelle von gelben Bojen können zur Kennzeichnung der Grenzen von Wasserflächen auch gelbe Bälle mit einem Durchmesser von mindestens 40 cm auf Pfählen verwendet werden.
+
 ### A. Verbotszeichen
 
 A.1. Verbot der Durchfahrt oder gesperrte Wasserflächen
 
 - a) für Fahrzeuge aller Art *)
 
-/Dokumente/Bundesnormen/NOR40068746/image001.png
+/Dokumente/Bundesnormen/NOR40241906/image001.png
 
 - b) für Fahrzeuge mit Maschinenantrieb
 
-/Dokumente/Bundesnormen/NOR40068746/image002.png
+/Dokumente/Bundesnormen/NOR40241906/image002.png
 
 ### A.2. Überholverbot
 
-/Dokumente/Bundesnormen/NOR40068746/image003.png
+/Dokumente/Bundesnormen/NOR40241906/image003.png
 
 ### A.3. Verbot des Begegnens und Überholverbot
 
-/Dokumente/Bundesnormen/NOR40068746/image004.png
+/Dokumente/Bundesnormen/NOR40241906/image004.png
 
 ### A.4. Liegeverbot
 
-/Dokumente/Bundesnormen/NOR40068746/image005.png
+/Dokumente/Bundesnormen/NOR40241906/image005.png
 
 ### A.5. Ankerverbot
 
-/Dokumente/Bundesnormen/NOR40068746/image006.png
+/Dokumente/Bundesnormen/NOR40241906/image006.png
 
 ### A.6. Festmacheverbot
 
-/Dokumente/Bundesnormen/NOR40068746/image007.png
+/Dokumente/Bundesnormen/NOR40241906/image007.png
 
 ### A.7. Wendeverbot
 
-/Dokumente/Bundesnormen/NOR40068746/image008.png
+/Dokumente/Bundesnormen/NOR40241906/image008.png
 
 ### A.8. Verbot, schädlichen Wellenschlag oder Sog zu erzeugen
 
-/Dokumente/Bundesnormen/NOR40068746/image009.png
+/Dokumente/Bundesnormen/NOR40241906/image009.png
 
 ### A.9. Verbot, außerhalb der angezeigten Begrenzung zu fahren
 
-/Dokumente/Bundesnormen/NOR40068746/image010.png
+/Dokumente/Bundesnormen/NOR40241906/image010.png
 
-/Dokumente/Bundesnormen/NOR40068746/image011.png
+/Dokumente/Bundesnormen/NOR40241906/image011.png
 
 ### A.10. Verbot des Wasserskifahrens
 
-/Dokumente/Bundesnormen/NOR40068746/image012.png
+/Dokumente/Bundesnormen/NOR40241906/image012.png
 
 ### A.11. Verbot des Segelsurfbrettfahrens
 
-/Dokumente/Bundesnormen/NOR40068746/image013.png
+/Dokumente/Bundesnormen/NOR40241906/image013.png
 
 ### A.12. Verbot für Segelfahrzeuge
 
-/Dokumente/Bundesnormen/NOR40068746/image014.png
+/Dokumente/Bundesnormen/NOR40241906/image014.png
+
+### A.13. Verbot des Badens
+
+/Dokumente/Bundesnormen/NOR40241906/image015.jpg
 
 ### B. Gebotszeichen
 
 B.1. Gebot, die durch den Pfeil angezeigte Richtung einzuschlagen
 
-/Dokumente/Bundesnormen/NOR40068746/image015.png
+/Dokumente/Bundesnormen/NOR40241906/image016.png
 
 B.2. Gebot, unter bestimmten Umständen anzuhalten
 
-/Dokumente/Bundesnormen/NOR40068746/image016.png
+/Dokumente/Bundesnormen/NOR40241906/image017.png
 
 B.3. Gebot, die in km/h angegebene Geschwindigkeit nicht zu überschreiten
 
-/Dokumente/Bundesnormen/NOR40068746/image017.png
+/Dokumente/Bundesnormen/NOR40241906/image018.png
 
 B.4. Gebot, ein Schallzeichen zu geben
 
-/Dokumente/Bundesnormen/NOR40068746/image018.png
+/Dokumente/Bundesnormen/NOR40241906/image019.png
 
 B.5. Gebot, besondere Vorsicht walten zu lassen
 
-/Dokumente/Bundesnormen/NOR40068746/image019.png
+/Dokumente/Bundesnormen/NOR40241906/image020.png
 
 ### C. Zeichen für Einschränkungen
 
 C.1. Beschränkte Durchfahrtshöhe
 
-/Dokumente/Bundesnormen/NOR40068746/image020.png
+/Dokumente/Bundesnormen/NOR40241906/image021.png
 
 C.2. Beschränkte Durchfahrtsbreite
 
-/Dokumente/Bundesnormen/NOR40068746/image021.png
+/Dokumente/Bundesnormen/NOR40241906/image022.png
 
 C.3. Das Fahrwasser ist eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich Fahrzeuge vom Ufer entfernt halten sollen
 
-/Dokumente/Bundesnormen/NOR40068746/image022.png
+/Dokumente/Bundesnormen/NOR40241906/image023.png
 
 ### D. Empfehlende Zeichen
 
@@ -110,43 +118,43 @@ D.1. Empfohlene Durchfahrtsöffnung bei Brücken
 
 - a) für Verkehr in beiden Richtungen
 
-/Dokumente/Bundesnormen/NOR40068746/image023.png
+/Dokumente/Bundesnormen/NOR40241906/image024.png
 
 - b) für Verkehr nur in der Richtung, in der die Zeichen sichtbar sind
 
-/Dokumente/Bundesnormen/NOR40068746/image024.png
+/Dokumente/Bundesnormen/NOR40241906/image025.png
 
 oder
 
-/Dokumente/Bundesnormen/NOR40068746/image025.png
+/Dokumente/Bundesnormen/NOR40241906/image026.png
 
 D.2. Empfehlung, sich auf der mit „grün“ bezeichneten Fahrwasserseite zu halten
 
-/Dokumente/Bundesnormen/NOR40068746/image026.png
+/Dokumente/Bundesnormen/NOR40241906/image027.png
 
-/Dokumente/Bundesnormen/NOR40068746/image027.png
+/Dokumente/Bundesnormen/NOR40241906/image028.png
 
 ### E. Hinweiszeichen
 
 E.1. Erlaubnis zum Stilliegen
 
-/Dokumente/Bundesnormen/NOR40068746/image028.png
+/Dokumente/Bundesnormen/NOR40241906/image029.png
 
 E.2. Erlaubnis zum Ankern
 
-/Dokumente/Bundesnormen/NOR40068746/image029.png
+/Dokumente/Bundesnormen/NOR40241906/image030.png
 
 E.3. Ende eines Verbots oder Gebots
 
-/Dokumente/Bundesnormen/NOR40068746/image030.png
+/Dokumente/Bundesnormen/NOR40241906/image031.png
 
 E.4. Erlaubnis zum Wasserskifahren
 
-/Dokumente/Bundesnormen/NOR40068746/image031.png
+/Dokumente/Bundesnormen/NOR40241906/image032.png
 
 E.5. Erlaubnis zum Segelsurfbrettfahren
 
-/Dokumente/Bundesnormen/NOR40068746/image032.png
+/Dokumente/Bundesnormen/NOR40241906/image033.png
 
 E.6. Kennzeichnung der 2 m-Wasserlinie
 
@@ -154,11 +162,11 @@ Bei 2,5 m am Konstanzer Pegel ist seewärts der markierten Stelle eine Mindestwa
 
 Die Zahl auf der Tafel entspricht der in den verschiedenen Bodensee-Schifffahrtskarten eingetragenen Ordnungsnummer.
 
-/Dokumente/Bundesnormen/NOR40068746/image033.png
+/Dokumente/Bundesnormen/NOR40241906/image034.png
 
 E.7. Kennzeichen der Untiefen und Schiffahrtshindernisse
 
-/Dokumente/Bundesnormen/NOR40068746/image034.png
+/Dokumente/Bundesnormen/NOR40241906/image035.png
 
 E.8. Schiffahrtshindernisse und Absperrungen können auch mit einem weißen Blitz- oder Blinklicht versehen werden.
 
@@ -172,7 +180,7 @@ Beispiel:
 
 Gebot, eine Geschwindigkeit von 12 km/h nach 1000 m nicht zu überschreiten
 
-/Dokumente/Bundesnormen/NOR40068746/image035.png
+/Dokumente/Bundesnormen/NOR40241906/image036.png
 
 - 2. Pfeile, die angeben, in welcher Richtung der Strecke das Hauptzeichen gilt.
 
@@ -180,7 +188,7 @@ Beispiel:
 
 Erlaubnis zum Stilliegen
 
-/Dokumente/Bundesnormen/NOR40068746/image036.png
+/Dokumente/Bundesnormen/NOR40241906/image037.png
 
 - 3. Schilder, welche ergänzende Erklärungen oder Hinweise geben. Die Schilder werden unter den Hauptzeichen angebracht.
 
@@ -188,13 +196,13 @@ Beispiel:
 
 Anhalten zwecks Zollabfertigung
 
-/Dokumente/Bundesnormen/NOR40068746/image037.png
+/Dokumente/Bundesnormen/NOR40241906/image038.png
 
 ### G. Gelbe Bojen; Kennzeichnung der Grenzen von Wasserflächen, für die besondere Anordnungen bestehen
 
 - a) Beispiel:
 
-/Dokumente/Bundesnormen/NOR40068746/image038.png
+/Dokumente/Bundesnormen/NOR40241906/image039.png
 
 ### H. Starkwind- und Sturmwarnungen
 
