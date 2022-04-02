@@ -1,6 +1,6 @@
-### Anlage 3 zu § 2 Abs. 2
+### Anlage 3 § 15 Abs. 2
 
-## Technische Vorschriften für Fahrzeuge der Kategorie 2 (§ 3 Abs. 2 Z 2) auf Gewässern der Zonen 1, 2, 3 und 4
+## Technische Vorschriften für Fahrzeuge der Kategorie 2 (§ 3 Abs. 3 Z 2) auf Gewässern der Zonen 1, 2, 3 und 4
 
 ## KAPITEL 1
 
@@ -102,13 +102,13 @@ Artikel 4.02 für Fahrzeuge mit Deck
 
 Artikel 4.04
 
-Artikel 4.07
+Artikel 4.05
 
 ### Artikel 4.02
 
 ### Abweichende Festlegung des Sicherheitsabstands
 
-Abweichend von Artikel 4.01 kann die Behörde den Sicherheitsabstand auch anhand der Bestimmungen über die Flutungshöhe gemäß EN ISO 12217:2013 (Kleine Wasserfahrzeuge, Stabilitäts- und Auftriebsbewertung) festsetzen, wobei für die Zulassung für die Fahrt auf Wasserstraßen die Kriterien für die Auslegungskategorie C, für die Fahrt auf sonstigen Gewässern die Kriterien für die Auslegungskategorie D anzuwenden sind.
+Abweichend von Artikel 4.01 kann die Behörde den Sicherheitsabstand auch anhand der Bestimmungen über die Flutungshöhe gemäß den Normen ÖNORM EN ISO 12217-1:2018 03 15, ÖNORM EN ISO 12217-2:2018 03 15 und ÖNORM EN ISO 12217-3:2018 03 15 festsetzen, wobei für die Zulassung für die Fahrt auf Wasserstraßen die Kriterien für die Auslegungskategorie C, für die Fahrt auf sonstigen Gewässern die Kriterien für die Auslegungskategorie D anzuwenden sind.
 
 ## KAPITEL 5
 
@@ -154,11 +154,7 @@ Artikel 6.08, falls ein Wendegeschwindigkeitsregler vorhanden ist
 
 - c) bei Zillen, Schlauchbooten mit festem Rumpf und offenen Sportbooten mit einer Länge von 7 m und mehr: 41 kW
 
-### Artikel 6.03
-
-### Seilzuglenkung
-
-Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, ist eine Seilzuglenkung mit Fernsteuerung nur zulässig, wenn die gesamte Nennleistung der Antriebsmaschinen 41 kW nicht übersteigt.
+### (Anm.: Artikel 6.03 aufgehoben durch BGBl. II Nr. 144/2022)
 
 ## KAPITEL 7
 
@@ -218,7 +214,7 @@ Artikel 8.10 Abs. 2
 
 (2) Die Verwendung von flüssiggasbetriebenen Antriebsmaschinen in Fahrzeugen der Kategorie 2, die für die Beförderung von Fahrgästen bestimmt sind, ist verboten.
 
-(3) Für flüssiggasbetriebene Antriebsmaschinen und die für deren Betrieb notwendigen Behälter- und Leitungsanlagen sind die Bestimmungen des Kapitels 17 des ES-TRIN-Standards mit Ausnahme der folgenden Bestimmungen sinngemäß anzuwenden:
+(3) Für flüssiggasbetriebene Antriebsmaschinen und die für deren Betrieb notwendigen Behälter- und Leitungsanlagen sind Art. 2.02 lit. b der Anlage 2 sowie die Bestimmungen des Kapitels 17 des ES-TRIN-Standards mit Ausnahme der folgenden Bestimmungen sinngemäß anzuwenden:
 
 - 1. Artikel 17.02 Abs. 2 und 4;
 
@@ -260,7 +256,7 @@ Artikel 8.10 Abs. 2
 
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
 
-Artikel 9.01 Abs. 1, 2 und 4
+Artikel 9.01 Abs. 1, 2 und 4, wobei abweichend von Art. 9.01 Abs. 4 ein Austauschmotor dann eingebaut werden darf, wenn dieser zusätzlich zu den Mindestanforderungen an Austauschmotore auch die Emissionsanforderungen der Sportboot-Richtlinie an einen leistungsgleichen Motor erfüllt.
 
 Motoren, die den Bestimmungen der Sportboot-Richtlinie entsprechen, gelten als gleichwertig.
 
@@ -274,6 +270,10 @@ Motoren, die den Bestimmungen der Sportboot-Richtlinie entsprechen, gelten als g
 
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
 
+Artikel 10.03
+
+Artikel 10.04
+
 Artikel 10.05
 
 Artikel 10.06 Abs. 1 und 2
@@ -282,11 +282,11 @@ Artikel 10.07
 
 Artikel 10.10
 
-Artikel 10.11, wobei abweichend davon auch die Bestimmungen der EN ISO 10133:2013 angewendet werden können
+Artikel 10.11, wobei abweichend davon auch die Bestimmungen der ÖNORM EN ISO 13297:01.07.2021 angewendet werden können
 
 Artikel 10.12, Abs. 2 und 4
 
-Artikel 10.15, wobei abweichend davon auch die Bestimmungen der EN ISO 10133:2013 angewendet werden können
+Artikel 10.15, wobei abweichend davon auch die Bestimmungen der ÖNORM EN ISO 13297:01.07.2021 angewendet werden können
 
 Artikel 10.16 Abs. 1 und 2
 
@@ -316,7 +316,7 @@ Kapitel 11 vollständig mit Ausnahme von Artikel 11.01 Abs. 1 lit. a.
 
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
 
-Artikel 13.03, wobei für Fahrzeuge mit einer Länge von nicht mehr als 10 m die Füllmasse abweichend von Abs. 2 mindestens 2 kg betragen muss.
+Artikel 13.03, wobei für Fahrzeuge mit einer Länge von nicht mehr als 10 m die Füllmasse abweichend von Abs. 2 mindestens 2 kg betragen muss. Die Untersuchungskommission kann abweichend von Art. 13.03 Abs. 2 für Räume, in denen Brände mit pflanzlichen oder tierischen Ölen und Fetten auftreten können, verlangen, dass alternativ zu den tragbaren Feuerlöschern der Brandklasse F eine oder mehrere geeignete Löschdecken vorgesehen werden.
 
 Artikel 13.07, ausgenommen, wenn das Fahrzeug so ausreichend manövrierfähig ist, dass eine über Bord gegangene Person in angemessener Zeit erreicht werden kann und an beiden Seiten des Fahrzeugs die Möglichkeit besteht, eine über Bord gegangene Person wieder aufzunehmen.
 
@@ -330,11 +330,11 @@ Artikel 13.08, wobei abweichend von Abs. 1 mindestens ein Rettungsring vorhanden
 
 P = k
 
-/Dokumente/Bundesnormen/NOR40218435/image001.png
+/Dokumente/Bundesnormen/NOR40243504/image001.png
 
 B
 
-/Dokumente/Bundesnormen/NOR40218435/image001.png
+/Dokumente/Bundesnormen/NOR40243504/image001.png
 
 T [kg]
 
@@ -342,7 +342,7 @@ In dieser Formel bezeichnet
 
 - k den Koeffizienten, der das Verhältnis von L und B sowie die Art des Fahrzeugs berücksichtigt:
 
-/Dokumente/Bundesnormen/NOR40218435/image002.png
+/Dokumente/Bundesnormen/NOR40243504/image002.png
 
 - c die Erfahrungszahl nach folgender Tabelle:
 
@@ -384,7 +384,7 @@ eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Br
 
 (7) Die Mindestbruchkraft R einer Ankerkette ist nach folgender Formel zu berechnen:
 
-/Dokumente/Bundesnormen/NOR40218435/image003.png
+/Dokumente/Bundesnormen/NOR40243504/image003.png
 
 In dieser Formel bezeichnet
 
@@ -476,7 +476,7 @@ Kapitel 16 vollständig, wenn sich Heiz- Koch- und Kühleinrichtungen, die mit B
 
 ### Anwendung der Vorschriften des ES-TRIN-Standards
 
-Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
+Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten Art. 2.02 lit. b der Anlage 2 sowie folgende Bestimmungen des ES-TRIN-Standards:
 
 Kapitel 17 vollständig, wenn sich Flüssiggasanlagen für Haushaltszwecke an Bord befinden. Abweichend von Artikel 17.03 Abs. 1 sind auch Behälter mit einer Füllmasse von weniger als 5 kg zulässig.
 
@@ -514,7 +514,7 @@ Artikel 19.12, Abs. 1 und 9, wobei die Feuerlöschanlage abweichend von Abs. 9 n
 
 Artikel 19.13
 
-Artikel 19.14, wobei kein Abgabeanschluss gemäß der Europäischen Norm EN 1306:1996 vorhanden sein muss.
+Artikel 19.14, wobei kein Abgabeanschluss gemäß der Europäischen Norm EN 1306:2018 vorhanden sein muss.
 
 Artikel 19.15 Abs. 1, 2 und 7 bis 10
 

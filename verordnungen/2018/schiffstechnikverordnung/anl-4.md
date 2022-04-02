@@ -1,4 +1,4 @@
-### Anlage 4 zu § 2 Abs. 2
+### Anlage 4 zu § 15 Abs. 2
 
 ## Technische Vorschriften für Sportfahrzeuge auf Gewässern der Zonen 1, 2, 3 und 4
 
@@ -196,7 +196,7 @@ Schraubventile und Abdeckkappen sind gegen Verlust zu sichern.
 
 (5) Die höchstzulässige Nutzlast eines Rafts ist nach folgender Formel zu berechnen:
 
-/Dokumente/Bundesnormen/NOR40218455/image001.png
+/Dokumente/Bundesnormen/NOR40243505/image001.png
 
 In dieser Formel bezeichnet
 
@@ -252,7 +252,7 @@ In dieser Formel bezeichnet
 
 - f) ein wasserdichter Verbandskasten (Inhalt gemäß ÖNORM V 5101: 2011 04 01 (siehe Anhang 1));
 
-- g) eine Flippleine oder ein Flippband (Länge ca. 3 m, Durchmesser mindestens 8 mm oder Bansbreite mindestens 20 mm);
+- g) eine Flippleine oder ein Flippband (Länge ca. 3 m, Durchmesser mindestens 8 mm oder Bandbreite mindestens 20 mm);
 
 - h) drei Karabiner;
 
