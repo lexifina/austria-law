@@ -136,7 +136,7 @@ Calciumnitrat, Magnesiumnitrat, Natriumnitrat, Ammoniumnitrat, Ammoniumsulfat, A
 
 - – Bei einem Gehalt von mehr als 1% einer zur Herstellung erlaubten Stickstoffform ist diese ihrem Stickstoffgehalt nach anzugeben.
 
-- – Höchstgehalt an Ammoniumnitrat-N: 28% bei Abgabe an Landwirte, Gewerbetreibende und sonstige Berechtigte gemäß Nr. 57 Abs. 2 der Entscheidung Nr. 1348/2008/EG, ABl. Nr. L 348 vom 24.12.2008 S. 108; ansonsten ein Höchstgehalt an Ammoniumnitrat-N von 20%
+- – Höchstgehalt an Ammoniumnitrat-N: 28% bei Abgabe an Landwirte, Gewerbetreibende und sonstige Berechtigte gemäß Nr. 57 Abs. 2 der Entscheidung Nr. 1348/2008/EG, ABl. Nr. L 348 vom 24.12.2008 S. 108; ansonsten ein Höchstgehalt an Ammoniumnitrat-N von 16 %.
 
 - – Bei kalkammonsalpeter(KAS)-hältigen Düngemitteln beträgt der Mindestgehalt an Calciumcarbonat oder Dolomit 20%, wobei diese Carbonate einen Reinheitsgrad von mindestens 90% aufweisen müssen. Die Mindestgehalte der angegebenen Gehalte an CaO oder CaCO3 gelten auch dann als erreicht, wenn das Düngemittel anstelle eines Teiles basischen CaO einen Teil basischen MgO und anstelle eines Teiles CaCO3 einen Teil MgCO3 enthält.
 
@@ -362,7 +362,7 @@ Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Seevog
 
 ### b) pflanzliche Ausgangsstoffe:
 
-Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und Huminsäure. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
+Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rinden und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und Huminsäure. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
 
 ### 4. Besondere Bestimmungen:
 
@@ -454,23 +454,23 @@ Sämtliche bei organischen und mineralischen Düngemitteln angeführte Ausgangss
 
 ## 11. Kultursubstrate
 
-### 1. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:
+1. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:
 
 | Parameter | Anforderungen |
 
-| pH-Bereich (CaCl2) | 4 – 7 |
+| pH-Bereich (CaCl2) | 5 – 7,5 |
 
-| Salzgehalt (g/l FM) | 3 |
+| Salzgehalt (g/l FM) | Kultursubstrate für Pflanzen mit geringem und mittlerem Nährbedarf 1,5 Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf 4 |
 
-| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse /Dokumente/Bundesnormen/NOR40213567/image001.png 80% der Kontrolle |
+| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse ≥ 80% der Kontrolle |
 
 | Keimrate in % | 100 |
 
 | Keimverzögerung in Tagen | 0 im Vergleich zur Kontrolle |
 
-| Keimfähige Samen und austriebsfähige Pflanzenteile | /Dokumente/Bundesnormen/NOR40213567/image002.png 3 je Liter |
+| Keimfähige Samen und austriebsfähige Pflanzenteile | ≤ 3 je Liter |
 
-| Korngröße in mm | /Dokumente/Bundesnormen/NOR40213567/image002.png 50 |
+| Korngröße in mm | Kultursubstrate für Pflanzen mit geringem und mittlerem Nährbedarf 20 Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf und Kultursubstrate für Sonderkulturen 40 |
 
 pH-Wert (0,01 mol/l CaCl2), Salzgehalt (als KCl) in g/l Frischmasse oder Leitfähigkeit in mS/cm, Stickstoff bewertet als verfügbarer Stickstoff (Summe von Nitrat- und Ammonium-Stickstoff), Phosphor bewertet als verfügbares Phosphat (angegeben als P2O5 oder P), Kalium bewertet als verfügbares Kalium (angegeben als K2O oder K).
 
@@ -524,7 +524,7 @@ CAT = Calciumchlorid/DTPA-Extrakt zB für die verfügbaren Gehalte von Stickstof
 
 – alle Ausgangsstoffe, die für den Typ organischer Dünger (Z 8) zulässig sind;
 
-– mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
+– mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Gesteinsmehl.
 
 ### 2. Besondere Bestimmungen:
 
@@ -540,9 +540,9 @@ Jene Bestandteile oder Wirkstoffe, durch die organische Stoffe aufbereitet werde
 
 ### 2. Ausgangsstoffe:
 
-Pflanzliche Stoffe, insbesondere Extrakte daraus, mit geringem Nährstoffgehalt sowie sonstige homöopathische Zubereitungen; alle für organisch-mineralische Düngemittel erlaubte Ausgangsstoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen, Huminstoffe; Rhizobien zur Beimpfung von Fabaceen (Hülsenfrüchtlern).
+Pflanzliche Stoffe, insbesondere Extrakte mit Wasser oder mit überkritischem CO2, mit geringem Nährstoffgehalt sowie sonstige homöopathische Zubereitungen; alle für organisch-mineralische Düngemittel erlaubte Ausgangsstoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen, Huminstoffe; Rhizobien zur Beimpfung von Fabaceen (Hülsenfrüchtlern).
 
-Als Pflanzenhilfsmittel gelten auch Produkte, die in der Bundesrepublik Deutschland als Pflanzenstärkungsmittel in Verkehr gebracht werden dürfen.
+Als Pflanzenhilfsmittel gelten auch Produkte, die in der durch das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit der Bundesrepublik Deutschland gemäß § 45 Abs. 3 Pflanzenschutzgesetz (PflSchG) veröffentlichen Liste der Pflanzenstärkungsmittel angeführt sind.
 
 ### 3. Besondere Bestimmungen:
 

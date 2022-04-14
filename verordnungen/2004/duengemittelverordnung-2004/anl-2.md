@@ -88,9 +88,13 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 
 ## 4. Fremd- und Ballaststoffe
 
-| Glas, Metalle und Kunststoffe 2 mm | 0,4 Mass.-% |
+| Summe aus Glas, Metall und Kunststoff 2 mm | 0,4 Mass.-% |
 
-| Kunststoffe 2 mm | 0,1 Mass.-% |
+| Kunststoff 2 mm | 0,1 Mass.-% |
+
+| Metall 2 mm | 0,2 Mass.-% |
+
+| Glas 2 mm | 0,2 Mass.-% |
 
 ## III. Besondere Kennzeichnungsbestimmungen für Chlorid, Bor und Molybdän
 
@@ -127,6 +131,8 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 - – Bei flüssigen Produkten ist ein Hinweis auf die Art der Lagerung und die Lagertemperatur zu geben.
 
 - – Produkte, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis „Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!“ gekennzeichnet sind.
+
+- – Bei Düngemitteln, die elementaren Schwefel enthalten, ist der Sicherheitshinweis: „Darf nicht in Gülle eingerührt werden“ oder ein ähnlicher Hinweis anzugeben.
 
 V. Verbote
 
