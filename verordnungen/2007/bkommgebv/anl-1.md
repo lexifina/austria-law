@@ -6,15 +6,11 @@
 
 | Bundesministerium | 13,80 |
 
-| Landesschulrat | 9,40 |
+| Bildungsdirektion | 9,40 |
 
 | Militärkommando | 9,40 |
 
-| Postbüro | 9,40 |
-
 | Fernmeldebüro | 9,40 |
-
-| Büro für Funkanlagen und Telekommunikationsendeinrichtungen | 9,40 |
 
 | Landespolizeidirektion |
 
