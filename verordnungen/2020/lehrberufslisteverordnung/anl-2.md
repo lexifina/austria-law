@@ -16,6 +16,8 @@
 
 | Backtechnologie | Bäckerei |
 
+| Bahnreise- und Mobilitätsservice (Ausbildungsversuch) | Bürokaufmann/Bürokauffrau Mobilitätsservice |
+
 | Bankkaufmann/Bankkauffrau | Bürokaufmann/Bürokauffrau |
 
 | Bekleidungsgestaltung | Bekleidungsfertiger/Bekleidungsfertigerin |
@@ -143,6 +145,8 @@
 | Metalltechnik | Metallbearbeitung |
 
 | Mobilitätsservice | Bürokaufmann/Bürokauffrau |
+
+| Bahnreise- und Mobilitätsservice, sofern ergänzend die besonderen Ausbildungen zu Betriebsdienst, Fahrzeugsicherung, Bremsprobe, Fahrtvorbereitung, Verschub, Zugräumung und Zugbegleitung sowie Erste Hilfe gemäß der Eisenbahn-Eignungs- und Prüfungsverordnung, BGBl. II Nr. 31/2013, nachgewiesen werden |
 
 | Ofenbau- und Verlegetechnik | Platten- und Fliesenleger/ Platten- und Fliesenlegerin |
 

@@ -8,6 +8,8 @@
 
 | Archiv-, Bibliotheks- und Informationsassistent/ Archiv-, Bibliotheks- und Informationsassistentin | 3 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -69,6 +71,8 @@
 | Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -152,9 +156,79 @@
 
 | Konditorei (Zuckerbäckerei) | 1. 2. | voll halb |
 
+| Bahnreise- und Mobilitätsservice (Ausbildungsversuch) | 3,5 | Archiv-, Bibliotheks- und Informationsassistent/ Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+
+| Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bankkaufmann/Bankkauffrau | 1. | voll |
+
+| Betriebsdienstleister/ Betriebsdienstleisterin | 1. | voll |
+
+| Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 1. 2. | voll voll |
+
+| Buch- und Medienwirtschaft – Buch- und Musikalienhandel | 1. | voll |
+
+| Buch- und Medienwirtschaft – Buch- und Pressegroßhandel | 1. | voll |
+
+| Buch- und Medienwirtschaft – Verlag | 1. | voll |
+
+| Bürokaufmann/ Bürokauffrau | 1. 2. 3. | voll voll voll |
+
+| Drogist/Drogistin | 1. | voll |
+
+| ECommerce-Kaufmann/ ECommerce-Kauffrau | 1. | voll |
+
+| Einkäufer Einkäuferin | 1. | voll |
+
+| Einzelhandel | 1. | voll |
+
+| Eventkaufmann/ Eventkauffrau | 1. | voll |
+
+| Finanzdienstleistungskaufmann/ Finanzdienstleistungskauffrau | 1. | voll |
+
+| Finanz- und Rechnungswesenassistenz | 1. | voll |
+
+| Großhandelskaufmann/ Großhandelskauffrau | 1. | voll |
+
+| Hotelkaufmann/Hotelkauffrau | 1. 2. | voll voll |
+
+| Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
+
+| Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. | voll |
+
+| Immobilienkaufmann/ Immobilienkauffrau | 1. | voll |
+
+| Industriekaufmann Industriekauffrau | 1. | voll |
+
+| Kanzleiassistent/ Kanzleiassistentin | 1. | voll |
+
+| Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. | voll |
+
+| Mobilitätsservice | 1. 2. 3. | voll voll voll |
+
+| Personaldienstleistung | 1. | voll |
+
+| Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
+
+| Reisebüroassistent/ Reisebüroassistentin | 1. 2. | voll voll |
+
+| Speditionskaufmann/ Speditionskauffrau | 1. 2. | voll voll |
+
+| Speditionslogistik | 1. 2. | voll voll |
+
+| Sportadministrator/ Sportadministratorin | 1. | voll |
+
+| Steuerassistenz | 1. | voll |
+
+| Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
+
+| Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
+
 | Bankkaufmann/ Bankkauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
 
@@ -228,17 +302,17 @@
 
 | Betonbau | 1. | voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. | voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. | voll |
 
 | Bürokaufmann/Bürokauffrau | 1. | voll |
 
 | Hochbau | 1. | voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. | voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. | voll |
 
 | Tiefbau | 1. | voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. | voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. | voll |
 
 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 3 | Bautechnische Assistenz | 1. 2. | voll voll |
 
@@ -264,7 +338,7 @@
 
 | Bekleidungsgestaltung | 3 bzw. 3,5 | Bekleidungsfertiger/ Bekleidungsfertigerin | 1. 2. | voll voll |
 
-| Berufsfotograf/ Berufsfotografin | 3,5 | Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 1. | voll |
+| Berufsfotografie | 3,5 | Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 1. | voll |
 
 | Medienfachmann/Medienfachfrau | 1. | voll |
 
@@ -292,7 +366,7 @@
 
 | Betonbau | 3 | Bautechnische Assistenz | 1. | voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. 3. | voll voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. 3. | voll voll voll |
 
 | Betonfertigteiltechnik | 1. | voll |
 
@@ -304,7 +378,7 @@
 
 | Hochbau | 1. 2. | voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. | voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
 | Maurer/Maurerin | 1. 2. | voll voll |
 
@@ -312,7 +386,7 @@
 
 | Tiefbau | 1. 2. | voll voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. | voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
 
 | Transportbetontechnik | 1. | voll |
 
@@ -320,7 +394,7 @@
 
 | Zimmereitechnik | 1. | voll |
 
-| Betonbauspezialist/ Betonbauspezialistin – Konstruktiver Betonbau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+| Betonbauspezialist / Betonbauspezialistin – Schwerpunkt Konstruktiver Betonbau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbau | 1. 2. 3. | voll voll voll |
 
@@ -330,17 +404,17 @@
 
 | Hochbau | 1. 2. | voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. | voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
 | Maurer/Maurerin | 1. 2. | voll voll |
 
 | Tiefbau | 1. 2. | voll voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. | voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
 
 | Transportbetontechnik | 1. | voll |
 
-| Betonbauspezialist/ Betonbauspezialistin – Stahlbetonhochbau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+| Betonbauspezialist / Betonbauspezialistin – Schwerpunkt Stahlbetonhochbau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbau | 1. 2. 3. | voll voll voll |
 
@@ -350,13 +424,13 @@
 
 | Hochbau | 1. 2. | voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. | voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
 | Maurer/Maurerin | 1. 2. | voll voll |
 
 | Tiefbau | 1. 2. | voll voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. | voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
 
 | Transportbetontechnik | 1. | voll |
 
@@ -368,39 +442,27 @@
 
 | 2. | voll |
 
-| Betonbauspezialist / Betonbau-spezialistin – Konstruktiver Betonbau | 1. | voll |
-
-| – Stahlbetonhochbau | 1. | voll |
-
-| 2. | voll |
+| Betonbauspezialist / Betonbauspezialistin | 1. 2. | voll voll |
 
 | Hochbau | 1. | voll |
 
-| Hochbauspezialist / Hochbau-spezialistin |
-
-| – Neubau | 1. | voll |
-
-| – Sanierung | 1. | voll |
+| Hochbauspezialist / Hochbauspezialistin | 1. | voll |
 
 | Maurer / Maurerin | 1. | voll |
 
+| Prüftechnik – Baustoffe | 1. | voll |
+
 | Tiefbau | 1. | voll |
 
-| Tiefbauspezialist / Tiefbauspe-zialistin |
+| Tiefbauspezialist / Tiefbauspezialistin | 1. | voll |
 
-| – Baumaschinenbetrieb | 1. | voll |
-
-| – Siedlungswasserbau | 1. | voll |
-
-| – Verkehrswegebau | 1. | voll |
-
-| Transportbetontechnik | 1. | voll |
-
-| 2. | voll |
+| Transportbetontechnik | 1. 2. | voll voll |
 
 | Betriebsdienstleister/ Betriebsdienstleisterin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. 2. | voll voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -465,6 +527,8 @@
 | Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -580,6 +644,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -652,6 +718,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -723,6 +791,8 @@
 | Buch- und Medienwirtschaft – Verlag | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. 3. | voll voll voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -809,6 +879,8 @@
 | Bürokaufmann/ Bürokauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -932,6 +1004,8 @@
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -1005,6 +1079,8 @@
 | E-Commerce-Kaufmann/ E-Commerce-Kauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -1142,6 +1218,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. 2. | voll voll |
@@ -1213,6 +1291,8 @@
 | Einzelhandel – alle Schwerpunkte | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -1366,6 +1446,8 @@
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. 2. | voll voll |
@@ -1496,6 +1578,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -1567,6 +1651,8 @@
 | Finanz- und Rechnungswesenassistenz | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -1660,7 +1746,7 @@
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
-| Berufsfotograf/Berufsfotografin | 1. | voll |
+| Berufsfotografie | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
 
@@ -1840,6 +1926,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. 2. | voll voll |
@@ -1922,7 +2010,7 @@
 
 | Betonbau | 1. 2. | voll voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Betonfertigteiltechnik | 1. | voll |
 
@@ -1934,7 +2022,7 @@
 
 | Gleisbautechnik | 1. | voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. 3. | voll voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. 3. | voll voll voll |
 
 | Maurer/Maurerin | 1. 2. 3. | voll voll voll |
 
@@ -1946,7 +2034,7 @@
 
 | Tiefbau | 1. 2. | voll voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. | voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
 
 | Transportbetontechnik | 1. | voll |
 
@@ -1954,11 +2042,11 @@
 
 | Zimmereitechnik | 1. | voll |
 
-| Hochbauspezialist/ Hochbauspezialistin – Neubau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+| Hochbauspezialist / Hochbauspezialistin – Schwerpunkt Neubau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbau | 1. 2. | voll voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Betonfertigteiltechnik | 1. | voll |
 
@@ -1972,17 +2060,17 @@
 
 | Tiefbau | 1. 2. | voll voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. | voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
 
 | Zimmerei | 1. | voll |
 
 | Zimmereitechnik | 1. | voll |
 
-| Hochbauspezialist/ Hochbauspezialistin – Sanierung (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+| Hochbauspezialist / Hochbauspezialistin – Schwerpunkt Sanierung (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbau | 1. 2. | voll voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Betonfertigteiltechnik | 1. | voll |
 
@@ -1994,7 +2082,7 @@
 
 | Tiefbau | 1. 2. | voll voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. | voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
 
 | Zimmerei | 1. | voll |
 
@@ -2053,6 +2141,8 @@
 | Hotelkaufmann/ Hotelkauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. 2. | voll voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -2127,6 +2217,8 @@
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. 2. | voll voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -2207,6 +2299,8 @@
 | Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 4 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. 2. | voll voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -2294,6 +2388,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -2365,6 +2461,8 @@
 | Industriekaufmann/ Industriekauffrau (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -2479,6 +2577,8 @@
 | Kanzleiassistent/ Kanzleiassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. 2. 3. | voll voll voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -2724,8 +2824,6 @@
 
 | Modellbauer | 1. | voll |
 
-| Oberflächentechniker | 1. | voll |
-
 | Prozesstechnik | 1. | voll |
 
 | Reifen- und Vulkanisationstechnik | 1. | voll |
@@ -2771,8 +2869,6 @@
 | Metallurgie und Umformtechnik | 1. | voll |
 
 | Modellbauer/ Modellbauerin | 1. | voll |
-
-| Oberflächentechniker | 1. | voll |
 
 | Reifen- und Vulkanisationstechnik | 1. | voll |
 
@@ -2888,7 +2984,7 @@
 
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
 
-| Physiklaborant/Physiklaborantin | 1. | voll |
+| Prüftechnik | 1. | voll |
 
 | Schädlingsbekämpfer/Schädlingsbekämpferin | 1. | voll |
 
@@ -2990,7 +3086,7 @@
 
 | Betonfertigteiltechnik | 1. | voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Bodenleger/Bodenlegerin | 1. | voll |
 
@@ -3002,7 +3098,7 @@
 
 | Hochbau | 1. 2. 3. | voll voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. 3. | voll voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. 3. | voll voll voll |
 
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
 
@@ -3010,7 +3106,7 @@
 
 | Tiefbau | 1. 2. | voll voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. | voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
 
 | Transportbetontechnik | 1. | voll |
 
@@ -3044,7 +3140,7 @@
 
 | Textiltechnologie | 1. | voll |
 
-| Medienfachmann/ Medienfachfrau (Ausbildungsversuch) – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und Audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienst-leistungen | 3 | Berufsfotograf/Berufsfotografin | 1. | voll |
+| Medienfachmann/ Medienfachfrau (Ausbildungsversuch) – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und Audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienst-leistungen | 3 | Berufsfotografie | 1. | voll |
 
 | Druckvorstufentechnik | 1. | voll |
 
@@ -3053,6 +3149,8 @@
 | Reprografie | 1. | voll |
 
 | Medizinproduktekauf-mann/Medizinprodukte-kauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -3234,7 +3332,7 @@
 
 | Modellbauer/Modellbauerin | 1. | voll |
 
-| Oberflächentechniker/Oberflächentechnikerin | 1. | voll |
+| Oberflächentechnik | 1. | voll |
 
 | Orthopädietechnik – Orthesentechnik – Prothesentechnik – Rehabilitationstechnik | 1. 1. 1. | voll voll voll |
 
@@ -3285,6 +3383,8 @@
 | Mobilitätsservice | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. 2. 3. | voll voll voll |
 
 | Bankkaufmann/Bankkaufrau | 1. | voll |
 
@@ -3372,11 +3472,7 @@
 
 | Nah- und Distributions-logistik (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 
-| Oberflächentechnik | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
-
-| Metalltechnik | 1. | voll |
+| Oberflächentechnik | 3,5 | Metalltechnik | 1. | voll |
 
 | Oberteilherrichter/ Oberteilherrichterin | 2 | Orthopädieschuhmacher/ Orthopädieschuhmacherin | 1. 2. | voll voll |
 
@@ -3388,7 +3484,7 @@
 
 | Lebensmitteltechnik | 1. | voll |
 
-| Ofenbau- und Verlegetechnik (Ausbildungsversuch) | 4 | Hafner/Hafnerin | 1. 2. 3. | voll voll voll |
+| Ofenbau- und Verlegetechnik | 4 | Hafner/Hafnerin | 1. 2. 3. | voll voll voll |
 
 | Keramiker/Keramikerin – Schwerpunkt Gebrauchskeramik – Schwerpunkt Baukeramik – Schwerpunkt Industriekeramik | 1. 1. 1. | voll voll voll |
 
@@ -3423,6 +3519,8 @@
 | Personaldienstleistung | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -3516,6 +3614,8 @@
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -3584,12 +3684,6 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Physiklaborant | 3,5 | Labortechnik | 1. | voll |
-
-| Transportbetontechnik | 1. 2. | voll voll |
-
-| Werkstofftechnik | 1. | voll |
-
 | Platten- und Fliesenleger/in | 3 | Hafner/Hafnerin | 1. | voll |
 
 | Keramiker/in – Schwerpunkt Gebrauchskeramik – Schwerpunkt Baukeramik – Schwerpunkt Industriekeramik | 1. 1. 1. | voll voll voll |
@@ -3644,6 +3738,20 @@
 
 | Verpackungstechnik | 1. | voll |
 
+| Prüftechnik – Schwerpunkt Baustoffe | 3,5 | Betonfertigteiltechnik | 1. | voll |
+
+| Labortechnik | 1. | voll |
+
+| Transportbetontechnik | 1. 2. | voll voll |
+
+| Werkstofftechnik | 1. | voll |
+
+| Prüftechnik – Schwerpunkt Physik | 3,5 | Labortechnik | 1. | voll |
+
+| Transportbetontechnik | 1. | voll |
+
+| Werkstofftechnik | 1. | voll |
+
 | Rauchfangkehrer/ Rauchfangkehrerin | 3 |
 
 | Reifen- und Vulkanisationstechnik | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik | 1. 1. | voll voll |
@@ -3657,6 +3765,8 @@
 | Reisebüroassistent/ Reisebüroassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. 2. | voll voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -3728,7 +3838,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Reprografie | 3 | Berufsfotograf/Berufsfotografin | 1. | voll |
+| Reprografie | 3 | Berufsfotografie | 1. | voll |
 
 | Druckvorstufentechnik | 1. | voll |
 
@@ -3810,6 +3920,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. 2. | voll voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Berufskraftfahrer/Berufskraftfahrerin | 1. 2. | voll 1. Hälfte voll |
@@ -3879,6 +3991,8 @@
 | Speditionslogistik | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. 2. | voll voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -3963,6 +4077,8 @@
 | Sportadministrator/ Sportadministratorin | 3 | Archiv-, Bibliotheks- und Informationsassistenz | 1. 2. | voll voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -4050,6 +4166,8 @@
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
+| Bahnreise- und Mobilitätsservice | 1. | voll |
+
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -4128,7 +4246,7 @@
 
 | Hochbau | 1. | voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. | voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. | voll |
 
 | Maurer/Maurerin | 1. | voll |
 
@@ -4190,7 +4308,7 @@
 
 | Betonbau | 1. 2. | voll voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Betonfertigteiltechnik | 1. | voll |
 
@@ -4200,7 +4318,7 @@
 
 | Hochbau | 1. 2. | voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. | voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
 | Maurer/Maurerin | 1. 2. | voll voll |
 
@@ -4208,15 +4326,15 @@
 
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. 2. 3. | voll voll voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. 3. | voll voll voll |
 
 | Transportbetontechnik | 1. | voll |
 
-| Tiefbauspezialist/ Tiefbauspezialistin – Verkehrswegebau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+| Tiefbauspezialist / Tiefbauspezialistin – Schwerpunkt Baumaschinenbetrieb (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbau | 1. 2. | voll voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Betonfertigungstechnik | 1. | voll |
 
@@ -4224,7 +4342,7 @@
 
 | Hochbau | 1. 2. | voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. | voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
 | Maurer/Maurerin | 1. 2. | voll voll |
 
@@ -4236,11 +4354,11 @@
 
 | Transportbetontechnik | 1. | voll |
 
-| Tiefbauspezialist/ Tiefbauspezialistin – Siedlungswasserbau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+| Tiefbauspezialist / Tiefbauspezialistin – Schwerpunkt Siedlungswasserbau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbau | 1. 2. | voll voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Betonfertigteiltechnik | 1. | voll |
 
@@ -4250,7 +4368,7 @@
 
 | Hochbau | 1. 2. | voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. | voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
 | Maurer/Maurerin | 1. 2. | voll voll |
 
@@ -4262,11 +4380,35 @@
 
 | Transportbetontechnik | 1. | voll |
 
-| Tiefbauspezialist/ Tiefbauspezialistin – Baumaschinenbetrieb (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+| Tiefbauspezialist/ Tiefbauspezialistin – Schwerpunkt Tunnelbautechnik (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbau | 1. 2. | voll voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
+
+| Betonfertigungstechnik | 1. | voll |
+
+| Brunnen- und Grundbau | 1. | voll |
+
+| Hochbau | 1. 2. | voll voll |
+
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
+
+| Land- und Baumaschinentechnik | 1. | voll |
+
+| Maurer/Maurerin | 1. 2. | voll voll |
+
+| Straßenerhaltungsfachmann/-frau | 1. | voll |
+
+| Tiefbau | 1. 2. 3. | voll voll voll |
+
+| Transportbetontechnik | 1. | voll |
+
+| Tiefbauspezialist / Tiefbauspezialistin – Schwerpunkt Verkehrswegebau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
+
+| Betonbau | 1. 2. | voll voll |
+
+| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
 | Betonfertigteiltechnik | 1. | voll |
 
@@ -4274,7 +4416,7 @@
 
 | Hochbau | 1. 2. | voll voll |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. 2. | voll voll |
+| Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
 | Maurer/Maurerin | 1. 2. | voll voll |
 
@@ -4334,21 +4476,25 @@
 
 | Transportbetontechnik | 3 | Betonbau | 1. | voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. | voll |
+| Betonbauspezialist/Betonbauspezialistin | 1. | voll |
 
 | Betonfertigteiltechnik | 1. 2. | voll voll |
 
 | Hochbau | 1. | voll |
 
+| Hochbauspezialist/Hochbauspezialistin | 1. | voll |
+
 | Maurer/Maurerin | 1. | voll |
 
-| Physiklaborant | 1. | voll |
+| Prüftechnik – Schwerpunkt Baustoffe | 1. 2. | voll voll |
+
+| Prüftechnik – Schwerpunkt Physik | 1. | voll |
 
 | Prozesstechnik | 1. | voll |
 
 | Tiefbau | 1. | voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. | voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. | voll |
 
 | Uhrmacher – Zeitmesstechniker/ Uhrmacherin – Zeitmesstechnikerin | 3,5 | Konstrukteur/Konstrukteurin – Maschinenbautechnik – Werkzeugbautechnik Metalltechnik | 1. 1. 1. | voll voll voll |
 
@@ -4387,6 +4533,8 @@
 | Versicherungskaufmann/ Versicherungskauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -4459,6 +4607,8 @@
 | Verwaltungsassistent/ Verwaltungsassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. 3. | voll voll voll |
+
+| Bahnreise- und Mobilitätsservice | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 
@@ -4626,7 +4776,7 @@
 
 | Metalltechnik | 1. | voll |
 
-| Physiklaborant | 1. | voll |
+| Prüftechnik | 1. | voll |
 
 | Zahnärztliche Fachassistenz (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 
