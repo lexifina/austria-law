@@ -2,7 +2,7 @@
 
 ## 1. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 1:
 
-- a) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21.04.1993 S. 29, zuletzt geändert durch die Richtlinie 2011/83/EU, ABl. Nr. L 304 vom 22.11.2011 S. 64;
+- a) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21.04.1993 S. 29, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 
 (Anm.: lit. b mit Ablauf des 31.12.2021 außer Kraft getreten)
 
@@ -14,7 +14,7 @@
 
 - f) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 03.02.2009 S. 10;
 
-- g) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2015/2302, ABl. Nr. L 326 vom 11.12.2015 S 1;
+- g) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 
 - h) Art. 13 der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Richtlinie über alternative Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18.06.2013 S. 63;
 
@@ -44,9 +44,9 @@
 
 ## 3. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 3:
 
-- a) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18.03.1998 S. 27;
+- a) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18.03.1998 S. 27, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 
-- b) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken von Unternehmen gegenüber Verbrauchern im Binnenmarkt und zur Änderung der Richtlinie 84/450/EWG, der Richtlinien 97/7/EG, 98/27/EG und 2002/65/EG sowie der Verordnung Nr. (EG) 2006/2004 (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11.06.2005 S. 22, in der Fassung der Berichtigung ABl. Nr. L 253 vom 25.09.2009 S. 18;
+- b) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken von Unternehmen gegenüber Verbrauchern im Binnenmarkt und zur Änderung der Richtlinie 84/450/EWG, der Richtlinien 97/7/EG, 98/27/EG und 2002/65/EG sowie der Verordnung Nr. (EG) 2006/2004 (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11.06.2005 S. 22, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 
 - c) Art. 1, 2 Buchstabe c und Art. 4 bis 8 der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. Nr. L 376 vom 27.12.2006 S. 21;
 
