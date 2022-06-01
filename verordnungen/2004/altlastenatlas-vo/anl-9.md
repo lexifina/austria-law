@@ -160,7 +160,13 @@
 
 | ALTLAST W12: Tanklager Lobau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Kaiserebersdorf Herrschaft (01661) 14/26, 14/40, 134/4, 137/6, 220/4, 369/6, 369/9, 369/10, 369/11, 369/14, 369/15, 369/16, 369/17, 369/18, 369/19, 369/20, 369/21, 369/22, 369/23, 369/24, 369/25 |
+| Bezirk: | Donaustadt |
+
+| Gemeinde: | Wien, Donaustadt |
+
+| Katastralgemeinde: | Kaiserebersdorf Herrschaft (01661) |
+
+| Grundstücksnummern*): | 14/26, 14/40, 134/4, 137/6, 220/4, 369/6, 369/9, 369/10, 369/11, 369/14, 369/15, 369/16, 369/17, 369/18, 369/19, 369/20, 369/21, 369/22, 369/23, 369/24, 369/25, 369/26, 369/27, 369/28 |
 
 | Art der Altlast: | Altstandort |
 
@@ -169,6 +175,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.1.2014 |
+
+| *) Mit der Verordnung BGBl. II Nr. 168/2022 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 369/26, 369/27, 369/28 wurden ergänzt. |
 
 | ALTLAST W13: Spitzau |
 
@@ -463,3 +471,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
+
+| ALTLAST W34: Chemische Reinigung Salesianer Penzing |
+
+| Bezirk: | Penzing |
+
+| Gemeinde: | Wien, Penzing |
+
+| Katastralgemeinde: | Penzing (01210) |
+
+| Grundstücksnummern: | 603/121, 603/125, 603/145 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |

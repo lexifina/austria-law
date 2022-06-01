@@ -270,7 +270,17 @@
 
 | ALTLAST N18: OMV-Raffinerie Schwechat |
 
-| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Schwechat Mannswörth (05211) 751, 428/6, 429/1 Schwechat (05220) 978/1 |
+| Bezirk: | Bruck an der Leitha |
+
+| Gemeinde: | Schwechat |
+
+| Katastralgemeinde: | Mannswörth (05211) |
+
+| Grundstücksnummern*): | 428/6, 429/1, 751/1, 751/2, 1053 |
+
+| Katastralgemeinde: | Schwechat (05220) |
+
+| Grundstücksnummern*): | 182/2, 978/1 |
 
 | Art der Altlast: | Altstandort |
 
@@ -280,7 +290,7 @@
 
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
-| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+| *) Mit der Verordnung BGBl. II Nr. 168/2022 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern in der Katastralgemeinde Mannswörth 751/1, 751/2, 1053 wurden ergänzt und die Grundstücksnummer 751 wurde gestrichen, in der Katastralgemeinde Schwechat wurde die Grundstücksnummer 182/2 ergänzt. |
 
 | ALTLAST N19: Mülldeponie Purgstall-Süd |
 

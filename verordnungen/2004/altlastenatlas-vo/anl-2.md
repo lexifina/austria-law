@@ -515,3 +515,21 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 01.04.2021 |
+
+| ALTLAST K33: Deponie Auenpark |
+
+| Bezirk: | Villach |
+
+| Gemeinde: | Villach |
+
+| Katastralgemeinde: | Perau (75432) |
+
+| Grundstücksnummern: | 330/1, 330/68 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |

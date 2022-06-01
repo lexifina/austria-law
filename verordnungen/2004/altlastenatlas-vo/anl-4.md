@@ -770,15 +770,17 @@
 
 | Katastralgemeinde: | Lustenau (45204) |
 
-| Grundstücksnummern: | 568/7, 570/3, 570/5, 570/8, 593/1, 601/1, 631/52, 1495/3, 1615/1, 1615/2, 1616/1, 1616/2, 1625/2, 1625/8, 1625/10, 1625/11, 1625/12, 1625/15, 1625/16, 1625/17, 1625/18, 1625/20, 1625/21, 1625/24, 1625/25, 1625/26, 1625/28, 1625/30, 1625/32, 1625/34, 1625/36, 1625/37, 1625/38, 1625/48, 1625/56, 1625/60, 1625/69, 1625/86, 1625/94, 1625/105, 1625/106, 1625/107, 1625/108, 1625/109, 1625/112, 1629, 1639/5, 1639/9, 1639/11, 1639/12, 1640, 1641/5, 1641/6, 1642, 1643/5, 1644, 1645/4, 1645/5, 1645/6, 1651/1, 1651/2, 1651/4, 1651/6, 1651/11, 1652, 1663, 1665, 1670/4, 1671/1, 1679/3, 1679/5, 1679/6, 1679/7, 1679/13, 1679/14, 1679/15, 1679/16, 1745, 1746 |
+| Grundstücksnummern*): | 555/13, 568/7, 570/3, 570/5, 570/8, 570/12, 593/1, 601/1, 601/5, 631/52, 1495/3, 1615/1, 1615/5, 1616/1, 1616/2, 1625/2, 1625/8, 1625/12, 1625/15, 1625/16, 1625/17, 1625/18, 1625/20, 1625/21, 1625/28, 1625/30, 1625/34, 1625/36, 1625/37, 1625/38, 1625/48, 1625/69, 1625/86, 1625/94, 1625/106, 1625/107, 1625/109, 1625/111, 1629, 1639/5, 1639/9, 1639/11, 1639/12, 1639/14, 1640, 1641/5, 1641/6, 1642, 1643/5, 1644, 1645/4, 1645/5, 1645/6, 1651/1, 1651/2, 1651/4, 1651/6, 1651/11, 1652/1, 1652/2, 1663, 1665, 1670/4, 1671/1, 1679/3, 1679/5, 1679/6, 1679/7, 1679/13, 1679/14, 1679/15, 1679/16, 1679/18, 1679/20, 1745, 1746 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 16.12.1999 |
 
-| Prioritätenklasse: | – |
+| Prioritätenklasse: | - |
 
-| Datum der Prioritätenklassifizierung: | – |
+| Datum der Prioritätenklassifizierung: | - |
+
+| *) Mit der Verordnung BGBl. II Nr. 168/2022 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 555/13, 570/12, 601/5, 1615/5, 1625/111, 1639/14, 1652/1, 1652/2, 1679/18, 1679/20 wurden ergänzt und die Grundstücksnummern 1615/2, 1625/10, 1625/11, 1625/24, 1625/25, 1625/26, 1625/32, 1625/56, 1625/60, 1625/105, 1625/108, 1625/112, 1652 wurden gestrichen.“ |
 
 | ALTLAST O45: Imprägnieranstalt Enns |
 
@@ -1124,15 +1126,15 @@
 
 | Katastralgemeinde: | Lustenau (45204) |
 
-| Grundstücksnummern: | 1485/2, 1485/8 |
+| Grundstücksnummern: | 1485/2, 1606 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.9.2004 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
 
 | ALTLAST O68: Textilreinigung Britta |
 
@@ -1423,3 +1425,27 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+
+| ALTLAST O86: Chemiepark Linz – Pflanzenschutzmittelproduktion |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Lustenau (45204) 1625/28, 1625/32, 1625/48, 1625/86, 1625/105, 1625/110, 1625/112 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
+
+| ALTLAST O87: Chemiepark Linz – Stickstoffanlagen und Mehrzweckanlage |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Lustenau (45204) 1625/2, 1625/10, 1625/11, 1625/24, 1625/25, 1625/26, 1625/28, 1625/38, 1625/56, 1625/60, 1625/108 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
