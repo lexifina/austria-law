@@ -30,7 +30,7 @@
 
 - – Die Bewetterung ist nach den örtlichen Verhältnissen festzulegen, es muss der Sauerstoffgehalt der Wetter bei Anwesenheit von Personen auch bei hoher Besucherdichte jederzeit wenigstens 19% betragen. Ist eine Unterschreitung dieser Grenze nicht auszuschließen, sind regelmäßig Messungen mit tauglichen Messeinrichtungen vorzunehmen.
 
-- – Die Konzentrationen von gesundheitsgefährdenden Stoffen in der Atemluft dürfen die gemäß § 16 der Allgemeinen Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, in den Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales „Arbeit Gesundheit Soziales“, Sondernummer 2/1993, vom 28. Dezember 1994 kundgemachten Maximalen Arbeitsplatzkonzentrationen und Technischen Richtkonzentrationen nicht überschreiten.
+- – Die Konzentrationen von gesundheitsgefährdenden Stoffen in der Atemluft dürfen die in der Grenzwerteverordnung, BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 156/2021, genannten Maximalen Arbeitsplatzkonzentrationen und Technischen Richtkonzentrationen nicht überschreiten.
 
 - – Eine Kontrolle der Wetter (Schadstoffgehalt, Sauerstoffgehalt, Wettermenge usw.) ist nach den örtlichen Verhältnissen erstmalig vor Aufnahme des Besucherbetriebes und nach wesentlicher Änderung des Schaubergwerksbetriebes vorzunehmen.
 
@@ -102,15 +102,13 @@
 
 - – Vor Benützung von Fahrzeugen o. Ä. sind die Besucher über Funktionsweise und Sicherheitsmaßnahmen (zB Hinausgreifen verboten, Aufstehen verboten, Aussteigen verboten, Notaus-Taster usw.) zu informieren.
 
-- – Werden für den Transport von Personen Schiffe herangezogen, so müssen diese auf Grund der Bestimmungen des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, zugelassen werden, sofern sie der gewerbsmäßigen Schifffahrt dienen.
+- – Werden für den Transport von Personen Schiffe herangezogen, so müssen diese auf Grund der Bestimmungen des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2021, zugelassen werden, sofern sie der gewerbsmäßigen Schifffahrt dienen.
 
 ### 11. Sanitäre Einrichtungen:
 
 - – Für die Besucher und die Beschäftigten sind entsprechend dem Besucheraufkommen und der Zahl der Beschäftigten die erforderlichen Sanitärräume getrennt nach dem Geschlecht vorzusehen. Bei weitläufigen Schaubergwerken ist auch unter Tag für eine sanitäre Grundausstattung zu sorgen.
 
 ### 12. Personelle Voraussetzungen:
-
-- – Die Bestimmungen der Bergpolizeiverordnung über verantwortliche Personen BPV-Personen, BGBl. II Nr. 108/1997, sind in der jeweils geltenden Fassung auf Schaubergwerke nur soweit anzuwenden, als dies der Natur des Schaubergwerkes entspricht.
 
 - – Für die Führung von Besuchern dürfen nur geistig und körperlich taugliche Personen, die hinsichtlich der Besonderheiten des betreffenden Schaubergwerks (über Besucherwege, Fluchtwege, das Grubengebäude, die Gefahrenerkennung usw.) unterwiesen wurden, herangezogen werden. Über die eingesetzten Führungspersonen sind Aufzeichnungen zu führen. Diese Aufzeichnungen sind mindestens drei Jahre beim Schaubergwerk aufzubewahren.
 
