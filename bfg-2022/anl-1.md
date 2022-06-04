@@ -8,4 +8,4 @@ Soweit im Folgenden personenbezogene Bezeichnungen nur in männlicher Form angef
 
 ## Anlage I Bundesvoranschlag 2022
 
-(Anm.: Gliederungselemente des Bundesvoranschlages und Anlage I Bundesvoranschlag 2022 als PDF dokumentiert)
+(Anm.: Gliederungselemente des Bundesvoranschlages und Anlage I Bundesvoranschlag 2022 samt Änderungen als PDF dokumentiert)
