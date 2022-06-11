@@ -10,7 +10,7 @@
 
 (4) Mit dem Rücktritt enden ein allfällig bereits gewährter Versicherungsschutz und Ihre künftigen Verpflichtungen aus dem Versicherungsvertrag. Hat der Versicherer bereits Deckung gewährt, so gebührt ihm eine der Deckungsdauer entsprechende Prämie. Wenn Sie bereits Prämien an den Versicherer geleistet haben, die über diese Prämie hinausgehen, so hat sie Ihnen der Versicherer ohne Abzüge zurückzuzahlen.
 
-(5) Ihr Rücktrittsrecht erlischt spätestens einen Monat, nachdem Sie den Versicherungsschein einschließlich dieser Belehrung über das Rücktrittsrecht erhalten haben.
+(5) Ihr Rücktrittsrecht erlischt spätestens einen Monat, nachdem Sie den Versicherungsschein einschließlich dieser Belehrung über das Rücktrittsrecht erhalten haben, es sei denn, diese Belehrung wäre derart fehlerhaft, dass sie Ihnen die Möglichkeit nimmt, Ihr Rücktrittsrecht im Wesentlichen unter denselben Bedingungen wie bei zutreffender Belehrung auszuüben.
 
 ### Gestaltungshinweise:
 
