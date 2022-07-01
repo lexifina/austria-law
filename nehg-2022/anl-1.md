@@ -27,3 +27,5 @@ Folgende Stoffe gelten als Energieträger im Sinne des § 3 Abs. 1 Z 1:
 | Kohle | 2701,2702, 2704, 2713 und 2714 | 2,78 kg/kg |
 
 | Kerosin | 2710 19 21 und 2710 19 25 | 2,57 kg/Liter |
+
+Für Angaben in Liter gilt § 3 Abs. 4 MinStG 2022 sinngemäß. Für Angaben in m³ gilt § 5 Abs. 3 Erdgasabgabegesetz sinngemäß.
