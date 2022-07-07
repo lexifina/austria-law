@@ -4812,7 +4812,7 @@ Bedürfnisse, Werte und Normen für die persönliche Lebensgestaltung reflektier
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
-## B. Verbindliche Übungen
+## B. VERBINDLICHE ÜBUNGEN
 
 ### BERUFSORIENTIERUNG
 
