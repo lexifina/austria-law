@@ -242,13 +242,11 @@
 
 | I.C.3. | Bewilligung der Bestandsübertragung (§ 13 Abs. 2 BSpG) | 1 500 |
 
-| Hypothekenbankgesetz | Euro |
-
-| I.D.1. | Genehmigung der Änderung der Satzung (§ 1 des Hypothekenbankgesetzes, dRGBl. S. 375/1899, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
+| (Anm.: I.D.1. aufgehoben durch Z 2 BGBl. I Nr. 571/2021 |
 
 | Pfandbriefgesetz | Euro |
 
-| I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
+| (Anm.: I.E.1. aufgehoben durch Z 2 BGBl. I Nr. 571/2021 |
 
 | I.E.2. | Bewilligung eines Programms gedeckter Schuldverschreibungen gemäß § 30 Abs. 1 des Pfandbriefgesetzes – PfandBG, BGBl. I Nr. 199/2021 | 5 750 |
 
