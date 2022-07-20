@@ -320,4 +320,4 @@ Erziehungsleiterinnen und Erziehungsleiter der Verwendungsgruppen L 1, L 2 und L
 
 ### PERSONALPLAN 2022
 
-(Anm.: Personalplan 2022 als PDF dokumentiert)
+(Anm.: Personalplan 2022 samt Änderungen als PDF dokumentiert)

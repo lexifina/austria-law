@@ -26,4 +26,6 @@ Die Novellierungsanweisung Z 86 der Novelle BGBl. I Nr. 66/2022 konnte nicht ein
 
 | Bundesfinanzierung | 19.147,282 | 30.728,242 | 22.479,735“ |
 
-“.)
+“.
+
+Änderungen der Novelle BGBl.I Nr 100/2022 als PDF dokumentiert)
