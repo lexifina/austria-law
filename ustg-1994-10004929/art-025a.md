@@ -120,7 +120,7 @@ Ist eine elektronische Übermittlung über FinanzOnline nicht möglich, so hat s
 
 ### Vorsteuerabzug
 
-(15) Ein Unternehmer, der sonstige Leistungen erbringt, die einer Sonderregelung gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG im Inland oder in einem anderen Mitgliedstaat unterliegen, und der nicht verpflichtet ist, gemäß § 21 Abs. 4 eine Steuererklärung abzugeben, hat den mit diesen Umsätzen in Zusammenhang stehenden Vorsteuerabzug unter Anwendung des § 21 Abs. 9 vorzunehmen, unabhängig davon, ob es sich um einen im Inland ansässigen Unternehmer handelt.
+(15) Ein Unternehmer, der Lieferungen oder sonstige Leistungen erbringt, die einer Sonderregelung gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG im Inland oder in einem anderen Mitgliedstaat unterliegen, und der nicht verpflichtet ist, gemäß § 21 Abs. 4 eine Steuererklärung abzugeben, hat den mit diesen Umsätzen in Zusammenhang stehenden Vorsteuerabzug unter Anwendung des § 21 Abs. 9 vorzunehmen, unabhängig davon, ob es sich um einen im Inland ansässigen Unternehmer handelt.
 
 (__________________
 
