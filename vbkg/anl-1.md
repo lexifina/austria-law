@@ -10,7 +10,7 @@
 
 - d) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher und zur Änderung der Richtlinie 90/619/EWG und der Richtlinien 97/7/EG und 98/27/EG, ABl. Nr. L 271 vom 09.10.2002 S. 16, zuletzt geändert durch die Richtlinie (EU) 2015/2366, ABl. Nr. L 337 vom 23.12.2015 S. 35;
 
-- e) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241, soweit diese Richtlinie nicht die in Z 3 lit. e (Anm.: richtig lit. f) angeführten Bereiche betrifft;
+- e) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241, soweit diese Richtlinie nicht die in Z 3 lit. f angeführten Bereiche betrifft;
 
 - f) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 03.02.2009 S. 10;
 
@@ -22,7 +22,7 @@
 
 - j) Art. 10, 11, 13 bis 18, 21 bis 23, Kapitel 10 sowie die Anhänge I und II der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt geändert durch die Verordnung (EU) 2016/1011, ABl. Nr. L 171 vom 29.06.2016 S. 1;
 
-- k) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie nicht die in Z 3 lit. f (Anm.: richtig lit. g) angeführten Bereiche betrifft;
+- k) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie nicht die in Z 3 lit. g angeführten Bereiche betrifft;
 
 - l) Verordnung (EU) 2017/1128 zur grenzüberschreitenden Portabilität von Online-Inhaltediensten im Binnenmarkt, ABl. Nr. L 168 vom 30.06.2017 S. 1, in der Fassung der Berichtigung ABl. Nr. L. 198 vom 28.07.2017 S. 42;
 
