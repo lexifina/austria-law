@@ -34,6 +34,8 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 
 - 11. Redaktionelle Inhalte werden in Medien zu Zwecken der Verkaufsförderung eingesetzt und das Unternehmen hat diese Verkaufsförderung bezahlt, ohne dass dies aus dem Inhalt oder aus für den Verbraucher klar erkennbaren Bildern und Tönen eindeutig hervorgehen würde (als Information getarnte Werbung).
 
+- 11a. Die Anzeige von Suchergebnissen aufgrund der Online-Suchanfrage eines Verbrauchers ohne dass etwaige bezahlte Werbung oder spezielle Zahlungen, die dazu dienen, ein höheres Ranking der jeweiligen Produkte im Rahmen der Suchergebnisse zu erreichen, eindeutig offengelegt werden.
+
 - 12. Die unrichtige Behauptung über die Art und das Ausmaß der Gefahr für die persönliche Sicherheit des Umworbenen oder seiner Familie für den Fall, dass er das Produkt nicht kauft.
 
 - 13. Die Werbung für ein Produkt, das einem Produkt eines bestimmten Herstellers ähnlich ist, in einer Weise, die den Umworbenen absichtlich dazu verleitet, zu glauben, das Produkt sei von jenem Hersteller hergestellt worden, obwohl dies nicht der Fall ist.
@@ -57,6 +59,12 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 - 22. Die unrichtige Behauptung oder Erwecken des unrichtigen Eindrucks, dass der Händler nicht für die Zwecke seines Handels, Geschäfts, Gewerbes oder Berufs handelt, oder fälschliches Auftreten als Verbraucher.
 
 - 23. Das Erwecken des unrichtigen Eindrucks, dass der Kundendienst im Zusammenhang mit einem Produkt in einem anderen Mitgliedstaat verfügbar sei als demjenigen, in dem das Produkt verkauft wird.
+
+- 23a. Der Wiederverkauf von Eintrittskarten für Veranstaltungen an Verbraucher, wenn der Unternehmer diese Eintrittskarten unter Verwendung automatisierter Verfahren erworben hat, die dazu dienen, Beschränkungen in Bezug auf die Zahl der von einer Person zu erwerbenden Eintrittskarten oder andere für den Verkauf der Eintrittskarten geltende Regeln zu umgehen.
+
+- 23b. Die Behauptung, dass Bewertungen eines Produkts von Verbrauchern stammen, die das Produkt tatsächlich verwendet oder erworben haben, ohne dass angemessene und verhältnismäßige Schritte unternommen wurden, um zu prüfen, ob die Bewertungen wirklich von solchen Verbrauchern stammen.
+
+- 23c. Die Abgabe gefälschter Bewertungen oder Empfehlungen von Verbrauchern oder die Erteilung des Auftrags an andere juristische oder natürliche Personen, gefälschte Bewertungen oder Empfehlungen von Verbrauchern abzugeben, sowie die falsche Darstellung von Verbraucherbewertungen oder Empfehlungen in sozialen Medien zu Zwecken der Verkaufsförderung.
 
 ### Aggressive Geschäftspraktiken
 
