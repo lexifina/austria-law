@@ -1,3 +1,3 @@
 ### Anlage 4
 
-/Dokumente/Bundesnormen/NOR40188680/image001.png
+/Dokumente/Bundesnormen/NOR40245531/image001.png
