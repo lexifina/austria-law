@@ -102,7 +102,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 
 - 29. § 6 Abs. 6, § 11 Abs. 5, § 18 Abs. 5 Z 1, § 22 Abs. 5, § 25 Abs. 5 Z 1, § 26 Abs. 4, § 30 Abs. 4, § 31 Abs. 3 und § 38 Abs. 6, jeweils in der Fassung BGBl. I Nr. 118/2015 sind erstmals auf Umgründungen mit einem Stichtag nach dem 31. Dezember 2015 anzuwenden.
 
-- 30. § 1 Abs. 2, § 3 Abs. 1, § 5 Abs. 1 Z 3 bis 5, § 7 Abs. 2, § 9 Abs. 1 Z 2 und 3, § 16 Abs. 1, 1a und 2, § 18 Abs. 1 Z 3, § 20 Abs. 2 Z 5 und Abs. 7 Z 1, § 21, § 24 Abs. 1 Z 3, § 25 Abs. 1 Z 2, § 29 Abs. 1 Z 3, § 30 Abs. 1 Z 2 und § 36 Abs. 3 Z 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, sind erstmals auf Umgründungen anzuwenden, die nach dem 31. Dezember 2015 beschlossen oder vertraglich unterfertigt werden. Für Umgründungen, die vor dem 1. Jänner 2016 beschlossen oder vertraglich unterfertigt wurden, gilt auch ein Antrag auf Festsetzung einer nicht festgesetzten Steuerschuld als Veräußerung.
+- 30. § 1 Abs. 2, § 3 Abs. 1, § 5 Abs. 1 Z 3 bis 5, § 7 Abs. 2, § 9 Abs. 1 Z 2 und 3, § 16 Abs. 1, 1a und 2, § 18 Abs. 1 Z 3, § 20 Abs. 2 Z 5 und Abs. 7 Z 1, § 21, § 24 Abs. 1 Z 3, § 25 Abs. 1 Z 2, § 29 Abs. 1 Z 3, § 30 Abs. 1 Z 2 und § 36 Abs. 3 Z 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, sind erstmals auf Umgründungen anzuwenden, die nach dem 31. Dezember 2015 beschlossen oder vertraglich unterfertigt werden.
 
 - 31. Für Umgründungen mit einem Stichtag nach dem 31. Dezember 2018 ist § 6 Z 6 des Einkommensteuergesetzes 1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 erstmals anzuwenden. Dabei gilt § 124b Z 330 des Einkommensteuergesetzes 1988 sinngemäß für Umgründungen, denen ein Stichtag vor dem 1. Jänner 2019 zu Grunde liegt.
 
