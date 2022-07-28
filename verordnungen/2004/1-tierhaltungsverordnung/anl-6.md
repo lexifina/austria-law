@@ -34,7 +34,9 @@
 
 | Ausgestalteter Käfig | Käfig, der mit einem Nest, Sitzstangen und geeignetem Material zum Scharren und Picken ausgestattet ist. |
 
-| Alternativsysteme | Jedes Haltungssystem, das keine Käfighaltung ist.“ |
+| Alternativsysteme | Jedes Haltungssystem, das keine Käfighaltung ist. |
+
+| Biodiversitäts-Weide | Eine Auslauffläche mit einer aus mindestens vier verschiedenen Pflanzenarten bestehenden Hecke oder einer Mischform aus Hecke und Bäumen, wobei auf der Gesamtfläche der Weide große Abstände bzw. Freiflächen zu vermeiden sind. |
 
 | 2. | ALLGEMEINE HALTUNGSVORSCHRIFTEN FÜR HAUSGEFLÜGEL |
 
@@ -182,7 +184,7 @@
 
 | 4.5.2. | Im Falle der Auslaufgewährung gelten folgende Anforderungen an Auslaufflächen: |
 
-| – Die Auslauffläche beträgt mindestens 8,00 m²/Tier. – Eine gleichmäßige Koppelung (Aufteilung) der Auslauffläche zur Schonung des Bewuchses und zur Verminderung von Kontaminationen ist zulässig. – Die Auslauffläche muss über Unterschlupfmöglichkeiten zum Schutz vor widrigen Witterungsbedingungen und vor Raubtieren sowie bei Bedarf über geeignete Tränken verfügen. |
+| – Die Auslauffläche hat mindestens 8,00 m2/Tier zu betragen. In Biodiversitäts-Weiden hat die Auslauffläche mindestens 4,00 m2/Tiere zu betragen mit mindestens 0,3 lfm Hecke/Tier oder eine Mischform aus Hecke und Bäumen im gleichen Ausmaß. – Eine gleichmäßige Koppelung (Aufteilung) der Auslauffläche zur Schonung des Bewuchses und zur Verminderung von Kontaminationen ist zulässig. – Die Auslauffläche muss über Unterschlupfmöglichkeiten zum Schutz vor widrigen Witterungsbedingungen und vor Raubtieren sowie bei Bedarf über geeignete Tränken verfügen. |
 
 | 4.6. | AUFZUCHTSYSTEM |
 
