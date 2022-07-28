@@ -2,7 +2,7 @@
 
 ## Büroflächen-Mieten
 
-## Werte für 2020
+## Werte für 2022
 
 ## €/m²
 
@@ -10,34 +10,34 @@
 
 | brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand |
 
-| Wien | 11,81 | 13,89 | 9,59 | 11,53 | 8,21 | 9,50 |
+| Wien | 12,19 | 15,37 | 10,20 | 12,83 | 8,56 | 10,52 |
 
-| St. Pölten-Stadt | 8,29 | 10,53 | 6,71 | 8,30 | 5,62 | 7,17 |
+| St. Pölten-Stadt | 8,67 | 11,40 | 7,17 | 8,28 | 5,97 | 7,10 |
 
-| Graz-Stadt | 10,21 | 12,13 | 7,92 | 9,70 | 6,64 | 7,57 |
+| Graz-Stadt | 11,25 | 13,52 | 8,82 | 10,93 | 7,16 | 8,49 |
 
-| Linz-Stadt | 10,21 | 11,29 | 7,63 | 9,36 | 6,04 | 8,25 |
+| Linz-Stadt | 10,10 | 12,15 | 8,20 | 9,71 | 6,66 | 8,23 |
 
-| Salzburg-Stadt | 10,84 | 13,07 | 9,19 | 10,56 | 7,60 | 9,13 |
+| Salzburg-Stadt | 11,60 | 14,04 | 9,66 | 11,58 | 7,66 | 9,63 |
 
-| Innsbruck-Stadt | 10,48 | 13,78 | 9,33 | 11,34 | 8,08 | 9,96 |
+| Innsbruck-Stadt | 11,17 | 13,58 | 9,51 | 11,65 | 8,20 | 9,84 |
 
-| Klagenfurt-Stadt | 7,96 | 9,82 | 6,32 | 7,99 | 5,79 | 7,32 |
+| Klagenfurt-Stadt | 9,97 | 11,76 | 7,28 | 8,97 | 6,33 | 7,69 |
 
-| Bregenz | 10,10 | 12,35 | 8,38 | 9,65 | 6,32 | 7,37 |
+| Bregenz | 10,68 | 13,92 | 8,55 | 10,49 | 6,19 | 7,18 |
 
-| Eisenstadt-Stadt | 10,36 | 13,06 | 8,89 | 10,75 | 7,20 | 10,26 |
+| Eisenstadt-Stadt | 10,87 | 13,04 | 9,09 | 11,26 | 7,72 | 8,95 |
 
-| Durchschnitt | 10,03 | 12,21 | 8,22 | 9,91 | 6,83 | 8,50 |
+| Durchschnitt | 10,72 | 13,20 | 8,72 | 10,63 | 7,16 | 8,63 |
 
 | 1a-Lage | 1b-Lage | Nebenlagen |
 
 | brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand |
 
-| Wien, 1.Bez. | 17,12 | 19,88 | 13,63 | 16,83 | 11,25 | 12,59 |
+| Wien, 1.Bez. | 19,01 | 23,24 | 15,00 | 18,71 | 13,00 | 15,09 |
 
 | Ausland | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. |
 
 Anmerkung: Werte ohne Betriebskosten und Umsatzsteuer
 
-Quelle: Immobilien-Preisspiegel 2020 der Wirtschaftskammer
+Quelle: Immobilien-Preisspiegel 2022 der Wirtschaftskammer
