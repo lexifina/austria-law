@@ -88,7 +88,7 @@ Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die 
 
 | aa) den Erwerb eines Diplom- oder Magistergrades gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG oder |
 
-| bb) den Erwerb eines akademischen Grades gemäß § 6 Abs. 2 des Fachhochschul-Studiengesetzes aufgrund des Abschlusses eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges, |
+| bb) den Erwerb eines akademischen Grades gemäß § 6 Abs. 2 des Fachhochschulgesetzes aufgrund des Abschlusses eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges, |
 
 | jeweils mit |
 
