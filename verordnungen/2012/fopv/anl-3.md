@@ -20,7 +20,7 @@ Der FFG sind im Rahmen der an sie gerichteten Gutachtensanforderung jedenfalls f
 
 - 2.3. Beschäftigtenanzahl (Vollzeitäquivalente, VZÄ) im Wirtschaftsjahr sowie hinsichtlich der gesamten eigenbetrieblichen Forschung und experimentellen Entwicklung
 
-    - 2.3.1. Beschäftigte mit Universitäts- oder Fachhochschulabschluss
+    - 2.3.1 Beschäftigte mit Universitäts- oder Hochschulabschluss
 
     - 2.3.2. Beschäftigte mit Matura
 
