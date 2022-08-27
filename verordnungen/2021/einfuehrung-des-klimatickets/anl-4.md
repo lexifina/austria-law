@@ -40,7 +40,7 @@ Das KlimaTicket Ö Zivildienst gilt frühestens ab dem Beginn des Zivildienstes,
 
 (3) Räumlicher Geltungsbereich
 
-- 1. Das Ticket gilt auf allen fahrplanmäßig erbrachten Verkehrsangeboten des öffentlichen Verkehrs, ausgenommen Nostalgie-, Tourismus- und Zahnradbahnen in den Verbundliniennetzen der teilnehmenden Verkehrsverbundorganisationsgesellschaften (siehe unter www.klimaticket.at) gemäß deren Tarifbestimmungen.
+- 1. Das Ticket gilt auf allen fahrplanmäßig erbrachten Verkehrsangeboten des öffentlichen Verkehrs, ausgenommen Nostalgie-, Tourismus- und Zahnradbahnen in den Verbundliniennetzen der Verkehrsverbundorganisationsgesellschaften (siehe unter www.klimaticket.at) gemäß deren Tarifbestimmungen.
 
 - 2. Das Ticket gilt bei den teilnehmenden Eisenbahnverkehrsunternehmen (siehe unter klimaticket.at) jedenfalls im österreichischen Staatsgebiet und zusätzlich auf allen Strecken zwischen Halten in Österreich und den gemeinsam mit anderen Bahnen betriebenen Gemeinschaftsbahnhöfen im Ausland (siehe Anhang 1) sowie auf den in Anhang 2 genannten Strecken im Ausland.
 
@@ -62,7 +62,7 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 ### Gültigkeit in Verkehrsmitteln und Verkehrsunternehmen
 
-§ 7. (1) Mit dem Ticket können die angebotenen Verkehrsleistungen der teilnehmenden Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen gemäß Routenplaner des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unter route.bmk.gv.at innerhalb des räumlichen Geltungsbereichs in Anspruch genommen werden. Ein entsprechender Beförderungsvertrag kommt ausschließlich mit dem jeweiligen in Anspruch genommenen Verkehrsunternehmen zustande (siehe § 8 Abs. 3).
+§ 7. (1) Mit dem Ticket können die angebotenen Verkehrsleistungen der Verkehrsverbundorganisationsgesellschaften und teilnehmenden Verkehrsunternehmen gemäß Routenplaner des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unter route.bmk.gv.at innerhalb des räumlichen Geltungsbereichs in Anspruch genommen werden. Ein entsprechender Beförderungsvertrag kommt ausschließlich mit dem jeweiligen in Anspruch genommenen Verkehrsunternehmen zustande (siehe § 8 Abs. 3).
 
 (2) Bei Verkehrsunternehmen mit mehr als einer Komfortklasse gilt das Ticket in der Basis-Komfortklasse.
 
@@ -112,7 +112,7 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 § 11. (1) Nach Abschluss des Ausgabevorgangs bei der Servicestelle, wird ein befristetes vorläufiges Ticket auf den bei der Servicestelle angegebenen Namen ausgestellt und als Ausdruck bei der Servicestelle übergeben sowie an die bei der Servicestelle angegebene E-Mail-Adresse übermittelt, sofern eine solche bekanntgegeben wurde. Das vorläufige Ticket ist personalisiert, nicht übertragbar und nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig.
 
-(2) Mit dem vorläufigen Ticket können die Verkehrsleistungen der teilnehmenden Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen ab dem Gültigkeitsbeginn des Tickets in Anspruch genommen werden.
+(2) Mit dem vorläufigen Ticket können die Verkehrsleistungen der Verkehrsverbundorganisationsgesellschaften und teilnehmenden Verkehrsunternehmen ab dem Gültigkeitsbeginn des Tickets in Anspruch genommen werden.
 
 (3) Bei Fahrten innerhalb Österreichs kann das vorläufige Ticket elektronisch als PDF-Ticket auf einem mobilen Endgerät vorgewiesen werden. Um Fälschungen und Missbrauch vorzubeugen, akzeptiert das Kontrollpersonal von Verkehrsunternehmen im Ausland hingegen keine nicht ausgedruckten PDF-Tickets auf Laptops, Smartphones oder Tablets. Für Fahrten ins Ausland oder im Ausland ist das PDF-Ticket daher immer vorab auszudrucken.
 
@@ -154,7 +154,7 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 § 14. (1) Bei Nicht-Antritt oder vorzeitiger Beendigung des Grundwehrdienstes, Wehrdienstes als Zeitsoldat, Ausbildungsdienstes oder Zivildienstes wird das KlimaTicket Ö Bundesheer/Zivildienst gesperrt und verliert seine Gültigkeit.
 
-(2) Das Ticket in Scheckkartenform ist innerhalb von einer Woche nach Nicht-Antritt oder vorzeitiger Beendigung von Wehrdienstleistenden in der zugeteilten Kaserne oder bei einer Servicestelle und von Zivildienstleistenden bei der Zivildienstagentur oder bei einer Servicestelle nachweislich zu retournieren.
+(2) Das Ticket in Scheckkartenform ist innerhalb von einer Woche nach Nicht-Antritt oder vorzeitiger Beendigung von Wehrdienstleistenden in der zugeteilten Kaserne oder bei einer Servicestelle und von Zivildienstleistenden bei der Zivildienstserviceagentur oder bei einer Servicestelle nachweislich zu retournieren.
 
 (3) Wird das Ticket in Scheckkartenform nicht innerhalb der Wochenfrist nachweislich bei den dafür vorgesehenen Stellen retourniert, ergeht ein Schreiben an den Inhaber des Tickets, mit dem eine Nachfrist für die Rückgabe gesetzt wird, andernfalls ein Aufzahlungsentgelt (Anhang 3) für die Nutzung des Tickets bis zum Gültigkeitsende, welches auf dem Ticket aufgedruckt ist, fällig wird.
 
@@ -225,6 +225,8 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 ## Teil 1 – Gemäß den Tarifbestimmungen der teilnehmenden Verkehrsverbundorganisationsgesellschaften
 
 - • auf dem ungarischen Abschnitt zwischen Loipersbach-Schattendorf und Deutschkreutz
+
+- • auf dem ungarischen Abschnitt zwischen Baumgarten und Sopron
 
 - • auf dem liechtensteinischen Abschnitt zwischen Tisis und Buchs (SG)
 
