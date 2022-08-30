@@ -22,7 +22,21 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | meldedatum | mit dem Datum dieser Meldung |
 
-| absender | mit der (Schul)Kennzahl des Absenders |
+| absender | mit der (Schul, Cluster-)Kennzahl des Absenders |
+
+| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt |
+
+| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin im Schuljahr 2021/22 hier „ht-2022“ einzutragen |
+
+| „he-JJJJ“ | für die Meldung zum Herbsttermin; so wäre zB für den Herbsttermin im Schuljahr 2022/23 hier „he-2022“ einzutragen |
+
+| „wi-JJJJ“ | für die Meldung zum Wintertermin; so wäre zB für den Wintertermin im Schuljahr 2022/23 hier „wi-2023“ einzutragen |
+
+| erhebungsphase | mit der Angabe des Meldedurchgangs, zu dem diese Meldung erfolgt |
+
+| „1“ | für die Meldung der Ergebnisse der Klausurarbeit bzw. der Klausurarbeiten (vor allfälligen Kompensationsprüfungen) |
+
+| „2“ | für die Meldung inklusive der Ergebnisse der Kompensationsprüfung bzw. der Kompensationsprüfungen und der gesamthaften Beurteilung(en) |
 
 3. Das Element bildungseinrichtung ist ein Kind-Element von „standardisiert_srdp“, muss mindestens einmal pro Datenmeldung vorhanden sein (Prüfungskandidatinnen oder Prüfungskandidaten von Exposituren, dislozierten Klassen u. ä. sind getrennt unter den Schulkennzahlen der dislozierten Stellen zu melden) und weist folgendes Attribut auf:
 
@@ -36,15 +50,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | leer | mit der Angabe einer Leermeldung gemäß § 12 Abs. 2 mit dem Wert „l“ |
 
-| termin | mit der Angabe des Prüfungstermins zu dem die Leermeldung erfolgt |
-
-| „ht-JJJJ“ | für die Leermeldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
-
-| „he-JJJJ“ | für die Leermeldung zum Herbsttermin |
-
-| „wi-JJJJ“ | für die Leermeldung zum Wintertermin |
-
-5. Das Element kandidat ist ein Kind-Element von „bildungseinrichtung“, muss mindestens einmal pro Prüfungskandidatin oder pro Prüfungskandidaten und Datenmeldung vorhanden sein und weist folgende Attribute auf:
+5. Das Element kandidat ist ein Kind-Element von „bildungseinrichtung“, muss einmal pro Prüfungskandidatin oder pro Prüfungskandidaten und Datenmeldung vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
@@ -72,21 +78,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | Attribut | Wert |
 
-| art | mit der Angabe der Art der abschließenden Prüfung in folgenden Ausprägungen |
-
-| „rpr“ | Reifeprüfung |
-
-| „rud“ | Reife-und Diplomprüfung |
-
-| „brp“ | Berufsreifeprüfung (BRP) |
-
-| „erp“ | Externistenreifeprüfung |
-
-| „erd“ | Externistenreife- und Diplomprüfung |
-
-| schulform | mit der Schulformkennzahl der Ausbildung in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
-
-| schuljahr | mit der Angabe des Schuljahres der Abschlussklasse bzw. des Abschlussjahrganges. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier 1000/01 als Proxy einzugeben |
+| schulform | mit der Schulformkennzahl der Ausbildung, in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
 
 | extern | mit der Angabe, ob es sich bei der Prüfungskandidatin oder dem Prüfungskandidaten um eine Externistin oder einen Externisten „e“ oder keine Externistin oder keinen Externisten „s“ handelt. |
 
@@ -102,27 +94,11 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „erd“ | Externistenreife- und Diplomprüfung |
 
+| schuljahr | mit der Angabe des Schuljahres der Abschlussklasse bzw. des Abschlussjahrganges. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier 1000/01 als Proxy einzugeben |
+
 | klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier „1ext“ einzugeben. |
 
-7. Das Element erfolg ist ein Kind-Element von „ausbildung“, muss genau einmal pro Ausbildung einer Prüfungskandidatin oder eines Prüfungskandidaten vorhanden sein und weist folgende Attribute auf:
-
-| Attribut | Wert |
-
-| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt |
-
-| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen, vorgezogene Prüfungen sind dem zugehörigen Haupttermin zuzuordnen |
-
-| „he-JJJJ“ | für die Meldung zum Herbsttermin |
-
-| „wi-JJJJ“ | für die Meldung zum Wintertermin |
-
-| erhebungsphase | mit der Angabe des Meldedurchgangs zu dem diese Meldung erfolgt |
-
-| „1“ | für die Meldung der Ergebnisse der Klausurarbeit bzw. der Klausurarbeiten (vor allfälligen Kompensationsprüfungen) |
-
-| „2“ | für die Meldung inklusive der Ergebnisse der Kompensationsprüfung bzw. der Kompensationsprüfungen und der gesamthaften Beurteilung(en) |
-
-8. Das Element klausur ist ein Kind-Element von „erfolg“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine standardisierte Klausurarbeit abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+7. Das Element klausur ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine standardisierte Klausurarbeit abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
@@ -250,7 +226,15 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | meldedatum | mit dem Datum dieser Meldung |
 
-| absender | mit der (Schul)Kennzahl des Absenders |
+| absender | mit der (Schul, Cluster- bzw. Erwachsenenbildungseinrichtungs-)Kennzahl des Absenders |
+
+| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt |
+
+| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin im Schuljahr 2021/22 hier „ht-2022“ einzutragen |
+
+| „he-JJJJ“ | für die Meldung zum Herbsttermin; so wäre zB für den Herbsttermin im Schuljahr 2022/23 hier „he-2022“ einzutragen |
+
+| „wi-JJJJ“ | für die Meldung zum Wintertermin; so wäre zB für den Wintertermin im Schuljahr 2022/23 hier „wi-2023“ einzutragen |
 
 3. Das Element bildungseinrichtung ist ein Kind-Element von „erfolg_srdp“, muss mindestens einmal pro Datenmeldung vorhanden sein (Prüfungskandidatinnen oder Prüfungskandidaten sowie Schülerinnen oder Schüler in Abschlussklassen und Abschlussjahrgängen ohne Antrittsberechtigung von Exposituren, dislozierten Klassen u. ä. sind getrennt unter den Schulkennzahlen der dislozierten Stellen zu melden) und weist folgendes Attribut auf:
 
@@ -263,14 +247,6 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | Attribut | Wert |
 
 | leer | mit der Angabe einer Leermeldung gemäß § 13 Abs. 2 mit dem Wert „l“ |
-
-| termin | mit der Angabe des Prüfungstermins zu dem die Leermeldung erfolgt |
-
-| „ht-JJJJ“ | für die Leermeldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
-
-| „he-JJJJ“ | für die Leermeldung zum Herbsttermin |
-
-| „wi-JJJJ“ | für die Leermeldung zum Wintertermin |
 
 5. Das Element kandidat ist ein Kind-Element von „bildungseinrichtung“, muss mindestens einmal pro Prüfungskandidatin oder pro Prüfungskandidaten bzw. pro Schülerin oder pro Schüler einer Abschlussklasse oder eines Abschlussjahrganges ohne Antrittsberechtigung und Datenmeldung vorhanden sein und weist folgende Attribute auf:
 
@@ -350,8 +326,6 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. |
 
-| klassenteile | schuleigene Bezeichnung der Schülergruppe bei (Sprachen-)Teilungen. Bei keiner Teilung ist „klassenteile“ gleich „klasse“ anzugeben |
-
 | bilingual | mit der Information, ob fremdsprachiger bzw. zweisprachiger Unterricht (Lebende Fremdsprache als Unterrichtssprache) besucht wurde (§ 16 Abs. 3 SchUG), in folgenden Ausprägungen: |
 
 | „d“ | für durchgehend fremd- bzw. zweisprachigen Unterricht |
@@ -362,25 +336,19 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | bilingualsprache | mit der Angabe der Unterrichtssprache, wenn der Wert des Attributs „bilingual“ gleich „d“ oder „t“ ist gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Fremdsprachenverzeichnis; ansonsten bleibt dieses Attribut leer. |
 
-8. Das Element erfolg ist ein Kind-Element von „ausbildung“, ist für Prüfungskandidatinnen oder Prüfungskandidaten (Attribut antrittsberechtigt = “1“) anzugeben, muss genau einmal pro Ausbildung einer Prüfungskandidatin oder eines Prüfungskandidaten vorhanden sein und weist folgende Attribute auf,
-
-| Attribut | Wert |
-
-| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt; die Termine von Leistungen aus Vorterminen sind außer bei Externistinnen und Externisten beim konkreten Prüfungsgebiet anzugeben |
-
-| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
-
-| „he-JJJJ“ | für die Meldung zum Herbsttermin |
-
-| „wi-JJJJ“ | für die Meldung zum Wintertermin |
-
-9. Das Element klausur ist ein Kind-Element von „erfolg“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abzulegen hat, einmal vorhanden sein und weist folgende Attribute auf:
+8. Das Element klausur ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abzulegen hat, einmal vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
 | pruefungstag | „JJJJ-MM-TT“ | mit der Angabe des Datums der Prüfung des Prüfungsgebiets, ist im Fall des Antritts zu einer Kompensationsprüfung ist der Tag der schriftlichen Klausur einzutragen. |
 
-| pruefungsgebiet | mit der Klassifikation der Prüfungsgebiete, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e1 | mit der Ebene 1 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+
+| pruefungsgebiet_e2 | mit der Ebene 2 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+
+| pruefungsgebiet_e3 | mit der Ebene 3 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+
+| pruefungsgebiet_e4 | mit der Ebene 4 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
 
 | langbezeichnung | mit der Langbezeichnung, ggf. inkl. Angabe der betreffenden Fremdsprache bzw. des (schulautonomen) Prüfungsgebietes |
 
@@ -389,6 +357,12 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „1“ | standardisierte Klausurarbeit |
 
 | „0“ | nicht standardisierte Klausurarbeit |
+
+| vorgezogen | mit der Angabe, ob es sich um eine vorgezogene Teilprüfung gemäß § 36 Abs. 3 SchUG bzw. § 35 Abs. 3 SchUG-BKV handelt |
+
+| „1“ | vorgezogene Teilprüfung |
+
+| „0“ | keine vorgezogene Teilprüfung |
 
 | termin_pruefungsgebiet | mit der Angabe des Prüfungstermins, an dem das Ergebnis erzielt wurde |
 
@@ -418,7 +392,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „b“ | entfällt oder befreit |
 
-10. Das Element klausur_ergebnis ist ein Kind-Element von „klausur“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+9. Das Element klausur_ergebnis ist ein Kind-Element von „klausur“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
 
 | kla_beurteilung | mit der Angabe der Beurteilungsstufe der Klausurarbeit (vor einer allfälligen Kompensationsprüfung) oder der Angabe „nicht beurteilt“ (bei vorgetäuschten Leistungen) in folgender Differenzierung: |
 
@@ -494,7 +468,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „n“ | nicht beurteilt |
 
-11. Das Element pruefung ist ein Kind-Element von „erfolg“, muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+10. Das Element pruefung ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, mindestens einmal vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
@@ -502,7 +476,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | langbezeichnung | mit der Langbezeichnung und ggf. inkl. Angabe der betreffenden Fremdsprache bzw. des (schulautonomen) Prüfungsgebietes |
 
-| prüfungsart | Mit der Angabe der Prüfungsart zu der die Meldung erfolgt |
+| pruefungsart | Mit der Angabe der Prüfungsart zu der die Meldung erfolgt |
 
 | „vwa“ | vorwissenschaftliche Arbeit |
 
@@ -515,6 +489,10 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „vor“ | Vorprüfung |
 
 | „zus | Zusatzprüfung |
+
+| „vor“ | vorgezogene Teilprüfung |
+
+| „tei“ | Teilprüfung (BRP) |
 
 | termin_pruefungsgebiet | mit der Angabe des Prüfungstermins, an dem das Ergebnis erzielt wurde |
 
@@ -546,7 +524,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „b“ | entfällt oder befreit |
 
-12. Das Element pruefung_ergebnis ist ein Kind-Element von „pruefung“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist; muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+11. Das Element pruefung_ergebnis ist ein Kind-Element von „pruefung“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist; muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
 
 | pr_beurteilung | mit der Angabe der Beurteilungsstufen der Prüfung in folgender Differenzierung (bei Anerkennung ist die Note der anerkannten Prüfung einzugeben): |
 
@@ -562,7 +540,35 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „n“ | nicht beurteilt |
 
-13. Das Element brp_pruefung_ergebnis ist ein Kind-Element von „pruefung_ergebnis“, muss genau einmal für Prüfungskandidatinnen und Prüfungskandidaten der Berufsreifeprüfung in den Prüfungsgebieten „Deutsch“ und „Fachbereich“ im Falle einer erfolgten Beurteilung vorhanden sein und weist folgende Attribute auf:
+| schulstufe_beurteilung | mit der Angabe der Beurteilungsstufe der einzubeziehenden Leistungen der letzten Schulstufe, in welcher der das Prüfungsgebiet betreffende Unterrichtsgegenstand bzw. die das Prüfungsgebiet betreffenden Unterrichtsgegenstände unterrichtet wurde bzw. wurden oder der Angabe „keine Einbeziehung“, in folgender Differenzierung: |
+
+| „1“ | Sehr gut |
+
+| „2“ | Gut |
+
+| „3“ | Befriedigend |
+
+| „4“ | Genügend |
+
+| „k“ | Einbeziehung nicht vorgesehen |
+
+| „v“ | Ausschluss der Einbeziehung durch die Prüfungskommission |
+
+| gesamth_pr_beurteilung | mit der Angabe der gesamthaften Beurteilung des Prüfungsgebietes (Ergebnis der Prüfung mitsamt der gegebenenfalls einzubeziehenden Leistungen der letzten Schulstufe, in welcher der das Prüfungsgebiet betreffende Unterrichtsgegenstand bzw. die das Prüfungsgebiet betreffenden Unterrichtsgegenstände unterrichtet wurde bzw. wurden) in folgender Differenzierung: |
+
+| „1“ | Sehr gut |
+
+| „2“ | Gut |
+
+| „3“ | Befriedigend |
+
+| „4“ | Genügend |
+
+| „5“ | Nicht genügend |
+
+| „n“ | nicht beurteilt |
+
+12. Das Element brp_pruefung_ergebnis ist ein Kind-Element von „pruefung_ergebnis“, muss für Prüfungskandidatinnen und Prüfungskandidaten der Berufsreifeprüfung in den Prüfungsgebieten „Deutsch“ und „Fachbereich“ im Falle einer erfolgten Beurteilung je einmal vorhanden sein und weist folgende Attribute auf:
 
 | brp_pr_beurteilung | mit der Angabe der Beurteilungsstufen der Prüfung in folgender Differenzierung (bei Anerkennung ist die Note der anerkannten Prüfung einzugeben): |
 
@@ -578,7 +584,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „n“ | nicht beurteilt |
 
-14. Das Element abschlussdetails ist ein Kind-Element von „ausbildung“, muss genau einmal pro Prüfungskandidatin oder pro Prüfungskandidaten bzw. pro Schülerin oder pro Schüler einer Abschlussklasse oder eines Abschlussjahrganges ohne Antrittsberechtigung und Datenmeldung vorhanden sein und weist folgende Attribute auf:
+13. Das Element abschlussdetails ist ein Kind-Element von „ausbildung“, muss genau einmal pro Prüfungskandidatin oder pro Prüfungskandidaten bzw. pro Schülerin oder pro Schüler einer Abschlussklasse oder eines Abschlussjahrganges ohne Antrittsberechtigung und Datenmeldung vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 

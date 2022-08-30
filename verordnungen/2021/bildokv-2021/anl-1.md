@@ -146,7 +146,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „bv“ | Beendigung des Schulbesuchs infolge Widerrufs der vorzeitigen Aufnahme in die erste Klasse der Volksschule (§ 33 Abs. 2 lit. e SchUG in Verbindung mit § 7 Abs. 8 SchPflG) oder Abmeldung |
 
-| „bw“ | vorzeitige Beendigung der Ausbildung wegen nicht mehr zulässiger Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG idF BGBl. I Nr. 159/2020 bzw. § 33 Abs. 2 lit. g SchUG bzw. § 32 Abs. 1 Z 5 SchUG-BKV |
+| „bw“ | vorzeitige Beendigung der Ausbildung wegen einer nicht mehr zulässigen Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG, jeweils idF BGBl. I Nr. 159/2020 oder § 32 Abs. 1 Z 5 SchUG-BKV“ oder wegen einer nicht mehr vorhandenen Antrittsmöglichkeit gemäß § 30 Abs. 6 iVm § 33 Abs. 2 lit. g SchUG oder § 82e Abs. 7 Z 1 iVm § 30 Abs. 6 und § 33 Abs. 2 lit. g SchUG oder § 32 Abs. 1 Z 5 SchUG-BKV |
 
 | „bz“ | sonstige nicht erfolgreiche Beendigung der Ausbildung |
 
@@ -588,7 +588,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „a“ | Prüfung gemäß § 13 Abs. 3 SchPflG (zureichender Erfolg eines Unterrichts an einer Schule im Ausland) |
 
-| „b“ | Prüfung gemäß § 22 Abs. 4 SchUG (zureichender Erfolg eines Unterrichts an einer Berufsschule ohne Öffentlichkeitsrecht) |
+| „b“ | Prüfung gemäß § 22 Abs. 4 SchPflG (zureichender Erfolg eines Unterrichts an einer Berufsschule ohne Öffentlichkeitsrecht) |
 
 | „g“ | Prüfung gemäß § 11 Abs. 4 SchPflG (zureichender Erfolg eines gleichwertigen Unterrichts) |
 

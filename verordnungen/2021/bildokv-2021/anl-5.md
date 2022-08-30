@@ -34,7 +34,7 @@
 
 | Geschlecht | 3.5 |
 
-| Geburtsjahr | 3.6 |
+| Geburtsdatum | 3.6 |
 
 | Ausbildung | 3.7 |
 
@@ -78,7 +78,7 @@
 
 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich, „X“ für divers, „O“ für offen, „I“ für inter und „K“, wenn von jeglicher Geschlechtsangabe abgesehen wurde.
 
-3.6 Das Geburtsjahr ist im Format „JJJJ“ anzugeben.
+3.6 Das Geburtsdatum ist im Format „JJJJ-MM-TT“ anzugeben.
 
 3.7 Anzugeben ist die höchste erfolgreich abgeschlossene (schulische bzw. hochschulische) Ausbildung, soweit sie Anstellungserfordernis war.
 
@@ -182,7 +182,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 | Geschlecht | 3.5 |
 
-| Geburtsjahr | 3.6 |
+| Geburtsdatum | 3.6 |
 
 | Ausbildung | 3.7 |
 
@@ -268,7 +268,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich, „X“ für divers, „O“ für offen, „I“ für inter und „K“, wenn von jeglicher Geschlechtsangabe abgesehen wurde
 
-3.6 Das Geburtsjahr ist im Format „JJJJ“ anzugeben.
+3.6 Das Geburtsdatum ist im Format „JJJJ-MM-TT“ anzugeben.
 
 3.7 Anzugeben ist die höchste erfolgreich abgeschlossene (schulische bzw. hochschulische) Ausbildung.
 

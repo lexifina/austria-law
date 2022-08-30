@@ -222,11 +222,11 @@
 
 | „bv“ | Beendigung des Schulbesuchs infolge Widerrufs der vorzeitigen Aufnahme in die erste Klasse der Volksschule (§ 33 Abs. 2 lit. e SchUG iVm § 7 Abs. 8 SchPflG) oder Abmeldung |
 
-| „bw“ | vorzeitige Beendigung der Ausbildung wegen nicht mehr zulässiger Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG idF BGBl. I Nr. 159/2020 bzw. § 33 Abs. 2 lit. g SchUG bzw. § 32 Abs. 1 Z 5 SchUG-BKV |
+| „bw“ | vorzeitige Beendigung der Ausbildung wegen einer nicht mehr zulässigen Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG, jeweils idF BGBl. I Nr. 159/2020 oder § 32 Abs. 1 Z 5 SchUG-BKV“ oder wegen einer nicht mehr vorhandenen Antrittsmöglichkeit gemäß § 30 Abs. 6 iVm § 33 Abs. 2 lit. g SchUG oder § 82e Abs. 7 Z 1 iVm § 30 Abs. 6 und § 33 Abs. 2 lit. g SchUG oder § 32 Abs. 1 Z 5 SchUG-BKV |
 
 | „bz“ | sonstige nicht erfolgreiche Beendigung der Ausbildung |
 
-6. Das Element verlaufsDetails ist ein Kind-Element von „ausbildung“, muss pro Ausbildung einmal vorhanden sein, sofern die Ausbildung noch nicht erfolgreich abgeschlossen wurde (dh. der Wert des Attributes „stand“ in Z 5 beginnt mit „b“) und weist folgende Attribute auf:
+6. Das Element verlaufsdetails ist ein Kind-Element von „ausbildung“, muss pro Ausbildung einmal vorhanden sein, sofern die Ausbildung noch nicht erfolgreich abgeschlossen wurde (dh. der Wert des Attributes „stand“ in Z 5 beginnt mit „b“) und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
@@ -266,9 +266,7 @@
 
 | sost2ng | mit der Information, ob die Berechtigung zum Aufsteigen mit zwei „Nicht genügend“ oder Nichtbeurteilungen in der „semestrierten Oberstufe“ (§ 25 Abs. 10 Z 2 SchUG) in dieser Ausbildung bereits genutzt wurde; sofern zutreffend, ist das betreffende Schuljahr (im Format jjjj/jj) anzugeben |
 
-7. Das Element zeugnis ist ein Kind-Element von „verlaufsdetails“, beinhaltet die Beurteilungen aus dem an der meldenden Schule letztverfügbaren Jahreszeugnis (§ 22 SchUG), Semesterzeugnis (§ 22a SchUG), Gesamtzeugnis (Zeugnis über sämtliche erfolgreich oder nicht erfolgreich abgeschlossenen Module gem. § 24 SchUG-BKV) bzw. aus der letzten Schulbesuchsbestätigung (§ 22 Abs. 11 SchUG bzw. § 24 Abs. 2 SchUG, soweit es sich um Beurteilungen über ein gesamtes Schuljahr bzw. Semester handelt) und weist folgende Attribute auf:
-
-| Attribut | Wert |
+| 7. Das Element zeugnis ist ein Kind-Element von „verlaufsdetails“, beinhaltet die Beurteilungen aus dem bzw. aus den an der meldenden Schule letztverfügbaren Jahreszeugnis (§ 22 SchUG), Semesterzeugnissen des jeweiligen Schuljahres (§ 22a SchUG, § 22a SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020), letztere in Verbindung mit einem allfälligen Semesterprüfungszeugnis gemäß § 23b Abs. 6 bzw. § 23b Abs. 6 SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020 oder einem Zeugnis gemäß § 26b Abs. 4 bzw. § 26b Abs. 4 SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020, Gesamtzeugnis (Zeugnis über sämtliche erfolgreich oder nicht erfolgreich abgeschlossenen Module gem. § 24 SchUG-BKV) bzw. aus der letzten Schulbesuchsbestätigung (§ 22 Abs. 11 SchUG; § 22a Abs. 7 SchUG, § 22a Abs. 7 SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020 bzw. § 24 Abs. 2 SchUG, soweit es sich um Beurteilungen über ein gesamtes Schuljahr bzw. Semester handelt) und weist folgende Attribute auf:Attribut | Wert |
 
 | schuljahr | mit der Angabe des Schuljahres auf das sich die folgende Beurteilung bezieht |
 
@@ -340,9 +338,11 @@
 
 | „m“ | für Modulprüfung (§ 23a SchUG-BKV) |
 
-| „s“ | für Semesterprüfung in der „Neuen Oberstufe“ (§ 23a SchUG) |
+| „s“ | für Semesterprüfung in der „Neuen Oberstufe“ (§ 23a SchUG idF BGBl. I Nr. 159/2020), sofern „p“ nicht zutrifft, oder der semestrierten Oberstufe (§ 23a SchUG) |
 
-| „u“ | für Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände in der „Neuen Oberstufe“ (§ 23b SchUG) |
+| „p“ | für Semesterprüfung in der „Neuen Oberstufe“ gemäß § 23a Abs. 3 3. Satz SchUG idF BGBl. I Nr. 159/2020 |
+
+| „u“ | für Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände in der „Neuen Oberstufe“ (§ 23b SchUG idF BGBl. I Nr. 159/2020) oder der semestrierten Oberstufe (§ 23b SchUG) |
 
 | „w“ | für Wiederholungsprüfung (§ 23 SchUG) |
 
