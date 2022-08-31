@@ -14,7 +14,7 @@ Bei Eigenblutspenden: Möglichkeit des zeitlich begrenzten oder dauernden Aussch
 
 4. Begründung, warum jemandem von einer Spende, die für die eigene Gesundheit schädlich sein könnte, abgeraten wird.
 
-5. Spezifische Informationen über die Art der einzelnen Schritte sowohl des Fremd- als auch des Eigenblutspendeverfahrens und die jeweils damit zusammenhängenden Risiken. Bei Eigenblutspenden die Möglichkeit, dass das gespendete Blut oder die gespendeten Blutbestandteile für die geplanten Transfusionszwecke nicht ausreichen.
+5. Spezifische Informationen über die Art der einzelnen Schritte sowohl des Fremd- als auch des Eigenblutspendeverfahrens und die jeweils damit zusammenhängenden Risiken. Informationen zur Wichtigkeit der Anwendung von geschütztem Sexualkontakt im Hinblick auf das Ansteckungsrisiko von sexuell übertragbaren Infektionen. Bei Eigenblutspenden die Möglichkeit, dass das gespendete Blut oder die gespendeten Blutbestandteile für die geplanten Transfusionszwecke nicht ausreichen.
 
 6. Information über die Möglichkeit, dass der Spender vor dem weiteren Vorgehen die Meinung ändern und sich gegen eine Spende entscheiden oder sich während des Spendeverfahrens jederzeit selbst ausschließen oder zurücktreten kann, ohne dass dies für ihn unangenehme Folgen hätte.
 
