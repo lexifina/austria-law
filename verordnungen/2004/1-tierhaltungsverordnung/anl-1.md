@@ -158,7 +158,7 @@
 
 | 1. Die Kastration, wenn der Eingriff durch einen Tierarzt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird |
 
-| 2. Die Kennzeichnung durch Brand. |
+| 2. Die Kennzeichnung durch Brand, sofern die Identifizierung durch diese Methode im Rahmen der nationalen Regelungen zur Tierkennzeichnung erlaubt ist. |
 
 | 3. | ÜBERGANGSBESTIMMUNGEN |
 

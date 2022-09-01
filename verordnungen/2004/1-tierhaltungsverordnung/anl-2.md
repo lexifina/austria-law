@@ -38,7 +38,7 @@
 
 | 2.2. | BEWEGUNGSFREIHEIT |
 
-| Die Anbindevorrichtungen müssen dem Tier in der Längsrichtung mindestens 60,00 cm und in der Querrichtung mindestens 40,00 cm Bewegungsfreiheit bieten sowie genügend Spiel in der Vertikalen geben, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Ruhen, Fressen und Zurücktreten möglich ist. |
+| Die Anbindevorrichtungen müssen dem Tier in der Längsrichtung mindestens 60,00 cm und in der Querrichtung mindestens 40,00 cm Bewegungsfreiheit bieten sowie genügend Spiel in der Vertikalen geben, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Ruhen, Fressen und Zurücktreten möglich ist. Die Haltung durch Anbindung an den Hörnern ist verboten. |
 
 | 2.3. | STALLKLIMA |
 
@@ -78,7 +78,7 @@
 
 | 2.7. | BETREUUNG |
 
-| Es ist sicherzustellen, dass die Anbindevorrichtungen die Tiere nicht verletzen können. Ketten, Seile, Halsbänder oder andere Anbindevorrichtungen sind regelmäßig auf ihren Sitz zu überprüfen und den Körpermaßen der Tiere anzupassen. Der Zustand der Klauen ist regelmäßig zu überprüfen und bei Bedarf ist eine Klauenpflege durchzuführen. Scharfkantige, spitze oder elektrisierende Vorrichtungen, die das Verhalten der Tiere im Stall steuern, sind verboten. Elektrische Abschrankungen in Laufställen sind nur vorübergehend zulässig. |
+| Es ist sicherzustellen, dass die Anbindevorrichtungen die Tiere nicht verletzen können. Ketten, Seile, Halsbänder oder andere Anbindevorrichtungen sind regelmäßig auf ihren Sitz zu überprüfen und den Körpermaßen der Tiere anzupassen. Der Zustand der Klauen ist regelmäßig zu überprüfen und bei Bedarf ist eine Klauenpflege durchzuführen. Scharfkantige, spitze oder elektrisierende Vorrichtungen, die das Verhalten der Tiere im Stall steuern, sind verboten. Elektrische Abschrankungen in Laufställen sind nur vorübergehend zulässig. Die Verwendung anderer mechanischer Hilfsmittel als der manuell benutzten Ketten und Stricke beim Kalben dürfen lediglich unter außergewöhnlichen Umständen und nur unter der Bedingung verwendet werden, dass sie mit einer Vorrichtung zum raschen Loslassen versehen sind und von einer im Umgang mit dieser Vorrichtung erfahrenen Person eingesetzt werden. Ist eine manuelle Geburtshilfe ohne die erhebliche Gefahr von Verletzungen bei Kuh oder Kalb nicht möglich, ist ein Tierarzt beizuziehen. |
 
 | 2.8. | EINGRIFFE |
 
@@ -90,7 +90,7 @@
 
 | – der Eingriff durch einen Tierarzt unter Einsatz von Sedierung, Lokalanästhesie und postoperativ wirksamer Schmerzmittel durchgeführt wird. |
 
-| 2. Das Kupieren des Schwanzes von Kälbern im Ausmaß von höchstens 5,00 cm, wenn eine betriebliche Notwendigkeit zur Minderung der Verletzungsgefahr für die Tiere gegeben ist und der Eingriff durch einen Tierarzt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
+| 2. Das Kupieren des Schwanzes von Kälbern im Ausmaß von höchstens 5,00 cm, wenn dies zur Minderung der Verletzungsgefahr für die Tiere unbedingt erforderlich ist und durch andere betriebliche Maßnahmen die Verletzungsgefahr nicht beseitigt werden kann sowie der Eingriff durch einen Tierarzt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
 | 3. Die Kastration männlicher Rinder, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 

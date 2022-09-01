@@ -1,6 +1,6 @@
 ### Anlage 11
 
-## MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON LAMAS
+## MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON LAMAS UND ALPAKAS
 
 - 1. GRUNDSÄTZLICHE ANFORDERUNGEN
 
@@ -18,9 +18,9 @@ Ein Unterstand muss aus mindestens zwei Seitenwänden und einer Überdachung bes
 
 - 4. BEWEGUNGSFREIHEIT, PLATZANGEBOT
 
-- 4.1. Lamas sind in Gruppen zu halten. Ausgenommen hiervon ist die vorübergehende Einzelhaltung von zugekauften Tieren oder Tieren, die besonders aggressiv sind oder behandelt werden. Einzeln gehaltene Lamas müssen Sichtkontakt zu anderen Lamas haben.
+- 4.1. Lamas und Alpakas sind in Gruppen zu halten. Ausgenommen hiervon ist die vorübergehende Einzelhaltung von zugekauften Tieren oder Tieren, die besonders aggressiv sind oder behandelt werden. Einzeln gehaltene Lamas und Alpakas müssen Sichtkontakt zu anderen Lamas und Alpakas haben.
 
-- 4.2. Durch die Wahl der Besatzdichte ist die Erhaltung einer Bodenvegetation sicherzustellen, die eine Weidemöglichkeit bietet. Davon ausgenommen ist die Haltung von Lamas in Gehegen mit befestigtem Boden.
+- 4.2. Durch die Wahl der Besatzdichte ist die Erhaltung einer Bodenvegetation sicherzustellen, die eine Weidemöglichkeit bietet. Davon ausgenommen ist die Haltung von Lamas und Alpakas in Gehegen mit befestigtem Boden.
 
 Die Mindestmaße für Stall- und Gehegeflächen betragen:
 
@@ -37,3 +37,7 @@ Wenn die Tiere keinen ständigen Zugang zu einer Weide haben, müssen sie jederz
 Einrichtungen zur Vorratsfütterung im Freien müssen überdacht sein.
 
 Bei Verwendung von Tieren als Zugtiere oder Lasttiere oder zu sonstiger Arbeit ist sicherzustellen, dass die Tiere ausreichende Ruhepausen haben und nicht überfordert werden. Innerhalb eines Zeitraumes von 24 Stunden ist jedenfalls eine durchgängige Ruhepause von mindestens acht Stunden zu gewähren. Dabei sollte die Arbeitsbelastung in einem angemessenen Verhältnis zur Leistungsfähigkeit des Tieres stehen. Kranke oder sonst beeinträchtigte Tiere dürfen zur Arbeit nicht herangezogen werden.
+
+- 6. ABSATZVERANSTALTUNGEN UND TIERSCHAUEN
+
+Für die kurzfristige Haltung von Lamas und Alpakas für die Dauer von Absatzveranstaltungen oder Tierschauen finden die Bestimmungen hinsichtlich der Anforderungen an die Weide bzw. Gehegefläche keine Anwendung.
