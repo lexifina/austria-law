@@ -80,7 +80,7 @@
 
 | 3.1. | STALLEINRICHTUNGEN |
 
-| Fütterungs- und Tränkvorrichtungen müssen bei über 6 Wochen alten Tieren mindestens in folgendem Ausmaß vorhanden sein: |
+| Die Käfighaltung von Küken und Junghennen ist verboten. Davon ausgenommen ist die Haltung von für den Verkauf bestimmten Junghennen für eine Dauer von höchstens 2 Wochen. Fütterungs- und Tränkvorrichtungen müssen bei über 6 Wochen alten Tieren mindestens in folgendem Ausmaß vorhanden sein: |
 
 | Stalleinrichtung | Mindestausmaß/Mindestanzahl |
 
@@ -124,7 +124,7 @@
 
 | 4.1. | STALLEINRICHTUNGEN |
 
-| Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
+| Die Käfighaltung von Legehennen und Zuchttieren ist verboten. Davon ausgenommen ist die Haltung von Zuchttieren für die Reinzucht und zur Leistungsprüfung. Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
 
 | Stalleinrichtung | Mindestausmaß/Mindestanzahl |
 
@@ -188,7 +188,9 @@
 
 | 4.6. | AUFZUCHTSYSTEM |
 
-| Legehennen und Zuchttiere sollen in Alternativsystemen nur gehalten werden, wenn die Aufzucht dieser Tiere ab der 6. Lebenswoche in Alternativsystemen erfolgte. |
+| 4.6.1. | In Alternativsystemen für Legehennen und Zuchttiere dürfen nur Tiere gehalten werden, deren Aufzucht bereits ab der 6. Woche in Alternativsystemen erfolgte. |
+
+| 4.6.2. | Ab dem 1.1.2031 dürfen nur Tiere eingestallt werden, deren Aufzucht nicht in einem Käfigsystem erfolgte. |
 
 | 5. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR MASTHÜHNER UND TRUTHÜHNER |
 
@@ -256,42 +258,36 @@
 
 | Gänse | 15kg/m² | 10m²/Tier |
 
+| oder: | 21kg/m² | 50m²/Tier |
+
 | Enten | 25kg/m² | 2m²/Tier |
 
-| 1) Zur nutzbaren Fläche zählen auch nicht eingestreute Flächen im Bereich der Bade- oder Duschmöglichkeit. 2) Für Gänse ist der Auslauf verpflichtend. Bei Enten kann der Auslauf auch durch einen Außenklimabereich im Ausmaß von 25% der nutzbaren Fläche ersetzt werden. |
+| 1) Zur nutzbaren Fläche zählen auch nicht eingestreute Flächen im Bereich der Bade- oder Duschmöglichkeit. 2) Für Gänse ist der Auslauf verpflichtend. Bei Enten kann der Auslauf auch durch einen Außenklimabereich im Ausmaß von 25% der nutzbaren Fläche ersetzt werden.“ |
 
-| 7. | ÜBERGANGSBESTIMMUNGEN |
+| BESONDERE HALTUNGSVORSCHRIFTEN FÜR JAPANWACHTELN |
 
-| 7.1. | Übergangsbestimmung für die Aufzucht von Küken und Junghennen |
+| 1. GEBÄUDE, STALLEINRICHTUNGEN |
 
-| Bei zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes bestehenden Anlagen und Haltungseinrichtungen ist bei den Maßen gemäß Punkt 3.2. die lichte Höhe nicht zu berücksichtigen. |
+| Die Käfighaltung von Japanwachteln ist verboten. Gehege für Japanwachteln müssen mindestens 5000 cm2 begehbare Fläche aufweisen, wobei jedem Tier ab einem Alter von 6 Wochen eine Fläche von mindestens 450 cm2 zur Verfügung stehen muss. Das Gehege muss auf jeder Haltungsebene mindestens 40 cm hoch sein. Ausgenommen sind die Bereiche unter Aufstiegshilfen in die nächste Ebene, sofern diese vollständig begehbar sind. Mindestens 45% der Fläche müssen mit einem geschlossenen Boden und Einstreu (zB Spreu, Sägemehl) ausgeführt sein. Die Einstreu muss durch geeignete Maßnahmen trocken und sauber gehalten werden. Bei der Verwendung von Gitterböden sind Gitter mit einer Maschenweite von 12mm x 12mm für erwachsene Japanwachteln bzw. von 8 mm x 8 mm für Küken zu verwenden. Der Gitteranteil des Bodens darf maximal 55% betragen. In jedem Japanwachtelgehege müssen Futter- und Tränkevorrichtungen, Unterschlupf, Staubbademöglichkeit und für Legehennen die Möglichkeit zu einer ungestörten Eiablage gegeben sein. Als Rückzugsmöglichkeit ist ein Unterschlupf einzurichten. Bei zweietagigen Systemen kann die untere Ebene als Unterschlupf angerechnet werden, wenn die obere Etage einen planen, undurchlässigen Boden aufweist. Picksteine oder ähnliche Materialien, die dazu geeignet sind, den Schnabel abzuwetzen, müssen den Tieren angeboten werden. |
 
-| 7.2. | Übergangsbestimmung für die Haltung von Legehennen in Alternativsystemen |
+| 2. STALLKLIMA, LICHT |
 
-| Die Bestimmungen der Punkte 4.1., 4.4., 4.5.1. und 4.5.2. (letzter Anstrich) gelten für alle ab dem 01.01.2002 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 01.01.2007 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
+| Japanwachteln brauchen Schutz vor extremen Temperaturen, Nässe und Wind. Räume, in denen Tiere gehalten werden, müssen so gebaut, betrieben und belüftet werden, dass ein den Ansprüchen der Tiere angemessenes Klima erreicht wird. Bei Neu- und Umbauten muss der Wachtelstall durch natürliches Tageslicht beleuchtet sein. Die Beleuchtungsstärke muss im Bereich der Tiere mindestens 20 Lux betragen, wobei auf eine „flimmerfreie“ Beleuchtung zu achten ist. Die Lichtphase darf nicht künstlich auf über 16 Stunden pro Tag ausgedehnt werden. Intermittierende Lichtprogramme sind unzulässig. Die Staubbelastung im Wachtelstall muss durch gute Belüftung und regelmäßige Reinigung tief gehalten werden. |
 
-| 7.3. | Übergangsbestimmung für die Käfighaltung von Legehennen |
+| 3. ERNÄHRUNG |
 
-| 7.3.1. | Übergangsfrist für bestehende ausgestaltete Käfiganlagen |
+| Das Futter kann mit frischem Gras, Salat, Äpfeln, Bananen und dergleichen angereichert werden. Wachteln müssen ständig Gelegenheit haben, Wasser aufzunehmen. |
 
-| 7.3.1.1. | Anlagen und Haltungseinrichtungen für die Haltung von Legehennen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, die vor dem In-Kraft-Treten des Tierschutzgesetzes gebaut und in Betrieb genommen wurden, dürfen bis zum Ablauf von 15 Jahren ab der ersten Inbetriebnahme weiter betrieben werden, wenn die Bestimmungen des Punktes 6.3.2.2 eingehalten werden. Vor dem In-Kraft-Treten des Tierschutzgesetzes gebaute und in Betrieb genommene Anlagen und Haltungseinrichtungen zur Käfighaltung von Legehennen, die bei der dem In-Kraft-Treten des Tierschutzgesetzes folgenden nächstmöglichen Einstallung den Bestimmungen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen entsprechen, gelten als bestehende ausgestaltete Käfiganlagen. |
+| 4. BETREUUNG |
 
-| 7.3.1.2. | Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
+| Unverträgliche Tiere dürfen nicht in der gleichen Gruppe gehalten werden. |
 
-| Stalleinrichtung | Mindestausmaß/Mindestanzahl |
+| 8. | ÜBERGANGSBESTIMMUNGEN |
 
-| Fütterung |
+| 8.1. | Übergangsbestimmung für die Aufzucht von Küken und Junghennen Bei zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes bestehenden Anlagen und Haltungseinrichtungen ist bei den Maßen gemäß Punkt 3.2. die lichte Höhe nicht zu berücksichtigen. Die Bestimmung des Punktes 3.1., erster Absatz, gelten für alle ab dem 1.1.2023 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 1.1.2031 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
 
-| Fressplatzlänge am Trog oder Band | 12,00 cm/Tier |
+| 8.2. | Übergangsbestimmung für die Käfighaltung von Zuchttieren Die Bestimmungen des Punktes 4.1., erster Absatz, gelten für alle ab dem 1.1.2023 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 1.1.2031 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
 
-| Tränken |
+| 8.3. | Übergangsbestimmung für die Haltung von Legehennen und Zuchttieren in Alternativsystemen Mit Ablauf des 31.12.2030 tritt die Bestimmung des Punktes 4.6.1. in der Fassung BGBl. II Nr. 296/2022 außer Kraft. Die Bestimmung des Punktes 4.6.2. in der Fassung BGBl. II Nr. 296/2022 gilt ab dem 1.1.2031. |
 
-| Trinknippel, Tränknäpfe | 1/15 Tiere, mindestens jedoch 2/Käfig |
-
-| Tränkrinnenseite | durchgehend |
-
-| Sitzstangenlänge | 15,00 cm/Tier |
-
-| Nest | 1/Käfig |
-
-| Material zum Scharren und Picken Die Käfige müssen mit geeignetem Material zum Scharren und Picken (wie zB Einstreu) ausgestattet sein. – Käfiganordnung – die Gänge zwischen den Käfigreihen müssen mindestens 90,00 cm breit sein, – der Abstand zwischen dem Boden des Gebäudes und den unteren Käfigreihen muss mindestens 35,00 cm betragen. – Käfige sind mit geeigneten Vorrichtungen zum Kürzen der Krallen auszustatten. – Form und Größe von Käfigöffnungen müssen es ermöglichen, ein ausgewachsenes Tier herauszunehmen, ohne dass es unnötig leidet oder verletzt wird. Die Käfighöhe muss an jeder Stelle außerhalb der nutzbaren Fläche mindestens 20,00 cm betragen. Die Käfigfläche muss mindestens betragen: – 750,00 cm2/Tier, davon mindestens 600,00 cm2 nutzbare Fläche, – 2000,00 cm2/Käfig. |
+| 8.4. | Übergangsbestimmung für die Haltung von Japanwachteln Die Bestimmungen des Punktes 7.1. gelten für alle ab dem 1.1.2023 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 1.1.2031 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
