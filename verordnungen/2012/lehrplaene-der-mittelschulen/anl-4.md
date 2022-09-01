@@ -46,6 +46,8 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Mathematik | 10-20 |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
+
 | Biologie und Umweltkunde | 5,5-12 |
 
 | Chemie | 1,5-4 |
@@ -64,11 +66,9 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
 
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*11) |
-
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-| Gesamtwochenstundenzahl | 30-34 | 31-35 | 32-36 | 33-37 | 130-137 |
+| Gesamtwochenstundenzahl | 31-35 | 32-36 | 33-37 | 34-38 | 134-141 |
 
 Freigegenstände und unverbindliche Übungen wie Anlage 1.
 
@@ -86,7 +86,7 @@ _________________________
 
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindliche vorzulegen.
 
-- *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 38, BGBl. II Nr. 267/2022)
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -108,6 +108,8 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -126,9 +128,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*11) |
-
-| Gesamtwochenstundenzahl | 32 | 34 | 34-35 | 36-37 | 137 |
+| Gesamtwochenstundenzahl | 33 | 35 | 35-36 | 37-38 | 141 |
 
 Freigegenstände und unverbindliche Übungen wie Anlage 1.
 
@@ -144,7 +144,7 @@ ___________________________
 
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindlich vorzulegen.
 
-- *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 41, BGBl. II Nr. 267/2022)
 
 _______________________________________________________________
 

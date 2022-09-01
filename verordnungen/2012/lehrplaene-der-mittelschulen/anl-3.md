@@ -46,6 +46,8 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Mathematik | 10-20 |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
+
 | Biologie und Umweltkunde | 5,5-12 |
 
 | Chemie | 1,5-4 |
@@ -64,11 +66,9 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
 
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*5) |
-
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-| Gesamtwochenstundenzahl | 29-33 | 30-34 | 31-35 | 32-36 | 127-131 |
+| Gesamtwochenstundenzahl | 30-34 | 31-35 | 32-36 | 33-37 | 131-135 |
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 
@@ -82,7 +82,7 @@ _________________________
 
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
-- *5) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote *5) aufgehoben durch Art. 1 Z 32, BGBl. II Nr. 267/2022)
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -104,6 +104,8 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 
 | Chemie | - | - | - | 2 | 2 |
@@ -122,9 +124,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*7) |
-
-| Gesamtwochenstundenzahl | 32 | 33 | 33 | 33 | 131 |
+| Gesamtwochenstundenzahl | 33 | 34 | 34 | 34 | 135 |
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 
@@ -136,7 +136,7 @@ ___________________________
 
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 
-- *7) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote *7) aufgehoben durch Art. 1 Z 35, BGBl. II Nr. 267/2022)
 
 ___________________________________
 

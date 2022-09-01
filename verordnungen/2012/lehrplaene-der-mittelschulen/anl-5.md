@@ -48,6 +48,8 @@ Siehe Anlage 1.
 
 | Mathematik | 10-20 |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
+
 | Biologie und Umweltkunde | 5,5-12 |
 
 | Chemie | 1,5-4 |
@@ -66,11 +68,9 @@ Siehe Anlage 1.
 
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
 
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*9) |
-
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-| Gesamtwochenstundenzahl | 26-30 | 28-32 | 28-32 | 30-34 | 120 |
+| Gesamtwochenstundenzahl | 27-31 | 29-33 | 29-33 | 31-35 | 124 |
 
 ### Freigegenstände und unverbindliche Übungen:
 
@@ -102,6 +102,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 1 | 2 | 1 | 6 |
 
 | Chemie | - | - | - | 2 | 2 |
@@ -120,9 +122,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
-
-| Gesamtwochenstundenzahl | 29 | 30 | 30-31 | 30-32 | 120 |
+| Gesamtwochenstundenzahl | 30 | 31 | 31-32 | 31-33 | 124 |
 
   - b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
 
@@ -146,6 +146,8 @@ Wie in Ziffer 2.
 
 | Geometrisches Zeichnen | - | - | - | 2 | 2 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 2 | 1 | 7 |
 
 | Chemie | - | - | 1 | 2 | 3 |
@@ -164,9 +166,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
-
-| Gesamtwochenstundenzahl | 28 | 29 | 30-31 | 32-33 | 120 |
+| Gesamtwochenstundenzahl | 29 | 30 | 31-32 | 33-34 | 124 |
 
   - c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
 
@@ -188,6 +188,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -206,9 +208,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-
-| Gesamtwochenstundenzahl | 28 | 28 | 31-32 | 32-33 | 120 |
+| Gesamtwochenstundenzahl | 29 | 29 | 32-33 | 33-34 | 124 |
 
   - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 
@@ -230,6 +230,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -248,9 +250,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-
-| Gesamtwochenstundenzahl | 29 | 30 | 29-30 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 30 | 31 | 30-31 | 32-33 | 124 |
 
   - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 
@@ -272,6 +272,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 1 | 2 | 1 | 6 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -290,9 +292,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-
-| Gesamtwochenstundenzahl | 29 | 29 | 30-31 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 30 | 30 | 31-32 | 32-33 | 124 |
 
 Beim Erlernen einer Volksgruppensprache können — anders als beim Erlernen einer Fremdsprache — besonders die lokalen Ressourcen genützt werden. Dies gelingt insbesondere im Rahmen von Projekten und Kooperationen mit außerschulischen Bereichen (zB Großeltern, Eltern, Vereine, Dorf, Stadtviertel, Wirtschaft …). Die dafür notwendigen Voraussetzungen schafft eine moderne, als „Community Education“ bezeichnete Pädagogik.
 
@@ -386,9 +386,7 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 
 - *8) Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch
 
-- *9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
-
-- *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnoten *9) *10) aufgehoben durch Art. 1 Z 61, BGBl. II Nr. 267/2022)
 
 - i) Bemerkungen zu den Stundentafeln:
 
