@@ -292,7 +292,7 @@ Praktika können im Inland und auch im Ausland durchgeführt werden. Bei Ausland
 
 ### 1. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 299/2016 in der geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 
 ### 2. Evangelischer Religionsunterricht
 
