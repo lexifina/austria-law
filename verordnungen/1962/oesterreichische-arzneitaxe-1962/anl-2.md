@@ -366,7 +366,7 @@
 
 | Cayennepfeffer (pulv.) | 10 | 39 |
 
-| Cayennepfefferdickextr./Eingest. Aceton | 1 | 176 |
+| Cayennepfefferdickextr./Eingest. Aceton | 1 | 197 |
 
 | Cayennepfeffertinktur / Eingestellte | 10 | 163 |
 
