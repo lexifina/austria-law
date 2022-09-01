@@ -653,3 +653,259 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | „k“ | keine besondere Sprachförderung in Deutsch |
 
 | „-“ | Es liegen keine Informationen über den Besuch einer besonderen Sprachförderung vor |
+
+## Teil II
+
+### Daten der Bildungsdirektorinnen oder der Bildungsdirektoren für die Gesamtevidenz der Schülerinnen und Schüler
+
+1. Definitionen, Verweise, Begriffsbestimmungen:
+
+1.1 Definition der Schnittstellen zwischen den Datenbasen der Bildungsdirektorinnen und Bildungsdirektoren gemäß § 5 Abs. 3 und 4 BilDokG 2020 und der Gesamtevidenz: Als Schnittstelle für die Datenübermittlung fungiert eine XML-Datei im Zeichensatzformat UTF8, Datumsfelder sind im Format JJJJ-MM-TT abzuspeichern. Die Datei beginnt mit der Zeichenfolge ?xml version=„1.0“ encoding=„UTF-8“?.
+
+Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines der von der Bundesanstalt „Statistik Österreich“ vorgegebenen Formate zu verwenden.
+
+1.2 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchOG“ = Schulorganisationsgesetz, BGBl. Nr. 242/1962, „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „SchPflG“ = Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
+
+2. Das Wurzel-Element bildungsdokumentation muss genau einmal pro Datenübermittlung vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| xmlns | mit dem Wert „bildungsdokumentation_schulpflichtige“ |
+
+| meldedatum | mit dem Datum dieser Meldung |
+
+| meldeart | mit „n“ für eine Neumeldung zu diesem Meldedurchgang (standard, überschreibt alle allfälligen bisherigen Meldungen dieser Schulbehörde zu diesem Meldedurchgang) |
+
+| mit „e“ für die Ergänzung zusätzlicher Informationen dieser Schulbehörde |
+
+| absender | mit der (Behörden-)Kennzahl des Absenders |
+
+3. Das Element schulbehoerde ist ein Kind-Element von „bildungsdokumentation“, muss einmal pro Datenmeldung vorhanden sein und weist folgendes Attribut auf:
+
+| Attribut | Wert |
+
+| skz | mit der Kennzahl der Schulbehörde, für die diese Meldung erfolgt (gemäß dem von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnis der Schulbehörden) |
+
+4. Das Element schulpflichtige ist ein Kind-Element von „schulbehoerde“, muss für jede Schulpflichtige oder jeden Schulpflichtigen, die bzw. der die Schulpflicht gemäß § 11, § 13, § 15 oder § 23 SchPflG erfüllt, einmal vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| vbPKBF | mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Bildung und Forschung der oder des Schulpflichtigen gemäß § 9 E-GovG (wenn verfügbar) |
+
+| vbPKAS | mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik der oder des Schulpflichtigen gemäß § 9 E-GovG (wenn verfügbar) |
+
+| svnr | bis zur Ausstattung mit bPK mit der Sozialversicherungsnummer der oder des Schulpflichtigen (wenn verfügbar) |
+
+| ersatz | mit der Ersatzkennung für die oder den Schulpflichtigen, wenn die bereichsspezifischen Personenkennzeichen nicht verfügbar sind bzw. bis zur Ausstattung mit bPK, wenn die Sozialversicherungsnummer („svnr“) nicht verfügbar ist |
+
+| gebdat | mit dem Geburtsdatum der oder des Schulpflichtigen |
+
+| geschlecht | mit dem Geschlecht der oder des Schulpflichtigen („m“ für männlich, „w“ für weiblich, „x“ für divers, „o“ für offen, „i“ für inter und „k“, wenn von jeglicher Geschlechtsangabe abgesehen wurde) |
+
+| staat | mit der Staatsangehörigkeit der oder des Schulpflichtigen (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes) |
+
+| erstsprache1 | mit der (ersten) Angabe zu der Sprache bzw. den Sprachen der Schülerin oder des Schülers, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprache(n)“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+
+| erstsprache2 | mit der (gegebenenfalls) zweiten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+
+| erstsprache3 | mit der (gegebenenfalls) dritten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+
+| alltagsprache1 | mit der (ersten) Angabe über die im Alltag regelmäßig gebrauchte(n) Sprache(n) der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+
+| alltagsprache2 | mit der (gegebenenfalls) zweiten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+
+| alltagsprache3 | mit der (gegebenenfalls) dritten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+
+| spf | mit der Angabe, ob ein sonderpädagogischer Förderbedarf bescheidmäßig festgestellt ist („f“) bzw. bei noch laufenden Verfahren („v“), sonst „n“ |
+
+| integr-berufsausb | mit der Angabe, ob eine Inanspruchnahme einer Ausbildung gem. § 8b Abs. 1 oder 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, vorliegt, sonst „n“. Angabe „v“ für die „verlängerte Lehre“ und „t“ für die „Teilqualifikation“ |
+
+| plz | mit der Postleitzahl der Heimatadresse der oder des Schulpflichtigen, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes |
+
+| ort | mit der Bezeichnung des Ortes der Heimatadresse der oder des Schulpflichtigen |
+
+| zusatzort | mit der Kennung „j“, wenn eine zusätzliche Wohnadresse am Bildungsort besteht, sonst „n“ |
+
+| matrikel | für ein von der Bildungsdirektion zu vergebendes bildungseinrichtungsspezifisches Personenkennzeichen |
+
+| eingeschult | mit der Angabe des Kalenderjahres, in dem die oder der Schulpflichtige in die erste Schulstufe bzw. als Schulpflichtige oder Schulpflichtiger in die Vorschulstufe eintrat (gegebenenfalls gemäß Rückrechnung nach dem SchPflG, zB bei Zuzug aus dem Ausland) |
+
+5. Das Element ausbildung ist ein Kind-Element von „schulpflichtige“, muss pro Schulpflichtiger oder Schulpflichtigen und Datenmeldung einmal bzw. bei Wechsel der Ausbildung, in welcher die Schulpflicht ersatzweise erfüllt wird, zweimal vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| beginn | mit dem Datum des Beginns der laufenden bzw. – wenn beendet – letzten Ausbildung |
+
+| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+
+| stand | mit der Information über den gegenwärtigen Stand dieser Ausbildung mit folgenden Ausprägungen: |
+
+| „ag“ | erfolgreich abgeschlossene Volksschule mit Erfüllung der Voraussetzung zur Aufnahme in die 1. Klasse einer allgemein bildenden höheren Schule ohne Aufnahmsprüfung (§ 40 Abs. 1 SchOG) |
+
+| „ah“ | erfolgreich abgeschlossene Mittelschule mit Erfüllung der Voraussetzung zur Aufnahme in die 5. Klasse einer allgemeinbildenden höheren Schule (§ 40 Abs. 3 Z 1 SchOG) bzw. in den I. Jahrgang einer berufsbildenden höheren Schule (§ 68 Abs. 1 Z 1 SchOG) ohne Aufnahmsprüfung |
+
+| „al“ | erfolgreich abgeschlossener Berufsschulbesuch |
+
+| „am“ | erfolgreich abgeschlossene Mittelschule mit Erfüllung der Voraussetzung zur Aufnahme in die 1. Klasse einer mindestens dreijährigen berufsbildenden mittleren Schule (§ 55 Abs. 1a SchOG) ohne Aufnahmsprüfung |
+
+| „an“ | erfolgreich abgeschlossene Mittelschule, jedoch ohne Erfüllung der Voraussetzung zur Aufnahme in die 1. Klasse einer mindestens dreijährigen berufsbildenden mittleren Schule (§ 55 Abs. 1a SchOG) ohne Aufnahmsprüfung |
+
+| „ao“ | erfolgreich abgeschlossene Sonderschule oder sonstige allgemein bildende Pflichtschule (Berufsvorbereitungsjahr, Oberstufe der Volksschule, zur Erfüllung der allgemeinen Schulpflicht geeignete Statutschule usw.) |
+
+| „at“ | erfolgreich abgeschlossene Polytechnische Schule |
+
+| „av“ | erfolgreich abgeschlossene Volksschule, jedoch ohne Erfüllung der Voraussetzung zur Aufnahme in die 1. Klasse einer allgemein bildenden höheren Schule ohne Aufnahmsprüfung |
+
+| „ay“ | erfolgreich abgeschlossener Vorbereitungslehrgang bzw. erfolgreich abgeschlossene Übergangsstufe zum Oberstufenrealgymnasium oder Aufbaugymnasium und realgymnasium |
+
+| „az“ | erfolgreich abgeschlossene weiterführende Ausbildung ohne abschließende Prüfung (dh. mit positivem Abschlusszeugnis) |
+
+| „bh“ | nicht erfolgreiche Beendigung der Mittelschule (dh. ohne Abschluss der Mittelschule) |
+
+| „bo“ | nicht erfolgreiche Beendigung einer Sonderschule oder anderen allgemein bildenden Pflichtschule |
+
+| „bt“ | nicht erfolgreiche Beendigung der Polytechnischen Schule |
+
+| „bz“ | sonstige nicht erfolgreiche Beendigung der Ausbildung |
+
+| „es“ | Beendigung der ersatzweisen Erfüllung der Schulpflicht per Ende des Schuljahres durch Wechsel in eine zur Erfüllung der Schulpflicht geeignete öffentliche Schule oder Privatschule mit Öffentlichkeitsrecht |
+
+| „eu“ | Beendigung der ersatzweisen Erfüllung der Schulpflicht während des Unterrichtsjahres durch Wechsel in eine zur Erfüllung der Schulpflicht geeignete öffentliche Schule oder Privatschule mit Öffentlichkeitsrecht |
+
+| „ex“ | Beendigung der ersatzweisen Erfüllung der Schulpflicht infolge des Erreichens des Endes der Schulpflicht |
+
+| „fx“ | Fortsetzung der Erfüllung der Schulpflicht ohne Besuch einer zur Erfüllung der Schulpflicht geeigneten inländischen öffentlichen Schule bzw. Privatschule mit Öffentlichkeitsrecht |
+
+| „nx“ | Neueinstieg in die ersatzweise Erfüllung der Schulpflicht bzw. Wechsel in diese Ausbildung ohne Besuch einer zur Erfüllung der Schulpflicht geeigneten inländischen öffentlichen Schule bzw. Privatschule mit Öffentlichkeitsrecht |
+
+| ende | mit dem Datum der Beendigung dieser Ausbildung bzw. der ersatzweisen Erfüllung der Schulpflicht (wenn zutreffend, dh. das Merkmal in „stand“ beginnt mit „a“, „b“ oder „e“) |
+
+6. Das Element schulpflichtersatz ist ein Kind-Element von „ausbildung“, muss genau einmal pro laufender Ausbildung (dh. der Wert des Attributes „stand“ in Z 5 beginnt mit „f“ oder „n“) vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| schuljahr | mit der Angabe des laufenden Schuljahres |
+
+| klasse | wenn vorhanden, mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit ist hier „1ext“ einzugeben. |
+
+| schulstufe | mit der von der oder dem Schulpflichtigen besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+
+| sfkz | mit der Schulformkennzahl für die besuchte Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei |
+
+| status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
+
+| „o“ | für ordentliche Schülerinnen und Schüler |
+
+| „a“ | für der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler wegen mangelnder Kenntnis der Unterrichtssprache nicht zulässig ist (§ 4 Abs. 2 lit. a SchUG) |
+
+| „b“ | für der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler aus dem Grund der Ablegung einer Einstufungsprüfung nicht zulässig ist (§ 4 Abs. 2 lit. b SchUG) |
+
+| „c“ | für nicht der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler wegen mangelnder Kenntnis der Unterrichtssprache nicht zulässig ist (§ 3 Abs. 1 SchUG) |
+
+| „d“ | für nicht der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler aus anderen Gründen nicht zulässig ist |
+
+| ersatzart | mit der Angabe, auf welche Art die Schulpflicht ersatzweise erfüllt wird: |
+
+| „a“ | Besuch einer öffentlichen oder dieser gleichzuhaltenden Schule im Ausland (§ 13 Schulpflichtgesetz 1985) |
+
+| „b“ | Befreiung vom Schulbesuch (§ 15 Schulpflichtgesetz 1985) |
+
+| „h“ | Teilnahme an einem gleichwertigen häuslichen Unterricht (§ 11 Abs. 2 Schulpflichtgesetz 1985) |
+
+| „l“ | Befreiung vom Besuch der Berufsschule, wenn dies alle Unterrichtsfächer des aktuellen Lehrjahres betrifft (§ 23 Schulpflichtgesetz 1985) |
+
+| „o“ | Teilnahme an einem gleichwertigen Unterricht an einer Privatschule ohne Öffentlichkeitsrecht (§ 11 Abs. 1 Schulpflichtgesetz 1985) |
+
+| seit | mit dem Datum, seit wann die oder der Schulpflichtige vom regulären Schulbesuch befreit ist |
+
+7. Das Element schulerfolg ist ein Kind-Element von „ausbildung“, muss genau einmal pro Ausbildung einer oder eines Schulpflichtigen vorhanden sein, wenn diese Ausbildung nicht erst im aktuellen Schuljahr begonnen wurde (dh. der Wert des Attributes „stand“ in Z 5 beginnt nicht mit „n“) und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| schuljahr | mit der Angabe des abgelaufenen Schuljahres, auf das sich diese Schulerfolgsmeldung bezieht |
+
+| klasse | wenn vorhanden, mit der (schulüblichen) Bezeichnung der zuletzt besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. -semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit ist hier „1ext“ einzugeben. |
+
+| schulstufe | Mit der von der oder dem Schulpflichtigen in diesem Ausbildungsdurchgang besuchten Schulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+
+| sfkz | mit der Schulformkennzahl für diese Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei |
+
+| status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
+
+| „o“ | für ordentliche Schülerinnen und Schüler |
+
+| „a“ | für der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler wegen mangelnder Kenntnis der Unterrichtssprache nicht zulässig ist (§ 4 Abs. 2 lit. a SchUG) |
+
+| „b“ | für der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler aus dem Grund der Ablegung einer Einstufungsprüfung nicht zulässig ist (§ 4 Abs. 2 lit. b SchUG) |
+
+| „c“ | für nicht der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler wegen mangelnder Kenntnis der Unterrichtssprache nicht zulässig ist (§ 3 Abs. 1 SchUG) |
+
+| „d“ | für nicht der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler aus anderen Gründen nicht zulässig ist |
+
+| jahreserfolg | mit dem Ergebnis der Prüfung über den zureichenden Erfolg der Teilnahme an einem gleichwertigen Unterricht im abgelaufenen Schuljahr in folgender Ausprägung: |
+
+| „c“ | für den Fall, dass von einer Prüfung gemäß § 11 Abs. 4 SchPflG abzusehen war, da auch Schülerinnen und Schüler öffentlicher oder diesen gleichzuhaltenden Schulen in der entsprechenden Ausbildung am Ende des Schuljahres nicht beurteilt werden (§ 11 Abs. 4 zweiter Halbsatz SchPflG) |
+
+| „d“ | für den Fall, dass von einer Prüfung gemäß § 11 Abs. 4 SchPflG abzusehen war, da der zureichende Erfolg durch die Vorlage von Zeugnissen öffentlicher oder diesen gleichzuhaltenden Schulen glaubhaft gemacht wurde (§ 13 Abs. 3 zweiter Satz SchPflG) |
+
+| „i“ | für den Fall, dass von einer Prüfung gemäß § 11 Abs. 4 SchPflG abzusehen war, da die oder der Schulpflichtige bereits während des Unterrichtsjahres in eine zur Erfüllung der Schulpflicht geeignete öffentliche Schule oder Privatschule mit Öffentlichkeitsrecht übergetreten ist |
+
+| „j“ | für den Fall, dass das schulpflichtige Kind vom Schulbesuch befreit war (§ 15 SchPflG) |
+
+| „n“ | für den Fall, dass der vorgesehene Nachweis des zureichenden Erfolgs der Teilnahme an einem gleichwertigen Unterricht nicht erbracht wurde (§ 11 Abs. 4 zweiter Satz SchPflG) |
+
+| „p“ | für den Fall, dass der Nachweis des zureichenden Erfolgs der Teilnahme an einem gleichwertigen Unterricht erbracht wurde (§ 11 Abs. 4 erster Halbsatz SchPflG) |
+
+| „q“ | für den Fall, dass die Befreiung vom Besuch der Berufsschule ohne Verpflichtung zur Ablegung von Prüfungen erfolgte (§ 23 SchPflG) |
+
+8. Das Element schulpflichtverletzung ist ein Kind-Element von „schulerfolg“, muss für jede Schülerin oder für jeden Schüler, die oder der im abgelaufenen Schuljahr die allgemeine Schulpflicht noch nicht erfüllt bzw. für die oder den Berufsschulpflicht bestanden hatte, einmal vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| unentsch-tage-vorjahr | mit der Anzahl der unentschuldigten Fehltage im abgelaufenen Schuljahr (bei keinem unentschuldigten Fehltag ist hier „0“ anzugeben) |
+
+| verwarnungen-vorjahr | mit der Anzahl der Verwarnungen für unentschuldigte Fehltage im abgelaufenen Schuljahr (bei keiner Verwarnung ist hier „0“ anzugeben) |
+
+| strafanz-vorjahr | mit der Anzahl der seitens der Schule erstatteten Strafanzeigen wegen Schulpflichtverletzung im abgelaufenen Schuljahr (bei keiner Erstattung ist hier „0“ anzugeben) |
+
+9. Das Element bildungsverlauf-vor-schulpflicht ist ein Kind-Element von „schulpflichtige“, muss mindestens einmal pro Schülerin oder Schüler der Primarstufe vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| kindergartenjahre | mit der Angabe, wie viele Kindergartenjahre eine elementarpädagogische Bildungseinrichtung vor Beginn der allgemeinen Schulpflicht besucht wurde, in folgender Ausprägung: |
+
+| „0“ | Kein Besuch einer elementarpädagogischen Bildungseinrichtung vor Beginn der allgemeinen Schulpflicht |
+
+| „1“ | Besuch einer elementarpädagogischen Bildungseinrichtung während eines Kindergartenjahrs unmittelbar vor Beginn der allgemeinen Schulpflicht |
+
+| „2“ | Besuch einer elementarpädagogischen Bildungseinrichtung während zweier Kindergartenjahre unmittelbar vor Beginn der allgemeinen Schulpflicht |
+
+| „3“ | Besuch einer elementarpädagogischen Bildungseinrichtung während drei Kindergartenjahren unmittelbar vor Beginn der allgemeinen Schulpflicht |
+
+| „4“ | Besuch einer elementarpädagogischen Bildungseinrichtung während vier Kindergartenjahren unmittelbar vor Beginn der allgemeinen Schulpflicht |
+
+| „5“ | Besuch einer elementarpädagogischen Bildungseinrichtung während fünf Kindergartenjahren unmittelbar vor Beginn der allgemeinen Schulpflicht |
+
+| „9“ | Keine Information über den Besuch einer elementarpädagogischen Bildungseinrichtung vorhanden |
+
+10. Das Element elementarbildungsdetails ist ein Kind-Element von „bildungsverlauf-vor-schulpflicht“, muss einmal pro besuchtem Kindergartenjahr in einer elementarpädagogischen Einrichtung (Eingabe „1“ bis “5 im Feld „kindergartenjahre“) vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| kindergartenjahr | mit der Angabe des betreffenden Kindergartenjahres in einer elementarpädagogischen Einrichtung |
+
+| monate | mit der Angabe, wie viele Monate im betreffenden Kindergartenjahr ein Besuch der elementarpädagogischen Einrichtung erfolgte (liegen keine Informationen über die Dauer in Monaten vor, so ist hier „-“ anzugeben) |
+
+| ausmass | Mit der Angabe des durchschnittlichen Stundenausmaßes pro Woche des Besuchs der elementarpädagogischen Einrichtung im betreffenden Kindergartenjahr (liegen keine Informationen über das Ausmaß vor, so ist hier „-“ anzugeben) |
+
+| sprachfoerderung | mit der Angabe, in welchem Ausmaß im genannten Kindergartenjahr eine besondere Sprachförderung in Deutsch erfolgte, in folgenden Ausprägungen: |
+
+| „e“ | durchschnittlich einmal pro Woche |
+
+| „z“ | durchschnittlich zweimal pro Woche |
+
+| „n“ | durchschnittlich dreimal oder öfter pro Woche |
+
+| „k“ | keine besondere Sprachförderung in Deutsch |
+
+| „-“ | Es liegen keine Informationen über den Besuch einer besonderen Sprachförderung vor |
