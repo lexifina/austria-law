@@ -412,7 +412,7 @@ Der Lehrplan eröffnet besonders gekennzeichnete Freiräume, für deren Nutzung 
 
 Im Rahmen der Schulautonomie können Freigegenstände bzw. unverbindliche Übungen in Pflichtgegenstände umgewandelt werden. Soweit schulautonom Unterrichtsgegenstände eingeführt werden, die in diesem Lehrplan nicht enthalten sind, müssen die schulautonomen Lehrplanbestimmungen neben Lehrstoffumschreibungen auch Bildungs- und Lehraufgaben und didaktische Grundsätze enthalten.
 
-Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht, sind jedenfalls die Lehrstoffe und gegebenenfalls die Bildungs- und Lehraufgabe sowie die Didaktischen Grundsätze entsprechend zu ergänzen. Das gilt nicht für die verbindliche Übung Digitale Grundbildung. Bei einer schulautonomen Erhöhung auf 3 oder auf 4 Wochenstunden ist nach den im Lehrplan enthaltenen schulautonomen Vertiefungslehrstoffen zu unterrichten.
+Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht, sind jedenfalls die Lehrstoffe und gegebenenfalls die Bildungs- und Lehraufgabe sowie die Didaktischen Grundsätze entsprechend zu ergänzen.
 
 ### Bei der Festlegung schulautonomer Lehrplanbestimmungen ist auf Folgendes zu achten:
 
@@ -640,6 +640,8 @@ An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereic
 
 | Mathematik | 10 – 20 |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4 – 11 |
+
 | Biologie und Umweltkunde | 5,5 – 12 |
 
 | Chemie | 1,5 – 4 |
@@ -658,11 +660,9 @@ An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereic
 
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2 – 4 *3) |
 
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*9) |
-
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0 – 4 |
 
-| Gesamtwochenstundenzahl | 26-30 | 28-32 | 28-32 | 30-34 | 120 |
+| Gesamtwochenstundenzahl | 27-31 | 29-33 | 29-33 | 31-35 | 124 |
 
 ### Freigegenstände und unverbindliche Übungen:
 
@@ -694,6 +694,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 2 | 1 | 7 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -712,9 +714,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | X | x | – | x*10) |
-
-| Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
 
   - b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
 
@@ -736,6 +736,8 @@ Wie in Ziffer 2.
 
 | Geometrisches Zeichnen | – | – | – | 2 | 2 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 
 | Chemie | – | – | 1 | 2 | 3 |
@@ -754,9 +756,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-
-| Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
 
   - c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
 
@@ -776,6 +776,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -792,11 +794,9 @@ Wie in Ziffer 2.
 
 | Ernährung und Haushalt | – | 1 | 2 | – | 3 |
 
-| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
-
 | Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
-| Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
 
   - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 
@@ -816,6 +816,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 1 | 1 | 6 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -834,9 +836,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-
-| Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
 
   - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 
@@ -856,6 +856,8 @@ Wie in Ziffer 2.
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 
 | Chemie | – | – | – | 2 | 2 |
@@ -874,9 +876,7 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-
-| Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
 
   - f) Freigegenstände und unverbindliche Übungen:
 
@@ -970,9 +970,7 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 
 - *8) Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch
 
-- *9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
-
-- *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnoten *9) und *10) aufgehoben durch Art. 1 Z 21, BGBl. II Nr. 267/2022)
 
   - i) Bemerkungen zu den Stundentafeln:
 
@@ -3206,6 +3204,408 @@ Modellierungsvorgänge; Annäherung im Rahmen geeigneter 3D-Systeme.
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
+## DIGITALE GRUNDBILDUNG
+
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
+
+Die Folgen der Digitalisierung prägen wesentlich Selbstbilder, Lebenswelt, Kommunikation, Kultur, Weltverständnis und Gesellschaft, Arbeitswelt, Wirtschaft, Produktion und Technik. Ziele der Digitalen Grundbildung sind die Förderung von Medienkompetenz, Anwendungskompetenzen und informatischen Kompetenzen, um Orientierung und mündiges Handeln im 21. Jahrhundert zu ermöglichen.
+
+Unsere komplexe, von Medien, Algorithmen und digitalen Technologien durchdrungene Welt lässt sich an ausgewählten Beispielen (mit entsprechenden Phänomenen, Strukturen, Funktionen und Problemstellungen) konkretisieren und im Unterrichtsgegenstand Digitale Grundbildung mit Aspekten aus der informatischen Bildung und Medienbildung erarbeiten. Solche Beispiele aus der digitalen und technisierten Welt kann man in ihrer Beschaffenheit und Funktionalität als digitale Artefakte bezeichnen. Diese weisen technologisch-mediale, gesellschaftlich-kulturelle und interaktionsspezifische Bezüge auf. Durch die multiperspektivische Bearbeitung von Beispielen sollen Kompetenzen entwickelt werden, um digitale Artefakte zu erkunden, kritisch zu hinterfragen, verantwortungsvoll zu nutzen und zu gestalten. Dabei ist eines der Ziele ein sicherer Umgang mit Medien und digitalen Technologien im Sinne des Kinderschutzes.
+
+Die Digitale Grundbildung bietet vielfache Möglichkeiten zum fächerverbindenden Unterricht, unter der besonderen Berücksichtigung der Schnittstellen von der digitalen zur analogen Welt. Lehrende sind angehalten, unmittelbare Konsequenzen der Digitalisierung für Wissen und Bildung zu berücksichtigen sowie aktuelle Themen und Entwicklungen kritisch und reflektiert aufzugreifen.
+
+### Didaktische Grundsätze (1. bis 4. Klasse):
+
+Zur Umsetzung der Digitalen Grundbildung bieten sich didaktische Konzepte und Prozesse an, die einen ganzheitlichen Zugang zu digitalen Artefakten gewährleisten. Dazu gehören ko-konstruktive, erfahrungs-, gestaltungs- sowie reflexions- und problemlösungsorientierte Methoden wie Critical Thinking (kritisches Denken: vernünftiges reflektierendes Denken), Design Thinking (iterative Methode für die Lösung von komplexen Problemen und die Entwicklung neuer Ideen), forschendes Lernen und Playful Learning (spielerisches Lernen angelehnt an die Art und Weise, wie Kleinkinder die Welt entdecken). Digitale Grundbildung erfordert fächerverbindende und fächerübergreifende Arbeitsformen. Die folgenden Bereiche sind dabei in ausgewogener, kreativer und integrativer Weise miteinander zu verknüpfen:
+
+  - – Medienbildung umfasst die Beschäftigung mit der Entstehung, Entwicklung und Zukunft digitaler Medienkonstellationen. Reflexion und Kritik betreffen beispielsweise medienbiografische Entwicklungen bzw. Bedingungen der Mediensozialisation sowie digitaler Inklusions- und Exklusionsdynamiken. Medienbildung geht vom Zusammenspiel von Nutzung und Teilnahme an aktueller Medienkultur aus.
+
+  - – Informatische Bildung umfasst das Analysieren, Interagieren, Modellieren, Codieren und Testen im Umgang mit Informatiksystemen, Software, Automatisierung, Daten und Vernetzung. Die Entwicklung informatischer und medientechnischer Kompetenzen orientiert sich besonders an didaktischen Prinzipien der sogenannten 21st Century Skills, der 4 Ks (kritisches Denken, Kreativität, Kommunikation und Kollaboration) und des Computational Thinking (problemorientiertes informatisches Denken).
+
+  - – Gestaltungskompetenz geht von einem Zusammenspiel von informatischer Bildung und Medienbildung aus und bietet vielfältige analytische, produktive und kreative Zugänge zu funktionalen Medieneinsätzen und ästhetischen Medienformaten in globalisierten digitalen Kulturen.
+
+Bei der Erarbeitung der unterschiedlichen Kompetenzen ist jeweils von der Lebenswirklichkeit und den Vorkenntnissen der Schülerinnen und Schüler unter Berücksichtigung der Heterogenität individueller Medienbiographien auszugehen. In koedukativen Gruppen ist darauf zu achten, dass Buben und Mädchen gleichberechtigte Zugänge und Möglichkeiten der Teilhabe erhalten. Die Dynamik der digitalen Welt erfordert es, Inhalte und Methoden kontinuierlich zu evaluieren und anzupassen. Die Förderung der Chancengleichheit und der Abbau von stereotypen Zuschreibungen sind stets im Blick zu behalten.
+
+### Zentrale fachliche Konzepte (1. bis 4. Klasse):
+
+Durch die Digitalisierung, Datafizierung, Automatisierung und Medialisierung befinden wir uns in einem Veränderungsprozess mit all seinen Problemen und Chancen, welcher auch Grundlagen, Aufbau und Ordnung von Wissen betrifft. Die drei zentralen fachlichen Konzepte beruhen, basierend auf dem Frankfurt Dreieck, auf folgenden Perspektiven: der technisch-medialen (T), der gesellschaftlich-kulturellen (G) und der interaktionsbezogenen (I). Mit diesen können digitale Phänomene unserer Gesellschaft beispielhaft auf unterschiedlichen Ebenen und in verschiedenen Graden der Abstraktion didaktisch bearbeitet werden.
+
+Strukturen und Funktionen digitaler informatischer und medialer Systeme und Werkzeuge (T)
+
+Diese beinhalten informatische Funktions- und Wirkprinzipien sowie die Reflexion ihrer nicht unmittelbar sichtbaren Einflüsse auf Kultur, Politik, Gesellschaft und Lebenswelt, Technik und Produktion.
+
+Gesellschaftliche Wechselwirkungen durch den Einsatz digitaler Technologien (G)
+
+Diese betreffen etwa soziale Umgangsformen, die politische Organisation, Machtstrukturen, ökonomische Interessen oder die Kommunikation. Die historische Perspektive erlaubt es, Kontinuitäten und Entstehungsprozesse sowie damit verbundene Traditionen zu verstehen.
+
+Interaktion in Form von Nutzung, Handlung und Subjektivierung (I)
+
+Sie erlaubt die Analyse, Reflexion und kreative Gestaltung persönlicher und kollektiver Handlungsrepertoires. Dies beinhaltet auch die Frage, wie und mit welchen Zielen Menschen Medien erstellen, gestalten und Systeme nutzen.
+
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
+
+  - – Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren
+
+  - – Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen
+
+  - – Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme
+
+  - – Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren: Zerlegen von Problemen, Muster erkennen, Verallgemeinern/Abstrahieren und Algorithmen entwerfen
+
+  - – Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen
+
+### Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):
+
+### 1. Klasse:
+
+### Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) das Prinzip der Eingabe, Verarbeitung und Ausgabe exemplarisch an den Bestandteilen und der Funktionsweise eines digitalen Endgeräts beschreiben.
+
+  - – (G) erkunden, was das Digitale im Unterschied zum Analogen ausmacht, und an interdisziplinären Beispielen aufzeigen, welche Elemente/Komponenten und Funktionen dazugehören.
+
+  - – (I) das persönliche Nutzungsverhalten vergleichend analysieren, hinterfragen und sinnvolle Möglichkeiten der Veränderung benennen sowie vergleichen, wie Menschen vor und nach der Einführung oder Übernahme der Digitalisierung leben und arbeiten.
+
+### Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen
+
+Die Schülerinnen und Schüler können
+
+  - – (T) verschiedene Suchmaschinen nennen und erklären, wie eine Suchmaschine prinzipiell funktioniert.
+
+  - – (G) Bedingungen, Vor- und Nachteile von personalisierten Suchroutinen für sich selbst erklären.
+
+  - – (I) unter Nutzung der grundlegenden Funktionen einer Suchmaschine einfache Internetrecherchen durchführen sowie die Qualität der gefundenen Informationen anhand grundlegender Kriterien einschätzen.
+
+  - – (I) mit einem digitalen Gerät Informationen speichern, kopieren, suchen, abrufen, ändern und löschen und die gespeicherten Informationen als Daten definieren.
+
+### Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme
+
+Die Schülerinnen und Schüler können
+
+  - – (T) erklären, wie personenbezogene Informationen verwendet und geteilt werden können, und Vorkehrungen treffen, um ihre personenbezogenen Daten zu schützen.
+
+  - – (G) an Beispielen der Nutzung von Software aufzeigen, wie digitale Technologien neue Formen der Zusammenarbeit ermöglichen, sowie respektvoll und verantwortungsbewusst mit anderen online zusammenarbeiten.
+
+  - – (I) verschiedene digitale Kommunikationswerkzeuge, Kollaborationswerkzeuge und Kollaborationsdienste benennen, beschreiben und sinnvolle Nutzungsszenarien aufzeigen.
+
+Anwendungsbereiche
+
+  - – Kommunikationsbedürfnisse aus dem Alltag
+
+  - – Anforderungen an digitale Kommunikationswerkzeuge
+
+  - – Erhebung und Speicherung der Daten von Nutzerinnen und Nutzern sowie deren Verwendung
+
+### Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) eindeutige Handlungsanleitungen (Algorithmen) nachvollziehen, ausführen sowie selbstständig formulieren.
+
+  - – (G) verschiedene Darstellungsformen von Inhalten und die Wirkung auf sich und andere beschreiben.
+
+  - – (I) mit Daten einfache Berechnungen durchführen sowie in verschiedenen (visuellen) Formaten sammeln und präsentieren.
+
+  - – (I) einzeln und gemeinsam Texte und Präsentationen (unter Einbeziehung von Bildern, Grafiken und anderen Objekten) strukturieren und formatieren.
+
+Anwendungsbereiche
+
+  - – Sequenzen und einfache Schleifen
+
+  - – Planung, Gestaltung und Auswertung von Umfragen
+
+### Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen
+
+Die Schülerinnen und Schüler können
+
+  - – (T) unter Nutzung einer angemessenen Terminologie gängige physische Komponenten von Computersystemen (Hardware) identifizieren sowie beschreiben, wie interne und externe Teile von digitalen Geräten funktionieren und ein System bilden.
+
+  - – (G) Mediennutzungsformen sowie deren historische Entwicklung und gesellschaftliche Etablierung im Zuge des Medienwandels beschreiben.
+
+  - – (I) Hilfesysteme bei der Problemlösung nutzen.
+
+Anwendungsbereiche
+
+  - – Wichtigste Komponenten eines Computers
+
+  - – Notwendige Funktionen eines Betriebssystems im Normalbetrieb
+
+### 2. Klasse:
+
+### Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) Möglichkeiten bewerten, wie die Zugänglichkeit und Nutzbarkeit von Technologieprodukten für unterschiedliche Bedürfnisse von Nutzerinnen und Nutzer verbessert werden kann.
+
+  - – (G) Interessen und Bedingungen der Medienproduktion und der Veröffentlichung sowie des Medienkonsums analysieren.
+
+  - – (G) geeignete Software (auch freie Software) auswählen und bedienen, um unterschiedliche Aufgaben auszuführen.
+
+  - – (I) an interdisziplinären Beispielen aufzeigen, inwieweit das Digitale im Vergleich zum Analogen das eigene Leben, die Gesellschaft oder Umwelt verändert. Sie können erkennen, dass Medien und Technologien nie „neutral“ sind.
+
+Anwendungsbereiche
+
+  - – Veränderung des Einkaufsverhaltens
+
+  - – Onlinespiele (pay-to-win)
+
+  - – Sensibilisierung für sprachliche, sensorische und motorische Einschränkungen bei der Nutzung digitaler Medien
+
+### Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen
+
+Die Schülerinnen und Schüler können
+
+  - – (T) Daten erfassen, filtern, sortieren, interpretieren und darstellen.
+
+  - – (T) beschreiben, wie über das Internet Informationen bereitgestellt und abgerufen sowie Daten übertragen werden.
+
+  - – (I) Lizenzmodelle, insb. offene (Creative Commons, Open Educational Resources, Open Source), benennen, erklären und anwenden.
+
+Anwendungsbereiche
+
+  - – Organisation von Daten
+
+  - – (Visuelle) Darstellung von Daten
+
+  - – Beschreibung von Daten hinsichtlich ihrer Formate, Größe und binären Struktur
+
+### Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme
+
+Die Schülerinnen und Schüler können
+
+  - – (T) darstellen, wie Informationen in kleinere Teile zerlegt, als Pakete durch mehrere Geräte über Netzwerke und das Internet übertragen und am Zielort wieder zusammengesetzt werden.
+
+  - – (G) Kommunikationsmedien nach ihrer Verwendung unterscheiden und Einflüsse auf das eigene Lebensumfeld und die Gesellschaft aufzeigen. Sie können Möglichkeiten der Meinungsbildung und Manipulation beschreiben.
+
+  - – (I) den Begriff „Social Media“ erklären und verstehen, welche Interessen das anbietende Unternehmen hat.
+
+Anwendungsbereiche
+
+  - – Geschäftsmodelle von Social Media-Diensten, Nutzung von persönlichen und personenbezogenen Informationen
+
+  - – Fake News, Darstellung und Realität (Manipulation) und dahinterliegende Interessen
+
+  - – Schutz von personenbezogenen Daten
+
+  - – Betrug im Internet, Phishing
+
+### Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) darstellen, wie Programme Daten speichern und verarbeiten, indem sie Zahlen oder andere Symbole zur Darstellung von Informationen verwenden.
+
+  - – (T) unter Nutzung einer geeigneten Entwicklungsumgebung einfache Programme erstellen, diese testen und debuggen (Fehler erkennen und beheben).
+
+  - – (G) die Rechte am geistigen Eigentum beachten und bei der Erstellung oder beim Remixen von Programmen die entsprechenden Urheberrechte angeben.
+
+  - – (I) visuelle/audiovisuelle/auditive Inhalte erzeugen, adaptieren und analysieren. Sie können Möglichkeiten der Veröffentlichung benennen.
+
+### Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen
+
+Die Schülerinnen und Schüler können
+
+  - – (T) darstellen, wie Hardware und Software als System zusammenarbeiten, um Aufgaben zu bewältigen.
+
+  - – (T) digitale Geräte mit einem Netzwerk verbinden und Daten zwischen verschiedenen digitalen Medien austauschen.
+
+  - – (G) aufzeigen, wie digitale Kommunikation zur Beteiligung an gesellschaftlichen Diskurs- und Entscheidungsprozessen genutzt werden kann.
+
+  - – (I) zwischen digitalen Angeboten und eigenen Bedürfnissen abwägen und persönliche Handlungsmöglichkeiten unter Berücksichtigung gesundheitlicher und ökologischer Aspekte gestalten.
+
+Anwendungsbereiche
+
+  - – Digitaler Arbeitsplatz
+
+  - – Nachhaltiger Umgang mit digitalen Technologien
+
+  - – Erkennen von technischen Problemen in der Nutzung von digitalen Geräten
+
+  - – Konkretisierung von Fehlern im Hinblick auf Meldung an Supportstrukturen
+
+### 3. Klasse:
+
+### Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) an interdisziplinären Beispielen Anwendungen von Technik in Umwelt und Gesellschaft beschreiben und deren Relevanz für gesellschaftliche Gruppen und kulturelle Kontexte berücksichtigen. Sie können Wechselwirkungen benennen.
+
+  - – (T) beschreiben, wie künstliche Intelligenz viele Software- und physische Systeme steuert.
+
+  - – (G) Veränderungen des Mediennutzungsverhaltens beschreiben sowie Chancen und Gefahren der personalisierten Mediennutzung analysieren.
+
+  - – (I) Kompromisse im Zusammenhang mit digitalen Technologien reflektieren, die sich auf die alltäglichen Aktivitäten und beruflichen Möglichkeiten der Menschen auswirken.
+
+Anwendungsbereiche
+
+  - – Verbesserungen für das Design von digitalen Geräten auf Basis von Nutzungsanalysen
+
+  - – Risiken und Vorteile für die Chancengleichheit bei der Nutzung von Informationstechnologien sowie geeignete Handlungsoptionen
+
+  - – digitale Barrierefreiheit
+
+  - – Internet-of-Things
+
+### Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen
+
+Die Schülerinnen und Schüler können
+
+  - – (G) Bedingungen sowie Vor- und Nachteile von personalisierten Suchroutinen für das eigene Leben bzw. die Gesellschaft erklären.
+
+  - – (I) zielgerichtet und selbstständig die Suche nach Informationen und Daten mit Hilfe geeigneter Strategien und Methoden planen und durchführen, geeignete Quellen nutzen und gefundene Informationen vergleichend hinterfragen.
+
+  - – (I) Muster in Datendarstellungen wie Diagrammen oder Grafiken erkennen und beschreiben, um Vorhersagen zu treffen.
+
+  - – (I) Datenmaterial nutzen, um Ursache-Wirkung-Beziehungen aufzuzeigen oder vorzuschlagen, Ergebnisse vorherzusagen oder eine Idee zu vermitteln.
+
+Anwendungsbereiche
+
+  - – Manipulative und monoperspektivische Darstellungen von Informationen in populären Medienkulturen
+
+### Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme
+
+Die Schülerinnen und Schüler können
+
+  - – (T) erklären, wie cloudbasierte Systeme grundsätzlich funktionieren, und auf kritische Faktoren achten (zB Standort des Servers, Datenschutz und Datensicherheit).
+
+  - – (G) einen Kompromiss zwischen der Veröffentlichung von Informationen und der Geheimhaltung und Sicherheit von Informationen beschreiben.
+
+  - – (I) bei der Erstellung digitaler Projekte (digitaler Artefakte) mittels Strategien wie Crowdsourcing oder Umfragen mit mehreren Mitwirkenden zusammenarbeiten.
+
+  - – (I) eigene digitale Identitäten reflektiert gestalten sowie die eigene digitale Reputation verfolgen und schützen.
+
+Anwendungsbereiche
+
+  - – Verschlüsselungsmethoden für die sichere Übertragung von Informationen
+
+  - – (sicheres) Passwort, Zweifaktorauthentifizierung
+
+  - – Physischer und digitaler Schutz von elektronischen Informationen
+
+  - – Grundlagen der Betroffenenrechte im Datenschutz
+
+  - – Reale Probleme der Cybersicherheit: Cybermobbing, Cybergrooming, Identitätsdiebstahl
+
+### Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) an Beispielen Elemente des Computational Thinkings nachvollziehen und diese zur Lösung von Problemen einsetzen. Sie wissen, wie sie Lösungswege in Programmiersprache umsetzen können.
+
+  - – (G) verschiedene populäre Medienkulturen benennen sowie Möglichkeiten verschiedener Darstellungsformen von Inhalten erproben.
+
+  - – (I) ihre eigenen medialen Produktionen auf Barrierefreiheit überprüfen und ggf. Barrieren beseitigen.
+
+  - – (I) Einstellungen in Softwareapplikationen den persönlichen Bedürfnissen entsprechend anpassen.
+
+Anwendungsbereiche
+
+  - – Gezielte bzw. manipulative Darstellungen, zB in Diagrammen, durch Bildausschnitte oder Vertonung
+
+  - – Konfigurationsmöglichkeiten von Betriebssystemen und Kommunikationssystemen, um sie barrierefrei zugänglich machen
+
+### Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen
+
+Die Schülerinnen und Schüler können
+
+  - – (T) am Beispiel erklären, wie Computersysteme in Alltagsgegenständen bestimmte Funktionen erfüllen und welche Chancen und Risiken damit verbunden sind.
+
+  - – (G) ökologische Problemkonstellation wie Energie und Rohstoffe im Zusammenhang mit Digitalisierung benennen und eigenes Handeln daraus ableiten.
+
+  - – (I) entsprechende Vorkehrungen treffen, um ihre Geräte und Inhalte vor Viren bzw. Schadsoftware/Malware zu schützen.
+
+### 4. Klasse:
+
+### Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) die Grenzen und Möglichkeiten von Künstlicher Intelligenz reflektieren.
+
+  - – (G) euphorische und kulturpessimistische Haltungen gegenüber Technologie- und Medienwandel wahrnehmen und ihnen argumentativ begegnen.
+
+  - – (I) die Normativität von digitalen Technologien (zB Filterblase) und Medieninhalten (zB Stereotype, Klischees) erkennen und diese kreativ durchbrechen.
+
+Anwendungsbereiche
+
+  - – Mobilität (zB selbstfahrende Fahrzeuge)
+
+  - – Gesundheit (zB vernetzte Daten, automatische Assistenzsysteme)
+
+### Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen
+
+Die Schülerinnen und Schüler können
+
+  - – (T) Datensicherungen und -wiederherstellungen ausführen.
+
+  - – (G) Gefahren der Erhebung, Auswertung und Verknüpfung von Nutzerdaten im Sinne von Fahrlässigkeit, Missbrauch und Überwachung erklären und sich dazu verantwortungsvoll verhalten.
+
+  - – (I) Informationen und Inhalte aktualisieren, verbessern sowie zielgruppen-, medienformat- und anwendungsgerecht aufbereiten und inhaltlich, organisatorisch und sprachlich in bestehende Wissensorganisationsformate einbinden.
+
+### Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme
+
+Die Schülerinnen und Schüler können
+
+  - – (T) die Funktion von Protokollen bei der Übertragung von Daten über Netzwerke und das Internet darstellen.
+
+  - – (G) ein Verständnis für die Konstruktion von Medienwirklichkeit durch die Erhebung und Analyse von Informationen und Daten bzw. die Mechanismen der Bild-, Ton- oder Datenmanipulation entwickeln.
+
+  - – (G) bei der Auswahl von Social Media bedenken, welchen Einfluss die Interessen von Unternehmen auf das eigene Welt- und Selbstbild haben.
+
+  - – (I) verantwortungsvoll in digitalen Medien kommunizieren und unter Berücksichtigung des Urheberrechts und des Rechts am eigenen Bild Daten austauschen.
+
+Anwendungsbereiche
+
+  - – Phänomen der viralen Verbreitung von Inhalten und entsprechende Handlungsmöglichkeiten
+
+  - – Datenschutzrechtliche Rechtsgrundlagen (DSGVO und DSG)
+
+### Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren
+
+Die Schülerinnen und Schüler können
+
+  - – (T) Programme entwerfen und iterativ entwickeln, die Kontrollstrukturen kombinieren, einschließlich verschachtelter Schleifen und zusammengesetzter Konditionale.
+
+  - – (G) Möglichkeiten verschiedener Darstellungsformen von Inhalten erproben und deren Einfluss auf die Wahrnehmung des Inhalts hinterfragen.
+
+  - – (I) mit bereitgestellten Medien und Software-Applikationen zielgerichtet und kreativ gestaltend kooperieren.
+
+  - – (I) einfache Programme oder Webanwendungen mit geeigneten Werkzeugen erstellen, um ein bestimmtes Problem zu lösen oder eine bestimmte Aufgabe zu erfüllen.
+
+Anwendungsbereiche
+
+  - – Dokumentation von Programmen
+
+  - – Projektplanung inklusive Aufgabenverteilung und Zeitplan
+
+  - – (Graphische) Notationen, Pseudocode
+
+  - – Ästhetische und technische Kompetenzen von Medienkulturen in Projekten
+
+### Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen
+
+Die Schülerinnen und Schüler können
+
+  - – (T) Abstraktionsebenen und Interaktionen zwischen Anwendungssoftware, Systemsoftware und Hardwareschichten vergleichen.
+
+  - – (T) Software zur Verschlüsselung von Daten einsetzen.
+
+  - – (G) aufzeigen, wie digitale Kommunikation zu zivilgesellschaftlicher Partizipation und Engagement genutzt wird.
+
+  - – (I) reflektieren, inwieweit technische Konfigurationen Optionen einschränken und lenken. Sie können Vorkehrungen für ihre Eigenständigkeit und informationelle Selbstbestimmung im Kontext von digitaler Vernetzung treffen.
+
+Anwendungsbereiche
+
+  - – Wichtigste technische Mittel zum Schutz vor Betrug und Missbrauch
+
+  - – Wichtigste rechtliche und politische Aspekte von Konsumentenrecht
+
+Erweiterungsbereich: Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze schulautonom festgelegt.
+
 ### BIOLOGIE UND UMWELTKUNDE
 
 ### Bildungs- und Lehraufgabe:
@@ -4984,542 +5384,6 @@ Förderung des Integrationsgedankens.
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
-## DIGITALE GRUNDBILDUNG
-
-### Bildungs- und Lehraufgabe:
-
-Digitale Grundbildung umfasst digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen. Diese sind – vor dem Hintergrund der zunehmenden Bedeutung von Medien und der über Medien vermittelten Wirklichkeit für die Gesellschaft – grundlegend für die Bildung junger Menschen.
-
-Digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen bedingen bzw. ergänzen einander. Sie haben das Ziel eines informierten, souveränen und verantwortlichen Umgangs mit Medien und Technik durch mündige Bürgerinnen und Bürger in der Demokratie und einer zunehmend von Digitalisierung beeinflussten Gesellschaft. Im Mittelpunkt steht dabei die reflektierte Verwendung von Medien und Technik.
-
-Digitale Kompetenz: Die Vermittlung digitaler Kompetenzen befähigt Schülerinnen und Schüler, auf Basis eines breiten Überblicks über aktuelle digitale Werkzeuge (Hard- und Software) für bestimmte Einsatzszenarien im schulischen, beruflichen sowie privaten Kontext jeweils passende Werkzeuge und Methoden auszuwählen, diese zu reflektieren und anzuwenden.
-
-Der Erwerb von Handlungskompetenzen im Bereich digitaler Technologien erfolgt stets reflektiert und hat dabei auch Voraussetzungen und Folgen, Vor- und Nachteile bzw. gesellschaftliche Auswirkungen des Technikeinsatzes im Blickfeld.
-
-Medienkompetenz ist eine Schlüsselkompetenz. Sie umfasst die Aspekte der Produktion, der Repräsentation, der Mediensprache und der Mediennutzung. Die Vermittlung von Medienkompetenz umfasst die Fähigkeit, Medien zu nutzen, die verschiedenen Aspekte der Medien und Medieninhalte zu verstehen und kritisch zu bewerten sowie selbst in vielfältigen Kontexten zu kommunizieren. Kritisches und kreatives Denken sind zentrale Aspekte der Medienbildung.
-
-Politische Kompetenzen fördern die Demokratie und die aktive Teilhabe der Bürgerinnen und Bürger. Freie digitale Informations- und Kommunikationsnetze bieten dazu weitreichende kommunikative, soziale und kreative Möglichkeiten, bergen aber auch Risiken und Gefahren für den Einzelnen. Analytische Fähigkeiten ermöglichen ein besseres Verständnis von Demokratie und Meinungsfreiheit sowie die aktive Teilhabe an netzwerkbasierter, medial vermittelter Kommunikation.
-
-### Beitrag zu den Aufgabenbereichen der Schule:
-
-Schülerinnen und Schüler wachsen mit digitalen Medien auf und nutzen diese meist unbefangen und vielseitig. Zudem sind zeitgemäße Bildungs- und Arbeitsprozesse ohne die Nutzung digitaler Technologien kaum denkbar, ebenso wenig wie die Teilhabe an unserer Gesellschaft.
-
-Wissen über gesellschaftliche Zusammenhänge strukturiert sich aus der Einsicht, dass gesellschaftliche Entwicklungen unter anderem von der Kommunikation der Menschen untereinander abhängig sind. Dazu bedienen sich diese bestimmter Zeichensysteme und Medien. Zudem ist unser Wissen über die politische Gegenwart auch von den Interpretationen von Menschen (Politiker/innen, Medienmacher/innen etc.) abhängig.
-
-Im Rahmen der Digitalen Grundbildung werden Schülerinnen und Schülern alle notwendigen Kompetenzen vermittelt, um Technologien bewusst, produktiv und reflektiert für die eigene Weiterentwicklung einzusetzen oder in entsprechenden zukunftsträchtigen Berufsfeldern Fuß zu fassen. Dabei ist ethisches Denken und Handeln im politischen, sozialen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld im Dienste der Förderung von Chancen- und Geschlechtergerechtigkeit anzustreben.
-
-### Beiträge zu den Bildungsbereichen:
-
-Sprache und Kommunikation: Digitale Grundbildung ermöglicht Schülerinnen und Schülern, sich selbstwirksam zu erleben, indem sie digitale Technologien kreativ und vielfältig nutzen, um sich auszudrücken. Darüber hinaus werden Schülerinnen und Schüler befähigt, zielgerichtet und selbstständig Informationen zu suchen, zu finden und diese zu vergleichen und zu bewerten. Sie erlernen den Umgang mit widersprüchlichen Wahrheitsansprüchen in digitalen Medien und beteiligen sich an der demokratischen Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
-
-Mensch und Gesellschaft: Digitale Grundbildung regt Schülerinnen und Schüler dazu an, gesellschaftliche Folgen und ethische Fragen in Bezug auf technische Innovationen zu reflektieren und zu beurteilen. Sie erkennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen für die Nutzung von digitalen Medien und lernen, problematische Inhalte kritisch zu reflektieren. Schülerinnen und Schüler entwickeln ein verantwortungsvolles Verbraucher/innenverhalten durch bewusste Nutzung von Technologien und Medien.
-
-Natur und Technik: Schülerinnen und Schüler erkennen die Wechselwirkung zwischen Natur, Technik und Gesellschaft und erwerben moralische und ethische Kompetenz zur Abschätzung von Technikfolgen und für die Auswirkungen menschlichen Tuns. Weiters erlangen sie Grundkenntnisse zu Bestandteilen und Funktionsweise unterschiedlicher digitaler Geräte und deren Einsatzmöglichkeiten. Digitale Grundbildung steigert die Problemlösekompetenz bei Schülerinnen und Schülern.
-
-Kreativität und Gestaltung: Digitale Grundbildung eröffnet Schülerinnen und Schülern die Möglichkeit, sich über digitale Medien und mit digitalen Medien kreativ und vielfältig zu äußern. Sie nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr. Schülerinnen und Schüler sind in der Lage, mediale Gestaltungselemente (Bild, Ton, Bewegtbild, Text) zu analysieren und auch einzusetzen. Dazu erwerben sie u.a. Kenntnisse zu Bildbearbeitung, Videoerstellung bzw. Audioerstellung.
-
-Gesundheit und Bewegung: Digitale Grundbildung sensibilisiert Schülerinnen und Schüler für die Möglichkeiten, digitale Technologien zur Förderung der eigenen Gesundheit und des eigenen Wohlbefindens einzusetzen. Schülerinnen und Schüler werden aber auch angeregt, zu reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann und wie diese vermieden werden.
-
-### Didaktische Grundsätze:
-
-Bei der Erarbeitung der unterschiedlichen Themen ist jeweils von der Alltagssituation und den Vorkenntnissen der Schülerinnen und Schüler unter Berücksichtigung der Heterogenität individueller Medienbiographien auszugehen. In koedukativen Gruppen ist es wichtig, besonders darauf zu achten, dass Buben und Mädchen gleichberechtigte Zugänge und Teilhabemöglichkeiten erhalten. Die Dynamik der digitalen Welt erfordert es, Inhalte und Methoden ständig zu evaluieren und anzupassen. Die Förderung der Chancengleichheit und der Abbau von stereotypen Zuschreibungen sind hierbei stets im Blick zu behalten.
-
-Das Konzept der Selbstwirksamkeitserwartung bezeichnet die Erwartung, auf Grund eigener Kompetenzen gewünschte Handlungen selbst ausführen zu können. Das Ermöglichen von Selbstwirksamkeitserfahrungen ist daher wichtig im Lernprozess.
-
-Schülerinnen und Schüler sind zu kritischem, reflektiertem und verantwortungsvollem Umgang mit eigenen und fremden Daten in digitalen Medien und insbesondere in sozialen Netzwerken zu motivieren und zu befähigen. Im Mittelpunkt muss dabei das fundierte Fällen selbstständiger Urteile stehen. Dazu ist die Bearbeitung exemplarischer Fälle einschließlich der eigenen Recherche von Informationen besonders relevant.
-
-Lebensweltbezug und Subjektorientierung ermöglichen es, ein gesellschaftspolitisches Thema als relevant für die Schülerinnen und Schüler darzustellen. Als Lebenswelt ist jener soziale Raum zu bezeichnen, der dem Menschen Handlungs- und Verhaltensmöglichkeiten vorgibt, die er aber auch – in Kommunikation mit seinem Mitmenschen – verändern kann. Um Lebensweltrelevanz im Unterricht zu erhöhen, ist es notwendig, Darstellungen kritisch einzubringen, mit denen die Schülerinnen und Schüler in ihrer Lebenswelt konfrontiert werden (z. B. Social Media, digitale Spiele). Besondere Bedeutung kommt der Dialogfähigkeit in der privaten und öffentlichen Kommunikation zu. Hier soll ein respektvoller Umgang mit anderen Meinungen vermittelt werden.
-
-Die Themenbereiche sind durch handlungsorientierte Methoden und die Verwendung verschiedener Gestaltungs- und Ausdrucksmittel, Medien und Methoden zu behandeln.
-
-Neben der Fähigkeit, Inhalte analysieren und beurteilen zu können, kommt der Fähigkeit zur eigenständigen Produktion von digitalen Äußerungen zentrale Bedeutung zu.
-
-### Lehrstoff:
-
-### Gesellschaftliche Aspekte von Medienwandel und Digitalisierung
-
-Digitalisierung im Alltag:
-
-Schülerinnen und Schüler
-
-- – können die Nutzung digitaler Geräte in ihrem persönlichen Alltag gestalten,
-
-- – reflektieren die eigene Medienbiografie sowie Medienerfahrungen im persönlichen Umfeld,
-
-- – beschreiben mögliche Folgen der zunehmenden Digitalisierung im persönlichen Alltag.
-
-Chancen und Grenzen der Digitalisierung:
-
-Schülerinnen und Schüler
-
-- – kennen wichtige Anwendungsgebiete der Informationstechnologie und informationstechnologische Berufe,
-
-- – sind sich gesellschaftlicher und ethischer Fragen im Zusammenhang mit technischen Innovationen bewusst,
-
-- – können die gesellschaftliche Entwicklung durch die Teilnahme am öffentlichen Diskurs mitgestalten.
-
-Gesundheit und Wohlbefinden:
-
-Schülerinnen und Schüler
-
-- – reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann,
-
-- – vermeiden Gesundheitsrisiken und Bedrohungen für das körperliche und seelische Wohlbefinden in Bezug auf digitale Technologien.
-
-### Informations-, Daten- und Medienkompetenz
-
-Suchen und finden:
-
-Schülerinnen und Schüler
-
-- – formulieren ihre Bedürfnisse für die Informationssuche,
-
-- – planen zielgerichtet und selbstständig die Suche nach Informationen, Daten und digitalen Inhalten mit Hilfe geeigneter Strategien und Methoden (z. B. Suchbegriffe), passender Werkzeuge bzw. nützlicher Quellen.
-
-Vergleichen und bewerten:
-
-Schülerinnen und Schüler
-
-- – wenden Kriterien an, um die Glaubwürdigkeit und Verlässlichkeit von Quellen zu bewerten (Quellenkritik, Belegbarkeit von Wissen),
-
-- – erkennen und reflektieren klischeehafte Darstellungen und Zuschreibungen in der medialen Vermittlung,
-
-- – können mit automatisiert aufbereiteten Informationsangeboten eigenverantwortlich umgehen.
-
-Organisieren:
-
-Schülerinnen und Schüler
-
-- – speichern Informationen, Daten und digitale Inhalte sowohl im passenden Format als auch in einer sinnvollen Struktur, in der diese gefunden und verarbeitet werden können.
-
-Teilen:
-
-Schülerinnen und Schüler
-
-- – teilen Informationen, Daten und digitale Inhalte mit anderen durch geeignete digitale Technologien,
-
-- – kennen die Grundzüge des Urheberrechts sowie des Datenschutzes (insb. das Recht am eigenen Bild) und wenden diese Bestimmungen an.
-
-### Betriebssysteme und Standard-Anwendungen
-
-Grundlagen des Betriebssystems:
-
-Schülerinnen und Schüler
-
-- – nutzen die zum Normalbetrieb notwendigen Funktionen eines Betriebssystems einschließlich des Dateimanagements sowie der Druckfunktion.
-
-Textverarbeitung:
-
-Schülerinnen und Schüler
-
-- – geben Texte zügig ein,
-
-- – strukturieren und formatieren Texte unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
-
-- – führen Textkorrekturen durch (ggf. unter Zuhilfenahme von Überarbeitungsfunktionen, Rechtschreibprüfung oder Wörterbuch).
-
-Präsentationssoftware:
-
-Schülerinnen und Schüler
-
-- – gestalten Präsentationen unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
-
-- – beachten Grundregeln der Präsentation (z. B. aussagekräftige Bilder, kurze Texte).
-
-Tabellenkalkulation:
-
-Schülerinnen und Schüler
-
-- – beschreiben den grundlegenden Aufbau einer Tabelle,
-
-- – legen Tabellen an, ändern und formatieren diese,
-
-- – führen mit einer Tabellenkalkulation einfache Berechnungen durch und lösen altersgemäße Aufgaben,
-
-- – stellen Zahlenreihen in geeigneten Diagrammen dar.
-
-### Mediengestaltung
-
-Digitale Medien rezipieren:
-
-Schülerinnen und Schüler
-
-- – kennen mediale Gestaltungselemente und können medienspezifische Formen unterscheiden,
-
-- – erkennen Medien als Wirtschaftsfaktor (z. B. Finanzierung, Werbung),
-
-- – nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr: den Zusammenhang von Inhalt und Gestaltung (z. B. Manipulation), problematische Inhalte (z. B. sexualisierte, gewaltverherrlichende) sowie stereotype Darstellungen in Medien.
-
-Digitale Medien produzieren:
-
-Schülerinnen und Schüler
-
-- – erleben sich selbstwirksam, indem sie digitale Technologien kreativ und vielfältig nutzen,
-
-- – gestalten digitale Medien mittels aktueller Technologien, ggf. unter Einbeziehung anderer Medien: Texte, Präsentationen, Audiobeiträge, Videobeiträge sowie multimediale Lernmaterialien,
-
-- – beachten Grundregeln der Mediengestaltung,
-
-- – veröffentlichen Medienprodukte in geeigneten Ausgabeformaten auf digitalen Plattformen (z. B. Blog).
-
-Inhalte weiterentwickeln:
-
-Schülerinnen und Schüler
-
-- – können Informationen und Inhalte aktualisieren, verbessern sowie zielgruppen-, medienformat- und anwendungsgerecht aufarbeiten.
-
-### Digitale Kommunikation und Social Media
-
-Interagieren und kommunizieren:
-
-Schülerinnen und Schüler
-
-- – kennen verschiedene digitale Kommunikationswerkzeuge,
-
-- – beschreiben Kommunikationsbedürfnisse und entsprechende Anforderungen an digitale Kommunikationswerkzeuge,
-
-- – schätzen die Auswirkungen des eigenen Verhaltens in virtuellen Welten ab und verhalten sich entsprechend,
-
-- – erkennen problematische Mitteilungen und nutzen Strategien, damit umzugehen (z. B. Cybermobbing, Hasspostings).
-
-An der Gesellschaft teilhaben:
-
-Schülerinnen und Schüler
-
-- – begreifen das Internet als öffentlichen Raum und erkennen damit verbundenen Nutzen und Risiken.
-
-Digitale Identitäten gestalten:
-
-Schülerinnen und Schüler
-
-- – gestalten und schützen eigene digitale Identitäten reflektiert,
-
-- – erkennen Manipulationsmöglichkeiten durch digitale Identitäten (z. B. Grooming),
-
-- – verfolgen den Ruf eigener digitaler Identitäten und schützen diesen.
-
-Zusammenarbeiten:
-
-Schülerinnen und Schüler
-
-- – wissen, wie cloudbasierte Systeme grundsätzlich funktionieren und achten auf kritische Faktoren (z. B. Standort des Servers, Datensicherung),
-
-- – nutzen verantwortungsvoll passende Werkzeuge und Technologien (etwa Wiki, cloudbasierte Werkzeuge, Lernplattform, ePortfolio).
-
-### Sicherheit
-
-Geräte und Inhalte schützen:
-
-Schülerinnen und Schüler
-
-- – sind sich Risiken und Bedrohungen in digitalen Umgebungen bewusst,
-
-- – überprüfen den Schutz ihrer digitalen Geräte und wenden sich im Bedarfsfall an die richtigen Stellen,
-
-- – treffen entsprechende Vorkehrungen, um ihre Geräte und Inhalte vor Viren bzw. Schadsoftware/Malware zu schützen.
-
-Persönliche Daten und Privatsphäre schützen:
-
-Schülerinnen und Schüler
-
-- – verstehen, wie persönlich nachvollziehbare Informationen verwendet und geteilt werden können,
-
-- – treffen Vorkehrungen, um ihre persönlichen Daten zu schützen,
-
-- – kennen Risiken, die mit Geschäften verbunden sind, die im Internet abgeschlossen werden.
-
-### Technische Problemlösung
-
-Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
-
-Schülerinnen und Schüler
-
-- – kennen die Bestandteile und Funktionsweise eines Computers und eines Netzwerks,
-
-- – kennen gängige proprietäre und offene Anwendungsprogramme und zugehörige Dateitypen.
-
-Digitale Geräte nutzen:
-
-Schülerinnen und Schüler
-
-- – schließen die wichtigsten Komponenten eines Computers richtig zusammen und identifizieren Verbindungsfehler,
-
-- – verbinden digitale Geräte mit einem Netzwerk und tauschen Daten zwischen verschiedenen elektronischen Geräten aus.
-
-Technische Probleme lösen:
-
-Schülerinnen und Schüler
-
-- – erkennen technische Probleme in der Nutzung von digitalen Geräten und melden eine konkrete Beschreibung des Fehlers an die richtigen Stellen.
-
-### Computational Thinking
-
-Mit Algorithmen arbeiten:
-
-Schülerinnen und Schüler
-
-- – nennen und beschreiben Abläufe aus dem Alltag,
-
-- – verwenden, erstellen und reflektieren Codierungen (z. B. Geheimschrift, QR-Code),
-
-- – vollziehen eindeutige Handlungsanleitungen (Algorithmen) nach und führen diese aus,
-
-- – formulieren eindeutige Handlungsanleitungen (Algorithmen) verbal und schriftlich.
-
-Kreative Nutzung von Programmiersprachen:
-
-Schülerinnen und Schüler
-
-- – erstellen einfache Programme oder Webanwendungen mit geeigneten Tools, um ein bestimmtes Problem zu lösen oder eine bestimmte Aufgabe zu erfüllen,
-
-- – kennen unterschiedliche Programmiersprachen und Produktionsabläufe.
-
-### Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):
-
-### Gesellschaftliche Aspekte von Medienwandel und Digitalisierung
-
-Chancen und Grenzen der Digitalisierung:
-
-Schülerinnen und Schüler
-
-- – erkennen die Wechselwirkungen zwischen Natur, Technik und Gesellschaft,
-
-- – erkennen Chancen und Risiken der Mediennutzung und geschlechtsspezifische Aspekte.
-
-Gesundheit und Wohlbefinden:
-
-Schülerinnen und Schüler
-
-- – erkennen, wie digitale Technologien soziales Wohlbefinden und Inklusion fördern.
-
-### Informations-, Daten- und Medienkompetenz
-
-Vergleichen und bewerten:
-
-Schülerinnen und Schüler
-
-- – erkennen unterschiedliche, auch widersprüchliche Wahrheitsansprüche,
-
-- – vergleichen, analysieren und bewerten Informationen und digitale Inhalte kritisch (manipulative und monoperspektivische Darstellungen).
-
-Teilen:
-
-Schülerinnen und Schüler
-
-- – kennen Lizenzmodelle, insb. offene (Creative Commons, Open Educational Resources).
-
-### Betriebssysteme und Standard-Anwendungen
-
-Präsentationssoftware:
-
-Schülerinnen und Schüler
-
-- – kennen unterschiedliche Präsentationsansichten und wissen, wann man diese einsetzt,
-
-- – nutzen verschiedene Folienlayouts und Foliendesigns.
-
-Tabellenkalkulation:
-
-Schülerinnen und Schüler
-
-- – erfassen Daten; speichern, ändern und sortieren diese,
-
-- – suchen gezielt nach Daten und selektieren diese.
-
-### Mediengestaltung
-
-Digitale Medien rezipieren:
-
-Schülerinnen und Schüler
-
-- – analysieren Interessen und Bedingungen der Medienproduktion und Medienverbreitung.
-
-### Digitale Kommunikation und Social Media
-
-Interagieren und kommunizieren:
-
-Schülerinnen und Schüler
-
-- – wählen zielgerichtet geeignete digitale Technologien für konkrete Kommunikationsszenarien aus und bedenken bei der Auswahl die Interessen der Anbieter von Social Media, den Einfluss von Social Media auf ihre Wahrnehmung der Welt und Art und Umfang der Daten, die durch die Nutzung entstehen.
-
-An der Gesellschaft teilhaben:
-
-Schülerinnen und Schüler
-
-- – nutzen die demokratische Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
-
-### Technische Problemlösung
-
-Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
-
-Schülerinnen und Schüler
-
-- – formulieren Bedürfnisse für den Einsatz digitaler Geräte,
-
-- – bewerten mögliche technologische Lösungen und wählen eine passende aus, auch unter Berücksichtigung proprietärer und freier Software.
-
-Digitale Geräte nutzen:
-
-Schülerinnen und Schüler
-
-- – nutzen unterschiedliche digitale Geräte entsprechend ihrer Einsatzmöglichkeiten,
-
-- – nutzen verschiedene Arten von Speichermedien und Speichersystemen.
-
-Technische Probleme lösen:
-
-Schülerinnen und Schüler
-
-- – nutzen Hilfesysteme bei der Problemlösung,
-
-- – führen Datensicherungen und -wiederherstellungen aus.
-
-### Computational Thinking
-
-Mit Algorithmen arbeiten:
-
-Schülerinnen und Schüler
-
-- – entdecken Gemeinsamkeiten und Regeln (Muster) in Handlungsanleitungen,
-
-- – erkennen die Bedeutung von Algorithmen in automatisierten digitalen Prozessen (z. B. automatisiertes Vorschlagen von potenziell interessanten Informationen).
-
-Kreative Nutzung von Programmiersprachen:
-
-Schülerinnen und Schüler
-
-- – beherrschen grundlegende Programmierstrukturen (Verzweigung, Schleifen, Prozeduren).
-
-### Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):
-
-### Gesellschaftliche Aspekte von Medienwandel und Digitalisierung
-
-Digitalisierung im Alltag:
-
-Schülerinnen und Schüler
-
-- – kennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen im Hinblick auf die Nutzung von digitalen Medien (ökonomisch, religiös, politisch, kulturell),
-
-- – wissen, inwieweit die Nutzung digitaler Technologien der Umwelt schadet oder zum Umweltschutz beiträgt.
-
-Chancen und Grenzen der Digitalisierung:
-
-Schülerinnen und Schüler
-
-- – erkennen Entwicklungen, die eine Gefahr für Chancengleichheit bei der Nutzung von Informationstechnologien darstellen, und nennen Handlungsoptionen.
-
-Geschichtliche Entwicklung:
-
-Schülerinnen und Schüler
-
-- – kennen die geschichtliche Entwicklung der Informations- und Kommunikationstechnologie und Informatik insb. von Social Media unter Berücksichtigung menschenrechtlicher und ethischer Fragestellungen.
-
-### Informations-, Daten- und Medienkompetenz
-
-Vergleichen und bewerten:
-
-Schülerinnen und Schüler
-
-- – entwickeln ein Verständnis für die Konstruktion von Medienwirklichkeit durch die Erhebung und Analyse von Informationen und Daten bzw. die Mechanismen der Bild- und Datenmanipulation.
-
-### Betriebssysteme und Standard-Anwendungen
-
-Grundlagen des Betriebssystems:
-
-Schülerinnen und Schüler
-
-- – kennen die wichtigsten Aufgaben eines Betriebssystems und die wichtigsten Betriebssysteme.
-
-Präsentationssoftware:
-
-Schülerinnen und Schüler
-
-- – erstellen und formatieren Diagramme,
-
-- – fügen Effekte wie Animation und Übergang zu Präsentationen hinzu.
-
-### Mediengestaltung
-
-Digitale Medien rezipieren:
-
-Schülerinnen und Schüler
-
-- – erkennen und benennen Medieneinflüsse und Wertvorstellungen.
-
-Digitale Medien produzieren:
-
-Schülerinnen und Schüler
-
-- – setzen Wissen über Techniken und Ästhetiken populärer Medienkulturen eigenverantwortlich um,
-
-- – planen die Produktion von Medien hinsichtlich Inhalt, Format und Zielgruppe.
-
-Inhalte weiterentwickeln:
-
-Schülerinnen und Schüler
-
-- – binden Informationen inhaltlich, organisatorisch und sprachlich in bestehende Wissensorganisationsformate ein.
-
-### Digitale Kommunikation und Social Media
-
-Interagieren und kommunizieren:
-
-Schülerinnen und Schüler
-
-- – adaptieren Kommunikationsstrategien für spezifische Zielgruppen,
-
-- – wenden Verhaltensregeln für die Nutzung digitaler Technologien und zur Interaktion in digitalen Umgebungen an („Netiquette“).
-
-Digitale Identitäten gestalten:
-
-Schülerinnen und Schüler
-
-- – entwickeln ein Bewusstsein für die Pluralität von Onlineidentitäten und die Differenz zur eigenen Persönlichkeit.
-
-Zusammenarbeiten:
-
-Schülerinnen und Schüler
-
-- – formulieren Bedürfnisse für die gemeinsame Erarbeitung von Inhalten und Wissen mit Hilfe digitaler Technologien,
-
-- – wählen zielgerichtet geeignete Werkzeuge und Technologien für Prozesse der Zusammenarbeit aus.
-
-### Sicherheit
-
-Geräte und Inhalte schützen:
-
-Schülerinnen und Schüler
-
-- – verwenden Software zur Verschlüsselung von Daten.
-
-Persönliche Daten und Privatsphäre schützen:
-
-Schülerinnen und Schüler
-
-- – verstehen, wie Anbieter digitaler Services darüber informieren, auf welche Art und Weise persönliche Daten verwendet werden.
-
-### Technische Problemlösung
-
-Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
-
-Schülerinnen und Schüler
-
-- – passen digitale Umgebungen an die eigenen Bedürfnisse an und treffen persönliche Einstellungen (z. B. barrierefreie Einstellungen im Betriebssystem).
-
-### Computational Thinking
-
-Mit Algorithmen arbeiten:
-
-Schülerinnen und Schüler
-
-- – können intuitiv nutzbare Benutzeroberflächen und dahinterstehende technische Abläufe einschätzen.
-
-Kreative Nutzung von Programmiersprachen:
-
-Schülerinnen und Schüler
-
-- – reflektieren die Grenzen und Möglichkeiten von Simulationen.
-
 ## C. FREIGEGENSTÄNDE
 
 ## VERTIEFUNG BZW. ERGÄNZUNG EINES PFLICHTGEGENSTANDES
@@ -5728,7 +5592,7 @@ In Deutschförderklassen soll sichergestellt werden, dass jene Schülerinnen und
 
 Um einen schnellen Übergang in den Regelunterricht zu gewährleisten, sind Deutschförderklassen grundsätzlich auf ein Semester ausgerichtet. Wenn das Lehrziel laut gesetzlich vorgeschriebenem Testverfahren von der jeweiligen Schülerin oder dem jeweiligen Schüler nicht erreicht wurde, kann die Deutschförderklasse ein weiteres Semester, maximal jedoch vier Semester lang besucht werden.
 
-Der Lehrplan beschreibt Zielkompetenzen, die für den Wechsel in die Regelklasse notwendig sind. Darüber hinaus gibt der Lehrplan einen Rahmen vor, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, der erforderlich ist, um jedes Kind nach den jeweils eigenen Fähigkeiten und Begabungen zu fördern. Im Sinne eines schnellen Übergangs ist es daher sinnvoll, Bildungssprache (zB Fachwortschatz) anhand bestimmter Gegenstände etwa Mathematik, Geschichte und Sozialkunde/Politische Bildung oder Geographie und Wirtschaftskunde zu erarbeiten und die Förderung der Kinder und Jugendlichen je nach individuellen Lernvoraussetzungen und organisatorischer Umsetzbarkeit auch in diesen Gegenständen zu gewährleisten.
+Der Lehrplan beschreibt Zielkompetenzen, die für den Wechsel in die Regelklasse notwendig sind. Darüber hinaus gibt der Lehrplan einen Rahmen vor, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, der erforderlich ist, um jedes Kind nach den jeweils eigenen Fähigkeiten und Begabungen zu fördern. Im Sinne eines schnellen Übergangs ist es daher sinnvoll, Bildungssprache (zB Fachwortschatz) anhand bestimmter Gegenstände – etwa Mathematik, Geschichte und Sozialkunde/Politische Bildung oder Geographie und Wirtschaftskunde – zu erarbeiten und die Förderung der Kinder und Jugendlichen je nach individuellen Lernvoraussetzungen und organisatorischer Umsetzbarkeit auch in diesen Gegenständen zu gewährleisten.
 
 Für die Unterrichtsgestaltung sind folgende Aspekte zu berücksichtigen:
 
@@ -5812,7 +5676,7 @@ Für die Realisierung der kommunikativen Kompetenzen des Lernbereichs 1 mit Hilf
 
 Sich eine Sprache anzueignen, bedeutet zuallererst, den eigenen Handlungsraum zu erweitern. Im Mittelpunkt der Sprachförderung in der Deutschförderklasse steht deshalb zunächst die Ausbildung der mündlichen und erst in weiterer Folge der schriftlichen kommunikativen Handlungsfähigkeit. Dabei werden die rezeptiven Fertigkeiten („Hörverstehen und Hör/Sehverstehen“ und „Lesen und Leseverstehen“) vor den produktiven Fertigkeiten („Sprechen/Mündliches Sprachhandeln“ und „Schreiben/Schriftliches Sprachhandeln“) entwickelt.
 
-Für das Lesen und Schreiben sind schriftsprachliche Kenntnisse grundlegend. Die Vermittlung der Schreib und Lesefähigkeit ob als Alphabetisierung für Schülerinnen und Schüler, die bislang nicht lesen und schreiben gelernt haben, oder als Zweitschrifterwerb für Schülerinnen und Schüler, die bereits in ihrer Erstsprache alphabetisiert sind geht diesen Prozessen voraus.
+Für das Lesen und Schreiben sind schriftsprachliche Kenntnisse grundlegend. Die Vermittlung der Schreib und Lesefähigkeit – ob als Alphabetisierung für Schülerinnen und Schüler, die bislang nicht lesen und schreiben gelernt haben, oder als Zweitschrifterwerb für Schülerinnen und Schüler, die bereits in ihrer Erstsprache alphabetisiert sind – geht diesen Prozessen voraus.
 
 Schulische Lernangebote wecken die Motivation, das erworbene Wissen und Können in vielfältigen Kontexten anzuwenden. Um eine systematische Kompetenzentwicklung jeder Schülerin und jedes Schülers zu ermöglichen, werden je nach Alter und Entwicklungsstand der Kinder unterschiedliche inhaltliche und methodische Schwerpunkte gesetzt. Die Themen und Lernsituationen beziehen sich sowohl auf Lebens- bzw. Handlungsbereiche der Schülerinnen und Schüler, wie Familie, Freizeit oder Öffentlichkeit, als auch auf die Lehrpläne der Unterrichtsgegenstände der jeweiligen Schulstufe. So ist kompetenzorientiertes Lernen einerseits an der Lebenswelt der Schülerinnen und Schüler ausgerichtet und eröffnet andererseits allen Schülerinnen und Schülern Zugänge zum fachlichen Lernen. Letzteres kann durch die konkrete Erarbeitung der sprachlichen Grundlagen der Unterrichtsgegenstände (wie Fachwortschatz und fachsprachliche Strukturen) auf die Teilnahme vorbereiten, wodurch eine sinnvolle Verknüpfung von Sprach- und Fachlernen sichergestellt wird. Dafür ist eine intensive Kooperation zwischen der Lehrperson der Deutschförderklasse und den Fachlehrpersonen notwendig. Die Vermittlung sprachlicher Kompetenzen soll deshalb auch über die Vermittlung der fachlichen Grundlagen in den Grundkompetenzen (zB Mathematik oder Englisch) erfolgen.
 
