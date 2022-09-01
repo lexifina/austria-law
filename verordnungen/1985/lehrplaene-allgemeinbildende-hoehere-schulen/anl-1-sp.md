@@ -48,6 +48,8 @@ Wie Anlage A.
 
 | Geometrisches Zeichnen | 2-5 | (III) |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
+
 | Biologie und Umweltkunde | 7-12 | III |
 
 | Chemie | 2-4 | (III) |
@@ -66,11 +68,9 @@ Wie Anlage A.
 
 | Berufsorientierung | – | 0-1 | 0-1 | 0-1 | 0-4 4) | III5) |
 
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-46) | III5) |
-
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-| Gesamtwochenstundenzahl | 29-32 | 30-34 | 30-34 | 33-36 | 122-129 |
+| Gesamtwochenstundenzahl | 29-33 | 30-35 | 30-35 | 33-37 | 126-133 |
 
 ___________________
 
@@ -86,7 +86,7 @@ ___________________
 
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-6) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 48, BGBl. II Nr. 267/2022)
 
 Freigegenstände, unverbindliche Übungen:
 
@@ -116,6 +116,8 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 
 | Geometrisches Zeichnen | 2 | 2 | (III) |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
+
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
 | Chemie | 2 | 2 | (III) |
@@ -134,9 +136,7 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 
 | Berufsorientierung | x 3) | x 3) | III4) |
 
-| Digitale Grundbildung | - | x | x | - | x5) | III4) |
-
-| Gesamtwochenstundenzahl | 31 | 33 | 30 | 35 | 129 |
+| Gesamtwochenstundenzahl | 32 | 34 | 31 | 36 | 133 |
 
 ________________________________
 
@@ -148,7 +148,7 @@ ________________________________
 
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-5) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 51, BGBl. II Nr. 267/2022)
 
 Freigegenstände, unverbindliche Übungen:
 
@@ -214,7 +214,7 @@ ________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40234979/image001.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40234979/image001.png | +1 | (IVa) |
+| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40245356/hauptdokument.img1is.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40245356/hauptdokument.img2is.png | +1 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 2 |
 
@@ -224,7 +224,7 @@ ________________________
 
 | Summe der Pflichtgegenstände | 33 | 30 | 33 | 33 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40234979/image002.png |
+| /Dokumente/Bundesnormen/NOR40245356/hauptdokument.img3is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 

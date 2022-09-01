@@ -48,13 +48,15 @@ Wie Anlage A.
 
 | Mathematik | 13-18 | (II) 2) |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
+
 | Biologie und Umweltkunde | 7-12 | III |
 
 | Chemie | 2-4 | (III) |
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40234976/image001.png | /Dokumente/Bundesnormen/NOR40234976/image002.png | /Dokumente/Bundesnormen/NOR40234976/image002.png | /Dokumente/Bundesnormen/NOR40234976/image002.png | /Dokumente/Bundesnormen/NOR40234976/image003.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img1is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img2is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img3is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img4is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img5is.png | (IVa) (IVa) |
 
 | Technisches und textiles Werken | 7-12 | IV |
 
@@ -64,11 +66,9 @@ Wie Anlage A.
 
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-45) | III6) |
 
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
-
 | sonstige. | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-| Gesamtwochenstundenzahl | 30-32 | 30-32 | 31-35 | 33-36 | 124-132 |
+| Gesamtwochenstundenzahl | 30-33 | 30-33 | 31-36 | 33-37 | 128-136 |
 
 _________________________
 
@@ -86,7 +86,7 @@ _________________________
 
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 7) aufgehoben durch Art. 2 Z 30, BGBl. II Nr. 267/2022)
 
 ### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
@@ -112,13 +112,15 @@ Wie Anlage A.
 
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
+
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
 | Chemie | 2 | 2 | (III) |
 
 | Physik | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40234976/image004.png | /Dokumente/Bundesnormen/NOR40234976/image005.png | /Dokumente/Bundesnormen/NOR40234976/image005.png | /Dokumente/Bundesnormen/NOR40234976/image005.png | /Dokumente/Bundesnormen/NOR40234976/image006.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img6is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img7is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img8is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img9is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img10is.png | (IVa) (IVa) |
 
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 
@@ -128,9 +130,7 @@ Wie Anlage A.
 
 | Berufsorientierung | x 4) | x 4) | III 5) |
 
-| Digitale Grundbildung | - | x | x | - | x6) | III5) |
-
-| Gesamtwochenstundenzahl | 31 | 31 | 34 | 36 | 132 |
+| Gesamtwochenstundenzahl | 32 | 32 | 35 | 37 | 136 |
 
 _________________
 
@@ -144,7 +144,7 @@ _________________
 
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 33, BGBl. II Nr. 267/2022)
 
 ### Freigegenstände:
 
@@ -220,7 +220,7 @@ ______________________
 
 | Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
 
-| /Dokumente/Bundesnormen/NOR40234976/image007.png |
+| /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img11is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 

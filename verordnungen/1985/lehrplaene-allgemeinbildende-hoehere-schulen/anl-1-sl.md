@@ -54,6 +54,8 @@ Wie Anlage A.
 
 | Mathematik | 13-18 | (II) |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
+
 | Biologie und Umweltkunde | 7-12 | III |
 
 | Chemie | 2-4 | (III) |
@@ -72,11 +74,9 @@ Wie Anlage A.
 
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
 
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
-
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-| Gesamtwochenstundenzahl | 30-32 | 30-33 | 30-33 | 31-34 | 123-126 |
+| Gesamtwochenstundenzahl | 30-33 | 30-34 | 30-34 | 31-35 | 127-130 |
 
 ### Freigegenstände und unverbindliche Übungen:
 
@@ -100,7 +100,7 @@ ________________________
 
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 7) aufgehoben durch Art. 2 Z 54, BGBl. II Nr. 267/2022)
 
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -124,6 +124,8 @@ ________________________
 
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
 
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
+
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
 | Chemie | 2 | 2 | (III) |
@@ -142,9 +144,7 @@ ________________________
 
 | Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 
-| Digitale Grundbildung | - | x | x | - | x6) | III4) |
-
-| Gesamtwochenstundenzahl | 31 | 32 | 31 | 32 | 126 |
+| Gesamtwochenstundenzahl | 32 | 33 | 32 | 33 | 130 |
 
 ### Freigegenstände und unverbindliche Übungen:
 
@@ -226,7 +226,7 @@ ___________________________
 
 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
-6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 57, BGBl. II Nr. 267/2022)
 
 ## Oberstufe
 
@@ -264,7 +264,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234980/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234980/image001.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img1is.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img2is.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -272,7 +272,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40234980/image002.png |
+| /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img3is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -312,7 +312,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234980/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234980/image001.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img4is.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img5is.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -320,7 +320,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40234980/image002.png |
+| /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img6is.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
