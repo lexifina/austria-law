@@ -184,7 +184,7 @@
 
 | Tiefbauspezialist/Tiefbauspezialistin (AV) – Baumaschinenbetrieb | Tiefbau |
 
-| Tischlereitechnik | Tischlerei |
+| Tischlereitechnik – Schwerpunkte Planung und Produktion | Tischlerei – Schwerpunkt Allgemeine Tischlerei |
 
 | Versicherungskaufmann/Versicherungskauffrau | Bürokaufmann/Bürokauffrau |
 
