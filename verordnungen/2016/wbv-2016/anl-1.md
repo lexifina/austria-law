@@ -64,27 +64,29 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40218622/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40218622/image002.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img1is.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img2is.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40218622/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40218622/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40218622/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40218622/image006.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img3is.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img4is.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img5is.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img6is.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
 | Zählkategorie | – Anteil in % – Chancenindikator |
 
-| 1.B.1 | Anzahl der Personen im Bereich des wissenschaftlichen/künstlerischen Personals mit einem Auslandsaufenthalt [pro Universität] (nach Geschlecht, Aufenthaltsdauer, Gastlandkategorie) |
+### 1.B.1 Anzahl der Auslandsaufenthalte des Personals
+
+### [pro Universität] (nach Geschlecht, Aufenthaltsdauer, Gastlandkategorie)
 
 | Anzahl | Gesamtanzahl innerhalb des Studienjahres (1. Oktober – 30. September) |
 
-| wissenschaftliches/ künstlerisches Personal | Angehörige der Universität gemäß § 94 Abs. 2 UG |
+| Personal | - wissenschaftliches/künstlerisches Personal: Angehörige der Universität gemäß § 94 Abs. 1 Z 4 UG - allgemeines Personal: Angehörige der Universität gemäß § 94 Abs 1 Z 5 UG |
 
-| Auslandsaufenthalt | Auslandsaufenthalt zum Zweck der Erfüllung von Lehr- und/oder Forschungsleistungen/Leistungen im Bereich der Entwicklung und Erschließung der Künste im Aufgabenbereich der betreffenden Person (mit Ausnahme der Teilnahme an Tagungen und Konferenzen) |
+| Auslandsaufenthalt | Auslandsaufenthalt zum Zweck der Erfüllung von dienstlichen Verpflichtungen bzw. Lehr- und/oder Forschungsleistungen/Leistungen im Bereich der Entwicklung und Erschließung der Künste im Aufgabenbereich der betreffenden Person |
 
-| Geschlecht | – Frauen – Männer |
+| Geschlecht | - Frauen - Männer |
 
-| Aufenthaltsdauer | – weniger als 5 Tage – 5 Tage bis zu 3 Monate – länger als 3 Monate |
+| Aufenthaltsdauer | - weniger als 5 Tage - 5 Tage bis zu 3 Monate - länger als 3 Monate |
 
-| Gastlandkategorie | – EU – Drittstaaten |
+| Gastlandkategorie | - EU - Drittstaaten |
 
 | 1.C.1 | Erlöse aus FE-Projekten/Projekten der Entwicklung und Erschließung der Künste in Euro [pro Universität, pro Wissenschafts-/Kunstzweig] (nach Auftrag-/Fördergeber-Organisation, Sitz der Auftrag-/Fördergeber-Organisation) |
 
@@ -96,7 +98,7 @@
 
 | Projekte der Entwicklung und Erschließung der Künste | Arbeiten gemäß § 26 Abs. 1 und § 27 Abs. 1 Z 2 und 3 UG im Bereich Entwicklung und Erschließung der Künste, an denen einzelne bzw. mehrere Personen mitarbeiten und bei denen auf die Ausstattung der Universität zurückgegriffen wird |
 
-| Auftrag-/ FördergeberOrganisation | – EU – andere internationale Organisationen – Bund (Ministerien) – Länder (inkl. deren Stiftungen und Einrichtungen) – Gemeinden und Gemeindeverbände (ohne Wien) – FWF – FFG – ÖAW – Jubiläumsfonds der ÖNB – sonstige öffentlich-rechtliche Einrichtungen (Körperschaften, Stiftungen, Fonds etc.) – Unternehmen – Private (Stiftungen, Vereine etc.) – sonstige |
+| Auftrag-/ FördergeberOrganisation | – EU – andere internationale Organisationen – Bund (Ministerien) – Christian Doppler Forschungsgesellschaft (CDG) – Länder (inkl. deren Stiftungen und Einrichtungen) – Gemeinden und Gemeindeverbände (ohne Wien) – Fonds zur Förderung der wissenschaftlichen Forschung (FWF) – Österreichische Forschungsförderungsgesellschaft mbH (FFG) – Österreichische Akademie der Wissenschaften (ÖAW) – Jubiläumsfonds der Oesterreichischen Nationalbank (ÖNB) – sonstige öffentlich-rechtliche Einrichtungen (Körperschaften, Stiftungen, Fonds etc.) – Unternehmen – Private (Stiftungen, Vereine etc.) – sonstige |
 
 | Sitz der Auftrag-/ FördergeberOrganisation | – national – EU – Drittstaaten |
 
@@ -116,7 +118,7 @@
 
 | Professorinnen/ Professoren und Äquivalente | Verwendungen 11, 12, 14, 81, 82 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
 
-| Zuordnung der Professorinnen/ Professoren und Äquivalente nach ISCED-F-2013-Studienfeldern (3. Ebene) | Die Jahresvollzeitäquivalente und Vollzeitäquivalente der Professor/innen und Äquivalente entsprechend der Kennzahl 1.A.1 (Professor/inn/en, Dozent/inn/en und Assoziierte Professor/inn/en) sind vollständig den gemäß § 51 Abs. 2 Z 14g UG definierten ISCED-F-2013-Studienfeldern (3. Ebene) zuzuordnen; das ISCED-Studienfeld 0114 „Ausbildung von Lehrkräften mit Fachspezialisierung“ ist nicht als eigenes Studienfeld darzustellen; vielmehr werden die diesem Studienfeld zugehörigen Studien gemäß § 3 Abs. 2 UniFinV anhand der Unterrichtsfächer/Spezialisierungen und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den entsprechenden Studienfeldern zugeordnet; darüber hinaus werden die aus dieser Zuordnung resultierenden Studien kumuliert als gesonderte Teilmenge der Gesamtsumme aller Studienfelder dargestellt. An den Medizinischen Universitäten haben, bedingt durch den zu leistenden Klinischen Mehraufwand, Abschlagsätze auf Grundlage von § 29 Abs. 5 UG zur Anwendung zu kommen. |
+| Zuordnung der Professorinnen/ Professoren und Äquivalente nach ISCED-F-2013-Studienfeldern (3. Ebene) | Die Jahresvollzeitäquivalente und Vollzeitäquivalente der Professor/innen und Äquivalente entsprechend der Kennzahl 1.A.1 (Professor/inn/en, Dozent/inn/en und Assoziierte Professor/inn/en) sind vollständig den gemäß § 51 Abs. 2 Z 14g UG definierten ISCED-F-2013-Studienfeldern (3. Ebene) zuzuordnen; das ISCED-Studienfeld 0114 „Ausbildung von Lehrkräften mit Fachspezialisierung“ ist nicht als eigenes Studienfeld darzustellen; vielmehr werden die diesem Studienfeld zugehörigen Studien gemäß § 3 Abs. 2 UniFinV anhand der Unterrichtsfächer/Spezialisierungen und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den entsprechenden Studienfeldern zugeordnet; darüber hinaus werden die aus dieser Zuordnung resultierenden Studien kumuliert als gesonderte Teilmenge der Gesamtsumme aller Studienfelder dargestellt. Im klinischen Bereich sind Abschläge für die Krankenversorgung in Höhe von 70 vH auf Grundlage von § 29 Abs. 5 UG zu berücksichtigen. |
 
 | Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur UHSBV) – Dozentinnen und Dozenten (Verwendung 14) – Assoziierte Professorinnen und Professoren (Verwendung 82) |
 
@@ -152,7 +154,7 @@
 
 | Bewerberinnen und Bewerber | Personen, die sich für ein Aufnahme- oder Eignungsverfahren zu einem ordentlichen Studium verbindlich anmelden |
 
-| Aufnahme– oder Eignungsverfahren | – § 63 Abs. 1 Z 4 UG: Überprüfung künstlerische Eignung – § 63 Abs. 1 Z 5 UG: Überprüfung sportliche Eignung – §§ 63a Abs. 1 und 7 UG: qualitative Zulassungsbedingungen für Master- und Doktoratsstudien – § 63a Abs. 8 UG: Aufnahmeverfahren in fremdsprachigen Master- und Doktoratsstudien – § 71b UG: Zulassung zu besonders stark nachgefragten Bachelor- und Diplomstudien – § 71c UG: Ergänzende Bestimmungen für die Zulassung zu den vom deutschen Numerus Clausus betroffenen Studien – § 71d UG: Zulassung zu an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien |
+| Aufnahme– oder Eignungsverfahren | – § 63 Abs. 1 Z 4 UG: Überprüfung künstlerische Eignung – § 63 Abs. 1 Z 5 UG: Überprüfung sportliche Eignung – § 63a Abs. 8 UG: Aufnahmeverfahren in fremdsprachigen Master- und Doktoratsstudien – § 71b UG: Zulassung zu besonders stark nachgefragten Bachelor- und Diplomstudien – § 71c UG: Ergänzende Bestimmungen für die Zulassung zu den vom deutschen Numerus Clausus betroffenen Studien – § 71d UG: Zulassung zu an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -226,7 +228,7 @@
 
 | Anzahl, Stichtag | Gesamtanzahl zum jeweiligen Wintersemester-Termin gemäß § 18 Abs. 5 UHSBV mit einem Dienst- bzw. Beschäftigungsverhältnis zum Stichtag 31. Dezember |
 
-| Doktoratsstudierende mit Beschäftigungsverhältnis | Studierende mit belegtem Studium (Studienmenge SB gemäß Anlage 11 UHSBV), eingeschränkt auf Doktoratsstudien (ohne Diplomstudien Human- und Zahnmedizin), und mit einem Dienst- bzw. Beschäftigungsverhältnis zum 31. Dezember. |
+| Doktoratsstudierende mit Beschäftigungsverhältnis | Studierende mit belegtem Studium (Studienmenge SB gemäß Anlage 11 UHSBV), eingeschränkt auf Doktoratsstudien (ohne Diplomstudien Human- und Zahnmedizin), und mit einem Dienst- bzw. Beschäftigungsverhältnis (inkl. Karenzierungen) zum 31. Dezember. |
 
 | Universität | Universität gemäß § 6 Abs. 1 UG oder jene Kapitalgesellschaften gemäß § 10 Abs. 1 UG, an denen die Universität Gesellschaftsanteile entweder zu 100% (Tochter-Gesellschaften) oder teilweise (Beteiligungen) hält |
 
@@ -306,7 +308,7 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Vortragsort | – Inland – Ausland |
+| Vortragsort | – Inland – Ausland – virtuell |
 
 | Veranstaltungstypus | – science to science/art to art – science to public/art to public |
 
@@ -430,7 +432,7 @@
 
 | Zeitraum | Rechnungsjahr (1. Jänner – 31. Dezember) |
 
-| Kosten | Die Gesamtsumme der Kosten gemäß § 4 KLRV Universitäten für Leistungen gemäß § 16 Abs. 2 Z 2 bis Z 4 KLRV Universitäten. Für die Kosten gemäß § 6 Abs. 1 Z 3 KLRV Universitäten sind Normkosten gemäß Anlage 1 KLRV Universitäten anzusetzen. |
+| Kosten | Die Gesamtsumme der Kosten gemäß § 4 KLRV Universitäten für Leistungen gemäß §16 Abs. 2 Z 2 bis Z 5 KLRV Universitäten. Für die Kosten gemäß § 6 Abs. 1 Z 3 KLRV Universitäten sind Normkosten gemäß Anlage 1 KLRV Universitäten anzusetzen. |
 
 | KLR-Disziplinengruppen | an der Universität vorhandene KLR-Disziplinengruppen gemäß Anlage 2 KLRV Universitäten |
 
