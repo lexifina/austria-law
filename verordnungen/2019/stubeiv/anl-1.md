@@ -94,8 +94,6 @@
 
 | Uganda | Uganda |
 
-| Vanuatu | Vanuatu |
-
 | Yemen | Jemen |
 
 | Zambia | Sambia |
