@@ -1,1285 +1,1197 @@
 ### Anlage C
 
-## LEHRPLAN DER BAUHANDWERKERSCHULE
+### ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLAN-BESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE, UNTERRICHTSORGANISATION, UNTERRICHTSPRINZIPIEN UND GEMEINSAME UNTERRICHTSGEGENSTÄNDE IN DEN BAUHANDWERKERSCHULEN FÜR BERUFSTÄTIGE
 
-## I. STUNDENTAFEL 1
+### I. ALLGEMEINES BILDUNGSZIEL
 
-### (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+Die Bauhandwerkerschulen für Berufstätige dienen im Sinne des § 59 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes im Rahmen der Aufgabe der österreichischen Schule zur
 
-| A. | Pflichtgegenstände | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
+  - a) Erweiterung der Fachbildung von Personen mit abgeschlossener Berufsausbildung, um sie zur Ausübung einer gehobenen Tätigkeit auf dem Gebiet des Bauwesens zu befähigen;
 
-| 1. | 2. | 3. |
+  - b) Befähigung, als mittlere Führungskräfte in den einschlägigen Bereichen der Wirtschaft und Verwaltung tätig zu werden;
 
-| 1. | Religion | 13 | 13 | 13 | 39 | (III) |
+  - c) Entwicklung und Förderung von sozialen und personalen Kompetenzen.
 
-| 2. | Deutsch und Kommunikation | 39 | 26 | 26 | 91 | (I) |
+Zur Bewältigung der Lebens-, im Besonderen der Berufsrealität, erwerben die Absolventinnen und Absolventen der Bauhandwerkerschulen für Berufstätige die im Folgenden genannten Kompetenzen:
 
-| 3. | Wirtschaft und Recht | 26 | 26 | – | 52 | III |
+- – Anwendung der im Alltag und in der Berufspraxis benötigten Fertigkeiten und Kenntnisse nach dem Stand der Technik sowie Einsatz von Maschinen, Geräten sowie analogen und digitalen Verfahren, den gesetzlichen Vorschriften entsprechend;
 
-| 4. | Angewandte Mathematik | 78 | 78 | – | 156 | I |
+- – Darstellung von Sachverhalten des Alltags- und Berufslebens in korrektem Deutsch in Wort und Schrift sowie situationsadäquate und adressatenbezogene Kommunikation;
 
-| 5. | Naturwissenschaftliche Grundlagen | 78 | – | – | 78 | II |
+- – Bewältigung kommunikativer Situationen, um gängige Sachverhalte, Produkte und Abläufe des Alltags- und Berufslebens schriftlich und mündlich zu beschreiben und zu präsentieren sowie Auseinandersetzung mit und Verständnis für anderssprachige Kulturen;
 
-| 6. | Angewandte darstellende Geometrie | 39 | 39 | – | 78 | I |
+- – Bewusstsein betreffend der eigenen kulturellen Identität und deren Bezug zu anderen Kulturen sowie Wahrnehmung und Reflexion von Gemeinsamkeiten und Unterschieden;
 
-| 7. | Angewandte Informatik | 26 | 26 | – | 52 | I |
+- – Berücksichtigung der Anliegen von Menschen mit Behinderungen und anderer Interessengruppen;
 
-| 8. | Mitarbeiterführung und -ausbildung | – | – | 65 | 65 | III |
+- – Beachtung der Grundsätze der Nachhaltigkeit;
 
-| 9. | Baukonstruktion | 78 | 78 | 78 | 234 | I |
+- – Beschreibung von Sachverhalten – auch in mathematisch-naturwissenschaftlicher Symbolik – und deren Darstellung in graphischer Form sowie Einsatz verschiedener Präsentationstechniken;
 
-| 10. | Statik | – | 52 | 52 | 104 | I |
+- – Kenntnisse über betriebliche Prozesse sowie über rechtliche und betriebswirtschaftliche Fakten und Zusammenhänge;
 
-| 11. | Baubetrieb | 39 | 39 | 26 | 104 | I |
+- – Beteiligung an gemeinsamen Lösungsprozessen im Team, Bereitschaft zur Weiterbildung sowie soziale, personale und kommunikative Kompetenzen;
 
-| 12. | Konstruktionsübungen | 65 | 65 | 52 | 182 | II |
+- – Teilnahme am öffentlichen Geschehen, Bekenntnis zu demokratischen Prinzipien, Streben nach Objektivität sowie Begegnung fremder Standpunkte mit Achtung und Toleranz.
 
-| Pflichtgegenstände der Ausbildungszweige (siehe A.1 bis A.3) | 104 | 143 | 273 | 520 |
+### II. FACHBEZOGENES QUALIFIKATIONSPROFIL
 
-| Gesamtstundenzahl | 585 | 585 | 585 | 1755 |
+Das fachbezogene Qualifikationsprofil des Lehrplans erfüllt zumindest die aktuellen kollektivvertraglichen Anforderungen für die Einstufung als gehobene Führungskraft ähnlich einer Polierin oder einem Polier.
 
-| A.1. | Pflichtgegenstände des Ausbildungszweiges für Maurer | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
+Die 6-semestrige Bauhandwerkerschule für Berufstätige wird geblockt in Form von drei Doppelsemestern geführt.
 
-| 1. | 2. | 3. |
+Darüberhinausgehend werden den Absolventinnen und Absolventen mit dem Unterricht im 5. und 6. Semester zusätzliche Kompetenzen vermittelt, die spezifischen Anforderungen des regionalen Arbeitsmarktes in besonderer Weise wie der Digitalisierung und der Automatisation sowie dem vernetzten, kreativen, situativen und lösungsorientierten Denken Rechnung tragen. Die Bauhandwerkerschule für Berufstätige ist eine bautechnische Ausbildung, die bereits (im Vorfeld) erworbene fachpraktische und fachtheoretische Kenntnisse, Fähigkeiten und Kompetenzen vertieft und miteinander verknüpft. Darüber hinaus werden in der Bauhandwerkerschule für Berufstätige die Grundlagen zur unternehmerischen Selbstständigkeit geschaffen. Die Praxisnähe der Ausbildung wird durch den fachpraktischen Unterricht in besonderer Weise vertieft.
 
-| 1.1 | Stahl-, Stahlbeton- und Holzbau | – | 52 | 65 | 117 | I |
+### Einsatzgebiete und Tätigkeitsfelder:
 
-| 1.2 | Technischer Ausbau | 39 | 26 | 65 | 130 | I |
+Die Absolventinnen und Absolventen sind besonders befähigt, als Schnittstelle zwischen Planung und Bauaufsicht einerseits und den Ausführenden auf der Baustelle andererseits zu fungieren. Darin sind Fähigkeiten der Personalführung, der Baustellenorganisation sowie der Qualitätssicherung und Vertragserfüllung enthalten. Darüber hinaus sind sie zum Umgang mit den Anforderungen der digitalisierten und automatisierten Baustelle befähigt. Sie sind in der Lage kreative Lösungen in wechselnden Systemen für komplexe Anforderungen anzubieten und Entscheidungen im Ablauf von Bauvorhaben unter Beachtung der ganzheitlichen und nachhaltigen Grundsätze zu treffen.
 
-| 1.3 | Vermessungswesen 2 | – | 26 | 39 | 65 | I |
+### CLUSTER
 
-| 1.4 | Entwurfzeichnen | – | – | 104 | 104 | I |
+Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenstände zu Clustern zusammengefasst. Fachübergreifendes Denken und Verstehen und fachübergreifendes Arbeiten zwischen den Unterrichtsgegenständen ist im Cluster zu forcieren. Es ist auch über die Cluster hinaus die Zusammenarbeit der Lehrerinnen und Lehrer zu fördern.
 
-| 1.5 | Laboratorium | – | 39 | – | 39 | I |
+### 1. Allgemein
 
-| 1.6 | Bautechnisches Praktikum und Produktionstechnik | 65 | – | – | 65 | IV |
+Die im Cluster „Allgemein“ zusammengefassten Module vermitteln den Absolventinnen und Absolventen der Bauhandwerkerschule für Berufstätige die für eine Tätigkeit im mittleren Management des Bauwesens notwendigen kognitiven, sozialen und kommunikativen Fähigkeiten.
 
-| A.2. | Pflichtgegenstände des Ausbildungszweiges für Zimmerer | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
+### 2. Organisation
 
-| 1. | 2. | 3. |
+Die im Cluster „Organisation“ zusammengefassten Module vermitteln den Absolventinnen und Absolventen der Bauhandwerkerschule für Berufstätige die für organisatorische Tätigkeiten im Bauwesen notwendigen Fähigkeiten.
 
-| 2.1 | Holzbau | 39 | 52 | 91 | 182 | I |
+### 3. Konstruktion
 
-| 2.2 | Technischer Ausbau | – | 26 | 39 | 65 | I |
+Die im Cluster „Konstruktion“ zusammengefassten Module vermitteln den Absolventinnen und Absolventen der Bauhandwerkerschule für Berufstätige die für das konstruktive Verständnis im Bauwesen notwendigen Fähigkeiten.
 
-| 2.3 | Vermessungwesen 2 | – | – | 39 | 39 | I |
+### 4. Planung
 
-| 2.4 | Entwurfzeichnen | – | – | 104 | 104 | I |
+Die im Cluster „Planung“ zusammengefassten Module vermitteln den Absolventinnen und Absolventen der Bauhandwerkerschule für Berufstätige die für die Interpretation und Erstellung von Planunterlagen im Bauwesen notwendigen Fähigkeiten.
 
-| 2.5 | Bautechnisches Praktikum und Produktionstechnik | 65 | 65 | – | 130 | IV |
+### LERNERGEBNISSE DER PFLICHTGEGENSTÄNDE
 
-| A.3. | Pflichtgegenstände des Ausbildungszweiges für Steinmetze | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
+### CLUSTER – 1. Allgemein
 
-| 1. | 2. | 3. |
+### DEUTSCH UND KOMMUNIKATION
 
-| 3.1 | Steinbau | 39 | 52 | 130 | 221 | I |
+Der Deutschunterricht hat zum Ziel, die Kommunikations-, Handlungs- und Reflexionsfähigkeit sowie das fachliche Wissen der Studierenden durch Lernen mit und über Sprache in einer mehrsprachigen Gesellschaft zu fördern. Somit ist der Deutschunterricht eine wichtige Grundlage für Identitätsfindung und eine aktive, emotionale und reflektierte Teilnahme am gesellschaftlichen und beruflichen Leben. Die sprachliche Bildung hat sich in besonderem Maße an der technischen berufspraktischen Ausbildung zu orientieren.
 
-| 3.2 | Technologie | – | 39 | 39 | 78 | I |
+In den Bereichen Zuhören und Sprechen, die im Lehrplan gemeinsam zu betrachten sind, können die Absolventinnen und Absolventen
 
-| 3.3 | Restaurieren und Modellieren | – | 26 | 52 | 78 | Va |
+- – aktiv zuhören sowie mündlichen Darstellungen folgen und sie verstehen;
 
-| 3.4 | Stilkunde und Schrift | – | 26 | 52 | 78 | IVb |
+- – Sprache verbal und nonverbal situationsangemessen, geschlechterspezifisch und sozial verantwortlich gebrauchen;
 
-| 3.5 | Bautechnisches Praktikum und Produktionstechnik | 65 | – | – | 65 | IV |
+- – passende Gesprächsformen in privaten und beruflichen Situationen anwenden, sich konstruktiv an Gesprächen und Diskussionen beteiligen sowie berufsbezogene Informationen einholen und geben;
 
-| B. | Freigegenstände | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
+- – Inhalte mit Medienunterstützung präsentieren.
 
-| 1. | 2. | 3. |
+Im Bereich Lesen können die Absolventinnen und Absolventen
 
-| Englisch | 26 | 26 | 26 | 78 | (I) |
+- – Texte aus dem privaten und beruflichen Umfeld formal und inhaltlich erschließen;
 
-| Zweitsprache Deutsch | 26 | – | – | 26 | I |
+- – sich mit Texten, Bildern, Filmen und anderen Medien kritisch auseinandersetzen.
 
-| CAD | 26 | – | – | 26 | I |
+Im Bereich Schreiben können die Absolventinnen und Absolventen
 
-__________________________
+- – Texte aus dem jeweiligen Berufsfeld adressatenadäquat verfassen und spezifische Gestaltungsmittel gezielt einsetzen;
 
-1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt III abgewichen werden.
+- – zu Texten kritisch Stellung nehmen und ihre Standpunkte mit Argumenten untermauern;
 
-2 Mit Übungen im Ausmaß von 13 Jahresstunden in der 3. Klasse.
+- – eigene und fremde Texte be- und überarbeiten.
 
-### II. ALLGEMEINES BILDUNGSZIEL
+Im Bereich Reflexion über gesellschaftliche Realität und Konzepte von Realität können die Absolventinnen und Absolventen
 
-Die Bauhandwerkerschule hat im Sinne des § 59 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes der Erweiterung der Fachbildung von Personen mit abgeschlossener Berufsausbildung zu dienen, um sie zur Ausübung einer gehobenen Tätigkeit auf dem Gebiet des Bauwesens zu befähigen.
+- – unterschiedliche Medien erkennen sowie über den Informations-, Bildungs- und Unterhaltungswert von Medien reflektieren;
 
-Die Absolventinnen und Absolventen sollen auf Grund ihrer Qualifikationen befähigt sein, als mittlere Führungskräfte in den einschlägigen Bereichen der Wirtschaft und Verwaltung tätig zu werden.
+- – zu Problemen von Individuum, Gemeinschaft und Gesellschaft Stellung nehmen;
 
-Sie sollen
+- – sich mit aktuellen technischen Entwicklungen auseinandersetzen und über Aspekte der Berufs- und Arbeitswelt reflektieren;
 
-- – Aufgaben in der Planung, Organisation und Kontrolle auf ihrem Fachgebiet selbstständig bewältigen können;
+- – Einblicke in andere Kulturen und Lebenswelten gewinnen.
 
-- – Lehrlinge ausbilden und Mitarbeiter im Sinne moderner Managementmethoden führen und fördern können;
+Im Bereich Sprachbewusstsein werden folgende übergreifende Lernergebnisse erreicht
 
-- – Kostenbewusstsein besitzen und zeitgemäße Maßnahmen des Umweltschutzes sowie der Sicherheit und Gesundheit am Arbeitsplatz kennen;
+- – Kenntnisse und Fertigkeiten in der Text-, Satz- und Wortgrammatik sowie Anwendung der Regeln der Orthografie und Zeichensetzung;
 
-- – die Fähigkeit besitzen, sich selbstständig im Fachgebiet und im betrieblichen Umfeld weiterzubilden und dadurch erworbenes Wissen ständig zu aktualisieren;
+- – umfassender Wortschatz einschließlich relevanter Fachsprachen sowie zielgerichteter Einsatz verschiedener Hilfsmittel;
 
-- – kommunikativ und sozial berufliche Situationen bewältigen können;
+- – konstruktiver Umgang mit Fehlern.
 
-- – interkulturelle Kompetenzen erwerben und in der Lage sein, sich mit ethischen und moralischen Werten sowie mit der religiösen Dimension des Lebens auseinanderzusetzen.
+### ANGEWANDTE MATHEMATIK
 
-Ziel der Ausbildung:
+Im Bereich Algebra, Geometrie und Analysis, im Bereich Algebra, Geometrie und Statistik und im Bereich Analysis können die Absolventinnen und Absolventen die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren nachhaltig anwenden. Sie können Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren. Sie sind in der Lage die für die Berufspraxis erforderliche Rechensicherheit zu erwerben und moderne Rechenhilfen praxisgerecht einzusetzen.
 
-Die Bauhandwerkerschule für Maurer, Zimmerer und Steinmetze ist eine schwerpunktmäßig auf den Erwerb von fachtheoretischen und fachpraktischen Fähigkeiten in wesentlichen Bereichen des Bauwesens ausgerichtete Ausbildung. Die Absolventinnen und Absolventen sind besonders befähigt, Aufgaben in der Ausführung, technischen Planung und Untersuchung von Bauwerken zu übernehmen. Kernbereiche der bauhandwerklichen Ausbildung sind allgemein Baukonstruktion, Baustatik, Baubetrieb und Konstruktionsübungen in Verbindung mit angewandter Informatik (einschließlich einfacher CAD-Anwendung) sowie weitere fachbezogene schulautonome Pflichtgegenstände für Maurer (Stahl-, Stahlbeton- und Holzbau, Technischer Ausbau und Vermessungswesen), für Zimmerer (Holzbau, Technischer Ausbau und Vermessungswesen) sowie für Steinmetze (Steinbau, Technologie, Restaurieren und Modellieren, Stilkunde und Schrift).
+### ANGEWANDTE INFORMATIK
 
-Die Ausbildung verfolgt primär das Ziel,
+Die Lernergebnisse der „Angewandten Informatik“ versetzen die Absolventinnen und Absolventen in die Lage, moderne Informationstechnologien sicher und kompetent im beruflichen Alltag anzuwenden und an den technologischen Entwicklungen einer modernen vernetzten Gesellschaft teilzuhaben.
 
-- – die für den Beruf erforderliche Anwendungssicherheit durch praktische Arbeiten in Konstruktion und praxisbezogenen Projektarbeiten zu erreichen,
+Im Bereich Informatiksysteme, Mensch und Gesellschaft kennen die Absolventinnen und Absolventen die gesellschaftlichen Auswirkungen von Informationstechnologien und können zu aktuellen IT-Themen kritisch Stellung nehmen. Sie können Kaufentscheidungen für gängige PC-Hardware treffen, Standardsoftware installieren und Netzwerkressourcen nutzen sowie gesetzliche Rahmenbedingungen und Datensicherheit berücksichtigen.
 
-- – ein ausreichendes Verständnis über Konstruktion sowie Ausführung und Ausstattung von Bauwerken sicher zu stellen,
+Im Bereich Publikation und Kommunikation können die Absolventinnen und Absolventen Dokumente unterschiedlicher Formate on- und offline nutzen, erstellen und publizieren sowie das Internet nutzen und über das Netz kommunizieren.
 
-- – eine angemessene allgemeine und betriebswirtschaftliche Bildung zu vermitteln.
+Im Bereich Tabellenkalkulation können die Absolventinnen und Absolventen mit geeigneten Funktionen Berechnungen durchführen und Diagramme erstellen.
 
-### Fachliche Kernkompetenzen:
+Im Bereich IT-Sicherheit können die Absolventinnen und Absolventen Bedrohungen und Angriffsvektoren benennen. Sie kennen die Grundbegriffe der Datensicherheit und können das Spannungsfeld zwischen Sicherheit und Privatsphäre erkennen. Sie sind in der Lage die Grundlagen verschiedener Authentifizierungsmethoden und grundlegende Zugriffsschutzmechanismen zu erklären bzw. exemplarisch einzurichten. Sie können digitale Identität erklären und digitale Signaturen verwenden sowie rechtliche Rahmenbedingungen nennen.
 
-Die Absolventinnen und Absolventen der Bauhandwerkerschule verfügen über folgende technische Kompetenzen:
+### ANGEWANDTE GEOMETRIE
 
-- – Mitwirkung in der Planung, Konstruktion von Details sowie in der Bauausführung von Bauvorhaben,
+Im Bereich Geometrische Grundlagen können die Absolventinnen und Absolventen den Aufbau geometrischer Objekte erfassen und diese in geeigneten Rissen auch CAD unterstützt darstellen.
 
-- – ökologische und ökonomische Materialauswahl und Produktionsvorbereitung,
+Im Bereich Baugeometrie können die Absolventinnen und Absolventen den geometrischen Aufbau von bautechnischen Objekten erfassen, diese in geeigneten Rissen auch CAD unterstützt darstellen sowie die enthaltenen geometrischen Informationen räumlich interpretieren und unter Anwendung geeigneter Konstruktionsmethoden raumgeometrische Aufgabenstellungen aus der Baupraxis lösen.
 
-- – Überwachung der Bauausführung und Baudurchführung,
+### GRUNDLAGEN DER BAUPHYSIK UND BAUCHEMIE
 
-- – Koordination der am Bau beteiligten Gewerbe einschließlich Qualitätssicherung,
+Im Bereich Bauphysik und Bauchemie können die Absolventinnen und Absolventen Aufgaben auch unter Anwendung fachspezifischer Software selbstständig lösen.
 
-- – Anwendung einschlägiger Bausoftware (einschließlich einfacher CAD-Anwendungen) und Vermessungsgeräte),
+### CLUSTER – 2. Organisation
 
-- – Kenntnis der einschlägigen Vorschriften und Verfahren.
+### WIRTSCHAFT UND RECHT
 
-### Fachübergreifenden Kernkompetenzen:
+Im Bereich Recht können die Absolventinnen und Absolventen die Voraussetzungen für den Abschluss und die Erfüllung eines Vertrages erläutern sowie Gewährleistungs-, Garantie- und Schadenersatzansprüche geltend machen. Sie können die verschiedenen Rechtsformen von Unternehmen und deren Organisation erläutern. Sie können die wesentlichen Bestimmungen des Arbeitsrechts sowie des Gewerberechts erläutern und im beruflichen Umfeld einsetzen.
 
-Im Bereich der persönlichen und sozialen Kompetenzen sollen die Absolventinnen und Absolventen der Bauhandwerkerschule insbesondere befähigt werden,
+Im Bereich Rechnungswesen können die Absolventinnen und Absolventen die Struktur des Jahresabschlusses beschreiben, aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen, eine einfache Einnahmen-Ausgabenrechnung durchführen und die Ergebniswirksamkeit von einfachen Geschäftsfällen auf den Jahresabschluss beurteilen. Sie können die wichtigsten Kostenbegriffe erläutern, mit vorgegebenen Daten Kalkulationen durchführen. Sie können die verschiedenen Erscheinungsformen der Ertragsteuern erläutern, das System der Umsatzsteuer erklären und eine vorsteuergerechte Rechnung erstellen.
 
-- – praktische Aufgaben genau und systematisch nach technischen Vorgaben norm- und gesetzeskonform auszuführen,
+Im Bereich Entrepreneurship können die Absolventinnen und Absolventen den Prozess einer Unternehmensgründung erläutern und die Funktionsweise der Marketing-Instrumente erklären, die wesentlichen Unternehmensbereiche und Abläufe im Unternehmen charakterisieren.
 
-- – Arbeitsaufträge sowohl eigenständig als auch im Team mit anderen Fachleuten zu erledigen,
+### MITARBEITERFÜHRUNG UND -AUSBILDUNG
 
-- – sich in den für die Fachrichtung relevanten Bereichen selbstständig weiterzubilden,
+Im Bereich Mitarbeiterführung können die Absolventinnen und Absolventen die Aufgaben der Führungskraft für die Erreichung der Unternehmensziele erläutern, Managementmodelle und Führungsstile beschreiben.
 
-- – Lehrlinge auszubilden sowie
+Im Bereich Personalentwicklung können die Absolventinnen und Absolventen Personalentwicklungsmaßnahmen treffen und kennen die relevanten Gesetze.
 
-- – mit Kunden und Lieferanten zu kommunizieren, relevante Dokumentationen zu verfassen, Beschreibungen und Fachliteratur zu verstehen.
+Im Bereich Betriebssoziologie können die Absolventinnen und Absolventen Konfliktsituationen zwischen Mitarbeiterinnen und Mitarbeitern erkennen und Lösungsstrategien entwickeln. Sie sind in der Lage gruppendynamische Prozesse zu erkennen und zu analysieren.
 
-### Tätigkeitsfelder:
-
-Die Einsatzgebiete der Absolventinnen und Absolventen liegen in der Mitplanung und Ausführung von Baukonstruktion und Bauinstallation, der Bauaufsicht einschließlich der Koordinierung aller am Bau beschäftigten Gewerbe in Erhaltung und Betrieb von baulichen Anlagen sowie Einmessungen.
-
-Die Dokumentation von Bauvorhaben (auch mittels einschlägiger Bausoftware und CAD), die Wartung von Baugeräten und Baumaschinen sowie das betriebliche Ausbildungswesen (im Besonderen auch Ausbildung von Lehrlingen) zählen zu den typischen Aufgabenbereichen. Die Anwendung einschlägiger Normen, der Bestimmungen über Gesundheit und Sicherheit am Arbeitsplatz und der Bauarbeiter-Schutzmaßnahmen sind Bestandteil aller Tätigkeiten.
+Die Lernergebnisse der in den Stundentafeln zusätzlich enthaltenen A. Pflichtgegenstände und die B. Schulautonomen Pflichtgegenstände werden in den jeweiligen Lehrplananlagen C.1, C.2 und C.3 dargestellt.
 
 ### III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-Siehe Anlage A, Abschnitt II:
+### III a. Allgemeine Bestimmungen
+
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1b des Schulorganisationsgesetzes) eröffnen im vorgegebenen Rahmen Freiräume im Bereich der Stundentafel und der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände). Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Studierenden, der Schulpartner insgesamt sowie des schulischen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+
+Schulautonome Lehrplanbestimmungen haben auf das Ausbildungsziel des Lehrplanes und die damit verbundenen gewerblichen Berechtigungen Bedacht zu nehmen sowie den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+
+### III b. Schulautonome Abweichungen von der Stundentafel
+
+Durch schulautonome Lehrplanbestimmungen können Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“) und schulautonome Pflichtgegenstände gemäß Anlage C.1, C.2 und C.3 das vorgesehene Stundenausmaß um insgesamt bis zu 80 Jahresstunden pro Klasse reduziert werden, um – im Ausmaß der Reduktion – andere Pflichtgegenstände zu vertiefen oder zu erweitern. Bei der Festlegung zusätzlicher schulautonomer Pflichtgegenstände haben die schulautonomen Lehrplanbestimmungen jedenfalls auch die Bildungs- und Lehraufgabe und den Lehrstoff sowie die Aufteilung der Unterrichtseinheiten auf die Jahresstunden zu enthalten.
+
+Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+
+### III c. Bestimmungen bezüglich Lehrstoff und Einstufung in die Lehrverpflichtungsgruppen
+
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Unterrichtsgegenstände vorgesehen werden, für die dieser Lehrplan keinen Lehrstoff enthält, haben die schulautonomen Lehrplanbestimmungen auch die diesbezüglichen Bestimmungen zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze vorgenommen werden.
+
+Bei der Schaffung zusätzlicher Unterrichtsgegenstände und bei der Veränderung bestehender Unterrichtsgegenstände ist auf das fachliche Ausbildungsziel des Lehrplanes und die folgenden Richtlinien zu achten:
+
+### Richtlinien für die Bildungs- und Lehraufgabe:
+
+Die Studierenden sollen allgemeine oder fachliche Kompetenzen erwerben, die die in den anderen Pflichtgegenständen vermittelten Haltungen, Kenntnisse und Fertigkeiten unter Berücksichtigung regionaler Erfordernisse vertiefen oder ergänzen.
+
+### Richtlinien für den Lehrstoff:
+
+Soweit sich der Lehrstoff auf Inhalte erstreckt, die nicht innerhalb der lehrplanmäßig vorgesehenen Unterrichtsgegenstände durch entsprechende Erhöhung des Stundenausmaßes abgedeckt werden können, sind folgende zusätzliche Fachgebiete vorgesehen:
+
+Fachgebiet „Fremdsprache“:
+
+Eine lebende Fremdsprache mit einer zum Pflichtgegenstand „Englisch“ analogen Gestaltung des Lehrstoffes (Lehrverpflichtungsgruppe I).
+
+Fachgebiet „Persönlichkeitsbildung“:
+
+Förderung der Persönlichkeitsentwicklung durch allgemein bildende, musische oder berufsbezogene Unterrichtsangebote. (Hinsichtlich der Einstufung in Lehrverpflichtungsgruppe siehe § 7 des Bundeslehrer-Lehrverpflichtungsgesetzes.)
+
+Fachgebiet „Wirtschaft und Technik“:
+
+Unterrichtsangebote, die die Vertiefung der wirtschaftlichen Bildung in Bezug zur jeweiligen Fachrichtung vertiefen (Lehrverpflichtungsgruppe II).
+
+Fachgebiet „Recht und Politische Bildung“:
+
+Unterrichtsangebote, die die rechtlichen Pflichtgegenstände vor allem im Hinblick auf die selbstständige Ausübung eines Handwerkes oder gebundenen Gewerbes bzw. die Politische Bildung vertiefen (Lehrverpflichtungsgruppe III).
+
+Fachgebiet „Umwelt“:
+
+Einführende Darstellung zur Ergänzung der technisch-naturwissenschaftlichen Bildung in allgemein-naturwissenschaftlichen Bereichen (Lehrverpflichtungsgruppe III).
+
+Fachgebiet „Spezielle Fachtheorie“:
+
+Die Fachtheorie vertiefende oder ergänzende Unterrichtsangebote mit nicht-enzyklopädischem Charakter (Lehrverpflichtungsgruppe I).
+
+Fachgebiet „Projekt“:
+
+Unterrichtsangebote, die eine gegenstandsübergreifende Vertiefung zum Ziel haben, unter Einbeziehung von fachtheoretischen sowie fachpraktischen Elementen mit Laboratoriumscharakter bzw. Konstruktionsübungen (Lehrverpflichtungsgruppe I).
+
+Fachgebiet „Allgemeine Fachtheorie“:
+
+Einführung in technisch-gewerbliche bzw. kunstgewerbliche Disziplinen, die nicht den Schwerpunkt der Fachausbildung darstellen (Lehrverpflichtungsgruppe II).
+
+### III d. Fernunterricht
+
+Im Bereich der Pflichtgegenstände kann vorgesehen werden, dass die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt, wobei das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen ist. Die Ausbildung mit Fernunterricht ist in einer Sozial- und Individualphase so durchzuführen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können und die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertrifft. Die Individualphase hat der selbstständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 
 ### IV. DIDAKTISCHE GRUNDSÄTZE
 
-Siehe Anlage A, Abschnitt III.
+Zur Erreichung des Bildungszieles ist von der Vorbildung der Studierenden auszugehen und der Lehrstoff in praxisnaher Form nach den Erfordernissen und dem Stand der Technik auszuwählen.
 
-### IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Der Vertiefung und Festigung von wesentlichen Lehrstoffinhalten ist gegenüber einer überblicksmäßigen Darstellung der Vorzug zu geben. Zur Förderung der Motivation ist problemorientiert in neue Themenbereiche einzuführen. Das Herstellen von Querverbindungen innerhalb eines Gegenstandes sowie zwischen verschiedenen Gegenständen ist für die Festigung des Lehrstoffes sowie für die Entwicklung interdisziplinärer Fähigkeiten von Bedeutung.
 
-a) Katholischer Religionsunterricht
+Entscheidend für den Unterrichtserfolg ist, dass der Lehrstoff in einer übersichtlichen Form und der Altersstufe entsprechend dargestellt wird. Einen wichtigen Beitrag dazu bilden Unterrichtsmittel und Verständnishilfen, vor allem auch jene, die von den Lehrenden selbst hergestellt werden.
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Zusammenarbeit der Lehrerinnen und Lehrer unerlässlich. Besonders empfehlenswert ist der Aufbau eines Beziehungsnetzes zwischen inhaltlich zusammenhängenden Gegenständen in Form von abgestimmten Lehrstoffverteilungsplänen.
 
-b) Evangelischer Religionsunterricht
+Die Anpassung des Unterrichtes an den aktuellen Stand der Technik verlangt, dass die Lehrenden ihre fachlichen Kenntnisse und Fähigkeiten stets weiterentwickeln. Dem Lehrplan kommt die Bedeutung eines richtungsweisenden Rahmens zu.
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+### V. UNTERRICHTSORGANISATION
 
-c) Altkatholischer Religionsunterricht
+Die Bearbeitung von Unterrichtsprojekten in Gruppenform erweist sich für die Vorbereitung auf die berufliche Situation als besonders nützlich und ist so anzulegen, dass sie zur Stärkung der kommunikativen Kompetenz der Studierenden beiträgt. Der Umgang mit Anregungen und der Kritik der Mitstudierenden bei der Problemlösung und die Selbstdiagnose sind für den Lernfortschritt und spätere berufliche Arbeitsformen wichtig.
 
-Siehe die Bekanntmachung BGBl. Nr. 279/1965.
+Elemente eines „Blended Learning“ können helfen, eine Verbindung von Theorie- und Praxisphasen in der Unterrichtsorganisation vorzunehmen und den Unterricht als solchen, aber auch Heimarbeiten und Praktika zu ergänzen und damit auch bei externen Arbeitsformen mit den Lehrenden und Studierenden elektronisch Kontakt zu halten.
 
-d) Islamischer Religionsunterricht
+Unter „Blended Learning“ versteht man die Unterrichtsorganisation, die eine Integration von elektronisch aufbereiteten Lernmaterialien in die Ausbildung gestattet. Diese Unterstützung funktioniert über den Lernprozess fördernde Internettechnologien, Lernplattformen oder Online-Dienste.
 
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+Exkursionen und Lehrausgänge, Vorträge von schulexternen Fachleuten fördern die Einsicht in technische und betrieblich-organisatorische Zusammenhänge sowie in das soziale Umfeld der Arbeitswelt.
 
-e) Israelitischer Religionsunterricht
+Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in Form eines Blockunterrichtes erfüllt werden. Außerdem können verschiedene Themenbereiche eines Unterrichtsgegenstandes durch verschiedene Lehrende entsprechend ihrer Vorbildung und ihres Fachwissens unterrichtet werden, wobei eine enge Kooperation der Lehrerinnen und Lehrer im Hinblick auf eine gemeinsame Beurteilung der Leistungen der Studierenden anzustreben ist.
+
+### VI. UNTERRICHTSPRINZIPIEN
+
+Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen die Sensibilisierung zur Gleichstellung von Frauen und Männern, die Entwicklung des Unternehmergeistes, die Wahrnehmung und Reflexion in den Bereichen Gesundheit, Wirtschaft, Umwelt und Nachhaltigkeit sowie eine Bewusstseinsbildung in den Bereichen Europapolitik und Medien sowie über das Leben als Verbraucherin und Verbraucher.
+
+Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen sowie Stressresistenz) dar.
+
+### VII. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+
+### (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+
+- 1. Katholischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
+
+- 2. Evangelischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
+
+- 3. Islamischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011 in der geltenden Fassung.
+
+- 4. Israelitischer Religionsunterricht
 
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
-f) Neuapostolischer Religionsunterricht
+- 5. Neuapostolischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
+Siehe die Bekanntmachung BGBl. II Nr. 108/2016 in der geltenden Fassung.
 
-g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage
+- 6. Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 
-Siehe die Bekanntmachung BGBl. Nr. 239/1988.
+Siehe die Bekanntmachung BGBl. Nr. 239/1988 in der geltenden Fassung.
 
-h) Orientalisch-orthodoxer Religionsunterricht
+- 7. Orientalisch-orthodoxer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 201/2004 in der geltenden Fassung.
 
-i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
+- 8. Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+Siehe die Bekanntmachung BGBl. II Nr. 114/2016 in der geltenden Fassung.
 
-j) Buddhistischer Religionsunterricht
+- 9. Buddhistischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 241/2008.
+Siehe die Bekanntmachung BGBl. II Nr. 241/2008 in der geltenden Fassung.
 
-## VI. BILDUNGS- UND LEHRAUFGABEN DER UNTERRICHTSGEGENSTÄNDE; AUFTEILUNG DES LEHRSTOFFES AUF DIE SCHULSTUFEN
+- 10. Freikirchlicher Religionsunterricht
 
-### A. Pflichtgegenstände
+Siehe die Bekanntmachung BGBl. II Nr. 194/2014 in der geltenden Fassung.
 
-## 2. DEUTSCH UND KOMMUNIKATION
+- 11. Alevitischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der geltenden Fassung.
+
+### VIII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE
+
+### Pflichtgegenstände
+
+### CLUSTER – 1. Allgemein
+
+### 1.2 DEUTSCH UND KOMMUNIKATION
+
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können
 
-- – die deutsche Standardsprache in Wort und Schrift im Alltag und bei beruflichen Anlässen unmissverständlich gebrauchen können;
+- – die deutsche Standardsprache in Wort und Schrift im Alltag und bei beruflichen Anlässen unmissverständlich gebrauchen;
 
-- – die in der gewerblichen Praxis üblichen Schriftstücke sprachlich richtig, exakt formuliert und verständlich abfassen können;
+- – die in der gewerblichen Praxis üblichen Schriftstücke sprachlich richtig und verständlich verfassen;
 
-- – mit Texten aus der Berufspraxis umgehen können;
+- – Grundkenntnisse der Kommunikation, Präsentation und Rhetorik anwenden;
 
-- – um die Bedeutung des Zusammenhanges von Kommunikationszweck und Darstellungsform wissen;
+- – verschiedene Lehr- und Arbeitsmethoden anwenden sowie Informationen beschaffen und erschließen;
 
-- – Grundkenntnisse der Kommunikation, Rhetorik und Präsentation erwerben;
+- – Medien und ihre Funktion in der Gesellschaft verstehen;
 
-- – verschiedene Lern- und Arbeitsmethoden anwenden sowie Informationen zielorientiert beschaffen (Nachschlagewerke, Internet) und erschließen können;
-
-- – Medien und ihre Funktion in der Gesellschaft verstehen und aus dem Medienangebot kritisch auswählen können.
+- – ausgewählten einfachen mündlichen und schriftlichen Darstellungen in verschiedenen Medien folgen, diese erfassen, Sprache aufmerksam und wertschätzend verwenden und sensibel mit Mehrsprachigkeit und Multikulturalität umgehen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Zuhören und Sprechen:
 
-Sprachgestaltung:
+Grundlagen der verbalen und nonverbalen Kommunikation, Darstellung von einfachen Sachverhalten in Standardsprache, Analysen und Stellungnahmen zu Problemen unter Einbringung von Objektivität und Toleranz, einfache Präsentationstechniken, Diskussion; Feedbackkultur, Fachreferate.
 
-Analysen und Stellungnahmen zu Problemen, unter Einbringung von Objektivität, (mündlich und schriftlich); Interview; Statement; Fachreferat.
+Bereich Lesen:
 
-Kultur – Gesellschaft – Medien:
+Vergleich von Themenkreisen in verschiedenen Darstellungsformen aus eigenen und anderen Kulturen und Lebenswelten, sinnerfassendes und empathisches Lesen; Erkennen und Filtern relevanter Inhalte, Informationsbeschaffung und Auswertung (Nachschlagewerke, Internet).
 
-Vergleichen von Themenkreisen in verschiedenen Darstellungsformen.
+Bereich Schreiben:
 
-Auseinandersetzung mit Texten:
+Berufsbezogene Textsorten (Lebenslauf, Bewerbung, Angebot, Bestellung, Auftragsbestätigung, Rechnung, Zahlungsbestätigung, Urgenz, Mahnung, Reklamation ua.), Schriftverkehr mit Behörden, Stellung nehmen; Sprachnormen, Wortschatzarbeit.
 
-Interpretation von Werken des deutschsprachigen Schrifttums.
+Schularbeiten: je eine von der Aufgabenstellung abhängige ein- oder zweistündige Schularbeit.
 
-Arbeitstechniken:
-
-Diskussionsleitung.
-
-Schriftverkehr:
-
-Formulierungen (Angebot, Bestellung, Auftragsbestätigung, Rechnung, Zahlungsbestätigung; Urgenz, Mahnung, Reklamation; Schriftverkehr mit Behörden; Werbung; Kauf-, Werk-, Bestands- und Darlehensvertrag).
-
-2. Klasse:
-
-Sprachgestaltung:
-
-Analysen und Stellungnahmen zu Problemen, unter Einbringung von Objektivität, Toleranz und Humor (mündlich und schriftlich); Interview; Statement; Fachreferat.
-
-Kultur – Gesellschaft – Medien:
-
-Vergleichen von Themenkreisen in verschiedenen Darstellungsformen; Arten von Medien
-
-Auseinandersetzung mit Texten:
-
-Vergleich von Themenkreisen (auch fremdsprachiger Literatur, bildende Kunst und Musik).
-
-Arbeitstechniken:
-
-Nonverbale Ausdrucksformen (Arten, Beziehung zur verbalen Ausdrucksform).
-
-Schriftverkehr:
-
-Zeugnisse und Bescheinigungen (Arbeitsbestätigung, Lehrzeugnis, Dienstzeugnis, Bescheinigung, Vollmacht).
-
-3. Klasse:
-
-Sprachgestaltung:
-
-Analysen und Stellungnahmen zu Problemen, unter Einbringung von Objektivität, Toleranz und Humor (mündlich und schriftlich, Interview; Statement; Fachreferat, Streitgespräch.
-
-Kultur – Gesellschaft – Medien:
-
-Arten von Medien.
-
-Auseinandersetzung mit Texten:
-
-Vergleich von Themenkreisen (auch fremdsprachiger Literatur, bildende Kunst und Musik).
-
-Arbeitstechniken:
-
-Nonverbale Ausdrucksformen (Arten, Beziehung zur verbalen Ausdrucksform).
-
-Schriftverkehr:
-
-Bewerbungen.
-
-Mindestens 2 Schularbeiten.
-
-### 3. WIRTSCHAFT UND RECHT
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können
 
-- – die wesentlichen Rechtsvorschriften für die unternehmerische Tätigkeit kennen;
+- – die deutsche Standardsprache in Wort und Schrift im Alltag und bei beruflichen Anlässen unmissverständlich gebrauchen;
 
-- – die für die Unternehmensgründung relevanten Rechtsvorschriften kennen;
+- – die in der gewerblichen Praxis üblichen Schriftstücke sprachlich richtig, exakt formuliert und verständlich verfassen;
 
-- – die wesentlichen steuerrechtlichen Vorschriften für Arbeitgeber und Arbeitnehmer kennen;
+- – Grundkenntnisse der Kommunikation, Präsentation und Rhetorik anwenden;
 
-- – wissen, welche Informationen dem betrieblichen Rechnungswesen entnommen werden können.;
+- – verschiedene Lehr- und Arbeitsmethoden anwenden sowie Informationen zielorientiert beschaffen und erschließen;
 
-- – volkswirtschaftliche Zusammenhänge kennen.
+- – Medien und ihre Funktion in der Gesellschaft verstehen und aus dem Medienangebot kritisch auswählen;
 
-Lehrstoff:
-
-1. Klasse:
-
-Öffentliches Recht:
-
-Aufbau des österreichischen Rechtssystems unter Berücksichtigung der Europäischen Union, Grundzüge der Gesetzgebung, der Verwaltung und Gerichtsbarkeit, Grundzüge der Gewerbeordnung.
-
-Bürgerliches Recht:
-
-Grundzüge des Personen-, Sachen- und Schuldrechts, Grundzüge des Konsumentenschutzgesetzes.
-
-Unternehmensrecht:
-
-Unternehmer, Firma, Firmenbuch, Stellvertreter, Rechtsformen.
-
-Volkswirtschaft:
-
-Marktmechanismen, magisches Vieleck.
-
-2. Klasse:
-
-Grundzüge des Steuerrechts:
-
-Einkommensteuer, Körperschaftsteuer, Umsatzsteuer.
-
-Betriebliches Rechnungswesen:
-
-Zweck, gesetzliche Grundlagen, System der doppelten Buchführung, Inventur, Bilanz, Konten, Verbuchung einfacher Geschäftsfälle unter Berücksichtigung der Umsatzsteuer, einfache Jahresabschlüsse.
-
-Einfache Fälle der Kalkulation.
-
-Grundzüge des Marketings. Grundzüge der Aufbau- und Ablauforganisation.
-
-### 4. ANGEWANDTE MATHEMATIK
-
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden sollen
-
-- – die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren kennen und nachhaltig anwenden können;
-
-- – Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren können;
-
-- – die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen können.
+- – ausgewählten mündlichen und schriftlichen Darstellungen in verschiedenen Medien folgen, diese erfassen, Sprache aufmerksam und wertschätzend verwenden und sensibel mit Mehrsprachigkeit und Multikulturalität umgehen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Zuhören und Sprechen:
 
-Grundrechenoperationen; Umformung von Termen, Verhältnisse und Proportionen; direkte und indirekte Proportionalität; Prozentrechnung; Potenzen und Wurzeln; Überschlagsrechnung; Statistische Kennzahlen.
+Grundlagen der verbalen und nonverbalen Kommunikation, Darstellung von einfachen Sachverhalten in Standardsprache, Analysen und Stellungnahmen zu Problemen unter Einbringung von Objektivität und Toleranz, einfache Präsentationstechniken, Diskussion, Feedbackkultur, Fachreferate.
 
-Geometrie:
+Bereich Lesen:
 
-Winkelmessung. Flächeninhalt und Umfang ebener Figuren. Satz des Pythagoras; Ähnlichkeit. Trigonometrie des rechtwinkeligen Dreiecks. Volumen- und Oberflächenberechnung.
+Vergleich von Themenkreisen in verschiedenen Darstellungsformen aus eigenen und anderen Kulturen und Lebenswelten, sinnerfassendes und empathisches Lesen, Erkennen und Filtern relevanter Inhalte, Informationsbeschaffung und Auswertung (Nachschlagewerke, Internet).
 
-2. Klasse:
+Bereich Schreiben:
 
-Funktionen und Gleichungen:
+Berufsbezogene Textsorten (Lebenslauf, Bewerbung, Angebot, Bestellung, Auftragsbestätigung, Rechnung, Zahlungsbestätigung, Urgenz, Mahnung, Reklamation ua.); Schriftverkehr mit Behörden, Stellung nehmen, Sprachnormen, Wortschatzarbeit.
 
-Funktionsbegriff, Darstellung von Funktionen. Lineare Funktionen und Gleichungen; Interpolation. Quadratische Funktionen und Gleichungen. Exponential- und Logarithmusfunktion. Kreisfunktionen. Lineare Gleichungssysteme mit zwei Variablen.
+Schularbeiten: je eine von der Aufgabenstellung abhängige ein- oder zweistündige Schularbeit.
 
-Analysis:
-
-Elemente der Differenzial- und Integralrechnung.
-
-Anwendungen aus dem Fachgebiet. Gebrauch der in der Praxis üblichen Rechenhilfsmittel.
-
-In jeder Klasse zwei Schularbeiten.
-
-### 5. NATURWISSENSCHAFTLICHE GRUNDLAGEN
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können
 
-- – die für die Berufspraxis bedeutsamen physikalischen, chemischen und ökologischen Grundlagen kennen;
+- – die deutsche Standardsprache in Wort und Schrift im Alltag und bei beruflichen Anlässen unmissverständlich gebrauchen sowie mit Fehlern konstruktiv umgehen;
 
-- – weiterführende Literatur mit Verständnis lesen können.
+- – die in der gewerblichen Praxis üblichen Schriftstücke sprachlich richtig, exakt formuliert und verständlich verfassen;
+
+- – vertiefte Kenntnisse der Kommunikation, Präsentation und Rhetorik anwenden;
+
+- – verschiedene Lehr- und Arbeitsmethoden anwenden sowie Informationen zielorientiert beschaffen und erschließen;
+
+- – Medien und ihre Funktion in der Gesellschaft verstehen und aus dem Medienangebot kritisch auswählen;
+
+- – mündlichen und schriftlichen Darstellungen in verschiedenen Medien folgen, diese erfassen, Sprache aufmerksam und wertschätzend verwenden und sensibel mit Mehrsprachigkeit und Multikulturalität umgehen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Zuhören und Sprechen:
 
-Angewandte Physik:
+Einfache Stellungnahmen, Wege zum freien Sprechen, Grundlagen der Gesprächsführung und Diskussion, Präsentationstechniken, Fachreferate, Feedbackkultur.
 
-Arbeitsweise der Physik; Grundgrößen und Einheiten; Grundlagen der Mechanik, Elektrizitätslehre, Optik und Wärmelehre; ausgewählte Kapitel der Atom- und Kernphysik.
+Bereich Lesen:
 
-Angewandte Chemie:
+Auseinandersetzung mit nicht literarischen und literarischen Texten zu verschiedenen Themenkreisen, Analyse und Interpretation von Texten aus eigenen und anderen Kulturen und Lebenswelten, Erkennen und Filtern relevanter Inhalte, Informationsbeschaffung und Auswertung (Nachschlagewerke, Internet).
 
-Aufbau der Materie; chemische Reaktionen, Reaktionstypen, Elektrochemie; anorganische und organische Grundstoffe.
+Bereich Schreiben:
 
-Ökologie:
+Zeugnisse und Bescheinigungen (Arbeitsbestätigung, Lehrzeugnis, Dienstzeugnis, Bescheinigung, Vollmacht ua.), Protokollieren und Mitschriften verfassen; Zusammenfassen sowie einfache Formen des Argumentierens, Verbalisieren von Sachverhalten, Sprachnormen, Wortschatzarbeit.
 
-Ökosphäre und Ökosysteme (Luft, Wasser, Boden), Kreisläufe, Gleichgewichte, Belastungen, Umweltschutz.
+Schularbeiten: je eine von der Aufgabenstellung abhängige ein- oder zweistündige Schularbeit.
 
-Anwendungen und Fallbeispiele im Umfeld des Fachgebietes.
-
-### 6. ANGEWANDTE DARSTELLENDE GEOMETRIE
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können
 
-- – den geometrischen Aufbau von bautechnischen Objekten erfassen, in geeigneten Rissen darstellen und gegebenenfalls mit 3-D-Programmen modellieren können;
+- – die deutsche Standardsprache in Wort und Schrift im Alltag und bei beruflichen Anlässen unmissverständlich gebrauchen;
 
-- – die in (Plan-)Rissen enthaltenen geometrischen Informationen räumlich interpretieren und unter Anwendung geeigneter Abbildungsmethoden zur Konstruktion verwerten und räumliche Gegebenheiten auch in Handskizzen darstellen können.
+- – mit Fehlern reflexiv umgehen sowie Sprache sensibel und gendergerecht anwenden;
+
+- – die in der gewerblichen Praxis üblichen Schriftstücke sprachlich richtig, exakt formuliert und verständlich verfassen sowie Sachverhalte aus dem beruflichen Umfeld darlegen;
+
+- – monologische oder dialogische Sprechsituationen unter Einbeziehung der Fachrichtung bewältigen;
+
+- – vertiefte Kenntnisse der Kommunikation, Präsentation und Rhetorik mit Medienunterstützung umsetzen;
+
+- – verschiedene Lehr- und Arbeitsmethoden anwenden sowie Informationen zielorientiert beschaffen und erschließen;
+
+- – mündlichen und schriftlichen Darstellungen in verschiedenen Medien folgen, diese erfassen, Sprache aufmerksam und wertschätzend verwenden und sensibel mit Mehrsprachigkeit und Multikulturalität umgehen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Zuhören und Sprechen:
 
-Gerade, Fläche, Körper:
+Einfache Stellungnahmen, Wege zum freien Sprechen, Grundlagen der Gesprächsführung und Diskussion, Präsentationstechniken, Fachreferate, Feedbackkultur.
 
-Grundriss, Aufriss, Kreuzriss (Normalrisse in den Koordinatenebenen, Anordnung in der Zeichenebene).
+Bereich Lesen:
 
-Konstruieren in Normalrissen:
+Auseinandersetzung mit nicht literarischen und literarischen Texten zu verschiedenen Themenkreisen, Analyse und Interpretation von Texten aus eigenen und anderen Kulturen und Lebenswelten, Erkennen und Filtern relevanter Inhalte; Informationsbeschaffung und Auswertung (Nachschlagewerke, Internet).
 
-Normalprojektion, Schnitt ebenflächig begrenzter Objekte und Seitenrisse als Konstruktionshilfsmittel für die Anwendung auf Bauteile, Dachausmittlung und Holzverbindungen; kotierte Projektion.
+Bereich Schreiben:
 
-2. Klasse:
+Zeugnisse und Bescheinigungen (Arbeitsbestätigung, Lehrzeugnis, Dienstzeugnis, Bescheinigung, Vollmacht ua.), Protokollieren und Mitschriften verfassen, Zusammenfassen sowie einfache Formen des Argumentierens, Strukturieren sowie Aufbereiten von Informationen unter Einbeziehung von Fachliteratur, Verbalisieren von Sachverhalten, Sprachnormen, Wortschatzarbeit.
 
-Axonometrie ebenflächig begrenzter Objekte.
+Schularbeiten: je eine von der Aufgabenstellung abhängige ein- oder zweistündige Schularbeit.
 
-Perspektive:
+### 1.3 ANGEWANDTE MATHEMATIK
 
-Zentralprojektion, Fern- und Fluchtpunkte, Fluchtgerade, Durchschnittverfahren bei horizontaler Blickachse, Messen in horizontalen und lotrechten Geraden; Anwendung auf Bauobjekte.
-
-In jeder Klasse eine Schularbeit.
-
-### 7. ANGEWANDTE INFORMATIK
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – den Aufbau, die Wirkungsweise und die Einsatzmöglichkeiten elektronischer Informationsverarbeitungsanlagen kennen;
+Bereich Algebra und Geometrie, Statistik
 
-- – Standardsoftware zur Lösung von Aufgaben des Fachgebietes auswählen und anwenden können;
+- – die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren nachhaltig anwenden;
 
-- – Informationen auf elektronischem Wege beschaffen und weitergeben können.
+- – Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren;
+
+- – die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Vertiefung und Ergänzung von Vorkenntnissen.
 
-Grundlagen der Informationsverarbeitung:
+Bereich Algebra und Geometrie, Statistik:
 
-Aufbau, Organisation und Betriebssysteme von Einzelarbeitsplatzanlagen. Grundzüge des Programmierens.
+Grundrechenoperationen, Umformung von Termen, Verhältnisse und Proportionen, direkte und indirekte Proportionalität, Prozentrechnung, Potenzen und Wurzeln; Überschlagsrechnung, statistische Kennzahlen.
 
-Arbeiten mit Softwarewerkzeugen:
+Häufigkeitsverteilung, Kenngrößen.
 
-Textverarbeitung, Tabellenkalkulation.
-
-2. Klasse:
-
-Arbeiten mit Softwarewerkzeugen:
-
-Präsentationssysteme, Projektplanungssoftware, Internet, Mailsystem. Anwendungen und Fallbeispiele aus dem Fachbereich.
-
-Auswirkungen der Informationsverarbeitung:
-
-Datensicherheit, Datenschutz, Schutz geistigen Eigentums; Auswirkungen auf Gesellschaft und Arbeitswelt.
-
-### 8. MITARBEITERFÜHRUNG UND -AUSBILDUNG
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – die Aufgaben der Führungskraft für die Erreichung der Unternehmensziele kennen;
+Bereich Algebra und Geometrie, Analysis
 
-- – Managementmodelle und Führungsstile kennen;
+- – die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren nachhaltig anwenden;
 
-- – Konfliktsituationen zwischen Mitarbeitern/innen erkennen und Lösungsstrategien entwickeln können;
+- – Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren;
 
-- – gruppendynamische Prozesse kennen und verstehen;
-
-- – Personalentwicklungsmaßnahmen kennen.
+- – die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen.
 
 ### Lehrstoff:
 
-3. Klasse:
+Bereich Algebra und Geometrie, Analysis:
 
-Mitarbeiterführung:
+Winkelmessung, Flächeninhalt und Umfang ebener Figuren; Satz des Pythagoras, Ähnlichkeit, Trigonometrie des rechtwinkeligen Dreiecks.
 
-Führungsaufgaben, Führungsmethoden und -stile, Motivationstheorien, Managementmodelle.
+Volumen- und Oberflächenberechnung.
 
-Betriebssoziologie:
+Lineare Funktionen und lineare Gleichungssysteme.
 
-Gruppendynamik, Rollen, Teamarbeit.
-
-Personalentwicklung:
-
-Interessensvertretungen, Einteilung der Arbeitnehmer, Zustandekommen eines Arbeitsvertrages, Rechte- und Pflichten aus dem Arbeitsverhältnis, Beendigung des Arbeitsverhältnisses; Arbeitnehmerschutz; Relevante Bestimmungen des Berufsausbildungsgesetzes und des Kinder- und Jugendlichenbeschäftigungsgesetzes.
-
-Lernpsychologie, Lerntheorien, Lehrverhalten; Lernmotivation, Planung, Organisation und Kontrolle von Lernprozessen, Aus- und Weiterbildungssysteme in Österreich.
-
-### 9. BAUKONSTRUKTION
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – bautechnische Verfahren und Konstruktionen kennen sowie Bausysteme und Baustoffe norm- und fachgerecht auswählen können;
+Bereich Algebra und Geometrie, Analysis
 
-- – einfache haustechnische Anlagen kennen.
+- – die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren nachhaltig anwenden;
+
+- – Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren;
+
+- – die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Algebra und Geometrie, Analysis:
 
-Bauplatz:
+Trigonometrie, quadratische Funktionen und quadratische Gleichungen.
 
-Baugrund, Abstecken, Erdarbeiten, Absicherungen.
+Exponentialfunktion, Exponentialrechnungen, Anwendungen.
 
-Gründungen:
+Differenzialrechnung (Differenzen- und Differenzialquotient, Ableitungsregeln, Anwendungen der Differenzialrechnung).
 
-Fundamente, Abdichtungen.
+4. Semester – Kompetenzmodul 4:
 
-Baustoffe:
+Die Studierenden können im
 
-Ziegel, Bausteine, Bindemittel, Verputz, Putzträger; Beton; Gips; Holz, Holzschutz.
+Bereich Analysis
 
-Mauerwerk:
+- – die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren nachhaltig anwenden;
 
-Massiv-, Leicht-, Holz- und Zwischenwände; Fänge; Arbeits- und Schutzgerüste.
+- – Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren;
 
-2. Klasse:
-
-Deckenkonstruktionen:
-
-Massiv- und Holzdecken, Gewölbe; Schalungen und Rüstungen; Deckenunterschichten; Fußböden.
-
-Baustoffe:
-
-Dämm-, Dicht-, Kleb-, Sperrstoffe; Metallprofile.
-
-Dachkonstruktionen:
-
-Dachstühle, Dachausbauten, Flachdächer, Terrassen, Balkone, Loggien, Brüstungen, Geländer; Dachdecker- und Bauspenglerarbeiten.
-
-Stiegen:
-
-Holz-, Massiv- und Stahlkonstruktionen; Stiegengeländer.
-
-3. Klasse:
-
-Bauphysik:
-
-Wärme-, Feuchtigkeits-, Schall- und Brandschutz.
-
-Baustoffe:
-
-Glas, Kunststoff; Farbe, Anstrich.
-
-Ausbauarbeiten:
-
-Wand- und Deckenverputz; Fenster, Türen, Tore und Portale; Bewegungsfugen; Platten- und Fliesenlegerarbeiten.
-
-Haustechnik:
-
-Heizung, Lüftung, Installation.
-
-### 10. STATIK
-
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden sollen
-
-- – einfache statische Aufgaben des Fachgebietes mit zeichnerischen und rechnerischen Methoden lösen sowie einfache Bauteile bemessen können;
-
-- – praxisübliche Hilfsmittel, wie Tabellenwerke, elektronische Rechengeräte und, soweit vorhanden, Fachsoftware, anwenden können.
+- – die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen.
 
 ### Lehrstoff:
 
-2. Klasse:
+Bereich Analysis:
 
-Kräfte:
+Integralrechnung (bestimmtes und unbestimmtes Integral, Integration elementarer Funktionen, Anwendungen der Integralrechnung).
 
-Zusammensetzung, Zerlegung, Gleichgewicht; Schwerpunktbestimmung; Standsicherheit; Belastungsarten und -normen; Lastaufstellungen.
+Wahrscheinlichkeit (Additions- und Multiplikationsregel), diskrete und stetige Verteilungen.
 
-Träger:
+Anwendungen aus dem Fachgebiet.
 
-Statisch bestimmte Träger, Auflagerkräfte, Schnittgrößen.
+Eine Schularbeit im Semester.
 
-Fachwerke:
+### 1.4 ANGEWANDTE INFORMATIK
 
-Auflagerkräfte, Stabkräfte.
-
-3. Klasse:
-
-Festigkeit:
-
-Zug, Druck, Biegung, Abscheren, Schub, Knickung.
-
-Systeme:
-
-Gelenkträger, Durchlaufträger.
-
-### 11. BAUBETRIEB
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – einfache Abrechnungen und Bauüberwachungen von Bauvorhaben mittlerer Größe norm- und fachgerecht durchführen können sowie die Einsatzmöglichkeiten und Wartungserfordernisse von Baumaschinen und Geräten kennen;
+Bereich Informatiksysteme, Mensch und Gesellschaft
 
-- – bei der Baubetriebsorganisation den Umweltschutz berücksichtigen.
+- – Hardware-Komponenten und deren Funktionen benennen und erklären, Anschaffungsentscheidungen treffen sowie einfache Fehler der Hardware erkennen;
+
+- – marktübliche Betriebssysteme benennen, Daten verwalten, Software installieren und deinstallieren und die Arbeitsumgebung einrichten und gestalten;
+
+- – Netzwerksressourcen nutzen;
+
+- – Daten sichern, sie vor Beschädigung und unberechtigtem Zugriff schützen sowie gesetzliche Rahmenbedingungen berücksichtigen;
+
+- – die gesellschaftlichen Auswirkungen von Informationstechnologien erkennen und zu aktuellen IT-Themen kritisch Stellung nehmen.
+
+Bereich IT-Sicherheit
+
+- – Bedrohungen und Angriffsvektoren benennen;
+
+- – die Grundbegriffe der Datensicherheit;
+
+- – das Spannungsfeld zwischen Sicherheit und Privatsphäre erkennen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Informatiksysteme, Mensch und Gesellschaft:
 
-Rechtliche Grundlagen für die Errichtung von Bauwerken:
+Arbeitsspeicher, Festplatten und andere Speichermedien, Monitore, Drucker, Scanner, Hardware für Internetzugang und mobile Endgeräte.
 
-Bauordnung, Flächenwidmung, Grundbuch, Bewilligungsverfahren, Bauvertrag, Normen und Richtlinien, Ziviltechnikergesetz, Bauarbeiterschutzverordnung, Bauarbeitenkoordinationsgesetz.
+Marktübliche Betriebssysteme, Desktopeinstellungen, Druckerverwaltung, Dateiverwaltung, Installation.
 
-2. Klasse:
+Netzwerkkomponenten, Verwendung von Druckern im Netzwerk, Einstellungen im Mail-Client, im Browser und in Cloud-Diensten.
 
-Baumaschinen und -geräte:
+Medien zur Datensicherung, Virenschutz.
 
-Einsatz, Leistungsfähigkeit, Wartung, Wirtschaftlichkeit, Kosten.
+Grundsätze des Datenschutz- und Telekommunikationsgesetzes, Bedeutung des Urheberrechts (Copyright, Lizenzverträge – Shareware, Freeware, Open Source), gesellschaftliche Auswirkungen der Informationstechnologie.
 
-Bauorganisation:
+Bereich IT-Sicherheit:
 
-Betriebsorganisation, Baustelleneinrichtung, Projektmanagement, Baustellendokumentation, Winterbaubetrieb, Umweltschutz.
+Grundbegriffe der Datensicherheit, Bedrohungen, Angriffsvektoren, Erkennung von Schadsoftware, Schutz personenbezogener Daten, Sicherheitseinstellungen und Dokumentenschutz.
 
-3. Klasse:
-
-Vergabe:
-
-Vergabevorschriften für Bauleistungen, Massenermittlung, Materialbedarf, Kostenschätzung, Leistungsverzeichnis, Vergabeverfahren, Angebotsbewertung, Zuschlag.
-
-Abrechnung:
-
-Teilrechnung, Schlussrechnung (auch EDV-gestützt).
-
-### 12. KONSTRUKTIONSÜBUNGEN
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen einfache normgerechte Bau- und Konstruktionszeichnungen unter Anleitung anfertigen können.
+Die Studierenden können im
+
+Bereich Publikation und Kommunikation
+
+- – Daten eingeben, bearbeiten, formatieren, drucken sowie Dokumente erstellen und bearbeiten;
+
+- – Präsentationen erstellen;
+
+- – das Internet nutzen und über das Netz kommunizieren.
+
+Bereich Tabellenkalkulation
+
+- – Berechnungen durchführen, Diagramme erstellen und Daten austauschen.
+
+Bereich IT-Sicherheit
+
+- – die Grundlagen verschiedener Authentifizierungsmethoden erklären;
+
+- – grundlegende Zugriffsschutzmechanismen erklären und exemplarisch einrichten;
+
+- – digitale Identität erklären und digitale Signaturen verwenden sowie rechtliche Rahmenbedingungen nennen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Publikation und Kommunikation:
 
-Elemente:
+Erstellen und Bearbeiten von Dokumenten mit Textverarbeitungsprogrammen, Erstellen von Präsentationen.
 
-Zeichengeräte, Zeichentechniken, Normen, Planerstellung, Bemaßung, Beschriftung und Maßlisten.
+LAN, WLAN, Internetdomänen, Suchmaschinen, Webmail, E-Mail, einfache Bildbearbeitung, Kommunikationsdienste und -plattformen.
 
-Fertigkeiten:
+Bereich Tabellenkalkulation:
 
-Zeichnen und Skizzieren einfacher Objekte.
+Erstellung und Bearbeitung von Tabellen und Diagrammen, Arbeiten mit Formeln und vordefinierten Funktionen, Beispiele aus der Fachtheorie.
 
-Pläne:
+Bereich IT-Sicherheit:
 
-Grundrisse, Schnitte und einfache Details nach gegebenen Planunterlagen.
+Authentifizierung, Autorisierung, Überwachungsmechanismen, sichere Datenträger.
 
-2. Klasse:
+Anwendungssicherheit, Schadsoftwareschutz, digitale Identität, digitale Signatur, rechtliche Grundlagen.
 
-Pläne:
+### 1.5 DARSTELLENDE GEOMETRIE
 
-Einreich- und Ausführungszeichnungen (Polierplan) und einfache Detailzeichnungen eines kleineren Bauvorhabens nach Entwurfsvorlage.
-
-3. Klasse:
-
-Pläne:
-
-Ausführungszeichnungen aus dem Ausbildungsschwerpunkt, gegebenenfalls unter CAD-Anwendung.
-
-## A.1. Pflichtgegenstände des Ausbildungszweiges für Maurer
-
-### 1.1 STAHL-, STAHLBETON- UND HOLZBAU
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – einfache Aufgaben des Stahl-, Stahlbeton- und Holzbaues unter Anleitung statisch und konstruktiv bearbeiten können;
+Bereich Geometrische Grundlagen
 
-- – Bewehrungs- und Schalungspläne erstellen und auswerten können.
+- – den Aufbau geometrischer Objekte erfassen und diese in geeigneten Rissen auch CAD unterstützt darstellen.
 
 ### Lehrstoff:
 
-2. Klasse:
+Bereich Geometrische Grundlagen:
 
-Beton und Stahlbeton:
+Abbildungsverfahren (Normal- und Parallelrisse), Raumvorstellungsübungen und geometrische Freihandskizzen.
 
-Verbundkörper, Baustoffe und Beanspruchung, Normen, Stahleinlagen; Verlegen der Bewehrung.
+Konstruieren in Normalrissen (wahre Länge, wahre Größe), Grundlagen der Dachausmittlung; einfache Schnitte ebenflächig begrenzter Objekte.
 
-Schalungen und Rüstungen:
-
-Arten, Beanspruchung, Herstellung.
-
-Bemessung:
-
-Fundamente, Stützen, Wände; Rechteckquerschnitt bei einfacher Biegung, Stahlbetonplatten, Plattenbalken; Schubsicherung.
-
-3. Klasse:
-
-Stahlbau:
-
-Werkstoffe, Normen; Verbindungsarten; Konstruktionsarten.
-
-Holzbau:
-
-Werkstoffe, Normen; Verbindungsarten; Konstruktionsarten.
-
-Erhaltung:
-
-Korrosions- und Brandschutz; Transport, Montage.
-
-### 1.2 TECHNISCHER AUSBAU
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – einfache haustechnische Aufgaben umsetzen können;
+Bereich Baugeometrie
 
-- – einfache Aufgaben des Tiefbaues lösen können.
+- – den Aufbau geometrischer Objekte aus dem Baubereich erfassen und diese in geeigneten Rissen auch CAD unterstützt darstellen;
+
+- – die in Rissen enthaltenen geometrischen Informationen räumlich interpretieren und unter Anwendung geeigneter Konstruktionsmethoden einfache raumgeometrische Aufgabenstellungen lösen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Baugeometrie:
 
-Installation:
+Abbildungsverfahren (Normal- und Parallelrisse), Raumvorstellungsübungen und geometrische Freihandskizzen.
 
-Wasserinstallation; Ableitung der Schmutz-, Fäkal- und Niederschlagswässer; Elektroinstallation, Beleuchtung, Blitzschutz.
+Konstruieren in Normalrissen (wahre Länge, wahre Größe), Grundlagen der Dachausmittlung, einfache Schnitte ebenflächig begrenzter Objekte.
 
-Heizung, Lüftung:
-
-Heizungsarten; Lüftungsarten; Klimatisierung; Solarnutzung.
-
-2. Klasse:
-
-Renovation:
-
-Adaptierungen und Sanierungen (Sicherung, Unterfangung, Auswechslung, Trockenlegung); bauphysikalische Verbesserungen.
-
-Außenanlagen:
-
-Oberflächengestaltung, Außenstiegen, Einfriedungen.
-
-3. Klasse:
-
-Arbeitnehmer- und Bauarbeiterschutz:
-
-Anwendungen im Grund-, Roh- und Ausbau; Sicherheit am Bau.
-
-Städtischer Tiefbau:
-
-Wasserversorgung (Bedarfsermittlung, Verteilung, Speicherung); Entsorgung (Kanalisationssysteme und -bemessung, Abscheider, Klär- und Versickerungsanlagen); Abfallbeseitigung; Umweltverträglichkeit.
-
-Straßenprofile.
-
-### 1.3 VERMESSUNGSWESEN
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – einfache Methoden und Instrumente der Vermessungstechnik anwenden können;
+Bereich Baugeometrie
 
-- – die einschlägigen gesetzlichen Vorschriften kennen.
+- – den geometrischen Aufbau von bautechnischen Objekten erfassen und diese in geeigneten Rissen auch CAD unterstützt darstellen.
 
 ### Lehrstoff:
 
-2. Klasse:
+Bereich Baugeometrie:
 
-Begriffe:
+Verschneidung ebenflächig begrenzter bautechnischer Objekte; Darstellung und konstruktive Behandlung krummflächig begrenzter Objekte; Grundlagen der Perspektive.
 
-Maßeinheiten; Rechtsvorschriften.
-
-Vermessen:
-
-Direkte Distanzmessung, Nivellieren, Waagriss.
-
-3. Klasse:
-
-Tachymetrieren (Messung und Auswertung); Absteckungsarbeiten (Gebäude, Geländeformen).
-
-Flächenberechnung:
-
-Methoden, Auswertung.
-
-### 1.4 ENTWURFZEICHNEN
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – Funktions- und Raumerfordernisse bei der Planung von Gebäuden unter Berücksichtigung von Material, Konstruktion, Form sowie der Gestaltungsmöglichkeiten des Hochbaues kennen und zeichnerisch umsetzen können;
+Bereich Baugeometrie
 
-- – bei Entwurfsarbeiten ökonomische und ökologische Aspekte berücksichtigen.
+- – den geometrischen Aufbau von bautechnischen Objekten erfassen und diese in geeigneten Rissen auch CAD unterstützt darstellen;
 
-3. Klasse:
-
-Gebäude:
-
-Situierung, Raumfunktionen und -größen; Wohngebäude, kleingewerbliche Betriebe, landwirtschaftliche Gebäude.
-
-Gestaltung:
-
-Betrachtung von Bauformen nach Funktion, Konstruktion, Farbgebung, Dach- und Wandstrukturen von zeitgemäßen und historischen Bauformen.
-
-Entwerfen:
-
-Kleines Bauvorhaben (Einfamilienhaus, kleingewerblicher Betrieb); Baubeschreibung.
-
-### 1.5 LABORATORIUM
-
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden sollen die grundlegenden Verfahren zur Prüfung von Baustoffen und Baugrund kennen und deren praxisbezogene Anwendung bewerten können.
+- – die in Rissen enthaltenen geometrischen Informationen räumlich interpretieren und unter Anwendung geeigneter Konstruktionsmethoden raumgeometrische Aufgabenstellungen aus der Baupraxis lösen.
 
 ### Lehrstoff:
 
-2. Klasse:
+Bereich Baugeometrie:
 
-Baustoffe:
+Verschneidung ebenflächig begrenzter Objekte, Darstellung und konstruktive Behandlung krummflächig begrenzter Objekte, Perspektive.
 
-Eignungs- und Güteprüfung.
+### 1.6 GRUNDLAGEN DER BAUPHYSIK UND BAUCHEMIE
 
-Boden:
-
-Bestimmung von Arten, Aufbau, Festigkeit.
-
-### 1.6 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – die zur Herstellung von Produkten und zur Ausführung von Wartungs-, Instandhaltungs- und Serviceaufgaben notwendigen Arbeitstechniken unter Berücksichtigung von qualitätstechnischen, ökonomischen und ökologischen Gesichtspunkten einsetzen können;
+Bereich Bauphysik und Bauchemie
 
-- – im Rahmen von fächerübergreifenden Projekten Bauprodukte methodisch aktuell und rationell fertigen und Dienstleistungen auf schuleigenen Baustellen durchführen können;
-
-- – grundlegende Kenntnisse und Erfahrungen über Qualitätsprüfung erwerben sowie Arbeitsvorgänge und Ergebnisse computerunterstützt dokumentieren können;
-
-- – die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Bau- und Hilfsstoffe kennen;
-
-- – die einschlägigen technischen Normen sowie Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+- – Aufgaben auch unter Anwendung fachspezifischer Software unter Anleitung lösen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Bauphysik und Bauchemie:
 
-Maurerei-Handwerkstätte:
+Bauphysik (Wärme-, Feuchtigkeits-, Schall- und Brandschutz).
 
-Wand-, Decken- und Gewölbeformen; Verputz- und Stucktechniken; Bauwerkabdichtung; Betonsanierung; Innenausbau.
+Untersuchungsmethoden für bauphysikalische und bauchemische Verfahren.
 
-Stahlbetonwerkstätte:
-
-Schalungskonstruktion und -ausführung; Biegen und Verlegen der Bewehrung; Austragen und Schalen von Stiegen.
-
-Arbeitsvorbereitung:
-
-Materialbedarfsermittlung, Lagerplatzorganisation, Bautagesberichterstattung, bau- und innerbetriebliche Abrechnung, Dokumentation, auch EDV-gestützt.
-
-## A.2. Pflichtgegenstände des Ausbildungszweiges für Zimmerer
-
-### 2.1 HOLZBAU
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – unter Anleitung Aufgaben des Holzbaues statisch und konstruktiv bearbeiten können;
+Bereich Bauphysik und Bauchemie
 
-- – Konstruktions- und Werkstattpläne erstellen können.
+- – Aufgaben auch unter Anwendung fachspezifischer Software selbstständig lösen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Bauphysik und Bauchemie:
 
-Elemente:
+Bauphysik (Wärme-, Feuchtigkeits-, Schall- und Brandschutz).
 
-Bauholz, Bauweisen, Verbindungsmittel; Normen.
+Untersuchungsmethoden für bauphysikalische und bauchemische Verfahren.
 
-Konstruktion:
+### CLUSTER – 2. Organisation
 
-Wand-, Deckenkonstruktionen; Dachausmittlungen, Austragungen, Stiegen; einfache Bemessungen.
+### 2.1 WIRTSCHAFT UND RECHT
 
-2. Klasse:
-
-Schalungen:
-
-Balken, Plattenbalken, Säulen, Rahmentragwerke.
-
-Lehr- und Montagegerüste:
-
-Konstruktion und Aufstellung; Sicherheitsbestimmungen.
-
-Konstruktion:
-
-Hallenkonstruktionen; Brücken; Holz-Wasserbauten; einfache Bemessungen.
-
-3. Klasse:
-
-Konstruktion:
-
-Block-, Bohlen-, Fachwerks-, Tafelbauweise; Keller und Fundierungen; einfache Bemessungen.
-
-### 2.2 TECHNISCHER AUSBAU
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – einfache haustechnische Aufgaben umsetzen können;
+Bereich Recht
 
-- – einfache Aufgaben des Tiefbaues lösen können.
+- – die Rechts-, Geschäfts- und Deliktsfähigkeit von Personen erklären und ihre Relevanz hinsichtlich der Rechtsgültigkeit von Rechtsgeschäften beurteilen;
+
+- – die Begründung und den Schutz des Eigentums und anderer dinglicher Rechte erklären;
+
+- – beurteilen, ob ein Vertrag wirksam zustande gekommen ist;
+
+- – Erfüllungsmängel bei Verträgen erkennen und rechtskonforme Lösungen erarbeiten;
+
+- – Gewährleistungs-, Garantie- und Schadenersatzansprüche erkennen und argumentieren;
+
+- – die wesentlichen Schritte von zivilgerichtlichen Verfahren und von Insolvenzverfahren darstellen;
+
+- – die möglichen Folgen von zivilgerichtlichen Verfahren, Exekutionsverfahren und Insolvenzverfahren erläutern;
+
+- – Parteien und sonstige Beteiligte in den jeweiligen Verfahren nennen;
+
+- – die verschiedenen Rechtsformen von Unternehmen, deren Organe sowie ihre Vor- und Nachteile erläutern;
+
+- – die Voraussetzungen zum Antritt eines Gewerbes erläutern.
 
 ### Lehrstoff:
 
-2. Klasse:
+Bereich Recht:
 
-Installation:
+Überblick über die Grundstrukturen des österreichischen Rechts.
 
-Wasserinstallation; Ableitung der Schmutz-, Fäkal- und Niederschlagswässer; Elektroinstallation, Beleuchtung, Blitzschutz.
+Grundzüge des Zivilrechts: Grundzüge des Personen-, Sachen- und Schuldrechts, Grundzüge des Konsumentenschutzes.
 
-Heizung, Lüftung:
+Unternehmensrecht: Unternehmereigenschaft, Firma, Firmenbuch, Rechtsformen von Unternehmen, Stellvertretung.
 
-Heizungsarten; Lüftungsarten; Klimatisierung; Solarnutzung.
+Gewerberecht: Arten von Gewerben, Voraussetzungen für den Gewerbeantritt.
 
-3. Klasse:
-
-Renovation:
-
-Adaptierungen und Sanierungen (Sicherung, Unterfangung, Auswechslung, Trockenlegung); bauphysikalische Verbesserungen.
-
-Außenanlagen:
-
-Oberflächengestaltung, Außenstiegen, Einfriedungen.
-
-Arbeitnehmer- und Bauarbeiterschutz:
-
-Anwendungen im Grund-, Roh- und Ausbau, Sicherheit am Bau.
-
-### 2.3 VERMESSUNGSWESEN
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können im
 
-- – einfache Methoden und Instrumente der Vermessungstechnik anwenden können;
+Bereich Recht
 
-- – die einschlägigen gesetzlichen Vorschriften kennen.
+- – die verschiedenen Erscheinungsformen der Ertragsteuern erläutern;
+
+- – das System der Umsatzsteuer erklären und eine vorsteuergerechte Rechnung erstellen.
+
+Bereich Rechnungswesen
+
+- – eine einfache Einnahmen-Ausgabenrechnung erstellen;
+
+- – die Inhalte und den Aufbau der Gewinn- und Verlustrechnung beschreiben;
+
+- – den Aufbau eines Kostenrechnungssystems erläutern;
+
+- – Kalkulationen durchführen.
 
 ### Lehrstoff:
 
-3. Klasse:
+Bereich Recht:
 
-Begriffe:
+Steuerrecht: Einkommensteuer (veranlagte Einkommensteuer, Kapitalertragsteuer), Körperschaftsteuer, Umsatzsteuer.
 
-Maßeinheiten; Rechtsvorschriften.
+Bereich Rechnungswesen:
 
-Vermessen:
+Einnahmen-Ausgabenrechnung.
 
-Direkte Distanzmessung, Nivellieren, Tachymetrieren (Messung und Auswertung); Waagriss; Absteckungsarbeiten.
+Kostenrechnung: einfache Fälle der Kalkulation, Kostenarten, Kostenstellen.
 
-Flächenberechnung:
-
-Methodenauswertung.
-
-### 2.4 ENTWURFZEICHNEN
-
-Siehe Anlage C, A.1.4.
-
-### 2.5 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
-Siehe Anlage C, A.1.6.
+Die Studierenden können im
+
+Bereich Entrepreneurship
+
+- – Ideenfindungsmethoden anwenden;
+
+- – ein Geschäftsmodell entwerfen;
+
+- – die Funktionsweise der Marketing-Instrumente erklären sowie deren Zusammenhänge beurteilen;
+
+- – die wesentlichen Unternehmensbereiche und Abläufe im Unternehmen charakterisieren.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Entrepreneurship:
 
-Holzkonstruktionswerkstätte:
+Businessplan-Marketing: Ideenfindung und Geschäftsmodell, Businessplan, Marketing-Mix.
 
-Herkömmliche und neuzeitliche Ausführungsbeispiele im Roh- und Ausbau nach Maßgabe der theoretischen Unterrichtsgegenstände, Konstruktionen verschieden zusammengesetzter Träger; neuzeitliche Holzverbindungen; Dachkonstruktionen verschiedenster Schwierigkeitsgrade; Austragen von Ixen und Graten; Klauenschifter; Abbund (rechnerisch; soweit verfügbar auch CAD- und CNC-mäßig).
+Organisation: Elemente und Formen der Aufbauorganisation, Unternehmensbereiche, Funktionen und Darstellung der Ablauforganisation.
 
-Maurerei (Handwerkstätte, Beton- und Stahlbetonbau):
-
-Herstellen und fachgerechte Verarbeitung von Schalungen, Pölzungen, Beton, Bewehrung, Bauabdichtung.
-
-2. Klasse:
-
-Holzkonstruktionswerkstätte:
-
-Gerundete und gewendelte Holzstiegen; Holzleimbau, Werkstoffe, Verbindungsmittel, Prüfwerkstücke; Sanierungen.
-
-Baunebengewerbe und bauverwandte Gewerbe:
-
-Bautischler-, Dachdecker-, Spengler-, Schwarzdeckerarbeiten.
-
-Arbeitsvorbereitung:
-
-Materialbedarfsermittlung, Lagerplatzorganisation, Bautagesberichterstattung, Bau- und innerbetriebliche Abrechnung, Dokumentation, auch EDV-gestützt.
-
-## A.3. Pflichtgegenstände des Ausbildungszweiges für Steinmetze
-
-### 3.1 STEINBAU
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen steintechnische Verfahren und Konstruktionen kennen und norm- und fachgerecht einsetzen können.
+Die Studierenden können im
+
+Bereich Rechnungswesen
+
+- – Personalnebenkosten und den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären.
+
+Bereich Recht
+
+- – die wichtigsten Begriffe des Arbeitsrechtes erläutern;
+
+- – die Voraussetzungen für die Begründung und Beendigung von Arbeitsverhältnissen erklären;
+
+- – die wesentlichen Rechte und Pflichten von Arbeitnehmern und Arbeitgebern erklären;
+
+- – die Rolle und die Aufgaben der Sozialpartner erläutern.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Rechnungswesen:
 
-Steintechnik:
+Personalverrechnung: Bruttobezug, Lohnsteuer, Personalnebenkosten, Sozialversicherungsbeiträge.
 
-Regeln des Steinschnittes, technische Vorarbeiten (Naturmaß, Baumaße, Nivellierung, Austragungen und Schablonen).
+Bereich Recht:
 
-Steinmetzarbeiten:
+Arbeitsrecht: Sozialpartnerschaft, Grundzüge des kollektiven Arbeitsrechts, individuelles Arbeitsrecht (Begründung und Beendigung, Rechte, Pflichten und Ansprüche aus Arbeitsverhältnissen).
 
-Steinmauerwerk, Bodenbeläge, Fußbodenaufbau, Maueröffnungen, Profile.
+### 2.2 MITARBEITERFÜHRUNG UND -AUSBILDUNG
 
-2. Klasse:
+3. Semester – Kompetenzmodul 3:
 
-Steinmetzarbeiten:
+### Bildung und Lehraufgabe:
 
-Stiegen (Arten, Formen, Konstruktionen, Krümmling, Brüstung); Steinverkleidungen und Verankerungen (bauphysikalische Erfordernisse, Versetztechniken).
+Die Studierenden können im
 
-3. Klasse:
+Bereich Mitarbeiterführung
 
-Steinmetzarbeiten:
+- – die Aufgaben der Führungskraft für die Erreichung der Unternehmensziele erläutern;
 
-Bögen, Gewölbe, Maßwerke, Balustraden, Wand- und Freibrunnen, Säulen, architektonische Gartengestaltungselemente, Denk- und Grabmalgestaltung; Steinfassaden (Material, Verankerung, Hinterlüftung, Dämmung).
+- – Managementmodelle und Führungsstile beschreiben.
 
-### 3.2 TECHNOLOGIE
+Bereich Personalentwicklung
 
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden sollen die im Fachgebiet verwendeten Werk- und Hilfsstoffe, Werkzeuge und Maschinen sowie die einschlägigen Normen kennen.
+- – Personalentwicklungsmaßnahmen treffen.
 
 ### Lehrstoff:
 
-2. Klasse:
+Bereich Mitarbeiterführung:
 
-Natürliche Steine:
+Führungsaufgaben, Führungsmethoden und –stile, Motivationstheorien, Managementmodelle.
 
-Arten, Vorkommen, Eigenschaften, Gewinnung, mineralogische und geologische Terminologie, Eignungs- und Güteprüfung.
+Bereich Personalentwicklung:
 
-Künstliche Steine:
+Arbeitnehmerschutz, relevante Bestimmungen des Berufsausbildungsgesetzes und des Kinder- und Jugendlichenbeschäftigungsgesetzes.
 
-Betonwerkstein, Kunstharzbindungen.
+4. Semester – Kompetenzmodul 4:
 
-3. Klasse:
+### Bildung und Lehraufgabe:
 
-Maschinen:
+Die Studierenden können im
 
-Abbaugeräte, Steinbearbeitungsmaschinen (Funktion, Anwendung, Wartung).
+Bereich Betriebssoziologie
 
-Hilfsstoffe:
+- – Konfliktsituationen zwischen Mitarbeiterinnen und Mitarbeitern erkennen und Lösungsstrategien entwickeln;
 
-Ankermaterial, Steinkitte, Fliesenkleber, Schneid- und Schleifmittel.
+- – gruppendynamische Prozesse erkennen und analysieren;
 
-### 3.3 RESTAURIEREN UND MODELLIEREN
-
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden sollen die grundlegenden Verfahren der Steinrestaurierung kennen und Modelle aus verschiedenen Werkstoffen und Abgüsse anfertigen können.
+- – Lern- und Arbeitsprozesse planen und organisieren.
 
 ### Lehrstoff:
 
-2. Klasse:
+Bereich Betriebssoziologie:
 
-Modellwerkstätte:
+Konfliktlösungsstrategien; Gruppendynamik, Rollen, Teamarbeit.
 
-Modelle nach der Natur und aus der Vorstellung; Abformen in verschiedenen Werkstoffen; Herstellung ausführungsreifer Modelle.
+Lernpsychologie, Lerntheorien, Lehrverhalten, Lernmotivation, Planung, Organisation und Kontrolle von Lernprozessen, Aus- und Weiterbildungssysteme in Österreich.
 
-3. Klasse:
+Die Bildungs- und Lehraufgaben und die Lehrstoffe der in den Stundentafeln zusätzlich enthaltenen A. Pflichtgegenstände werden in den jeweiligen Lehrplananlagen C.1 und C.3 dargestellt.
 
-Theorie:
-
-Grundsätze der Denkmalpflege, Verwitterung von Werksteinen, Konservierungstechniken und Dokumentation.
-
-Restaurierwerkstätte:
-
-Restaurieren und Renovieren von Natursteinarbeiten nach herkömmlichen handwerklichen Steinmetzmethoden; Auftragstechniken; denkmalschutzgerechte Konservierung von Werkstücken.
-
-### 3.4 STILKUNDE UND SCHRIFT
-
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden sollen
-
-- – die Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst, die Entstehung der Produkte und Techniken im Fachgebiet sowie das historische Fachvokabular kennen;
-
-- – typische Formelemente erfassen und zeichnerisch darstellen können;
-
-- – die gebräuchlichsten Schriftarten schreiben, zeichnen und konstruieren können.
-
-### Lehrstoff:
-
-2. Klasse:
-
-Stilelemente:
-
-Arten, Einteilung.
-
-Stilepochen:
-
-Altertum, frühchristliche Kunst; Romanik, Gotik, Renaissance, Barock, Rokoko.
-
-3. Klasse:
-
-Stilepochen:
-
-Empire, Klassizismus; 19. und 20. Jahrhundert.
-
-Theorie der Schrift:
-
-Entwicklung; Funktionen.
-
-Fertigkeiten:
-
-Verbinden von Schrift und Ornament; Schriftbildgestaltung.
-
-### 3.5 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
-
-### Bildungs- und Lehraufgabe:
-
-Siehe Anlage C, A.1.6.
-
-### Lehrstoff:
-
-1. Klasse:
-
-Handwerkstätte:
-
-Einfache Einzelwerkstücke nach traditioneller handwerklicher Fertigung; Schrifthauen.
-
-Maschinenwerkstätte:
-
-Herstellung anspruchsvoller Werkstücke unter Anwendung zeitgemäßer Techniken.
-
-Arbeitsvorbereitung:
-
-Schablonier- und Austragearbeiten.
-
-## B. Freigegenstände
+### Freigegenstände
 
 ### ENGLISCH
 
-### Bildungs- und Lehraufgabe:
+Siehe den gleichnamigen schulautonomen Pflichtgegenstand gemäß Anlage C.1.
 
-Die Studierenden sollen
+### SPRACHTRAINING DEUTSCH
 
-- – auch unter Einsatz technischer Kommunikations- und Informationsmittel jene Sprachkompetenz entwickeln, die zur Bewältigung von einfachen Berufs- und Alltagssituationen benötigt wird;
-
-- – in den sprachlichen Fertigkeiten folgende Ziele auf dem Niveau „Basic User A2“ des Gemeinsamen Europäischen Referenzrahmens für Sprachen sicher erreichen bzw. das Niveau „Independent User B1“ anstreben. In den Bereichen Sprechen und Schreiben ist Verständlichkeit über sprachliche Richtigkeit zu stellen.
-
-Hörverstehen:
-
-standardsprachliche Äußerungen in Alltagssituationen verstehen, wenn langsam und deutlich und über grundlegende Informationen und Bedürfnisse gesprochen wird; im jeweiligen Berufsumfeld grundlegende technische Informationen verstehen und darauf reagieren;
-
-Sprechen:
-
-in Alltagssituationen und in beruflich relevanten Situationen an kurzen, strukturierten Gesprächen über einfache, vertraute Themen teilnehmen; in einfacher, aufzählender Form berichten; Gegenstände und Vorgänge einfach beschreiben und vergleichen;
-
-Lesen und Leseverständnis:
-
-Informationen einfacher Alltagstexte und berufsbezogener Texte zu vertrauten und konkreten Themen – auch unter Zuhilfenahme von Wörterbüchern – lesen und verstehen;
-
-Schreiben:
-
-einfache Informationen zur eigenen Person sowie zum beruflichen Umfeld in kurzer, auch zusammenhängender Form verfassen.
-
-### Lehrstoff:
-
-1. Klasse:
-
-Allgemeine und technische Kommunikationsthemen:
-
-Einfache Situationen aus dem allgemeinen und fachnahen Umfeld der Studierenden.
-
-Wortschatz und sprachliche Strukturen:
-
-Wiederholung der relevanten Grundkenntnisse; Aufbau eines relevanten Wortschatzes.
-
-2. Klasse:
-
-Allgemeine und technische Kommunikationsthemen:
-
-Einfache Themenkreise aus dem allgemeinen Umfeld der Studierenden sowie aus dem fachpraktischen und fachtheoretischen Unterricht.
-
-Wortschatz und sprachliche Strukturen:
-
-Vertiefung der Grundkenntnisse; Erweiterung der inhaltlich erforderlichen Sprachstrukturen und des relevanten Wortschatzes.
-
-3. Klasse:
-
-Allgemeine und technische Kommunikationsthemen:
-
-Erweiterte allgemeine Sachverhalte und einfache technische Anwendungen; Produkte und Prozesse des Fachgebietes.
-
-Wortschatz und sprachliche Strukturen:
-
-Festigung und Erweiterung der inhaltlich erforderlichen Sprachstrukturen und des Wortschatzes.
-
-In jedem Semester ein bis zwei Schularbeiten, bei Bedarf auch mehrstündig.
-
-### ZWEITSPRACHE DEUTSCH
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Studierenden sollen
+Die Studierenden können
 
-- – alters- und situationsgemäßes Hörverstehen und einen entsprechenden Wortschatz entwickeln;
+- – die für ihr schulisches Fortkommen und ihre persönliche Entwicklung notwendige Sprachkompetenz erwerben und festigen;
 
-- – Aussprache und grammatikalische Strukturen für erfolgreiche Kommunikationsstrategien entwickeln;
+- – ihre Kommunikationsfähigkeit in Deutsch verbessern und unterschiedliche alltägliche und aus ihrer Lebenswelt resultierende Sprechakte realisieren;
 
-- – zunehmend komplexe Texte verstehen und situationsadäquate Lesetechniken anwenden können;
+- – Texten relevante Informationen entnehmen und diese nutzen;
 
-- – differenzierte, zusammenhängende und normgerechte Ausdrucksweise im Mündlichen wie im Schriftlichen beherrschen;
+- – die Standardsprache schriftlich und mündlich unter Beachtung der Sprachnormen verwenden;
 
-- – sich soziokultureller Unterschiede bewusst werden;
+- – soziokulturelle Unterschiede erkennen;
 
-- – verschiedene Lerntechniken erwerben und sich Methoden des selbstständigen Arbeitens und selbsttätigen und selbstgesteuerten Lernens aneignen.
+- – verschiedene Lerntechniken erwerben und sich Methoden des selbstständigen Arbeitens und selbstständigen Lernens aneignen.
 
 ### Lehrstoff:
 
-1. Klasse:
+Bereich Zuhören und Sprechen:
 
-Mündliche Kommunikation und Hörverständnis:
+Wortschatzübungen zu Themenbereichen aus Alltag, Lebenswelt und Beruf, kurze, einfache Sprechsituationen in Standardsprache, Übungen zur phonetisch bewussten Verwendung der Standardsprache.
 
-Alltagssituationen innerhalb und außerhalb der Schule, Freizeit- und Sozialverhalten, Berufsbilder, Lebensvorstellungen, landeskundliche Aspekte im Vergleich, Kurzvorträge, Einsatz von Medien.
+Bereich Lesen:
 
-Textproduktion und -rezeption:
+Training und Erweiterung der Lesekompetenz anhand verschiedener Texte, sinnerfassendes Lesen.
 
-Einfache sprachliche Produktion mit unmittelbarem Verwendungszweck im Unterrichtsgeschehen, phantasiefördernde Arbeitsformen (Projekte), sinnerfassendes Lesen, Lesetechniken.
+Bereich Schreiben:
 
-Sprachnormen:
+Einfache sprachliche Produktion unterschiedlicher Textformen, Training und Sicherung der zentralen Sprachstrukturen des Deutschen.
 
-Festigung und Ausbau der erforderlichen Rechtschreibung und Grammatik.
+2. Semester – Kompetenzmodul 2:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können
+
+- – die für ihr schulisches Fortkommen und ihre persönliche Entwicklung notwendige Sprachkompetenz erweitern und festigen;
+
+- – ihre Kommunikationsfähigkeit in Deutsch verbessern und unterschiedliche alltägliche und aus ihrer – Lebenswelt resultierende Sprechakte realisieren;
+
+- – Texten relevante Informationen entnehmen und diese nutzen;
+
+- – die Standardsprache schriftlich und mündlich unter Beachtung der Sprachnormen verwenden;
+
+- – soziokulturelle Unterschiede erkennen;
+
+- – verschiedene Lerntechniken und Methoden des selbstständigen Arbeitens trainieren und erweitern.
+
+### Lehrstoff:
+
+Bereich Zuhören und Sprechen:
+
+Wortschatzübungen zu fachspezifischen Themenbereichen, komplexere Sprechsituationen in Standardsprache, Übungen zur phonetisch bewussten Verwendung der Standardsprache.
+
+Bereich Lesen:
+
+Steigerung der Lesekompetenz anhand von gesellschaftlich relevanten und fachspezifischen Texten, Übungen zum Textverständnis, Lesetraining (Einsatz von Lesestrategien).
+
+Bereich Schreiben:
+
+Übungen zum Fachwortschatz, individualisiertes Training normativer Sprachrichtigkeit mit aktuellen Schwerpunktsetzungen, Übungen zum Strukturieren von Texten.
+
+### AUSBILDUNG ZUR SICHERHEITSVERTRAUENSPERSON
+
+5. Semester – Kompetenzmodul 5:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Sicherheit
+
+- – die einschlägigen gesetzlichen Bestimmungen und Hinweise zur Anwendung benennen;
+
+- – die Beurteilungskriterien zu Sicherheitsmaßnahmen im Betrieb benennen und anwenden;
+
+- – die Risiken und Belastungen am Arbeitsplatz erkennen;
+
+- – Möglichkeiten zur Behebung von Arbeitsplatzrisken und -belastungen benennen.
+
+### Lehrstoff:
+
+Bereich Sicherheit:
+
+Einschlägige gesetzliche Bestimmungen und Hinweise zur Anwendung; Beurteilungskriterien zu Sicherheitsmaßnahmen im Betrieb, Risiken und Belastungen am Arbeitsplatz und Möglichkeiten zu deren Behebung.
+
+6. Semester – Kompetenzmodul 6:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Sicherheit
+
+- – arbeitspsychologische, arbeitsmedizinische und ergonomische Grundkenntnisse wiedergeben;
+
+- – Evaluierung vornehmen und entsprechende Unterweisungen durchführen;
+
+- – anhand von Fallbeispielen den Inhalt der Ausbildung zur Sicherheitsvertrauensperson in der Praxis anwenden.
+
+### Lehrstoff:
+
+Bereich Sicherheit:
+
+Arbeitspsychologische, arbeitsmedizinische und ergonomische Grundkenntnisse, Evaluierung (Gefährdungsbeurteilung) und Unterweisung, interaktives Arbeiten mit praktischen Übungen.
+
+### KLEBETECHNIK
+
+1. Semester – Kompetenzmodul 1:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Verklebung von tragenden Holzbauteilen
+
+- – im Umfang des in der Norm geforderten Ausmaßes Verklebungsarbeiten planen und überwachen.
+
+Bereich Ausführung von Instandsetzungsarbeiten
+
+- – im Umfang des in der Norm geforderten Ausmaßes Verklebungsarbeiten planen und überwachen.
+
+### Lehrstoff:
+
+Bereich Verklebung von tragenden Holzbauteilen:
+
+Rechtliche und normative Grundlagen des Klebens im Holzbau (ONORM B 1995-1-1), Einfluss von Holzeigenschaften auf die Klebung, Verklebungstechniken und –systeme; Umweltaspekte, Vorbehandlung der Fügeteile, praktische Durchführung der Klebung; Kontrolle der Funktionalität der Klebung.
+
+Bereich Ausführung von Instandsetzungsarbeiten:
+
+Ursachen von Schäden; Schadensbeurteilung; Planung von Instandsetzungen; Techniken für Instandsetzungen.
+
+2. Semester – Kompetenzmodul 2:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Verklebung von tragenden Holzbauteilen
+
+- – im Umfang des in der Norm geforderten Ausmaßes Verklebungsarbeiten planen und überwachen.
+
+Bereich Ausführung von Instandsetzungsarbeiten
+
+- – im Umfang des in der Norm geforderten Ausmaßes Verklebungsarbeiten planen und überwachen.
+
+### Lehrstoff:
+
+Bereich Verklebung von tragenden Holzbauteilen:
+
+Rechtliche und normative Grundlagen des Klebens im Holzbau (ONORM B 1995-1-1); Einfluss von Holzeigenschaften auf die Klebung, Verklebungstechniken und –systeme, Umweltaspekte; Vorbehandlung der Fügeteile, praktische Durchführung der Klebung, Kontrolle der Funktionalität der Klebung.
+
+Bereich Ausführung von Instandsetzungsarbeiten:
+
+Ursachen von Schäden, Schadensbeurteilung; Planung von Instandsetzungen; Techniken für Instandsetzungen.
+
+### STAPLERFÜHRERSCHEIN
+
+1. Semester – Kompetenzmodul 1:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Führen von Hubstaplern
+
+- – die relevanten Grundbegriffe und Grundlagen der Mechanik und der Elektrotechnik von Hubstaplern erfassen;
+
+- – Aufbau und Arbeitsweise von Hubstaplern verstehen;
+
+- – mechanische und elektrische Ausrüstung von Hubstaplern benennen;
+
+- – Sicherheitseinrichtungen, Betrieb und Wartung aufzählen;
+
+- – Arbeitnehmerschutzvorschriften, sonstige Rechtsvorschriften, Normen und Richtlinien zum sicheren Führen von Hubstaplern benennen und anwenden.
+
+### Lehrstoff:
+
+Bereich Führen von Hubstaplern:
+
+Grundbegriffe und Grundlagen der Mechanik und der Elektrotechnik, Aufbau und Arbeitsweise von Hubstaplern, mechanische und elektrische Ausrüstung von Hubstaplern, Sicherheitseinrichtungen, Betrieb und Wartung von Hubstaplern, Arbeitnehmerschutzvorschriften, sonstige Rechtsvorschriften, Normen und Richtlinien zum sicheren Führen von Hubstaplern.
+
+2. Semester – Kompetenzmodul 2:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Führen von Hubstaplern
+
+- – die theoretischen Kenntnisse in der Praxis anwenden;
+
+- – Hubstapler im Umfang des in der „Fachkenntnisnachweis – Verordnung“ geforderten Ausmaßes bedienen und führen;
+
+- – Aufnehmen und Stapeln von Lasten (Gitterbox- und Flachpaletten) mit möglichst wenig Fahrbewegungen durchführen.
+
+### Lehrstoff:
+
+Bereich Führen von Hubstaplern:
+
+Anwendung theoretischer Kenntnisse in der Praxis; Führen von Hubstaplern gemäß „Fachkenntnisnachweis – Verordnung“ idgF, Aufnehmen und Stapeln von Lasten (Gitterbox- und Flachpaletten) mit möglichst wenig Fahrbewegungen.
 
 ### CAD
 
-### Bildungs- und Lehraufgabe:
+1. und 2. Semester – Kompetenzmodul 1 und 2:
 
-Die Studierenden sollen einfache Objekte und Räume EDV-gestützt darstellen können.
+Bildungs- und Lehraufgabe:
 
-### Lehrstoff:
+Die Studierenden können im
 
-1. Klasse:
+Bereich Planerstellung
 
-Arbeiten mit Softwarewerkzeugen:
+- – Einfache Objekte, Gebäude und/oder Bauwerke mit einschlägigen CAD-Programmen in 2D-Plänen darstellen.
 
-Grundstruktur, Befehle, Zusatzapplikationen. Plandarstellung; Objekterzeugung; Zentralrisse (Perspektive).
+Lehrstoff:
+
+Bereich Planerstellung:
+
+Einschlägige CAD-Programme (2D-Pläne von einfachen Objekten, Gebäuden und/oder Bauwerken).
+
+3. und 4. Semester – Kompetenzmodul 3 und 4:
+
+Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Planerstellung
+
+- – Komplexe Objekte, Gebäude und/oder Bauwerke mit einschlägigen CAD-Programmen in 2D-Plänen darstellen.
+
+Lehrstoff:
+
+Bereich Planerstellung:
+
+Einschlägige CAD-Programme (2D-Pläne von komplexen Objekten, Gebäuden und/oder Bauwerken).
+
+5. und 6. Semester – Kompetenzmodul 5 und 6:
+
+Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Planerstellung und Modelle
+
+- – Objekte, Gebäude und/oder Bauwerke mit einschlägigen CAD-Programmen in 2D-Plänen darstellen und in 3D-Modellen anfertigen.
+
+Lehrstoff:
+
+Bereich Planerstellung und Modelle:
+
+Einschlägige CAD-Programme (2D-Pläne und 3D-Modelle von Objekten, Gebäuden und/oder Bauwerken).
