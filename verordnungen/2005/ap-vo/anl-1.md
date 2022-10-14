@@ -18,31 +18,31 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbes
 
 | Allgemeine Ausführungen (Zutreffendes ankreuzen) | ja | nein |
 
-| 1. | Ist das Kreditinstitut Teil einer Kreditinstitutsgruppe gemäß § 30 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 1. | Ist das Kreditinstitut Teil einer Kreditinstitutsgruppe gemäß § 30 BWG? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img1is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img2is.png |
 
-| 1a. | Wenn ja, gilt das Kreditinstitut als übergeordnetes Kreditinstitut gemäß § 30 Abs. 5 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 1a. | Wenn ja, gilt das Kreditinstitut als übergeordnetes Kreditinstitut gemäß § 30 Abs. 5 BWG? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img3is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img4is.png |
 
-| 1b. | Ist das Kreditinstitut einer Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 1b. | Ist das Kreditinstitut einer Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img5is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img6is.png |
 
-| 1c. | Wenn ja, gilt das Kreditinstitut als verantwortliches Unternehmen gemäß § 30 Abs. 6 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 1c. | Wenn ja, gilt das Kreditinstitut als verantwortliches Unternehmen gemäß § 30 Abs. 6 BWG? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img7is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img8is.png |
 
-| 2. | Ist das Kreditinstitut Teil eines Kreditinstitute-Verbundes gemäß § 30a BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 2. | Ist das Kreditinstitut Teil eines Kreditinstitute-Verbundes gemäß § 30a BWG? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img9is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img10is.png |
 
-| 2a. | Wenn ja, gilt das Kreditinstitut als Zentralorganisation gemäß § 30a Abs. 1 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 2a. | Wenn ja, gilt das Kreditinstitut als Zentralorganisation gemäß § 30a Abs. 1 BWG? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img11is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img12is.png |
 
-| 3. | Ist das Kreditinstitut Teil eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 3. | Ist das Kreditinstitut Teil eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img13is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img14is.png |
 
-| 3a. | Wenn ja, ist das Kreditinstitut für die Erstellung einer konsolidierten oder aggregierten Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 verantwortlich? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 3a. | Wenn ja, ist das Kreditinstitut für die Erstellung einer konsolidierten oder aggregierten Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 verantwortlich? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img15is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img16is.png |
 
-| 3b. | Wenn 3a. ja, wurde eine konsolidierte Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 erstellt? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 3b. | Wenn 3a. ja, wurde eine konsolidierte Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 erstellt? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img17is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img18is.png |
 
-| 4. | Ist das Kreditinstitut Teil eines Liquiditätsverbundes gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 4. | Ist das Kreditinstitut Teil eines Liquiditätsverbundes gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img19is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img20is.png |
 
-| 4a. | Wenn ja, gilt das Kreditinstitut als Zentralinstitut gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 4a. | Wenn ja, gilt das Kreditinstitut als Zentralinstitut gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img21is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img22is.png |
 
-| 5. | Übersteigt die Bilanzsumme des Kreditinstituts eine Milliarde Euro? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 5. | Übersteigt die Bilanzsumme des Kreditinstituts eine Milliarde Euro? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img23is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img24is.png |
 
-| 6. | Hat das Kreditinstitut übertragbare Wertpapiere ausgegeben, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 des Börsegesetzes 2018 (BörseG 2018), BGBl. I Nr. 107/2017 zugelassen sind? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 6. | Hat das Kreditinstitut übertragbare Wertpapiere ausgegeben, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 des Börsegesetzes 2018 (BörseG 2018), BGBl. I Nr. 107/2017 zugelassen sind? | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img25is.png | /Dokumente/Bundesnormen/NOR40247485/hauptdokument.img26is.png |
 
 ## Teil II
 
@@ -338,15 +338,15 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbes
 
 | 23.3. |
 
-| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Beachtung des Gesetzes betreffend fundierte Bankschuldverschreibungen (FBSchVG), RGBl. Nr. 213/1905: | Gesetzesreferenz |
+| Wahrnehmungen des Bankprüfers in Zusammenhang mit dem Pfandbriefgesetz (PfandBG), BGBl. I Nr. 199/2021, einschließlich Wahrnehmungen gemäß § 39 PfandBG in Verbindung mit dem Pfandbriefgesetz (PfandbriefG), dRGBl. I S. 492/1927, dem Hypothekenbankgesetz (HypBG), dRGBl. S. 375/1899 und dem Gesetz betreffend fundierte Bankschuldverschreibungen (FBSchVG), RGBl. Nr. 213/1905: | Gesetzesreferenz |
 
 | 23.4. |
 
-| Wahrnehmungen des Bankprüfers in Zusammenhang mit dem Pfandbriefgesetz (PfandbriefG), dRGBl. I S 492/1927: | Gesetzesreferenz |
+| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Verordnung (EU) 2019/1238 über ein Paneuropäisches Privates Pensionsprodukt (PEPP), ABl. Nr. L 198 vom 25.07.2019 S. 1, in Verbindung mit dem PEPP-Vollzugsgesetz, BGBl. I Nr. 74/2022: | Gesetzesreferenz |
 
 | 23.5. |
 
-| Wahrnehmungen des Bankprüfers in Zusammenhang mit dem Hypothekenbankgesetz (HypBG), dRGBl. S 375/1899: | Gesetzesreferenz |
+| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 317 vom 09.12.2019 S. 1, und den Art. 5 bis 7 der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13: | Gesetzesreferenz |
 
 | 23.6. |
 
@@ -463,6 +463,12 @@ Falls Frage 1b im Teil I dieser Anlage mit ja beantwortet wurde, sind für jede 
 | Summe der Maßnahmen |
 
 | Erläuterung der wesentlichen Einmaleffekte |
+
+Bei Anwendung von Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013:
+
+1. Erläuterung der in der Anlage zum Prüfungsbericht angeführten wesentlichen Einmaleffekte des UGB-Jahresabschlusses hinsichtlich ihrer Auswirkungen auf die Meldungen zu Gewinn- und Verlustrechnung und Gesamtergebnisrechnung gemäß den Meldebögen F 02.00 und F 03.00 des Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, inklusive betragsmäßiger Angabe und Angabe der entsprechenden Meldepositionen:
+
+2. Erläuterung der in den Meldungen gemäß den Meldebögen F 02.00 und F 03.00 des Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 vorliegenden wesentlichen Einmaleffekte in Gewinn- und Verlustrechnung und Gesamtergebnisrechnung, die im UGB-Jahresabschluss zu keinen wesentlichen Einmaleffekten führen, inklusive betragsmäßiger Angabe und Angabe der entsprechenden Meldepositionen:
 
 ## Teil VII
 
