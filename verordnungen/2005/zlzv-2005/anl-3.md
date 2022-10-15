@@ -1,68 +1,8 @@
 ### Anlage C
 
-### Teil 1
-
-### Lärmermittlungsverfahren für nicht-eigenstartfähige Motorsegler
-
-| 1. | Anwendungsbereich |
-
-| 1.1 | Die Forderungen dieses Abschnittes gelten für alle nicht-eigenstartfähigen Motorsegler, |
-
-| 1.2 | Die Forderungen dieses Abschnittes gelten nicht für Luftfahrzeuge, die speziell konstruiert sind zur Verwendung für Kunstflug und die ausschließlich für diesen Zweck eingesetzt werden: |
-
-| 2. | Maß für den Lärmpegel |
-
-| Als Maß für den Lärmpegel gilt der maximale A-bewertete Schalldruckpegel (LAmax) in dB(A), wie in Anlage B/Teil 2/Pkt. 3 definiert. |
-
-| 3. | Referenz-Lärmmesspunkt |
-
-| 3.1 | Am Referenz-Lärmmesspunkt dürfen die in § 8 Abs. 3 festgelegten Lärmgrenzwerte nicht überschritten werden. |
-
-| 3.2 | Der Referenz-Lärmmesspunkt liegt am Boden lotrecht unterhalb einer horizontalen Flugbahn. |
-
-| 4. | Referenz-Flugverfahren |
-
-| 4.1 | Allgemeine Bedingungen |
-
-| 4.1.1 | Das Referenz-Flugverfahren muss den jeweiligen Lufttüchtskeitsforderungen genügen. |
-
-| 4.1.2 | Wenn vom Antragsteller nachgewiesen wird, dass die Konstruktionsmerkmale des Luftfahrzeuges die Durchführung des Fluges in Übereinstimmung mit Pkt. 5 nicht gestatten, dann |
-
-| a) | darf das gewählte Referenz-Flugverfahren nur so weit von dem festgelegten Verfahren abweichen, wie es aufgrund jener Konstruktionsmerkmale, die eine Einhaltung dieses Verfahrens unmöglich machen, notwendig ist, |
-
-| b) | muss das Referenz-Flugverfahren von der zuständigen Behörde anerkannt sein. |
-
-| 4.1.3 | Das Referenz-Flugverfahren muss auf folgende meteorologische Referenzbedingungen bezogen werden: |
-
-| a) | Luftdruck in Meereshöhe 1013,25 hPa, |
-
-| b) | Umgebungstemperatur 25°C, d. h. ISA + 10°C. |
-
-| c) | relative Luftfeuchtigkeit 70%, |
-
-| d) | kein Wind. |
-
-| 5 | Flugverfahren |
-
-| 5.1 | Das Flugverfahren muss von der zuständigen Behörde anerkannt sein. |
-
-| 5.2 | Zur Ermittlung des maximalen A-bewerteten Schalldruckpegels (LAmax) in dB(A) müssen Flugverfahren und Lärmmessungen auf anerkannte Art und Weise durchgeführt werden, wie in Teil 2 beschrieben: |
-
-| 5.3 | Die Lärmdaten müssen gemäß Anlage C- Teil 2 auf die Referenz-Bedingungen korrigiert werden. |
-
-| 5.4 | Bei Anwendung eines gleichwertigen Flugverfahrens müssen das Flugverfahren und die Korrekturverfahren von der zuständigen Behörde anerkannt sein. |
-
-| 5.5 | Der Referenz-Lärmmesspunkt muss im Horizontalflug in einer Höhe von 300 m (984 ft) (+10 m/-30 m) (+33 ft/-98 ft) über Grund überflogen werden. |
-
-| 5.6 | Die seitliche Abweichung von der vorgegebenen Flugbahn darf nicht mehr als /Dokumente/Bundesnormen/NOR40072659/image001.png 10° von der Lotrechten über dem Referenz-Lärmmesspunkt betragen. |
-
-| 5.7 | Die Überflüge sind mit höchstzulässiger Dauerleistung bei zugehöriger höchstzulässiger Dauerdrehzahl des Propellers, höchstzulässiger Startmasse, stabilisierter Geschwindigkeit und in Reisekonfiguration des Luftfahrzeuges durchzuführen. |
-
-| 5.8 | Wird bei höchstzulässiger Dauerleistung die für den Horizontalflug höchstzulässige Geschwindigkeit überschritten, ist die Messung im beschleunigten Flug durchzuführen. |
-
 ### Teil 2
 
-### Lärmmessverfahren für nicht-eigenstartfähige Motorsegler und Heißluft-Luftschiffe
+### Lärmmessverfahren für Heißluft-Luftschiffe
 
 | 1 | Einführung |
 
@@ -214,6 +154,6 @@
 
 | 5.2.1 | Es müssen mindestens sechs gültige Überflüge durchgeführt werden. Der Lärmpegel LAmax ist das arithmetische Mittel der korrigierten Messpegel aller gültigen Lärmmessflüge. Ohne Zustimmung der zuständigen Behörde darf kein gültiges Messergebnis beim Mittelungsprozess unberücksichtigt bleiben: |
 
-| 5.2.2 | Die Anzahl LAmax der gültigen Überflüge muss so groß sein, dass sich statistisch ein 90%iger Vertrauensbereich ergibt, der /Dokumente/Bundesnormen/NOR40072659/image001.png 1,5 dB(A) nicht überschreitet. |
+| 5.2.2 | Die Anzahl LAmax der gültigen Überflüge muss so groß sein, dass sich statistisch ein 90%iger Vertrauensbereich ergibt, der /Dokumente/Bundesnormen/NOR40247481/image001.png 1,5 dB(A) nicht überschreitet. |
 
 | Anmerkung: Verfahren zur Berechnung des 90%-Vertrauensbereiches sind in Anlage 1 des `Environmental Technical Manual an the Use of Procedures in the Noise Certification of Aircraft` des ICAO Committee on Aviation Environmental Protection beschrieben. |
