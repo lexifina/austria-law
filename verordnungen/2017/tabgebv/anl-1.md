@@ -1,25 +1,35 @@
 ### Anlage
 
-### Pauschalierte Jahresgebühr für Tabakerzeugnisse und verwandte Erzeugnisse:
+## Pauschalierte Jahresgebühr für Tabakerzeugnisse und verwandte Erzeugnisse:
 
 Die pauschalierte Jahresgebühr beträgt für die einzelnen Erzeugnisse:
 
-| Tabakerzeugnis oder verwandtes Erzeugnis | Verpackung | Inhalt | Gebührenhöhe |
+| Produktkategorie | Einheit | Menge | Gebührenhöhe |
 
-| Zigaretten | Packung | je angefangenen 20 Stk. | 0,275 Cent |
+| 1. | Zigaretten | Stück | je angefangenen 20 Stück | 0,32 Cent |
 
-| Tabake zum Selbstdrehen | Packung | je angefangenen 40 g | 0,4 Cent |
+| 2. | Tabake zum Selbstdrehen | kg | je angefangenen 40 g | 0,5 Cent |
 
-| Zigarren | Stück | 1 Stk. | 0,2 Cent |
+| 3. | Zigarren | Stück | je 1 Stück | 0,3 Cent |
 
-| Zigarillos | Packung | je angefangenen 20 Stk. | 0,4 Cent |
+| 4. | Zigarillos | Stück | je angefangenen 20 Stück | 0,5 Cent |
 
-| Liquids von e-Zigaretten | Kartuschen, Nachfüllbehälter, Einwegverdampfer | je angefangenen 10 ml | 0,4 Cent |
+| 5. | Pfeifentabake | kg | je angefangenen 40 g | 0,5 Cent |
 
-| Wasserpfeifentabake | Packung | je angefangenen 40 g | 0,4 Cent |
+| 6. | Schnupftabake | kg | je angefangenen 40 g | 0,5 Cent |
 
-| tabakfreie Füllungen für Wasserpfeifen | Packung | je angefangenen 40 g | 0,4 Cent |
+| 7. | Wasserpfeifentabake | kg | je angefangenen 40 g | 0,5 Cent |
 
-| Pfeifentabake | Packung | je angefangenen 40 g | 0,4 Cent |
+| 8. | Tabakfreie Füllungen für Wasserpfeifen auf Pflanzenbasis | kg | je angefangenen 40 g | 7 Cent |
 
-| Kautabake (bis 19. Mai 2017)/Schnupftabake | Packung | je angefangenen 40 g | 0,4 Cent |
+| 9. | Neuartige Tabakerzeugnisse | Stück | je angefangenen 20 Stück | 0,32 Cent |
+
+| 10. | Liquids für nachfüllbare oder nachladbare elektronische Zigaretten in Nachfüllbehältern oder Kartuschen | ml | je angefangenen 10 ml | 7 Cent |
+
+| 11. | Elektronische Zigaretten – Einwegprodukte | Stück | je 1 Stück | 7 Cent |
+
+| 12. | Elektronische Zigaretten – nachfüllbar oder nachladbar | Stück | je 1 Stück | 20 Cent |
+
+| 13. | Pflanzliche Raucherzeugnisse ohne Hanf | kg | je angefangenen 30 g | 7 Cent |
+
+| 14. | Pflanzliche Raucherzeugnisse, die ganz oder teilweise aus Hanf bestehen | kg | je angefangenen 3 g | 7 Cent |
