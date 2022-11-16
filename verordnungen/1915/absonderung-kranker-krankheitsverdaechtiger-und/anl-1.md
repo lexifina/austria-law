@@ -14,13 +14,9 @@ Bei Aufhebung der Absonderung sowie bei Aufenthaltswechsel des Kranken (Überfü
 
 ## 1. Diphtherie.
 
-Kranke sind solange abzusondern, als die klinischen Symptome der Erkrankung bestehen. Nach Abklingen der klinischen Symptome sind die Genesenen solange von Schulen, Kindergärten und ähnlichen Einrichtungen fernzuhalten, als im Rachen- und Nasenabstrich toxinbildende Diphtheriebazillen nachweisbar sind. Diese Verkehrsbeschränkungen sind erst aufzuheben, wenn bei drei in Abständen von je zwei Tagen durchgeführten Untersuchungen toxinbildende Diphtheriebazillen nicht nachweisbar sind.
+Kranke sowie Krankheitsverdächtige aus der Umgebung Diphtheriekranker (symptomatische Kontaktpersonen) sind so lange abzusondern, bis bei zwei im Abstand von mindestens 24 Stunden durchgeführten Abstrichen toxinbildende Diphtheriebakterien nicht nachweisbar sind.
 
-Krankheitsverdächtige aus der Umgebung Diphtheriekranker sind solange abzusondern, bis durch bakteriologischen Befund der Krankheitsverdacht widerlegt ist.
-
-Ansteckungsverdächtige sind von Schulen, Kindergärten und ähnlichen Einrichtungen solange fernzuhalten, bis drei in Abständen von je zwei Tagen durchgeführte Rachen- und Nasenabstriche frei von toxinbildenden Diphtheriebazillen sind. Diese Verkehrsbeschränkungen sind jedoch ohne Rücksicht auf den bakteriologischen Befund spätestens sechs Wochen nach dem letzten Kontakt mit dem Erkrankten aufzuheben, sofern nach dem Gutachten des Amtsarztes nicht besondere Umstände vorliegen, die eine weitere Fernhaltung begründen.
-
-(Anm.: Z 1a aufgehoben durch Z 2, BGBl. Nr. 309/1983.)
+Ansteckungsverdächtige (asymptomatische Kontaktpersonen) sind von Schulen, Kindergärten und ähnlichen Einrichtungen so lange fernzuhalten, bis bei zwei im Abstand von mindestens 24 Stunden durchgeführten Abstrichen toxinbildende Diphtheriebakterien nicht nachweisbar sind. Diese Verkehrsbeschränkungen sind jedoch ohne Rücksicht auf den bakteriologischen Befund spätestens sechs Wochen nach dem letzten Kontakt mit dem Erkrankten aufzuheben, sofern nach Beurteilung des Amtsarztes nicht besondere Umstände vorliegen, die eine weitere Fernhaltung begründen.
 
 ## 2. Abdominaltyphus, Paratyphus, Ruhr (Dysenterie).
 
