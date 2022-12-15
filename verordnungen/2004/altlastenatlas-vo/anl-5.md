@@ -323,3 +323,15 @@
 | Prioritätenklasse: | - |
 
 | Datum der Prioritätenklassifizierung: | - |
+
+| ALTLAST S23: Flughafen Salzburg – Feuerlöschübungsgelände |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Maxglan (56531) 1173/21, 1173/70, 1173/71, 1173/75, 1173/96, 1183/3 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.12.2022 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |

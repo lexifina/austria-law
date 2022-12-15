@@ -194,17 +194,21 @@
 
 | ALTLAST W14: Mineralöllände Hafen Freudenau I |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (1657) 5174, 5175, 5179/1, 5179/5, 5180/1, 5180/2, 5180/4, 5180/5, 5180/6, 5180/11, 5180/12, 5180/15, 5180/16, 5180/17, 5181 |
+| Bezirk: | Leopoldstadt |
+
+| Gemeinde: | Wien, Leopoldstadt |
+
+| Katastralgemeinde: | Leopoldstadt (1657) |
 
 | Art der Altlast: | Altstandort |
 
+| Grundstücksnummern: | 5180/1, 5180/2, 5180/3, 5180/4, 5180/11, 5180/12, 5180/15, 5180/17, 5181, 5183 |
+
 | Datum der Altlastausweisung: | 9.3.1992 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 20.4.1992 |
-
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 5179, 5180, 5183 wurden gestrichen, die Grundstücksnummern 5179/1, 5179/5, 5180/1, 5180/2, 5180/4, 5180/5, 5180/6, 5180/11, 5180/12, 5180/15, 5180/16, 5180/17 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 | ALTLAST W15: Langes Feld |
 

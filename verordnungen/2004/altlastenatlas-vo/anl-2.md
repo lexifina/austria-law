@@ -152,15 +152,31 @@
 
 | Katastralgemeinde: | Baldramsdorf (73402) |
 
-| Grundstücksnummern: | .151, .225, .226, 1629/1, 1632/1, 1632/4, 1637/1, 1637/3, 1637/4, 1638/1, 1639/1, 1639/2, 1639/3, 1639/4, 1640, 1642, 1665/5 |
+| Grundstücksnummern: | .225, 1632/1, 1639/1, 1639/3, 1639/4, 1640/1, 1640/2, 1640/4, 1642, 1648 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 11.5.1994 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 6.7.1994 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022” |
+
+| Bezirk: | Spittal an der Drau |
+
+| Gemeinde: | Baldramsdorf |
+
+| Katastralgemeinde: | Baldramsdorf (73402) |
+
+| Grundstücksnummern: | 1629/1, 1632/4, 1637/1, 1637/3, 1637/4, 1638/1, 1639/1, 1640/3, 1701/27 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 11.5.1994 |
+
+| Prioritätenklasse: | gesichert |
+
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 | ALTLAST K11: ECO Wärmetauscher |
 

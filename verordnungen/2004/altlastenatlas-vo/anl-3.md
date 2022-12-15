@@ -1136,15 +1136,15 @@
 
 | ALTLAST N69: Stolllack |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Guntramsdorf Guntramsdorf (16111) 171/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Mödling Guntramsdorf Guntramsdorf (16111) 171/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.11.2012 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 | ALTLAST N70: Deponie Rannersdorf |
 
@@ -1547,3 +1547,51 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+
+| ALTLAST N95: Glasfabrik Stölzle Alt-Nagelberg |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Gmünd Brand-Nagelberg Nagelberg (07221) 149 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.12.2022 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
+
+| ALTLAST N96: Chemische Reinigung Werzinger |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tulln Tulln an der Donau Tulln (20189) 73, 476 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.12.2022 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
+
+| ALTLAST N97: Bäckerei Hebenstreit |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tulln Tulln an der Donau Tulln (20189) 473, 474, 475, 476, 477/1 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.12.2022 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
+
+| ALTLAST N98: VEW/Schoeller-Bleckmann – Teilbereich Infrastruktur |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Neunkirchen Ternitz Dunkelstein (23303) 550/1, 622/28, 758 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.12.2022 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
