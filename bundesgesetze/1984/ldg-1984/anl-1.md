@@ -76,6 +76,8 @@
 
 (15) Die Ernennungserfordernisse für die Leitung mehrerer Schulen gelten durch ein einschlägiges Lehramt an einer der gemeinsam geleiteten Schulen als erfüllt.
 
+(16) Die Ernennungserfordernisse für die Verwendung an einer allgemeinbildenden Pflichtschule werden weiters durch den Erwerb eines auf einen Lehramts-Bachelorgrad aufbauenden und der Verwendung entsprechenden Erweiterungsstudiums im Ausmaß von mindestens 60 ECTSAnrechnungspunkten gemäß § 65 HG bzw. § 38d HG oder § 87 Abs. 1 UG bzw. § 54c UG erfüllt.
+
 ### Artikel II
 
 ### 1. VERWENDUNGSGRUPPE L 1
