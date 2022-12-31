@@ -44,7 +44,7 @@ Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 16 Abs. 1 u
 
   - b) unbegründet;
 
-- 17. im Rahmen der Kompetenzerhebung erhobene Leistungs- und Kontextdaten;
+- 17. im Rahmen der Kompetenzerhebung erhobene Leistungsdaten;
 
 - 18. die Dokumentation über die erfolgte Durchführung der Gespräche;
 

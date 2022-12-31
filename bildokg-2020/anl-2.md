@@ -24,8 +24,6 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 
 - 10. Kontaktdaten der Vertreterinnen und Vertreter von Schülerinnen und Schülern sowie Eltern, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
 
-- 11. im Rahmen der Kompetenzerhebung erhobene Daten;
-
-- 12. die Dokumentation über die erfolgte Durchführung der Gespräche im Rahmen der Kompetenzerhebung und
+(Anm.: Z 11 und 12 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 227/2022)
 
 - 13. die Inanspruchnahme der Schulbuchaktion sowie der Schülerfreifahrt.

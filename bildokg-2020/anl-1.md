@@ -34,4 +34,4 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 
 - 13. die Ergebnisse der abschließenden Prüfungen Abschlussprüfungen, Diplomprüfungen, Externistenprüfungen, die einer abschließenden Prüfung, einer Abschlussprüfung oder Diplomprüfung entsprechen, sowie der Berufsreifeprüfung, einschließlich der Ergebnisse der standardisierten Prüfungsgebiete auf Aufgabenebene;
 
-- 14. die Informationen aus Kompetenzerhebungen.
+- 14. Leistungsdaten aus verpflichtenden und ergänzenden Kompetenzerhebungen.
