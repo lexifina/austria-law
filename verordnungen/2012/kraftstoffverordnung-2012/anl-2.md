@@ -14,6 +14,18 @@ Typ: Ottokraftstoff
 
 | Dampfdruck, Sommerperiode4 | kPa | – | 60,0 |
 
+| Dichte (bei 15 °C) | kg/m3 | 720,0 | 775,0 |
+
+| Mangangehalt | mg/l | - | 2 |
+
+| Oxidationsstabilität | min | 360 | -- |
+
+| Abdampfrückstand (gewaschen) | mg/100 ml | - | 5 |
+
+| Korrosionswirkung auf Kupfer (3 h bei 50 °C) | Korrosionsgrad | Klasse 1 |
+
+| Aussehen | klar und trübungsfrei |
+
 | Siedeverlauf: |
 
 | – verdampft bei 100°C | % v/v | 46,0 | – |
@@ -50,9 +62,9 @@ Typ: Ottokraftstoff
 
 | Bleigehalt | g/l | – | 0,005 |
 
-(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. Juli 2017, genannten Verfahren. Es können gegebenenfalls die Analysemethoden verwenden, die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. Juli 2017, ersetzenden Normen genannt sind, wenn diese nachweislich mindestens den gleichen Genauigkeitsgrad wie die ersetzten Analysemethoden aufweisen.
+(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. September 2020, genannten Verfahren. Es können gegebenenfalls die Analysemethoden verwenden, die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. September 2020, ersetzenden Normen genannt sind, wenn diese nachweislich mindestens den gleichen Genauigkeitsgrad wie die ersetzten Analysemethoden aufweisen.
 
-(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4249 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R= Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ÖNORM EN ISO 4259 vom 1. April 2007 beschriebenen Kriterien ausgewertet.
+(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R= Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ÖNORM EN ISO 4259 vom 1. April 2007 beschriebenen Kriterien ausgewertet.
 
 (3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. September 2020, in Verkehr gebracht werden.
 

@@ -1,6 +1,6 @@
 ### Anhang IV
 
-## Spezifikationen für Flüssiggas gemäß der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. April 2019
+## Spezifikationen für Flüssiggas gemäß der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. Mai 2022
 
 | Eigenschaft 1 | Einheit | Grenzwerte |
 
@@ -10,34 +10,24 @@
 
 | Gesamtgehalt an Dienen | % (m/m) | 0,5 |
 
-| 1,3-Butadien | % (m/m) | 0,10 |
+| 1,3-Butadien | % (m/m) | 0,09 |
 
-| Propangehalt bis 30. April 2022 ab 01. Mai 2022 | % (m/m) | 20 30 |
+| Propangehalt | % (m/m) | 20 |
 
-| Schwefelwasserstoff | % (m/m) | Nicht nachweisbar |
+| Schwefelwasserstoff | Nicht nachweisbar |
 
 | Gesamtschwefelgehalt (nach Odorierung) | mg/kg | 30 |
 
-| Korrosionswirkung auf Kupfer (1 h bei 40°C) | Korrosionsgrad | Klasse 1 |
+| Kupferstreifen-Korrosion (1 h bei 40 °C) | Korrosionsgrad | Klasse 1 |
 
 | Abdampfrückstand | mg/kg | 60 |
 
 | Dampfdruck, Manometerdampfdruck, bei 40°C | kPa | 1 550 |
 
-| Dampfdruck, Manometerdampfdruck, min 150 kPa bei einer Temperatur von | °C |
+| Dampfdruck, Manometerdampfdruck bei einer Temperatur von: für Klasse A: -10° C für Klasse B: -5° C für Klasse C: 0° C für Klasse D: +10° C für Klasse E: +20° C | kPa | 150 |
 
-| – für Klasse A | -10 |
-
-| – für Klasse B | -5 |
-
-| – für Klasse C | 0 |
-
-| – für Klasse D | +10 |
-
-| – für Klasse E | +20 |
-
-| Wassergehalt | Bestanden |
+| Wassergehalt | bestanden |
 
 | Geruch | Unangenehm und spezifisch bei 20% der unteren Entflammbarkeitsgrenze |
 
-(1) Die Prüfverfahren sind die in ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. April 2019, genannten Verfahren.
+(1) Die Prüfverfahren sind die in ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. Mai 2022, genannten Verfahren.

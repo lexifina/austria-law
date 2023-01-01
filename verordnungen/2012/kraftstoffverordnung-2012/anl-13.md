@@ -2,7 +2,7 @@
 
 ## Teil A.
 
-Fortschrittliche Biokraftstoffe gemäß Anhang IX Teil A der Richtlinie (EU) 2015/1513
+Rohstoffe zur Produktion von fortschrittlichen Biokraftstoffen und Biomethan
 
   - a) Algen, sofern zu Land in Becken oder Photobioreaktoren kultiviert;
 
@@ -14,7 +14,7 @@ Fortschrittliche Biokraftstoffe gemäß Anhang IX Teil A der Richtlinie (EU) 201
 
   - e) Stroh;
 
-  - f) Gülle und Klärschlamm;
+  - f) Mist/Gülle und Klärschlamm;
 
   - g) Abwasser aus Palmölmühlen und leere Palmfruchtbündel;
 
@@ -38,15 +38,11 @@ Fortschrittliche Biokraftstoffe gemäß Anhang IX Teil A der Richtlinie (EU) 201
 
   - q) anderes lignozellulosehaltiges Material im Sinn des §°2 Z°11 mit Ausnahme von Säge- und Furnierrundholz;
 
-  - r) im Verkehrssektor eingesetzte flüssige oder gasförmige erneuerbare Kraftstoffe nicht biogenen Ursprungs;
-
-  - s) Abscheidung und Nutzung von CO2 für Verkehrszwecke, sofern die Energiequelle in Übereinstimmung mit §°2 Z 8 erneuerbar ist
-
-  - t) Bakterien, sofern die Energiequelle in Übereinstimmung mit §°2 Z 8 erneuerbar ist.
+(Anm.: lit. r bis t aufgehoben durch Z 75, BGBl. II Nr. 452/2022)
 
 ## Teil B.
 
-Rohstoffe für Biokraftstoffe gemäß Anhang IX Teil B der Richtlinie (EU) 2015/1513
+Rohstoffe zur Produktion von Biokraftstoffen und Biomethan
 
   - a) gebrauchtes Speiseöl;
 

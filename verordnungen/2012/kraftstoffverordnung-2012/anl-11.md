@@ -6,13 +6,19 @@ Ausgangsstoffe zur Herstellung von Biokraftstoffen dürfen nicht von folgenden F
 
 - 1.) Primärwald und andere bewaldete Flächen, das heißt Wald und andere bewaldete Flächen mit einheimischen Arten, in denen es kein deutlich sichtbares Anzeichen für menschliche Aktivität gibt und die ökologischen Prozesse nicht wesentlich gestört sind;
 
+- 1a.) Wald mit großer biologischer Vielfalt oder andere bewaldete Flächen, die artenreich und nicht degradiert sind oder für die die zuständige Behörde eine große biologische Vielfalt festgestellt hat, es sei denn, es wird nachgewiesen, dass die Gewinnung des Rohstoffs den genannten Naturschutzzwecken nicht zuwiderlief;
+
 - 2.) Folgende ausgewiesene Flächen, sofern nicht nachgewiesen wird, dass die Gewinnung des Rohstoffs den genannten Naturschutzzwecken nicht zuwiderläuft;
 
   - a) durch gesetzliche Bestimmungen oder von der zuständigen Behörde ausgewiesene Flächen für Naturschutzzwecke,
 
   - b) Flächen für den Schutz seltener, bedrohter oder gefährdeter Ökosysteme oder Arten, die in internationalen Übereinkünften anerkannt werden oder in den Verzeichnissen zwischenstaatlicher Organisationen oder der Internationalen Union für die Erhaltung der Natur aufgeführt sind, vorbehaltlich ihrer Anerkennung gemäß dem Verfahren des Artikels 18 Abs. 4 Unterabsatz 2 der Richtlinie 2009/28/EG.
 
-- 3.) Grünland mit großer biologischer Vielfalt entsprechend der Definition der Verordnung (EU) 1307/2014 zur Festlegung der Kriterien und geografischen Verbreitungsgebiete zur Bestimmung von Grünland mit großer biologischer Vielfalt für die Zwecke des Artikels 7b Absatz 3 Buchstabe c der Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und des Artikels 17 Absatz 3 Buchstabe c der Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 351 vom 09.12.2014 S. 3, sowie der Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über landwirtschaftliche Ausgangsstoffe für Biokraftstoffe und flüssige Biobrennstoffe, BGBl. II Nr. 250/2010.
+- 3.) Grünland von mehr als einem Hektar mit großer biologischer Vielfalt
+
+  - a) natürliches Grünland, das ohne Eingriffe von Menschenhand Grünland bleiben würde und dessen natürliche Artenzusammensetzung sowie ökologische Merkmale und Prozesse intakt sind, oder
+
+  - b) künstlich geschaffenes Grünland, das heißt Grünland, das ohne Eingriffe von Menschenhand kein Grünland bleiben würde und das artenreich und nicht degradiert ist und für das die zuständige Behörde eine große biologische Vielfalt festgestellt hat, sofern nicht nachgewiesen wird, dass die Ernte des Rohstoffs zur Erhaltung des Status als Grünland mit großer Artenvielfalt erforderlich ist. 21.12.2018 L 328/130 Amtsblatt der Europäischen Union DE
 
 - 4.) Flächen mit hohem Kohlenstoffbestand, die im Januar 2008 einen der folgenden Stati hatten, diesen Status aber nicht mehr haben. Dieser Absatz findet keine Anwendung, wenn zum Zeitpunkt der Gewinnung des Ausgangsstoffes zur Herstellung von Biokraftstoffen die Flächen denselben Status hatten wie im Januar 2008:
 
