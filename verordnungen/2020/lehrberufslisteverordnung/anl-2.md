@@ -90,7 +90,7 @@
 
 | Gastronomiefachmann/Gastronomiefachfrau | Koch/Köchin |
 
-| Gastronomiefachmann/Gastronomiefachfrau | Restaurantfachmann/Restaurantfachfrau |
+| Gastronomiefachmann/Gastronomiefachfrau | Restaurantfachmann/ Restaurantfachfrau |
 
 | Gießereitechnik | Metallgießer/ Metallgießerin |
 
@@ -98,11 +98,7 @@
 
 | Hochbauspezialist/Hochbauspezialistin – Neubau | Hochbau |
 
-| Hochbauspezialist/Hochbauspezialistin – Neubau | Maurer/Maurerin |
-
 | Hochbauspezialist/Hochbauspezialistin – Sanierung | Hochbau |
-
-| Hochbauspezialist/Hochbauspezialistin – Sanierung | Maurer/Maurerin |
 
 | Hohlglasveredler – Gravur/ Hohlglasveredlerin – Gravur | Hohlglasveredler – Kugeln/ Hohlglasveredlerin – Kugeln |
 

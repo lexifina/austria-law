@@ -104,7 +104,7 @@
 
 | Finanz- und Rechnungswesenassistenz | 1. 2. | voll voll |
 
-| Foto- und Multimediakaufmann/Foto- und Multimediakauffrau | 1. | voll |
+| Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 1. | voll |
 
 | Großhandelskaufmann/ Großhandelskauffrau | 1. | voll |
 
@@ -336,9 +336,9 @@
 
 | Bekleidungsfertiger/ Bekleidungsfertigerin | 2 | Bekleidungsgestaltung | 1. 2. | voll voll |
 
-| Bekleidungsgestaltung | 3 bzw. 3,5 | Bekleidungsfertiger/ Bekleidungsfertigerin | 1. 2. | voll voll |
+| Bekleidungsgestaltung | 3 bzw. 3,5 | Bekleidungsfertiger/Bekleidungsfertigerin | 1. 2. | voll voll |
 
-| Berufsfotografie | 3,5 | Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 1. | voll |
+| Berufsfotografie | 3,5 | Foto- und Multimediakaufmann/Foto- und Multimediakauffrau | 1. | voll |
 
 | Medienfachmann/Medienfachfrau | 1. | voll |
 
@@ -380,8 +380,6 @@
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
-| Maurer/Maurerin | 1. 2. | voll voll |
-
 | Pflasterer/Pflasterin | 1. | voll |
 
 | Tiefbau | 1. 2. | voll voll |
@@ -406,8 +404,6 @@
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
-| Maurer/Maurerin | 1. 2. | voll voll |
-
 | Tiefbau | 1. 2. | voll voll |
 
 | Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
@@ -425,8 +421,6 @@
 | Hochbau | 1. 2. | voll voll |
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
-
-| Maurer/Maurerin | 1. 2. | voll voll |
 
 | Tiefbau | 1. 2. | voll voll |
 
@@ -456,7 +450,9 @@
 
 | Tiefbauspezialist / Tiefbauspezialistin | 1. | voll |
 
-| Transportbetontechnik | 1. 2. | voll voll |
+| Transportbetontechnik | 1. | voll |
+
+| 2. | voll |
 
 | Betriebsdienstleister/ Betriebsdienstleisterin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
@@ -590,7 +586,7 @@
 
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 
-| Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
+| Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
 
 | Bildhauerei | 3 | Steinmetz/Steinmetzin | 1. | voll |
 
@@ -601,8 +597,6 @@
 | Blechblasinstrumenten-erzeugung | 3 | – | – |
 
 | Bodenleger/ Bodenlegerin | 3 | Hochbau | 1. | voll |
-
-| Maurer/Maurerin | 1. | voll |
 
 | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. | voll |
 
@@ -631,8 +625,6 @@
 | Brunnen- und Grundbau | 3 | Betonbau | 1. | voll |
 
 | Hochbau | 1. | voll |
-
-| Maurer/Maurerin | 1. | voll |
 
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
 
@@ -750,7 +742,7 @@
 
 | Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 1. | voll |
 
-| Großhandelskaufmann/Großhandelskauffrau | 1. 2. 3. | voll voll voll |
+| Großhandelskaufmann/ Großhandelskauffrau | 1. 2. 3. | voll voll voll |
 
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
 
@@ -972,7 +964,7 @@
 
 | Textilchemie | 1. | voll |
 
-| Chirurgieinstrumentenerzeuger / Chirurgieinstrumentenerzeugerin | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. 2. | voll voll |
+| Chirurgieinstrumentenerzeuger /Chirurgieinstrumentenerzeugerin | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. 2. | voll voll |
 
 | Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. | voll |
 
@@ -1132,9 +1124,9 @@
 
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
 
-| Reisebüroassistent/ Reisebüroassistentin | 1. | voll |
+| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
 
-| Speditionskaufmann/ Speditionskauffrau | 1. | voll |
+| Speditionskaufmann/Speditionskauffrau | 1. | voll |
 
 | Speditionslogistik | 1. | voll |
 
@@ -1144,7 +1136,7 @@
 
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 
-| Verwaltungsassistent/ Verwaltungsassistentin | 1. 2. | voll voll |
+| Verwaltungsassistent/Verwaltungsassistentin | 1. 2. | voll voll |
 
 | Waffen- und Munitionshändler/ Waffen- und Munitionshändlerin | 1. | voll |
 
@@ -1538,8 +1530,6 @@
 
 | Hochbauspezialist/Hochbauspezialistin – Neubau | 1. | voll |
 
-| Maurer/Maurerin | 1. | voll |
-
 | Stuckateur und Trockenausbauer/Stuckateurin und Trockenausbauerin | 1. | voll |
 
 | Tischlerei | 1. | voll |
@@ -1732,7 +1722,7 @@
 
 | Holztechnik | 1. | voll |
 
-| Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+| Foto- und Multimediakaufmann/Foto- und Multimediakauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -1756,7 +1746,7 @@
 
 | Eventkaufmann/Eventkauffrau | 1. | voll |
 
-| Finanzdienstleistungskaufmann/ Finanzdienstleistungskauffrau | 1. | voll |
+| Finanzdienstleistungskaufmann/Finanzdienstleistungskauffrau | 1. | voll |
 
 | Großhandelskaufmann/Großhandelskauffrau | 1. | voll |
 
@@ -1860,7 +1850,7 @@
 
 | Hohlglasveredler – Kugeln Hohlglasveredlerin – Kugeln | 1. | voll |
 
-| Glasbläser und Glasinstrumentenerzeuger/ Glasbläserin und Glasinstrumentenerzeugerin | 3 | Glasbautechnik | 1. | voll |
+| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 3 | Glasbautechnik | 1. | voll |
 
 | Glasmacherei | 1. | voll |
 
@@ -1899,8 +1889,6 @@
 | Gleisbautechnik | 3 | Betonbau | 1. | voll |
 
 | Hochbau | 1. | voll |
-
-| Maurer/Maurerin | 1. | voll |
 
 | Metallbearbeitung | 1. | voll |
 
@@ -2014,8 +2002,6 @@
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. 3. | voll voll voll |
 
-| Maurer/Maurerin | 1. 2. 3. | voll voll voll |
-
 | Pflasterer/Pflasterin | 1. | voll |
 
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
@@ -2044,8 +2030,6 @@
 
 | Hochbau | 1. 2. 3. | voll voll voll |
 
-| Maurer/Maurerin | 1. 2. 3. | voll voll voll |
-
 | Stuckateur und Trockenausbauer/ Stuckateurin und Trockenausbauerin | 1. | voll |
 
 | Tiefbau | 1. 2. | voll voll |
@@ -2065,8 +2049,6 @@
 | Betonfertigteiltechnik | 1. | voll |
 
 | Hochbau | 1. 2. 3. | voll voll voll |
-
-| Maurer/Maurerin | 1. 2. 3. | voll voll voll |
 
 | Stuckateur und Trockenausbauer/ Stuckateurin und Trockenausbauerin | 1. | voll |
 
@@ -2088,7 +2070,7 @@
 
 | Kerammaler/Kerammalerin | 1. | voll |
 
-| Hohlglasveredler/ Hohl-glasveredlerin – Gravur | 3 | Glasbautechnik | 1. | voll |
+| Hohlglasveredler/ Hohlglasveredlerin – Gravur | 3 | Glasbautechnik | 1. | voll |
 
 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
 
@@ -2098,7 +2080,7 @@
 
 | Hohlglasveredler/Hohlglasveredlerin – Kugeln | 1. 2. 3. | voll voll voll |
 
-| Hohlglasveredler/ Hohl-glasveredlerin – Kugeln | 3 | Glasbautechnik | 1. | voll |
+| Hohlglasveredler/ Hohlglasveredlerin – Kugeln | 3 | Glasbautechnik | 1. | voll |
 
 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
 
@@ -2108,7 +2090,7 @@
 
 | Hohlglasveredler/Hohlglasveredlerin – Gravur | 1. 2. 3. | voll voll voll |
 
-| Holzblasinstrumenten-erzeugung | 3 | – | – |
+| Holzblasinstrumentenerzeugung | 3 | – | – |
 
 | Holztechnik | 3 bzw. 3,5 bzw. 4 | Fertigteilhausbau | 1. | voll |
 
@@ -2204,7 +2186,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Hotel- und Gastgewerbeassistent/ Hotel- und Gastgewerbeassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
@@ -2286,7 +2268,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 4 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Hotel- und Restaurantfachmann/ Hotel- und Restaurantfachfrau | 4 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
@@ -2666,13 +2648,13 @@
 
 | Koch/Köchin | 3 | Fleischverarbeitung | 1. | voll |
 
-| Gastronomiefachmann/ Gastronomiefachfrau | 1. 2. 3. | voll voll voll |
+| Gastronomiefachmann/Gastronomiefachfrau | 1. 2. 3. | voll voll voll |
 
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
 
-| Hotel- und Gastgewerbeassistent/ Hotel- und Gastgewerbeassistentin | 1. | voll |
+| Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 
-| Hotel- und Restaurantfachmann/ Hotel- und Restaurantfachfrau | 1. 2. | voll voll |
+| Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. 2. | voll voll |
 
 | Konditorei (Zuckerbäckerei) | 1. | voll |
 
@@ -2696,7 +2678,7 @@
 
 | Technischer Zeichner/Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
 
-| Konstrukteur – Schwer-punkt Elektroinstallationstechnik/ Konstrukteurin – Schwerpunkt Elektroinstallationstechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
+| Konstrukteur – Schwerpunkt Elektroinstallationstechnik/ Konstrukteurin – Schwerpunkt Elektroinstallationstechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 
 | Elektronik | 1. | voll |
 
@@ -2722,7 +2704,7 @@
 
 | Technischer Zeichner/Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
 
-| Konstrukteur – Schwerpunkt Maschinenbautechnik/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
+| Konstrukteur – Schwerpunkt Maschinenbautechnik/ Konstrukteurin – Schwerpunkt Maschinenbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 
 | Büchsenmacher/Büchsenmacherin | 1. | voll |
 
@@ -2872,7 +2854,7 @@
 
 | Werkstofftechnik | 1. | voll |
 
-| Konstrukteur – Schwerpunkt Werkzeugbautechnik/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
+| Konstrukteur – Schwerpunkt Werkzeugbautechnik/ Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 
 | Büchsenmacher/Büchsenmacherin | 1. 2. | voll voll |
 
@@ -3071,34 +3053,6 @@
 | Masseur/Masseurin | 3 | Fußpfleger/Fußpflegerin | 1. | voll |
 
 | Kosmetiker/Kosmetikerin | 1. | voll |
-
-| Maurer/Maurerin | 3 | Betonbau | 1. 2. | voll voll |
-
-| Betonfertigteiltechnik | 1. | voll |
-
-| Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
-
-| Bodenleger/Bodenlegerin | 1. | voll |
-
-| Brunnen- und Grundbau | 1. | voll |
-
-| Fertigteilhausbauer/Fertigteilhausbauerin | 1. | voll |
-
-| Gleisbautechnik | 1. | voll |
-
-| Hochbau | 1. 2. 3. | voll voll voll |
-
-| Hochbauspezialist/Hochbauspezialistin | 1. 2. 3. | voll voll voll |
-
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
-
-| Stuckateur und Trockenausbauer/ Stuckateurin und Trockenausbauerin | 1. | voll |
-
-| Tiefbau | 1. 2. | voll voll |
-
-| Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
-
-| Transportbetontechnik | 1. | voll |
 
 | Mechatronik | 3,5 bzw. 4 | Elektronik | 1. | voll |
 
@@ -3380,7 +3334,7 @@
 
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
 
-| Betriebslogistikkaufmann/Betriebslogistikkauffrau | 1. 2. | voll voll |
+| Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 1. 2. | voll voll |
 
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | 1. | voll |
 
@@ -4194,13 +4148,11 @@
 
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
 
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 3 | Brunnen- und Grundbau | 1. | voll |
+| Straßenerhaltungsfachmann/Straßenerhaltungsfachfrau | 3 | Brunnen- und Grundbau | 1. | voll |
 
 | Garten- und Grünflächengestaltung | 1. | voll |
 
 | Hochbau | 1. | voll |
-
-| Maurer/Maurerin | 1. | voll |
 
 | Pflasterer/Pflasterin | 1. | voll |
 
@@ -4215,8 +4167,6 @@
 | Hochbau | 1. | voll |
 
 | Hochbauspezialist/Hochbauspezialistin | 1. | voll |
-
-| Maurer/Maurerin | 1. | voll |
 
 | Wärme-, Kälte-, Schall- und Brandschutztechnik | 1. | voll |
 
@@ -4288,8 +4238,6 @@
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 
-| Maurer/Maurerin | 1. 2. | voll voll |
-
 | Pflasterer/Pflasterin | 1. | voll |
 
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
@@ -4304,15 +4252,13 @@
 
 | Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
 
 | Gleisbautechnik | 1. | voll |
 
 | Hochbau | 1. 2. | voll voll |
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
-
-| Maurer/Maurerin | 1. 2. | voll voll |
 
 | Pflasterer/Pflasterin | 1. | voll |
 
@@ -4337,8 +4283,6 @@
 | Hochbau | 1. 2. | voll voll |
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
-
-| Maurer/Maurerin | 1. 2. | voll voll |
 
 | Pflasterer/Pflasterin | 1. | voll |
 
@@ -4385,8 +4329,6 @@
 | Hochbau | 1. 2. | voll voll |
 
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
-
-| Maurer/Maurerin | 1. 2. | voll voll |
 
 | Land- und Baumaschinentechnik | 1. | voll |
 
