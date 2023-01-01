@@ -26,11 +26,7 @@
 
 | 2.1.1 | Zahl der Selbständigen nach Geschlecht |
 
-| 2.1.1.1 | Zahl der tätigen Inhaber (auch Mitinhaber, Pächter) nach Geschlecht |
-
-| 2.1.1.2 | Zahl der mithelfenden Familienangehörigen nach Geschlecht |
-
-| 2.1.2 | Zahl der Lohn- und Gehaltsempfänger (unselbständig Beschäftigte) – ohne Heimarbeiter – nach Geschlecht |
+| 2.1.2 | Zahl der Lohn- und Gehaltsempfänger (unselbständig Beschäftigte) nach Geschlecht |
 
 | 2.1.2.1 | Zahl der Angestellten nach Geschlecht |
 
@@ -40,11 +36,9 @@
 
 | 2.1.2.4 | Zahl der gewerblichen Lehrlinge nach Geschlecht |
 
-| 2.1.3 | Zahl der Heimarbeiter nach Geschlecht |
+| 2.1.3 | Zahl der teilzeitbeschäftigten Gehaltsempfänger nach Geschlecht |
 
-| 2.1.4 | Zahl der teilzeitbeschäftigten Gehaltsempfänger nach Geschlecht |
-
-| 2.1.5 | Zahl der teilzeitbeschäftigten Lohnempfänger nach Geschlecht |
+| 2.1.4 | Zahl der teilzeitbeschäftigten Lohnempfänger nach Geschlecht |
 
 | 2.2 | Zahl des in der Einheit tätigen Fremdpersonals |
 
@@ -60,15 +54,13 @@
 
 | 3.1.1.1 | Bruttogehälter der Angestellten |
 
-| 3.1.1.2 | Brutto-Entschädigung für kaufmännische Lehrlinge |
+| 3.1.1.2 | Brutto-Lehrlingseinkommen für kaufmännische Lehrlinge |
 
 | 3.1.1.3 | Bruttolöhne der Arbeiter |
 
 | a) | Darunter: Dienstreisevergütungen gemäß dem Kollektivvertrag für Bauindustrie und Baugewerbe |
 
-| 3.1.1.4 | Brutto-Entschädigung für gewerbliche Lehrlinge |
-
-| 3.1.1.5 | Brutto-Heimarbeiterentgelte |
+| 3.1.1.4 | Brutto- Lehrlingseinkommen für gewerbliche Lehrlinge |
 
 | 3.1.2 | Brutto-Sonderzahlungen, -Prämien, -Gratifikationen, -Abfertigungen insgesamt |
 
@@ -80,13 +72,9 @@
 
 | 3.1.2.4 | Brutto-Sonderzahlungen und Prämien für gewerbliche Lehrlinge |
 
-| 3.1.2.5 | Brutto-Sonderzahlungen und Prämien für Heimarbeiter |
+| 3.1.2.5 | Brutto-Abfertigungen für Angestellte |
 
-| 3.1.2.6 | Brutto-Abfertigungen für Angestellte |
-
-| 3.1.2.7 | Brutto-Abfertigungen für Arbeiter |
-
-| 3.1.2.8 | Brutto-Abfertigungen für Heimarbeiter |
+| 3.1.2.6 | Brutto-Abfertigungen für Arbeiter |
 
 | 3.1.3 | Gesetzliche und freiwillige Sozialbeiträge des Arbeitgebers (plus Steuern minus Subventionen) insgesamt |
 
@@ -96,9 +84,9 @@
 
 | 3.2 | Nettolöhne und -gehälter, insgesamt |
 
-| 3.2.1 | Gehälter der Angestellten und kaufmännische Lehrlingsentschädigungen – netto |
+| 3.2.1 | Gehälter der Angestellten und kaufmännische Lehrlingseinkommen – netto |
 
-| 3.2.2 | Löhne der Arbeiter, Heimarbeiterentgelte und gewerbliche Lehrlingsentschädigungen – netto |
+| 3.2.2 | Löhne der Arbeiter und gewerbliche Lehrlingseinkommen – netto |
 
 | 4. | Arbeitsvolumen |
 
