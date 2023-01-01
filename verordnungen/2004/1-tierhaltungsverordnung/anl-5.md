@@ -106,7 +106,7 @@
 
 | 2.9. | BETREUUNG |
 
-| Bei Gruppenhaltung sind geeignete Maßnahmen zu treffen, um Aggressionen in der Gruppe auf ein Minimum zu beschränken. In Gruppen gehaltene Schweine, die besonders aggressiv sind oder die bereits von anderen Schweinen angegriffen wurden, sowie kranke oder verletzte Schweine dürfen vorübergehend von der Gruppe getrennt werden. Für diesen Fall müssen ausreichend Absonderungsbuchten vorhanden sein, die bei Verwendung als Einzelbucht zumindest so groß sind, dass sich das Schwein ungehindert umdrehen kann, sofern dies nicht besonderen tierärztlichen Empfehlungen zuwiderläuft. |
+| Bei Gruppenhaltung sind geeignete Maßnahmen zu treffen, um Aggressionen in der Gruppe auf ein Minimum zu beschränken. In Gruppen gehaltene Schweine, die besonders aggressiv sind oder die bereits von anderen Schweinen angegriffen wurden, sowie kranke oder verletzte Schweine dürfen vorübergehend von der Gruppe getrennt werden. Für diesen Fall müssen ausreichend Absonderungsbuchten vorhanden sein, die bei Verwendung als Einzelbucht zumindest so groß sind, dass sich das Schwein ungehindert umdrehen kann, sofern dies nicht besonderen tierärztlichen Empfehlungen zuwiderläuft. Im Rahmen der Betreuung sind Maßnahmen zu treffen, um das Risiko für Schwanzbeißen und andere Verhaltensstörungen zu verringern. Hierfür sind bei der Haltung von Schweinen mit kupierten Schwänzen Maßnahmen gemäß Anlage 5 Punkt 2.11. zu ergreifen, mit dem Ziel das Schwanzkupieren zu beenden. Dabei sind die Unterbringung und Bestandsdichte zu berücksichtigen und gegebenenfalls Unterbringungsbedingungen oder Haltungsformen anzupassen. |
 
 | 2.10. | EINGRIFFE |
 
@@ -116,19 +116,41 @@
 
 | 2. das Verkürzen der Eckzähne von Ebern, |
 
-| 3. das Kupieren des Schwanzes, wenn der Eingriff mit einem Gerät durchgeführt wird, welches scharf schneidet und gleichzeitig verödet und |
-
-| – der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder |
-
-| – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, |
-
-| – höchstens die Hälfte des Schwanzes entfernt wird und |
-
-| – der Eingriff zur Vermeidung von weiteren Verletzungen der Tiere notwendig ist, |
+| 3. das Kupieren des Schwanzes, wenn der Eingriff nicht routinemäßig und nur dann durchgeführt wird, wenn er erforderlich ist um weitere Verletzungen an den Ohren oder an den Schwänzen anderer Schweine zu vermeiden. Der Eingriff ist so vorzunehmen, dass – der Eingriff mit einem Gerät durchgeführt wird, welches scharf schneidet und gleichzeitig verödet und – der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird und – höchstens die Hälfte des Schwanzes entfernt wird. |
 
 | 4. Das Kastrieren männlicher Schweine, wenn der Eingriff mit anderen Methode als dem Herausreißen von Gewebe erfolgt und a) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder b) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person unter Betäubung gemäß § 7 Abs. 3 TSchG (Tierarzt oder vom TGD-Tierarzt beigezogene Hilfsperson) mittels einer Inhalationsmethode mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird, oder c) der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
 | 5. Ist die Abgabe eines in Österreich zugelassenen Injektions-Arzneimittels, das für die wirksame Betäubung oder Schmerzausschaltung geeignet ist, an den Tierhalter gemäß § 2 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010, BGBl. II Nr. 259/2010, zulässig und wird dies durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Kundmachung festgelegt, ist das Kastrieren männlicher Schweine abweichend von Z 4 nur zulässig, wenn der Eingriff mit einer anderen Methode als dem Herausreißen von Gewebe erfolgt und a) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person nach wirksamer Betäubung oder Schmerzausschaltung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, oder b) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person unter Betäubung gemäß § 7 Abs. 3 TSchG (Tierarzt oder vom TGD-Tierarzt beigezogene Hilfsperson) mittels einer Inhalationsmethode mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird, oder c) der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
+
+| 2.11. | MAẞNAHMEN ZUR REDUKTION DES SCHWANZKUPIERENS UND DEREN DOKUMENTATION |
+
+| 2.11.1. | Verpflichtende Risikoanalyse |
+
+| Bei der Haltung von Schweinen mit kupierten Schwänzen ist durch den Tierhalter eine standardisierte Risikoanalyse (Erhebung und Bewertung) für jede Produktionsart gemäß der Leitlinie „Risikoanalyse und Optimierungsmaßnahmen zur Verringerung des Risikos von Schwanzbeißen bei Schweinen“ durchzuführen. |
+
+| 2.11.1.1 | Leitlinie zur Durchführung der Risikoanalyse |
+
+| Die Leitlinie ist im Abstand von drei Jahren von der Fachstelle für tiergerechte Tierhaltung und Tierschutz zu evaluieren und gegebenenfalls, unter Einbeziehung des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, des Bundesministeriums für Landwirtschaft, Regionen und Tourismus, sowie unter Einbeziehung der Veterinärmedizinischen Universität, der Universität für Bodenkultur, der Landwirtschaftskammer Österreich und des Verbands österreichischer Schweinebauern, zu überarbeiten. Die Leitlinie und allfällige Änderungen sind durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz in den Amtlichen Veterinärnachrichten kundzumachen. |
+
+| 2.11.1.2. | Dokumentation im Rahmen der Risikoanalyse |
+
+| Insbesondere sind gesondert für alle Produktionsarten, getrennt nach kupiert und unkupiert, folgende Risikofaktoren zu dokumentieren: – Tierbeobachtung und Maßnahmen – Beschäftigung (Art und Menge des Beschäftigungsmaterials) – Stallklima – Gesundheit – Wettbewerb um Ressourcen (Platzangebot, Haltung) – Fütterung – Struktur und Sauberkeit |
+
+| 2.11.1.3. | Maßnahmen aufgrund der Ergebnisse der Risikoanalyse |
+
+| Treten innerhalb von zwölf Monaten im Durchschnitt bei weniger als 2% der zu den Erhebungstagen gehaltenen Tiere Schwanz- und Ohrverletzungen auf, so ist der Halter verpflichtet eine Bucht mit mindestens acht unkupierten Tieren zu halten. Dies hat zum ehestmöglichen Zeitpunkt, jedenfalls aber vor Abgabe der nächsten Tierhaltererklärung zu erfolgen. Ist es dem Halter nicht möglich bis zum genannten Zeitpunkt eine Bucht mit unkupierten Tieren einzustallen, so hat er das in der Tierhaltererklärung gemäß Anhang A in Punkt 3. lit. b zu bestätigen. Die Unerlässlichkeit des Schwanzkupierens im Fremdbetrieb ist mit der Tierhaltererklärung des jeweiligen Betriebs nachzuweisen. Wenn an drei aufeinanderfolgenden Jahren der Anteil der Tiere mit Schwanz- oder Ohrverletzungen bei den Kategorien Saugferkel, Absetzferkel, Jungsauen/Jungeber und Mastschweine in der Tierhaltererklärung gemäß Anhang A jeweils über 4% gelegen ist, dann hat der Halter nachweislich folgende Maßnahmen zu setzen: a) Halter, die am Tiergesundheitsdienst (TGD) teilnehmen: – Maßnahmen zur Optimierung gemäß des entsprechenden TGD-Programms b) Halter, die nicht am TGD teilnehmen: – Maßnahmen zur Optimierung auf Basis des entsprechenden TGD-Programms und – Inanspruchnahme einer zweimaligen Beratung im Kalenderjahr durch einen Fachtierarzt für Schweine bzw. eines für diese Thematik besonders geschulten Tierarztes oder – Inanspruchnahme einer externen sowie dokumentierten Fachberatung zu Stallklima und Fütterun |
+
+| 2.11.2. | Tierhaltererklärung |
+
+| Halter von kupierten Schweinen haben die Ergebnisse der Erhebung von Schwanz- und Ohrverletzungen und die Ergebnisse der Risikoanalyse jährlich in der Tierhaltererklärung gemäß Anhang A gemeinsam mit den zu treffenden bzw. bereits ergriffenen Optimierungsmaßnahmen zu dokumentieren und zu bestätigen. Weiters sind darin die Gründe für die nachweisliche Unerlässlichkeit des Kupierens der Schwänze zum Zeitpunkt der Abgabe der Tierhaltererklärung anzuführen. Halter die ausschließlich unkupierte Tiere halten, haben neben den Dokumentationspflichten gemäß Punkt 5.4. die Ergebnisse der Erhebung von Schwanz- und Ohrverletzungen jährlich in der Tierhaltererklärung gemäß Anhang B zu dokumentieren und zu bestätigen. Die Tierhaltererklärung ist bis 31. März des Folgejahres zur Dokumentation des Vorjahres in einem elektronischen System zu erfassen und gilt für ein Jahr. |
+
+| 2.11.3. | TGD-Programm |
+
+| Ein nach § 2a entwickeltes TGD-Programm, das Maßnahmen gemäß Punkt 2.11.1.3. beinhaltet, ist entsprechend der TGD-VO 2009, BGBl. II Nr. 434/2009, nach der Veröffentlichung in den Amtlichen Veterinärnachrichten anzuwenden. Unbeschadet allfällig verpflichtend zu setzender Maßnahmen gemäß Punkt 2.11.1.3. kann die Festlegung und Umsetzung von geeigneten Optimierungsmaßnahmen im Rahmen eines TGD-Programmes mit Unterstützung des TGD-Tierarztes erfolgen. |
+
+| 2.12. | WEITERBILDUNGSERFORDERNISSE |
+
+| Alle Halter von Schweinen müssen alle vier Jahre mindestens vier Stunden nachweislich an Fort- und Weiterbildungsveranstaltungen im Bereich der Schweinehaltung und Schweinegesundheit teilnehmen. Weiterbildungsveranstaltungen, die im Rahmen der Teilnahme am Tiergesundheitsdienst gemäß Anhang 4 Art. 1 Z 2 Tiergesundheitsdienst-Verordnung 2009 absolviert wurden, können angerechnet werden. |
 
 | 3. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR SAUEN UND JUNGSAUEN |
 
@@ -228,15 +250,17 @@
 
 | 3 Bei hohen Stalltemperaturen, an die die Tiere sich nicht anpassen können, ist diese Besatzdichte zu verringern oder für andere geeignete Abkühlungsmöglichkeiten zu sorgen |
 
+| 5.2a. | GRUPPENHALTUNG NEU |
+
+| Für ab dem 1.1.2023 neu gebaute, umgebaute oder erstmals in Betrieb genommene Gruppenhaltungen von Absetzferkeln, Mastschweinen und Zuchtläufern gilt: 1. Die Haltung in unstrukturierten Vollspaltenbuchten ist verboten. 2. Die Buchten müssen über einen planbefestigten Liegebereich im Ausmaß von einem Drittel verfügen, der entweder geschlossen und eingestreut ist oder einen maximalen Perforationsanteil von 10% aufweist. In der Ferkelaufzucht können im Liegebereich Kunststoffböden mit einem höheren Perforationsanteil verwendet werden. 3. In Buchten ohne eingestreuten Liegebereich sind mindestens zwei verschiedene Beschäftigungsmaterialien anzubieten. Ein organisches Beschäftigungsmaterial muss ständig verfügbar sein. 4. Die Mindestbuchtenfläche hat 10m² für Absetzferkel und 20m² für Mastschweine zu betragen. Unterschreiten Buchten diese Werte, so muss der Liegebereich jedenfalls geschlossen und eingestreut sein und die Mindestfläche je Tier gemäß Ziffer 5 ist bis zu einem Tiergewicht von 110 kg um 10% zu erhöhen. 5. Jedem Tier muss mindestens folgende uneingeschränkt benutzbare Bodenfläche zur Verfügung stehen: Tiergewicht1 Mindestfläche bis 20 kg 0,25 m2/Tier bis 30 kg 0,40 m2/Tier bis 50 kg 0,50 m2/Tier bis 85 kg 0,65 m2/Tier bis 110 kg 0,80 m2/Tier über 110 kg 1,20 m2/Tier 1 im Durchschnitt der Gruppe 6. Geschlossene Warmställe müssen für die Haltung von Aufzuchtferkeln über Einrichtungen zur Schaffung von Temperarturzonen oder eine geeignete Kühlmöglichkeit und für die Haltung von Mastschweinen über eine geeignete Kühlmöglichkeit verfügen. |
+
 | 5.3. | ZUSAMMENSTELLUNG VON GRUPPEN |
 
 | Die Zusammenstellung einander fremder Tiere zu Gruppen sollte nur im unbedingt notwendigen Ausmaß und so früh wie möglich erfolgen. Es sind vorbeugende Maßnahmen wie z. B. die Versorgung mit Beschäftigungsmaterial oder die Schaffung ausreichender Ausweichmöglichkeiten für die Tiere zu treffen. Bei Anzeichen von schweren Kämpfen nach einer Umgruppierung sind unverzüglich geeignete Maßnahmen zur Beruhigung der Tiere zu treffen (z. B. durch Versorgung mit zusätzlichem Beschäftigungsmaterial, Trennung besonders aggressiver oder gefährdeter Tiere von der Gruppe). |
 
 | 5.4. | DOKUMENTATION |
 
-| Bei der Haltung von Mastschweinen mit kupierten Schwänzen sind im Mastbetrieb Aufzeichnungen zu führen über – Art und Menge des angebotenen Beschäftigungsmaterials und – Platzangebot und – Art und Umfang des Auftretens von für das Tierwohl relevanten Ereignissen, wie z. B. Schwanzbeißen, Ohrenbeißen oder über das übliche Ausmaß hinausgehende Kämpfe. |
-
-| In Haltungsanlagen mit mehr als 200 Mastplätzen sind die Haltungsbedingungen der Schweine mindestens zweimal im Jahr durch einen Tierarzt beurteilen zu lassen und diese Beurteilungen (z. B. Betriebserhebungen im Rahmen des TGD) zu dokumentieren. Folgende Parameter sind zu überprüfen: Beschäftigungsmaterial, Platzangebot, Tiergesundheit, Hygiene, Fütterung, Management, Haltung, Stallklima. |
+| In Haltungsanlagen mit mehr als 200 Mastplätzen sind die Haltungsbedingungen der Schweine mindestens zweimal im Jahr durch einen Tierarzt beurteilen zu lassen und diese Beurteilungen (zB Betriebserhebungen im Rahmen des TGD) sind zu dokumentieren. Folgende Parameter sind jedenfalls zu überprüfen: Beschäftigungsmaterial, Stallklima, Tiergesundheit insbesondere Verletzungen, Fütterung, Struktur und Sauberkeit der Bucht, Wettbewerb um Ressourcen (Platzangebot, Haltung). Bei der Haltung von ausschließlich unkupierten Schweinen sind im Betrieb zu folgenden Parametern Erhebungen durchzuführen und zu dokumentieren: – Art und Menge des angebotenen Beschäftigungsmaterials – Platzangebot – Art und Umfang des Auftretens für das Tierwohl relevanten Ereignissen, wie zB über das übliche Ausmaß hinausgehende Verletzungen durch Kämpfe – Art und Umfang des Auftretens von Schwanz- und Ohrverletzungen, wobei die Dokumentation entsprechend Punkt 2.11.2. in der Tierhaltererklärung gemäß Anhang B vorzunehmen ist. |
 
 | 6. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR EBER |
 
