@@ -6,13 +6,7 @@
 
 ### Gebiete mit stark erhöhtem Geflügelpest-Risiko
 
-(dzt. keine Gebiete)
-
-### Teil B
-
-### Gebiete mit erhöhtem Geflügelpest-Risiko
-
-Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
+Als Gebiete mit stark erhöhtem Risiko gelten folgende Verwaltungseinheiten:
 
 ### I. Burgenland
 
@@ -1219,3 +1213,11 @@ Graz
 ### IX. Wien
 
 Das gesamte Bundesland
+
+### Teil B
+
+### Gebiete mit erhöhtem Geflügelpest-Risiko
+
+Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
+
+Das gesamte Bundesgebiet mit Ausnahme der Gebiete in Teil A.
