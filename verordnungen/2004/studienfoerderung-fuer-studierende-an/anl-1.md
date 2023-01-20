@@ -190,6 +190,8 @@
 
 | Diplomstudium künstlerischer Richtung (Konzertfach) | 8 |
 
+| Diplomstudium Creative Musicianship | 8 |
+
 | Komposition | 8 |
 
 | Kompositionspädagogik | 8 |
@@ -248,7 +250,7 @@
 
 | Gesang | 12 |
 
-### 9. International Academy of Music and Performing Arts Vienna der Jam Music Lab GmbH
+### 9. Friedrich Gulda School of Music Wien der JAM MUSIC LAB GmbH
 
 | Hauptstudiengang | Studiendauer (in Semestern) |
 
@@ -260,4 +262,4 @@
 
 | Diplomstudium Instrumental- und Gesangspädagogik Klassik | 8 |
 
-| Künstlerisches Diplomstudium Music Theater | 8 |
+| Künstlerisches Diplomstudium Musical | 8 |
