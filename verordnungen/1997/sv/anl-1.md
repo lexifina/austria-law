@@ -88,6 +88,8 @@ Betaprodin
 
 Bezitramid
 
+Brorphin
+
 Butyrfentanyl
 
 Carfentanil
@@ -191,6 +193,8 @@ Methyldihydromorphin
 3-Methylfentanyl
 
 3-Methylthiofentanyl
+
+Metonitazen
 
 Metopon
 

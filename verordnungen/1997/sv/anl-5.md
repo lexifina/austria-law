@@ -82,6 +82,8 @@ ADB-CHMINACA
 
 5-(2-Aminopropyl)indol
 
+3-Chlor-Methcathinon, 3-CMC
+
 2C-I
 
 2C-T-2
@@ -101,6 +103,8 @@ MDE
 4-Methylamphetamin
 
 4-Methyl-Methcathinon
+
+3-Methyl-Methcathinon, 3-MMC
 
 4-MTA
 

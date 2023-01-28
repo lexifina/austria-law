@@ -28,6 +28,8 @@ Ethylon
 
 Ethylphenidat
 
+Eutylon
+
 5F-AMB-PINACA, 5F-AMB, 5F-MMB-PINACA
 
 5F-APINACA, 5F-AKB-48
