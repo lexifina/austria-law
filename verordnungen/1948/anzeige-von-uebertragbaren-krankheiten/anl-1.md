@@ -1,5 +1,5 @@
 ### Anlage I
 
-## ANZEIGE gemäß § 2 Abs. 1 des EPIDEMIEGESETZES 1950
+## Anzeige gemäß § 2 Abs. 1 des Epidemiegesetzes 1950
 
-(Anm.: Anlage I als PDF dokumentiert.)
+(Anm.: Anlage I als PDF dokumentiert)
