@@ -2,4 +2,4 @@
 
 ### Strukturformeln – Beispiele zu Anlage II
 
-(Anm.: Anlage III ist als PDF dokumentiert.)
+(Anm.: Anlage III als PDF dokumentiert)
