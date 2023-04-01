@@ -1,6 +1,6 @@
 ### Anlage H
 
-## zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)
+### zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)
 
 ## Private Wohnimmobilienfinanzierung
 
@@ -8,7 +8,7 @@
 
 ## gemäß § 6a VERA-V
 
-### A. Überblick (Neukreditvergabe)
+## A. Überblick (Neukreditvergabe)
 
 | Lage der Liegenschaft: | [1 … Österreich (Gesamt) 2 … Wien 3 … Landeshauptstädte (ohne Wien) 4 … Übrige Regionen] |
 
@@ -30,23 +30,21 @@
 
 | Anfängliche Zinsbindung (in Monaten) |
 
-| Ausfallwahrscheinlichkeit (PD, in %) 1 |
+| Ausfallwahrscheinlichkeit (PD, in %) (1) |
 
-| Verlust bei Ausfall (LGD, in %) 1 |
+| Verlust bei Ausfall (LGD, in %) (1) |
 
 | Risikogewicht (in %) |
 
-_____________________________
+- (1) Angabe allein bei Verwendung eines auf internen Einstufungen basierenden Ansatzes (IRB-Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013).
 
-1 Angabe allein bei Verwendung eines auf internen Einstufungen basierenden Ansatzes (IRB-Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013).
-
-### B. Neukredite für Wohnraumbeschaffung und -erhalt (Einfacher Ausweis)
+## B. Neukredite für Wohnraumbeschaffung und -erhalt (Einfacher Ausweis)
 
 | Region: | [2 … Wien 3 … Landeshauptstädte (ohne Wien) 4 … Übrige Regionen] |
 
 | Verwendungszweck: | [1 … Eigenbedarf 2 … Vermietung] |
 
-### B.1 Beleihungsquote
+## B.1 Beleihungsquote
 
 | Anzahl Kreditnehmer (in Einern) | Kreditvolumen (in EUR) |
 
@@ -72,7 +70,7 @@ _____________________________
 
 | unbesichert |
 
-### B.2 Leveragequote
+## B.2 Leveragequote
 
 | Anzahl Kreditnehmer (in Einern) | Kreditvolumen (in EUR) |
 
@@ -98,9 +96,9 @@ _____________________________
 
 | unbesichert |
 
-### B.3 Eigenfinanzierungsanteil
+## B.3 Eigenfinanzierungsanteil
 
-| Anzahl Kreditnehmer (in Einern) | hievon: unbesichert | Kreditvolumen(in EUR) | hievon: unbesichert |
+| Anzahl Kreditnehmer (in Einern) | hievon: unbesichert | Kreditvolumen (in EUR) | hievon: unbesichert |
 
 | 0 bis 10 % |
 
@@ -124,7 +122,7 @@ _____________________________
 
 ## C. Neukredite für Wohnraumbeschaffung und -erhalt (Gemeinsamer Ausweis)
 
-### C.1 Schuldendienstquote (DSTI) in Laufzeitbändern
+## C.1 Schuldendienstquote (DSTI) in Laufzeitbändern
 
 | Lage der Liegenschaft: | [2 … Wien 3 … Landeshauptstädte (ohne Wien) 4 … Übrige Regionen] |
 
@@ -133,6 +131,8 @@ _____________________________
 | DSTI-Bänder: | [1 … = 10 % 2 … 10 % bis 20 % 3 … 20 % bis 30 % 4 … 30 % bis 40 % 5 … 40 % bis 50 % 6 … 50 % bis 60 % 7 … über 60 % 8 … nicht zuordenbar] |
 
 | Geringfügigkeitsgrenze: | [1…geringfügig 2…nicht geringfügig] |
+
+| Zwischenfinanzierung: | [1 … Zwischenfinanzierung mit Tilgung aus Verkauf gemäß § 3 Z 4 lit. a KIM-V 2 … Zwischenfinanzierung von Förderungen gemäß § 3 Z 4 lit. b KIM-V 3 … keine Zwischenfinanzierung gemäß § 3 Z 4 KIM-V] |
 
 | Kreditvolumen (in EUR) |
 
@@ -180,7 +180,7 @@ _____________________________
 
 | ZB variabel oder ZB LZ * 0,5 | xxx | xxx | xxx |
 
-### C.2 Schuldendienstquote (DSTI) in Schuldenquote-Bändern (DTI-Bändern)
+## C.2 Schuldendienstquote (DSTI) in Schuldenquote-Bändern (DTI-Bändern)
 
 | Lage der Liegenschaft: | [2 … Wien 3 … Landeshauptstädte (ohne Wien) 4 … Übrige Regionen] |
 
@@ -234,7 +234,7 @@ _____________________________
 
 | ZB variabel oder ZB LZ * 0,5 |
 
-### C.3 Eigenfinanzierungsanteil (EFA) in Beleihungsquote- und Leveragequote (LevQ)-Bändern
+## C.3 Eigenfinanzierungsanteil (EFA) in Beleihungsquote- und Leveragequote (LevQ)-Bändern
 
 | Lage der Liegenschaft: | [2 … Wien 3 … Landeshauptstädte (ohne Wien) 4 … Übrige Regionen] |
 
@@ -268,23 +268,23 @@ _____________________________
 
 | nicht zuordenbar |
 
-| unbesichert |
+| unbesichert | xxx | xxx | xxx | xxx | xxx | xxx | xxx | xxx | xxx |
 
 | hievon: anfänglich zins-/tilgungsfrei | xxx | xxx |
 
 | hievon an junge Kreditnehmer | xxx | xxx |
 
-### D. Angaben zum Kreditbestand (Eigenbedarf und Vermietung)
+## D. Angaben zum Kreditbestand (Eigenbedarf und Vermietung)
 
 | Lage der Liegenschaft: | [1 … Österreich (Gesamt) 2 … Wien 3 … Landeshauptstädte (ohne Wien) 4 … Übrige Regionen] |
 
-### D.1 Überblick
+## D.1 Überblick
 
 | Durchschnitt (volumens-gewichtet) | 25 %-Quantil | 50 %-Quantil (Median) | 75 %-Quantil | 90 %-Quantil |
 
 | Beleihungsquote (in %) |
 
-### D.2 Beleihungsquote (Einfacher Ausweis)
+## D.2 Beleihungsquote (Einfacher Ausweis)
 
 | Anzahl Kreditnehmer (in Einern) | Kreditvolumen (in EUR) |
 
