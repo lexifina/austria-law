@@ -24,9 +24,9 @@ Bei weniger als 4 gemeldeten Nachkommastellen werden die nicht gemeldeten Nachko
 
 ### 3. Ablauf der Steuerdatenmeldung bis zur Veröffentlichung
 
-Die Steuerdatenmeldung an die Meldestelle erfolgt via FTP im definierten Fileformat. In einem Meldefile können mehrere Steuerdatenmeldungen enthalten sein.
+Die Steuerdatenmeldung an die Meldestelle erfolgt via MFT im definierten Fileformat. In einem Meldefile können mehrere Steuerdatenmeldungen enthalten sein.
 
-Die Steuerdatenmeldung mit dem Status ‚NEW‘ oder ‚UPDATE‘ an die Meldestelle hat bis spätestens 15 Uhr zu erfolgen und muss immer die gesamten Meldedaten je Stichtag und ISIN umfassen; die korrespondierende Meldung mit dem Status,CONFIRMD‘ hat bis 15:25 Uhr zu erfolgen.
+Die Steuerdatenmeldung mit dem Status ‚NEW‘ oder ‚UPDATE‘ an die Meldestelle hat bis spätestens 15 Uhr zu erfolgen und muss immer die gesamten Meldedaten je Stichtag und ISIN umfassen; die korrespondierende Meldung mit dem Status ‚CONFIRMED‘ hat bis 15:25 Uhr zu erfolgen.
 
 Die Steuerdatenmeldung wird bei der Meldestelle dahingehend geprüft, ob alle erforderlichen Felder gemäß dieser Verordnung befüllt sind, und verarbeitet. Treten bei der Prüfung Fehler auf, schickt die Meldestelle eine Fehlermeldung (Status ‚ERROR‘) an den Steuerlichen Vertreter zurück und die Steuerdatenmeldung muss zur Gänze neu übermittelt werden.
 
@@ -48,19 +48,21 @@ Eine bereits veröffentlichte Steuerdatenmeldung kann nicht mehr gelöscht werde
 
 | 2 | Status | “STATUS” | 1 (Pflichtfeld) |
 
-| 3 | Erträge (nicht länderspezifische Daten) | “E” | 0..n (optional) |
+| 3 | Ergänzende Angaben | „EA“ | 0..1 (optional) (Pflichtfeld, wenn Ausschüttungs-meldung) |
 
-| 4 | Dividenden | “D” | 0..n (optional) |
+| 4 | Erträge (nicht länderspezifische Daten) | “E” | 0..n (optional) |
 
-| 5 | Zinsen | “Z” | 0..n (optional) |
+| 5 | Dividenden | “D” | 0..n (optional) |
 
-| 6 | Zinsen Altemissionen | “ZA” | 0..n (optional) |
+| 6 | Zinsen | “Z” | 0..n (optional) |
 
-| 7 | Ausschüttungen ausländischer Subfonds | “AS” | 0..n (optional) |
+| 7 | Zinsen Altemissionen | “ZA” | 0..n (optional) |
 
-| 8 | Steuerliche Behandlung | “STB” | 0..n (optional) nur von Meldestelle |
+| 8 | Ausschüttungen ausländischer Subfonds | “AS” | 0..n (optional) |
 
-| 9 | Ende Datensatz | “END” | 1 (Pflichtfeld) |
+| 9 | Steuerliche Behandlung | “STB” | 0..n (optional) nur von Meldestelle |
+
+| 10 | Ende Datensatz | “END” | 1 (Pflichtfeld) |
 
 Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen.
 
@@ -72,7 +74,7 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 2 | ISIN | X(12) | Pflichtfeld |
 
-| 3 | Art | X(8) InvF – Investmentfonds gemäß InvFG, der nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoInvF – Immobilienfonds gemäß ImmoInvFG, der nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre AIF – Alternativer Investment Fund gemäß AIFMG, der nicht nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoAIF – AIF in Immobilien gemäß AIFMG, der nicht nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre | Pflichtfeld für Geschäftsjahre, die vor dem 1. Jänner 2019 beginnen |
+| 3 | Art | X(8) InvF – Investmentfonds gemäß InvFG, der nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoInvF – Immobilienfonds gemäß ImmoInvFG, der nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre AIF – Alternativer Investment Fund gemäß AIFMG, der nicht nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoAIF – AIF in Immobilien gemäß AIFMG, der nicht nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre | Pflichtfeld |
 
 | 4 | Ertragstyp | X(1) A – Ausschütter T – Thesaurierer V – Vollthesaurierer | Pflichtfeld |
 
@@ -96,9 +98,9 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 14 | Selbstnachweis ** | X(4) JA / NEIN (Default) | Optional |
 
-| 15 | Öffentliches Angebot | X(4) JA (Default) / NEIN | Optional |
+| 15 | Öffentliches Angebot | X(4) JA (Default) / NEIN | Pflichtfeld |
 
-| 16 | Mehr als 50 Anteilsinhaber | X(4) JA / NEIN (Default) | Pflichtfeld für AIF und ImmoAIF gemäß Anlage 2 Z 5 |
+| 16 | Mehr als 50 Anteilsinhaber | X(4) JA / NEIN (Default) | Pflichtfeld |
 
 | 17 | Name der Anteilsgattung des Fonds | X(45) | Optional |
 
@@ -106,7 +108,9 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 19 | Quellensteuer wurde ausschließlich als Aufwand abgezogen – eine Anrechnung ist nicht zulässig. | X(4) Ja / Nein | Pflichtfeld |
 
-| 20 | Anzahl Anteile zum Zuflusszeitpunkt (§ 186 Abs. 2 Z 1 lit. b InvFG 2011 od. § 40 Abs. 1 Z 2 ImmoInvFG); es ist zulässig die Anzahl der Anteile zu einem Zeitpunkt, der bis zu drei Wochen vor dem Zuflusszeitpunkt liegt, anzugeben. | Numerisch, 4 Nachkommastellen | Pflichtfeld, wenn Feld „Quellensteuer wurde ausschließlich als Aufwand abgezogen“ „nein“ |
+| 20 | Anzahl Anteile zum Zuflusszeitpunkt (§ 186 Abs. 2 Z 1 lit. b InvFG 2011 od. § 40 Abs. 1 Z 2 ImmoInvFG); es ist zulässig die Anzahl der Anteile zu einem Zeitpunkt, der bis zu drei Wochen vor dem Zuflusszeitpunkt liegt, anzugeben. | Numerisch, 4 Nachkommastellen | Pflichtfeld |
+
+| 21 | LEI (Legal Entity Identifier) des Fonds | X(20) | Optional |
 
 **) Formatbeschreibung:
 
@@ -126,7 +130,7 @@ Erhält die Steuerdatenmeldung vor dem Ende der Lieferfrist den Status ‚FINAL�
 
 | 1 | Code für Datensatz | “STATUS” | Pflichtfeld |
 
-| 2 | Status | X(30) – Stati siehe Status-Tabelle | Pflichtfeld |
+| 2 | Status | X(30) – Status siehe Status-Tabelle | Pflichtfeld |
 
 | 3 | ID | Numerisch, ganzzahlig Eindeutige ID (wird von Meldestelle bei Berechnung vergeben) | Optional bei ‚NEW‘ und bei ‚ERROR‘ nicht befüllt, sonst Pflichtfeld |
 
@@ -161,6 +165,32 @@ Erhält die Steuerdatenmeldung vor dem Ende der Lieferfrist den Status ‚FINAL�
 | DELETED | Diese Meldung wurde gelöscht | Meldestelle |
 
 | DELETE_ DECLINED | Löschung wurde abgelehnt, da die Meldefrist bereits verstrichen ist oder die Meldung bereits mit Status 'CONFIRMED' bestätigt wurde | Meldestelle |
+
+### Beschreibung Datensatz Ergänzende Angaben
+
+| Spalte | Datenfeld | Format | Beschreibung |
+
+| 1 | Code für Datensatz | „EA“ | Pflichtfeld |
+
+| 2 | Ausschüttungstag | X(10) YYYYMMDD oder YYYY.MM.DD | Optional Pflichtfeld, wenn Ausschüttung |
+
+| 3 | Ex-Tag | X(10) YYYYMMDD oder YYYY.MM.DD | Optional |
+
+| 4 | Record Date | X(10) YYYYMMDD oder YYYY.MM.DD | Optional |
+
+| 5 | Kapitalrückzahlung | X(3) N – Nein KR – Kapitalrückzahlung ohne Ausbuchung KRA – Kapitalrückzahlung mit Ausbuchung | Optional |
+
+| 6 | Wiederanlagerabatt | Numerisch, 4 Nachkommastellen | Optional |
+
+| 7 | Wiederanlagerabatt Art | X(1) P – Prozent S – Stück | Optional |
+
+| 8 | Wiederanlagerabatt Zeitraum bis | X(10) YYYYMMDD oder YYYY.MM.DD | Optional |
+
+| 9 | Kuponnummer | Numerisch, ganzzahlig | Optional |
+
+| 10 | Verwaltungsgesellschaft | X(60) | nur von Meldestelle zu befüllen |
+
+| 11 | Steuerlicher Vertreter | X(75) | nur von Meldestelle zu befüllen |
 
 ### Beschreibung Datensatz Ertrag
 
