@@ -1,81 +1,63 @@
 ### Anlage A
 
-## Emissionsbegrenzungen gemäß § 1 Abs. 1 *)
+### Emissionsbegrenzungen für die Direkt- und Indirekteinleitung von Abwasser aus der Erzeugung von Zucker gemäß § 1 Abs. 11
 
-| Anforderungen an die Einleitung in ein Fließgewässer |
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| A.1 Allgemeine Parameter |
+| Allgemeine Parameter |
 
-| 1. | Temperatur | 30 ºC |
+| Temperatur a) | 30 °C | 35 °C |
 
-| 2. | Fischeitoxizität GF,Ei | 2 |
+| Fischeitoxizität GF,Ei b) | 2 | - |
 
-| a) |
+| Abfiltrierbare Stoffe c) | 30 mg/L | d) |
 
-| 3. | Absetzbare Stoffe | 0,3 ml/l |
+| pH-Wert | 6,5-8,5 | 6,5-9,5 |
 
-| b) |
+| Anorganische Parameter |
 
-| 4. | pH-Wert | 6,5 – 8,5 |
+| Ammonium ber. als N | 5 mg/L e) | f) |
 
-| A.2 Anorganische Parameter |
+| Chlorid ber. als Cl | durch GF,Ei begrenzt | - |
 
-| 5. | Ammonium | 5 mg/l |
+| Stickstoff – Gesamter gebundener Stickstoff TNb ber. als N g) | 20 mg/L e) h) | - |
 
-| ber. als N | c) |
+| Phosphor – Gesamt ber. als P | 1 mg/Li) | - |
 
-| 6. | Chlorid | durch GF |
+| Organische Parameter |
 
-| ber. als Cl | begrenzt |
+| Gesamter organisch gebundener Kohlenstoff, TOC ber. als C j) | Außerhalb der Kampagne: 25 mg/L Während der Kampagne: 35 mg/L k) | - |
 
-| 7. | Ges. geb. Stickstoff | e) |
+| Chemischer Sauerstoffbedarf, CSB ber. als O2 j) | Außerhalb der Kampagne: 75 mg/L Während der Kampagne: 100 mg/L l) | - |
 
-| ber. als N |
+| Biochemischer Sauerstoffbedarf, BSB5 mit Nitrifikationshemmung ber. als O2 | 20 mg/L m) | - |
 
-| d) |
+- a) Bei offenen Umlaufkühlsystemen mit indirekter Kühlung nach dem Verdunstungsprinzip und Verwendung des Kühlmittels Wasser ist eine Ablauftemperatur von 35°C zulässig.
 
-| 8. | Gesamt-Phosphor | 1 mg/l |
+- b) Ökotoxikologischer Kennwert; im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-| ber. als P |
+- c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-| A.3 Organische Parameter |
+- d) Keine Beeinträchtigung des Betriebes von Kanalisations- und Abwasserreinigungsanlagen
 
-| 10. | Chem. Sauerstoffbedarf, | 0,35 kg/t g) |
+- e) Gilt nur bei einer Abwassertemperatur größer 12°C im Ablauf der biologischen Stufe der Abwasserbehandlungsanlage. Die Abwassertemperatur von 12°C gilt als unterschritten, wenn bei kontinuierlich über den Untersuchungszeitraum durchgeführter Temperaturmessung das 20-Perzentil der Messwerte nicht größer als 12°C ist.
 
-| CSB | 0,5 kg/t h) |
+- f) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
 
-| ber. als O2 | 75 mg/l |
+- g) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-| f), i) |
+- h) Im Einzelfall ist ein Konzentrationswert der Emissionsbegrenzung von 30 mg/L zulässig, sofern dieser gemeinsam mit einem Mindestwirkungsgrad der Gesamtstickstoffentfernung von größer als 80 % vorgeschrieben wird. Außerhalb der Kampagne ist die Fracht an TNb um mehr als 75 % zu vermindern (Mindestwirkungsgrad), sofern der wasserrechtlichen Bewilligung der Abwasserbehandlungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde liegt.
 
-| 11. | Biochem. Sauerstoffbedarf, | 0,04 kg/t |
+- i) Bei der Herstellung von Betain ist ein Konzentrationswert der Emissionsbegrenzung von 2 mg/l zulässig.
 
-| BSB5 | 20 mg/l |
+- j) Die Überwachung der Abwasserbeschaffenheit kann entweder mit dem Parameter TOC oder mit dem Parameter CSB durchgeführt werden; der gleichzeitige Einsatz von TOC und CSB in der Überwachung ist nicht erforderlich.
 
-| ber. als O2 |
+- k) Im Einzelfall ist ein Konzentrationswert der Emissionsbegrenzung von 55 mg/L zulässig, sofern dieser gemeinsam mit einem Mindestwirkungsgrad der Kohlenstoffentfernung von größer als 95 % vorgeschrieben wird. Diese Einzelfallregelung gilt nicht für Abwasserteilströme aus der Herstellung von Bioethanol.
 
-| f), j) |
+- l) Im Einzelfall ist ein Konzentrationswert der Emissionsbegrenzung von 155 mg/L zulässig, sofern dieser gemeinsam mit einem Mindestwirkungsgrad der Kohlenstoffentfernung von größer als 95 % vorgeschrieben wird. Diese Einzelfallregelung gilt nicht für Abwasserteilströme aus der Herstellung von Bioethanol.
 
-a) Ökotoxikologischer Kennwert; im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- m) Die Emissionsbegrenzung ist außerhalb der Kampagnenzeit einzuhalten.
 
-b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
+______________________
 
-c) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserbehandlungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
-
-d) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
-
-e) Liegt der wasserrechtlichen Bewilligung der Abwasserbehandlungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserbehandlungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Fracht an Ges. geb. Stickstoff.
-
-f) Die Festlegungen für die Parameter Chemischer Sauerstoffbedarf und Biochemischer Sauerstoffbedarf erübrigen eine Festlegung für den Parameter Ges. org. geb. Kohlenstoff.
-
-g) Bei Zuckergewinnung ohne Einsatz des Quentinverfahrens.
-
-h) Bei Zuckergewinnung nach dem Quentinverfahren.
-
-i) Die spez. CSB-Fracht bezieht sich auf die Tonne verarbeiteter Rüben. In der Kampagnezeit ist die Festlegung für die spez. Fracht einzuhalten; außerhalb der Kampagnezeit ist die Festlegung für die Konzentration einzuhalten.
-
-j) Die spez. BSB5-Fracht bezieht sich auf die Tonne verarbeiteter Rüben. In der Kampagnezeit ist die Festlegung für die spez. Fracht einzuhalten; außerhalb der Kampagnezeit ist die Festlegung für die Konzentration einzuhalten.
-
-_______________________
-
-*) Bei einem Kampagnebetrieb gemäß § 1 Abs. 4 können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage zu Kampagnebeginn abweichende Regelungen gemäß § 33b Abs. 10 WRG getroffen werden.
+1 Bei einem Kampagnenbetrieb gemäß § 1 Abs. 4 können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage zu Kampagnenbeginn abweichende Regelungen gemäß § 33b Abs. 10 WRG 1959 getroffen werden.

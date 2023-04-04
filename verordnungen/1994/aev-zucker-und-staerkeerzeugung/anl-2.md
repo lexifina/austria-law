@@ -1,95 +1,67 @@
 ### Anlage B
 
-## Emissionsbegrenzungen gemäß § 1 Abs. 2 *)
+### Emissionsbegrenzungen für die Direkt- und Indirekteinleitung von Abwasser aus der Erzeugung von Stärke gemäß § 1 Abs. 21
 
-| Anforderungen an die Einleitung in ein Fließgewässer |
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| B.1 Allgemeine Parameter |
+| Allgemeine Parameter |
 
-| 1. | Temperatur | 30 ºC |
+| Temperatur a) | 30°C | 35°C |
 
-| 2. | Fischeitoxizität GF,Ei | 2 |
+| Fischeitoxizität GF,Ei b) | 2 | - |
 
-| a) |
+| Abfiltrierbare Stoffe c) | 30 mg/L | d) |
 
-| 3. | Absetzbare Stoffe | 0,3 ml/l |
+| pH-Wert | 6,5-8,5 | 6,5-9,5 |
 
-| b) |
+| Anorganische Parameter | - |
 
-| 4. | pH-Wert | 6,5 – 8,5 |
+| Ammonium ber. als N | 5 mg/L e) | f) |
 
-| B.2 Anorganische Parameter |
+| Chlorid ber. als Cl | durch GF,Ei begrenzt | - |
 
-| 5. | Ammonium | 5 mg/l |
+| Stickstoff – Gesamter gebundener Stickstoff TNb ber. als N g) | 20 mg/L e) h) | - |
 
-| ber. als N | c) |
+| Phosphor – Gesamt ber. als P | 2 mg/L | - |
 
-| 6. | Chlorid | durch GF |
+| Organische Parameter |
 
-| ber. als Cl | begrenzt |
+| Gesamter organisch gebundener Kohlenstoff, TOC ber. als C i) | 35 mg/L j) | - |
 
-| 7. | Ges. geb. Stickstoff | e) |
+| Chemischer Sauerstoffbedarf, CSB ber. als O2 i) | 100 mg/L k) | - |
 
-| ber. als N |
+| Biochemischer Sauerstoffbedarf, BSB5 mit Nitrifikationshemmung ber. als O2 | 20 mg/L | - |
 
-| d) |
+| Adsorbierbare organisch gebundene Halogene, (AOX) ber. als Cl l) | 0,03 kg/t m) 0,1 kg/t n) | 0,03 kg/t m) 0,1 kg/t n) |
 
-| 8. | Gesamt-Phosphor | 2 mg/l |
+- a) Bei offenen Umlaufkühlsystemen mit indirekter Kühlung nach dem Verdunstungsprinzip und Verwendung des Kühlmittels Wasser ist eine Ablauftemperatur von 35°C zulässig.
 
-| ber. als P | f) |
+- b) Ökotoxikologischer Kennwert; im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-| B.3 Organische Parameter |
+- c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-| 9. | Ges. org. geb. | 35 mg/l |
+- d) Keine Beeinträchtigung des Betriebes von Kanalisations- und Abwasserreinigungsanlagen.
 
-| Kohlenstoff, TOC | g) |
+- e) Gilt nur bei einer Abwassertemperatur größer 12°C im Ablauf der biologischen Stufe der Abwasserbehandlungsanlage. Die Abwassertemperatur von 12°C gilt als unterschritten, wenn bei kontinuierlich über den Untersuchungszeitraum durchgeführter Temperaturmessung das 20-Perzentil der Messwerte nicht größer als 12°C ist.
 
-| ber. als C |
+- f) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
 
-| 10. | Chem. Sauerstoffbedarf, | 100 mg/l |
+- g) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-| CSB | h) |
+- h) Im Einzelfall ist ein Konzentrationswert der Emissionsbegrenzung von 30 mg/L zulässig, sofern dieser gemeinsam mit einem Mindestwirkungsgrad der Gesamtstickstoffentfernung von größer als 80 % vorgeschrieben wird.
 
-| ber. als O2 |
+- i) Die Überwachung der Abwasserbeschaffenheit kann entweder mit dem Parameter TOC oder mit dem Parameter CSB durchgeführt werden; der gleichzeitige Einsatz von TOC und CSB in der Überwachung ist nicht erforderlich.
 
-| 11. | Biochem. Sauerstoffbedarf, | 20 mg/l |
+- j) Im Einzelfall ist ein Konzentrationswert der Emissionsbegrenzung von 60 mg/L zulässig, sofern dieser gemeinsam mit einem Mindestwirkungsgrad der Kohlenstoffentfernung von größer als 95 % vorgeschrieben wird. Diese Einzelfallregelung gilt nicht für Abwasserteilströme aus der Herstellung von Bioethanol.
 
-| BSB5 | 25 mg/l i) |
+- k) Im Einzelfall ist ein Konzentrationswert der Emissionsbegrenzung von 185 mg/L zulässig, sofern dieser gemeinsam mit einem Mindestwirkungsgrad der Kohlenstoffentfernung von größer als 95 % vorgeschrieben wird. Diese Einzelfallregelung gilt nicht für Abwasserteilströme aus der Herstellung von Bioethanol.
 
-| ber. als O2 |
+- l) Vorschreibung nur erforderlich bei Abwasser aus der Stärkederivatisierung unter Einsatz chlorhaltiger oder chlorabspaltender Chemikalien. Bei Betrieben bzw. Anlagen mit Tätigkeiten gemäß § 1 Abs. 2 Z 1 oder 2 und Z 3 ist die Anforderung im Abwasserteilstrom aus der Stärkederivatisierung einzuhalten.
 
-| 12. | Adsorb. org. geb. | 0,03 kg/t k) |
+- m) Bezogen auf die Tonne Kartoffelstärkederivat.
 
-| Halogene, (AOX) | 0,1 kg/t l) |
+- n) Bezogen auf die Tonne Maisstärkederivat.
 
-| ber. als Cl |
+_____________________
 
-| j) |
-
-a) Ökotoxikologischer Kennwert; im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
-
-b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
-
-c) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserbehandlungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
-
-d) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
-
-e) Liegt der wasserrechtlichen Bewilligung der Abwasserbehandlungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserbehandlungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Fracht an Ges. geb. Stickstoff.
-
-f) Bei Abwasser gemäß § 1 Abs. 5 Z 1 aus der Verarbeitung von Mais ist eine Ablaufkonzentration entsprechend einem Mindestwirkungsgrad der Gesamt-Phosphor-Entfernung von nicht weniger als 85% zulässig. Der Mindestwirkungsgrad für den Parameter Gesamt-Phosphor bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Gesamt-Phosphor-Fracht.
-
-g) Bei TOC-Zulaufkonzentrationen der Tagesmischproben über 350 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserbehandlungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der Abwasserbehandlungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der Abwasserbehandlungsanlage maßgebend.
-
-h) Bei CSB-Zulaufkonzentrationen der Tagesmischproben über 1000 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserbehandlungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der Abwasserbehandlungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der Abwasserbehandlungsanlage maßgebend.
-
-i) Bei Abwasser gemäß § 1 Abs. 5 Z 1 aus der Verarbeitung von Mais; bei BSB5-Zulaufkonzentrationen der Tagesmischproben über 850 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserbehandlungsanlage) ist eine Ablaufkonzentration entsprechend einer BSB5-Mindestabbauleistung von nicht weniger als 97%, maximal aber 40 mg/l, zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der BSB5-Tagesfrachten im Zulauf bzw. Ablauf der Abwasserbehandlungsanlage. Als BSB5-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der Abwasserbehandlungsanlage maßgebend.
-
-j) Vorschreibung nur erforderlich bei Abwasser aus der Stärkederivatisierung unter Einsatz chlorhaltiger oder chlorabspaltender Chemikalien. Bei Betrieben bzw. Anlagen mit Tätigkeiten gemäß § 1 Abs. 5 Z 1 oder 2 und Z 3 ist die Anforderung im Abwasserteilstrom aus der Stärkederivatisierung einzuhalten.
-
-k) Bezogen auf die Tonne Kartoffelstärkederivat.
-
-l) Bezogen auf die Tonne Maisstärkederivat.
-
-___________________
-
-*) Bei einem Kampagnebetrieb gemäß § 1 Abs. 5 zu Kampagnebeginn oder nach Betriebsstillständen, die länger als zwei Wochen angedauert haben, können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage abweichende Regelungen gemäß § 33b Abs. 10 WRG getroffen werden.
+1 Bei einem Kampagnenbetrieb gemäß § 1 Abs. 5 zu Kampagnenbeginn oder nach Betriebsstillstand, die länger als zwei Wochen angedauert haben, können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage abweichende Regelungen gemäß § 33b Abs. 10 WRG 1959 getroffen werden.
