@@ -68,6 +68,8 @@
 
 | Ammoniumsulfat | 10 | 117 |
 
+| Amoxicillin-Trihydrat | 1 | 73 |
+
 | Andornkraut | 10 | 55 |
 
 | Angelikaöl *) | 1 |
@@ -369,6 +371,8 @@
 | Cayennepfeffertinktur / Eingestellte | 10 | 163 |
 
 | Cedernholzöl *) | 10 | 318 |
+
+| Cefaclor-Monohydrat | 1 |
 
 | Celluloseacetatphthalat | 1 |
 
