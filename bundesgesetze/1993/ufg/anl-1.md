@@ -1,63 +1,123 @@
 ### Anhang
 
-## Anlagen zur Herstellung folgender Produkte aus Sektoren und Teilsektoren, für die eine Förderung im Rahmen der Transformation der Industrie gewährt werden kann
+## Anlagen zur Herstellung folgender Produkte aus Sektoren, für die eine Förderung im Rahmen der Transformation der Industrie gewährt werden kann
 
 | Nr. | NACE-Code | Beschreibung |
 
-| 1. | 14.11 | Herstellung von Lederbekleidung |
+| 1. | 0710 | Eisenerzbergbau |
 
-| 2. | 24.42 | Erzeugung und erste Bearbeitung von Aluminium |
+| 2. | 0729 | Sonstiger NE-Metallerzbergbau |
 
-| 3. | 20.13 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien |
+| 3. | 0891 | Bergbau auf chemische und Düngemittelminerale |
 
-| 4. | 24.43 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn |
+| 4. | 0893 | Gewinnung von Salz |
 
-| 5. | 17.11 | Herstellung von Holz- und Zellstoff |
+| 5. | 0899 | Gewinnung von Steinen und Erden a. n. g. |
 
-| 6. | 07.29 | Sonstiger NE-Metallerzbergbau |
+| 6. | 1041 | Herstellung von Ölen und Fetten (ohne Margarine u. ä. Nahrungsfette) |
 
-| 7. | 17.12 | Herstellung von Papier, Karton und Pappe |
+| 7. | 1062 | Herstellung von Stärke und Stärkeerzeugnissen |
 
-| 8. | 24.10 | Erzeugung von Roheisen, Stahl und Ferrolegierungen |
+| 8. | 1081 | Herstellung von Zucker |
 
-| 9. | 20.17 | Herstellung von synthetischem Kautschuk in Primärforme |
+| 9. | 1106 | Herstellung von Malz |
 
-| 10. | 24.51 | Alle Produktkategorien im Sektor Eisengießereien |
+| 10. | 1310 | Spinnstoffaufbereitung und Spinnerei |
 
-| 11. | 20.60 | Herstellung von Chemiefasern |
+| 11. | 1330 | Veredlung von Textilien und Bekleidung |
 
-| 12. | 24.44 | Erzeugung und erste Bearbeitung von Kupfer |
+| 12. | 1395 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) |
 
-| 13. | 20.16 | Herstellung von Kunststoffen in Primärformen |
+| 13. | 1411 | Herstellung von Lederbekleidung |
 
-| 14. | 13.10 | Spinnstoffaufbereitung und Spinnerei |
+| 14. | 1621 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten |
 
-| 15. | 24.45 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen |
+| 15. | 1711 | Herstellung von Holz- und Zellstoff |
 
-| 16. | 23.31 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
+| 16. | 1712 | Herstellung von Papier, Karton und Pappe |
 
-| 17. | 13.95 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung |
+| 17. | 2011 | Herstellung von Industriegasen |
 
-| 18. | 23.14 | Herstellung von Glasfasern und Waren daraus |
+| 18. | 2012 | Herstellung von Farbstoffen und Pigmenten |
 
-| 19. | 20.15 | Herstellung von Düngemitteln und Stickstoffverbindungen |
+| 19. | 2013 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien |
 
-| 20. | 16.21 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatte |
+| 20. | 2014 | Herstellung von sonstigen organischen Grundstoffen und Chemikalien |
 
-| 21. | 23.11 | Herstellung von Flachglas |
+| 21. | 2015 | Herstellung von Düngemitteln und Stickstoffverbindungen |
 
-| 22. | 23.13 | Herstellung von Hohlglas |
+| 22. | 2016 | Herstellung von Kunststoffen in Primärformen |
 
-| 23. | Folgende Teilsektoren innerhalb des Industriegassektors (20.11): |
+| 23. | 2017 | Herstellung von synthetischem Kautschuk in Primärformen |
 
-| 20.11.11.50 | Wasserstoff |
+| 24. | 2060 | Herstellung von Chemiefasern |
 
-| 20.11.12.90 | Anorganische Sauerstoffverbindungen der Nichtmetallen |
+| 25. | 2110 | Herstellung von pharmazeutischen Grundstoffen |
 
-| 24. | Folgende Teilsektoren innerhalb des Sektors der Herstellung von sonstigen organischen Grundstoffen und Chemikalien (20.14): |
+| 26. | 2311 | Herstellung von Flachglas |
 
-| 20.14.12.13 20.14.12.23 20.14.12.25 20.14.12.43 20.14.12.45 20.14.12.47 20.14.12.50 20.14.12.60 20.14.12.70 20.14.12.90 20.14.23.10 20.14.63.33 20.14.63.73 20.14.73.20 20.14.73.40 | Cyclohexan Benzol Toluol o-Xylol p-Xylol m-Xylol und Xylol-Isomerengemische Styrol Ethylbenzol Cumol Andere cyclische Kohlenwasserstoffe Ethylenglykol (Ethandiol) 2,2’-Oxydiethanol (Diethylenglykol, Digol) Oxiran (Ethylenoxid) Benzol, Toluol und Xylol Naphthalin und andere Mischungen aromatischer Kohlenwasserstoffe (ohne Benzol, Toluol und Xylol) |
+| 27. | 2313 | Herstellung von Hohlglas |
 
-| 25. | Folgender Teilsektor innerhalb des Sektors der Herstellung von sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g. (23.99): |
+| 28. | 2314 | Herstellung von Glasfasern und Waren daraus |
 
-| 23.99.19.10 | Hüttenwolle, Steinwolle und ähnliche mineralische Wollen, auch miteinander gemischt, lose, in Platten oder in Rollen“ |
+| 29. | 2319 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
+
+| 30. | 2320 | Herstellung von feuerfesten keramischen Werkstoffen und Waren |
+
+| 31. | 2331 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
+
+| 32. | 2332 | Herstellung von Ziegeln und sonstiger Baukeramik |
+
+| 33. | 2341 | Herstellung von keramischen Haushaltswaren und Ziergegenständen |
+
+| 34. | 2342 | Herstellung von Sanitärkeramik |
+
+| 35. | 2351 | Herstellung von Zement |
+
+| 36. | 2352 | Herstellung von Kalk und gebranntem Gips |
+
+| 37. | 2399 | Herstellung von sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g. |
+
+| 38. | 2410 | Erzeugung von Roheisen, Stahl und Ferrolegierungen |
+
+| 39. | 2420 | Herstellung von Stahlrohren, Rohrform-, Rohrverschluss- und Rohrverbindungsstücken aus Stahl |
+
+| 40. | 2431 | Herstellung von Blankstahl |
+
+| 41. | 2442 | Erzeugung und erste Bearbeitung von Aluminium |
+
+| 42. | 2443 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn |
+
+| 43. | 2444 | Erzeugung und erste Bearbeitung von Kupfer |
+
+| 44. | 2445 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen |
+
+| 45. | 2451 | Eisengießereien |
+
+| Prodcom-Code | Beschreibung |
+
+| 46. | 81221 | Kaolin und anderer kaolinhaltiger Ton und Lehm, roh oder gebrannt |
+
+| 47. | 10311130 | Verarbeitete Kartoffeln, ohne Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren (auch ganz oder teilweise in Öl gegart und dann gefroren) |
+
+| 48. | 10311300 | Mehl, Grieß, Flocken, Granulat und Pellets aus getrockneten Kartoffeln |
+
+| 49. | 10391725 | Tomatenmark, konzentriert |
+
+| 50. | 105122 | Vollmilch- und Rahmpulver |
+
+| 51. | 105121 | Magermilch- und Rahmpulver |
+
+| 52. | 105153 | Casein |
+
+| 53. | 105154 | Lactose und Lactosesirup |
+
+| 54. | 10515530 | Molke, auch modifiziert, in Form von Pulver und Granulat oder in anderer fester Form; auch konzentriert oder gesüßt |
+
+| 55. | 10891334 | Backhefen |
+
+| 56. | 20302150 | Schmelzglasuren und andere verglasbare Massen, Engoben und ähnliche Zubereitungen für die Keramik-, Emaillier- oder Glasindustrie |
+
+| 57. | 20302170 | Flüssige Glanzmittel und ähnliche Zubereitungen; Glasfritte und anderes Glas in Form von Pulver, Granalien, Schuppen oder Flocken |
+
+| 58. | 25501134 | Eisenhaltige Freiformschmiedestücke für Maschinenwellen, Kurbelwellen, Nockenwellen und Kurbeln |
