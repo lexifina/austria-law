@@ -154,6 +154,8 @@ Zeichenerklärung:
 
 | Viren und deren Auszüge und Produkte | RP |
 
+| Zytostatika und antineoplastische Wirkstoffe | NR |
+
 ## Teil 2
 
 ## human
@@ -170,6 +172,8 @@ Zeichenerklärung:
 
 | ABIRATERON | NR |
 
+| ACALABRUTINIB | NR |
+
 | ACAMPROSAT | RP |
 
 | ACARBOSE | RP |
@@ -184,9 +188,9 @@ Zeichenerklärung:
 
 | ACETYLCYSTEIN | RP, R 65 |
 
-| /Dokumente/Bundesnormen/NOR40229626/hauptdokument.img1is.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40252378/hauptdokument.img1is.png -Acetyldigoxin | RP |
 
-| /Dokumente/Bundesnormen/NOR40229626/hauptdokument.img2is.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40252378/hauptdokument.img2is.png -Acetyldigoxin | RP |
 
 | Acetylsalicylsäure | RP, R 56, W 10 |
 
@@ -280,6 +284,8 @@ Zeichenerklärung:
 
 | ALOGLIPTIN | NR |
 
+| ALPELISIB | NR |
+
 | Humaner Alpha1-Proteinase-Inhibitor | NR |
 
 | ALPRAZOLAM | NR |
@@ -362,6 +368,8 @@ Zeichenerklärung:
 
 | ANDEXANET | NR |
 
+| ANGIOTENSIN II | NR |
+
 | ANIDULAFUNGIN | NR |
 
 | ANISTREPLASE | NR |
@@ -389,6 +397,8 @@ Zeichenerklärung:
 | ARCITUMOMAB | NR |
 
 | ARGATROBAN | RP |
+
+| ARGIPRESSIN | NR |
 
 | ARIPIPRAZOL | NR |
 
@@ -430,6 +440,8 @@ Zeichenerklärung:
 
 | AVANAFIL | RP |
 
+| AVAPRITINIB | NR |
+
 | AVATROMBOPAG | NR |
 
 | AVELUMAB | NR |
@@ -464,6 +476,8 @@ Zeichenerklärung:
 
 | BACLOFEN | RP |
 
+| BALOXAVIR | NR |
+
 | BALSALAZID | RP |
 
 | BAMBUTEROL | RP |
@@ -496,11 +510,15 @@ Zeichenerklärung:
 
 | BECLOMETASON | NR |
 
+| BELANTAMAB-MAFODOTIN | NR |
+
 | BELATACEPT | NR |
 
 | BELIMUMAB | NR |
 
 | BEMIPARIN | RP |
+
+| BEMPEDOINSÄURE | NR |
 
 | BENACTYZIN | RP |
 
@@ -532,6 +550,8 @@ Zeichenerklärung:
 
 | Benzylphenylglykolat | RP |
 
+| BEROTRALSTAT | NR |
+
 | BESILESOMAB | NR |
 
 | BETACAROTEN | RP, R 28, R 29, W 13 |
@@ -558,6 +578,8 @@ Zeichenerklärung:
 
 | BIBENZONIUM BROMID | RP |
 
+| BIBROCATHOL | RP |
+
 | BICALUTAMID | NR |
 
 | BICISAT | NR |
@@ -569,6 +591,8 @@ Zeichenerklärung:
 | BILASTIN | RP |
 
 | BIMATOPROST | RP |
+
+| BIMEKIZUMAB | NR |
 
 | BINIMETINIB | NR |
 
@@ -620,6 +644,8 @@ Zeichenerklärung:
 
 | BRODALUMAB | NR |
 
+| BROLUCIZUMAB | NR |
+
 | BROMAZEPAM | NR |
 
 | BROMFENAC | RP |
@@ -635,6 +661,8 @@ Zeichenerklärung:
 | BUFEXAMAC | RP, R 64 |
 
 | BUFLOMEDIL | RP |
+
+| BULEVIRTID | NR |
 
 | BUMETANID | RP |
 
@@ -670,7 +698,11 @@ Zeichenerklärung:
 
 | C1-Esterase-Inhibitor | NR |
 
+| CABAZITAXEL | NR |
+
 | CABERGOLIN | RP |
+
+| CABOTEGRAVIR | NR |
 
 | CABOZANTINIB | NR |
 
@@ -744,6 +776,8 @@ Zeichenerklärung:
 
 | CARVEDILOL | RP |
 
+| CASIRIVIMAB | NR |
+
 | CASPOFUNGIN | NR |
 
 | CATRIDECACOG | NR |
@@ -765,6 +799,8 @@ Zeichenerklärung:
 | CEFDINIR | NR |
 
 | CEFEPIM | NR |
+
+| CEFIDEROCOL | NR |
 
 | CEFIXIM | NR |
 
@@ -803,6 +839,8 @@ Zeichenerklärung:
 | CEMIPLIMAB | NR |
 
 | CENEGERMIN | NR |
+
+| CENOBAMAT | NR |
 
 | CERITINIB | NR |
 
@@ -998,6 +1036,10 @@ Zeichenerklärung:
 
 | Cresol | RP, R 39 |
 
+| CRISABOROL | RP |
+
+| CRIZANLIZUMAB | NR |
+
 | CRIZOTINIB | NR |
 
 | CROCONAZOL | RP, R 29 |
@@ -1072,6 +1114,8 @@ Zeichenerklärung:
 
 | DARIFENACIN | RP |
 
+| DAROLUTAMID | NR |
+
 | DARUNAVIR | NR |
 
 | DASABUVIR | NR |
@@ -1089,6 +1133,8 @@ Zeichenerklärung:
 | DEFEROXAMIN | RP |
 
 | DEGARELIX | NR |
+
+| DELAFLOXACIN | NR |
 
 | DELAPRIL | RP |
 
@@ -1121,6 +1167,8 @@ Zeichenerklärung:
 | DESOXIMETASON | NR |
 
 | Desoxyribonuclease | RP |
+
+| DESVENLAFAXIN | NR |
 
 | DEXAMETHASON | NR |
 
@@ -1254,6 +1302,8 @@ Zeichenerklärung:
 
 | DORZOLAMID | RP |
 
+| DOSTARLIMAB | NR |
+
 | DOSULEPIN | NR |
 
 | DOXAPRAM | NR |
@@ -1324,6 +1374,8 @@ Zeichenerklärung:
 
 | ELETRIPTAN | RP |
 
+| ELEXACAFTOR | NR |
+
 | ELOSULFASE ALFA | NR |
 
 | ELUXADOLIN | RP |
@@ -1357,6 +1409,8 @@ Zeichenerklärung:
 | ENTACAPON | NR |
 
 | ENTECAVIR | NR |
+
+| ENTRECTINIB | NR |
 
 | ENZALUTAMID | NR |
 
@@ -1414,6 +1468,8 @@ Zeichenerklärung:
 
 | ESOMEPRAZOL | RP |
 
+| ESTETROL | RP |
+
 | ESTRADIOL | RP |
 
 | ESTRAMUSTIN | NR |
@@ -1464,6 +1520,8 @@ Zeichenerklärung:
 
 | EVEROLIMUS | NR |
 
+| EVINACUMAB | NR |
+
 | EVOLOCUMAB | NR |
 
 | EXAMETAZIM | NR |
@@ -1484,6 +1542,8 @@ Zeichenerklärung:
 
 | FEBUXOSTAT | RP |
 
+| FEDRATINIB | NR |
+
 | FELBAMAT | RP |
 
 | FELODIPIN | RP |
@@ -1503,6 +1563,8 @@ Zeichenerklärung:
 | FIBRINOLYSIN | RP |
 
 | FIDAXOMICIN | NR |
+
+| FILGOTINIB | NR |
 
 | FILGRASTIM | NR |
 
@@ -1624,6 +1686,10 @@ Zeichenerklärung:
 
 | FOSPHENYTOIN | RP |
 
+| FOSTAMATINIB | NR |
+
+| FOSTEMSAVIR | NR |
+
 | FOTEMUSTIN | NR |
 
 | FRAMYCETIN | NR |
@@ -1685,6 +1751,12 @@ Zeichenerklärung:
 | GENTAMICIN | NR |
 
 | GESTODEN | RP |
+
+| GILTERITINIB | NR |
+
+| GIVOSIRAN | NR |
+
+| GLASDEGIB | NR |
 
 | Glatiramer | NR |
 
@@ -1806,6 +1878,8 @@ Zeichenerklärung:
 
 | HYMECROMON | RP |
 
+| IBALIZUMAB | NR |
+
 | IBANDRONSÄURE | NR |
 
 | IBOPAMIN | RP |
@@ -1836,6 +1910,8 @@ Zeichenerklärung:
 
 | IMATINIB | NR |
 
+| IMDEVIMAB | NR |
+
 | IMIDAPRIL | RP |
 
 | IMIGLUCERASE | NR |
@@ -1846,7 +1922,11 @@ Zeichenerklärung:
 
 | IMIQUIMOD | NR |
 
+| IMLIFIDASE | NR |
+
 | Immunocyanin | RP |
+
+| INCLISIRAN | NR |
 
 | INDACATEROL | RP |
 
@@ -1932,6 +2012,8 @@ Zeichenerklärung:
 
 | IRINOTECAN | NR |
 
+| ISATUXIMAB | NR |
+
 | ISAVUCONAZOL | NR |
 
 | ISEPAMICIN | NR |
@@ -1955,6 +2037,8 @@ Zeichenerklärung:
 | ISOXSUPRIN | RP |
 
 | ISRADIPIN | RP |
+
+| ITOPRID | RP |
 
 | ITRACONAZOL | RP |
 
@@ -2026,11 +2110,15 @@ Zeichenerklärung:
 
 | LAROPIPRANT | RP |
 
+| LAROTRECTINIB | NR |
+
 | LASOFOXIFEN | NR |
 
 | LATANOPROST | RP |
 
 | LEDIPASVIR | NR |
+
+| LEFAMULIN | NR |
 
 | LEFLUNOMID | NR |
 
@@ -2138,11 +2226,15 @@ Zeichenerklärung:
 
 | LUMACAFTOR | NR |
 
+| LUMASIRAN | NR |
+
 | LUMEFANTRIN | NR |
 
 | LUMIRACOXIB | NR |
 
 | LURASIDON | NR |
+
+| LUSPATERCEPT | NR |
 
 | LUSUTROMBOPAG | NR |
 
@@ -2252,9 +2344,13 @@ Zeichenerklärung:
 
 | METHENAMIN | RP |
 
+| METHOCARBAMOL | RP |
+
 | METHOHEXITAL | NR |
 
 | METHOTREXAT | NR |
+
+| METHOXSALEN | NR |
 
 | METHOXYFLURAN | NR |
 
@@ -2294,7 +2390,9 @@ Zeichenerklärung:
 
 | METRELEPTIN | NR |
 
-| METRONIDAZOL | RP |
+| METRONIDAZOL | NR, RP für äußerliche Anwendung |
+
+| METYRAPON | NR |
 
 | MEXILETIN | RP |
 
@@ -2452,6 +2550,8 @@ Zeichenerklärung:
 
 | NERATINIB | NR |
 
+| NETARSUDIL | NR |
+
 | NETILMICIN | NR |
 
 | NETUPITANT | NR |
@@ -2514,6 +2614,8 @@ Zeichenerklärung:
 
 | Nitroglycerin | RP |
 
+| NITROPRUSSID | NR |
+
 | NIVOLUMAB | NR |
 
 | NIZATIDIN | RP |
@@ -2550,6 +2652,8 @@ Zeichenerklärung:
 
 | OBIDOXIM CHLORID | RP |
 
+| OBILTOXAXIMAB | NR |
+
 | OBINUTUZUMAB | NR |
 
 | OCRELIZUMAB | NR |
@@ -2561,6 +2665,10 @@ Zeichenerklärung:
 | OCTODRIN | RP |
 
 | OCTREOTID | RP |
+
+| ODEVIXIBAT | NR |
+
+| OFATUMUMAB | NR |
 
 | OFLOXACIN | NR |
 
@@ -2584,6 +2692,8 @@ Zeichenerklärung:
 
 | OMOCONAZOL | RP, R 29 |
 
+| ONASEMNOGEN-ABEPARVOVEC | NR |
+
 | ONDANSETRON | RP |
 
 | OPICAPON | NR |
@@ -2601,6 +2711,8 @@ Zeichenerklärung:
 | ORPHENADRIN | RP |
 
 | OSELTAMIVIR | NR |
+
+| OSILODROSTAT | NR |
 
 | OSIMERTINIB | NR |
 
@@ -2643,6 +2755,8 @@ Zeichenerklärung:
 | OXYTETRACYCLIN | NR |
 
 | OXYTOCIN | RP |
+
+| OZANIMOD | NR |
 
 | PACLITAXEL | NR |
 
@@ -2711,6 +2825,8 @@ Zeichenerklärung:
 | PEMBROLIZUMAB | NR |
 
 | PEMETREXED | NR |
+
+| PEMIGATINIB | NR |
 
 | PENCICLOVIR | NR, R 67 |
 
@@ -2848,6 +2964,8 @@ Zeichenerklärung:
 
 | Podophyllotoxin | NR |
 
+| POLATUZUMAB | NR |
+
 | POLIDOCANOL | RP, R 14 |
 
 | POLYESTRADIOL PHOSPHAT | RP |
@@ -2859,6 +2977,8 @@ Zeichenerklärung:
 | POMALIDOMID | NR |
 
 | PONATINIB | NR |
+
+| PONESIMOD | NR |
 
 | PORFIMER | NR |
 
@@ -2887,6 +3007,8 @@ Zeichenerklärung:
 | PREDNISON | NR |
 
 | PREGABALIN | RP |
+
+| PRETOMANID | NR |
 
 | PRILOCAIN | RP |
 
@@ -3006,7 +3128,15 @@ Zeichenerklärung:
 
 | REBOXETIN | NR |
 
+| REGDANVIMAB | NR |
+
 | REGORAFENIB | NR |
+
+| RELEBACTAM | NR |
+
+| RELUGOLIX | NR |
+
+| REMDESIVIR | NR |
 
 | REPAGLINID | NR |
 
@@ -3056,6 +3186,8 @@ Zeichenerklärung:
 
 | RISANKIZUMAB | NR |
 
+| RISDIPLAM | NR |
+
 | RISEDRONSÄURE | RP |
 
 | RISPERIDON | RP |
@@ -3078,6 +3210,8 @@ Zeichenerklärung:
 
 | ROMIPLOSTIM | NR |
 
+| ROMOSOZUMAB | NR |
+
 | ROPEGINTERFERON | NR |
 
 | ROPINIROL | RP |
@@ -3089,6 +3223,8 @@ Zeichenerklärung:
 | ROSUVASTATIN | RP |
 
 | ROTIGOTIN | RP |
+
+| ROXADUSTAT | NR |
 
 | ROXITHROMYCIN | NR |
 
@@ -3128,6 +3264,8 @@ Zeichenerklärung:
 
 | SARILUMAB | NR |
 
+| SATRALIZUMAB | NR |
+
 | SAXAGLIPTIN | NR |
 
 | Schwefelhexafluorid | NR |
@@ -3141,6 +3279,10 @@ Zeichenerklärung:
 | SELEGILIN | NR |
 
 | Selensulfid | RP, R 37 |
+
+| SELPERCATINIB | NR |
+
+| SELUMETINIB | NR |
 
 | SEMAGLUTID | NR |
 
@@ -3176,6 +3318,8 @@ Zeichenerklärung:
 
 | SIMVASTATIN | RP |
 
+| SIPONIMOD | NR |
+
 | SIPULEUCEL-T | NR |
 
 | SIROLIMUS | NR |
@@ -3187,6 +3331,8 @@ Zeichenerklärung:
 | SOFOSBUVIR | NR |
 
 | SOLIFENACIN | RP |
+
+| SOLRIAMFETOL | NR |
 
 | Solutio Formaldehydi | RP |
 
@@ -3290,7 +3436,11 @@ Zeichenerklärung:
 
 | TAFAMIDIS | NR |
 
+| TAFASITAMAB | NR |
+
 | TAFLUPROST | RP |
+
+| TAGRAXOFUSP | NR |
 
 | TALAZOPARIB | NR |
 
@@ -3444,6 +3594,8 @@ Zeichenerklärung:
 
 | TIPRANAVIR | NR |
 
+| TIRBANIBULIN | NR |
+
 | TIROFIBAN | NR |
 
 | TISAGENLECLEUCEL | NR |
@@ -3486,6 +3638,8 @@ Zeichenerklärung:
 
 | TRABECTEDIN | NR |
 
+| TRALOKINUMAB | NR |
+
 | TRAMAZOLIN | RP, R93, W1 |
 
 | TRAMETINIB | NR |
@@ -3495,6 +3649,10 @@ Zeichenerklärung:
 | TRANEXAMSÄURE | RP |
 
 | TRASTUZUMAB | NR |
+
+| TRASTUZUMAB-DERUXTECAN | NR |
+
+| TRASTUZUMAB-EMTANSIN | NR |
 
 | TRAVOPROST | RP |
 
@@ -3554,6 +3712,8 @@ Zeichenerklärung:
 
 | TUBOCURARIN CHLORID | NR |
 
+| TUCATINIB | NR |
+
 | TULOBUTEROL | RP |
 
 | TUROCTOCOG | NR |
@@ -3567,6 +3727,8 @@ Zeichenerklärung:
 | UMECLIDINIUMBROMID | RP |
 
 | UNOPROSTON | RP |
+
+| UPADACITINIB | NR |
 
 | URAPIDIL | RP |
 
@@ -3612,6 +3774,8 @@ Zeichenerklärung:
 
 | VERAPAMIL | RP |
 
+| VERICIGUAT | NR |
+
 | VERTEPORFIN | NR |
 
 | VESTRONIDASE | NR |
@@ -3641,6 +3805,8 @@ Zeichenerklärung:
 | VOLANESORSEN | NR |
 
 | VONICOG | NR |
+
+| VOSORITID | NR |
 
 | VORETIGEN NEPARVOVEC | NR |
 
@@ -3958,7 +4124,7 @@ Zeichenerklärung:
 
 | R 79 | ausgenommen für äußerliche Anwendung bis 15% |
 
-| R 80 | ausgenommen für feste orale Formen bis 2 mg pro Dosis und bis 12 mg pro Tag |
+| R 80 | ausgenommen für feste orale Formen bis 2 mg pro Dosis und bis 12 mg pro Tag; Initialdosis bis 4 mg |
 
 | R 81 | ausgenommen für orale Anwendung bis 10 mg pro Dosis und pro Tag |
 
@@ -4009,6 +4175,12 @@ Zeichenerklärung:
 | c) jeweils zur äußerlichen Anwendung zur Behandlung von mäßig ausgeprägten entzündlichen, allergischen oder juckenden Hauterkrankungen, sofern die Dauer der Behandlung 14 Tagen nicht übersteigt, |
 
 | d) sofern mit W1 versehen und auf Behältnissen und äußeren Umhüllungen eine Beschränkung der Anwendung auf Erwachsene und Kinder ab dem vollendeten 6. Lebensjahr angegeben ist, sowie ebenfalls die Beschränkung der Dauer der Behandlung auf 14 Tagen angegeben ist |
+
+| R 102 | ausgenommen Arzneimittel zum Aufbringen auf die Haut oder Schleimhaut, außer |
+
+| a) zur Anwendung am Auge und am äußeren Gehörgang; |
+
+| b) zur Linderung von neuropathischen Schmerzen nach einer Herpes-Zoster-Infektion (Post-Zoster-Neuralgie). |
 
 ### Anhang II
 
@@ -4184,6 +4356,8 @@ Zeichenerklärung:
 
 | AZAPERON | RP |
 
+| BEDINVETMAB | NR |
+
 | BENAZEPRIL | RP |
 
 | BENETHAMIN PENICILLIN | NR |
@@ -4255,6 +4429,8 @@ Zeichenerklärung:
 | CHORIONGONADOTROPIN | NR |
 
 | Chromverbindungen | RP |
+
+| CICLESONID | NR |
 
 | CICLOSPORIN | NR |
 
@@ -4340,7 +4516,7 @@ Zeichenerklärung:
 
 | DIMETHYLSULFOXID | RP |
 
-| DIMETRIDAZOL | RP |
+| DIMETRIDAZOL | NR |
 
 | DIMPYLAT | RP |
 
@@ -4378,9 +4554,13 @@ Zeichenerklärung:
 
 | ERYTHROMYCIN | NR |
 
+| ESAFOXOLANER | RP |
+
 | ESTRADIOL | RP |
 
 | Estriol | RP |
+
+| ETAMSYLAT | NR |
 
 | ETHACRIDIN | RP |
 
@@ -4417,6 +4597,8 @@ Zeichenerklärung:
 | FOLSÄURE | RP |
 
 | FRAMYCETIN | NR |
+
+| FRUNEVETMAB | NR |
 
 | FURAZOLIDON | RP |
 
@@ -4542,11 +4724,13 @@ Zeichenerklärung:
 
 | METOCLOPRAMID | RP |
 
-| METRONIDAZOL | RP |
+| METRONIDAZOL | NR |
 
 | MICONAZOL | RP |
 
 | Milbemycin oxim | NR |
+
+| MIRTAZAPIN | NR |
 
 | MITRATAPIDE | RP |
 
@@ -4672,6 +4856,8 @@ Zeichenerklärung:
 
 | PREDNISOLON | NR |
 
+| PREGABALIN | NR |
+
 | PRIFINIUM BROMID | RP |
 
 | PROCAIN | RP |
@@ -4766,6 +4952,8 @@ Zeichenerklärung:
 
 | SUXIBUZON | NR |
 
+| TASIPIMIDIN | NR |
+
 | TELMISARTAN | RP |
 
 | TEPOXALIN | RP |
@@ -4775,6 +4963,8 @@ Zeichenerklärung:
 | TESTOSTERON | RP |
 
 | TETRACAIN | RP, NR für die Anwendung am Auge |
+
+| TETRACOSACTID | NR |
 
 | TETRACYCLIN | NR |
 
@@ -4791,6 +4981,10 @@ Zeichenerklärung:
 | TIAMULIN | NR |
 
 | TIAPROST | RP |
+
+| TIGILANOLTIGLAT | NR |
+
+| TIGOLANER | RP |
 
 | TILDIPIROSIN | NR |
 
