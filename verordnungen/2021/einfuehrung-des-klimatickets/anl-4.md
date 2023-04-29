@@ -6,7 +6,7 @@
 
 (2) Mit dem Erhalt des KlimaTicket Ö Bundesheer/Zivildienst (im Folgenden auch Ticket genannt) wird zwischen dem Bund und dem Ticketinhaber kein Beförderungsvertrag abgeschlossen. Der Beförderungsvertrag kommt ausschließlich zwischen dem Inhaber des Tickets und dem jeweiligen in Anspruch genommenen Verkehrsunternehmen, welches die konkrete Beförderungsleistung anbietet, zustande.
 
-(3) Bei geplanten Änderungen dieser Geschäftsbedingungen ergeht rund zwei Monate im Voraus eine schriftliche Information per Brief oder E-Mail an den Inhaber des Tickets. Die Änderungen gelten als akzeptiert, wenn diesen nicht bis zum angegebenen Datum des Inkrafttretens der AGB-Änderungen schriftlich per Brief oder via Kontaktformular unter www.klimaticket.at/kontakt widersprochen wird. Im Änderungsschreiben findet sich ein Hinweis über das Datum des Inkrafttretens der AGB-Änderungen und darüber, dass die Änderungen in Kraft treten, wenn diesen nicht widersprochen wird. Im Falle eines Widerspruchs kann der Vertrag mit sofortiger Wirkung gebührenfrei gekündigt werden. In diesem Fall ist das Ticket nachweislich bei einer Servicestelle abzugeben.
+(3) Bei geplanten Änderungen dieser Geschäftsbedingungen zum Nachteil der Inhaber des Tickets ergeht rund zwei Monate im Voraus eine schriftliche Information per Brief oder E-Mail an den Inhaber des Tickets. Die Änderungen gelten als akzeptiert, wenn diesen nicht bis zum angegebenen Datum des Inkrafttretens der AGB-Änderungen schriftlich per Brief oder via Kontaktformular unter www.klimaticket.at/kontakt widersprochen wird. Im Änderungsschreiben findet sich ein Hinweis über das Datum des Inkrafttretens der AGB-Änderungen und darüber, dass die Änderungen in Kraft treten, wenn diesen nicht widersprochen wird. Im Falle eines Widerspruchs kann der Vertrag mit sofortiger Wirkung gebührenfrei gekündigt werden. In diesem Fall ist das Ticket nachweislich bei einer Servicestelle abzugeben.
 
 ### Begriffsbestimmungen
 
@@ -66,7 +66,9 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 (2) Bei Verkehrsunternehmen mit mehr als einer Komfortklasse gilt das Ticket in der Basis-Komfortklasse.
 
-(3) Das Ticket in Scheckkartenform ist im Original mitzuführen. Kopien, Scans, Fotos oder andere Abbildungen der Scheckkarte entfalten keine Gültigkeit. Das vorläufige Ticket kann auch elektronisch oder als PDF-Ausdruck vorgewiesen werden. Alle Ticketkategorien sowie das vorläufige Ticket sind nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig. Das Ticket sowie der amtliche Lichtbildausweis oder die ecard mit Foto sind bei einer Kontrolle unaufgefordert vorzuweisen und auf Verlangen zur Überprüfung zu übergeben.
+(3) Wird die Möglichkeit einer digitalen Anzeige des Tickets nicht in Anspruch genommen, ist das Ticket in Scheckkartenform im Original mitzuführen. Kopien, Scans, Fotos oder andere Abbildungen der Scheckkarte entfalten keine Gültigkeit. Das vorläufige Ticket kann auch elektronisch oder als PDF-Ausdruck vorgewiesen werden. Alle Ticketkategorien und das vorläufige Ticket sind nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig. Das Ticket und der amtliche Lichtbildausweis oder die ecard mit Foto sind bei einer Kontrolle unaufgefordert vorzuweisen und auf Verlangen zur Überprüfung zu übergeben.
+
+(4) Wird die Möglichkeit einer digitalen Anzeige des Tickets in Anspruch genommen, ist neben dem Ticket in Scheckkartenform auch das in der App angezeigte Ticket als gültiges Ticket anzuerkennen. Ein Screenshot entfaltet keine Gültigkeit.
 
 ### Vertragspartner
 
@@ -108,6 +110,8 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 (2) Die Gefahr des Verlustes am Postweg oder der Beschädigung des Tickets trägt bis zur Zustellung an den Adressaten der Bund.
 
+(3) Wird die Möglichkeit einer digitalen Anzeige des Tickets in Anspruch genommen, kann das Ticket zusätzlich in den Apps der Partner gemäß klimaticket.at digital angezeigt werden. Das digital angezeigte Ticket ist nicht übertragbar und nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig. Wird das Ticket gesperrt oder storniert, ist eine digitale Anzeige des Tickets nicht mehr möglich. Die Datenübertragung über das Mobilfunknetz zum Smartphone liegt außerhalb unseres Einflusses, weshalb dies auf das Risiko der Inhaberin bzw. des Inhabers des Tickets erfolgt. Fehler beim Gerätebetrieb (z. B. leere Akkus, etc.) sind durch die Inhaberin bzw. den Inhaber des Tickets selbst zu verantworten.
+
 ### Vorläufiges Ticket
 
 § 11. (1) Nach Abschluss des Ausgabevorgangs bei der Servicestelle, wird ein befristetes vorläufiges Ticket auf den bei der Servicestelle angegebenen Namen ausgestellt und als Ausdruck bei der Servicestelle übergeben sowie an die bei der Servicestelle angegebene E-Mail-Adresse übermittelt, sofern eine solche bekanntgegeben wurde. Das vorläufige Ticket ist personalisiert, nicht übertragbar und nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig.
@@ -116,13 +120,17 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 (3) Bei Fahrten innerhalb Österreichs kann das vorläufige Ticket elektronisch als PDF-Ticket auf einem mobilen Endgerät vorgewiesen werden. Um Fälschungen und Missbrauch vorzubeugen, akzeptiert das Kontrollpersonal von Verkehrsunternehmen im Ausland hingegen keine nicht ausgedruckten PDF-Tickets auf Laptops, Smartphones oder Tablets. Für Fahrten ins Ausland oder im Ausland ist das PDF-Ticket daher immer vorab auszudrucken.
 
-(4) Bei einem Ausdruck des vorläufigen Tickets als PDF-Ticket ist sicherzustellen, dass dieser auf weißem Papier im A4-Hochformat erfolgt. Der Code sowie die angegebenen Daten müssen vollständig lesbar sein. Sofern ein anderes Format bzw. schlecht lesbar ausgedrucktes bzw. falsch ausgeschnittenes vorläufiges Ticket dazu führt, dass der Code nicht lesbar ist, kann nicht validiert werden, und das Ticket stellt ein ungültiges Ticket dar.
+(7) Bei einem Ausdruck des vorläufigen Tickets als PDF-Ticket ist sicherzustellen, dass dieser auf weißem Papier im A4-Hochformat erfolgt. Der Code und die angegebenen Daten müssen vollständig lesbar sein. Sofern ein anderes Format bzw. ein schlecht lesbar ausgedrucktes bzw. falsch ausgeschnittenes vorläufiges Ticket dazu führt, dass der Code nicht lesbar ist, kann nicht validiert werden, und das Ticket stellt ein ungültiges Ticket dar. (Anm. 1)
 
 (5) Es ist darauf zu achten, dass der aufgedruckte Barcode nicht geknickt wird. Darin sind Daten gespeichert, die bei einer Ticketkontrolle abgerufen werden.
 
+(_________________
+
+Anm. 1: Z 29 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 4 wird § 11 Abs. 4 wie folgt geändert: „(7) Bei einem Ausdruck …“ Gemeint ist wohl: „In der Beilage 4 wird § 11 Abs. 4 wie folgt geändert: „(4) Bei einem Ausdruck …“)
+
 ### Ersatzausstellung
 
-§ 12. (1) Der Verlust oder Diebstahl des Tickets in Scheckkartenform ist umgehend gemeinsam mit einer Anzeige bei der zuständigen Behörde, persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt zu melden. Nach Bearbeitung der Meldung wird das Ticket gesperrt. Sobald die Meldung erfolgt ist, ist der Inhaber des Tickets vom Missbrauchsrisiko befreit. Gegen Zahlung des Ersatzleistungsentgelts (siehe Anhang 3) wird bei den Servicestellen ein vorläufiges Ticket ausgestellt und ein Ersatzticket bestellt.
+§ 12. (1) Der Verlust oder der Diebstahl des Tickets in Scheckkartenform ist umgehend gemeinsam mit einer Anzeige bei der zuständigen Behörde, persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt zu melden. Nach Bearbeitung der Meldung wird das Ticket gesperrt. Sobald die Meldung erfolgt ist, ist der Inhaber des Tickets vom Missbrauchsrisiko befreit. Gegen Zahlung des Ersatzleistungsentgelts (siehe Anhang 3) werden bei den Servicestellen ein vorläufiges Ticket ausgestellt und ein Ersatzticket bestellt.
 
 (2) Bei Verlust des Tickets am Postweg erhält der Inhaber des Tickets kostenlos ein Ersatzticket, sofern der Verlust innerhalb von sechs Wochen ab Ausstellung persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt gemeldet wird. Bis das Ersatzticket zugestellt wird, wird ein kostenloses vorläufiges Ticket ausgestellt. Wird der Verlust des Tickets erst nach Ablauf der sechswöchigen Frist gemeldet, ist für die Ausstellung eines Ersatztickets das Ersatzleistungsentgelt (siehe Anhang 3) zu bezahlen.
 
@@ -146,7 +154,7 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 - 1. das Ticket seinen Gültigkeitsbeginn noch nicht erreicht hat
 
-- 2. kein amtlicher Lichtbildausweis oder ecard mit Foto vorgezeigt wird
+- 2. kein amtlicher Lichtbildausweis oder die ecard mit Foto vorgezeigt wird
 
 (4) Die weiteren Folgen für Reisen ohne gültiges Ticket sind in den Tarifbestimmungen und Beförderungsbedingungen der jeweiligen Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen geregelt.
 
@@ -184,15 +192,17 @@ Das KlimaTicket Ö Zivildienst ist für alle Zivildienstleistende (Anspruchsbere
 
 ### Haftung
 
-§ 19. (1) Sämtliche teilnehmende Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen akzeptieren das Ticket unabhängig von der ausstellenden Stelle als Berechtigung für durch das Verkehrsunternehmen erbrachte und durch den Fahrgast in Anspruch genommene Beförderungsleistung. Die ausstellende Stelle in Form der Verkehrsverbundorganisationsgesellschaft, Verkehrsunternehmen oder One Mobility Ticketing GmbH sowie der Bund erbringt somit nicht die Beförderungsleistung im Zusammenhang mit dem Ticket, sondern die Beförderungsleistung kann ausschließlich durch das jeweilige Verkehrsunternehmen erbracht werden. Die Beförderungsleistung wird ausschließlich von den jeweiligen Verkehrsunternehmen erbracht, durchgeführt oder abgewickelt, und wird der Beförderungsvertrag ausschließlich jeweils zwischen dem Inhaber des Tickets und dem jeweiligen Verkehrsunternehmen abgeschlossen. Das jeweilige Verkehrsunternehmen, dessen Beförderungsleistung durch den Inhaber des Tickets in Anspruch genommen wird, haftet alleine und ausschließlich für sämtliche aus der Beförderungsleistung resultierenden oder mit dieser in Zusammenhang stehenden Folgen oder Schäden. Eine Haftung des Bundes, der One Mobility GmbH oder der One Mobility Ticketing GmbH gegenüber Inhabern des Tickets im Zusammenhang mit der Beförderungsleistung bzw. daraus resultierenden Folgen oder Schäden ist explizit ausgeschlossen.
+§ 19. (1) Sämtliche teilnehmende Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen akzeptieren das Ticket unabhängig von der ausstellenden Stelle als Berechtigung für durch das Verkehrsunternehmen erbrachte und durch den Fahrgast in Anspruch genommene Beförderungsleistung. Die ausstellende Stelle in Form der Verkehrsverbundorganisationsgesellschaft, des Verkehrsunternehmens oder One Mobility Ticketing GmbH sowie des Bundes erbringt somit nicht die Beförderungsleistung im Zusammenhang mit dem Ticket, sondern die Beförderungsleistung kann ausschließlich durch das jeweilige Verkehrsunternehmen erbracht werden. Die Beförderungsleistung wird ausschließlich von den jeweiligen Verkehrsunternehmen erbracht, durchgeführt oder abgewickelt, und wird der Beförderungsvertrag ausschließlich jeweils zwischen dem Inhaber des Tickets und dem jeweiligen Verkehrsunternehmen abgeschlossen. Das jeweilige Verkehrsunternehmen, dessen Beförderungsleistung durch den Inhaber des Tickets in Anspruch genommen wird, haftet alleine und ausschließlich für sämtliche aus der Beförderungsleistung resultierenden oder mit dieser in Zusammenhang stehenden Folgen oder Schäden. Eine Haftung des Bundes, der One Mobility GmbH oder der One Mobility Ticketing GmbH gegenüber Inhabern des Tickets im Zusammenhang mit der Beförderungsleistung bzw. daraus resultierenden Folgen oder Schäden ist explizit ausgeschlossen.
 
 (2) Der Inhaber des Tickets haftet für Schäden, welche durch falsche Angaben bei der Ticketausstellungentstehen.
 
 (3) Wenn bei der Ausstellung vorsätzlich falsche Angaben gemacht werden oder diese missbräuchlich verwendet werden, kann der Inhaber des Tickets dauerhaft von der Nutzung des Tickets ausgeschlossen werden. Zusätzlich kann in diesen Fällen Strafanzeige erstattet werden.
 
-(4) Eine ununterbrochene Verfügbarkeit der Website www.klimaticket.at kann nicht gewährleistet werden. Es besteht diesbezüglich eine Abhängigkeit von technischen Voraussetzungen für Internetdienste und Telekommunikation. Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH haften nicht für die Verfügbarkeit der Website www.klimaticket.at. Dies gilt auch für notwendige Wartungszeiträume.
+(4) Der Bund behält sich das Recht vor, im Falle von Fälschungen und Missbrauch, zum Beispiel bei Weitergabe des Tickets an Dritte, den Inhaber des Tickets von der Nutzung des Tickets auszuschließen und/oder Strafanzeige zu stellen. Darüber hinaus kann es im Zuge von Kontrollen zu Beanstandungen gemäß der Beförderungsbedingungen der Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen kommen.
 
-(5) Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH übernehmen keine Haftung für die Vollständigkeit, Widerspruchsfreiheit, Richtigkeit und Aktualität für Informationen, welche durch Dritte bereitgestellt werden.
+(5) Eine ununterbrochene Verfügbarkeit der Website www.klimaticket.at kann nicht gewährleistet werden. Es besteht diesbezüglich eine Abhängigkeit von technischen Voraussetzungen für Internetdienste und Telekommunikation. Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH haften nicht für die Verfügbarkeit der Website www.klimaticket.at. Dies gilt auch für notwendige Wartungszeiträume.
+
+(6) Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH übernehmen keine Haftung für Vollständigkeit, Widerspruchsfreiheit, Richtigkeit und Aktualität von Informationen, welche durch Dritte bereitgestellt werden.
 
 ### Schlussbestimmungen
 

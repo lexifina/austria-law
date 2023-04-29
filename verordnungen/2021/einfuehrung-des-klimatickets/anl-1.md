@@ -6,7 +6,7 @@
 
 (2) Mit dem Kauf des KlimaTicket Ö (im Folgenden auch Ticket genannt) wird zwischen dem Bund und den Kundinnen bzw. Kunden kein Beförderungsvertrag abgeschlossen. Der Beförderungsvertrag kommt ausschließlich zwischen der Inhaberin bzw. dem Inhaber des Tickets und dem jeweiligen in Anspruch genommenen Verkehrsunternehmen, welches die konkrete Beförderungsleistung anbietet, zustande.
 
-(3) Bei geplanten Änderungen dieser Geschäftsbedingungen ergeht rund zwei Monate im Voraus eine schriftliche Information per Brief oder E-Mail an die Inhaberin bzw. den Inhaber des Tickets. Die Änderungen gelten als akzeptiert, wenn diesen nicht bis zum angegebenen Datum des Inkrafttretens der AGB-Änderungen schriftlich per Brief oder via Kontaktformular unter www.klimaticket.at/kontakt widersprochen wird. Im Änderungsschreiben findet sich ein Hinweis über das Datum des Inkrafttretens der AGB-Änderungen und darüber, dass die Änderungen in Kraft treten, wenn diesen nicht widersprochen wird. Im Falle eines Widerspruchs kann der Vertrag mit sofortiger Wirkung gebührenfrei gekündigt werden. In diesem Fall ist das Ticket nachweislich bei einer Servicestelle abzugeben. Das bereits bezahlte Ticketentgelt wird anteilig je nicht angefangenem Gültigkeitsmonat gebührenfrei an ein bekanntzugebendes Bankkonto per Überweisung erstattet. Der Beginn eines neuen Gültigkeitsmonats wird durch den beim Erwerb des Tickets gewählten Gültigkeitsbeginn bestimmt und fällt demnach auf den ziffernmäßig gleichen Kalendertag jedes Monats.
+(3) Bei geplanten Änderungen dieser Geschäftsbedingungen zum Nachteil der Kundinnen bzw. Kunden ergeht rund zwei Monate im Voraus eine schriftliche Information per Brief oder E-Mail an die Inhaberin bzw. den Inhaber des Tickets. Die Änderungen gelten als akzeptiert, wenn diesen nicht bis zum angegebenen Datum des Inkrafttretens der AGB-Änderungen schriftlich per Brief oder via Kontaktformular unter www.klimaticket.at/kontakt widersprochen wird. Im Änderungsschreiben findet sich ein Hinweis über das Datum des Inkrafttretens der AGB-Änderungen und darüber, dass die Änderungen in Kraft treten, wenn diesen nicht widersprochen wird. Im Falle eines Widerspruchs kann der Vertrag mit sofortiger Wirkung gebührenfrei gekündigt werden. In diesem Fall ist das Ticket nachweislich bei einer Servicestelle abzugeben. Das bereits bezahlte Ticketentgelt wird anteilig je nicht angefangenen Gültigkeitsmonat gebührenfrei an ein bekanntzugebendes Bankkonto per Überweisung erstattet. Der Beginn eines neuen Gültigkeitsmonats wird durch den beim Erwerb des Tickets gewählten Gültigkeitsbeginn bestimmt und fällt demnach auf den ziffernmäßig gleichen Kalendertag jedes Monats.
 
 ### Begriffsbestimmungen
 
@@ -26,7 +26,7 @@
 
 - 1. Das KlimaTicket Ö ist ein personengebundenes Ticket und nicht übertragbar. Es lautet auf den Namen der Inhaberin bzw. des Inhabers des Tickets, der beim Buchungsvorgang anzugeben ist.
 
-- 2. Das KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie berechtigt die Inhaberin bzw. den Inhaber des Tickets, sowohl alleine als auch in Begleitung von bis zu vier Kindern im Alter zwischen dem sechsten Geburtstag und einen Tag vor dem 15. Geburtstag Beförderungsleistungen in Anspruch zu nehmen.
+- 2. Das KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie berechtigt die Inhaberin bzw. den Inhaber des Tickets, sowohl alleine als auch in Begleitung von bis zu vier Kindern im Alter zwischen dem sechsten Geburtstag und einem Tag vor dem 15. Geburtstag Beförderungsleistungen in Anspruch zu nehmen.
 
 (2) Zeitlicher Geltungsbereich
 
@@ -58,13 +58,13 @@ Das KlimaTicket Ö Senior ist für alle Personen mit Gültigkeitsbeginn ab dem 6
 
 Das KlimaTicket Ö Spezial ist verfügbar für
 
-- 1. Menschen mit Behinderung, wenn in deren Österreichischem Behindertenpass ein Grad der Behinderung von mindestens 70 % oder der Vermerk „Die Inhaberin bzw. der Inhaber des Passes kann die Fahrpreisermäßigung nach dem Bundesbehindertengesetz in Anspruch nehmen“ enthalten ist, oder
+- 1. Menschen mit Behinderung, wenn in deren Österreichischem Behindertenpass ein Grad der Behinderung von mindestens 70 %, der Vermerk „Die Inhaberin bzw. der Inhaber des Passes kann die Fahrpreisermäßigung nach dem Bundesbehindertengesetz in Anspruch nehmen“ oder das Piktogramm für Fahrpreisermäßigung enthalten ist, oder
 
 - 2. Schwerkriegsbeschädigte mit entsprechendem Schwerkriegsbeschädigtenausweis. Diesen sind Inhaberinnen bzw. Inhaber von Opferausweisen gemäß Opferfürsorgegesetz und Schwerbeschädigte nach dem Heeresversorgungsgesetz gleichgestellt.
 
 Das jeweilige Berechtigungsdokument ist bei einer Fahrscheinkontrolle vorzuweisen.
 
-Bei Vorweis des Berechtigungsdokuments werden eine Begleitperson und/oder ein Assistenzhund unentgeltlich befördert, sofern die zu begleitende Person im Besitz eines gültigen Tickets ist.
+Bei Vorweis des Berechtigungsdokuments werden eine Begleitperson und/oder ein Assistenzhund in der Basis-Komfortklasse unentgeltlich befördert, sofern die zu begleitende Person im Besitz eines gültigen Tickets ist.
 
 (5) Familie
 
@@ -90,7 +90,9 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 (2) Bei Verkehrsunternehmen mit mehr als einer Komfortklasse gilt das Ticket in der Basis-Komfortklasse.
 
-(3) Das Ticket in Scheckkartenform ist im Original mitzuführen. Kopien, Scans, Fotos oder andere Abbildungen der Scheckkarte entfalten keine Gültigkeit. Das vorläufige Ticket kann auch elektronisch oder als PDF-Ausdruck vorgewiesen werden. Alle Ticketkategorien sowie das vorläufige Ticket sind nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig. Das Ticket sowie der amtliche Lichtbildausweis oder die ecard mit Foto sind bei einer Kontrolle unaufgefordert vorzuweisen und auf Verlangen zur Überprüfung zu übergeben.
+(3) Wird die Möglichkeit einer digitalen Anzeige des Tickets nicht in Anspruch genommen, ist das Ticket in Scheckkartenform im Original mitzuführen. Kopien, Scans, Fotos oder andere Abbildungen der Scheckkarte entfalten keine Gültigkeit. Das vorläufige Ticket kann auch elektronisch oder als PDF-Ausdruck vorgewiesen werden. Alle Ticketkategorien und das vorläufige Ticket sind nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig. Das Ticket und der amtliche Lichtbildausweis oder die ecard mit Foto sind bei einer Kontrolle unaufgefordert vorzuweisen und auf Verlangen zur Überprüfung zu übergeben.
+
+(4) Wird die Möglichkeit einer digitalen Anzeige des Tickets in Anspruch genommen, ist neben dem Ticket in Scheckkartenform auch das in der App angezeigte Ticket als gültiges Ticket anzuerkennen. Ein Screenshot entfaltet keine Gültigkeit.
 
 ### Vertragspartner
 
@@ -120,7 +122,7 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 (3) Die Angaben zu Personen- und Zahlungsdaten sind von den Kundinnen bzw. Kunden vor Abschluss der Bestellung auf Richtigkeit zu prüfen.
 
-(4) Der Kaufvertrag über das Ticket kommt zwischen der Inhaberin bzw. dem Inhaber des Tickets und dem Bund zustande, sobald die Ticketbestellung angenommen wird. Voraussetzung ist die Erfüllung sämtlicher in dieser Bestimmung genannten Bedingungen.
+(4) Der Kaufvertrag über das Ticket kommt zwischen der Inhaberin bzw. dem Inhaber des Tickets und dem Bund zustande, sobald die Ticketbestellung angenommen wird. Voraussetzung ist die Erfüllung sämtlicher in dieser Bestimmung genannter Bedingungen.
 
 (5) Beim Erwerb in einer Servicestelle gilt die Ticketbestellung durch unmittelbare technische Erfassung sämtlicher Vertragsdaten unabhängig von der gewählten Zahlungsart als angenommen und kommt der Kaufvertrag rechtsgültig zustande (direkter Vertragsabschluss vor Ort).
 
@@ -133,6 +135,8 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 § 11 (1) Nach einem gültigen Vertragsabschluss wird das Ticket in Scheckkartenform auf den bei der Bestellung angegebenen Namen ausgestellt und in der Regel innerhalb von vier Wochen nach Bestellung bzw. bei Weiterbezug in der Regel in der Woche vor Gültigkeitsbeginn an die angegebene Adresse zugestellt. Das Ticket ist personalisiert, nicht übertragbar und nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig.
 
 (2) Die Gefahr des Verlustes am Postweg oder der Beschädigung des Tickets trägt bis zur Zustellung an den Adressaten der Bund.
+
+(3) Wird die Möglichkeit einer digitalen Anzeige des Tickets in Anspruch genommen, kann das Ticket zusätzlich in den Apps der Partner gemäß klimaticket.at digital angezeigt werden. Das digital angezeigte Ticket ist nicht übertragbar und nur in Verbindung mit einem amtlichen Lichtbildausweis oder der ecard mit Foto gültig. Wird das Ticket gesperrt oder storniert, ist eine digitale Anzeige des Tickets nicht mehr möglich. Die Datenübertragung über das Mobilfunknetz zum Smartphone liegt außerhalb unseres Einflusses, weshalb dies auf das Risiko der Inhaberin bzw. des Inhabers des Tickets erfolgt. Fehler beim Gerätebetrieb (z. B. leere Akkus, etc.) sind durch die Inhaberin bzw. den Inhaber des Tickets selbst zu verantworten.
 
 ### Vorläufiges Ticket
 
@@ -148,13 +152,13 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 (6) Bei Fahrten innerhalb Österreichs kann das vorläufige Ticket elektronisch als PDF-Ticket auf einem mobilen Endgerät vorgewiesen werden. Um Fälschungen und Missbrauch vorzubeugen, akzeptiert das Kontrollpersonal von Verkehrsunternehmen im Ausland hingegen keine nicht ausgedruckten PDF-Tickets auf Laptops, Smartphones oder Tablets. Für Fahrten ins Ausland oder im Ausland ist das PDF-Ticket daher immer vorab auszudrucken.
 
-(7) Bei einem Ausdruck des vorläufigen Tickets als PDF-Ticket ist sicherzustellen, dass dieser auf weißem Papier im A4-Hochformat erfolgt. Der Code sowie die angegebenen Daten müssen vollständig lesbar sein. Sofern ein anderes Format bzw. schlecht lesbar ausgedrucktes bzw. falsch ausgeschnittenes vorläufiges Ticket dazu führt, dass der Code nicht lesbar ist, kann nicht validiert werden, und das Ticket stellt ein ungültiges Ticket dar.
+(7) Bei einem Ausdruck des vorläufigen Tickets als PDF-Ticket ist sicherzustellen, dass dieser auf weißem Papier im A4-Hochformat erfolgt. Der Code und die angegebenen Daten müssen vollständig lesbar sein. Sofern ein anderes Format bzw. ein schlecht lesbar ausgedrucktes bzw. falsch ausgeschnittenes vorläufiges Ticket dazu führt, dass der Code nicht lesbar ist, kann nicht validiert werden, und das Ticket stellt ein ungültiges Ticket dar.
 
 (8) Es ist darauf zu achten, dass der aufgedruckte Barcode nicht geknickt wird. Darin sind Daten gespeichert, die bei einer Ticketkontrolle abgerufen werden.
 
 ## Ersatzausstellung
 
-§ 13 (1) Der Verlust oder Diebstahl des Tickets in Scheckkartenform ist umgehend gemeinsam mit einer Anzeige bei der zuständigen Behörde, persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt zu melden. Nach Bearbeitung der Meldung wird das Ticket gesperrt. Sobald die Meldung erfolgt ist, ist die Inhaberin bzw. der Inhaber des Tickets vom Missbrauchsrisiko befreit. Gegen Zahlung des Ersatzleistungsentgelts (siehe Anhang 4) wird bei den Servicestellen ein vorläufiges Ticket ausgestellt und ein Ersatzticket bestellt.
+§ 13 (1) Der Verlust oder der Diebstahl des Tickets in Scheckkartenform ist umgehend gemeinsam mit einer Anzeige bei der zuständigen Behörde, persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt zu melden. Nach Bearbeitung der Meldung wird das Ticket gesperrt. Sobald die Meldung erfolgt ist, ist die Inhaberin bzw. der Inhaber des Tickets vom Missbrauchsrisiko befreit. Gegen Zahlung des Ersatzleistungsentgelts (siehe Anhang 4) werden bei den Servicestellen ein vorläufiges Ticket ausgestellt und ein Ersatzticket bestellt.
 
 (2) Bei Verlust des Tickets am Postweg erhält die Inhaberin bzw. der Inhaber des Tickets kostenlos ein Ersatzticket, sofern der Verlust innerhalb von sechs Wochen ab Erwerb persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt gemeldet wird. Bis das Ersatzticket zugestellt wird, wird ein kostenloses vorläufiges Ticket ausgestellt. Wird der Verlust des Tickets erst nach Ablauf der sechswöchigen Frist gemeldet, ist für die Ausstellung eines Ersatztickets das Ersatzleistungsentgelt (siehe Anhang 4) zu bezahlen.
 
@@ -180,13 +184,13 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 - 2. ein Berechtigungsnachweis notwendig ist, dieser aber nicht vorgezeigt wird
 
-- 3. kein amtlicher Lichtbildausweis oder ecard mit Foto vorgezeigt wird
+- 3. kein amtlicher Lichtbildausweis oder die ecard mit Foto vorgezeigt wird
 
 (4) Die weiteren Folgen für Reisen ohne gültiges Ticket sind in den Tarifbestimmungen und Beförderungsbedingungen der jeweiligen Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen geregelt.
 
 ### Zahlungsbedingungen
 
-§ 15 (1) Als Zahlungsarten stehen bei einem Online-Erwerb Kartenzahlung, Online-Überweisung und SEPA-Lastschrift zur Auswahl. Die Zahlung in der Servicestelle kann je nach Ausstattung der Servicestelle bar, mit Bankomat- oder Kreditkarte oder mittels SEPA-Lastschrift erfolgen.
+§ 15 (1) Als Zahlungsarten stehen bei einem Online-Erwerb Kartenzahlung, Online-Überweisung und SEPA-Lastschrift zur Auswahl. Die Zahlung in der Servicestelle kann je nach Ausstattung der Servicestelle in (Anm. 1) bar, mit Bankomat- oder Kreditkarte oder mittels SEPA-Lastschrift erfolgen.
 
 (2) Zahlungsmodalitäten
 
@@ -206,6 +210,10 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 (6) Bei Vertragserneuerung des Tickets mittels Einmalzahlung ist das Ticketentgelt durch Einzahlung des via Zahlschein bekanntgegebenen Gesamtbetrags zu begleichen.
 
+(________________
+
+Anm. 1: Z 13 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird in § 15 Abs. 1 letzter Satz nach dem Wort „Servicestelle“ das Wort „in“ eingefügt.“ Das Wort „Servicestelle“ kommt im letzten Satz zweimal vor. Gemeint ist wohl nur das Wort „Servicestelle“ vor dem Wort „bar“.)
+
 ### Zahlungsverzug
 
 § 16 (1) Ist die bzw. der Zahlungspflichtige bei monatlicher Abbuchung mit mindestens einem Teilbetrag in Verzug, ergeht für die aushaftenden Beträge eine schriftliche Mahnung, welche eine Nachfrist für die Bezahlung der ausständigen Teilbeträge festlegt. Selbiges gilt bei Widerruf des SEPA-Lastschriftmandats oder Auflassung des Kontos ohne vorherige nachweisliche Rückgabe des Tickets bei einer Servicestelle. Sofern nach erstmaliger Mahnung die ausständigen Beträge nicht innerhalb der im Mahnschreiben angegebenen Nachfrist bezahlt werden, ergeht eine zweite schriftliche Mahnung, welche erneut eine Nachfrist für die ausständigen Teilbeträge sowie die Einhebung eines Mahnentgelts (siehe Anhang 4) festlegt. Werden die ausständigen Beträge erneut nicht innerhalb der im zweiten Mahnschreiben angegebenen Nachfrist bezahlt, wird die Forderung einem Inkassobüro übergeben und ergeht die dritte Mahnung durch dieses. Mit dem dritten Mahnschreiben liegt ein qualifizierter Zahlungsverzug vor.
@@ -222,17 +230,17 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 (2) Ein außerordentliches Kündigungsrecht besteht
 
-- 1. bei Umzug von Österreich in das Ausland, durch Nachweis der Abmeldung vom österreichischen Zentralen Melderegister und Nachweis der neuen Adresse im Ausland
+- 1. bei Umzug von Österreich in das Ausland durch Nachweis der neuen Adresse im Ausland
 
 - 2. bei einer Erkrankung über einen Zeitraum von drei Monaten oder mehr durch Nachweis mittels ärztlichen Attests
 
-- 3. bei Verlust des Arbeitsplatzes durch Nachweis einer Arbeitslosenbestätigung
+- 3. bei Eintritt von Arbeitslosigkeit durch Nachweis einer Arbeitslosenbestätigung
 
-In sämtlichen Fällen ist das Ticket gemeinsam mit dem eigenhändig unterfertigten Kündigungsformular nachweislich bei einer Servicestelle abzugeben.
+In sämtlichen Fällen ist das Ticket gemeinsam mit dem eigenhändig unterfertigten Kündigungsformular innerhalb von vier Wochen nach Vorliegen des Kündigungsgrundes nachweislich bei einer Servicestelle abzugeben.
 
 Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 
-(3) Bei Todesfall der Inhaberin bzw. des Inhabers des Tickets wird dem Erbberechtigten oder Abwickler der Verlassenschaft jeder nicht genutzte Gültigkeitsmonat des Ticketpreises gebührenfrei erstattet. Dafür sind das Erstattungsformular mit einer Kopie der Sterbeurkunde, ein Nachweis der Erbberechtigung sowie das Ticket nachweislich bei einer Servicestelle abzugeben.
+(3) Bei Todesfall der Inhaberin bzw. des Inhabers des Tickets wird dem Erbberechtigten oder dem Abwickler der Verlassenschaft jeder nicht genutzte Gültigkeitsmonat des Ticketpreises gebührenfrei erstattet. Dafür sind das Erstattungsformular mit einer Kopie der Sterbeurkunde, ein Nachweis der Erbberechtigung sowie das Ticket nachweislich bei einer Servicestelle abzugeben.
 
 (4) Wurde bei Vertragsabschluss ein SEPA-Lastschriftmandat erteilt, kann der Vertragserneuerung innerhalb der im Einladungsschreiben zur Vertragserneuerung angegebenen Zahlungsfrist schriftlich widersprochen werden. Der schriftliche Widerspruch mit eigenhändiger Unterschrift ist entweder postalisch (empfohlen wird per Einschreiben) an KlimaTicket Kundenservice, Postfach 100, 1020 Wien zu senden, per Kontaktformular (mit eingescannter Unterschrift) zu übermitteln oder nachweislich bei einer Servicestelle abzugeben.
 
@@ -264,7 +272,7 @@ Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 
 - 1. Einmalzahlung im Voraus
 
-- Der Vertrag erneuert sich automatisch um zwölf Monate bei Einzahlung des via Zahlschein bekanntgegebenen Gesamtbetrages für das neue Ticket innerhalb der im Einladungsschreiben zur Vertragserneuerung angegebenen Zahlungsfrist. Wird der Zahlschein nicht rechtzeitig eingezahlt, kommt kein neuer Vertrag zustande.
+- Der Vertrag erneuert sich automatisch um zwölf Monate bei Einzahlung des via Zahlschein bekanntgegebenen Gesamtbetrags für das neue Ticket innerhalb der im Einladungsschreiben zur Vertragserneuerung angegebenen Zahlungsfrist. Wird der Zahlschein nicht rechtzeitig eingezahlt, kommt kein neuer Vertrag zustande.
 
 - 2. SEPA-Lastschrift (monatliche Abbuchung)
 
@@ -278,7 +286,11 @@ Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 
 (2) Mit dem KlimaTicket-Shop gibt es online die Möglichkeit zur selbstständigen und automationsunterstützten Bestellung und Verwaltung des Tickets sowie zur Änderung der Kundenstammdaten und der Einsicht auf das Kundenkonto. Es handelt sich hierbei um einen Selbstservice. Für die Richtigkeit der von der Inhaberin bzw. dem Inhaber des Tickets eingegebenen Kundenstammdaten sowie das Hochladen eines ordnungsgemäßen und gut erkennbaren Fotos ist ausschließlich die Inhaberin bzw. der Inhaber des Tickets verantwortlich.
 
-(3) Bei unsachgemäßer Nutzung des Onlinezugangs durch vorsätzlich falsche Angaben oder bei missbräuchlicher Verwendung kann es im Zuge von Kontrollen zu Beanstandungen gemäß diesen AGB und der Beförderungsbedingungen der Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen kommen. In weiterer Folge kann dies zur Sperre des Onlinezugangs und zum Ausschluss von der Nutzung des Tickets führen.
+(3) Bei unsachgemäßer Nutzung des Online-Zugangs (Anm. 2) durch vorsätzlich falsche Angaben oder bei missbräuchlicher Verwendung kann es im Zuge von Kontrollen zu Beanstandungen gemäß diesen AGB und den Beförderungsbedingungen der Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen kommen. In weiterer Folge kann dies zur Sperre des Onlinezugangs und zum Ausschluss von der Nutzung des Tickets führen.
+
+(_________________
+
+Anm. 2: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird in § 21 Abs. 3 erster Satz die Wortfolge „des Online-zugangs“ durch die Wortfolge „des Online-Zugangs“ ersetzt.“ Richtig lautet die zu ersetzende Wortfolge „des Onlinezugangs“.)
 
 ### Änderung der Kundendaten
 
@@ -290,21 +302,23 @@ Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 
 ### Haftung
 
-§ 23 (1) Sämtliche teilnehmende Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen akzeptieren das Ticket unabhängig von der verkaufenden Stelle als Nachweis für die Zahlung der durch das Verkehrsunternehmen erbrachten und durch den Fahrgast in Anspruch genommenen Beförderungsleistung. Die verkaufende Stelle in Form der Verkehrsverbundorganisationsgesellschaft, Verkehrsunternehmen oder One Mobility Ticketing GmbH sowie der Bund als Verkäufer des Tickets erbringt somit nicht die Beförderungsleistung im Zusammenhang mit dem Ticket, sondern die Beförderungsleistung kann ausschließlich durch das jeweilige Verkehrsunternehmen erbracht werden. Die Beförderungsleistung wird ausschließlich von den jeweiligen Verkehrsunternehmen erbracht, durchgeführt oder abgewickelt, und wird der Beförderungsvertrag ausschließlich jeweils zwischen der Inhaberin bzw. dem Inhaber des Tickets und dem jeweiligen Verkehrsunternehmen abgeschlossen. Das jeweilige Verkehrsunternehmen, dessen Beförderungsleistung durch die Inhaberin bzw. den Inhaber des Tickets in Anspruch genommen wird, haftet alleine und ausschließlich für sämtliche aus der Beförderungsleistung resultierenden oder mit dieser in Zusammenhang stehenden Folgen oder Schäden. Eine Haftung des Bundes, der One Mobility GmbH oder der One Mobility Ticketing GmbH gegenüber Inhaberinnen bzw. Inhabern des Tickets im Zusammenhang mit der Beförderungsleistung bzw. daraus resultierenden Folgen oder Schäden ist explizit ausgeschlossen.
+§ 23 (1) Sämtliche teilnehmende Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen akzeptieren das Ticket unabhängig von der verkaufenden Stelle als Nachweis für die Zahlung der durch das Verkehrsunternehmen erbrachten und durch den Fahrgast in Anspruch genommenen Beförderungsleistung. Die verkaufende Stelle in Form der Verkehrsverbundorganisationsgesellschaft, des Verkehrsunternehmens oder One Mobility Ticketing GmbH sowie des Bundes als Verkäufer des Tickets erbringt somit nicht die Beförderungsleistung im Zusammenhang mit dem Ticket, sondern die Beförderungsleistung kann ausschließlich durch das jeweilige Verkehrsunternehmen erbracht werden. Die Beförderungsleistung wird ausschließlich von den jeweiligen Verkehrsunternehmen erbracht, durchgeführt oder abgewickelt, und wird der Beförderungsvertrag ausschließlich jeweils zwischen der Inhaberin bzw. dem Inhaber des Tickets und dem jeweiligen Verkehrsunternehmen abgeschlossen. Das jeweilige Verkehrsunternehmen, dessen Beförderungsleistung durch die Inhaberin bzw. den Inhaber des Tickets in Anspruch genommen wird, haftet alleine und ausschließlich für sämtliche aus der Beförderungsleistung resultierenden oder mit dieser in Zusammenhang stehenden Folgen oder Schäden. Eine Haftung des Bundes, der One Mobility GmbH oder der One Mobility Ticketing GmbH gegenüber Inhaberinnen bzw. Inhabern des Tickets im Zusammenhang mit der Beförderungsleistung bzw. daraus resultierenden Folgen oder Schäden ist explizit ausgeschlossen.
 
 (2) Die Inhaberin bzw. der Inhaber des Tickets haftet für Schäden, welche durch falsche Angaben bei einem Erwerb entstehen.
 
 (3) Wenn bei der Buchung vorsätzlich falsche Angaben gemacht werden oder diese missbräuchlich verwendet werden, kann die Inhaberin bzw. der Inhaber des Tickets dauerhaft von der Nutzung des Tickets ausgeschlossen werden. Zusätzlich kann in diesen Fällen Strafanzeige erstattet werden.
 
-(4) Eine ununterbrochene Verfügbarkeit der Website www.klimaticket.at kann nicht gewährleistet werden. Es besteht diesbezüglich eine Abhängigkeit von technischen Voraussetzungen für Internetdienste und Telekommunikation. Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH haften nicht für die Verfügbarkeit der Website www.klimaticket.at. Dies gilt auch für notwendige Wartungszeiträume.
+(4) Der Bund behält sich das Recht vor, im Falle von Fälschungen und Missbrauch, zum Beispiel bei Weitergabe des Tickets an Dritte, die Inhaberin bzw. den Inhaber des Tickets von der Nutzung des Tickets auszuschließen und/oder Strafanzeige zu stellen. Darüber hinaus kann es im Zuge von Kontrollen zu Beanstandungen gemäß der Beförderungsbedingungen der Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen kommen.
 
-(5) Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH übernehmen keine Haftung für die Vollständigkeit, Widerspruchsfreiheit, Richtigkeit und Aktualität für Informationen, welche durch Dritte bereitgestellt werden.
+(5) Eine ununterbrochene Verfügbarkeit der Website www.klimaticket.at kann nicht gewährleistet werden. Es besteht diesbezüglich eine Abhängigkeit von technischen Voraussetzungen für Internetdienste und Telekommunikation. Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH haften nicht für die Verfügbarkeit der Website www.klimaticket.at. Dies gilt auch für notwendige Wartungszeiträume.
+
+(6) Der Bund, die One Mobility GmbH und die One Mobility Ticketing GmbH übernehmen keine Haftung für Vollständigkeit, Widerspruchsfreiheit, Richtigkeit und Aktualität von Informationen, welche durch Dritte bereitgestellt werden.
 
 ### Fahrgastrechte bei Verspätung und Ausfall
 
-§ 24 (1) Inhaberinnen bzw. Inhaber eines gültigen Tickets haben Anspruch auf Entschädigung, wenn bei den von ihnen verwendeten Eisenbahnverkehrsunternehmen ausgenommen Stadtverkehre und nicht-vernetzte Nebenbahnen während der Geltungsdauer des Tickets wiederholt Verspätungen oder Ausfälle auftreten. Die Abwicklung etwaiger Entschädigungsansprüche obliegt den jeweiligen Eisenbahnverkehrsunternehmen, die Modalitäten für die Auszahlung der Entschädigung sind demnach in den Beförderungsbedingungen der jeweiligen Eisenbahnverkehrsunternehmen geregelt.
+§ 24 (1) Inhaberinnen bzw. Inhaber eines gültigen Tickets haben Anspruch auf Entschädigung, wenn bei den von ihnen verwendeten Eisenbahnverkehrsunternehmen ausgenommen Stadtverkehre und nicht-vernetzte Nebenbahnen während der Geltungsdauer des Tickets wiederholt Verspätungen oder Ausfälle auftreten. Die Abwicklung etwaiger Entschädigungsansprüche obliegt den jeweiligen Eisenbahnverkehrsunternehmen. Die Modalitäten für die Auszahlung der Entschädigung sind demnach in den Beförderungsbedingungen der jeweiligen Eisenbahnverkehrsunternehmen geregelt.
 
-(2) Der Inhaberin bzw. dem Inhaber des Tickets wird ein Pünktlichkeitsgrad von 93,00 % pro Gültigkeitsmonat des Tickets bei allen Eisenbahnverkehrsunternehmen garantiert. Der Pünktlichkeitsgrad der einzelnen Eisenbahnverkehrsunternehmen wird auf deren Webseiten veröffentlicht.
+(2) Der Inhaberin bzw. dem Inhaber des Tickets wird ein Pünktlichkeitsgrad von 93,00 % pro Gültigkeitsmonat des Tickets bei allen Eisenbahnverkehrsunternehmen garantiert. Der Pünktlichkeitsgrad der einzelnen Eisenbahnverkehrsunternehmen wird auf deren Websites veröffentlicht.
 
 (3) Wenn der Pünktlichkeitsgrad eines Eisenbahnverkehrsunternehmens innerhalb eines Gültigkeitsmonats des Tickets unter 93,00 % liegt, hat die Inhaberin bzw. der Inhaber des Tickets einmal im Jahr nach dem Ende der Geltungsdauer Anspruch auf eine Entschädigung in der Höhe von 10 % des rechnerisch auf je einen Monat und das jeweilige Eisenbahnverkehrsunternehmen entfallenden Anteils der Entschädigungsbasis (abrufbar unter www.klimaticket.at). Als Entschädigungsbasis gilt mindestens der Ticketpreis abzüglich der Preisanteile für Beförderungen im Kraftfahrlinienverkehr, in Stadtverkehren und nicht-vernetzten Nebenbahnen. Der maximale jährliche Entschädigungsbetrag liegt bei 10 % der Entschädigungsbasis. Erstattungsbeträge unter vier Euro können von einer Auszahlung ausgeschlossen werden.
 
