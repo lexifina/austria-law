@@ -134,7 +134,7 @@
 
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
 
-| Kunststofftechnik | Kunststoffformgebung |
+| Kunststofftechnologie | Kunststoffverfahrenstechnik |
 
 | Medizinproduktekaufmann/Medizinproduktekauffrau | Einzelhandel – alle Schwerpunkte |
 

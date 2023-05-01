@@ -4,6 +4,16 @@
 
 | Lehrjahr | Ausmaß |
 
+| Abwassertechnik | 3 | Chemieverfahrenstechnik | 1. | voll |
+
+| Gerberei | 1. | voll |
+
+| Labortechnik | 1. | voll |
+
+| Prozesstechnik | 1. | voll |
+
+| Schädlingsbekämpfer/Schädlingsbekämpferin | 1. | voll |
+
 | Applikationsentwicklung – Coding | 4 | Informationstechnologie – Schwerpunkt Systemtechnik – Schwerpunkt Betriebstechnik | 1. 1. | voll voll |
 
 | Archiv-, Bibliotheks- und Informationsassistent/ Archiv-, Bibliotheks- und Informationsassistentin | 3 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
@@ -298,7 +308,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Bautechnische Assistenz (Ausbildungsversuch) | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. 2. | voll voll |
+| Bautechnische Assistenz | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. 2. | voll voll |
 
 | Betonbau | 1. | voll |
 
@@ -602,7 +612,7 @@
 
 | Bootbauer/Bootbauerin | 3 | Kunststoffverfahrenstechnik | 1. | voll |
 
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 
 | Skibautechnik | 1. | voll |
 
@@ -948,7 +958,7 @@
 
 | Chemieverfahrenstechnik | 3,5 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
+| Abwassertechnik | 1. | voll |
 
 | Gerberei | 1. | voll |
 
@@ -1390,8 +1400,6 @@
 
 | Entsorgungs- und Recyclingfachkraft | 3 | Chemieverfahrenstechnik, | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser | 1. 2. | voll voll |
-
 | Konstrukteur/Konstrukteurin –Schwerpunkt Maschinenbautechnik | 1. | voll |
 
 | Konstrukteur/Konstrukteurin –Schwerpunkt Metallbautechnik | 1. | voll |
@@ -1401,30 +1409,6 @@
 | Konstrukteur/Konstrukteurin –Schwerpunkt Werkzeugbautechnik | 1. | voll |
 
 | Labortechnik | 1. | voll |
-
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 3 | Chemieverfahrenstechnik | 1. | voll |
-
-| Entsorgungs- und Recyclingfachkraft | 1. 2. | voll voll |
-
-| Gerberei | 1. | voll |
-
-| Installations- und Gebäudetechnik | 1. | voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 1. | voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. | voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. | voll |
-
-| Labortechnik | 1. | voll |
-
-| Mechatronik | 1. | voll |
-
-| Schädlingsbekämpfer | 1. | voll |
 
 | Eventkaufmann/ Eventkauffrau (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 
@@ -1826,7 +1810,7 @@
 
 | Gerberei | 3 | Chemieverfahrenstechnik | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recycling-fachfrau – Abwasser | 1. | voll |
+| Abwassertechnik | 1. | voll |
 
 | Präparator/Präparatorin | 1. | voll |
 
@@ -2520,8 +2504,6 @@
 
 | Spengler/Spenglerin | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwassers | 1. | voll |
-
 | Kälteanlagentechniker/ Kälteanlagentechnikerin | 3,5 | Elektronik | 1. | voll |
 
 | Elektrotechnik | 1. | voll |
@@ -2692,8 +2674,6 @@
 
 | Konstrukteur – Schwerpunkt Installations- und Gebäudetechnik/ Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwassers | 1. | voll |
-
 | Installations- und Gebäudetechnik | 1. 2. | voll voll |
 
 | Kälteanlagentechnik, | 1. | voll |
@@ -2715,8 +2695,6 @@
 | Elektrotechnik | 1. | voll |
 
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
-
-| Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
 | Gießereitechnik | 1. | voll |
 
@@ -2768,8 +2746,6 @@
 
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
-
 | Gießereitechnik | 1. | voll |
 
 | Hufschmied/Hufschmiedin | 1. | voll |
@@ -2816,8 +2792,6 @@
 
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
-
 | Gießereitechnik | 1. | voll |
 
 | Hufschmied/ Hufschmiedin | 1. | voll |
@@ -2863,8 +2837,6 @@
 | Elektronik | 1. | voll |
 
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
-
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
 | Gießereitechnik | 1. | voll |
 
@@ -2926,7 +2898,7 @@
 
 | Kunststoffverfahrenstechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
 
-| Kunststofftechnik | 1. 2. 3. | voll voll voll |
+| Kunststofftechnologie | 1. 2. 3. | voll voll voll |
 
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 
@@ -2934,7 +2906,7 @@
 
 | Skibautechnik | 1. | voll |
 
-| Kunststofftechnik | 4 | Bootbauer/Bootbauerin | 1. | voll |
+| Kunststofftechnologie | 4 | Bootbauer/Bootbauerin | 1. | voll |
 
 | Kunststoffverfahrenstechnik | 1. 2. 3. | voll voll voll |
 
@@ -2946,7 +2918,9 @@
 
 | Labortechnik | 3,5 bzw. 4 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 
-| Entsorgungs- und Recyclingfachkraft – Abwasser | 1. 1. | voll voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
+
+| Abwassertechnik | 1. | voll |
 
 | Lebensmitteltechnik | 1. | voll |
 
@@ -3058,8 +3032,6 @@
 
 | Elektrotechnik | 1. 2. | voll voll |
 
-| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
-
 | Fahrradmechatronik | 1. | voll |
 
 | Informationstechnologie – Schwerpunkt Systemtechnik – Schwerpunkt Betriebstechnik | 1. 1. | voll voll |
@@ -3084,7 +3056,7 @@
 
 | Textiltechnologie | 1. | voll |
 
-| Medienfachmann/ Medienfachfrau (Ausbildungsversuch) – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und Audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienst-leistungen | 3 | Berufsfotografie | 1. | voll |
+| Medienfachmann/ Medienfachfrau – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und Audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienst-leistungen | 3 | Berufsfotografie | 1. | voll |
 
 | Druckvorstufentechnik | 1. | voll |
 
@@ -3618,7 +3590,9 @@
 
 | Schädlingsbekämpfer | 1. | voll |
 
-| Prozesstechnik | 3,5 | Brau- und Getränketechnik | 1. | voll |
+| Prozesstechnik | Abwassertechnik | 1. | voll |
+
+| 3,5 | Brau- und Getränketechnik | 1 | voll |
 
 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 
@@ -3636,7 +3610,7 @@
 
 | Kunststoffverfahrenstechnik | 1. | voll |
 
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 
 | Lebensmitteltechnik | 1. | voll |
 
@@ -3788,7 +3762,7 @@
 
 | Schädlingsbekämpfer | 3 | Chemieverfahrenstechnik | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
+| Abwassertechnik | 1. | voll |
 
 | Labortechnik | 1. | voll |
 
@@ -3822,7 +3796,7 @@
 
 | Kunststoffverfahrenstechnik | 1. | voll |
 
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 
 | Prozesstechnik | 1. | voll |
 
@@ -4366,7 +4340,7 @@
 
 | Kunststoffverfahrenstechnik | 1. | voll |
 
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 
 | Metallgießer/ Metallgießerin | 1. | voll |
 
