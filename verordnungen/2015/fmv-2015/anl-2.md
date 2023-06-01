@@ -1,24 +1,20 @@
 ### Anlage 2
 
-### Oesterreichische Kontrollbank AG
+Die Mitteilung ist unter Verwendung eines von der Meldestelle vorzugebenden Formulars vorzunehmen, das die folgenden Mindestangaben enthält. Die Mitteilung gilt erst als eingebracht, wenn eine ausdrückliche Empfangsbestätigung der Meldestelle vorliegt.
 
-### Kapitalmarkt Services / Fonds
+### I. Stammdaten bzw. Information über Datum der Auflösung / Abwicklung
 
-E-Mail: taxdata@oekb.at*
-
-### Stammdaten
-
-### I.Stammdaten bzw. Information über Datum der Auflösung / Abwicklung
-
-- 1. Firma der registrierten Verwaltungsgesellschaft
+- 1. LEI (Legal Entity Identifier) und Firma der registrierten Verwaltungsgesellschaft
 
 - 2. Genaue Fondsbezeichnung
 
-- 3. Offizielle Anteilsgattungsbezeichnung
+- 3. LEI (Legal Entity Identifier) des Fonds, sofern vorhanden
 
-- 4. International Securities Identification Number (ISIN)
+- 4. Offizielle Anteilsgattungsbezeichnung
 
-- 5. Angabe, ob
+- 5. International Securities Identification Number (ISIN)
+
+- 6. Angabe, ob
 
   - a) ein Investmentfonds gemäß InvFG 2011, der nach dem InvFG 2011 aufgelegt ist oder vertrieben wird oder zu vertreiben wäre,
 
@@ -30,24 +26,24 @@ E-Mail: taxdata@oekb.at*
 
 vorliegt
 
-- 6. Währung der Anteilsgattung (ISO Währungs Code)
+- 7. Währung der Anteilsgattung (ISO Währungs Code)
 
-- 7. Art der Gewinnverwendung (ausschüttend oder nicht ausschüttend)
+- 8. Art der Gewinnverwendung (ausschüttend oder nicht ausschüttend)
 
-- 8. Ende des Fondsgeschäftsjahres
+- 9. Beginn des ersten Geschäftsjahres
 
-- 9. Status des Fonds
+- 10. Ende des Fondsgeschäftsjahres
+
+- 11. Status des Fonds
 
   - a) A – aktiv
 
-  - b) B – beendet, fusioniert, in Liquidation oder ruhend mit Stichtagsdatum
+  - b) B – beendet oder fusioniert mit Stichtagsdatum
 
-- 10. Angabe, ob der Fonds der KESt gemäß § 98 Abs. 1 Z 5 lit. b EStG 1988 unterliegt
+- 12. Angabe, ob der Fonds der KESt gemäß § 98 Abs. 1 Z 5 lit. b EStG 1988 unterliegt
 
-- 11. Name des steuerlichen Vertreters
+- 13. Name des steuerlichen Vertreters
 
 ### II. Absichtserklärung gem. § 5 Abs. 3
 
 Hiermit wird unwiderruflich erklärt, dass für den/die angeführten Fonds die Vornahme einer Jahreserklärung gemäß § 186 Abs. 2 Z 2 InvFG 2011 und § 40 Abs. 2 Z 1 ImmoInvFG innerhalb der dafür vorgesehenen Frist beabsichtigt wird.
-
-* Gilt erst als eingebracht, wenn eine ausdrückliche Empfangsbestätigung der Meldestelle vorliegt.

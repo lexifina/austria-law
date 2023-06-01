@@ -1,28 +1,14 @@
 ### Anlage 1
 
-### Erstmalige Registrierung
-
-Die Registrierung ist schriftlich unter Verwendung des folgenden Formulars vorzunehmen und zu richten an:
-
-Oesterreichische Kontrollbank AG
-
-Kapitalmarkt Services / Fonds
-
-Strauchgasse 1-3
-
-A-1010 Wien
-
-Bei der Registrierung sind folgende Daten anzugeben:
+Die Registrierung einer Verwaltungsgesellschaft ist unter Verwendung eines von der Meldestelle vorzugebenden Formulars vorzunehmen, das die folgenden Mindestangaben enthält:
 
 ### 1 Daten der Verwaltungsgesellschaft
 
-Firma:
+Firma samt Rechtsformzusatz:
+
+LEI:
 
 Sitz (PLZ, Ort, Straße, Land):
-
-Zustelladresse (PLZ, Ort, Straße, Land):
-
-Web-Adresse:
 
 UID-Nummer:
 
@@ -30,37 +16,17 @@ Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
 
 ### 1.1 Ansprechpartner bei der Verwaltungsgesellschaft
 
-Titel, Vor-/Nachname:
-
-Telefon:
-
 E-Mail:
 
-Titel, Vor-/Nachname (Ansprechpartner für Stammdaten der Fonds):
-
-Telefon:
-
-E-Mail:
-
-### 2 Rechnungslegung
-
-Daten des Ansprechpartners für die Zusendung der Rechnung:
+### 2 Rechnungsempfänger
 
 Firma:
 
-Titel, Vor-/Nachname:
-
-Abteilung:
-
-Telefon:
+Vor-/Nachname oder Abteilung:
 
 E-Mail:
 
 Rechnungsadresse (PLZ, Ort, Straße, Land):
-
-Web-Adresse:
-
-UID-Nummer:
 
 Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
 
@@ -68,19 +34,9 @@ Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
 
 Name (Firma):
 
-Sitz (PLZ, Ort, Straße, Land):
-
-Zustelladresse (PLZ, Ort, Straße, Land):
-
-Web-Adresse:
-
-UID-Nummer:
-
-Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
-
 ### 3.1 Ansprechpartner steuerlicher Vertreter
 
-Titel, Vor-/Nachname:
+Vor-/Nachname:
 
 Telefon:
 
