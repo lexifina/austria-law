@@ -36,7 +36,7 @@
 
 - b) Verordnung (EG) Nr. 1107/2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität, ABl. Nr. L 204 vom 26.07.2006 S. 1, in der Fassung der Berichtigung ABl. Nr. L 26 vom 26.01.2013 S. 34;
 
-- c) Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 315 vom 03.12.2007 S. 14;
+- c) Verordnung (EU) 2021/782 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. L 172 vom 17.05.2021 S. 1;
 
 - d) Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1;
 
