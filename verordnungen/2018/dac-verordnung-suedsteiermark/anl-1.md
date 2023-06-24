@@ -12,19 +12,19 @@ Leitsorten: Sauvignon blanc, Riesling
 
 Im politischen Bezirk Leibnitz die Gemeinden: Arnfels mit den Katastralgemeinden Arnfels und Maltschach, Leutschach an der Weinstraße mit den Katastralgemeinden Eichberg-Trautenburg und Kranach, von der Gemeinde St. Johann/Saggautal die Katastralgemeinden Eichberg-Arnfels und St. Johann/Saggautal, von der Gemeinde Großklein die Katastralgemeinden Oberfahrenbach, Nestelberg b. Großklein, Mattelsberg und Nestelbach und von der Gemeinde Heimschuh die Weinbauflächen rechts der Sulm
 
-Leitsorten: Sauvignon blanc, Gelber Muskateller
+Leitsorten: Sauvignon blanc, Muskateller
 
 ## Leutschach:
 
 Im politischen Bezirk Leibnitz die Gemeinde Leutschach an der Weinstraße mit Ausnahme der Katastralgemeinden Kranach und Eichberg-Trautenburg
 
-Leitsorten: Sauvignon blanc, Gelber Muskateller
+Leitsorten: Sauvignon blanc, Muskateller
 
 ## Gamlitz:
 
 Im politischen Bezirk Leibnitz die Gemeinde Gamlitz mit Ausnahme der Katastralgemeinde Sulz, von der Gemeinde Ehrenhausen an der Weinstraße die Katastralgemeinde Unterlupitscheni und von den Gemeinden Leibnitz und Wagna die Weinbauflächen rechts der Sulm
 
-Leitsorten: Sauvignon blanc, Gelber Muskateller
+Leitsorten: Sauvignon blanc, Muskateller
 
 ## Ehrenhausen:
 
