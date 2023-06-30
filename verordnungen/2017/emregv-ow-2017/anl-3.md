@@ -4,7 +4,7 @@
 
 | AAEV-Code | Herkunftsbereich des Abwassers (§ 4 Abs. 2 AAEV) | IE-RL Code | Kategorien von Tätigkeiten (Anhang I IE-RL) | relevante prioritäre Stoffe |
 
-| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW60 | -- | Nickel, Nonylphenole, Quecksilber |
+| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW60 | -- | Nickel, Nonylphenol, Perfluoroctansulfonsäure (PFOS), Quecksilber |
 
 | 2.1 | Abwasser aus der Herstellung von Zellstoff und Papier | 6.1.a) | Herstellung von folgenden Produkten in Industrieanlagen: a) Zellstoff aus Holz oder anderen Faserstoffen | Blei, Cadmium, Dioxine und dioxinähnliche Verbindungen, Nickel, Nonylphenole, Quecksilber |
 
