@@ -26,7 +26,7 @@ Die Kontrolle des Schalldruckpegels wird von den zuständigen Behörden mit Hilf
 
 ### III. Schallzeichen der Fahrzeuge
 
-Die Schallzeichen, ausgenommen die Glockenschläge und das Dreitonzeichen, müssen aus einem Ton oder mehreren Tönen hintereinander bestehen, die folgende Eigenschaften aufweisen:
+Die Schallzeichen, ausgenommen die Glockenschläge, müssen aus einem Ton oder mehreren Tönen hintereinander bestehen, die folgende Eigenschaften aufweisen:
 
 | - kurzer Ton: | ein Ton von etwa einer Sekunde Dauer; |
 
@@ -50,7 +50,7 @@ Die Pause zwischen zwei aufeinander folgenden Tönen muss etwa eine Sekunde betr
 
 | ▀▀▀ ▀▀▀ ....... | Wiederholte lange Töne | } „Notsignal“ | § 67 |
 
-| /Dokumente/Bundesnormen/NOR40149621/hauptdokument.img1is.png | Gruppen von Glockenschlägen |
+| /Dokumente/Bundesnormen/NOR40253785/hauptdokument.img1is.png | Gruppen von Glockenschlägen |
 
 | B. Begegnungszeichen |
 
@@ -70,4 +70,4 @@ Die Pause zwischen zwei aufeinander folgenden Tönen muss etwa eine Sekunde betr
 
 | ▀▀▀ ▀▀▀ | Zwei lange Töne | Nebelzeichen der Fahrgastschiffe | § 93 Abs. 2 |
 
-| ▀ ▀ ▀ ▀ ▀ ▀ /Dokumente/Bundesnormen/NOR40149621/hauptdokument.img2is.png | Zwei kurze Töne, dreimal in der Minute oder anhaltendes Läuten mit einer Glocke | Nebelzeichen der Häfen und Landungsplätze | § 65 |
+| ▀ ▀ ▀ ▀ ▀ ▀ /Dokumente/Bundesnormen/NOR40253785/hauptdokument.img2is.png | Zwei kurze Töne, dreimal in der Minute oder anhaltendes Läuten mit einer Glocke | Nebelzeichen der Häfen und Landungsplätze | § 65 |
