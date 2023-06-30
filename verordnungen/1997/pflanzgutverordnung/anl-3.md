@@ -46,7 +46,11 @@
 
 (6) Fällt das Untersuchungsergebnis für einen der in Anhang 6 in Bezug auf die betreffende Gattung oder Art aufgeführten RNQPs positiv aus, so hat der Versorger die befallene Mutterpflanze für Basismaterial bzw. das befallene Basismaterial gemäß Anhang 2 Buchstabe A Absatz 3 oder Buchstabe B Absatz 3 aus der Nähe anderer Mutterpflanzen für Basismaterial bzw. anderen Basismaterials zu entfernen oder geeignete Maßnahmen zu ergreifen, die in Anhang 6 für die betreffende Gattung oder Art angeführt sind.
 
-(7) Die Absätze 1 bis 3 gelten nicht für Mutterpflanzen für Basismaterial und für Basismaterial während der Kryokonservierung.
+(7) Die Absätze 1 bis 3 gelten nicht für
+
+  - a) Mutterpflanzen für Basismaterial und Basismaterial während der Kryokonservierung;
+
+  - b) Basismaterial, das in Gebieten erzeugt wurde, die bekanntermaßen frei von relevanten Schadorganismen sind oder nach den einschlägigen ISPMs (Anforderungen für die Einrichtung von befallsfreien Gebieten. ISPM Nr. 4 (1995), Rom, IPPC, FAO 2017) als frei von relevanten Schadorganismen befunden wurden.
 
 ### C. Anforderungen an den Boden für Mutterpflanzen für Basismaterial sowie für Basismaterial
 

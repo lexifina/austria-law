@@ -62,7 +62,7 @@ Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal eine Generation multipliziert werden.
 
-### Prunus amygdalus, P. armeniaca, P. domestica, P. persica und P. salicina
+### Prunus armeniaca L., Prunus domestica L., Prunus dulcis (Mill.) D. A. Webb, Prunus persica (L.) Batsch und Prunus salicina Lindl.
 
 ### Basis
 

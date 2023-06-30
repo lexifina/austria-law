@@ -66,7 +66,11 @@
 
 (5) Der Versorger hat die Maßnahmen durchzuführen, um die Einhaltung der in den Absätzen 1 bis 4 genannten Anforderungen gemäß Anhang 6 im Hinblick auf die betreffende Gattung oder Art und Kategorie sicherzustellen.
 
-(6) Die Absätze 1 bis 4 gelten nicht für CAC-Material während der Kryokonservierung.
+(6) Die Absätze 1 bis 4 gelten nicht für
+
+  - a) CAC-Material während der Kryokonservierung;
+
+  - b) CAC-Material, das in Gebieten erzeugt wurde, die bekanntermaßen frei von relevanten Schadorganismen sind oder nach den einschlägigen ISPMs (Anforderungen für die Einrichtung von befallsfreien Gebieten. ISPM Nr. 4 (1995), Rom, IPPC, FAO 2017) als frei von relevanten Schadorganismen befunden wurden.
 
 ### E. Anforderungen in Bezug auf Mängel
 

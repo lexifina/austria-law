@@ -38,7 +38,11 @@
 
 (6) Fällt das Untersuchungsergebnis für einen der in Anhang 6 in Bezug auf die betreffende Gattung oder Art aufgeführten RNQPs positiv aus, so hat der Versorger die befallene Mutterpflanze für zertifiziertes Material bzw. das befallene zertifizierte Material gemäß Anhang 3 Buchstabe A Absatz 7 oder Absatz 8 aus der Nähe anderer Mutterpflanzen für zertifiziertes Material bzw. anderen zertifizierten Materials zu entfernen oder geeignete Maßnahmen zu ergreifen, die in Anhang 6 für die betreffende Gattung oder Art angeführt sind.
 
-(7) Die Absätze 1 bis 3 gelten nicht für Mutterpflanzen für zertifiziertes Material und für zertifiziertes Material während der Kryokonservierung.
+(7) Die Absätze 1 bis 3 gelten nicht für
+
+  - a) Mutterpflanzen für zertifiziertes Material und zertifiziertes Material während der Kryokonservierung;
+
+  - b) zertifiziertes Material, das in Gebieten erzeugt wurde, die bekanntermaßen frei von relevanten Schadorganismen sind oder nach den einschlägigen ISPMs (Anforderungen für die Einrichtung von befallsfreien Gebieten. ISPM Nr. 4 (1995), Rom, IPPC, FAO 2017) als frei von relevanten Schadorganismen befunden wurden.
 
 ### C. Anforderungen an den Boden für Mutterpflanzen für zertifiziertes Material sowie für zertifiziertes Material
 
