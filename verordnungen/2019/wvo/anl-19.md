@@ -22,6 +22,10 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
 
   - h) aufgedruckte Unterschrift der bzw. des Bediensteten;
 
+  - i) Schriftzug „Ausstellungsdatum:“ und das betreffende Datum;
+
+  - j) Schriftzug „Ausstellende Behörde:“ und die betreffende Behörde;
+
 - 2. Rückseite
 
   - a) Schriftzug „Schleusenaufsicht“;

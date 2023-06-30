@@ -1,6 +1,6 @@
 ### Anhang 10 zu § 11.02 Z 4
 
-### Dienstausweis für Hafenmeister
+### Dienstausweis für Hafenmeister bzw. Hafenmeisterin
 
 Der Ausweis hat mindestens folgende Daten zu enthalten:
 
@@ -8,7 +8,7 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
 
   - a) Schriftzug „Republik Österreich – Dienstausweis“;
 
-  - b) Schriftzug „Hafenmeister“;
+  - b) Schriftzug „Hafenmeister“ bzw. „Hafenmeisterin“;
 
   - c) Bundeswappen;
 
@@ -21,6 +21,12 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
   - h) Schriftzug „Seriennummer:“ und die Seriennummer des Ausweises;
 
   - i) aufgedruckte Unterschrift der bzw. des Bediensteten;
+
+  - i) aufgedruckte Unterschrift der bzw. des Bediensteten;
+
+  - j) Schriftzug „Ausstellungsdatum:“ und das betreffende Datum;
+
+  - k) Schriftzug „Ausstellende Behörde:“ und die betreffende Behörde;
 
 - 2. Rückseite
 
