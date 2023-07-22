@@ -115,3 +115,13 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 35. § 16 Abs. 1a und § 17 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 sind erstmals auf Einbringungen anzuwenden, die nach dem 31. Dezember 2019 beschlossen oder vertraglich unterfertigt werden.
 
 - 36. § 9 Abs. 1 Z 3 letzter Teilstrich in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 tritt mit 1. Jänner 2023 in Kraft und ist erstmalig anwendbar für Umwandlungsstichtage nach dem 31. Dezember 2022.
+
+- 37. § 1 Abs. 2, § 7 Abs. 2 und § 17 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 sind erstmalig bei der Veranlagung für das Kalenderjahr 2023 anzuwenden.
+
+- 38. § 5 Abs. 1 Z 6, § 18 Abs. 3, § 19 Abs. 2 Z 6, § 34 Abs. 1, § 36 Abs. 3 Z 3 sowie § 37 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, sind erstmals anzuwenden für Umgründungen mit einem Stichtag nach dem 30. Juni 2023.
+
+- 39. § 12 Abs. 4 und Abs. 5, § 32 Abs. 1 und Abs. 1a, § 33 Abs. 4 und 5, § 34 Abs. 1a, § 36 Abs. 1a sowie § 36 Abs. 5 Z 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, sind erstmals anzuwenden auf Umgründungen, die nach dem 31. Jänner 2023 beschlossen werden.
+
+- 40. § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 ist erstmals anzuwenden auf Umgründungen mit einem Stichtag nach dem 30. Juni 2023.
+
+- 41. § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 ist erstmals anzuwenden auf Umgründungen, die nach dem 31. Dezember 2023 beschlossen oder vertraglich unterfertigt werden.
