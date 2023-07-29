@@ -6,64 +6,66 @@ Beihilfefähige landwirtschaftliche Erzeugnisse gemäß § 4:
 
 - 1. Äpfel,
 
-- 2. Birnen,
+- 2. Bananen, ausschließlich im Lieferzeitraum November bis Februar
 
-- 3. Brombeeren,
+- 3. Birnen,
 
-- 4. Erdbeeren,
+- 4. Brombeeren,
 
-- 5. Grapefruit, ausschließlich im Lieferzeitraum November bis Februar,
+- 5. Erdbeeren,
 
-- 6. Heidelbeeren,
+- 6. Grapefruit, ausschließlich im Lieferzeitraum November bis Februar,
 
-- 7. Himbeeren,
+- 7. Heidelbeeren,
 
-- 8. Ribisel (schwarze, weiße und rote),
+- 8. Himbeeren,
 
-- 9. Kirschen,
+- 9. Ribisel (schwarze, weiße und rote),
 
-- 10. Kiwi,
+- 10. Kirschen,
 
-- 11. Mandarinen und Clementinen, ausschließlich im Lieferzeitraum November bis Februar,
+- 11. Kiwi,
 
-- 12. Marillen,
+- 12. Mandarinen und Clementinen, ausschließlich im Lieferzeitraum November bis Februar,
 
-- 13. Melonen,
+- 13. Marillen,
 
-- 14. Nektarinen,
+- 14. Melonen,
 
-- 15. Orangen, ausschließlich im Lieferzeitraum November bis Februar,
+- 15. Nektarinen,
 
-- 16. Pfirsiche,
+- 16. Orangen, ausschließlich im Lieferzeitraum November bis Februar,
 
-- 17. Physalis,
+- 17. Pfirsiche,
 
-- 18. Satsumas, ausschließlich im Lieferzeitraum November bis Februar,
+- 18. Physalis,
 
-- 19. Stachelbeeren,
+- 19. Satsumas, ausschließlich im Lieferzeitraum November bis Februar,
 
-- 20. Walnüsse,
+- 20. Stachelbeeren,
 
-- 21. Weintrauben,
+- 21. Walnüsse,
 
-- 22. Zwetschken und Pflaumen,
+- 22. Weintrauben,
 
-- 23. Erbsenschoten,
+- 23. Zwetschken und Pflaumen,
 
-- 24. Karotten (Gelbrüben),
+- 24. Erbsenschoten,
 
-- 25. Gurken,
+- 25. Karotten (Gelbrüben),
 
-- 26. Kohlrabi,
+- 26. Gurken,
 
-- 27. Paprika,
+- 27. Kohlrabi,
 
-- 28. Radieschen,
+- 28. Paprika,
 
-- 29. Rettich,
+- 29. Radieschen,
 
-- 30. Rüben,
+- 30. Rettich,
 
-- 31. Paradeiser und
+- 31. Rüben,
 
-- 32. Sellerie.
+- 32. Paradeiser und
+
+- 33. Sellerie.

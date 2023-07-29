@@ -2,17 +2,17 @@
 
 ### zu § 12
 
-- 1. Im Rahmen der flankierenden Maßnahmen beihilfefähige Erzeugnisse:
+- 1. Im Rahmen der flankierenden Maßnahmen zugelassene Erzeugnisse:
 
-  - a) Obst und Gemüse gemäß Anlage 1 zuzüglich Lauch, Zwiebel, Erbsen, Linsen, Bohnen, Wurzelgemüse, Kräuter, Blattsalat und Kraut sowie Orangen, Mandarinen, Clementinen, Satsumas und Grapefruits ohne zeitliche Einschränkung,
+  - a) Obst und Gemüse gemäß Anlage 1 zuzüglich Lauch, Zwiebel, Erbsen, Linsen, Bohnen, Wurzelgemüse, Kräuter, Blattsalat und Kraut sowie Bananen, Orangen, Mandarinen, Clementinen, Satsumas und Grapefruits ohne zeitliche Einschränkung,
 
   - b) Milch- und Milcherzeugnisse gemäß § 5 sowie
 
   - c) Honig.
 
-- 2. Im Rahmen der flankierenden Maßnahmen beihilfefähige Verarbeitungserzeugnisse:
+- 2. Im Rahmen der flankierenden Maßnahmen zugelassene Verarbeitungserzeugnisse:
 
-Topfen, Käse, Frischkäse und Butter.
+Topfen, Käse, Frischkäse und Butter sowie pflanzenbasierte Drinks aus Hafer oder Soja mit Zusatz von Zucker im Sinne von § 5 Abs. 6 in einem maximalen Ausmaß von 3,5%.
 
 - 3. Die Erzeugnisse gemäß Z 1 und 2 dürfen folgendermaßen vorzugsweise vor Ort verarbeitet werden:
 
