@@ -2,9 +2,9 @@
 
 ## Vorgaben für Begleitscheine und die Meldung von Begleitscheindaten
 
-Auf Begleitscheinen und in der Meldung der Begleitscheindaten sind gemäß den §§ 9, 11, 13 und 14 die jeweils zutreffenden Identifikationsnummern aus dem Register gemäß § 22 AWG 2002 (edm.gv.at) anzugeben. Für Personen, die nicht im Register (edm.gv.at) erfasst sind, ist eine zutreffende „personenkreisbezogene Identifikationsnummer“ zu verwenden. Personenkreisbezogene Identifikationsnummern sind am EDM-Portal (edm.gv.at) in der Zuordnungstabelle „Personenkreise betreffend die Herkunftsperson beim Transport gefährlicher Abfälle“ veröffentlicht.
+Auf Begleitscheinen und in der Meldung der Begleitscheindaten sind gemäß den §§ 9, 11, 13 und 14 die jeweils zutreffenden Identifikationsnummern aus dem Register gemäß § 22 AWG 2002 (edm.gv.at) anzugeben. Für Personen, die nicht im Register (edm.gv.at) erfasst sind, ist eine zutreffende „personenkreisbezogene Identifikationsnummer“ zu verwenden. Personenkreisbezogene Identifikationsnummern sind am EDM-Portal (edm.gv.at) in der Zuordnungstabelle „Personenkreise betreffend die Herkunftsperson bei begleitscheinpflichtigen Transporten“ veröffentlicht.
 
-- 1. Begleitscheine – Allgemeine Vorgaben für Begleitscheine gemäß den §§ 9, 11 und 13 zur Angabe der Identifikationsnummer
+- 1. Angabe der Identifikationsnummer von Übergeber und Übernehmer am Begleitschein
 
 ### a) Übergeber
 
@@ -24,7 +24,7 @@ Wenn der Übernehmer des Abfalls den Abfall übernommen hat, ohne dass ein Stand
 
 - 2. Meldung von Begleitscheindaten – Allgemeine Vorgaben für die elektronische Meldung der Begleitscheindaten (§ 14)
 
-Die Meldung kann per Upload von Dateien (XML) über die im Rahmen der Register bereitgestellte Schnittstelle, im Wege des dafür eingerichteten Webservices oder im Wege der dafür eingerichteten Online-Eingabe-Maske erfolgen.
+Die Meldung kann per Upload von Dateien (XML) über die im Rahmen der Register bereitgestellte Schnittstelle oder im Wege des dafür eingerichteten Webservices erfolgen. Soweit eingerichtet, kann die Meldung auch im Wege einer Online-Eingabe-Maske erfolgen.
 
 Im Falle einer Meldung mittels Upload, einschließlich mittels Webservice, sind die für die Meldung der Begleitscheindaten am EDM-Portal (edm.gv.at) veröffentlichten Zuordnungstabellen / Referenzlisten zu verwenden. Zuordnungstabellen sind insbesondere für die Angabe von Abfallarten, Herkunftspersonenkreise, Transportarten, Abfallbewegungsarten, Adressangaben, Quantifizierungsarten und Begleitscheinarten veröffentlicht.
 
@@ -97,3 +97,7 @@ In Streckengeschäften ist für einen Übernehmer, dessen Standort nicht in tats
 Der Name des Transporteurs und dessen Sitzadresse sind anzugeben. Sofern vorhanden, kann anstatt des Namens und der Sitzadresse die Personen-GLN des Transporteurs angegeben werden.
 
 Wenn es sich um eine rechtliche Übergabe des Abfalls ohne Transport handelt, so ist als Angabe des Transporteurs die Wortfolge „kein Transport“ anzugeben.
+
+### e) POP-Abfall
+
+Wenn es sich um POP-Abfall handelt, ist am Anfang der Bemerkungen die Zeichenfolge „#POP#“ (ohne Anführungszeichen) anzugeben.
