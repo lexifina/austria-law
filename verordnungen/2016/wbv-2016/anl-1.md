@@ -64,9 +64,9 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img1is.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img2is.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img1is.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img2is.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img3is.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img4is.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img5is.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40247185/hauptdokument.img6is.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img3is.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img4is.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img5is.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img6is.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -444,17 +444,15 @@
 
 | Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des Berichtsjahres gemäß UHSBV |
 
-| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr entsprechende Jahr gemäß UHSBV |
+| Personal | Sämtliche Personen in den Verwendungen 11, 12, 14, 16, 21, 26 bis 28 und 81 bis 83 sowie 85 bis 88 gemäß Z 3.6 der Anlage 9 UHSBV |
 
-| Personal | Sämtliche Personen in den Verwendungen 11, 12, 14, 16, 21, 26 bis 28 und 81 bis 83 sowie 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
+| Zuordnung des Personals nach Fächergruppen | Zuordnung von Teilergebnissen der Wissensbilanz-Kennzahl 1.A.1 (Vollzeitäquivalente) zu den Fächergruppen gemäß Anlage 4 (Zuordnungstabelle ÖFOS 2012 – Fächergruppen), unabhängig davon, wie viel Zeit innerhalb der einzelnen Personalkategorien tatsächlich für Forschung und Entwicklung bzw. Entwicklung und Erschließung der Künste aufgewendet wird. Die Zuordnung der Personalkategorien zu den Fächergruppen erfolgt nach dem Überwiegensprinzip auf Basis der organisatorischen Zuordnung auf Institutsebene oder damit vergleichbaren Organisationseinheiten, unter Berücksichtigung von 70 vH Abschlägen für Krankenversorgung bei den Vollzeitäquivalenten des klinischen Bereichs. |
 
-| Zuordnung des Personals nach Fächergruppen | Zuordnung von Teilergebnissen der Wissensbilanz-Kennzahl 1.A.1 (Jahresvollzeitäquivalente und Vollzeitäquivalente) zu den Fächergruppen gemäß Anlage 4 (Zuordnungstabelle ÖFOS 2012 – Fächergruppen), unabhängig davon, wie viel Zeit innerhalb der einzelnen Personalkategorien tatsächlich für Forschung und Entwicklung bzw. Entwicklung und Erschließung der Künste aufgewendet wird. Die Zuordnung der Personalkategorien zu den Fächergruppen erfolgt nach dem Überwiegensprinzip auf Basis der organisatorischen Zuordnung auf Institutsebene oder damit vergleichbaren Organisationseinheiten, unter Berücksichtigung von 70 vH Abschlägen für Krankenversorgung bei den Vollzeitäquivalenten bzw. Jahresvollzeitäquivalenten des klinischen Bereichs. |
-
-| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV) – Äquivalente zu Professorinnen und Professoren (Verwendungen 14 und 82) – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter (Verwendungen 16, 21, 26 bis 28 und 83) – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) (Verwendung 83), die sich auf dem Karrierepfad in die Professorinnen- bzw. Professorenschaft befinden – darunter Universitätsassistentinnen und Universitätsassistenten (KV) auf Laufbahnstellen gemäß § 13b Abs. 3 UG (Verwendung 28), denen bereits eine Qualifizierungsvereinbarung angeboten wurde |
+| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV) – Äquivalente zu Professorinnen und Professoren (Verwendungen 14, 82 und 88) – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter (Verwendungen 16, 21, 26 bis 28 und 83) |
 
 | Geschlecht | – Frauen – Männer |
 
-| Zählkategorie | – Vollzeitäquivalente – Jahresvollzeitäquivalente |
+| Zählkategorie | – Vollzeitäquivalente |
 
 | Datenbedarfskennzahlen gemäß § 12 für Medizinische Universitäten bzw. Universitäten, an denen eine Medizinische Fakultät eingerichtet ist: |
 
