@@ -66,7 +66,7 @@ Erweiterungsstudien gemäß den §§ 54a, 54b und 54c UG werden in den Studienme
 
 - 3.5 SA – abgeschlossene Studien:
 
-| Definition: | sind alle ordentlichen Studien oder Universitätslehrgänge, die im betreffenden Studienjahr an dieser Universität abgeschlossen wurden und bei gemeinsam eingerichteten Studien jene abgeschlossenen Studien, bei denen der Verteilungsschlüssel größer als Null war. |
+| Definition: | sind alle ordentlichen Studien oder Universitätslehrgänge, die im betreffenden Studienjahr an dieser Universität abgeschlossen wurden (inkl. Zwischenabschlüsse in kombinierten Master- und Doktoratsstudien) und bei gemeinsam eingerichteten Studien jene abgeschlossenen Studien, bei denen der Verteilungsschlüssel größer als Null war. |
 
 | Kriterien: | – Ein ordentliches Studium oder ein Universitätslehrgang mit den Kennbuchstaben dieser Universität in der Studienkennung wurde durch erfolgreiche Ablegung aller im Curriculum vorgesehenen Prüfungen und positive Beurteilung vorgesehener wissenschaftlicher oder künstlerischer Arbeiten abgeschlossen, oder – ein ordentliches Studium mit den Kennbuchstaben einer Pädagogischen Hochschule oder Universität, mit der das Studium gemeinsam eingerichtet ist, wurde – sofern der Verteilungsschlüssel des gemeinsam eingerichteten Studiums größer als Null ist – durch erfolgreiche Ablegung aller im Curriculum vorgesehenen Prüfungen und positive Beurteilung vorgesehener wissenschaftlicher oder künstlerischer Arbeiten abgeschlossen. |
 

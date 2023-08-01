@@ -36,7 +36,7 @@
 
 | 1 | Universitätsabschluss mit Doktorats- oder PhD-Abschluss (als Zweit- oder Drittabschluss) |
 
-| 2 | Universitäts- oder Hochschulabschluss auf Diplom- oder Masterebene, Doktorat der Medizin (Human- und Zahnmedizin) sowie Doktorat aufgrund von Studienvorschriften aus der Zeit vor dem Inkrafttreten des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, oder Abschluss eines Universitätslehrganges oder Lehrganges universitären Charakters mit Mastergrad (§ 51 Abs. 2 Z 23 UG oder §§ 26 Abs. 1 und 28 Abs. 1 des Bundesgesetzes über die Studien an den Universitäten (Universitäts-Studiengesetz – UniStG), BGBl. I Nr. 48/1997) oder eines Lehrganges zur Weiterbildung (§ 9 Abs. 2 FHStG) mit Mastergrad |
+| 2 | Universitäts- oder Hochschulabschluss auf Diplom- oder Masterebene, Doktorat der Medizin (Human- und Zahnmedizin) sowie Doktorat aufgrund von Studienvorschriften aus der Zeit vor dem Inkrafttreten des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, oder Abschluss eines Universitätslehrganges oder Lehrganges universitären Charakters mit Mastergrad (§ 51 Abs. 2 Z 23 UG oder §§ 26 Abs. 1 und 28 Abs. 1 des Bundesgesetzes über die Studien an den Universitäten (Universitäts-Studiengesetz – UniStG), BGBl. I Nr. 48/1997) oder eines Hochschullehrganges (§ 9 FHG) mit Mastergrad |
 
 | 3 | Fachhochschulabschluss auf Diplom- oder Masterebene |
 
@@ -46,7 +46,7 @@
 
 | 6 | Diplom einer Akademie für Lehrerbildung, Akademie für Sozialarbeit, Medizinisch- technischen Akademie, Hebammenakademie, Militärakademie oder einer anderen anerkannten postsekundären Bildungseinrichtung |
 
-| 7 | anderer tertiärer Bildungsabschluss (Kolleg, Meisterprüfung, Universitätslehrgang oder Lehrgang gemäß § 14a Abs. 3 FHStG, mit dem kein akademischer Grad verbunden war) |
+| 7 | anderer tertiärer Bildungsabschluss (Kolleg, Meisterprüfung, Universitätslehrgang) oder Hochschullehrgang gemäß § 9 FHG, mit dem kein akademischer Grad verbunden war |
 
 | 8 | Reifeprüfung einer allgemein bildenden höheren Schule |
 
@@ -110,7 +110,7 @@
 
 | 6 | Leiter/in einer Organisationseinheit der postsekundären Bildungseinrichtung |
 
-| 7 | Mitglied des Entwicklungsteams (gemäß § 8 Abs. 4 FHStG) |
+| 7 | Mitglied des Entwicklungsteams (gemäß § 8 Abs. 4 FHG) |
 
 - 2.6 Funktion (Privathochschule):
 

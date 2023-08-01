@@ -95,3 +95,7 @@
 | 46 | Informationen zu Fehlermeldungen |
 
 | 47 | Mobilitätsbonus | 3.4.3 der Anlage 4 |
+
+| 48 | Schließungsgrund | 3.14 der Anlage 3 |
+
+Der Gesamtevidenz ist ausschließlich der Schließungsgrund „Mindeststudienleistung nicht erbracht (Code A)“ zu melden.

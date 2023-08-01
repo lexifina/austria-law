@@ -60,7 +60,7 @@
 
 - 3.4 Die Identifikationsnummer ist gemäß der vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten, österreichischen Schulendatei festzulegen.
 
-- 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich und „X“ für divers.
+- 3.5 Codierung nach § 13 Abs. 3.
 
 - 3.6 Das Geburtsjahr ist im Format „JJJJ“ anzugeben.
 

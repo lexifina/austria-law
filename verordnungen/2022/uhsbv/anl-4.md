@@ -4,7 +4,7 @@
 
 - 1.1 Datensätze über die Prüfungsaktivität, welche Stundenmengen abgelegter Prüfungen, Stundenmengen abgelegter Prüfungen mit positiver Beurteilung und Mengen von ECTS-Anrechnungspunkten enthalten, die den ordentlichen Studierenden auf Grund positiver Beurteilung von Prüfungen und von wissenschaftlichen oder künstlerischen Arbeiten zuerkannt wurden, Daten über die Prüfungsaktivität von ordentlichen Studierenden, welche keine Prüfungen abgelegt haben, und
 
-- 1.2 Datensätze über vollständig erfolgreich abgelegte Prüfungen, die ein ordentliches Studium, einen Studienabschnitt eines Diplomstudiums, einen Universitätslehrgang, einen Vorbereitungslehrgang oder einen Hochschullehrgang abschließen.
+- 1.2 Datensätze über vollständig erfolgreich abgelegte Prüfungen, die ein ordentliches Studium, einen Studienabschnitt eines Diplomstudiums, den Masterteil eines kombinierten Master- und Doktoratsstudiums, einen Universitätslehrgang, einen Vorbereitungslehrgang oder einen Hochschullehrgang abschließen.
 
 - 2. Aufbau der Datensätze:
 
@@ -110,7 +110,7 @@
 
 - 3.7 Bei kombinationspflichtigen Lehramtsstudien und kombinationspflichtigen Studien an Pädagogischen Hochschulen, die an zwei Universitäten bzw. zwei Pädagogischen Hochschulen betrieben werden, gilt für 3.5 und 3.6 die Einschränkung, dass für die Bildung des Prüfungsvektors und für die Besetzung der Felder 11 und 12 von jeder der beteiligten Universitäten bzw. Pädagogischen Hochschulen nur jenes Fach (und damit jene Position) heranzuziehen ist, das dem eigenen Studienangebot entspricht. Die Felder, die der anderen Universität bzw. Pädagogischen Hochschule zuzuordnen sind, bleiben grundsätzlich leer.
 
-- 3.8 Unter Berücksichtigung der Beziehung zwischen den Studienkennzahlen und den korrespondierenden Positionen im Prüfungsvektor ergibt sich für jeden Abschnittscode eindeutig die Position jenes Feldes, in welchem das Datum einer konkreten, das Studium oder einen Studienabschnitt abschließenden, Prüfung (Studienleistung) zu setzen ist. Die Datumsfelder der das Studium oder einen Studienabschnitt abschließenden Prüfungen (Studienleistungen) werden entsprechend dem Studienfortschritt besetzt, bis die Zulassung zu diesem Studium erloschen ist; Prüfungsdaten, die bereits in früheren Semestern zur Verfügung gestellt wurden, sind auch bei weiteren Meldungen in den Daten anzuführen. Für nicht kombinationspflichtige Studien gilt: ist die Position 5 im Prüfungsvektor besetzt, so ist das Datum in Feld 17 das Abschlussdatum des Studiums; ansonsten wird das Studium mit der Angabe des Datums in Feld 15 abgeschlossen.
+- 3.8 Unter Berücksichtigung der Beziehung zwischen den Studienkennzahlen und den korrespondierenden Positionen im Prüfungsvektor ergibt sich für jeden Abschnittscode eindeutig die Position jenes Feldes, in welchem das Datum einer konkreten, das Studium oder einen Studienabschnitt abschließenden, Prüfung (Studienleistung) zu setzen ist. Die Datumsfelder der das Studium oder einen Studienabschnitt abschließenden Prüfungen (Studienleistungen) werden entsprechend dem Studienfortschritt besetzt, bis die Zulassung zu diesem Studium erloschen ist; Datumsfelder im Falle von Diplomstudien mit mehr als einem Abschnitt, die bereits in früheren Semestern zur Verfügung gestellt wurden, sind auch bei weiteren Meldungen in den Daten anzuführen. Für nicht kombinationspflichtige Studien gilt: ist die Position 5 im Prüfungsvektor besetzt, so ist das Datum in Feld 17 das Abschlussdatum des Studiums; ansonsten wird das Studium mit der Angabe des Datums in Feld 15 abgeschlossen.
 
 - 3.9 Für die Felder 11 und 12 sind folgende Werte mit den angegebenen Bedeutungen vorgesehen, wobei bei den Codes R, W und S im Studienverlauf der jeweils höherwertige den niedriger wertigen überschreibt:
 
@@ -118,10 +118,16 @@
 
 | R | den 1. Studienabschnitt abschließende Prüfung eines ordentlichen Studiums mit Abschnitten (z. B. 1. Diplomprüfung) |
 
-| W | den 2. Studienabschnitt abschließende Prüfung eines ordentlichen Studiums mit drei Abschnitten (z.B. 2. Diplomprüfung) |
+| W | den 2. Studienabschnitt abschließende Prüfung eines ordentlichen Studiums mit drei Abschnitten (z. B. 2. Diplomprüfung) |
+
+| M | Masterprüfung in einem kombinierten Master- und Doktoratsstudium mit verpflichtender Masterarbeit |
+
+| N | Masterprüfung in einem kombinierten Master- und Doktoratsstudium mit optionaler Masterarbeit |
 
 | S | abschließende Prüfung (Studienleistung) eines ordentlichen Studiums, unabhängig von der Zahl der Abschnitte (letzte Diplomprüfung, Bachelor- oder Masterprüfung, Approbation der wissenschaftlichen/künstlerischen Abschlussarbeit) und eines Erweiterungsstudiums gemäß § 54c. UG |
 
 | P | (abschließendes) Rigorosum eines Doktoratsstudiums |
+
+| Q | (abschließendes) Rigorosum eines kombinierten Master- und Doktoratsstudiums |
 
 | U | Abschlussprüfung eines Universitäts-, Hochschul- oder Vorbereitungslehrganges, Abschluss eines Studiums für die Gleichwertigkeit, Abschluss eines Erweiterungsstudiums (nicht aber jene gemäß § 54c. UG) und Abschluss eines Masterstudiums für das Lehramt Sekundarstufe (Allgemeinbildung) in nur einem Unterrichtsfach |

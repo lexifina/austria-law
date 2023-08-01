@@ -164,6 +164,8 @@
 
 | Die Angabe einer Verwendung mit dem Zusatz „(KV)“ ist nur bei solchen Personen zulässig, die in die entsprechenden Verwendungsgruppen gemäß Kollektivvertrag für die Arbeitnehmer/innen der Universitäten eingereiht wurden. |
 
+| 88 | Assistenzprofessor/in (KV) (Karrierepfad gemäß § 99 Abs. 5 und 6 UG) |
+
 - 3.7 Funktion:
 
 | 1 | Rektor/in |

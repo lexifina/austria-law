@@ -8,9 +8,9 @@
 
 | 2 | Matrikelnummer |
 
-| 3 | Sozialversicherungsnummer/Ersatzkennzeichnung |
+| 3 | Sozialversicherungsnummer bzw. bereichsspezifisches Personenkennzeichen BF bzw. Ersatzkennzeichen |
 
-| 4 | bereichsspezifisches Personenkennzeichen BF |
+| 4 | vbPK-AS |
 
 | 5 | meldende Universität bzw. Pädagogische Hochschule bzw. Fachhochschule | codiert (§ 12) |
 

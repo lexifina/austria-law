@@ -8,7 +8,7 @@ Die Daten der Anlage 2 enthalten Studierendendaten der Fachhochschulen für die 
 
 - 2.1. FH-Studierenden-Personendaten
 
-Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien, auf außerordentliche Studierende von ordentlichen Studien (Besuch einzelner Lehrveranstaltungen) sowie auf außerordentliche Studierende von außerordentlichen Studien (Lehrgänge zur Weiterbildung). Die Datensätze umfassen auch jene Studierende, die ein im Ausland eingerichtetes Fachhochschul-Studium besuchen, welches mit einem österreichischen akademischen Grad abschließt (dislozierte Studierende).
+Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien, auf außerordentliche Studierende von außerordentlichen Studien (Hochschullehrgänge) sowie auf außerordentliche Studierende, die einzelne Lehrveranstaltungen besuchen. Die Datensätze umfassen auch jene Studierende, die ein im Ausland eingerichtetes Fachhochschul-Studium besuchen, welches mit einem österreichischen akademischen Grad abschließt (dislozierte Studierende).
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
@@ -18,11 +18,11 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 3 | Semesterkennzeichen | Jahreszahl (vierstellig) + S oder W |
 
-| 4 | Sozialversicherungsnummer |
+| 4 | Sozialversicherungsnummer bzw. bereichsspezifisches Personenkennzeichen BF |
 
 | 5 | Ersatzkennzeichen |
 
-| 6 | Bereichsspezifisches Personenkennzeichen bPK |
+| 6 | vbPK-AS |
 
 | 7 | Familienname | codiert nach BIS-SST, DVUH |
 
@@ -60,15 +60,15 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 24 | E-Mail-Adresse (privat) |
 
-Zu lfd. Nr. 4 und 5 (Sozialversicherungsnummer, Ersatzkennzeichen) sowie Nr. 7 und 8 (Familienname, Vorname): Die Erfassung dieser Daten erfolgt nur befristet, die Daten werden daher sechs Monate nach Erfassung in BIS gelöscht.
+Zu lfd. Nr. 4 und 5 (Sozialversicherungsnummer, Ersatzkennzeichen) sowie Nr. 7 und 8 (Familienname, Vorname): Die Erfassung dieser Daten erfolgt nur befristet, die Daten werden daher sieben Monate nach Erfassung in BIS gelöscht.
 
 Zu lfd. Nr. 15, 16 (Postleitzahl des Heimatortes, Bezeichnung des Heimatortes) sowie Nr. 19 und 20 (Postleitzahl der Zustelladresse, Ort der Zustelladresse): im Bereich der Applikation BIS ist bei österreichischen Adressen eine Eingabe gemäß Kodex Tabelle PLZ der Einrichtung Bundesanstalt „Statistik Österreich“ erforderlich; bei ausländischen Adressen sowie im Bereich des DVUH sind keine Vorgaben zu beachten (Freitext).
 
 - 2.2. FH-Studiendaten
 
-- 2.2.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende (Besuch einzelner Lehrveranstaltungen) von ordentlichen Studien
+- 2.2.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende, die einzelne Lehrveranstaltungen besuchen
 
-Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentliche Studierende von ordentlichen Studien (Besuch einzelner Lehrveranstaltungen von FH-Studiengängen).
+Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentliche Studierende, die einzelne Lehrveranstaltungen besuchen.
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
@@ -78,37 +78,47 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 3 | Semesterkennzeichen | Jahreszahl (vierstellig) + S oder W |
 
-| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
+| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
 
-| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
+| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
 
-| 6 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung | codiert gemäß § 13 Abs. 4 |
+| 6 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert gemäß § 13 Abs. 4 |
 
 | 7 | Beginndatum des Studiums | (JJJJMMTT) |
 
 | 8 | Beendigungsdatum des Studiums | (JJJJMMTT) |
 
-| 9 | Aufenthalt von | codiert nach BIS-SST, DVUH |
+| 9 | Aufenthalt von incomings/outgoings | codiert nach BIS-SST, DVUH |
 
-| 10 | Aufenthalt bis | codiert nach BIS-SST, DVUH |
+| 10 | Aufenthalt bis incomings/outgoings | codiert nach BIS-SST, DVUH |
 
 | 11 | Mobilitätsprogramm incomings/outgoings | codiert nach BIS-SST, DVUH |
 
-| 12 | Aufenthaltszweck | codiert nach BIS-SST, DVUH |
+| 12 | Aufenthaltszweck incomings/outgoings | codiert nach BIS-SST, DVUH |
 
-| 13 | Gastland | codiert gemäß § 13 Abs. 4 |
+| 13 | Gastland incomings/outgoings | codiert gemäß § 13 Abs. 4 |
 
-| 14 | erworbene ECTS-Anrechnungspunkte | codiert nach BIS-SST, DVUH |
+| 14 | Herkunftsland incomings/outgoings | codiert gemäß § 13 Abs. 4 |
 
-| 15 | angerechnete ECTS-Anrechnungspunkte | codiert nach BIS-SST, DVUH |
+| 15 | erworbene ECTS-Anrechnungspunkte incomings/outgoings | codiert nach BIS-SST, DVUH |
 
-| 16 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
+| 16 | angerechnete ECTS-Anrechnungspunkte incomings/outgoings | codiert nach BIS-SST, DVUH |
 
-| 17 | BIS-Meldedatum | codiert nach BIS-SST, DVUH |
+| 17 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
 
-Zu lfd. Nr. 4 (Zugangsvoraussetzung/Schulform): Ab dem Studienjahr 2023/24 kommt es aufgrund der Angleichung an die Codex-Tabelle der öffentlichen Universitäten zu einer Änderung der Codex-Tabelle der Fachhochschulen. 2.2.2. Studiendaten für außerordentliche FH-Studierende (Lehrgänge zur Weiterbildung) von außerordentlichen Studien
+| 18 | Meldedatum | codiert nach BIS-SST, DVUH |
 
-Die Datensätze beziehen sich auf außerordentliche Studierende von außerordentlichen Studien (Lehrgänge zur Weiterbildung).
+| 19 | Studienkennung der öffentlichen Universitäten bei gemeinsam eingerichteten Studien | codiert nach DVUH |
+
+| 20 | Meldestatus | codiert nach DVUH |
+
+| 21 | Unterbrechungsdatum des Studiums | codiert nach BIS-SST, DVUH |
+
+| 22 | Wiedereintrittsdatum ins Studium | codiert nach BIS-SST, DVUH |
+
+2.2.2. Studiendaten für außerordentliche FH-Studierende von außerordentlichen Studien (Hochschullehrgänge)
+
+Die Datensätze beziehen sich auf außerordentliche Studierende von außerordentlichen Studien (Hochschullehrgänge).
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
@@ -118,17 +128,23 @@ Die Datensätze beziehen sich auf außerordentliche Studierende von außerordent
 
 | 3 | Semesterkennzeichen | Jahreszahl (vierstellig) + S oder W |
 
-| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
+| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
 
-| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
+| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
 
-| 6 | Ausstellungsstaat der Urkunde | codiert nach § 13 Abs. 4 |
+| 6 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert nach § 13 Abs. 4 |
 
-| 7 | Beginndatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
+| 7 | Beginndatum des Hochschullehrganges | (JJJJMMTT) |
 
-| 8 | Beendigungsdatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
+| 8 | Beendigungsdatum des Hochschullehrganges | (JJJJMMTT) |
 
-| 9 | Studienkennzahl der öffentlichen Universitäten bei gemeinsam eingerichteten Studien | codiert nach DVUH |
+| 9 | Studienkennung der öffentlichen Universitäten bei gemeinsam eingerichteten Studien | codiert nach DVUH |
+
+| 10 | Meldedatum | codiert nach BIS-SST, DVUH |
+
+| 11 | Hochschullehrgangsnummer | codiert nach BIS-SST, DVUH |
+
+| 12 | Meldestatus | codiert nach DVUH |
 
 Zu lfd. Nr. 4 (Zugangsvoraussetzung/Schulform) und 5 (Datum der Erlangung der Zugangsvoraussetzung/Schulform): bis zum Studienjahr 2021/22 erfolgt die Eingabe gemäß BIS, ab dem Studienjahr 2022/23 gemäß DVUH.
 
@@ -136,7 +152,7 @@ Zu lfd. Nr. 4 (Zugangsvoraussetzung/Schulform) und 5 (Datum der Erlangung der Zu
 
 - 3.1. Studienbeitragsdaten
 
-Die nachfolgenden Daten werden von Fachhochschulen an den Datenverbund zum Zweck der Sicherstellung der Einhebung von Studierendenbeiträgen gemeldet. Es erfolgt keine Weitergabe der Daten an die Applikation BIS. Die Daten sind für alle ordentliche und außerordentliche FH-Studierenden mit Beitragspflicht anzuführen. Eine Beitragspflicht besteht bereits bei der Abführung des Studierendenbeitrages.
+Die nachfolgenden Daten werden von Fachhochschulen an den Datenverbund zum Zweck der Sicherstellung der Einhebung von Studierendenbeiträgen gemeldet. Es erfolgt keine Weitergabe der Daten an die Applikation BIS. Die Daten sind für alle ordentlichen und außerordentlichen FH-Studierenden mit Beitragspflicht anzuführen. Eine Beitragspflicht besteht bereits bei der Abführung des Studierendenbeitrages.
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
@@ -196,9 +212,9 @@ Zum Zweck der Bereitstellung von Daten für den Vollzug studienförderungsrechtl
 
 Die nachfolgenden Daten werden nur mittels Applikation BIS und nicht durch den Datenverbund der Universitäten und Hochschulen verarbeitet.
 
-- 4.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende (Besuch einzelner Lehrveranstaltungen) von ordentlichen Studiengängen
+- 4.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende, die einzelne Lehrveranstaltungen besuchen
 
-Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentlich Studierende von ordentlichen Studien (Besuch einzelner Lehrveranstaltungen).
+Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentlich Studierende, die einzelne Lehrveranstaltungen besuchen.
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
@@ -210,11 +226,11 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 4 | Personenkennzeichen | codiert nach BIS-SST |
 
-| 5 | Zugangsvoraussetzung Masterstudiengang | codiert nach BIS-SST, DVUH |
+| 5 | Zugangsvoraussetzung Master | codiert nach BIS-SST |
 
-| 6 | Datum der Erlangung der Zugangsvoraussetzung Masterstudiengang | codiert nach BIS-SST, DVUH |
+| 6 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert nach BIS-SST |
 
-| 7 | Ausstellungsstaat der Urkunden/Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
+| 7 | Ausstellungsstaat der Urkunden über die Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
 
 | 8 | Ausbildungssemester | codiert nach BIS-SST |
 
@@ -226,13 +242,13 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 12 | Förderrelevanz für das Bundesministerium | codiert nach BIS-SST |
 
-| 13 | Förderung des Auslandsaufenthaltes | codiert nach BIS-SST |
+| 13 | Förderung des Auslandsaufenthaltes outgoings | codiert nach BIS-SST |
 
 | 14 | Mobilitätsprogramm des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
 
 | 15 | Programmnummer des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
 
-| 16 | Studierender Typ im gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
+| 16 | Studierendentyp im gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
 
 | 17 | Partnerinstitution des gemeinsamen (einrichteten) Studiums | codiert nach BIS-SST |
 
@@ -240,38 +256,48 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 19 | Ausbildungssemester im gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
 
-| 20 | Partnerinstitution der incoming- und outgoing-Studierenden | codiert nach BIS-SST |
+| 20 | Beendigungsdatum des gemeinsam (eingerichteten) Studiums | codiert nach BIS SST |
 
-| 21 | BIS-Meldedatum | codiert nach BIS-SST |
+| 21 | Meldedatum | codiert nach BIS-SST |
 
 | 22 | Erhalterkennzahl | codiert nach BIS-SST |
 
-| 23 | duales Studium | codiert nach BIS-SST |
+| 23 | Duales Studium | codiert nach BIS-SST |
 
-Zu lfd. Nr. 5 (Zugangsvoraussetzung Masterstudiengang): Ab dem Studienjahr 2023/24 kommt es aufgrund der Angleichung an die Codex-Tabelle der öffentlichen Universitäten zu einer Änderung der Codex-Tabelle der Fachhochschulen.
+- 4.2. Studiendaten für außerordentliche FH-Studierende von Hochschullehrgängen
 
-- 4.2. Studiendaten für außerordentliche FH-Studierende (Lehrgänge zur Weiterbildung)
-
-Die Datensätze beziehen sich auf außerordentliche Studierende von außerordentlichen Studien (Lehrgänge zur Weiterbildung).
+Die Datensätze beziehen sich auf außerordentliche Studierende von Hochschullehrgängen
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
 | 1 | Meldedatum | 15.11.JJJJ und 15.04.JJJJ |
 
-| 2 | Erhalter-Kennzeichen (ErhKz) | codiert nach BIS-SST |
+| 2 | Erhalterkennzahl | codiert nach BIS-SST |
 
-| 3 | Lehrgangsnummer | codiert nach BIS-SST |
+| 3 | Hochschullehrgangsnummer | codiert nach BIS-SST |
 
 | 4 | Standort | codiert nach BIS-SST |
 
 | 5 | Personenkennzeichen | codiert nach BIS-SST |
 
-| 6 | Zugangsvoraussetzung Masterlehrgang | codiert nach BIS-SST, DVUH |
+| 6 | Zugangsvoraussetzung Master | codiert nach BIS-SST |
 
-| 7 | Datum der Erlangung der Zugangsvoraussetzung Masterlehrgang | codiert nach BIS-SST, DVUH |
+| 7 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert nach BIS-SST |
 
-| 8 | Ausstellungsstaat der Urkunde/Zugangsvoraussetzung Master | codiert gemäß § 13 Abs. 4 |
+| 8 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung Master | codiert gemäß § 13 Abs. 4 |
 
 | 9 | Studierendenstatus | codiert nach BIS-SST |
 
-Zu lfd. Nr. 6 (Zugangsvoraussetzung Masterlehrgang): Ab dem Studienjahr 2023/24 kommt es aufgrund der Angleichung an die Codex-Tabelle der öffentlichen Universitäten zu einer Änderung der Codex-Tabelle der Fachhochschulen.
+| 10 | Organisationsform | codiert nach BIS-SST |
+
+| 11 | Mobilitätsprogramm des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
+
+| 12 | Programmnummer des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
+
+| 13 | Studierendentyp im gemeinsamen eingerichteten Studium | codiert nach BIS-SST |
+
+| 14 | Partnerinstitution des gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
+
+| 15 | Studierendenstatus im gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
+
+| 16 | Beendigungsdatum des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |

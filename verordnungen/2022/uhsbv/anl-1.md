@@ -44,7 +44,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 
 | 4.4 | Notensystem und, wenn verfügbar, ECTS-Einstufungstabelle | Einzelnoten: – „sehr gut“ (1) – „gut“ (2) – „befriedigend“ (3) – „genügend“ (4) – „nicht genügend“ (5) Positive Leistung, wo keine genaue Differenzierung erfolgt: – „mit Erfolg teilgenommen“ Negative Leistung, wo keine genaue Differenzierung erfolgt: – „ohne Erfolg teilgenommen“ |
 
-| 4.5 | Gesamtbeurteilung der Qualifikation (in der Originalsprache) | „Mit Auszeichnung/gutem Erfolg bestanden“ bzw. „Bestanden“ auf der Basis der abschließenden, kommissionellen Prüfung bzw. „nicht zutreffend“ |
+| 4.5 | Gesamtbeurteilung der Qualifikation (in der Originalsprache) | „Mit Auszeichnung/gutem Erfolg bestanden“ bzw. „Bestanden“ auf der Basis der Gesamtnote bzw. „nicht zutreffend“ |
 
 | 5 | Angaben zur Berechtigung der Qualifikation |
 
@@ -112,7 +112,7 @@ This Diploma Supplement follows the model developed by the European Commission, 
 
 | 4.4 | Grading system and, if available, grade distribution table | Single grades: – „excellent“ (1) – „good“ (2) – „satisfactory“ (3) – „sufficient“ (4) – „insufficient“ (5) Positive achievement when a strict differentiation does not take place: – „successfully completed“ Negative achievement when a strict differentiation does not take place: – „unsuccessfully completed“ |
 
-| 4.5 | Overall classification of the qualification (in original language) | „Mit Auszeichnung/gutem Erfolg bestanden“ or, respectively, „Bestanden“, based on the final exam, or, respectively, „not applicable“ |
+| 4.5 | Overall classification of the qualification (in original language) | „Mit Auszeichnung/gutem Erfolg bestanden“ or, respectively, „Bestanden“, based on the overall grade, or, respectively, „not applicable“ |
 
 | 5 | Information on the function of the qualification |
 

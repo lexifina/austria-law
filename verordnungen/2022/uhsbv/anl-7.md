@@ -22,47 +22,49 @@
 
 | 9 | Bezeichnung des Heimatortes | codiert nach BIS-SST, DVUH |
 
-| 10 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
+| 10 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
 
-| 11 | Zugangsvoraussetzung (Master-Studiengang) | codiert nach BIS-SST, DVUH |
+| 11 | Zugangsvoraussetzung Master | codiert nach BIS-SST |
 
-| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
+| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
 
-| 13 | Datum der Erlangung der Zugangsvoraussetzung (Master-Studiengang) | codiert nach BIS-SST, DVUH |
+| 13 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert nach BIS-SST |
 
-| 14 | Ausstellungsstaat der Urkunde | codiert gemäß § 13 Abs. 4 |
+| 14 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert gemäß § 13 Abs. 4 |
 
-| 15 | Studiengang |
+| 15 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
 
-| 16 | Studiengangs Art |
+| 16 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
 
-| 17 | Standort | codiert nach BIS-SST |
+| 17 | Studiengangsart | codiert nach BIS-SST |
 
-| 18 | Organisationsform | codiert nach BIS-SST |
+| 18 | Standort | codiert nach BIS-SST |
 
-| 19 | Startsemester des Studiengangs |
+| 19 | Organisationsform | codiert nach BIS-SST |
 
-| 20 | Beginndatum des Studiums | (JJJJMMTT) |
+| 20 | Startsemester des Studiengangs |
 
-| 21 | Beendigungsdatum des Studiums | (JJJJMMTT) |
+| 21 | Beginndatum des Studiums | (JJJJMMTT) |
 
-| 22 | Ausbildungssemester | codiert nach BIS-SST |
+| 22 | Beendigungsdatum des Studiums | (JJJJMMTT) |
 
-| 23 | Studierendenstatus | codiert nach BIS-SST |
+| 23 | Ausbildungssemester | codiert nach BIS-SST |
 
-| 24 | Studienanfänger/in |
+| 24 | Studierendenstatus | codiert nach BIS-SST |
 
-| 25 | Berufstätigkeit | codiert nach BIS-SST |
+| 25 | Studienanfänger/in |
 
-| 26 | VonNachPersKZ | codiert nach BIS-SST |
+| 26 | Berufstätigkeit | codiert nach BIS-SST |
 
-- 2. Merkmale außerordentlicher Studien in Form von Lehrgängen zur Weiterbildung:
+| 27 | VonNachPersKZ | codiert nach BIS-SST |
+
+- 2. Merkmale außerordentlicher Studien in Form von Hochschullehrgängen:
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
 | 1 | Personenkennzeichen | codiert nach BIS-SST |
 
-| 2 | Matrikelnummer der/des Studierenden | Codiert gemäß § 4 |
+| 2 | Matrikelnummer der/des Studierenden | codiert gemäß § 4 |
 
 | 3 | Bereichsspezifisches Personenkennzeichen BF |
 
@@ -78,27 +80,31 @@
 
 | 9 | Bezeichnung des Heimatort | codiert nach BIS-SST, DVUH |
 
-| 10 | Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-VO, DVUH |
+| 10 | Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-SST |
 
-| 11 | Zugangsvoraussetzung (Masterlehrgang) | codiert gemäß BIS-VO, DVUH |
+| 11 | Zugangsvoraussetzung Master | codiert gemäß BIS-SST |
 
-| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-VO, DVUH |
+| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-SST |
 
-| 13 | Datum der Erlangung der Zugangsvoraussetzung (Masterlehrgang) | codiert gemäß BIS-SST, DVUH |
+| 13 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert gemäß BIS-SST |
 
-| 14 | Ausstellungsstaat der Urkunde | codiert gemäß § 13 Abs. 4 |
+| 14 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert gemäß § 13 Abs. 4 |
 
-| 15 | Beginndatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
+| 15 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
 
-| 16 | Beendigungsdatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
+| 16 | Beginndatum des Studiums | (JJJJMMTT) |
 
-| 17 | Studierendenstatus | codiert nach BIS-SST |
+| 17 | Beendigungsdatum des Studiums | (JJJJMMTT) |
 
-| 18 | Lehrgang |
+| 18 | Studierendenstatus | codiert nach BIS-SST |
 
-| 19 | Lehrgangs Art |
+| 19 | Hochschullehrgangsnummer | codiert nach BIS-SST |
 
-- 3. Merkmale außerordentlicher Studien in Form des Besuches einzelner Lehrveranstaltungen ordentlicher Studien:
+| 20 | Hochschullehrgangsart | codiert nach BIS-SST |
+
+| 21 | Organisationsform | codiert nach BIS-SST |
+
+- 3. Merkmale außerordentlicher Studien in Form des Besuches einzelner Lehrveranstaltungen:
 
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 
@@ -120,10 +126,12 @@
 
 | 9 | Bezeichnung des Heimatortes | codiert nach BIS-SST, DVUH |
 
-| 10 | Studiengang |
+| 10 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
 
 | 11 | Studierendenstatus | codiert nach BIS-SST |
 
 | 12 | Studienanfänger/in |
 
-| 13 | Mobilitätsprogramm incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 13 | Beginndatum Besuch einzelner Lehrveranstaltungen | codiert nach BIS-SST |
+
+| 14 | Beendigungsdatum Besuch einzelner Lehrveranstaltungen | codiert nach BIS-SST |
