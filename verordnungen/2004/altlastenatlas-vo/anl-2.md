@@ -480,7 +480,7 @@
 
 | ALTLAST K29: BBU Miniumfabrik Saag |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt Land Techelsberg am Wörther See Tibitsch (72185) 193, 196, 213/10, 216, 674/1, 1025/158, 1053 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Land Techelsberg am Wörther See Tibitsch (72185) 193, 196/1, 196/2, 213/10, 216, 674/1, 675, 989/1, 1022/1, 1025/158, 1053 |
 
 | Art der Altlast: | Altstandort |
 
@@ -489,6 +489,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| *) Mit der Verordnung BGBl. II Nr. 221/2023 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 196/1, 196/2, 675, 989/1, 1022/1 wurden ergänzt und die Grundstücksnummer 196 wurde gestrichen. |
 
 | ALTLAST K30: Deponie Kautscheleweg – Mageregger Straße |
 
@@ -549,3 +551,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
+
+| ALTLAST K34: Deponie Asbestschieferwerk Wietersdorfer |
+
+| Bezirk: | Sankt Veit an der Glan |
+
+| Gemeinde: | Klein St. Paul |
+
+| Katastralgemeinde: | Ober St. Paul (74121) |
+
+| Grundstücksnummern: | 30/2, 163/3 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.8.2023 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.8.2023 |

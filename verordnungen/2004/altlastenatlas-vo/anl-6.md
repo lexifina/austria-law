@@ -256,9 +256,9 @@
 
 | Datum der Altlastausweisung: | 27.5.1996 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+| Datum der Prioritätenklassifizierung: | 1.8.2023 |
 
 | ALTLAST ST18: Putzerei Scherf |
 
@@ -487,3 +487,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+
+| ALTLAST ST34: Schlackenhalde Blei-Silber-Hütte Deutschfeistritz |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Deutschfeistritz Deutschfeistritz (63002) .92/3, .92/5, .274, 741/6, 743/6, 743/8, 756/2, 757/1, 757/2, 794/1 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.8.2023 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.8.2023 |
