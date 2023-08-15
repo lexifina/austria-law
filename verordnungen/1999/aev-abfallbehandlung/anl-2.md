@@ -1,145 +1,103 @@
 ### Anlage B
 
-### Emissionsbegrenzungen gemäß § 1 Abs. 3
+## Abwässer aus der biologischen Abfallbehandlung
 
-| I) | II) |
+## Emissionsbegrenzungen gemäß § 1 Abs. 3
 
-| Anforderungen an | Anforderungen an |
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| Einleitungen in ein | Einleitungen in eine |
+| Allgemeine Parameter |
 
-| Fließgewässer | öffentliche Kanalisation |
+| Temperatur | 30°C | 35°C |
 
-| B 1 | Allgemeine Parameter |
+| Toxizität a) |
 
-| 1. | Temperatur | 30°C | 35°C |
+| Algentoxizität GA | 8 | b) |
 
-| 2. | Toxizität |
+| Bakterientoxizität GL | 4 | b) |
 
-| a) |
+| Daphnientoxizität GD | 4 | b) |
 
-| 2.1 | Algentoxizität GA | 8 | b) |
+| Fischeitoxizität GF,Ei | 2 | b) |
 
-| 2.2 | Bakterientoxizität GL | 4 | b) |
+| Abfiltrierbare Stoffe c) | 30 mg/L | 150 mg/L d) |
 
-| 2.3 | Daphnientoxizität GD | 4 | b) |
+| pH-Wert | 6,5–8,5 | 6,5–9,5 |
 
-| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
+| Anorganische Parameter |
 
-| 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
+| Arsen ber. als As | 0,1 mg/L e) | 0,1 mg/L e) |
 
-| c) | d) |
+| Blei ber. als Pb | 0,5 mg/L f) | 0,5 mg/L f) |
 
-| 4. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
+| Cadmium ber. als Cd | 0,1 mg/L g) | 0,1 mg/L g) |
 
-### B 2 Anorganische Parameter
+| Chrom – Gesamt ber. als Cr | 0,5 mg/L h) | 0,5 mg/L h) |
 
-| 8. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Kupfer ber. als Cu | 0,5 mg/L | 0,5 mg/L |
 
-| ber. als Pb |
+| Nickel ber. als Ni | 0,5 mg/L | 0,5 mg/L |
 
-| 9. | Cadmium | 0,1 mg/l | 0,1 mg/l |
+| Quecksilber ber. als Hg | 0,01 mg/L i) | 0,01 mg/L i) |
 
-| ber. als Cd |
+| Zink ber. als Zn | 2,0 mg/L j) | 2,0 mg/L j) |
 
-| 10. | Chrom – Gesamt | 0,5 mg/l | 0,5 mg/l |
+| Ammonium ber. als N | 5,0 mg/L k) | l) |
 
-| ber. als Cr |
+| Gesamter gebundener Stickstoff TNb ber. als N m) | k) n) o) | l) |
 
-| 14. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Chlorid ber. als Cl | durch Toxizität begrenzt | – |
 
-| ber. als Cu |
+| Phosphor – Gesamt ber. als P | 1,0 mg/L | – |
 
-| 15. | Nickel | 0,5 mg/l | 0,5 mg/l |
+| Sulfid ber. als S | 0,1 mg/L | 1,0 mg/L |
 
-| ber. als Ni |
+| Organische Parameter |
 
-| 16. | Quecksilber | 0,01 mg/l | 0,01 mg/l |
+| Gesamter org. geb. Kohlenstoff (TOC) ber. als C | 40 mg/L o) p) | – |
 
-| ber. als Hg |
+| Chemischer Sauerstoffbedarf (CSB) ber. als O2 | 120 mg/L q) r) |
 
-| 18. | Zink | 2,0 mg/l | 2,0 mg/l |
+| Biochemischer Sauerstoffbedarf (BSB5) ber. als O2 | 25 mg/L | – |
 
-| ber. als Zn |
+| Adsorbierbare org. geb. Halogene (AOX) ber. als Cl | 0,5 mg/L | 0,5 mg/L |
 
-| 21. | Ammonium | 5,0 mg/l | f) |
+| Kohlenwasserstoff-Index | 10 mg/L | 20 mg/L |
 
-| ber. als N | e) |
+| Summe der flüchtigen aromat. Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE) | 0,1 mg/L | 0,1 mg/L |
 
-| 22. | Chlorid | durch Parameter | – |
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers geschädigt werden kann. Der Parameter Fischeitoxizität ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-| ber. als Cl | Nr. 2 begrenzt |
-
-| 25. | Gesamter geb. | h) | – |
-
-| Stickstoff TNb |
-
-| ber. als N |
-
-| g) |
-
-| 27. | Phosphor – Gesamt | 1,0 mg/l | – |
-
-| ber. als P |
-
-| 29. | Sulfid | 0,1 mg/l | 1,0 mg/l |
-
-| ber. als S |
-
-### B 3 Organische Parameter
-
-| 31. | Gesamter org. geb. | 40 mg/l | – |
-
-| Kohlenstoff TOC | i) |
-
-| ber. als C |
-
-| 32. | Chemischer | 120 mg/l | – |
-
-| Sauerstoffbedarf CSB | j) |
-
-| ber. als O2 |
-
-| 33. | Biochemischer | 25 mg/l | – |
-
-| Sauerstoffbedarf BSB5 |
-
-| ber. als O2 |
-
-| 34. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
-
-| geb. Halogene AOX |
-
-| ber. als Cl |
-
-| 36. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
-
-| 40. | Summe der flüchtigen | 0,1 mg/l | 0,1 mg/l |
-
-| aromat. Kohlenwasserstoffe |
-
-| Benzol, Toluol, Xylole |
-
-| und Ethylbenzol |
-
-| BTXE |
-
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 3 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischeitoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
-
-- b) Eine Abwassereinleitung gemäß § 1 Abs. 3 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
+- b) Eine Abwassereinleitung darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 3 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
+- d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen auf Grund einer Einleitung kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 
-- e) Die Emissionsbegrenzung ist nur bei einer Abwassertemperatur größer 12°C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12°C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert nicht größer ist als 12°C.
+- e) Für IE-Richtlinien-Anlagen gilt eine Emissionsbegrenzung von 0,05 mg/L.
 
-- f) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- f) Für IE-Richtlinien-Anlagen gilt eine Emissionsbegrenzung von 0,1 mg/L.
 
-- g) Summe aus Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
+- g) Für IE-Richtlinien-Anlagen gilt eine Emissionsbegrenzung von 0,05 mg/L.
 
-- h) Liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tageszulauffracht des ungereinigten Abwassers von größer als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestabbauleistung). Die Mindestabbauleistung bezieht sich auf das Verhältnis der Tagesfrachten für TNb im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+- h) Für IE-Richtlinien-Anlagen gilt eine Emissionsbegrenzung von 0,15 mg/L.
 
-- i) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 400 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung der biologischen Stufe der Abwasserreinigungsanlage von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+- i) Für IE-Richtlinien-Anlagen gilt eine Emissionsbegrenzung von 0,005 mg/L.
 
-- j) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 1 200 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung der biologischen Stufe der Abwasserreinigungsanlage von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+- j) Für IE-Richtlinien-Anlagen gilt eine Emissionsbegrenzung von 1,0 mg/L.
+
+- k) Die Emissionsbegrenzung ist nur bei einer Abwassertemperatur größer 12°C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12°C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Messwert nicht größer ist als 12°C.
+
+- l) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+
+- m) Summe aus Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
+
+- n) Bei Anlagen, die nicht IE-Richtlinien-Anlagen sind, ist wenn der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tageszulauffracht des ungereinigten Abwassers von größer als 150 kg BSB5 zugrunde liegt, eine der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestabbauleistung). Die Mindestabbauleistung bezieht sich auf das Verhältnis der Tagesfrachten für TNb im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+
+- o) Für IE-Richtlinien-Anlagen gilt eine Emissionsbegrenzung von 25,0 mg/L.
+
+- p) Bei Anlagen, die nicht IE-Richtlinien-Anlagen sind, ist bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 400 mg/L (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung der biologischen Stufe der Abwasserreinigungsanlage von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+
+- q) Die Emissionsbegrenzung kann im Einzelfall bei IE-Richtlinien-Anlagen höher festgelegt werden, wenn die Eliminationsrate ≥ 95 % im Jahresschnitt beträgt und der Abfallinput folgende Eigenschaften aufweist: TOC 2 g/L (bzw. CSB 6 g/l) im Tagesschnitt und mit einem hohen Anteil an schwer abbaubaren organischen¬ Verbindungen; oder bei hohen Chloridkonzentrationen (zB über 5 g/L im Abfallinput).
+
+- r) Bei Anlagen, die nicht IE-Richtlinien-Anlagen sind, ist bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 1 200 mg/L (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung der biologischen Stufe der Abwasserreinigungsanlage von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
