@@ -1,0 +1,5 @@
+### Anlage A1a
+
+### ZWEISPRACHIGE EINJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE
+
+(Anm.: Anlage A1a als PDF dokumentiert)

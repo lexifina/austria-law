@@ -40,13 +40,11 @@
 
 | 4.2 | Schnittkonstruktion und Modellgestaltung2 | 5 | 3 | 3 | 3 | 14 | II |
 
-| 4.3 | Fertigungsverfahren, Verarbeitungstechnik und Experimentelles Design | 17 | 15 | 18 | 19 | 69 | IV |
+| 4.3 | Fertigungsverfahren, Verarbeitungstechnik und Experimentelles Design | 17 | 17 | 18 | 19 | 71 | IV |
 
 | 5. | Kommunikation |
 
 | 5.1 | Fachsprache der Mode – Lebende Fremdsprache | 1 | 1 | 0 | 0 | 2 | I |
-
-| 5.2 | Officemanagement | 0 | 2 | 0 | 0 | 2 | III |
 
 | Gesamtwochenstundenanzahl | 38 | 38 | 38 | 37 | 151 |
 
@@ -154,13 +152,7 @@ Die Studierenden
 
 - – verfügen im Sinne der Beschäftigungsfähigkeit (Employability) über berufsspezifische Sprach- und Sachkompetenzen für die Bewältigung von Routinesituationen;
 
-- – können Informationen gliedern und wiedergeben;
-
-- – können theoretisches Fachwissen in die Praxis umsetzen, weiterentwickeln und ihre Kenntnisse und Fertigkeiten vernetzt einsetzen.
-
-- – können Informations- und Kommunikationsmedien kritisch bewerten, selbstständig nutzen und situationsgerecht einsetzen;
-
-- – können bewusst mit Medien umgehen;
+- – können Informationen gliedern und wiedergeben.
 
 ### III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
@@ -1893,50 +1885,6 @@ zB einfache Handelskorrespondenz und Telefonate (Anfragen, Beantwortung von Anfr
 Mündliche und schriftliche Präsentation:
 
 zB Informationsgespräch, Stilberatungsgespräch, Kommunikationssituationen bei Veranstaltungen wie Modemessen, Moderation von Veranstaltungen wie Modeschauen, Kollektionspräsentation, Beschreibung von Arbeitsabläufen; Broschüre, Flugblatt, Presseaussendung, Bericht.
-
-### 5.2 OFFICEMANAGEMENT
-
-2. Semester:
-
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden können
-
-- – die Grundbestandteile der Computerhardware und des Betriebssystems beschreiben;
-
-- – Dateien lokal und online verwalten;
-
-- – freigegebene Netzwerkressourcen nutzen;
-
-- – Daten in einem vorgegeben Zeitrahmen erfassen und bearbeiten;
-
-- – Schriftstücke unter Berücksichtigung der ÖNORM erstellen, formatieren und korrigieren;
-
-- – Bilder in Dokumente einbinden und mit den vorhandenen Tools bearbeiten;
-
-- – Webseiten aufrufen und die Informationen filtern und nutzen;
-
-- – gezielt recherchieren, Inhalte drucken, herunterladen und speichern;
-
-- – Dateien komprimieren und hochladen;
-
-- – online kommunizieren;
-
-- – die Grundzüge des Urheberrechts erläutern;
-
-- – einfache Präsentationen erstellen.
-
-### Lehrstoff:
-
-Hardware, Betriebssysteme und Arbeiten im Netzwerk.
-
-Textverarbeitung (Grundlagen der Textverarbeitung, Richtlinien und Normen, Schriftstücke, aktuelle Eingabesysteme).
-
-Einfache Präsentationen.
-
-Internet, Internetdienste und kollaborative Techniken.
-
-Gesetzliche Bestimmungen (Grundzüge des Urheberrechts).
 
 ### B. Pflichtpraktikum
 

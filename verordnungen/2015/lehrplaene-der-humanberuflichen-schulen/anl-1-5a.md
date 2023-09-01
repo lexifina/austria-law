@@ -1,0 +1,5 @@
+### Anlage A5a
+
+### ZWEISPRACHIGE HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE
+
+(Anm.: Anlage A5a als PDF dokumentiert)
