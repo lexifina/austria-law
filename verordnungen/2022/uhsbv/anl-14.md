@@ -1,5 +1,3 @@
-### Anlage 14 zu § 26 Abs. 1 und 2 UHStat 1
-
-### Erhebung bei Studienbeginn
+### UHStat 1 Erhebung bei der Anmeldung zu einem Studium oder bei Studienbeginn
 
 (Anm.: Anlage 14 als PDF dokumentiert)
