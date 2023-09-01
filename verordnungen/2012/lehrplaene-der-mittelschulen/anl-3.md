@@ -1,8 +1,6 @@
 ### Anlage 3
 
-## LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG
-
-## (SPORTMITTELSCHULE)
+## LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG (SONDERFORM SPORTMITTELSCHULE)
 
 ## ERSTER TEIL
 
@@ -12,167 +10,211 @@ Siehe Anlage 1.
 
 ## ZWEITER TEIL
 
-## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## KOMPETENZORIENTIERUNG
 
 Siehe Anlage 1.
 
 ## DRITTER TEIL
 
-## SCHUL- UND UNTERRICHTSPLANUNG
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Siehe Anlage 1.
 
 ## VIERTER TEIL
 
+## ÜBERGREIFENDE THEMEN
+
+Siehe Anlage 1.
+
+## FÜNFTER TEIL
+
+## ORGANISATORISCHER RAHMEN
+
+Siehe Anlage 1.
+
+## SECHSTER TEIL
+
 ## STUNDENTAFELN
 
-- 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+| Pflichtgegenstände1 | Klassen und Wochenstunden | Summe |
 
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
-| Deutsch | 11-22 |
+| Sprachen |
 
-| Lebende Fremdsprache | 10-20 |
+| Deutsch | mind. 15 |
 
-| Geschichte und Sozialkunde/Politische Bildung | 4-10 |
+| Lebende Fremdsprache | mind. 12 |
 
-| Geographie und Wirtschaftskunde | 5-12 |
+| Zweite lebende Fremdsprache | -2 |
 
-| Mathematik | 10-20 |
+| Mathematik und Naturwissenschaften |
 
-| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
+| Mathematik | mind. 14 |
 
-| Biologie und Umweltkunde | 5,5-12 |
+| Geometrisches Zeichnen | -3 |
 
-| Chemie | 1,5-4 |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mind. 4 |
 
-| Physik | 3,5-10 |
+| Chemie | mind. 2 |
 
-| Musikerziehung | 5- 10 |
+| Physik | mind. 4 |
 
-| Bildnerische Erziehung | 5,5-12 |
+| Biologie und Umweltbildung | mind. 6 |
 
-| Technisches und textiles Werken | 5,5-12 |
+| Wirtschaft und Gesellschaft |
 
-| Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) | 28-30 |
+| Geschichte und Politische Bildung | mind. 5 |
 
-| Ernährung und Haushalt | 1-4 |
+| Geografie und wirtschaftliche Bildung | mind. 6 |
 
-| Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+| Musik, Kunst und Kreativität |
 
-| Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
+| Musik | mind. 5 |
 
-| Gesamtwochenstundenzahl | 30-34 | 31-35 | 32-36 | 33-37 | 131-135 |
+| Kunst und Gestaltung | mind. 6 |
 
-Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
+| Technik und Design | mind. 6 |
 
-_________________________
+| Gesundheit und Bewegung |
 
-- *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
+| Bewegung und Sport | mind. 28 |
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
+| Ernährung und Haushalt | mind. 1 |
 
-- *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
+| Verbindliche Übungen |
 
-(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
+| Bildungs- und Berufsorientierung | mind. 24 |
 
-(Anm.: Fußnote *5) aufgehoben durch Art. 1 Z 32, BGBl. II Nr. 267/2022)
+| Sonstige verbindliche Übungen | -5 |
 
-- 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+| Schulautonome Schwerpunktsetzung6 |
+
+| Gesamtwochenstundenzahl | 131-135 |
+
+Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
+
+Wie Anlage 1.
+
+____________________________
+
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
+
+2 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens 6 Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden.
+
+3 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens 2 Wochenstunden zu dotieren.
+
+4 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+
+5 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+
+6 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
+| Pflichtgegenstände | Klassen und Wochenstunden1 | Summe |
 
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
+
+| Sprachen |
 
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Mathematik und Naturwissenschaften |
 
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 1 | 6 |
-
-| Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Mathematik | 4 | 4 | 4 | 3 | 153 |
 
 | Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 
-| Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
 
-| Physik | - | 1 | 2 | 2 | 5 |
+| Biologie und Umweltbildung | 2 | 2 | 2 | 2 | 8 |
 
-| Musikerziehung | 2 | 1 | 1 | 1 | 5 |
+| Wirtschaft und Gesellschaft |
 
-| Bildnerische Erziehung | 2 | 2 | 1 | 2 | 7 |
+| Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 |
 
-| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
+| Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 1 | 6 |
 
-| Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) | 8 | 7 | 7 | 7 | 29 |
+| Musik, Kunst und Kreativität |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Musik | 2 | 1 | 1 | 1 | 5 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Kunst und Gestaltung | 2 | 2 | 1 | 2 | 7 |
 
-| Gesamtwochenstundenzahl | 33 | 34 | 34 | 34 | 135 |
+| Technik und Design | 2 | 2 | 2 | 2 | 8 |
 
-Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
+| Gesundheit und Bewegung |
 
-___________________________
+| Bewegung und Sport | 8 | 7 | 7 | 7 | 29 |
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
+| Verbindliche Übung |
 
-- *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x2 |
 
-(Anm.: Fußnote *7) aufgehoben durch Art. 1 Z 35, BGBl. II Nr. 267/2022)
+| Gesamtwochenstundenzahl | 33 | 34 | 33-34 | 34-35 | 135 |
 
-___________________________________
+Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
 
-- 3. Stundentafel der Deutschförderklassen
+Wie Anlage 1.
+
+______________________________
+
+1 In den Pflichtgegenständen Geografie und wirtschaftliche Bildung, Musik sowie Kunst und Gestaltung weicht die Summe der Wochenstunden von Anlage 1, sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
+
+2 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
+
+3 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+
+### 3. Stundentafel der Deutschförderklassen
 
 Pflichtgegenstände und verbindliche Übungen:
 
 | Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
 
-| Deutsch in der Deutschförderklasse | 20 |
+| Deutsch der Deutschförderklasse | 20 |
 
 | Religion | 2 |
 
-| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
+| Weitere Pflichtgegenstände und verbindliche Übungen1 | x2 |
 
-| Gesamtwochenstundenzahl | x*3) |
+| Gesamtwochenstundenzahl | x3 |
 
-Freigegenstände und unverbindliche Übungen:
+### Freigegenstände und unverbindliche Übungen:
 
-Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f )
+Wie Stundentafel der Mittelschule (Anlage 1, sechster Teil, Ziffer 2 lit. f).
 
-_________________________
+_____________________________
 
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Sportmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafel der Sportmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
-*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Sportmittelschule.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Sportmittelschule.
 
-## FÜNFTER TEIL
+## SIEBENTER TEIL
 
 ## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
 
-## SECHSTER TEIL
+## ACHTER TEIL
 
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
@@ -182,139 +224,477 @@ Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport).
 
 Der Lehrplan für den Pflichtgegenstand Bewegung und Sport lautet:
 
-## BEWEGUNG UND SPORT
+## BEWEGUNG UND SPORT FÜR SCHULEN UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
 
-Der Unterrichtsgegenstand Bewegung und Sport soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen:
+Der Bewegungs- und Sportunterricht hat die Aufgabe, dass Schülerinnen und Schüler umfassende bewegungs- und sportbezogene Handlungskompetenzen (Fach-, Methoden-, Sozial- und Selbstkompetenz), ein individuelles Bewegungs- und Sportverständnis sowie eine grundlegende Bewegungsbereitschaft für ein achtsames, verantwortliches und selbstbestimmtes sportliches Handeln erwerben.1
 
-vielseitiges Bewegungskönnen und vielfältige Bewegungserfahrung aber auch schwerpunktmäßige Spezialisierung; verantwortungsbewusstes Bewegungshandeln; handlungsleitendes und wertbezogenes Wissen; Wahrnehmungsfähigkeit für den eigenen Körper und das eigene Bewegungsverhalten; Selbstvertrauen; Entfaltung von Leistungsbereitschaft, Spielgesinnung, Kreativität, Bewegungsfreude und Gesundheitsbewusstsein; Umgehen mit Geschlechterrollen im Sport und Berücksichtigung geschlechtsspezifischer Interessen und Bedürfnisse; partnerschaftliches Handeln; Übernehmen von Aufgaben;
+Der Unterricht ist von folgenden Absichten geprägt:
 
-Teamfähigkeit; Durchsetzungsvermögen unter Beachtung fairen Handelns; Regelbewusstsein und interkulturelles Verständnis;
+- – Erweiterung von Bewegungserfahrungen auf der Basis einer breiten koordinativen und konditionellen Grundlagenschulung um ein umfassendes Körperkonzept und Körperbewusstsein zu entwickeln;
 
-Bereitschaft und Fähigkeit (auch über die Schule und Schulzeit hinaus), Spiel, Sport und Bewegung für andere anzuregen, zu organisieren und zu leiten.
+- – Erlernen von grundlegenden Bewegungsformen und Sportarten mit dem Ziel der Aneignung von Fertigkeiten und Wissen – unter Berücksichtigung von Aspekten wie Sicherheit, Gesundheit und selbstverantwortlichem Handeln;
 
-Im Mittelpunkt stehen:
+- – Übernahme von vorgegebenen und Entwicklung von persönlichen Zielvorstellungen sowie Ausbildung entsprechender Handlungsbereitschaft;2
 
-- – Erfahren von bewegungsreicher, freuderfüllter und leistungsbetonter motorischer Aktivität mit aktuell und langfristig entwicklungsfördernder Wirkung.
+- – reflexive Auseinandersetzung mit bewegungs- und sportbezogenen Lernanlässen;
 
-- – Entfaltung von Freude an der Bewegung. Entwicklung von anspruchsvollem Bewegungskönnen, eines – vor allem an einer individuellen Steigerung orientierten – Leistungsvermögens und der Fähigkeit zum Spielen und Gestalten.
+- – Entwicklung und Reflexion von Leistungsbereitschaft, Leistungsrealisierung und wettkampforientiertem Sporttreiben;
 
-- – Aufbau einer bewegungsorientierten, gesundheitsbewussten und gegenüber der Umwelt und Mitwelt verantwortlichen Lebensführung sowie einer lebenslangen Bewegungsbereitschaft.
+- – Motivation und Freude an Bewegung, Spiel und Sport erfahren;
 
-Die Ziele sind:
+- – Bereitschaften und Fähigkeiten entwickeln (auch über die Schulzeit hinaus) Spiel, Sport und Bewegung für sich und andere anzuregen, zu organisieren und zu leiten;
 
-- – Ausbildung, Verbesserung und zielorientierte Weiterentwicklung der konditionellen und koordinativen Grundlagen; Anstreben einer möglichst hohen individuellen Leistungsfähigkeit; Entwickeln des Leistungswillens durch Bewusstmachen des Wertes der motorischen Leistungsfähigkeit im Hinblick auf die Zielsetzung der Sonderform; Wissen um die Zusammenhänge von Training und Leistung und des sportlichen Handlungsgeschehens.
+- – Kooperation mit und Hinführen zu außerschulischen Sporteinrichtungen (Sportvereine, Sportverbände, ...) zur Vertiefung des Sportartenkönnens sowie Kennenlernen von Funktionen (zB Übungsleiter und Übungsleiterin, Trainer und Trainerin, Funktionär und Funktionärin) als zukünftige Arbeitsmöglichkeiten im Sportvereins- bzw. verbandswesen;
 
-- – Erwerb eines grundlegenden und vielseitigen Bewegungskönnens und Entdecken von Vorlieben für bestimmte Bewegungsformen und deren Einbeziehung in den persönlichen Lebensstil.
+- – Hinterfragen der gesellschaftlichen Bedingungen von Bewegung und Sport in ihrer Genese (ua. kulturhistorischer Ursprung bestimmter Sportarten und damit verbundene implizite Wirkungen)8, ihrem Geltungsanspruch (ua. Bedeutung von Gesundheit, Instrumentalisierungsdebatte) und der Bedeutung für die Gesellschaft sowie Diskussion von ethischen Implikationen (ua. Verletzungsrisiko, ökologischer Impact von Sport).7
 
-- – Vielfältige Körper- und Bewegungserfahrungen in unterschiedlichen Situationen und Räumen; besonders auch in erlebnishaften und naturnahen Bewegungstätigkeiten.
+Auf der Basis dieser Zielvorstellungen sollen Schülerinnen und Schüler die Bedeutung von Bewegung und Sport vor dem Hintergrund ihrer Lebensentwürfe (Bewegung und Sporttreiben für sich, im sozialen Umfeld, im Verein und in der Familie) prüfen und weiterentwickeln.
 
-- – Entwickeln eines möglichst hohen Leistungsniveaus in mehreren sportlichen Bereichen. Eine erweiternde Schwerpunktsetzung ist in einem solchen Ausmaß vorzusehen, dass mindestens eine Sportart wettkampfmäßig betrieben werden kann.
+### Didaktische Grundsätze (1. bis 4. Klasse):
 
-- – Integration der Schülerinnen und Schüler in Sporteinrichtungen (zB der Vereine, Verbände, Einrichtungen von Gemeinden) und Bekanntmachen mit sportbezogenen Berufen, um aufzuzeigen, wie Sportarten (auch wettkampfmäßig) auch über die Schulzeit hinaus ausgeübt werden können und wie man dem Sport in einem Beruf oder in einer Funktion verbunden bleiben kann.
+In den Kompetenzbereichen des Jahrgangs für Schulen unter besonderer Berücksichtigung der sportlichen Ausbildung werden jeweils jene Kompetenzziele beschrieben, deren Entwicklung bis zu einer bestimmten Klasse abgeschlossen sein soll. Für die Kompetenzentwicklung der Schülerinnen und Schüler und die Sicherung des Lernerfolges sind daher nachfolgende Hinweise für die Lern- und Aufgabenkultur bedeutsam:
 
-- – Befähigung zum Bewegungshandeln sowohl in Kooperation als auch insbesondere in Konkurrenz und Befähigung zum Umgehen mit Konflikten.
+- – Setzen von lernwirksamen Entwicklungsreizen auf physischer, psychischer, sozialer und kognitiver Ebene;
 
-- – Kritisch-konstruktive Auseinandersetzung (Handeln und Wissen) mit Phänomenen der Bewegungskultur, besonders mit solchen der jeweiligen Trendsportarten, sowie mit Normen und Werten des Sports.
+- – systematisches Erlernen, Üben, Variieren und Verbessern sowohl im Rahmen von offenen (ua. erfahrungsorientierten, kooperativen, spielerischen und projektorientierten) Lernangeboten und -formen mit selbstständigen Erarbeitungsphasen als auch in geschlossenen, instruktiven Vermittlungsformen (ua. Übungsreihen);
 
-Beitrag zu den Aufgabenbereichen der Schule:
+- – Einbeziehung und Nutzung relevanter Lernunterlagen sowie von persönlichen Aufzeichnungen der Schülerinnen und Schüler (Sammelmappe);
 
-Vielfältige Bewegungserfahrungen sollen den Aufbau der eigenen Persönlichkeit und neben dem individuellen Engagement auch das Übernehmen von Verantwortung im Team und Anstreben bedeutender Ziele in der Gemeinschaft widerspiegeln. Ein sinnerfülltes Leben soll kennengelernt werden, sowie Werte und Normen im Bereich Sport, die zu ethischem Handeln führen. Im Wettkampfsport sollen die Wertekonflikte zwischen Erfolg und Fairness sowie Konkurrenz und Solidarität sportpädagogisch gestaltet werden. Vor dem Hintergrund des medial dargebotenen Hochleistungssports sollen die Schülerinnen und Schüler lernen, dass sportmoralisches Handeln vom unaufgebbaren Wert der Personen- und Menschenwürde gefordert wird.
+- – Einbeziehung der Schülerinnen und Schüler in die an Lernzielen sowie am Bildungsgehalt orientierte Unterrichtsgestaltung2 (ua. Planung, Gestaltung und Reflexion des Unterrichts, auch in Fragen der Trainingsgestaltung);
 
-Beiträge zu den Bildungsbereichen:
+- – Abstimmung der Sozialformen auf das jeweilige Kompetenzziel;
 
-Die Anliegen der nachstehenden Bildungsbereiche können Schülerinnen und Schülern durch die Bewegungserziehung besonders erfahrbar gemacht werden:
+- – Vermittlung kognitiver Grundlagen zur Leistungsverbesserung10;
 
-Sprache und Kommunikation:
+- – Analyse der Strukturen von erworbenen Fertigkeiten, um diese in unterschiedlichen Bewegungskontexten nutzen zu können (Transfer);
 
-Die Besonderheiten der „Sportsprache“ (schriftlich, mündlich) als Mittel der Verständigung in Bewegung, Sport und Spiel; Körpersprache als nonverbale Kommunikation.
+- – Einsatz unterschiedlicher Aufgabenformate zum Erwerb von Kompetenzen und zur Erhebung des Kompetenzstands sowie zur Leistungsfeststellung;
 
-Mensch und Gesellschaft:
+- – Einsatz gezielter Aufgabenstellungen, um Bewegen und Sport außerhalb des Sportunterrichts anzuregen (Hausaufgaben).1
 
-Durch gezielte Strukturierung und Intervention können Prozesse zur Kooperation und Teamfähigkeit in Gang gesetzt, sozial bzw. motorisch Schwache integriert, das Selbstwertgefühl Einzelner gehoben und Schülerinnen und Schüler an Grenzsituationen herangeführt werden.
+### Schulorganisatorische Hinweise:
 
-Der Unterrichtsgegenstand kann sehr gut dazu beitragen, Problemlösungsverhalten und Konfliktlösungsstrategien zu vermitteln.
+- – Im Rahmen von Schulveranstaltungen soll ein vertiefender Kompetenzerwerb gezielt und inhaltsbezogen erfolgen;
 
-Er kann dazu beitragen, Selbstständigkeit und ein angemessenes Selbstwertgefühl zu erreichen und die Bereitschaft zu entwickeln, Verantwortung zu übernehmen.
+- – Zur Unterstützung und Erweiterung des Kompetenzerwerbs sind Erfahrungen aus der Teilnahme an Sportfesten und Schulwettkämpfen hinsichtlich ihrer Möglichkeiten umzusetzen;
 
-Natur und Technik:
+- – Eine Abstimmung im Fachteam zur weiteren Konkretisierung/Umsetzung des Lehrplans über alle Klassen ist vorzunehmen, entsprechende Konzepte sind auszuarbeiten;
 
-Unterschiedlichste Körper- und Bewegungserfahrungen können die Grundlagen von biologischen und physikalischen Bedingungen auch in verschiedenen Elementen (Wasser, Luft) deutlich machen.
+- – Impulse zur Nutzung weiterer Bewegungsangebote im Sinne einer bewegungsorientierten Schulkultur sind in der Schule einzubringen.
 
-Natursportarten können Zusammenhänge zwischen Ökologie und Sport aufzeigen.
+Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Interkulturelle Bildung5, Politische Bildung7, Reflexive Geschlechterpädagogik und Gleichstellung8, Sprachliche Bildung und Lesen10, Umweltbildung für nachhaltige Entwicklung11, Verkehrs- und Mobilitätsbildung12
 
-Gesundheit und Bewegung:
+### Zentrale fachliche Konzepte (1. bis 4. Klasse):
 
-Im Spitzensport gewinnt die Verantwortung für Körper und Gesundheit sowohl der eigenen Person als auch von anderen insbesondere durch das Ausloten von Grenzbereichen besondere Bedeutung.
+Zentrale fachliche Konzepte bilden Betrachtungsperspektiven auf den Unterrichtsgegenstand „Bewegung und Sport” ab, und zwar solche von Schülerinnen und Schülern, Lehrerinnen und Lehrern sowie der Fachwissenschaft. Sie schließen an die Vorerfahrungen und das Wissen der Schülerinnen und Schüler an und bilden gleichzeitig eine immer wiederkehrende Struktur des fachlichen Denkens und Handelns, aus der sich die Kompetenzbereiche und Kompetenzen des Unterrichtsgegenstandes ableiten, Unterrichts- und Lernprozesse entwickeln sowie Reflexionsmöglichkeiten erschließen.
 
-Kreativität und Gestaltung:
+Mensch und Bewegungswelt
 
-Zu den wesentlichen Anliegen des Unterrichtsgegenstands Bewegung und Sport zählen sowohl für Mädchen als auch für Knaben traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater. Freie Gestaltung von Bewegungen und Bewegungserfindung.
+Sich-Bewegen als konstituierendes Phänomen der Körperlichkeit. Handeln und insbesondere Reflektieren in der wechselseitigen Auseinandersetzung mit der sozialen und materialen Umwelt formen Fassetten des Selbstkonzepts.
 
-Didaktische Grundsätze:
+Sport und Sinn
 
-Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Setzen von alters- und entwicklungsgemäßen Schwerpunkten zu erfüllen. Diese Schwerpunkte sind den Teilbereichen des Lehrstoffes (Bewegungshandlungen) gleichmäßig zuzuordnen und auch unter Beachtung geschlechtsspezifischer Anliegen festzulegen. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschließen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
+Bewegen und Sporttreiben sind sinnoffene Phänomene, die durch die Sporttreibenden individuell, aber auch in sozialen Gruppen mit Sinn gefüllt werden.1 Die Sinnperspektiven haben auch eine bedeutsame motivationale Funktion:
 
-Bei der Wahl der Lehrwege (Gestaltung von Üben und Trainieren) ist das motorische Entwicklungs- bzw. Leistungsniveau durch wiederholtes Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und -durchführung herangezogen werden.
+- – Leisten und Leistung in Sach-, Selbst- und Sozialbezug erfahren, verstehen und reflektieren;
 
-Die angestrebte möglichst hohe individuelle Leistungssteigerung hat sich an von den Schülerinnen und Schülern eigen- und mitbestimmten, aber auch an fremdbestimmten Leistungsmaßstäben zu orientieren; die individuellen Voraussetzungen und gesundheitsorientierte Gesichtspunkte sind dabei zu beachten. Die Vermittlung von Grundlagen für Leistung und Leistungsverbesserung hat möglichst an das praktische Erfahren und Erleben der Schülerinnen und Schüler anzuknüpfen.
+- – sich selbst und etwas wahrnehmen, gestalten und darstellen;
 
-Die Teilnahme an jugendgemäßen Vorführungen und Wettkämpfen (Schulvorführungen und -wettkämpfe, Wettkämpfe von Vereinen und Verbänden auch im Rahmen des Unterrichtes) ist sorgfältig vorzubereiten. Auch die fallweise Mitwirkung an der Organisation derartiger Veranstaltungen ist anzustreben. Das Erwerben von Leistungsabzeichen (ÖGA, ÖJSTA, ÖSA, ÖLTA, Helferschein, ...) wird empfohlen. Eine weitere Motivation ist die Einbeziehung der Bewegungswelt der Schülerinnen und Schüler und entsprechender Trends im freizeitlichen Bewegungshandeln.
+- – sich selbst und etwas erleben und wagen;
 
-Die Zusammenarbeit mit Vereinen und Verbänden des Breiten- und Spitzensportes ist auch mit dem Ziel, dass Schülerinnen und Schüler möglichst viele Sportarten kennen lernen, anzustreben. Im Rahmen dieser Erfahrungen sollen Schülerinnen und Schüler längerfristig auch kennen lernen, wie sie neben der aktiven Sportausübung später als Instruktor/in, Trainer/in oder Funktionär/in tätig werden können.
+- – um etwas (Ziele), mit etwas (Materialien) und als etwas (Funktionen, Rollen, Positionen) spielen;
 
-Auf eine sinnvolle Verteilung (zB Vielfalt, Ergänzung, Kontrast) der Lehrinhalte über die vier Schulstufen hinweg ist zu achten.
+- – Bewegungsbeziehungen im Sport erleben und reflektieren: miteinander (kooperieren), gegeneinander (konkurrieren), füreinander (helfen, unterstützen) und nebeneinander;
 
-Dabei sollen die Inhalte des Unterrichts nicht nur von den Rahmenbedingungen am jeweiligen Schulstandort abhängen, sondern auch von den Möglichkeiten bei Schulveranstaltungen und Schulwettkämpfen, sowie von einer Kooperation mit außerschulischen Partnern. Für wesentliche Inhalte (zB das Erlernen und Verbessern des Schwimmkönnens, leichtathletischer Bewegungsabläufe, technischer und taktischer Zusammenhänge bei Ballsportarten, ...) ist auch die Abwicklung des Unterrichts in Kurs- oder Blockform an geeigneten Übungsstätten vorzusehen, um so den Unterrichtsertrag zu sichern.
+- – gesundheitliche Wirkungen erfahren.
 
-Theoriegeleitete Inhalte (Zusammenhänge, Begründungen, Sinninhalte) sind ausgehend vom Bewegungshandeln (Erleben und Erfahren) zu vermitteln und möglichst in fächerübergreifenden Lehr- und Lernverfahren zu vertiefen.
+Mensch und Gesellschaft
 
-Auf Schulveranstaltungen mit bewegungserziehlichen Inhalten sind die Schülerinnen und Schüler im Unterricht ausreichend vorzubereiten.
+Bewegung und Sport finden vor dem Hintergrund sozialer und kultureller Vielfalt und Diversität statt. Dies wird im unterrichtlichen und sportlichen Handeln sichtbar und kann aus gesellschaftspolitischen Perspektiven reflektiert werden (Kommunikationsprozesse und -strukturen, gruppendynamische Themen wie Macht, Führen und Folgen, Umgang mit Diversität, Inklusion und Exklusion, Ökologie, Demokratiebildung).8, 11
 
-Im Unterricht ist zu jeder Zeit ein höchstmögliches Maß an Sicherheit der Schülerinnen und Schüler zu gewährleisten.
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
 
-Schülerinnen und Schüler sollen Risiko und Gefahren bei der Sportausübung einschätzen lernen und selbst und für andere Maßnahmen zur Gefahrenvermeidung beim Sporttreiben (auch über die Schule hinaus) treffen können.
+Der Lehrplan der Sekundarstufe I basiert auf einem übergeordneten Bildungsstandard mit einem zweidimensionalen Kompetenzmodell für Bewegung und Sport. Dieses hat die Form einer Matrix: Die erste Achse stellt die vier Handlungsdimensionen dar. Die zweite Achse umfasst die Inhaltsdimensionen, wobei sich diese auf die konkreten Schulsportarten sowie die Sinndimensionen des Sporttreibens (Grundlagen, Spielen, Leisten, Darstellen und Gestalten, Gesundheit und Erlebnis) beziehen.
 
-### Lehrstoff:
+Die vier Handlungsdimensionen des Kompetenzmodells sind:
 
-### Kernbereich:
+- – FACHKOMPETENZ: bedeutet, sensomotorische Fähigkeiten und Fertigkeiten sowie fachbezogenes Wissen in unterschiedlichen Sportarten und Bewegungshandlungen anwenden sowie auf neue Aufgaben transferieren und motorische Aufgabenlösungen reflektieren zu können;
 
-### Grundlagen zum Bewegungshandeln:
+- – METHODENKOMPETENZ: umfasst das Wissen und Interesse, bewegungs- und sportbezogene Lernprozesse und Lernarrangements („Lernen lernen“)10 zu verstehen, zu planen, zu organisieren, durchzuführen und auszuwerten;2
 
-| 1. und 2. Klasse | 3. und 4. Klasse |
+- – SOZIALKOMPETENZ: bezieht sich auf das Wissen und die Bereitschaft, das eigene Handeln in Gruppen und soziale Interaktionsmuster im Sport bewusst wahrzunehmen, zu beeinflussen, mit zu gestalten und zu reflektieren;1, 2
 
-| Vielfältige motorische Aktivitäten. Verbessern der konditionellen Fähigkeiten durch die Anwendung von gezielten Trainingsmethoden: Schnelligkeit, Kraft, (mittlere und submaximale Belastungen), Ausdauer (vorwiegend im aeroben Bereich), Beweglichkeit. Grundbegriffe des richtigen Einsatzes von Stretching. Verbessern der koordinativen Fähigkeiten durch die Anwendung von gezielten Trainingsmethoden: Gleichgewicht, Raumwahrnehmung und Orientierung, Rhytmusfähigkeit, Reaktionsfähigkeit und kinästhetische Differenzierungsfähigkeit, Gewandtheit, Geschicklichkeit. Erkennen des eigenen Bewegungsverhaltens hinsichtlich Bewegungsqualität und Bewegungsökonomie. Gewinnen reicher Körper- und Bewegungserfahrung und von Selbständigkeit im Lösen von Bewegungsaufgaben, Erfahren sportartenspezifischer und biomechanischer Grundstrukturen. | An die gesteigerte Leistungsfähigkeit angepasstes Erweitern der vielfältigen motorischen Aktivitäten. Weiterer gezielter Ausbau der konditionellen Fähigkeiten: Schnelligkeit, Kraft (auch unter maßvoller Verwendung von Geräten und allenfalls Einsatz von Fitnessgeräten); Ausdauer (Fortführung der Verbesserung der allgemeinen und spezifischen Ausdauer sowohl im aeroben Bereich als auch im anaeroben Bereich), Beweglichkeit. Gezielter Ausbau des richtigen Einsatzes von Stretching. Weiteres gezieltes Verbessern der koordinativen Fähigkeiten (Bewegungsqualität und Bewegungs-ökonomie). Gewinnen reicher Bewegungs-erfahrung und von Selbständigkeit im Lösen bekannter und neuer unterschiedlicher Bewegungsabläufe und Bewegungsaufgaben mit dem Ziel der Beherrschung komplexer Bewegungsfertigkeiten. |
+- – SELBSTKOMPETENZ: inkludiert das Wissen und die Bereitschaft, sich mit persönlichen Erlebnissen und Erfahrungen in unterschiedlichen Bewegungsbereichen auseinander-zu-setzen, deren Bedeutung für sich selbst zu erschließen und in ein entwicklungsförderliches Selbstkonzept einzubinden (Gesamtbild der eigenen Persönlichkeit).2
 
-### Könnens- und leistungsorientierte Bewegungshandlungen:
+### Kompetenzbeschreibungen, Lehrstoff (1. bis 4. Klasse):
 
-| Vielfältiges Bewegen und Spielen im, unter und ins Wasser; Schwimmen können in bis zu drei Schwimmlagen. Einfache Sprünge, Tauchen (mit und ohne Hilfsmittel). Schnell und ausdauernd schwimmen in mindestens einer Lage. Erarbeiten von Wettkampfformen. Gezieltes Erlernen von Bewegungsfertigkeiten ohne, mit und an Geräten unter Anwendung geeigneter Trainingsmethoden, um ein gehobenes Leistungsniveau zu erreichen. Partnerhilfe und Partnersicherung richtig anwenden. Kunststücke allein und in der Kleingruppe (er)finden, erproben, üben und in möglichst selbst gestalteten Bewegungsfolgen auf dem Boden und an Geräten präsentieren. Erlernen und Verbessern der leichtathletischen Grundformen in Bezug auf die leistungsbestimmenden Faktoren durch gezielte Übungen und Trainingsmethoden. Entwicklung der Sportspielfähigkeit (allein, miteinander und gegeneinander) unter technikrelevanten Aspekten. Spielorganisation übernehmen. | Gezielte Fortführung des vielfältigen Bewegens und Spielens im, unter und ins Wasser: Kennenlernen des Kunstschwimmens, Streckentauchens, Tieftauchens und Wasserspringens. Kennenlernen einer vierten Schwimmlage, Grundlagen des Rettungsschwimmens. Wettkampfmäßiges Schwimmen in möglichst zwei Lagen; Kennenlernen der Wettkampfbestimmungen. Erweitern und Festigen der bisher erworbenen motorischen Fertigkeiten ohne, mit und an Geräten unter Beachtung des ökonomischen Krafteinsatzes und des Materials; komplexe Bewegungsverbindungen eigenständig erarbeiten, nach räumlichen, zeitlichen sowie ästhetischen Kriterien gestalten und präsentieren. Sachgerechtes Sichern und Helfen; Bewegungsabläufe bei der Partnerin/beim Partner beobachten und korrigieren lernen. Selbstständige Organisation des Auf- und Abbaues von Geräten. Übungsbeschreibungen (Fachsprache) lesen und verstehen können. Erweiterung der Bewegungserfahrung und Bewegungskoordination sowie Verbesserung der leistungsbestimmenden Faktoren der leichtathletischen Grundformen. Selbstständiges Vorbereiten und Durchführen einfacher Wettkämpfe und Übernahme von Kampfrichtertätigkeit. Festigung der Sportspielfähigkeit unter besonderer Berücksichtigung der Technik und der Spielorganisation. |
+### 1. bis 4. klassenübergreifende Fachkompetenz:
 
-| Wettkämpfe (und deren Vorformen) in den verschiedensten Sportarten und Sportspielen bestreiten. leisten und Wettkämpfen unter den Aspekten Leistungswille, Fairness und Umgang mit Sieg und Niederlage; Leistungsgrenzen erfahren, respektieren und durch eigenständiges Lernen und Üben verschieben. Gezielter Erwerb kognitiver Grundlagen zu sportlicher Leistung und Leistungsverbesserung. |
+Die Schülerinnen und Schüler können
 
-### Spielerische Bewegungshandlungen:
+- – ihre individuellen koordinativen und konditionellen Fähigkeiten und Fertigkeiten in unterschiedlichen Situationen altersadäquat zeigen.
 
-| Entwickeln von Spielfähigkeit und vielseitigem Spielkönnen durch spontanes und kreatives Spiel in verschiedenen Situationen mit Gegenständen, mit Geräten und ohne Geräte, durch kooperative Spiele, Spiele ohne Verlierer und durch regelgebundene Spiele. Entwickeln von Regelbewusstsein als Fähigkeit, Spielvereinbarungen und Spielregeln anzuerkennen, situativ abzuändern und neu zu gestalten. Sportspiele kennen lernen, Beherrschen der sportartspezifischen Grundsituationen und Grundtechniken. Taktischen Maßnahmen setzen können. | Gezielte Weiterentwicklung der Spielfähigkeit unter verstärkt technik- und taktikrelevanten Aspekten. Beherrschen der Regelanwendung und –auslegung, der Übernahme von Spielleitungen, des Setzens von taktischen Einzelentscheidungen bzw. der Umsetzung von gruppen- und mannschaftstaktischen Maßnahmen, der Übernahme der Vorbereitung, Durchführung und Leitung von Sportspielen. Sportspielspezifische Kenntnisse in Bezug auf Techniken, Taktiken, Regelwerk. |
+1. Klasse:
 
-### Gestaltende und darstellende Bewegungshandlungen:
+### Kompetenzbereich Fachkompetenz
 
-| Aufbau von Körperwahrnehmung; Entwicklung von Sensibilität für verschiedene Sinne und von ästhetischer Erfahrung in Ausdruck und Bewegung. Umsetzen von Musik und Rhythmus in Bewegung und Tanz. Gymnastische Grundformen ohne Geräte und mit Geräten und deren räumlich-zeitliche Gestaltung als Einzel- und Gruppenarbeit. Szenische Gestaltung, Improvisation bei der Umsetzung von Musik und Rhythmus in Bewegung, Verbindung von Musik, Sprache und Bewegung. Einfache akrobatische und gauklerische Fertigkeiten. | Entwicklung eines differenzierten Bewegungsgefühls und von Verständnis für Bewegungsqualität. Räumliches und zeitliches gestalten als Einzel- und Gruppengestaltung in freier und gebundener Form. Umsetzen von Musik und Rhythmus in Bewegung und Tanz. Gezielte Erweiterung der gymnastischen Grundformen ohne Geräte und mit Geräten; Koordination von Raum, Zeit und Dynamik erfahren; als Einzel- und Gruppengestaltung umsetzen. Wissen um Ursprung und Bewegungsgrundformen der Tänze. Vermehrt akrobatische und gauklerische Fertigkeiten. |
+Die Schülerinnen und Schülern können
 
-### Gesundheitsorientiert-ausgleichende Bewegungshandlungen:
+- – im Rahmen kleiner Bewegungs- und Sportspiele grundlegende Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik und Anwenden von Regeln demonstrieren und Wissen dazu wiedergeben;
 
-| Bedeutung der Bewegung für das physische, psychische und soziale Wohlbefinden erfassen. Erfahren der Körperfunktionen und eigenverantwortliches Umgehen mit dem Körper entwickeln. Feststellen, gezieltes Ausgleichen und Vermeiden muskulärer Dysbalancen und/oder motorischer Defizite in den Bereichen Ausdauer, Kraft und Beweglichkeit unter besonderer Berücksichtigung der Haltung. | Einfluss der Körperfunktion und Bewegungswirkungen auf das physische, psychische und soziale Wohlbefinden (zB Verbessern der organischen Leistungsfähigkeit, aktive Erholung und ausgleichende Bewegung) verstehen. Körpergefühl entwickeln und Körperwahrnehmung verbessern; Reaktionen des Körpers erfahren. Erkennen der Zusammenhänge von körpergerechtem Bewegen, richtiger Haltung und Gesundheit. Grundkenntnisse über körpergerechte, altersadäquate Bewegungs- und Trainingsformen. Fachspezifische Kenntnisse über Körperstatik (zB Wirbelsäule) und Körperfunktionen (zB Muskelfunktion, Ermüdung, Pulsfrequenz, usw.) erwerben. |
+- – grundlegende Bewegungsfertigkeiten in den Bereichen Laufen, Springen, Werfen/Stoßen ausführen und Technikmerkmale beschreiben;
 
-| Erlernen der Gefahrenvermeidung, des richtigen Verhaltens in Gefahrensituationen und bei Unfällen; Grundkenntnisse der ersten Hilfe. |
+- – grundlegende rhythmische und kreative Bewegungen in den Bereichen Gymnastik, Tanz und Bewegungskünste ausführen;8
 
-### Erlebnisorientierte Bewegungshandlungen:
+- – grundlegende Gewandtheit in Zweikämpfen/Selbstverteidigung umsetzen;
 
-| Entdecken und Erschließen von einfachen bis komplexen Bewegungen in unterschiedlichen Umgebungen (vorzugsweise in der Natur: zB Schnee, Wasser, Eis) und Situationen. Erfahrungen mit rollenden und gleitenden Geräten (zB Fahrrad, Rollbrett, Inline-Skater, Eislaufschuhe, Ski, Snowboard) gewinnen. Berücksichtigung der umweltspezifischen Erfordernisse und Gegebenheiten. Gemeinsam handeln und dabei an Sicherheit gewinnen. | Gezieltes Entdecken und Erschließen von sportartenspezifischen, komplexen Bewegungen in unterschiedlichen Umgebungen (vorzugsweise in der Natur: zB Schnee, Wasser, Eis) und Situationen. Erweiterung der Erfahrung mit rollenden und gleitenden Geräten (zB auch mit dem Einrad). Maßnahmen zur Sicherheitergreifen. Selbst und in der Gruppe Gefahren erkennen. |
+- – turnerische Grundfertigkeiten in vielfältigen Bewegungssituationen ausführen und beschreiben.
 
-| Altersgemäße fachspezifische Kenntnisse zu Art, Aufbau und Wartung von Geräten sowie zu Gefahren bei Natursportarten erwerben. |
+Anwendungsbereiche
 
-### Erweiterungsbereich:
+Kleine Bewegungs- und Sportspiele
 
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil der Anlage 1).
+- – Spielobjekte auch in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik);
+
+- – Bewegungen von Mitspielerinnen und Mitspieler erkennen und darauf situationsgerecht reagieren (Taktik).
+
+Laufen, Springen, Werfen/Stoßen
+
+- – Grobformen leichtathletischer Disziplinen ausführen sowie grundlegende Bewegungsmerkmale beschreiben;
+
+- – aus verschiedenen Positionen starten und kurze Strecken sprinten sowie das Alter in Minuten gleichmäßig laufen;
+
+- – den Anlauf in weite/hohe Sprünge mit linkem und rechtem Bein umsetzen;
+
+- – Gegenstände mit Dreischritt Anlauftechnik weit werfen.
+
+Gymnastik, Tanz und Bewegungskünste
+
+- – Rhythmen erkennen und in Bewegung umsetzen sowie vorgegebene Bewegungen rhythmisch nachmachen;
+
+- – sich durch einfache Tanzformen und Bewegungskünste ausdrücken;
+
+- – Gymnastik ohne und mit Handgerät ausführen;
+
+- – einfache Bewegungskünste ohne und mit verschiedenen Materialien und Geräten ausführen.
+
+Zweikämpfe/Selbstverteidigung
+
+- – Körperkräfte und deren Wirkung (Macht und Gewalt) erkennen;
+
+- – Grenzen erkennen und setzen; Stopp Signale setzen und beachten;12
+
+- – sicher fallen und abrollen. (Fallschule).
+
+Turnerische Grundfertigkeiten
+
+- – vielfältige Bewegungsformen am Boden, an Geräten und Gerätekombinationen: stützen, hangeln, klettern, schaukeln, schwingen, rollen, drehen, auf stabilen und labilen Unterlagen und Geräten balancieren;
+
+- – beidbeinig von einem Sprunggerät abspringen und sicher landen;
+
+- – normierte Turnelemente auf grundlegendem Niveau ausführen (zB Turn10).
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Üben und Trainieren benennen.
+
+Anwendungsbereiche
+
+- – wesentliche Bewegungsmerkmale ausgewählter sportlicher Bewegungen beschreiben (Bewegungslernen);10
+
+- – Turngeräte sicher nutzen sowie Gefahrenquellen und Sicherheitsmaßnahmen nennen (Sicherheit);
+
+- – die Bedeutung von Hygiene und zweckmäßiger Ausrüstung für die sportliche Tätigkeit erklären (Gesundheit).
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – in Kleingruppen situationsadäquat und zielorientiert kommunizieren und kooperieren.
+
+Anwendungsbereiche
+
+- – Gruppenregeln verstehen, kommunizieren, vereinbaren und überprüfen;
+
+- – persönliches Verhalten in (Klein-) Gruppen auf allgemeiner Ebene wahrnehmen und beschreiben;
+
+- – grundlegende Aspekte von Kommunikationsprozessen in Gruppen nennen (ua.: Wie wird miteinander gesprochen? Wie wird zugehört? Auf wen wird reagiert?)5;
+
+- – eigene Rolle bei Gemeinschaftsaufgaben wahrnehmen (zB Geräteaufbau).
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – den Körper und die eigene körperliche Leistungsfähigkeit wahrnehmen.
+
+Anwendungsbereiche
+
+- – körperliche Abläufe wie Anstrengung – Ermüdung – Erholung und konditionelle Fähigkeiten (Kraft, Ausdauer, Beweglichkeit, …) wahrnehmen und das Körpererleben in einfacher Weise versprachlichen.
+
+2. Klasse:
+
+### Kompetenzbereich Fachkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – grundlegende Spielfähigkeiten und Spielfertigkeiten in Spielsituationen und vereinfachten Sport- und Rückschlagspielen in den Bereichen Technik, Taktik und in der Regelkunde im Spiel demonstrieren;
+
+- – ihr technisches Fertigkeitsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf zeigen;
+
+- – einfache Grundelemente gestalterischer Bewegungsformen in Gymnastik, Tanz, Bewegungskünsten ausführen;
+
+- – einfache Techniken in Kampfformen/Selbstverteidigung anwenden;
+
+- – turnerische Grundfertigkeiten an verschiedenen Geräten und am Boden in vielfältigen Bewegungssituationen demonstrieren und in ihren Grundlagen beschreiben;
+
+- – einfache sportartspezifische Techniken mit einem gleitenden Sportgerät sicher anwenden sowie Bewegungsmerkmale beschreiben und sicherheitsrelevante Bestimmungen (zB Pistenregeln) wiedergeben. (Diese Kompetenz kann auf Beschluss des Schulforums auch in eine andere Schulstufe verlegt werden);
+
+- – sicher in zwei Schwimmlagen in der Grundtechnik schwimmen, tauchen und ins Wasser springen sowie Bewegungsmerkmale beschreiben und Baderegeln wiedergeben. (Diese Kompetenz kann auf Beschluss des Schulforums auch in eine andere Schulstufe verlegt werden).
+
+Anwendungsbereich
+
+Vereinfachte Sport- und Rückschlagspiele
+
+- – Spielobjekte, auch unter Wettkampfbedingungen, in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik);
+
+- – Spielpositionen einnehmen, Zuspielmöglichkeiten erkennen (Taktik).
+
+Lauf, Sprung und Wurf
+
+- – vielfältige Spiel-, Trainings- und Wettkampfformen durchführen;
+
+- – variantenreiche leichtathletische Techniken auch mit alternativen Übungsgeräten erproben.
+
+Gymnastik, Tanz, Bewegungskünste
+
+- – gymnastische Elemente mit Geräten ausführen;
+
+- – einfache Tanzelemente variieren und kombinieren, erfinden und gestalten.
+
+Kampfformen/Selbstverteidigung
+
+- – einfache Elemente der Selbstverteidigung sowie nonverbale und verbale Signale erkennen und deren Wirkung reflektieren.
+
+Turnerische Grundfertigkeiten
+
+- – die Technik beim Turnen am Boden und an Geräten vorzeigen;
+
+- – normierte Turnelemente mit dem Fokus auf Technik, Haltung und Dynamik ausführen und verbinden;
+
+- – Sprungbewegungen ausführen und sicher landen.
+
+Schwimmen
+
+- – Verhalten des Körpers im und unter Wasser wahrnehmen;
+
+- – Schwimmabzeichen (zB Fahrtenschwimmer/Allroundschwimmer) erwerben;
+
+- – Wettkämpfe mit richtiger Technik bestreiten.
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln erklären.10
+
+Anwendungsbereiche
+
+- – Wissen über Bewegungsmerkmale anwenden, um Mitschülerinnen und Mitschüler in Lernprozessen zu unterstützen (Bewegungslernen);
+
+- – Gefahren und Gefahrensituationen erkennen, begründen sowie Sicherheitsmaßnahmen verstehen (Sicherheit);
+
+- – funktionelle und gesundheitsförderliche Bewegungsmuster vorzeigen und erklären, (Alltags-) Bewegungen funktionell und anatomisch richtig ausführen (Gesundheit);
+
+- – Grundsätze der Hygiene und Körperpflege beachten (Gesundheit);
+
+- – einfache organisatorische Aufgaben übernehmen (Organisation).
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – faires und nicht faires Verhalten differenzieren und sich selbst fair verhalten.5, 7
+
+Anwendungsbereiche
+
+- – an Verhaltensvereinbarungen mitwirken, diese überprüfen und Abweichungen lernwirksam benennen;
+
+- – Gruppenziele in kleinen Gruppen definieren;2
+
+- – eigene Regelverstöße erkennen und Konsequenzen akzeptieren.
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – die eigene sportliche Leistungsfähigkeit in Bezug auf sportliche Anforderungen wahrnehmen und im Hinblick auf weitere sportliche Entwicklungen realistisch einschätzen.
+
+Anwendungsbereiche
+
+- – geeignete individuelle Ziele setzen sowie Kriterien zur Zielerreichung festlegen;2
+
+- – die Anteile von Anstrengung, eigenen Fähigkeiten sowie äußeren Einflüssen (ua. erlebte Sicherheit in der Klassengemeinschaft) an der Zielerreichung erkennen und für Motivation und Lernen nutzen.
+
+3. Klasse:
+
+### Kompetenzbereich Fachkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik in Sport- und Rückschlagspielen demonstrieren und regelkonform anwenden;
+
+- – ihr individuell gesetztes technisches Fertigkeits- und Leistungsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf erreichen und einfache Prinzipien des Übens und Trainierens nennen;
+
+- – einfache Bewegungsfolgen in Gymnastik/Akrobatik/Tanz und Bewegungskünsten verbinden und präsentieren;
+
+- – in kleinen Kämpfen/bei der Selbstverteidigung einfache technische und taktische Elemente einsetzen sowie vereinbarte Regeln einhalten;
+
+- – am Boden und an Geräten (zB Barren, Reck, Kasten, Schwebebalken, Trampolin, Ringe) Übungsverbindungen mit richtiger Technik ausführen, sensorisches Feedback nutzen und anhand von Bewegungsmerkmalen andern Rückmeldung geben;
+
+- – einfache sportartspezifische Techniken mit einem rollenden Sportgerät sicher anwenden und auf Sicherheit und Gefahren achten.12 (Diese Kompetenz kann auf Beschluss des Schulforums auch in eine andere Schulstufe verlegt werden).
+
+Anwendungsbereiche
+
+Sport- und Rückschlagspiele
+
+- – in Rückschlagspielen das Spielobjekt im Spiel halten (annehmen, zuspielen, führen und ein Ziel treffen) (Technik);
+
+- – sportspielspezifische Technikelemente mit unterschiedlichen Bällen und Übungsgeräten durchführen;
+
+- – individual- und gruppentaktische Grundlagen (freilaufen, anbieten, formieren, …) im Spiel kennen, anwenden und reflektieren (Taktik).
+
+Boden- und Gerätturnen
+
+- – gebundene Formen (zB Turn10) und offene Formen (zB Parkour/Freerunning) des Turnens zeigen.
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen im sportlichen Handeln berücksichtigen und nutzen.
+
+Anwendungsbereiche
+
+- – wesentliche Merkmale der eigenen Bewegungsausführung und der Bewegung anderer wahrnehmen, beschreiben und die Information für Lernprozesse nutzen (Bewegungslernen);10
+
+- – bei Bewegungsausführungen sichern und Hilfestellungen anwenden, die das Erlernen von Bewegungen unterstützen (Sicherheit und Lernen);
+
+- – Auswirkungen von sportlicher Belastung und Erholung auf den Körper beschreiben (Gesundheit);
+
+- – organisatorische Aufgaben verstehen und übernehmen (Organisation).2
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – eigene Meinungen und Interessen einbringen sowie die von anderen wahrnehmen und sich damit auseinandersetzen. 8, 5
+
+Anwendungsbereiche
+
+- – Positionen in Sportspielen (Gruppen- und Teamtaktik) und Funktionen in Gruppen (Schiedsrichter/in, Trainer/in, Kapitän/in, ...) wahrnehmen und reflektieren;
+
+- – Rollen in Gruppen erkennen, Schülerinnen und Schülern sowie Gruppen in sozial passender Weise Feedback geben und ein solches selbst annehmen.
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – eigene Emotionen wahrnehmen und regulieren.
+
+Anwendungsbereiche
+
+- – Emotionen anderer Schülerinnen und Schüler im sportlichen Handeln einschätzen können und sich dazu in Beziehung setzen.
+
+4. Klasse:
+
+### Kompetenzbereich Fachkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik unter Wettkampf-/Leistungsbedingungen in Sport- und Rückschlagspielen unter Einhaltung der Regeln demonstrieren;
+
+- – im Rahmen der Teilnahme an einem leichtathletischen Mehrkampf die individuell optimale Leistung erbringen sowie Merkmale leichtathletischer Fertigkeiten kennen, beobachten und anderen rückmelden;
+
+- – komplexe Bewegungsfolgen in Gymnastik/Akrobatik/Tanz/Bewegungskünsten verbinden und präsentieren;
+
+- – einfache Abwehr- und Befreiungstechniken und -taktiken in kleinen Kämpfen/Selbstverteidigung/Kampfsport regelgerecht und fair anwenden;
+
+- – Übungsverbindungen am Boden und an Geräten aus dem Turn10 auf technisch korrektem Niveau in gebundenen und offenen Formen ausführen sowie anhand von Prinzipien der Bewegungslehre beschreiben und reflektieren.
+
+Anwendungsbereiche
+
+Sport- und Rückschlagspiele
+
+- – wettkampfnahes Technik- und Taktiktraining durchführen; an Wettkämpfen teilnehmen;
+
+- – Selbständig Spiele durchführen; Spiele leiten.
+
+Gymnastik/Akrobatik/Tanz/Bewegungskünste
+
+- – Einzel- und Gruppenchoreografie, Vorführungen; tänzerische, gymnastische und akrobatische Bewegungsformen zeigen.
+
+Boden- und Gerätturnen
+
+- – an Wettkämpfen teilnehmen und Übungen formvoll präsentieren;
+
+- – gegenseitig sichern und Hilfestellung leisten.
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln bewerten.
+
+Anwendungsbereiche
+
+- – die Qualität von Bewegungsausführungen nach vorgegebenen Kriterien beobachten, bewerten sowie Methoden zur Verbesserung kennen und anwenden (Bewegungslernen);
+
+- – angemessene Sicherheitsmaßnahmen vorausschauend treffen und sachgerecht umsetzen (Sicherheit);
+
+- – geeignete Übungen zur Dehnung, Kräftigung und Mobilisation auswählen und korrekt ausführen (Gesundheit);
+
+- – Bei Wettkampforganisation und -durchführung wesentliche Aufgaben übernehmen (Organisation).2
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – gruppendynamische Prozesse in der Grundstruktur erkennen, beschreiben und bewusst mitgestalten sowie Machtverhältnisse reflektieren.5, 7
+
+Anwendungsbereiche
+
+- – eigene Interessen bei Entscheidungsprozessen beschreiben;
+
+- – in Aufgabenstellungen die unterschiedlichen Kompetenzen der Gruppenmitglieder benennen und nutzen.
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – körperlicher Aktivität und Sport einen persönlichen Sinn geben.
+
+Anwendungsbereiche
+
+- – eigene Bewegungsvorlieben erkennen;
+
+- – Anstrengungsbereitschaft und Anstrengungsrealisierung reflektieren;
+
+- – Bewegung- und Sportmöglichkeiten außerhalb der Schule erkunden und im Hinblick auf individuelle Interessen überprüfen.12
+
+| 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
 
 ## B. VERBINDLICHE ÜBUNGEN
 
@@ -330,14 +710,14 @@ Siehe Anlage 1.
 
 ## E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
-### DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
+### Deutsch in der Deutschförderklasse
 
-Wie Anlage 1 Sechster Teil Abschnitt F
+Wie Anlage 1, achter Teil, Abschnitt F.
 
-### WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN
+### Weitere Pflichtgegenstände und verbindliche Übungen
 
-Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
-### FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
+### Freigegenstände und unverbindliche Übungen
 
-Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

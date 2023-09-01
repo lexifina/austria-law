@@ -1,8 +1,6 @@
 ### Anlage 4
 
-## LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SKISPORTLICHEN AUSBILDUNG
-
-## (SKIMITTELSCHULE)
+## LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SKISPORTLICHEN AUSBILDUNG (SONDERFORM SKIMITTELSCHULE)
 
 ## ERSTER TEIL
 
@@ -12,351 +10,1125 @@ Siehe Anlage 1.
 
 ## ZWEITER TEIL
 
-## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## KOMPETENZORIENTIERUNG
 
 Siehe Anlage 1.
 
 ## DRITTER TEIL
 
-## SCHUL- UND UNTERRICHTSPLANUNG
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Siehe Anlage 1.
 
 ## VIERTER TEIL
 
-## STUNDENTAFELN
+## ÜBERGREIFENDE THEMEN
 
-- 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
-
-Pflichtgegenstände und verbindliche Übungen:
-
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
-
-| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
-
-| Religion | 2 | 2 | 2 | 2 | 8 |
-
-| Deutsch | 11-22 |
-
-| Lebende Fremdsprache | 10-20 |
-
-| Geschichte und Sozialkunde/Politische Bildung | 4-10 |
-
-| Geographie und Wirtschaftskunde | 5-12 |
-
-| Mathematik | 10-20 |
-
-| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
-
-| Biologie und Umweltkunde | 5,5-12 |
-
-| Chemie | 1,5-4 |
-
-| Physik | 3,5-10 |
-
-| Musikerziehung | 3- 10 |
-
-| Bildnerische Erziehung | 2- 12 |
-
-| Technisches und textiles Werken | 2- 12 |
-
-| Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 46-48 |
-
-| Ernährung und Haushalt | 1-4 |
-
-| Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
-
-| Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-
-| Gesamtwochenstundenzahl | 31-35 | 32-36 | 33-37 | 34-38 | 134-141 |
-
-Freigegenstände und unverbindliche Übungen wie Anlage 1.
-
-Förderunterricht und Bemerkungen zu den Stundentafeln siehe Ziffer 2.
-
-_________________________
-
-- *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
-
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
-
-- *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
-
-(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
-
-- *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindliche vorzulegen.
-
-(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 38, BGBl. II Nr. 267/2022)
-
-- 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
-
-Pflichtgegenstände und verbindliche Übungen:
-
-| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
-
-| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
-
-| Religion | 2 | 2 | 2 | 2 | 8 |
-
-| Deutsch | 4 | 4 | 4 | 4 | 16 |
-
-| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-
-| Geschichte und Sozialkunde/Politische Bildung | – | 1 | 2 | 2 | 5 |
-
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 1 | 6 |
-
-| Mathematik | 4 | 4 | 4 | 3 | 15 |
-
-| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
-
-| Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
-
-| Chemie | – | – | – | 2 | 2 |
-
-| Physik | – | 1 | 2 | 2 | 5 |
-
-| Musikerziehung | 1 | – | 1 | 1 | 3 |
-
-| Bildnerische Erziehung | – | 1 | – | 1 | 2 |
-
-| Technisches und textiles Werken | 1 | 1 | 1 | 1 | 4 |
-
-| Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 12 | 12 | 11 | 12 | 47 |
-
-| Ernährung und Haushalt | – | 1 | – | – | 1 |
-
-| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
-
-| Gesamtwochenstundenzahl | 33 | 35 | 35-36 | 37-38 | 141 |
-
-Freigegenstände und unverbindliche Übungen wie Anlage 1.
-
-Förderunterricht: Siehe den Abschnitt Förderunterricht im zweiten Teil der Anlage 1. Im Hinblick auf die saisonalen Schwankungen der Wochenstundenanzahl in Bewegung und Sport kann das Ausmaß des Förderunterrichts auf maximal das Doppelte des angegebenen Stundenausmaßes erhöht werden, um die Schülerinnen und Schüler beim Nachholen des versäumten Lehrstoffes zu unterstützen.
-
-___________________________
-
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
-
-(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
-
-- *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
-
-- *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindlich vorzulegen.
-
-(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 41, BGBl. II Nr. 267/2022)
-
-_______________________________________________________________
-
-Bemerkungen zu den Stundentafeln: Wie in Anlage 1, mit dem Zusatz:
-
-- 5) Die Schülerinnen und Schüler von Skimittelschulen können in die Regelklassen der Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
-
-- 3. Stundentafel der Deutschförderklassen
-
-Pflichtgegenstände und verbindliche Übungen:
-
-| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
-
-| Deutsch in der Deutschförderklasse | 20 |
-
-| Religion | 2 |
-
-| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
-
-| Gesamtwochenstundenzahl | x*3) |
-
-Freigegenstände und unverbindliche Übungen:
-
-Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f)
-
-____________________
-
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
-
-*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Skimittelschule.
+Siehe Anlage 1.
 
 ## FÜNFTER TEIL
 
-## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## ORGANISATORISCHER RAHMEN
 
 Siehe Anlage 1.
 
 ## SECHSTER TEIL
 
+## STUNDENTAFELN
+
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+
+Pflichtgegenstände und verbindliche Übungen:
+
+| Pflichtgegenstände1 | Klassen und Wochenstunden | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+
+| Religion | 2 | 2 | 2 | 2 | 8 |
+
+| Sprachen |
+
+| Deutsch | mind. 15 |
+
+| Lebende Fremdsprache | mind. 12 |
+
+| Zweite lebende Fremdsprache | -2 |
+
+| Mathematik und Naturwissenschaften |
+
+| Mathematik | mind. 14 |
+
+| Geometrisches Zeichnen | -3 |
+
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mind. 4 |
+
+| Chemie | mind. 2 |
+
+| Physik | mind. 4 |
+
+| Biologie und Umweltbildung | mind. 6 |
+
+| Wirtschaft und Gesellschaft |
+
+| Geschichte und Politische Bildung | mind. 5 |
+
+| Geografie und wirtschaftliche Bildung | mind. 6 |
+
+| Musik, Kunst und Kreativität |
+
+| Musik | mind. 4 |
+
+| Kunst und Gestaltung | mind. 3 |
+
+| Technik und Design | mind. 5 |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | mind. 404 |
+
+| Ernährung und Haushalt | mind. 1 |
+
+| Verbindliche Übungen |
+
+| Bildungs- und Berufsorientierung | mind. 25 |
+
+| Sonstige verbindliche Übungen | -6 |
+
+| Schulautonome Schwerpunktsetzung7 |
+
+| Gesamtwochenstundenzahl | 134-141 |
+
+________________________
+
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen. Mit dieser Möglichkeit der Unterschreitung der Mindestwochenstundenzahl ergibt sich für die Skimittelschulen ein schulautonomer Bereich von insgesamt 10 Wochenstunden, der für schulautonome Schwerpunktsetzungen genützt werden kann.
+
+2 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens 6 Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden.
+
+3 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens 2 Wochenstunden zu dotieren.
+
+4 Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Bildungsdirektion verbindlich vorzulegen.
+
+5 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+
+6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+
+7 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage 1.
+
+Förderunterricht und Bemerkungen zu den Stundentafeln:
+
+Siehe Ziffer 2.
+
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+
+Pflichtgegenstände und verbindliche Übungen:
+
+| Pflichtgegenstände | Klassen und Wochenstunden1 | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+
+| Religion | 2 | 2 | 2 | 2 | 8 |
+
+| Sprachen |
+
+| Deutsch | 4 | 4 | 4 | 4 | 16 |
+
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
+
+| Mathematik und Naturwissenschaften |
+
+| Mathematik | 4 | 4 | 4 | 3 | 153 |
+
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+
+| Chemie | – | – | – | 2 | 2 |
+
+| Physik | – | 1 | 2 | 2 | 5 |
+
+| Biologie und Umweltbildung | 2 | 2 | 2 | 2 | 8 |
+
+| Wirtschaft und Gesellschaft |
+
+| Geschichte und Politische Bildung | – | 1 | 2 | 2 | 5 |
+
+| Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 1 | 6 |
+
+| Musik, Kunst und Kreativität |
+
+| Musik | 1 | – | 1 | 1 | 3 |
+
+| Kunst und Gestaltung | – | 1 | – | 1 | 2 |
+
+| Technik und Design | 1 | 1 | 1 | 1 | 4 |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | 12 | 12 | 11 | 12 | 47 |
+
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+
+| Verbindliche Übung |
+
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x2 |
+
+| Gesamtwochenstundenzahl | 33 | 35 | 35-36 | 37-38 | 141 |
+
+_________________________
+
+1 In den Pflichtgegenständen Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Musik, Kunst und Gestaltung sowie Technik und Design weicht die Summe der Wochenstunden von jener der Anlage 1, sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
+
+2 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
+
+3 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+
+### Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage 1.
+
+### Förderunterricht:
+
+Siehe den Abschnitt Förderunterricht im fünften Teil der Anlage 1. Im Hinblick auf die saisonalen Schwankungen der Wochenstundenanzahl in Bewegung und Sport kann das Ausmaß des Förderunterrichts auf maximal das Doppelte des angegebenen Stundenausmaßes erhöht werden, um die Schülerinnen und Schüler beim Nachholen des versäumten Lehrstoffes zu unterstützen.
+
+Bemerkungen zu den Stundentafeln wie Anlage 1 mit dem Zusatz:
+
+4) Die Schülerinnen und Schüler von Skimittelschulen können in die Klassen mit regulärer Stundentafel der Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
+
+### 3. Stundentafel der Deutschförderklassen
+
+Pflichtgegenstände und verbindliche Übungen
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+
+| Deutsch der Deutschförderklasse | 20 |
+
+| Religion | 2 |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1 | x2 |
+
+| Gesamtwochenstundenzahl | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Stundentafel der Mittelschule (Anlage 1, sechster Teil, Ziffer 2 lit. f).
+
+____________________________
+
+1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafel der Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Skimittelschule.
+
+## SIEBENTER TEIL
+
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+
+Siehe Anlage 1.
+
+## ACHTER TEIL
+
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 ## A. PFLICHTGEGENSTÄNDE
 
-Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Normalform stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken sowie Ernährung und Haushalt sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden und eine entsprechende Auswahl und Gewichtung zu treffen. Darüber hinaus sind im Schwerpunktfach Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
+Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Mittelschule mit regulärer Stundentafel stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musik, Kunst und Gestaltung sowie Technik und Design sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden. Darüber hinaus sind im Schwerpunktgegenstand Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
 
 Der Lehrplan für den Pflichtgegenstand Bewegung und Sport lautet:
 
 ## BEWEGUNG UND SPORT
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
 
-Der Unterrichtsgegenstand Bewegung und Sport soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen:
+Der Bewegungs- und Sportunterricht hat die Aufgabe, dass Schülerinnen und Schüler umfassende bewegungs- und sportbezogene Handlungskompetenzen (Fach-, Methoden-, Sozial- und Selbstkompetenz), ein individuelles Bewegungs- und Sportverständnis sowie eine grundlegende Bewegungsbereitschaft für ein achtsames, verantwortliches und selbstbestimmtes sportliches Handeln erwerben.1
 
-vielseitiges Bewegungskönnen und vielfältige Bewegungserfahrung unter Berücksichtigung der skisportlichen Schwerpunkte; verantwortungsbewusstes Bewegungshandeln; handlungsleitendes und wertbezogenes Wissen; Wahrnehmungsfähigkeit für den eigenen Körper und das eigene Bewegungsverhalten; Selbstvertrauen; Entfaltung von Leistungsbereitschaft, Spielgesinnung, Kreativität, Bewegungsfreude und Gesundheitsbewusstsein; Umgehen mit Geschlechterrollen im Sport und Berücksichtigung geschlechtsspezifischer Interessen und Bedürfnisse; partnerschaftliches Handeln; Übernehmen von Aufgaben;
+Der Unterricht ist von folgenden Absichten geprägt:
 
-Teamfähigkeit; Durchsetzungsvermögen unter Beachtung fairen Handelns; Regelbewusstsein und interkulturelles Verständnis;
+- – Erweiterung von Bewegungserfahrungen auf der Basis einer breiten koordinativen und konditionellen Grundlagenschulung um ein umfassendes Körperkonzept und Körperbewusstsein zu entwickeln;
 
-Bereitschaft und Fähigkeit (auch über die Schule und Schulzeit hinaus), Spiel, Sport und Bewegung für andere anzuregen, zu organisieren und zu leiten.
+- – Erlernen von grundlegenden Bewegungsformen und Sportarten mit dem Ziel der Aneignung von Fertigkeiten und Wissen – unter Berücksichtigung von Aspekten wie Sicherheit, Gesundheit und selbstverantwortlichem Handeln;
 
-Im Mittelpunkt stehen:
+- – Übernahme von vorgegebenen und Entwicklung von persönlichen Zielvorstellungen sowie Ausbildung entsprechender Handlungsbereitschaft;2
 
-- – Erfahren von bewegungsreicher, freuderfüllter und leistungsbetonter motorischer Aktivität mit aktuell und langfristig entwicklungsfördernder Wirkung.
+- – reflexive Auseinandersetzung mit bewegungs- und sportbezogenen Lernanlässen;
 
-- – Entfaltung von Freude an der Bewegung. Entwicklung von anspruchsvollem Bewegungskönnen, eines – vor allem an einer individuellen Steigerung orientierten – allgemeinsportlichen und vor allem skisportlichen Leistungsvermögens und der Fähigkeit zum Spielen und Gestalten.
+- – Entwicklung und Reflexion von Leistungsbereitschaft, Leistungsrealisierung und wettkampforientiertem Sporttreiben insbesondere mit skisportlichem Schwerpunkt;
 
-- – Aufbau einer bewegungsorientierten, gesundheitsbewussten und gegenüber der Umwelt und Mitwelt verantwortlichen Lebensführung sowie einer lebenslangen Bewegungsbereitschaft.
+- – Motivation und Freude an Bewegung, Spiel und Sport erfahren;
 
-Die Ziele im allgemeinsportlichen Bereich sind:
+- – Bereitschaften und Fähigkeiten entwickeln (auch über die Schulzeit hinaus) Spiel, Sport und Bewegung für sich und andere anzuregen, zu organisieren und zu leiten;
 
-- – Ausbildung, Verbesserung und zielorientierte Weiterentwicklung der konditionellen und koordinativen Grundlagen; Anstreben einer möglichst hohen individuellen Leistungsfähigkeit; Entwickeln des Leistungswillens durch Bewusstmachen des Wertes der motorischen Leistungsfähigkeit im Hinblick auf die Zielsetzung der Sonderform; Wissen um die Zusammenhänge von Training und Leistung und des sportlichen Handlungsgeschehens.
+- – Kooperation mit und Hinführen zu außerschulischen Sporteinrichtungen (Sportvereine, Sportverbände, ...) zur Vertiefung des Sportartenkönnens sowie Kennenlernen von Funktionen (zB Übungsleiter und Übungsleiterin, Trainer und Trainerin, Funktionär und Funktionärin) als zukünftige Arbeitsmöglichkeiten im Sportvereins- bzw. verbandswesen;
 
-- – Erwerb eines grundlegenden und vielseitigen Bewegungskönnens und Entdecken von Vorlieben für bestimmte Bewegungsformen und deren Einbeziehung in den persönlichen Lebensstil.
+- – Hinterfragen der gesellschaftlichen Bedingungen von Bewegung und Sport in ihrer Genese (ua. kulturhistorischer Ursprung bestimmter Sportarten und damit verbundene implizite Wirkungen)8, ihrem Geltungsanspruch (ua. Bedeutung von Gesundheit, Instrumentalisierungsdebatte) und der Bedeutung für die Gesellschaft sowie Diskussion von ethischen Implikationen (ua. Verletzungsrisiko, ökologischer Impact von Sport).7
 
-- – Vielfältige Körper- und Bewegungserfahrungen in unterschiedlichen Situationen und Räumen; besonders auch in erlebnishaften und naturnahen Bewegungstätigkeiten.
+Auf der Basis dieser Zielvorstellungen sollen Schülerinnen und Schüler die Bedeutung von Bewegung und Sport vor dem Hintergrund ihrer Lebensentwürfe (Bewegung und Sporttreiben für sich, im sozialen Umfeld, im Verein und in der Familie) prüfen und weiterentwickeln.
 
-- – Entwickeln eines vielseitigen sportlichen Leistungsniveaus in einem solchen Ausmaß, dass neben dem Skisport auch eine weitere Sportart wettkampfmäßig betrieben werden kann.
+### Didaktische Grundsätze (1. bis 4. Klasse):
 
-- – Integration der Schülerinnen und Schüler in Sporteinrichtungen (zB der Vereine, Verbände, Einrichtungen von Gemeinden) und Bekanntmachen mit sportbezogenen Berufen, um aufzuzeigen, wie Sportarten (auch wettkampfmäßig) auch über die Schulzeit hinaus ausgeübt werden können und wie man dem Sport in einem Beruf oder in einer Funktion verbunden bleiben kann.
+In den Kompetenzbereichen der Schulstufe für Schulen unter besonderer Berücksichtigung der skisportlichen Ausbildung werden jeweils jene Kompetenzziele beschrieben, deren Entwicklung bis zu einer bestimmten Klasse abgeschlossen sein soll. Schülerinnen und Schüler erwerben dabei sämtliche allgemeinsportliche Kompetenzen sowie jene Kompetenzen der skisportlichen Sparte, die sie gewählt haben.
 
-- – Befähigung zum Bewegungshandeln sowohl in Kooperation als auch inbesondere in Konkurrenz und Befähigung zum Umgehen mit Konflikten.
+Für die Kompetenzentwicklung der Schülerinnen und Schüler und die Sicherung des Lernerfolges sind daher nachfolgende Hinweise für die Lern- und Aufgabenkultur bedeutsam:
 
-- – Kritisch-konstruktive Auseinandersetzung (Handeln und Wissen) mit Phänomenen der Bewegungskultur, besonders mit solchen der jeweiligen Trendsportarten, sowie mit Normen und Werten des Sports.
+- – Setzen von lernwirksamen Entwicklungsreizen auf physischer, psychischer, sozialer und kognitiver Ebene;
 
-Die Ziele im skisportlichen Bereich sind insbesondere:
+- – systematisches Erlernen, Üben, Variieren und Verbessern sowohl im Rahmen von offenen (ua. erfahrungsorientierten, kooperativen, spielerischen und projektorientierten) Lernangeboten und -formen mit selbstständigen Erarbeitungsphasen als auch in geschlossenen, instruktiven Vermittlungsformen (ua. Übungsreihen);
 
-- – Erwerb der skisportlichen Grundtechniken und deren Anwendung im Rennskilauf bzw. Sprunglauf
+- – Einbeziehung und Nutzung relevanter Lernunterlagen sowie von persönlichen Aufzeichnungen der Schülerinnen und Schüler (Sammelmappe);
 
-- – physischer und psychophysischer Ausgleich zur Trainings- und Wettkampfbelastung
+- – Einbeziehung der Schülerinnen und Schüler in die an Lernzielen sowie am Bildungsgehalt orientierte Unterrichtsgestaltung2 (ua. Planung, Gestaltung und Reflexion des Unterrichts, auch in Fragen der Trainingsgestaltung);
 
-- – Einbeziehen auch jener skisportspezifischen Aspekte, die nicht in unmittelbarem Zusammenhang mit Ski- bzw. Sprunglauf als Wettkampfsport stehen (Freude an der technisch richtigen Bewegungsausführung, Erfahren des Sports in seiner Rolle als sinnvolle Freizeitaktivität, Grundlage für eine spätere berufliche Möglichkeit als Skilehrerin bzw. Skilehrer, als Trainerin bzw. Trainer oder Lehrerin bzw. Lehrer für Bewegung und Sport).
+- – Abstimmung der Sozialformen auf das jeweilige Kompetenzziel;
 
-Beitrag zu den Aufgabenbereichen der Schule:
+- – Vermittlung kognitiver Grundlagen zur Leistungsverbesserung;10
 
-Vielfältige Bewegungserfahrungen sollen den Aufbau der eigenen Persönlichkeit und neben dem individuellen Engagement auch das Übernehmen von Verantwortung im Team und Anstreben bedeutender Ziele in der Gemeinschaft widerspiegeln. Ein sinnerfülltes Leben soll kennen gelernt werden sowie Werte und Normen im Bereich Sport, die zu ethischem Handeln führen. Im Wettkampfsport sollen die Wertekonflikte zwischen Erfolg und Fairness sowie Konkurrenz und Solidarität sportpädagogisch gestaltet werden. Vor dem Hintergrund des medial dargebotenen Hochleistungssports sollen die Schülerinnen und Schüler lernen, dass sportmoralisches Handeln vom unaufgebbaren Wert der Personen- und Menschenwürde gefordert wird.
+- – Analyse der Strukturen von erworbenen Fertigkeiten, um diese in unterschiedlichen Bewegungskontexten nutzen zu können (Transfer);
 
-Beiträge zu den Bildungsbereichen:
+- – Einsatz unterschiedlicher Aufgabenformate zum Erwerb von Kompetenzen und zur Erhebung des Kompetenzstands sowie zur Leistungsfeststellung;
 
-Die Anliegen der nachstehenden Bildungsbereiche können Schülerinnen und Schülern durch die Bewegungserziehung besonders erfahrbar gemacht werden:
+- – Einsatz gezielter Aufgabenstellungen, um Bewegen und Sport außerhalb des Sportunterrichts anzuregen (Hausaufgaben);1
 
-Sprache und Kommunikation:
+- – Berücksichtigung der aktuellen österreichischer Lehrwege für Jugendskirennlauf, Ski nordisch, Nordische Kombination und Biathlon.
 
-Die Besonderheiten der „Sportsprache“ (schriftlich, mündlich) als Mittel der Verständigung in Bewegung, Sport und Spiel; Körpersprache als nonverbale Kommunikation.
+### Schulorganisatorische Hinweise:
 
-Mensch und Gesellschaft:
+- – Im Rahmen von Schulveranstaltungen soll ein vertiefender Kompetenzerwerb gezielt und inhaltsbezogen erfolgen;
 
-Durch gezielte Strukturierung und Intervention können Prozesse zur Kooperation und Teamfähigkeit in Gang gesetzt, sozial bzw. motorisch Schwache integriert, das Selbstwertgefühl Einzelner gehoben und Schülerinnen und Schüler an Grenzsituationen herangeführt werden.
+- – Zur Unterstützung und Erweiterung des Kompetenzerwerbs sind Erfahrungen aus der Teilnahme an Sportfesten und Schulwettkämpfen hinsichtlich ihrer Möglichkeiten umzusetzen;
 
-Der Unterrichtsgegenstand kann sehr gut dazu beitragen, Problemlösungsverhalten und Konfliktlösungsstrategien zu vermitteln.
+- – Eine Abstimmung im Fachteam zur weiteren Konkretisierung/Umsetzung des Lehrplans über alle Klassen ist vorzunehmen, entsprechende Konzepte sind auszuarbeiten;
 
-Er kann dazu beitragen, Selbstständigkeit und ein angemessenes Selbstwertgefühl zu erreichen und die Bereitschaft zu entwickeln, Verantwortung zu übernehmen.
+- – Impulse zur Nutzung weiterer Bewegungsangebote im Sinne einer bewegungsorientierten Schulkultur sind in der Schule einzubringen.
 
-Natur und Technik:
+Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Interkulturelle Bildung5, Politische Bildung7, Reflexive Geschlechterpädagogik und Gleichstellung8, Sprachliche Bildung und Lesen10, Umweltbildung für nachhaltige Entwicklung11, Verkehrs- und Mobilitätsbildung12
 
-Unterschiedlichste Körper- und Bewegungserfahrungen können die Grundlagen von biologischen und physikalischen Bedingungen auch in verschiedenen Elementen (Wasser, Luft) deutlich machen.
+### Zentrale fachliche Konzepte (1. bis 4. Klasse):
 
-Natursportarten können Zusammenhänge zwischen Ökologie und Sport aufzeigen.
+Zentrale fachliche Konzepte bilden Betrachtungsperspektiven auf den Unterrichtsgegenstand „Bewegung und Sport” ab, und zwar solche von Schülerinnen und Schülern, Lehrerinnen und Lehrern sowie der Fachwissenschaft. Sie schließen an die Vorerfahrungen und das Wissen der Schülerinnen und Schüler an und bilden gleichzeitig eine immer wiederkehrende Struktur des fachlichen Denkens und Handelns, aus der sich die Kompetenzbereiche und Kompetenzen des Unterrichtsgegenstandes ableiten, Unterrichts- und Lernprozesse entwickeln sowie Reflexionsmöglichkeiten erschließen.
 
-Gesundheit und Bewegung:
+Mensch und Bewegungswelt
 
-Im Spitzensport gewinnt die Verantwortung für Körper und Gesundheit sowohl der eigenen Person als auch von anderen insbesondere durch das Ausloten von Grenzbereichen besondere Bedeutung.
+Sich-Bewegen als konstituierendes Phänomen der Körperlichkeit. Handeln und insbesondere Reflektieren in der wechselseitigen Auseinandersetzung mit der sozialen und materialen Umwelt formen Fassetten des Selbstkonzepts.
 
-Kreativität und Gestaltung:
+Sport und Sinn
 
-Zu den wesentlichen Anliegen des Unterrichtsgegenstands Bewegung und Sport zählen sowohl für Mädchen als auch für Knaben traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater. Freie Gestaltung von Bewegungen und Bewegungserfindung.
+Bewegen und Sporttreiben sind sinnoffene Phänomene, die durch die Sporttreibenden individuell, aber auch in sozialen Gruppen mit Sinn gefüllt werden.1 Die Sinnperspektiven haben auch eine bedeutsame motivationale Funktion:
 
-Didaktische Grundsätze:
+- – Leisten und Leistung in Sach-, Selbst- und Sozialbezug erfahren, verstehen und reflektieren;
 
-Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Beachtung der Interessen- und Leistungsentwicklung in Abstimmung auf die skisportlichen Zielsetzungen zu erfüllen. Über die skisportliche Spezialisierung hinaus muss jedenfalls auch die allgemeinsportliche Ausbildung in möglichst großer Vielfalt gegeben sein. In Schulen, in welchen die Schülerinnen und -schüler der Skimittelschule im normalen Klassenverband der Mittelschule integriert sind, soll zumindest eine Wochenstunde Bewegung und Sport zur Hebung der Gemeinschaft im Klassenverband absolviert werden. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschießen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
+- – sich selbst und etwas wahrnehmen, gestalten und darstellen;
 
-Bei der Wahl der Lehrwege (Gestaltung von Üben und Trainieren) ist das motorische Entwicklungs- bzw. Leistungsniveau durch wiederholtes Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und -durchführung herangezogen werden. Es ist sinnvoll, im Training die Schülergruppen gemäß der Leistungsfähigkeit zusammenzusetzen (auch klassen- und schulstufenübergreifend). Trainingsprogramme sind so zu erstellen, dass die Trainingsabsicht für die Schülerinnen und Schüler verständlich wird und die Programme auch möglichst selbstständig absolviert werden können.
+- – sich selbst und etwas erleben und wagen;
 
-Die angestrebte möglichst hohe individuelle Leistungssteigerung hat sich an von den Schülerinnen und Schülern eigen- und mitbestimmten, aber auch an fremdbestimmten Leistungsmaßstäben zu orientieren; die individuellen Voraussetzungen und gesundheitsorientierte Gesichtspunkte sind dabei zu beachten.
+- – um etwas (Ziele), mit etwas (Materialien) und als etwas (Funktionen, Rollen, Positionen) spielen;
 
-Die Teilnahme an jugendgemäßen Vorführungen und Wettkämpfen (Schulvorführungen und -wettkämpfe, Wettkämpfe von Vereinen und Verbänden auch im Rahmen des Unterrichtes) auch über den Skisport hinaus ist anzustreben. Das Erwerben von Leistungsabzeichen (ÖGA, ÖJSTA, ÖSA, ÖLTA, Helferschein, ...) und die Einbeziehung der Bewegungswelt der Schülerinnen und Schüler und entsprechender Trends im freizeitlichen Bewegungshandeln wird empfohlen.
+- – Bewegungsbeziehungen im Sport erleben und reflektieren: miteinander (kooperieren), gegeneinander (konkurrieren), füreinander (helfen, unterstützen) und nebeneinander;
 
-Die Zusammenarbeit mit Vereinen und Verbänden des Breiten- und Spitzensportes ist zu berücksichtigen. Im Rahmen dieser Erfahrungen sollen Schülerinnen und Schüler längerfristig auch kennen lernen, wie sie später als Skilehrer/in, Lehrwart/in, Trainer/in oder Funktionär/in für den Sport tätig werden können.
+- – gesundheitliche Wirkungen erfahren.
 
-Auf eine sinnvolle Verteilung (zB Vielfalt, Ergänzung, Kontrast) der Lehrinhalte über die vier Schulstufen hinweg ist zu achten. Die enge Verbindung mit dem Rennsport und die Ausrichtung der Ausbildung auf die rennsportlichen Erfordernisse machen eine Einteilung des Schuljahres in drei Perioden (Vorbereitungsperiode, Wettkampfperiode und Übergangsperiode) erforderlich.
+Mensch und Gesellschaft
 
-Eine Teilnahme an Wettkämpfen, bei welchen die Schülerinnen und Schüler als Vereinsangehörige starten, aber von Lehrerinnen und Lehrern (Trainerinnen und Trainern) der Skimittelschule betreut werden, ist in einer verantwortbaren Anzahl vorzusehen.
+Bewegung und Sport finden vor dem Hintergrund sozialer und kultureller Vielfalt und Diversität statt. Dies wird im unterrichtlichen und sportlichen Handeln sichtbar und kann aus gesellschaftspolitischen Perspektiven reflektiert werden (Kommunikationsprozesse und -strukturen, gruppendynamische Themen wie Macht, Führen und Folgen, Umgang mit Diversität, Inklusion und Exklusion, Ökologie, Demokratiebildung).8, 11
 
-In den Bereichen „spezielle konditionelle Grundlagen“ und „spezielle gesundheitsorientierte Bewegungshandlungen“ sind die spezifischen Anliegen des Skisports zu berücksichtigen.
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
 
-Allgemeinsportliche Inhalte des Unterrichts sollen nicht nur von den Rahmenbedingungen am jeweiligen Schulstandort abhängen, sondern auch von den Möglichkeiten bei Schulveranstaltungen und Schulwettkämpfen, sowie von einer Kooperation mit außerschulischen Partnern. Für wesentliche Inhalte (zB das Erlernen und Verbessern des Schwimmkönnens, leichtathletischer Bewegungsabläufe, technischer und taktischer Zusammenhänge bei Ballsportarten, ...) ist auch die Abwicklung des Unterrichts in Kurs- oder Blockform an geeigneten Übungsstätten vorzusehen, um so den Unterrichtsertrag zu sichern. In die Planung und Auswertung des Unterrichtes sollen auch die Schülerinnen und Schüler einbezogen werden. Auf Schulveranstaltungen mit bewegungserziehlichen Inhalten sind die Schülerinnen und Schüler im Unterricht ausreichend vorzubereiten.
+Der Lehrplan basiert auf einem übergeordneten Bildungsstandard mit einem zweidimensionalen Kompetenzmodell für Bewegung und Sport. Dieses hat die Form einer Matrix: Die erste Achse stellt die vier Handlungsdimensionen dar. Die zweite Achse umfasst die Inhaltsdimensionen, wobei sich diese auf die konkreten Schulsportarten sowie die Sinndimensionen des Sporttreibens (Grundlagen, Spielen, Leisten, Darstellen und Gestalten, Gesundheit und Erlebnis) beziehen.
 
-Theoriegeleitete Inhalte (Zusammenhänge, Begründungen, Sinninhalte) sind ausgehend vom Bewegungshandeln (Erleben und Erfahren) zu vermitteln und möglichst in fächerübergreifenden Lehr- und Lernverfahren zu vertiefen.
+Die vier Handlungsdimensionen des Kompetenzmodells sind:
 
-Im Unterricht ist zu jeder Zeit ein höchstmögliches Maß an Sicherheit der Schülerinnen und Schüler zu gewährleisten.
+- – FACHKOMPETENZ: bedeutet, sensomotorische Fähigkeiten und Fertigkeiten sowie fachbezogenes Wissen in unterschiedlichen Sportarten und Bewegungshandlungen anwenden sowie auf neue Aufgaben transferieren und motorische Aufgabenlösungen reflektieren zu können.
 
-Schülerinnen und Schüler sollen Risiko und Gefahren bei der Sportausübung einschätzen lernen und Maßnahmen zur Gefahrenvermeidung als das (eigentätige) Schaffen von möglichst sicheren Bedingungen beim Sporttreiben (auch über die Schule hinaus) treffen können. Im Hinblick auf die vermehrte physische und psychische Belastung der Schülerinnen und Schüler ist eine intensive ärztliche Betreuung anzustreben.
+- – METHODENKOMPETENZ: umfasst das Wissen und Interesse, bewegungs- und sportbezogene Lernprozesse und Lernarrangements („Lernen lernen“)10 zu verstehen, zu planen, zu organisieren, durchzuführen und auszuwerten.2
 
-### Lehrstoff:
+- – SOZIALKOMPETENZ: bezieht sich auf das Wissen und die Bereitschaft, das eigene Handeln in Gruppen und soziale Interaktionsmuster im Sport bewusst wahrzunehmen, zu beeinflussen, mit zu gestalten und zu reflektieren.1, 2
 
-### Kernbereich:
+- – SELBSTKOMPETENZ: inkludiert das Wissen und die Bereitschaft, sich mit persönlichen Erlebnissen und Erfahrungen in unterschiedlichen Bewegungsbereichen auseinander-zu-setzen, deren Bedeutung für sich selbst zu erschließen und in ein entwicklungsförderliches Selbstkonzept einzubinden (Gesamtbild der eigenen Persönlichkeit).2
 
-### Allgemeinsportliche Ausbildung
+### Kompetenzbeschreibungen, Lehrstoff (1. bis 4. Klasse)
 
-| 1. und 2. Klasse | 3. und 4. Klasse |
+### 1. bis 4. klassenübergreifende Fachkompetenz:
 
-| Grundlage zum Bewegungshandeln und spezielle konditionelle Grundlagen: |
+Die Schülerinnen und Schüler können
 
-| Vielfältige motorische Aktivitäten. Grundlegendes Verbessern der konditionellen Fähigkeiten: Schnelligkeit, Kraft, Ausdauer (vorwiegend im aeroben Bereich), Beweglichkeit Verbessern der koordinativen Fähigkeiten: Gleichgewicht, Raumwahrnehmung und Orientierung, Rhythmusfähigkeit, Reaktionsfähigkeit und kinästhetische Differenzierungsfähigkeit. Gewinnen von Körper- und Bewegungserfahrung und von sportartspezifischen Grundstrukturen. | An die gesteigerte Leistungsfähigkeit angepasstes Erweitern der vielfältigen motorischen Aktivitäten. Weiterer Ausbau der konditionellen Fähigkeiten: Schnelligkeit; Kraft (auch unter Verwendung angemessener Geräte und Einsatz von Fitnessgeräten), Ausdauer (sowohl im aeroben Bereich als auch im anaeroben Bereich), Beweglichkeit. Verbessern der koordinativen Fähigkeiten; Bewusstmachen des eigenen Bewegungsverhaltens hinsichtlich Bewegungsqualität und Bewegungsökonomie. Gewinnen von Körper- und Bewegungserfahrung; Sportartspezifische Grundstrukturen verfeinern und daraus komplexe Bewegungsfertigkeiten entwickeln. |
+- – ihre individuellen koordinativen und konditionellen Fähigkeiten und Fertigkeiten in unterschiedlichen Situationen altersadäquat zeigen.
 
-### Könnens- und leistungsorientierte Bewegungshandlungen:
+1. Klasse:
 
-| Vielfältiges Bewegen und spielen im Wasser; Schwimmen können in einer Schwimmanlage; einfache Sprünge. Bewegungsfertigkeiten ohne, mit und an Geräten erlernen, üben und zu kurzen Bewegungsfolgen verbinden. Leichte Kunststücke allein und in der Kleingruppe(er)finden, erproben, üben und einander präsentieren. Schnell, ausdauernd und über Hindernisse laufen. Weit hoch und über Hindernisse springen. In die Weite und auf Ziele werfen, schleudern und stoßen. Entwicklung von sportspielübergreifenden Fähigkeiten und Fertigkeiten. | Schnell, ausdauernd und auch in Wettkampfform in einer Lage schwimmen; Kennenlernen einer weiteren Lage. Sprünge. Anspruchsvollere Bewegungsfertigkeiten ohne, mit und an Geräten erlernen und üben; Bewegungsverbindungen erarbeiten und nach räumlich-zeitlichen sowie ästhetischen Kriterien gestalten. Kunststücke alleine oder in der Gruppe (er)finden, erproben, üben und gemeinsam präsentieren. Erlernen, Üben und Anwenden von leitathletischen (Grund)Formen. Entwicklung von Sportspielfähigkeit (allein, miteinander und gegeneinander) unter technikrelevanten Aspekten. Spielorganisation übernehmen. |
+### Kompetenzbereich Fachkompetenz
 
-| Wenn möglich auch Wettkämpfe (und deren Vorformen) in den verschiedensten Sportarten und Sportspielen bestreiten, auch als Gewöhnung an Wettkampfsituationen im Skisport. Leisten und Wettkämpfen unter den Aspekten Leistungswille, Fairness und Umgang mit Sieg und Niederlage; Leistungsgrenzen erfahren und respektieren, aber auch durch eigenständiges Lernen und Üben verschieben. Erwerb angemessener kognitiver Grundlagen zu sportlicher Leistung und Leistungsverbesserung. |
+Die Schülerinnen und Schülern können im Bereich der allgemeinsportlichen Ausbildung
 
-### Spielerische Bewegungshandlungen:
+- – im Rahmen kleiner Bewegungs- und Sportspiele grundlegende Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik und Anwenden von Regeln demonstrieren und Wissen dazu wiedergeben;
 
-| Entwickeln von Spielfähigkeit und vielseitigem Spielkönnen durch spontanes und kreatives Spiel in verschiedenen Situationen mit Gegenständen, mit Geräten und ohne Geräte, durch kooperative Spiele, Spiele ohne Verlierer und durch regelgebunden Spiele. Entwickeln von Regelbewusstsein als Fähigkeit, Spielvereinbarungen und Spielregeln anzuerkennen, situativ abzuändern und neu zu gestalten. Taktische Maßnahmen setzten können. | Weiterentwicklung der Spielfähigkeit unter verstärkt technikrelevanten Aspekten. Zunehmend genaue Regelauslegung. Spielleitung übernehmen. Taktische Einzelentscheidungen setzen bzw. gruppen- und mannschaftstaktische Maßnahmen umsetzen können. |
+- – grundlegende Bewegungsfertigkeiten in den Bereichen Laufen, Springen, Werfen/Stoßen ausführen und Technikmerkmale beschreiben;
 
-### Gestaltende und darstellende Bewegungshandlungen:
+- – grundlegende rhythmische und kreative Bewegungen in den Bereichen Gymnastik, Tanz und Bewegungskünste ausführen;8
 
-| Entwickeln der Fähigkeit, Erlebnisse, Stimmungen und Gefühle in Bewegung zum Ausdruck zu bringen. Umsetzen von Musik und Rhythmus in Bewegung und Tanz. Gymnastische Grundformen ohne Geräte und mit Geräten und deren räumlich-zeitliche Gestaltung als Einzel- und Gruppenarbeit. Einfach akrobatische und gauklerische Fertigkeiten. | Eigenständiges und kreatives Variieren, Kombinieren und Erfinden von Bewegungen mit und ohne Materialien. Umsetzen von Musik und Rhythmus in Bewegung und Tanz. Erweiterung der gymnastischen Grundformen ohne Geräte und mit Geräten; Koordination von Raum, Zeit und Dynamik erfahren; als Einzel- und Gruppengestaltung umsetzen. Akrobatische und gauklerische Fertigkeiten. |
+- – grundlegende Gewandtheit in Zweikämpfen/Selbstverteidigung umsetzen;
 
-### (Spezielle) gesundheitsorientiert-ausgleichende Bewegungshandlungen:
+- – turnerische Grundfertigkeiten in vielfältigen Bewegungssituationen ausführen und beschreiben.
 
-| Bedeutung von Bewegung für das physische, psychische und soziale Wohlbefinden erfassen. Erfahren der Körperfunktionen und eigenverantwortliches Umgehen mit dem Körper entwickeln. Feststellen, Ausgleichen und Vermeiden muskulärer Dysbalancen und motorischer Defizite in den Bereichen Ausdauer, Kraft und Beweglichkeit unter besonderer Berücksichtigung der Haltung. Beginn mit einfachem mentalem Training. | Einfluss der Körperfunktionen und Bewegungswirkung auf das physische, psychische und soziale Wohlbefinden (zB Verbessern der organischen Leistungsfähigkeit, aktive Erholung und ausgleichende Bewegung) verstehen. Körpergefühl entwickeln und Körperwahrnehmung verbessern; Reaktionen des Körpers erfahren. Fachspezifische Kenntnisse über Körperstatik (zB Wirbelsäule) und Körperfunktionen (zB Muskelfunktion, Ermüdung, Pulsfrequenz, usw.) erwerben. Ruhe- und Konzentrationsübungen – Weiterführen des mentalen Trainings (Steigerung des Selbstvertrauens). |
+Die Schülerinnen und Schüler können in der jeweiligen gewählten Sparte der skisportlichen Ausbildung
 
-| Erlernen der Gefahrenvermeidung, des richtigen Verhaltens in Gefahrensituation und bei Unfällen. Grundkenntnisse der ersten Hilfe. |
+Ski alpin
 
-### Erlebnisorientierte Bewegungshandlungen:
+- – ihre Gewandtheit und Geschicklichkeit im Skilauf und das skitechnische Grundverhalten demonstrieren;
 
-| Entdecken und Erschließen von einfachen Bewegungen in unterschiedlichen Umgebungen (vorzugsweise in der Natur: zB Wasser, Eis) und Situationen über die Schneesportarten hinaus. Erfahrungen mit rollenden und gleitenden Geräten (zB Fahrrad, Rollbrett, Inline-Skater, Einlaufschuhe, Ski, Snowboard) gewinnen. Gemeinsam handeln und dabei an Sicherheit gewinnen. | Entdecken und Erschließen von komplexen Bewegungen in unterschiedlichen Umgebungen (vorzugsweise in der Natur: zB Wasser, Eis) und Situationen über die Schneesportarten hinaus. Erweiterung der Erfahrung mit rollenden und gleitenden Geräten (zB auch mit Einrad). Maßnahmen zur Sicherheit ergreifen. Selbst und in der Gruppe Gefahren erkennen. |
+- – sich im „freien Gelände“ auf Ski sicher bewegen;
 
-| Altersgemäße fachspezifische Kenntnisse zu Art, Aufbau du Wartung von geräten sowie zu Gefahren bei Natursportarten erwerben. |
+- – im freien Skilauf unter wechselnden äußeren Bedingungen auch schwere Pisten bewältigen;
 
-### Skisportliche Ausbildung (nur alpiner Schwerpunkt):
+- – geschnittene und gesetzte Schwünge auch mit Rhythmuswechsel sicher ausführen;
 
-| Steigerung der Geschicklichkeit/Gewandtheit auf Ski. Freies Skilaufen unter wechselnden äußeren Bedingungen auch mit Geländesprüngen. Festigung des Grundverhaltens, der schneidenden Skiführung, des Kantenabstoßes sowie des Rhythmuswechsels. Beherrschen verschiedener Schwungarten im Wechsel von größeren und kleineren Schwungformen unter Tempominderung und Temposteigerung. Erlernen der Renntechnik für Slalom, Riesenslalom und Super-Riesenslalom (Super-G). Wettkampfähnliche Trainingsläufe in rennmäßigem Tempo auch mit Zeitnehmung. Teilnahme an alters- und leistungsadäquaten Wettkämpfen. | Weiterführen der Steigerung der Geschicklichkeit/Gewandtheit auf Ski unter Einbau verstärkter Rhythmuswechsel und erschwerter äußerer Bedingungen. Steigerung der Bewegungsvielfalt durch spielerisches Üben von Schwungformen. Erkennen richtiger und falscher Bewegungsmuster bei sich und anderen. Beherrschung der Renntechnik für Slalom, Riesenslalom und Super-Riesenslalom (Super-G) auch im Hinblick auf den Abfahrtslauf. Fahren unter wettkampfähnlichen Bedingungen (Start, Ziel, Zeitmessung,…). Teilnahme an alters- und leistungsadäquaten Wettkämpfen. |
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen.
 
-### Skisportliche Ausbildung (nur nordischer Schwerpunkt Langlauf):
+Skilauf nordisch
 
-| Sammeln spezieller Bewegungserfahrungen in den Grundsportarten (Geräteturnen, Leichtathletik, Schwimmen, Spiele…). Verbesserung der konditionellen Grundlagen in sportnahen Bewegungsfeldern (zB bei Bergwanderungen mit Stöcken, Imitationsübungen, auf Skirollern und Inline-Skatern). Gewöhnungen an das Gerät (Diagonalski und Skatingski) durch Übungen innerhalb und außerhalb des verspurten Geländes. Weitere Bewegungserfahrungen innerhalb und außerhalb des verspurten Geländes. |
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil demonstrieren;
 
-| Erwerben der Grundtechniken (Diagonalschritttechnik und Skatingtechnik). | Diagonalschritttechnik und Skatingtechnik in Feinform (in ebener und ansteigender bis stark ansteigender Spur). |
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen;
 
-| Bewältigung steiler Abfahrten und Kurvenfahrten. Erfahren von Geländesprüngen und Sprüngen über kleine Schanzen. |
+- – die Grundbegriffe der Skipräparation wiedergeben sowie die Grundtätigkeiten der Skipräparation zeigen.
 
-| Geländeanpassung durch Technikwechsel erlernen. Renntechnik unter wettkampfmäßigen Bedingungen erlernen. Teilnahme an alters- und leistungsadäquaten Wettkämpfen. | Geländeanpassung und Geländeausnützung durch Technikwechsel erlernen und einen harmonischen Technikwechsel ohne Geschwindigkeitsverlust beherrschen. Verschiedene Strecken im klassischen und im freien Stil rennmäßig bewältigen. Teilnahme an alter- und leistungsadäquaten Wettkämpfen. |
+Sprunglauf und Nordische Kombination
 
-### Skisportliche Ausbildung (nur nordischer Schwerpunkt Sprunglauf):
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten in der Skatingtechnik demonstrieren;
 
-| Sammeln spezieller Bewegungserfahrungen für den Sprunglauf in den Grundsportarten (Geräteturnen, Leichtathletik, Schwimmen, Spiele…) Übungen zum Erlernen der grundlegenden technischen Fertigkeiten. Grobformung der technischen Elemente Anfahrt, Absprung, Luftfahrt, Aufsprung und Ausfahrt. Imitationsübungen für den Sprunglauf. Grundausbildung im Ski- und Langlauf. Geländesprünge und Sprünge über kleine Schanzen (15 bis 30 Meter, flache Flugbahn). Springen unter wettkampfähnlichen Bedingungen. | Sammeln spezieller Bewegungserfahrungen für den Sprunglauf in den Grundsportarten unter besonderer Beachtung der technischen Fertigkeiten für Absprung und Landung. Verbesserung der Grobformung, Feinformung der technischen Elemente. Verbesserung der Koordination der Bewegungsabläufe von Anfahrt bis Ausfahrt (Anfahrtshocke, Absprung, Luftfahrt, Landung, Ausfahrt). Imitationsübungen zur Flugschulung. Verbesserung der alpinen skisportlichen Ausbildung. Feinformung der technischen Elemente des Langlaufens (nordische Kombination). Systematische Anpassung an größere Weiten mit höherer Geschwindigkeit (Schanzengröße 30 bis 60 Meter, flachere Flugbahn). Sammeln von Erfahrungen durch Springen auf Mattenschanzen. Trainieren unter wettkampfähnlichen Bedingungen. Teilnahme an alters- und leistungsadäquaten Wettkämpfen. |
+- – Imitationsübungen für Sprunglauf auf stabilen und instabilen Untergrund durchführen;
 
-### Erweiterungsbereich:
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Sprungtechnik umsetzen;
 
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil der Anlage 1).
+- – die Grundbegriffe der Skipräparation wiedergeben sowie die Grundtätigkeiten der Skipräparation zeigen.
+
+Biathlon
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil demonstrieren;
+
+- – den Umgang und die sichere Handhabung mit dem Luftgewehr anwenden;
+
+- – die Biathlontechnik mit dem Luftgewehr im Anschlag liegend und stehend (mit Schussabgabe) zeigen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Biathlontechnik einsetzen;
+
+- – die Grundbegriffe der Skipräparation wiedergeben sowie die Grundtätigkeiten der Skipräparation zeigen.
+
+Anwendungsbereiche
+
+Kleine Bewegungs- und Sportspiele
+
+- – Spielobjekte auch in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik);
+
+- – Bewegungen von Mitspielerinnen und Mitspielern erkennen und darauf situationsgerecht reagieren (Taktik).
+
+Laufen, Springen, Werfen/Stoßen
+
+- – Grobformen leichtathletischer Disziplinen ausführen sowie grundlegende Bewegungsmerkmale beschreiben;
+
+- – aus verschiedenen Positionen starten und kurze Strecken sprinten sowie das Alter in Minuten gleichmäßig laufen;
+
+- – den Anlauf in weite/hohe Sprünge mit linkem und rechtem Bein umsetzen;
+
+- – Gegenstände mit Dreischritt Anlauftechnik weit werfen.
+
+Gymnastik, Tanz und Bewegungskünste
+
+- – Rhythmen erkennen und in Bewegung umsetzen sowie vorgegebene Bewegungen rhythmisch nachmachen;
+
+- – sich durch einfache Tanzformen und Bewegungskünste ausdrücken;
+
+- – Gymnastik ohne und mit Handgerät ausführen;
+
+- – einfache Bewegungskünste ohne und mit verschiedenen Materialien und Geräten ausführen.
+
+Zweikämpfe/Selbstverteidigung
+
+- – Körperkräfte und deren Wirkung (Macht und Gewalt) erkennen;
+
+- – Grenzen erkennen und setzen; Stopp Signale setzen und beachten;12
+
+- – sicher fallen und abrollen (Fallschule).
+
+Turnerische Grundfertigkeiten
+
+- – vielfältige Bewegungsformen am Boden, an Geräten und Gerätekombinationen: stützen, hangeln, klettern, schaukeln, schwingen, rollen, drehen, auf stabilen und labilen Unterlagen und Geräten balancieren;
+
+- – beidbeinig von einem Sprunggerät abspringen und sicher landen;
+
+- – normierte Turnelemente auf grundlegendem Niveau ausführen (zB Turn10).
+
+Ski alpin
+
+- – verschiedene Schwungarten auch bei größeren und kleineren Schwungformen und verschiedenen Geschwindigkeiten in der Grundform bewältigen;
+
+- – sich mit höhere Geschwindigkeit und längere Kurvenradien fortbewegen;
+
+- – verschiedene Startechniken erlernen und festigen;
+
+- – die aktuelle Renntechnik für Slalom, Riesentorlauf und Super-G bei wettkampfähnlichen Formen altersgemäß umsetzen.
+
+Skilauf nordisch
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen.
+
+Sprunglauf und Nordische Kombination
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – Sprünge auf Schülerschanzengröße (bis 75m) sowie wettkampfähnliche Trainingssprünge bewältigen.
+
+Biathlon
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – sich innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – Imitationsübungen (Trockentraining ohne Schussabgabe) auf stabilen und instabilen Untergrund mit dem Luftgewehr durchführen;
+
+- – Bewegungsmuster bei sich erkennen und bewerten.
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Üben und Trainieren benennen.
+
+Anwendungsbereiche
+
+- – wesentliche Bewegungsmerkmale ausgewählter sportlicher Bewegungen beschreiben (Bewegungslernen);10
+
+- – Turngeräte sicher nutzen sowie Gefahrenquellen und Sicherheitsmaßnahmen nennen (Sicherheit);
+
+- – die Bedeutung von Hygiene und zweckmäßiger Ausrüstung für die sportliche Tätigkeit erklären (Gesundheit).
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – in Kleingruppen situationsadäquat und zielorientiert kommunizieren und kooperieren.
+
+Anwendungsbereiche
+
+- – Gruppenregeln verstehen, kommunizieren, vereinbaren und überprüfen;
+
+- – persönliches Verhalten in (Klein-) Gruppen auf allgemeiner Ebene wahrnehmen und beschreiben;
+
+- – grundlegende Aspekte von Kommunikationsprozessen in Gruppen nennen (ua.: Wie wird miteinander gesprochen? Wie wird zugehört? Auf wen wird reagiert?)5;
+
+- – eigene Rolle bei Gemeinschaftsaufgaben wahrnehmen (zB Geräteaufbau).
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – den Körper und die eigene körperliche Leistungsfähigkeit wahrnehmen.
+
+Anwendungsbereiche
+
+- – körperliche Abläufe wie Anstrengung – Ermüdung – Erholung und konditionelle Fähigkeiten (Kraft, Ausdauer, Beweglichkeit, …) wahrnehmen und das Körpererleben in einfacher Weise versprachlichen.
+
+2. Klasse:
+
+### Kompetenzbereich Fachkompetenz
+
+Die Schülerinnen und Schülern können im Bereich der allgemeinsportlichen Ausbildung
+
+- – grundlegende Spielfähigkeiten und Spielfertigkeiten in Spielsituationen und vereinfachten Sport- und Rückschlagspielen in den Bereichen Technik, Taktik und in der Regelkunde im Spiel demonstrieren;
+
+- – ihr technisches Fertigkeitsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf zeigen;
+
+- – einfache Grundelemente gestalterischer Bewegungsformen in Gymnastik, Tanz, Bewegungskünsten ausführen;
+
+- – einfache Techniken in Kampfformen/Selbstverteidigung anwenden;
+
+- – turnerische Grundfertigkeiten an verschiedenen Geräten und am Boden in vielfältigen Bewegungssituationen demonstrieren und in ihren Grundlagen beschreiben;
+
+- – einfache sportartspezifische Techniken mit einem gleitenden Sportgerät sicher anwenden sowie Bewegungsmerkmale beschreiben und sicherheitsrelevante Bestimmungen (zB Pistenregeln) wiedergeben. (Diese Kompetenz kann auf Beschluss des Schulforums auch in eine andere Schulstufe verlegt werden);
+
+- – sicher in zwei Schwimmlagen in der Grundtechnik schwimmen, tauchen und ins Wasser springen sowie Bewegungsmerkmale beschreiben und Baderegeln wiedergeben. (Diese Kompetenz kann auf Beschluss des Schulforums auch in eine andere Schulstufe verlegt werden).
+
+Die Schülerinnen und Schüler können in der jeweiligen gewählten Sparte der skisportlichen Ausbildung
+
+Ski alpin
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten demonstrieren;
+
+- – sich im „freien Gelände“ mit Ski sicher bewegen;
+
+- – im freien Skilauf unter wechselnden äußeren Bedingungen auch schwere Pisten bewältigen;
+
+- – geschnittene und gesetzte Schwünge auch mit Rhythmuswechsel sicher ausführen;
+
+- – verschiedene Startechniken anwenden;
+
+- – verschiedene Schwungarten auch bei größeren und kleineren Schwungformen und verschiedenen Geschwindigkeiten in der Grundform bewältigen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen.
+
+Skilauf nordisch
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil demonstrieren;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen;
+
+- – die Grundbegriffe der Skipräparation wiedergeben sowie die Grundtätigkeiten der Skipräparation zeigen.
+
+Sprunglauf und Nordische Kombination
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten in der Skatingtechnik demonstrieren;
+
+- – Imitationsübungen für Sprunglauf auf stabilen und instabilen Untergrund durchführen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Sprungtechnik umsetzen;
+
+- – die Grundbegriffe der Skipräparation wiedergeben sowie die Grundtätigkeiten der Skipräparation zeigen.
+
+Biathlon
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil demonstrieren;
+
+- – den Umgang und die sichere Handhabung mit dem Luftgewehr anwenden;
+
+- – die Biathlontechnik mit dem Luftgewehr im Anschlag liegend und stehend (mit Schussabgabe) zeigen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Biathlontechnik einsetzen;
+
+- – die Grundbegriffe der Skipräparation wiedergeben sowie die Grundtätigkeiten der Skipräparation zeigen.
+
+Anwendungsbereiche
+
+vereinfachte Sport- und Rückschlagspiele
+
+- – Spielobjekte, auch unter Wettkampfbedingungen, in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik);
+
+- – Spielpositionen einnehmen, Zuspielmöglichkeiten erkennen (Taktik).
+
+Lauf, Sprung und Wurf
+
+- – vielfältige Spiel-, Trainings- und Wettkampfformen durchführen;
+
+- – variantenreiche leichtathletische Techniken auch mit alternativen Übungsgeräten erproben.
+
+Gymnastik, Tanz, Bewegungskünste
+
+- – gymnastische Elemente mit Geräten ausführen;
+
+- – einfache Tanzelemente variieren und kombinieren, erfinden und gestalten.
+
+Kampfformen/Selbstverteidigung
+
+- – einfache Elemente der Selbstverteidigung sowie nonverbale und verbale Signale erkennen und deren Wirkung reflektieren.
+
+Turnerische Grundfertigkeiten
+
+- – die Technik beim Turnen am Boden und an Geräten vorzeigen;
+
+- – normierte Turnelemente mit dem Fokus auf Technik, Haltung und Dynamik ausführen und verbinden;
+
+- – Sprungbewegungen ausführen und sicher landen.
+
+Schwimmen
+
+- – Verhalten des Körpers im und unter Wasser wahrnehmen;
+
+- – Schwimmabzeichen (zB Fahrtenschwimmer/Allroundschwimmer) erwerben;
+
+- – Wettkämpfe mit richtiger Technik bestreiten.
+
+Ski alpin
+
+- – sich auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – höhere Geschwindigkeit und längere Kurvenradien beherrschen;
+
+- – über Wellen und altersgemäße Sprungschanzen (Geländekanten, …) fahren, springen und sicher landen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – unterschiedliche Starttechniken ausführen;
+
+- – die aktuelle Renntechnik für Slalom, Riesentorlauf und Super-G bei wettkampfähnlichen Formen altersgemäß umsetzen.
+
+Skilauf nordisch
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die aktuelle Renntechnik im klassischen und im freien Stil bei wettkampfähnlichen Formen umsetzen.
+
+Sprunglauf und Nordische Kombination
+
+- – skitechnisches Grundverhalten in der Skatingtechnik demonstrieren und in wechselnden Geländeformen anwenden;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo und aktueller Skitechnik bewältigen;
+
+- – Sprünge auf Schülerschanzengröße (bis 75m) sowie wettkampfähnliche Trainingssprünge bewältigen.
+
+Biathlon
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – sich innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – Imitationsübungen (Trockentraining ohne Schussabgabe) auf stabilen und instabilen Untergrund mit dem Luftgewehr durchführen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die aktuelle Renn- und Biathlontechnik im klassischen und im freien Stil bei wettkampfähnlichen Formen umsetzen;
+
+- – Bewegungsmuster bei sich erkennen und bewerten.
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln erklären.10
+
+Anwendungsbereiche
+
+- – Wissen über Bewegungsmerkmale anwenden, um Mitschülerinnen und Mitschüler in Lernprozessen zu unterstützen (Bewegungslernen);
+
+- – Gefahren und Gefahrensituationen erkennen, begründen sowie Sicherheitsmaßnahmen verstehen (Sicherheit);
+
+- – funktionelle und gesundheitsförderliche Bewegungsmuster vorzeigen und erklären, (Alltags-) Bewegungen funktionell und anatomisch richtig ausführen (Gesundheit);
+
+- – Grundsätze der Hygiene und Körperpflege beachten (Gesundheit);
+
+- – einfache organisatorische Aufgaben übernehmen (Organisation).
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – faires und nicht faires Verhalten differenzieren und sich selbst fair verhalten.5, 7
+
+Anwendungsbereiche
+
+- – an Verhaltensvereinbarungen mitwirken, diese überprüfen und Abweichungen lernwirksam benennen;
+
+- – Gruppenziele in kleinen Gruppen definieren;2
+
+- – eigene Regelverstöße erkennen und Konsequenzen akzeptieren.
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – die eigene sportliche Leistungsfähigkeit in Bezug auf sportliche Anforderungen wahrnehmen und im Hinblick auf weitere sportliche Entwicklungen realistisch einschätzen.
+
+Anwendungsbereiche
+
+- – geeignete individuelle Ziele setzen sowie Kriterien zur Zielerreichung festlegen;2
+
+- – die Anteile von Anstrengung, eigenen Fähigkeiten sowie äußeren Einflüssen (ua. erlebte Sicherheit in der Klassengemeinschaft) an der Zielerreichung erkennen und für Motivation und Lernen nutzen.
+
+3. Klasse:
+
+### Kompetenzbereich Fachkompetenz
+
+Die Schülerinnen und Schülern können im Bereich der allgemeinsportlichen Ausbildung
+
+- – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik in Sport- und Rückschlagspielen demonstrieren und regelkonform anwenden;
+
+- – ihr individuell gesetztes technisches Fertigkeits- und Leistungsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf erreichen und einfache Prinzipien des Übens und Trainierens nennen;
+
+- – einfache Bewegungsfolgen in Gymnastik/Akrobatik/Tanz und Bewegungskünsten verbinden und präsentieren;
+
+- – in kleinen Kämpfen/bei der Selbstverteidigung einfache technische und taktische Elemente einsetzen sowie vereinbarte Regeln einhalten;
+
+- – am Boden und an Geräten (zB Barren, Reck, Kasten, Schwebebalken, Trampolin, Ringe) Übungsverbindungen mit richtiger Technik ausführen, sensorisches Feedback nutzen und anhand von Bewegungsmerkmalen andern Rückmeldung geben;
+
+- – einfache sportartspezifische Techniken mit einem rollenden Sportgerät sicher anwenden und auf Sicherheit und Gefahren achten.12 (Diese Kompetenz kann auf Beschluss des Schulforums auch in eine andere Schulstufe verlegt werden.)
+
+Die Schülerinnen und Schüler können in der jeweiligen gewählten Sparte der skisportlichen Ausbildung
+
+Ski alpin
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten in Feinform demonstrieren;
+
+- – sich im „freien Gelände“ mit Ski auch bei wechselnden Sicht- und Schneeverhältnissen sicher bewegen;
+
+- – im freien Skilauf unter wechselnden äußeren Bedingungen auch schwere Pisten bewältigen;
+
+- – geschnittene und gesetzte Schwünge auch mit Rhythmuswechsel sicher ausführen;
+
+- – verschiedene Schwungarten auch bei größeren und kleineren Schwungformen und verschiedenen Geschwindigkeiten in der Feinform zeigen;
+
+- – verschiedene Startechniken situativ anwenden;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen;
+
+- – die Grundtätigkeiten der Skipräparation anwenden.
+
+Skilauf nordisch
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil in Feinform demonstrieren;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen;
+
+- – die Grundbegriffe und die Grundtätigkeiten der Skipräparation beherrschen.
+
+Sprunglauf und Nordische Kombination
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten in der Skatingtechnik in Feinform demonstrieren;
+
+- – Imitationsübungen für Sprunglauf auf stabilen und instabilen Untergrund durchführen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Sprungtechnik umsetzen;
+
+- – die Grundbegriffe und die Grundtätigkeiten der Skipräparation beherrschen.
+
+Biathlon
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil sicher demonstrieren;
+
+- – den Umgang und die sichere Handhabung mit dem Luftgewehr anwenden;
+
+- – die Biathlontechnik mit dem Luftgewehr im Anschlag liegend und stehend (mit Schussabgabe) zeigen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Biathlontechnik einsetzen;
+
+- – die Grundbegriffe der Skipräparation sowie die Grundtätigkeiten der Skipräparation beherrschen.
+
+Anwendungsbereiche
+
+Sport- und Rückschlagspiele
+
+- – in Rückschlagspielen das Spielobjekt im Spiel halten (annehmen, zuspielen, führen und ein Ziel treffen) (Technik);
+
+- – sportspielspezifische Technikelemente mit unterschiedlichen Bällen und Übungsgeräten durchführen;
+
+- – individual- und gruppentaktische Grundlagen (freilaufen, anbieten, formieren, …) im Spiel kennen, anwenden und reflektieren (Taktik).
+
+Boden- und Gerätturnen
+
+- – gebundene Formen (zB Turn10) und offene Formen (zB Parkour/Freerunning) des Turnens zeigen.
+
+Ski alpin
+
+- – sich auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – höhere Geschwindigkeit und längere Kurvenradien beherrschen;
+
+- – über Wellen und altersgemäße Sprungschanzen (Geländekanten, …) fahren, springen und sicher landen;
+
+- – Bewegungsvielfalt durch spielerisches Üben von Schwungformen demonstrieren;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die situativ richtigen Starttechniken ausführen;
+
+- – die aktuelle Renntechnik für Slalom, Riesentorlauf und Super-G bei wettkampfähnlichen Formen altersgemäß umsetzen;
+
+- – Elemente des Abfahrtslaufes (Hocke, Gleiten, ...) im Training situativ richtig anwenden.
+
+Skilauf nordisch
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – die Langlauftechnik den wechselnden Geländeformen entsprechend anwenden;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die aktuelle Renntechnik im klassischen und im freien Stil bei wettkampfähnlichen Formen umsetzen.
+
+Sprunglauf und Nordische Kombination
+
+- – skitechnisches Grundverhalten in der Skatingtechnik demonstrieren und in wechselnden Geländeformen anwenden;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – sich innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo und aktueller Skitechnik bewältigen;
+
+- – Sprünge auf Schülerschanzengröße (bis 75m) und wettkampfähnliche Trainingssprünge bewältigen.
+
+Biathlon
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – sich innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – Imitationsübungen (Trockentraining ohne Schussabgabe) auf stabilen und instabilen Untergrund mit dem Luftgewehr durchführen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die aktuelle Renntechnik im klassischen und freien Stil bei wettkampfähnlichen Formen umsetzen;
+
+- – Bewegungsmuster bei erkennen und bewerten.
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen im sportlichen Handeln berücksichtigen und nutzen.
+
+Anwendungsbereiche
+
+- – wesentliche Merkmale der eigenen Bewegungsausführung und der Bewegung anderer wahrnehmen, beschreiben und die Information für Lernprozesse nutzen (Bewegungslernen);10
+
+- – bei Bewegungsausführungen sichern und Hilfestellungen anwenden, die das Erlernen von Bewegungen unterstützen (Sicherheit und Lernen);
+
+- – Auswirkungen von sportlicher Belastung und Erholung auf den Körper beschreiben (Gesundheit);
+
+- – organisatorische Aufgaben verstehen und übernehmen (Organisation).2
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – eigene Meinungen und Interessen einbringen sowie die von anderen wahrnehmen und sich damit auseinandersetzen.8, 5
+
+Anwendungsbereiche
+
+- – Positionen in Sportspielen (Gruppen- und Teamtaktik) und Funktionen in Gruppen (Schiedsrichter/in, Trainer/in, Kapitän/in, ...) wahrnehmen und reflektieren;
+
+- – Rollen in Gruppen erkennen, Schülerinnen und Schülern sowie Gruppen in sozial passender Weise Feedback geben und ein solches selbst annehmen.
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – eigene Emotionen wahrnehmen und regulieren.
+
+Anwendungsbereiche
+
+- – Emotionen anderer Schülerinnen und Schüler im sportlichen Handeln einschätzen können und sich dazu in Beziehung setzen.
+
+4. Klasse:
+
+### Kompetenzbereich Fachkompetenz
+
+Die Schülerinnen und Schülern können im Bereich der allgemeinsportlichen Ausbildung
+
+- – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik unter Wettkampf/Leistungsbedingungen in Sport- und Rückschlagspielen unter Einhaltung der Regeln demonstrieren;
+
+- – im Rahmen der Teilnahme an einem leichtathletischen Mehrkampf die individuell optimale Leistung erbringen sowie Merkmale leichtathletischer Fertigkeiten kennen, beobachten und anderen rückmelden;
+
+- – komplexe Bewegungsfolgen in Gymnastik/Akrobatik/Tanz/Bewegungskünsten verbinden und präsentieren;
+
+- – einfache Abwehr- und Befreiungstechniken und -taktiken in kleinen Kämpfen/Selbstverteidigung/Kampfsport regelgerecht und fair anwenden;
+
+- – Übungsverbindungen am Boden und an Geräten aus dem Turn-10 auf technisch korrektem Niveau in gebundenen und offenen Formen ausführen sowie anhand von Prinzipien der Bewegungslehre beschreiben und reflektieren.
+
+Die Schülerinnen und Schüler können in der jeweiligen gewählten Sparte der skisportlichen Ausbildung
+
+Ski alpin
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten in Feinform demonstrieren;
+
+- – sich im „freien Gelände“ mit Ski auch bei wechselnden Sicht- und Schneeverhältnissen sicher bewegen;
+
+- – im freien Skilauf unter wechselnden äußeren Bedingungen auch schwere Pisten bewältigen;
+
+- – geschnittene und gesetzte Schwünge auch mit Rhythmuswechsel sicher ausführen;
+
+- – verschiedene Schwungarten auch bei größeren und kleineren Schwungformen und verschiedenen Geschwindigkeiten in der Feinform zeigen;
+
+- – verschiedene Startechniken situativ anwenden;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen;
+
+- – die Grundtätigkeiten der Skipräparation anwenden.
+
+Skilauf nordisch
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil in Feinform demonstrieren;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renntechnik umsetzen;
+
+- – die Grundbegriffe und die Grundtätigkeiten der Skipräparation beherrschen.
+
+Sprunglauf und Nordische Kombination
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten in der Skatingtechnik in Feinform demonstrieren;
+
+- – Imitationsübungen für Sprunglauf auf stabilen und instabilen Untergrund durchführen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Sprungtechnik umsetzen;
+
+- – die Grundbegriffe und die Grundtätigkeiten der Skipräparation beherrschen.
+
+Biathlon
+
+- – ihre Gewandtheit und Geschicklichkeit auf Ski und das skitechnische Grundverhalten im klassischen und im freien Stil sicher demonstrieren;
+
+- – den Umgang und die sichere Handhabung mit dem Luftgewehr anwenden;
+
+- – die Biathlontechnik mit dem Luftgewehr im Anschlag liegend und stehend (mit Schussabgabe) zeigen;
+
+- – bei alters- und leistungsadäquaten Wettkämpfen die aktuelle Renn- und Biathlontechnik umsetzen;
+
+- – die Grundbegriffe der Skipräparation sowie die Grundtätigkeiten der Skipräparation beherrschen.
+
+Anwendungsbereiche
+
+Sport- und Rückschlagspiele
+
+- – wettkampfnahes Technik- und Taktiktraining durchführen; an Wettkämpfen teilnehmen;
+
+- – Selbständig Spiele durchführen; Spiele leiten.
+
+Gymnastik/Akrobatik/Tanz/Bewegungskünste
+
+- – Einzel- und Gruppenchoreografie, Vorführungen; tänzerische, gymnastische und akrobatische Bewegungsformen zeigen.
+
+Boden- und Gerätturnen
+
+- – an Wettkämpfen teilnehmen und Übungen formvoll präsentieren;
+
+- – gegenseitig sichern und Hilfestellung leisten.
+
+Ski alpin
+
+- – sich auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – höhere Geschwindigkeit und längere Kurvenradien beherrschen;
+
+- – über Wellen und altersgemäße Sprungschanzen (Geländekanten, …) fahren, springen und sicher landen;
+
+- – Bewegungsvielfalt durch spielerisches Üben von Schwungformen demonstrieren;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die situativ richtigen Starttechniken ausführen;
+
+- – die aktuelle Renntechnik für Slalom, Riesentorlauf und Super-G bei wettkampfähnlichen Formen altersgemäß umsetzen;
+
+- – Elemente des Abfahrtslaufes (Hocke, Gleiten, ...) im Training situativ richtig anwenden.
+
+Skilauf nordisch
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – die Langlauftechnik den wechselnden Geländeformen entsprechend anwenden;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die aktuelle Renntechnik im klassischen und im freien Stil bei wettkampfähnlichen Formen umsetzen.
+
+Sprunglauf und Nordische Kombination
+
+- – skitechnisches Grundverhalten in der Skatingtechnik demonstrieren und in wechselnden Geländeformen anwenden;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – sich innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo und aktueller Skatingtechnik bewältigen;
+
+- – Sprünge auf Schülerschanzengröße (bis 75m) und wettkampfähnliche Trainingssprünge bewältigen.
+
+Biathlon
+
+- – auf verschiedenen gleitenden Sportgeräten auf Schnee sicher fortbewegen;
+
+- – sich innerhalb und außerhalb des verspurten Geländes auf Ski sicher bewegen;
+
+- – Sprünge über kleine Schanzen und Wellen sicher landen;
+
+- – Imitationsübungen (Trockentraining ohne Schussabgabe) auf stabilen und instabilen Untergrund mit dem Luftgewehr durchführen;
+
+- – wettkampfähnliche Trainingsläufe in rennmäßigem Tempo bewältigen;
+
+- – die aktuelle Renntechnik im klassischen und freien Stil bei wettkampfähnlichen Formen umsetzen;
+
+- – Bewegungsmuster bei erkennen und bewerten.
+
+### Kompetenzbereich Methodenkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln bewerten.
+
+Anwendungsbereiche
+
+- – die Qualität von Bewegungsausführungen nach vorgegebenen Kriterien beobachten, bewerten sowie Methoden zur Verbesserung kennen und anwenden (Bewegungslernen);
+
+- – angemessene Sicherheitsmaßnahmen vorausschauend treffen und sachgerecht umsetzen (Sicherheit);
+
+- – geeignete Übungen zur Dehnung, Kräftigung und Mobilisation auswählen und korrekt ausführen (Gesundheit);
+
+- – Bei Wettkampforganisation und -durchführung wesentliche Aufgaben übernehmen (Organisation).2
+
+### Kompetenzbereich Sozialkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – gruppendynamische Prozesse in der Grundstruktur erkennen, beschreiben und bewusst mitgestalten sowie Machtverhältnisse reflektieren.5, 7
+
+Anwendungsbereiche
+
+- – eigene Interessen bei Entscheidungsprozessen beschreiben;
+
+- – in Aufgabenstellungen die unterschiedlichen Kompetenzen der Gruppenmitglieder benennen und nutzen.
+
+### Kompetenzbereich Selbstkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – körperlicher Aktivität und Sport einen persönlichen Sinn geben.
+
+Anwendungsbereiche
+
+- – eigene Bewegungsvorlieben erkennen;
+
+- – Anstrengungsbereitschaft und Anstrengungsrealisierung reflektieren;
+
+- – Bewegung- und Sportmöglichkeiten außerhalb der Schule erkunden und im Hinblick auf individuelle Interessen überprüfen.12
+
+| 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
 
 ## B. VERBINDLICHE ÜBUNGEN
 
@@ -368,18 +1140,40 @@ Siehe Anlage 1.
 
 ## D. UNVERBINDLICHE ÜBUNGEN
 
-Siehe Anlage 1.
+Siehe Anlage 1 mit dem Zusatz:
+
+### Bildungs- und Lehraufgabe:
+
+Die Bildungs- und Lehraufgabe des Pflichtgegenstands Bewegung und Sport (für alle Schulstufen) ist sinngemäß auch in der unverbindlichen Übung umzusetzen.
+
+### Lehrstoff:
+
+Der im Pflichtgegenstand Bewegung und Sport in den jeweiligen Schulstufen angeführte Lehrstoff gilt ebenso für die unverbindliche Übung, wobei entweder eine Intensivierung (besonderes Leistungsniveau) oder eine Ergänzung und Erweiterung, insbesondere unter der Berücksichtigung entsprechender Anforderungen für besonders begabte und interessierte Schülerinnen und Schüler, möglich ist.
+
+Dabei sollen den Gesichtspunkten der Wahlmöglichkeit, der örtlichen Gegebenheiten, der personellen Voraussetzungen und dem Interesse sowie der Bedürfnisse der Schülerinnen und Schüler Rechnung getragen werden:
+
+- – Ausgewählte Bereiche aus dem Lehrstoff des Pflichtgegenstandes Bewegung und Sport;
+
+- – Spezialisierung und Perfektionierung in bestimmten Lehrstoffbereichen;
+
+- – Freizeitwertige Sportarten; Natur- und Trendsportarten;
+
+- – Angebote zur Verbesserung der Fitness, Bewegung als Ausgleich, Entspannung;
+
+- – Hinführen zu jugendgemäßen und sachgerecht angewendeten Trainingsformen;
+
+- – Aktuelle Anlässe sind besonders zu berücksichtigen.
 
 ## E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
-### DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
+### Deutsch in der Deutschförderklasse
 
-Wie Anlage 1 Sechster Teil Abschnitt F
+Wie Anlage 1, achter Teil, Abschnitt F.
 
-### WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN
+### Weitere Pflichtgegenstände und verbindliche Übungen
 
-Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
-### FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
+### Freigegenstände und unverbindliche Übungen
 
-Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
