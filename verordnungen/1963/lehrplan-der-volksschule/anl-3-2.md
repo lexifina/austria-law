@@ -1058,6 +1058,8 @@ Bemerkung zur Stundentafel der Grundstufen I und II (1. bis 4. Schulstufe)
 
 | Berufsorientierung | - | x | x | x |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
+
 | - | 0-1 | 0-1 | 0-1 | 1-4 |
 
 | Gesamtwochenstundenzahl |
@@ -1110,6 +1112,8 @@ Bemerkung zur Stundentafel der Grundstufen I und II (1. bis 4. Schulstufe)
 
 | Berufsorientierung | - | - | x | x |
 
+| Digitale Grundbildung | x | x | x | x |
+
 | Gesamtwochenstundenzahl | 30 | 32,5 | 32,5 | 33 | 128 |
 
 | Freigegenstände und unverbindliche Übungen |
@@ -1143,6 +1147,8 @@ Therapeutisch-funktionelle Übungen: Aus der verbindlichen Übung „Therapeutis
 Lebens- und Identitätskunde: 20 Jahresstunden, die im Rahmen der zur Verfügung stehenden Gesamtwochenstundenzahl der Unterrichtsgegenstände zu berücksichtigen sind. Die Gesamtwochenstundenanzahl wird dadurch nicht verändert.
 
 Berufsorientierung: Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden (im Rahmen der autonomen Stundentafel). Sofern keine schulautonomen Lehrplanbestimmungen bestehen in der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht der Pflichtgegenstände.
+
+Digitale Grundbildung: Integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Es kann schulautonom als eigene Verbindliche Übung oder als Verbindliche Übung teilweise integriert in den Unterricht von Pflichtgegenständen, wobei eine Wochenstunde 32 integrierten Jahresstunden entspricht, oder als Pflichtgegenstand geführt werden.
 
 Freigegenstände und unverbindliche Übungen: Es ist sowohl die ganzjährige, als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich. Das Angebot stellt in der Regel eine Vertiefung bzw. Ergänzung eines Pflichtgegenstandes bzw. der verbindlichen Übungen dar und soll so ausgewogen und breit sein, dass die Schülerinnen und Schüler eine Auswahl entsprechend ihrer Interessen, Neigungen und speziellen Bedürfnisse vorfinden. Auf eine geeignete Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Ebenso können zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die besonderen Bedürfnisse, Interessen und Neigungen der Schülerinnen und Schüler vorgesehen werden.
 
@@ -2685,6 +2691,32 @@ Durch vielfältige Bewegungsangebote werden grundlegende Erfahrungen vor allem i
 - – Bewegungs- und Sprechrhythmus
 
 - – Partner- und Gruppenübungen
+
+### Digitale Grundbildung
+
+### Didaktische Grundsätze:
+
+Bei Erarbeitung der Kompetenzen Medienbildung, Informatische Bildung und Gestaltungskompetenz ist auf die Lebenswirklichkeit und die Vorkenntnisse der Schülerinnen und Schüler sowie ihre individuellen Möglichkeiten Bedacht zu nehmen. Es sollen auf Basis ausgewogener, integrativer und kreativer Zugänge möglichst verschiedenartige altersgemäße, fach- und beeinträchtigungsspezifische (ganzheitliche) Lehr- und Lernmethoden zur Anwendung kommen.
+
+Auf die unterschiedliche Lebens- und Lernerfahrung bei gehörlosen bzw. hochgradig schwerhörigen Schülerinnen und Schülern ist in besonderem Maße zu achten.
+
+Die für den Spracherwerb definierten Zugangsweisen sind im Unterrichtsgegenstand Digitale Grundbildung zu berücksichtigen, da sich das durch die Hörbehinderung meist eingeschränkte Sprachvermögen auch hier erschwerend auswirkt.
+
+Der Wortschatz des Unterrichtsgegenstandes Digitale Grundbildung ist sukzessiv aufzubauen und zu festigen, wobei sich die Unterrichtssprache am Sprachvermögen der einzelnen Schülerin bzw. des einzelnen Schülers ausrichtet.
+
+Siehe dazu auch die speziellen didaktischen Grundsätze des Unterrichtsgegenstandes Deutsch, Lesen, Schreiben, Kommunikation.
+
+Digitale Medien stellen für Kinder mit Behinderungen eine zentrale Möglichkeit zur sozialen Teilhabe dar. Dazu zählen unter anderem Kontaktaufnahme, sich mitteilen zu können und Hilfe kompensatorisch zu bekommen.
+
+Im Sinne der Barrierefreiheit werden geeignete Werkzeuge, entsprechende Konfigurationen sowie assistierende Systeme eingesetzt, um Schülerinnen und Schülern mit Hörbehinderungen unter der Berücksichtigung ihrer individuellen Lernvoraussetzungen Zugang zu den Inhalten zu ermöglichen.
+
+Des Weiteren gilt zu beachten, dass Schülerinnen und Schülern mit einer Sinnesbehinderung für die Erarbeitung der Inhalte ausreichend Zeit zur Verfügung gestellt wird.
+
+### Lehrstoff:
+
+Die konkreten Anwendungsbereiche des Unterrichtsgegenstandes Digitale Grundbildung sind unter der Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerinnen und Schüler so zu wählen, dass sie sich an der Lebenswirklichkeit und Umsetzbarkeit für gehörlose und hochgradig schwerhörige Schülerinnen und Schüler orientieren und ihre Möglichkeiten zu eigenständiger Reflexion und Kritik, informatischem Arbeiten und Gestalten im digitalen Raum und mit digitalen Medien festigen und erweitern.
+
+Dabei gilt es, die aus der Sinnesbehinderung erwachsenden Einschränkungen im Bereich von Sprache und Umwelterfahrung besonders zu berücksichtigen und die Anwendungsbereiche mit den individuellen (Kommunikations-) Bedürfnisse der Schülerin bzw. des Schülers zu verbinden. Die Arbeit mit alternativen Kommunikationsformen ist zeitaufwändig und benötigt ggf. Hilfestellung durch die Lehrerin bzw. den Lehrer.
 
 ## 9 C) GRUNDSTUFE I UND II, SEKUNDARSTUFE I
 

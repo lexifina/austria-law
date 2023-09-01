@@ -954,6 +954,8 @@ Muttersprachlicher Unterricht: Für Schülerinnen und Schüler anderen Erstsprac
 
 | Berufsorientierung | 0 | 0-1 | 0-1 | 1-2 | 1-4 |
 
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
+
 | Gesamtwochenstundenzahl | 30-34 | 31-35 | 31-36 | 32-37 | 132 |
 
 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
@@ -991,6 +993,8 @@ Muttersprachlicher Unterricht: Für Schülerinnen und Schüler anderen Erstsprac
 | Blindenspezifische Übungen - Anwendung elektronischer Hilfsmittel - Blindenspezifische Schriftsysteme - Orientierung und Mobilität - Lebenspraktische Fertigkeiten - Low Vision - Hörerziehung - Tasterziehung | 4 | 4 | 4 | 4 | 16 |
 
 | Berufsorientierung | -- | -- | x | x |
+
+| Digitale Grundbildung | x | x | x | x |
 
 | Gesamtwochenstundenzahl | 32 | 33,5 | 33,5 | 33 | 132 |
 
@@ -1037,6 +1041,8 @@ Technisches Werken, Textiles Werken: Als alternative Pflichtgegenstände.
 Blindenspezifische Übungen: Die im Rahmen der verbindlichen Übungen angeführten Blindenspezifischen Übungen Orientierung und Mobilität, Lebenspraktische Fertigkeiten und Low Vision können auf Grund der unterschiedlichen Voraussetzungen der Schülerinnen und Schülern nicht einer bestimmten Schulstufe zugeordnet werden. Die Auswahl und der Zeitpunkt des Einsatzes der Unterrichtsangebote erfolgen auf der Grundlage des jeweils individuellen Status der vorhandenen Sehschädigung. Anwendung elektronischer Hilfsmittel und Blindenspezifische Schriftsysteme sind aufbauende Unterrichtsgegenstände und beginnen mit der 5. Schulstufe. Der Unterricht kann sowohl in Form von fixen Wochenstunden als auch geblockt in Kursform oder sofern zweckmäßig integrativ im Rahmen der Pflichtgegenstände angeboten werden.
 
 Berufsorientierung: Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden (im Rahmen der autonomen Stundentafel). Sofern keine schulautonomen Lehrplanbestimmungen bestehen in der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht der Pflichtgegenstände.
+
+Digitale Grundbildung: Integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Es kann schulautonom als eigene Verbindliche Übung oder als Verbindliche Übung teilweise integriert in den Unterricht von Pflichtgegenständen, wobei eine Wochenstunde 32 integrierten Jahresstunden entspricht, oder als Pflichtgegenstand geführt werden.
 
 Freigegenstände; Allgemeine Interessen- und Begabungsförderung: Es ist sowohl die ganzjährige, als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich. Das Angebot stellt in der Regel eine Vertiefung bzw. Ergänzung eines Pflichtgegenstandes bzw. der verbindlichen Übungen dar und soll so ausgewogen und breit zu sein, dass die Schülerinnen und Schüler eine Auswahl entsprechend ihrer Interessen, Neigungen und speziellen Bedürfnisse vorfinden. Auf eine geeignete Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Ebenso können zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die besonderen Bedürfnisse, Interessen und Neigungen der Schülerinnen und Schüler vorgesehen werden.
 
@@ -2643,6 +2649,28 @@ Verkehrserziehung ist mit der verbindlichen Übung Orientierung und Mobilität z
 Da durch den fehlenden Blickkontakt die Kontrolle fehlt, wie man auf andere Menschen wirkt, ist ausführliches Üben und Reflektieren von Verhaltensmustern und -regeln (Mimik, Gestik usw.) erforderlich.
 
 Die Bedeutung einer umfassenden Mobilität und die Beherrschung lebenspraktischer Fertigkeiten für ein selbstbewusstes und selbstbestimmtes (berufliches) Leben ist den Schülerinnen und Schülern verständlich und einsichtig zu machen.
+
+### Digitale Grundbildung
+
+### Didaktische Grundsätze:
+
+Der Unterrichtsgegenstand Digitale Grundbildung als verbindliche Übung setzt den sicheren Umgang mit sehbehinderten- und blindenspezifischen Ein- und Ausgabegeräten voraus. Auf den fächerverbindenden Erwerb und die Vertiefung dieser Anwendungskompetenzen ist auch im Rahmen des Unterrichtsgegenstandes Digitale Grundbildung zu achten.
+
+Bei Erarbeitung der Kompetenzen Medienbildung, Informatische Bildung und Gestaltungskompetenz ist auf die Lebenswirklichkeit und die Vorkenntnisse der Schülerinnen und Schüler sowie ihre individuellen Möglichkeiten Bedacht zu nehmen. Es sollen auf Basis ausgewogener, integrativer und kreativer Zugänge möglichst verschiedenartige altersgemäße, fach- und beeinträchtigungsspezifische (ganzheitliche) Lehr- und Lernmethoden zur Anwendung kommen.
+
+Die sensorischen Wahrnehmungen (tasten, spüren, fühlen, hören, riechen, schmecken) sind in den Unterricht stärker einzubeziehen. Auf die unterschiedliche Lebens- und Lernerfahrung bei blinden bzw. hochgradig sehbehinderten Schülerinnen und Schülern ist in besonderem Maße zu achten.
+
+Der Wortschatz des Unterrichtsgegenstandes Digitale Grundbildung ist, ergänzt durch sehbehinderten- und blindenspezifische Fachbegriffe, sukzessiv aufzubauen und zu festigen. Siehe dazu auch insbesondere didaktische Grundsätze des Unterrichtsgegenstandes Deutsch, Lesen, Schreiben, Kommunikation.
+
+Digitale Medien und die Anwendung derer mit blinden- und sehbehindertenspezifischen elektronischen Hilfsmitteln stellen für hochgradig sehbehinderte und blinde Kinder eine zentrale Möglichkeit zur sozialen Teilhabe dar. Dazu zählen unter anderem der Abbau von bestehenden Barrieren, Kontaktaufnahme mit anderen, sich mitteilen zu können und Hilfe kompensatorisch zu bekommen.
+
+Im Sinne der Barrierefreiheit werden geeignete Werkzeuge, entsprechende Konfigurationen sowie assistierende Systeme (Software, Hardware) bereitgestellt und eingesetzt, um blinden und hochgradig sehbehinderten Schülerinnen und Schülern unter der Berücksichtigung ihrer individuellen Lernvoraussetzungen Zugang zu den Inhalten zu ermöglichen. Des Weiteren gilt zu beachten, dass Schülerinnen und Schülern mit einer Sinnesbehinderung für die Erarbeitung der Inhalte ausreichend Zeit zur Verfügung gestellt wird.
+
+### Lehrstoff:
+
+Die konkreten Anwendungsbereiche des Unterrichtsgegenstandes Digitale Grundbildung sind so zu wählen, dass sie sich an der Lebenswirklichkeit und Umsetzbarkeit für blinde bzw. hochgradig sehbehinderte Schülerinnen und Schüler orientieren und ihre Möglichkeiten zu eigenständiger Reflexion und Kritik, informatischem Arbeiten und Gestalten im digitalen Raum und mit digitalen Medien festigen und erweitern.
+
+Es können nicht alle Informationen einer grafischen Darstellung auf einen tastbaren Plan bzw. alternative Darstellungsformen übertragen werden. Video- und Bildmaterialien, Grafiken, Skizzen, Diagramme usw. sind sprachlich oder taktil so aufzubereiten, dass ein Nachvollziehen der Informationen gewährleistet ist. Video- und Bildinhalte müssen ggf. vereinfacht, vergrößert oder verbalisiert werden. Die Arbeit mit alternativen Darstellungsformen ist zeitaufwändig und benötigt ggf. Hilfestellung durch die Lehrerin bzw. den Lehrer.
 
 ## 9 c) Grundstufe I und II, Sekundarstufe I
 
