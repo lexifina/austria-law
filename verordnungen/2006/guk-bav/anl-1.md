@@ -16,4 +16,4 @@
 
 | AEDL Sich bewegen: – Bedeutung der Bewegung – Beobachtung – Körperhaltung etc. – Risikofaktoren – Prophylaxen: Dekubitus, Thrombose, Kontraktur – Unterstützung bei der Bewegung | 20 |
 
-| Einführung in die Arznei-mittellehre | – Begriffserklärung – Darreichungsformen – therapeutische Bandbreite – Aufnahme und Ausscheidung – unerwünschte Arzneimittelwirkungen – Arzneimittelgruppen – Verabreichung von Arzneimitteln | 20 | Arzt/Ärztin, Pharmazeut/ Pharmazeutin | Einzel-prüfung |
+| Einführung in die Arznei-mittellehre | – Begriffserklärung – Darreichungsformen – therapeutische Bandbreite – Aufnahme und Ausscheidung – unerwünschte Arzneimittelwirkungen – Arzneimittelgruppen – Verabreichung von Arzneimitteln | 20 | Arzt/Ärztin, Pharmazeut/Pharmazeutin, Lehrer/Lehrerin für Gesundheits- und Krankenpflege | Einzel-prüfung |
