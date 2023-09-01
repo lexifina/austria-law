@@ -16,7 +16,7 @@
 
 | A.1. | Pflichtgegenstände2 |
 
-| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 8 | (III)/III | 1. |
+| 1. | Religion/Ethik3 | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | 2. | Elementarpädagogik (unter 1 bis 6 Jahre) – Theorie und Praxis |
 
@@ -24,19 +24,21 @@
 
 | 2.2 | Inklusive Pädagogik | 1 | 1 | 1 | 1 | 4 | II |
 
-| 2.3 | Didaktik | 5 | 5 | 5 | 4 | 19 | II |
+| 2.3 | Didaktik | 5 | 5 | 4 | 4 | 18 | II |
 
 | 2.4 | Praxis | 6 | 5 | 5 | 5 | 21 | III |
 
-| 2.5 | Deutsch (einschließlich Kinder- und Jugendliteratur) | 1 | 1 | 1 | 1 | 4 | I |
+| 2.5 | Frühe sprachliche Bildung und Förderung | 1 | 1 | 2 | 1 | 5 | II |
 
-| 2.6 | Deutsch als Zweitsprache | - | - | 2 | - | 2 | II |
+| 2.6 | Deutsch (einschließlich Kinder- und Jugendliteratur) | 1 | 1 | 1 | 1 | 4 | I |
 
-| 2.7 | Organisation, Management und Recht, wissenschaftliches Arbeiten | - | 1 | 1 | 1 | 3 | II |
+| 2.7 | Deutsch als Zweitsprache | - | - | 2 | - | 2 | II |
 
-| 2.8 | Gesundheit und Ernährung, Physiologische Grundlagen | 2 | - | - | 1 | 3 | III |
+| 2.8 | Organisation, Management und Recht, wissenschaftliches Arbeiten | - | 1 | 1 | 1 | 3 | II |
 
-| 2.9 | Medienpädagogik | - | 1 | - | 1 | 2 | III |
+| 2.9 | Gesundheit und Ernährung, Physiologische Grundlagen | 2 | - | - | 1 | 3 | III |
+
+| 2.10 | Medienpädagogik | - | 1 | - | 1 | 2 | III |
 
 | 3. | Ausdruck, Gestaltung und Bewegung |
 
@@ -50,9 +52,9 @@
 
 | 3.2 | Musikalischer Bereich |
 
-| 3.2.1 | Musikerziehung, Stimmbildung und Sprechtechnik3 | 3 | 3 | 2 | 2 | 10 | IVa |
+| 3.2.1 | Musikerziehung, Stimmbildung und Sprechtechnik4 | 3 | 2 | 2 | 2 | 9 | IVa |
 
-| 3.2.2 | Instrumentalunterricht4 | 2 | 1 | 2 | 1 | 6 | IV |
+| 3.2.2 | Instrumentalunterricht5 | 2 | 1 | 2 | 1 | 6 | IV |
 
 | 3.2.3 | Rhythmisch-musikalische Erziehung | 1 | 1 | 1 | 1 | 4 | IV |
 
@@ -60,41 +62,41 @@
 
 | 3.3.1 | Bewegungserziehung; Bewegung und Sport | 2 | 2 | 2 | 2 | 8 | IVa |
 
-| Wochenstundenzahl Stammbereich | 35 | 33 | 33 | 30 | 131 |
+| Wochenstundenzahl Stammbereich | 36 | 33 | 34 | 31 | 134 |
 
-| A.2. | Schulautonomer Erweiterungsbereich5 | 1 | 1 | 2 | 2 | 6 |
+| A.2. | Schulautonomer Erweiterungsbereich6* | 1 | 1 | 2 | 2 | 6 |
 
 | A.3. | Verbindliche Übungen |
 
-| 3.1 | Kommunikationspraxis und Gruppendynamik | 1 | 1 | 1 | 3 | III |
+| 1. | Kommunikationspraxis und Gruppendynamik | 1 | 1 | - | 2 | III |
 
-| 3.2 | Fachspezifisches Seminar | 1 | 1 | 1 | 3 | III |
+| 2. | Fachspezifisches Seminar | 1 | - | - | 1 | III |
 
-| Summe | 3 | 3 | 4 | 2 | 12 |
+| Summe | 3 | 2 | 2 | 2 | 9 |
 
-| Gesamtwochenstundenzahl | 38 | 36 | 37 | 32 | 143 |
+| Gesamtwochenstundenzahl | 39 | 35 | 36 | 33 | 143 |
 
-| B. | Pflichtgegenstände der Qualifikation für Hortpädagogik (Ausbildung zur Erzieherin und zum Erzieher an Horten) |
+| B. | Pflichtgegenstände der Qualifikation für Hortpädagogik (Ausbildung zur Hortpädagogin und zum Hortpädagogen) |
 
-| 1 | Pädagogik Hort | 1 | 1 | 2 | II |
+| 1. | Pädagogik Hort | 1 | 1 | 2 | II |
 
-| 2 | Didaktik der Horterziehung | 2 | 2 | 2 | 2 | 8 | II |
+| 2. | Didaktik der Horterziehung | 2 | 2 | 2 | 2 | 8 | II |
 
-| 3 | Hortpraxis | 2 | 3 | 3 | 2 | 10 | III |
+| 3. | Hortpraxis | 2 | 3 | 3 | 2 | 10 | III |
 
-| 4 | Deutsch (Lernhilfe) | 1 | 1 | 2 | I |
+| 4. | Deutsch (Lernhilfe) | 1 | 1 | 2 | I |
 
-| 5 | Englisch (Lernhilfe) | 1 | 1 | 2 | I |
+| 5. | Englisch (Lernhilfe) | 1 | 1 | 2 | I |
 
-| 6 | Mathematik (Lernhilfe) | 1 | 1 | 2 | II |
+| 6. | Mathematik (Lernhilfe) | 1 | 1 | 2 | II |
 
 | Summe | 5 | 8 | 7 | 6 | 26 |
 
-| Gesamtwochenstundenzahl | 43 | 44 | 44 | 38 | 169 |
+| Gesamtwochenstundenzahl | 44 | 43 | 43 | 39 | 169 |
 
 | C. | Pflichtpraktikum Zwei Wochen in den Ferien ab dem 2. Semester bis vor Beginn des letzten Semesters |
 
-| D. | Freigegenstände und Unverbindliche Übungen6 |
+| D. | Freigegenstände und Unverbindliche Übungen7 |
 
 | D.1. | Freigegenstände |
 
@@ -106,21 +108,7 @@
 
 | E. | Förderunterricht |
 
-___________________________
-
-1 Die Stundentafel kann nach den Bestimmungen des Abschnittes III schulautonom geändert werden.
-
-2 Die Pflichtgegenstände des Stammbereiches sind thematisch in Cluster gruppiert.
-
-3 Stimmbildung und Sprechtechnik im Ausmaß einer Wochenstunde im 1. Semester.
-
-4 Die Festlegung der angebotenen Instrumente erfolgt durch den Schulleiter oder die Schulleiterin. Nach drei Stunden Instrumentalunterricht werden Melodieinstrumente angeboten und der oder die Studierende kann statt des bisher erlernten Instruments ein Melodieinstrument wählen.
-
-5 Die Studierenden wählen nach standortspezifischem Angebot drei der folgenden Pflichtgegenstände des schulautonomen Erweiterungsbereichs im Umfang von je 2 Semesterwochenstunden.
-
-6 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
-
-| Lehrverpflichtungsgruppe |
+| *) zu Fußnote 6 gehörig Schulautonomer Schwerpunkt: | Lehrverpflichtungsgruppe |
 
 | – Englische Konversation: | LVGr. II |
 
@@ -144,9 +132,21 @@ ___________________________
 
 | – Vertiefung in Ausdruck, Gestaltung, Bewegung: | LVGr. IV, IVa |
 
-| – Schulautonomer Schwerpunkt: |
+________________________________
 
-6 Festlegung durch schulautonome Lehrplanbestimmungen (vgl. Abschnitt III).
+1 Die Stundentafel kann nach den Bestimmungen des Abschnittes III schulautonom geändert werden.
+
+2 Die Pflichtgegenstände des Stammbereiches sind thematisch in Cluster gruppiert.
+
+3 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+4 Stimmbildung und Sprechtechnik im Ausmaß einer Wochenstunde im 1. Semester.
+
+5 Die Festlegung der angebotenen Instrumente erfolgt durch den Schulleiter oder die Schulleiterin. Nach drei Stunden Instrumentalunterricht werden Melodieinstrumente angeboten und der oder die Studierende kann statt des bisher erlernten Instruments ein Melodieinstrument wählen.
+
+6 Die Studierenden wählen nach standortspezifischem Angebot drei der folgenden Pflichtgegenstände des schulautonomen Erweiterungsbereichs im Umfang von je 2 Semesterwochenstunden.
+
+7 Festlegung durch schulautonome Lehrplanbestimmungen (vgl. Abschnitt III).
 
 ## II. ALLGEMEINES BILDUNGSZIEL
 
@@ -158,7 +158,7 @@ Die Absolventinnen und Absolventen können
 
 - – sich mit der Sinnfrage, mit ethischen und sozialen Werten sowie mit der religiösen Dimension des Lebens auseinandersetzen,
 
-- – sich sensibel und offen mit philosophisch-existentiellen und religiösen Fragestellungen von Kindern (und Jugendlichen) auseinandersetzen
+- – sich sensibel und offen mit philosophisch-existentiellen und religiösen Fragestellungen von Kindern (und Jugendlichen) auseinandersetzen,
 
 - – sozial verantwortungsbewusst, respektvoll und wertschätzend handeln,
 
@@ -166,7 +166,7 @@ Die Absolventinnen und Absolventen können
 
 - – sich auf Innovationen, Flexibilität und Mobilität einstellen,
 
-- – ein breites Spektrum an Kommunikationsformen (verbal, non-verbal) einsetzen,
+- – ein breites Spektrum an Kommunikationsformen (verbal, nonverbal) einsetzen,
 
 - – Arbeits- und Lernkontexte leiten und beaufsichtigen, in denen auch nicht vorhersehbare Situationen auftreten,
 
@@ -196,17 +196,17 @@ Die Absolventinnen und Absolventen können
 
 - – ein vielfältiges Methodenrepertoire, das unterschiedliche Arbeits-, Sozial- und Präsentationsformen umfasst, situationsadäquat einsetzen,
 
-- – situationsgerechte Bildungspartnerschaft in ihrer professionellen Arbeit initiieren und verantwortungsvoll wahrnehmen,
+- – situationsgerechte Bildungskooperation in ihrer professionellen Arbeit initiieren und verantwortungsvoll wahrnehmen,
 
 - – institutionelle Kinderbetreuungseinrichtungen unter Berücksichtigung von ökologischen und ökonomischen Zusammenhängen unter Einbeziehung moderner technischer Hilfsmittel sowie von Methoden des Qualitätsmanagements (Qualitätsentwicklung und Qualitätssicherung) bewerten und auswählen.
 
-Die Ausbildung führt zu einer verantwortungsvollen Haltung im Umgang mit Menschen, mit der eigenen und mit anderen Kulturen und mit multikulturellen Gesellschaften sowie zu Gender- und Diversity-Kompetenz (Umgang mit geschlechter- und diversitätsrelevanten Unterschieden und mit Vielfalt). Die Absolventinnen und Absolventen können den Einfluss von Geschlechterbilderstereotypen auf die eigene persönliche Entwicklung reflektieren und dadurch den eigenen Handlungsspielraum erweitern. Die Ausbildung befähigt zur mündigen Teilnahme an einer demokratischen Gesellschaft. Sie fördert die Fähigkeit, offen, flexibel und kreativ persönliche, berufliche und gesellschaftliche Herausforderungen anzunehmen und aktiv zu gestalten.
+Die Ausbildung führt zu einer verantwortungsvollen Haltung im Umgang mit Menschen, mit der eigenen und mit anderen Kulturen und mit multikulturellen Gesellschaften sowie zu Gender- und Diversity-Kompetenz (Umgang mit geschlechter- und diversitätsrelevanten Unterschieden und mit Vielfalt). Die Absolventinnen und Absolventen können den Einfluss von Geschlechterbilderstereotypen auf die eigene persönliche Entwicklung reflektieren und dadurch den eigenen Handlungsspielraum erweitern. Die Ausbildung befähigt zur mündigen Teilnahme an einer demokratischen Gesellschaft. Sie fördert die Fähigkeit, offen, flexibel und kreativ persönliche, berufliche und gesellschaftliche Herausforderungen anzunehmen und aktiv zu gestalten. Die Qualifizierung zur frühen sprachlichen Bildung und Förderung ist durch die Ausbildung gegeben.
 
 ## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 ### Allgemeine Bestimmungen:
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 SchOG) eröffnen Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“) und verbindlichen Übungen, der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfssituation am einzelnen Kolleg oder im Jahrgang an einem einzelnen Kollegstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Studierenden, der Lehrerinnen und Lehrer sowie des schulischen Umfeldes orientierten Bildungsplanes.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 SchOG) eröffnen Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen sind die Pflichtgegenstände „Religion“ sowie „Frühe sprachliche Bildung und Förderung“) und verbindlichen Übungen, der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfssituation am einzelnen Kolleg oder im Jahrgang an einem einzelnen Kollegstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Studierenden, der Lehrerinnen und Lehrer sowie des schulischen Umfeldes orientierten Bildungsplanes.
 
 Schulautonome Lehrplanbestimmungen haben auf das fachtheoretische und das fachpraktische Ausbildungsziel des Lehrplanes, die damit verbundenen Berechtigungen sowie auf die Erhaltung der Übertrittmöglichkeiten im Rahmen des Schulwesens Bedacht zu nehmen. Sie haben den zur Verfügung stehenden Rahmen an Lehrerinnen- und Lehrerwochenstunden und die durch den vorhandenen Raum und die vorhandene Ausstattung gegebenen Möglichkeiten des Kollegs zu beachten.
 
@@ -230,7 +230,7 @@ Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 4
 
 Soweit im Rahmen schulautonomer Lehrplanbestimmungen zusätzliche Pflichtgegenstände und verbindliche Übungen sowie Freigegenstände und unverbindliche Übungen eingeführt werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgaben und den Lehrstoff zu enthalten.
 
-Wenn eine lebende Fremdsprache oder eine Volksgruppensprache auf einem niedrigeren Niveau als B2 angeboten wird, ist dies in der Bezeichnung eines solchen Pflichtgegenstandes, eines Freigegenstandes oder einer verbindlichen Übung anzuführen. Entsprechende Änderungen der Bildungs- und Lehraufgabe, der didaktischen Grundsätze und der Lehrstoffumschreibung sind vorzunehmen.
+Wenn eine lebende Fremdsprache auf einem niedrigeren Niveau als B2 angeboten wird, ist dies in der Bezeichnung eines solchen Pflichtgegenstandes, eines Freigegenstandes oder einer verbindlichen Übung anzuführen. Entsprechende Änderungen der Bildungs- und Lehraufgabe, der didaktischen Grundsätze und der Lehrstoffumschreibung sind vorzunehmen.
 
 ### Kolleg für Elementarpädagogik (einschließlich der Qualifikation für Hortpädagogik) für Berufstätige:
 
@@ -238,7 +238,7 @@ Die Ausbildungsdauer von Kollegs für Berufstätige kann um bis zu zwei Semester
 
 Wenn das Kolleg mit dem Sommersemester beginnt, kann das unbegleitete Pflichtpraktikum auch ab dem 1. Semester bis zu Beginn des letzten Semesters absolviert werden.
 
-Die Ausbildung kann unter Einbeziehung von Formen des Fernunterrichtes erfolgt, wobei das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen ist. Die Ausbildung mit Fernunterricht ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können und die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertrifft. Die Individualphase hat grundsätzlich der selbstständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+Die Ausbildung kann unter Einbeziehung von Formen des Fernunterrichtes erfolgt, wobei das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen ist. Die Ausbildung mit Fernunterricht ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können und die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertrifft. Die Individualphase hat grundsätzlich der selbstständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hierfür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 
 ## IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -258,7 +258,7 @@ Um das allgemeine Bildungsziel zu erreichen, sind für die Unterrichtsarbeit fol
 
 Die Bildungs- und Lehraufgaben sind die Lehr- und Lernziele, die in Beziehung zur aktuellen Bildungsstufe und zum Lehrstoff zu setzen sind. Der Lehrplan ist als Rahmen zu sehen, der es ermöglicht, Neuerungen und Veränderungen im Berufsfeld der Elementar- und Hortpädagogik zu berücksichtigen und die einzelnen Lehrplaninhalte den schulspezifischen Zielsetzungen gemäß zu gewichten sowie auf regionale Besonderheiten und auf aktuelle Gegebenheiten einzugehen.
 
-Dies verlangt auch, dass die Lehrerinnen und Lehrer ihre fachlichen sowie methodischen Kenntnisse und Fähigkeiten stets weiter entwickeln und ihren Aufgaben gerecht werden. Aktuelles im Fachgebiet sowie der Stand der Forschung im pädagogischen Bereich sind dabei zu berücksichtigen.
+Dies verlangt auch, dass die Lehrerinnen und Lehrer ihre fachlichen sowie methodischen Kenntnisse und Fähigkeiten stets weiterentwickeln und ihren Aufgaben gerecht werden. Aktuelles im Fachgebiet sowie der Stand der Forschung im pädagogischen Bereich sind dabei zu berücksichtigen.
 
 Der Lehrplan ist im Ansatz als Spirallehrplan gedacht, in dem zentrale Inhalte im Laufe der vier Semester in zunehmendem Detaillierungsgrad und aufsteigendem Komplexitätsniveau wiederholt behandelt werden. Dies erfolgt sowohl innerhalb eines Unterrichtsgegenstandes als auch fächerübergreifend.
 
@@ -322,13 +322,21 @@ Intensive und kontinuierliche Zusammenarbeit mit dem Fachpersonal in den Praxis-
 
 Im Hinblick auf Sprachdiversität und Interkulturalität soll durch vielfältige und reflektierte Erfahrungen ein sensibler Zugang aufgebaut werden.
 
-Praktizieren in unterschiedlichen Einrichtungen mit Kindern von unter 1 bis 6 Jahren ist im Laufe der Ausbildung unter Miteinbeziehung regionaler Gegebenheiten vielfältig zu organisieren; eine Praxiswoche ist ganz speziell der Begleitung des unter 1 bis 3 jährigen Kindes zu widmen, eine Praxiswoche ist der spezifischen Ausbildung zur Hortpädagogin/zum Hortpädagogen zu widmen.
+Praktizieren in unterschiedlichen Einrichtungen mit Kindern von unter 1 bis 6 Jahren ist im Laufe der Ausbildung unter Miteinbeziehung regionaler Gegebenheiten vielfältig zu organisieren; eine Praxiswoche ist ganz speziell der Begleitung des unter 1 bis 3-jährigen Kindes zu widmen, eine Praxiswoche ist der spezifischen Ausbildung zur Hortpädagogin/zum Hortpädagogen zu widmen.
 
 Eine kontinuierliche Begleitung der Studierenden in ihrer Sozialisation im Berufsfeld ist auch durch außerschulische Kontakte bzw. Schulveranstaltungen anzustreben.
 
 Ein besonderer Schwerpunkt ist hierbei die Entwicklung einer Erzieher- und Erzieherinnenpersönlichkeit und einer dem aktuellen Wissensstand der Elementarpädagogik entsprechenden pädagogischen Haltung.
 
 Die Blockung der Unterrichtsstunden ist aus didaktischen Gründen erforderlich.
+
+### Didaktische Grundsätze des Pflichtgegenstandes Frühe sprachliche Bildung und Förderung:
+
+Der Gegenstand zeichnet sich durch Eigenständigkeit bei gleichzeitiger Vernetzung mit anderen Gegenständen aus.
+
+Praxisbezogenheit und Reflexionsfähigkeit sowie Feinfühligkeit für sprach- und kultursensibles Handeln, Bewusstsein für Erst- und Zweitspracherwerb und Sensibilisierung hinsichtlich Kooperation und Beratung sind durch die unterschiedlichen fachlichen Anteile zu stärken.
+
+Die breite fachliche Auseinandersetzung soll zu einem ebenso breiten Repertoire an verschiedenen Methoden der individuellen Förderung führen.
 
 ### Didaktische Grundsätze des Pflichtgegenstandes „Organisation, Management und Recht; wissenschaftliches Arbeiten“:
 
@@ -435,6 +443,8 @@ Die Unterrichtsorganisation ist pädagogisch sinnvoll zu gestalten. Sie hat fäc
 Das in der Stundentafel vorgesehene Stundenausmaß kann – wenn dies pädagogisch sinnvoll ist – ganz oder teilweise in Form von Blockunterricht erfüllt werden. Außerdem können verschiedene Themenbereiche eines Unterrichtsgegenstandes durch verschiedene Lehrerinnen und Lehrer unterrichtet werden, wobei eine enge Kooperation im Hinblick auf eine gemeinsame Beurteilung der Leistungen der Studierenden erforderlich ist.
 
 In den Pflichtgegenständen „Praxis“ und „Hortpraxis“ sind die regionalen Gegebenheiten und die zur Verfügung stehenden Praxis- und Ausbildungseinrichtungen zu berücksichtigen.
+
+Der Pflichtgegenstand „Frühe sprachliche Bildung und Förderung“ setzt sich aus den Fachbereichen „Deutsch“, „Pädagogik“ „Inklusive Pädagogik“, „Didaktik“, „Praxis“, „Rhythmisch-musikalische Erziehung“, „Musikerziehung/Stimmbildung“ zusammen und soll von jenen Fachlehrpersonen anteilsmäßig unterrichtet werden.
 
 ### Unterrichtsqualität und Evaluation:
 
@@ -668,7 +678,7 @@ Die Schülerinnen und Schüler können
 
 Bei der Behandlung der Anwendungsbereiche ist die Umsetzung in den jeweils möglichen beruflichen Handlungsfeldern zu berücksichtigen.
 
-1.Semester – Kompetenzmodul 1
+1. Semester – Kompetenzmodul 1:
 
 ### Individuation und Sozialisation
 
@@ -678,7 +688,7 @@ Identität und Moralentwicklung; Liebe und Sexualität; Glück, Sucht und Selbst
 
 Grundbegriffe und Prinzipien der Ethik; Konflikte und Konfliktbewältigung; Krieg und Frieden
 
-2. Semester – Kompetenzmodul 2
+2. Semester – Kompetenzmodul 2:
 
 ### Mensch und Gemeinschaft
 
@@ -686,7 +696,7 @@ Beginn des Lebens, Gesundheit und Krankheit, Ende des Lebens; Soziale Beziehunge
 
 Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
 
-3. Semester – Kompetenzmodul 3
+3. Semester – Kompetenzmodul 3:
 
 ### Recht und Gerechtigkeit
 
@@ -696,7 +706,7 @@ Konzepte und Positionen der Ethik; Moral und Recht; Menschenwürde, Menschenrech
 
 Judentum, Christentum, Islam; Fernöstliche Religionen und Weltanschauungen; Religions- und Moralkritik, Humanismus
 
-4. Semester – Kompetenzmodul 4
+4. Semester – Kompetenzmodul 4:
 
 ### Freiheit und Verantwortung
 
@@ -708,7 +718,7 @@ Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereic
 
 ## 2.1 PÄDAGOGIK (einschließlich Psychologie, Soziologie)
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -756,7 +766,7 @@ Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
 Säulen der Erziehung, Möglichkeiten und Theorien des pädagogischen Handelns.
 
-2. Semester :
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -814,7 +824,7 @@ Bereich „Intervention“:
 
 Phänomen Gewalt, Modelle und Strategien zur Gewaltprävention, Konfliktlösungsmodelle, Grundlagen der Friedenspädagogik.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -824,13 +834,13 @@ im Bereich „Orientierung an Werten und Normen“
 
 - – unterschiedliche Lebenswelten von Kindern analysieren,
 
-- – den gesellschaftlichen Wandel als Bedingung für pädagogisches Handeln und die Auseinandersetzung mit dem unter 1 bis 6 jährigen Kind reflektieren,
+- – den gesellschaftlichen Wandel als Bedingung für pädagogisches Handeln und die Auseinandersetzung mit dem unter 1 bis 6-jährigen Kind reflektieren,
 
 - – wesentliche sozialpsychologische Grundlagen von Gruppenprozessen erläutern.
 
 im Bereich „Lernen“
 
-- – entwicklungspsychologische Grundlagen des unter 1 bis 6 jährigen Kindes beschreiben,
+- – entwicklungspsychologische Grundlagen des unter 1 bis 6-jährigen Kindes beschreiben,
 
 - – die pränatale Entwicklung beschreiben,
 
@@ -850,9 +860,9 @@ Familienformen, Flucht und Migration, Scheidung, Trennung, Tod, Professionalisie
 
 Bereich „Lernen“:
 
-Entwicklungspsychologische Grundlagen des unter 1 bis 6 jährigen Kindes, pränatale Entwicklung, Bindungstheorien, Resilienz, soziokulturelle Faktoren, psychologische Modelle, Grundlagen der Sozialpsychologie.
+Entwicklungspsychologische Grundlagen des unter 1 bis 6-jährigen Kindes, pränatale Entwicklung, Bindungstheorien, Resilienz, soziokulturelle Faktoren, psychologische Modelle, Grundlagen der Sozialpsychologie.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -872,7 +882,7 @@ im Bereich „Diversity“
 
 - – Entwicklungsverläufe unter Berücksichtigung der aktuellen Lebenswelt einschätzen,
 
-- – geschlechter– und diversitätsrelevante Aspekte pädagogischen Handelns analysieren,
+- – geschlechter- und diversitätsrelevante Aspekte pädagogischen Handelns analysieren,
 
 - – Modelle elementarer Bildungseinrichtungen, Forschungsergebnisse und Theorien elementarer Bildung unterschiedlicher Länder vergleichen.
 
@@ -896,7 +906,7 @@ Vorurteilsbewusste Erziehung, Inklusion, Migration, Flucht, geschlechtergerechte
 
 ## 2.2 INKLUSIVE PÄDAGOGIK
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -954,7 +964,7 @@ Bereich „Intervention“:
 
 Unterschiedliche Einrichtungen in Theorie und Praxis.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1008,7 +1018,7 @@ Bereich „Diversity“:
 
 Bio-psycho-soziale Aspekte, Resilienz, Armutsgefährdung, psychosoziale Dynamik von Familienstruktur.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1046,7 +1056,7 @@ Bereich „Basistechniken wissenschaftlichen Arbeitens“:
 
 Fachzeitschriften, Fachliteratur, Studien.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1076,7 +1086,7 @@ Beobachtung, Dokumentation, Gestaltung der Interaktion im Alltag der elementaren
 
 ## 2.3 DIDAKTIK
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1104,13 +1114,13 @@ im Bereich „Kommunikation und Sprache“
 
 im Bereich „Lernen“
 
-- – Lernformen der frühen Kindheit darstellen, insbesondere das Spiel und seine Bedeutung als Lernform für das unter 1 bis 6 jährige Kind,
+- – Lernformen der frühen Kindheit darstellen, insbesondere das Spiel und seine Bedeutung als Lernform für das unter 1 bis 6-jährige Kind,
 
-- – Bedeutung der Sozialform für unterschiedliche Bildungsangebote erklären, Sozialformen für die Gestaltung von Lernprozessen für das unter 1 bis 6 jährige Kind begründen,
+- – Bedeutung der Sozialform für unterschiedliche Bildungsangebote erklären, Sozialformen für die Gestaltung von Lernprozessen für das unter 1 bis 6-jährige Kind begründen,
 
 - – die Bedeutung von kreativen Ausdrucksformen des Kindes für die Kompetenzentwicklung aufzeigen,
 
-- – Bedingungs- und Entscheidungsfelder für Bildungsprozesse für das unter 1 bis 6 jährige Kind beschreiben,
+- – Bedingungs- und Entscheidungsfelder für Bildungsprozesse für das unter 1 bis 6-jährige Kind beschreiben,
 
 - – Bildungsangebote didaktisch aufbauen.
 
@@ -1122,11 +1132,11 @@ im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 
-- – Bedingungen einer dynamischen Umgebung für die Entwicklung von Kompetenzen für das unter 1 bis 3 jährige Kind definieren,
+- – Bedingungen einer dynamischen Umgebung für die Entwicklung von Kompetenzen für das unter 1 bis 3-jährige Kind definieren,
 
 - – die Organisation elementarer Bildungseinrichtungen in Österreich erklären,
 
-- – Bildungsbereiche für das unter 1 bis 6 jährige Kind erläutern, Modelle zur ganzheitlichen Förderung von Kompetenzen in unterschiedlichen Bildungsbereichen beschreiben.
+- – Bildungsbereiche für das unter 1 bis 6-jährige Kind erläutern, Modelle zur ganzheitlichen Förderung von Kompetenzen in unterschiedlichen Bildungsbereichen beschreiben.
 
 im Bereich „Intervention“
 
@@ -1136,7 +1146,7 @@ im Bereich „Intervention“
 
 Bereich „Orientierung an Werten und Normen“:
 
-Das kompetente Kind, Wechselprozesse zwischen Kind und seiner Lebenswelt, Bildungsverständnis, Prinzipien für Bildungsprozesse in elementaren Bildungseinrichtungen, Bedürfnislage des unter 1 bis 3 jährigen Kindes.
+Das kompetente Kind, Wechselprozesse zwischen Kind und seiner Lebenswelt, Bildungsverständnis, Prinzipien für Bildungsprozesse in elementaren Bildungseinrichtungen, Bedürfnislage des unter 1 bis 3-jährigen Kindes.
 
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 
@@ -1156,13 +1166,13 @@ Fachliteratur, (Inter-)nationale Fachliteratur.
 
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
-Dynamische Umgebung unter besonderer Berücksichtigung des unter 1 bis 3 jährigen Kindes, Organisation elementarer Bildungseinrichtungen in Österreich, Bildungsbereiche, BildungsRahmenPlan, Kompetenzen, Entwicklungsziele.
+Dynamische Umgebung unter besonderer Berücksichtigung des unter 1 bis 3-jährigen Kindes, Organisation elementarer Bildungseinrichtungen in Österreich, Bildungsbereiche, BildungsRahmenPlan, Kompetenzen, Entwicklungsziele.
 
 Bereich „Intervention“:
 
 Methoden der Beobachtung, Bedeutung, systematische Beobachtung.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1212,7 +1222,7 @@ Bereich „Intervention“:
 
 Beobachtung, systematische Beobachtung, Methoden der Beobachtung, pädagogisches Handeln aufgrund von Beobachtungen.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1226,21 +1236,17 @@ im Bereich „Orientierung an Werten und Normen“
 
 im Bereich „Lernen“
 
-- – Handlungskonzepte für das unter 1 bis 3 jährige Kind diskutieren,
+- – Handlungskonzepte für das unter 1 bis 3-jährige Kind diskutieren,
 
 - – Kompetenzentwicklung der Kinder im letzten Jahr vor dem Schuleintritt in unterschiedlichen Bildungsbereichen unterstützen und analysieren,
 
-- – die Entwicklung lernmethodischer Kompetenzen erklären,
-
-- – Instrumente zur Einschätzung der Sprachentwicklung vergleichen,
-
-- – Maßnahmen zur Sprachförderung auf Grundlage systematischer Einschätzung begründen.
+- – die Entwicklung lernmethodischer Kompetenzen erklären.
 
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 
 - – Fachtexte exzerpieren,
 
-- – sich mit Fachliteratur nach vorgegebenen Kriterien kritisch auseinander setzen und präsentieren.
+- – sich mit Fachliteratur nach vorgegebenen Kriterien kritisch auseinandersetzen und präsentieren.
 
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 
@@ -1258,7 +1264,7 @@ im Bereich „Intervention“
 
 - – Instrumente zur Einschätzung der Entwicklung analysieren und vergleichen,
 
-- – Bedeutung der Bildungspartnerschaft argumentieren.
+- – Bedeutung der Bildungskooperation argumentieren.
 
 ### Lehrstoff:
 
@@ -1268,7 +1274,7 @@ Bildungspolitische Diskussion im Kontext früher Bildung, frühe Bildung als Bas
 
 Bereich „Lernen“:
 
-Bildungsprozesse, Pflege, Räume, Ausstattung, Rolle der pädagogischen Fachkraft bei der Begleitung des unter 1 bis 3 jährigen Kindes, Kompetenzentwicklung mit Fokus auf den Schuleintritt in allen Bildungsbereichen, mathematische, naturwissenschaftliche und technische Bildung, Sprache, Literacy.
+Bildungsprozesse, Pflege, Räume, Ausstattung, Rolle der pädagogischen Fachkraft bei der Begleitung des unter 1 bis 3-jährigen Kindes, Kompetenzentwicklung mit Fokus auf den Schuleintritt in allen Bildungsbereichen, mathematische, naturwissenschaftliche und technische Bildung, Sprache, Literacy.
 
 Bereich „Basistechniken wissenschaftlichen Arbeitens“:
 
@@ -1276,13 +1282,13 @@ Vergleichende Analyse von Fachliteratur.
 
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
-Emotionale Kompetenz, konstruktive Konfliktbewältigung, besondere Beachtung des unter 1 bis 3 jährigen Kindes, Formen von Planung, Projekte, Eingewöhnung, Bildungspartnerschaft hinsichtlich des unter 1 bis 6 jährigen Kindes.
+Emotionale Kompetenz, konstruktive Konfliktbewältigung, besondere Beachtung des unter 1 bis 3-jährigen Kindes, Formen von Planung, Projekte, Eingewöhnung, Bildungskooperation hinsichtlich des unter 1 bis 6-jährigen Kindes.
 
 Bereich „Intervention“:
 
-Beobachtung, Dokumentationsformen für Entwicklungs- und Lernprozesse, Gruppendynamik, Portfolio, Lerngeschichte, Logbuch, Verfahren zur Entwicklungseinschätzung, Bildungspartnerschaft in elementaren Bildungseinrichtungen.
+Beobachtung, Dokumentationsformen für Entwicklungs- und Lernprozesse, Gruppendynamik, Portfolio, Lerngeschichte, Logbuch, Verfahren zur Entwicklungseinschätzung, Bildungskooperation in elementaren Bildungseinrichtungen.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1300,7 +1306,7 @@ im Bereich „Selbstmanagement und berufliche Sozialisation“
 
 - – das Rollenverständnis reflektieren,
 
-- – professionelles Handeln in der Begleitung speziell für das unter 1 bis 3 jährige Kind begründen.
+- – professionelles Handeln in der Begleitung speziell für das unter 1 bis 3-jährige Kind begründen.
 
 im Bereich „Kooperation, Sozial- und Projektmanagement“
 
@@ -1348,11 +1354,11 @@ Dimensionen pädagogischer Qualität, Einschätzverfahren.
 
 Bereich „Diversity“:
 
-Ressourcenorientierter Ansatz, Begabten- und Begabungsförderung, Internationale (Forschungs-) Projekte, der elementaren Bildung, Gender und geschlechterrelevante Aspekte, interkulturelle Konzepte unter Einbeziehung von Bildungspartnerschaft.
+Ressourcenorientierter Ansatz, Begabten- und Begabungsförderung, Internationale (Forschungs-) Projekte, der elementaren Bildung, Gender und geschlechterrelevante Aspekte, interkulturelle Konzepte unter Einbeziehung von Bildungskooperation.
 
 Bereich „Intervention“:
 
-Ressourcenorientierte Förderung, Interdisziplinarität
+Ressourcenorientierte Förderung, Interdisziplinarität.
 
 ### Schularbeiten:
 
@@ -1366,7 +1372,7 @@ Ressourcenorientierte Förderung, Interdisziplinarität
 
 ## 2.4 PRAXIS
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1410,11 +1416,11 @@ im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 
 Bereich „Orientierung an Werten und Normen“:
 
-Persönlichkeit des Kindes, Individualität, wertschätzender Umgang
+Persönlichkeit des Kindes, Individualität, wertschätzender Umgang.
 
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 
-Beziehungsaufbau zum Kind, bewusste Selbstwahrnehmung, Nähe und Distanz, Ko-Konstruktion, responsives Erzieher/innen/verhalten, Vorbildwirkung, Reflexion von Kontakten und Beziehungen, Bedürfnisse des unter 1 bis 3 jährigen Kindes, Alltag, Selbst- und Fremdwahrnehmung.
+Beziehungsaufbau zum Kind, bewusste Selbstwahrnehmung, Nähe und Distanz, Ko-Konstruktion, responsives Erzieherinnen- und Erzieherverhalten, Vorbildwirkung, Reflexion von Kontakten und Beziehungen, Bedürfnisse des unter 1 bis 3-jährigen Kindes, Alltag, Selbst- und Fremdwahrnehmung.
 
 Bereich „Kommunikation und Sprache“:
 
@@ -1428,7 +1434,7 @@ Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
 Spiel- und Lernprozesse, Mitwirken im pädagogischen Alltag, Freispiel, didaktischer Aufbau von Bildungsangeboten, Spielimpulse.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1438,7 +1444,7 @@ im Bereich „Selbstmanagement und berufliche Sozialisation“
 
 - – kindliche Lern- und Bildungsprozesse im Alltag bewusst begleiten,
 
-- – die speziellen Bedürfnisse des unter 1 bis 3 jährigen Kindes benennen und adäquat darauf reagieren,
+- – die speziellen Bedürfnisse des unter 1 bis 3-jährigen Kindes benennen und adäquat darauf reagieren,
 
 - – Sequenzen des Bildungsgeschehens gestalten.
 
@@ -1452,7 +1458,7 @@ im Bereich „Kommunikation und Sprache“
 
 - – Interaktionen reflektieren,
 
-- – Sprachkompetenz des unter 1 bis 3 jährigen Kindes fördern.
+- – Sprachkompetenz des unter 1 bis 3-jährigen Kindes fördern.
 
 im Bereich „Lernen“
 
@@ -1484,7 +1490,7 @@ im Bereich „Intervention“
 
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 
-Spiel- und Lernprozesse, Alltag, Tagesablauf, Freispiel, Bedürfnisse des unter 1 bis 3 jährigen Kindes.
+Spiel- und Lernprozesse, Alltag, Tagesablauf, Freispiel, Bedürfnisse des unter 1 bis 3-jährigen Kindes
 
 Bereich „Kooperation, Sozial- und Projektmanagement“:
 
@@ -1506,7 +1512,7 @@ Bereich „Intervention“:
 
 Beobachtung und Dokumentation, kritische Auseinandersetzung mit Hygienestands, Unterstützung in Pflegesituation, sensible Begleitung der Sauberkeitserziehung, Sicherheits- und Autonomiebestrebung des Kindes.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1518,7 +1524,7 @@ im Bereich „Selbstmanagement und berufliche Sozialisation“
 
 - – Spiel- und Lernprozesse im Freispiel reflektieren,
 
-- – die Bedeutung des Freispiels speziell für das unter 1 bis 3 jährige Kind beschreiben,
+- – die Bedeutung des Freispiels speziell für das unter 1 bis 3-jährige Kind beschreiben,
 
 - – Bildungsgeschehen zeitlich strukturieren und flexibel gestalten.
 
@@ -1536,7 +1542,7 @@ im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 
 - – Entscheidungs- und Handlungsfreiräume für Kinder benennen,
 
-- – Formen der Bildungspartnerschaft im Team planen und durchführen,
+- – Formen der Bildungskooperation im Team planen und durchführen,
 
 - – pädagogisches Handeln theoriegeleitet reflektieren.
 
@@ -1568,7 +1574,7 @@ Kompetenzerwerb, Transitionskompetenzen, Schuleingangsphase, Lernmethodische Kom
 
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
-Lernarrangements, Projekte, Pädagogische Handlungskonzepte, Bildungspartnerschaft, Partizipation, Begleitung von Konflikten.
+Lernarrangements, Projekte, Pädagogische Handlungskonzepte, Bildungskooperation, Partizipation, Begleitung von Konflikten.
 
 Bereich „Diversity“:
 
@@ -1576,9 +1582,9 @@ Pädagogische Haltung zu Interkulturalität, interkulturelle Bildungsmittel, kul
 
 Bereich „Intervention“:
 
-Einschätzung von Entwicklung, Entwicklungsbereiche, Ausdrucksformen des unter 1 bis 3 jährigen Kindes, pädagogisches Handeln.
+Einschätzung von Entwicklung, Entwicklungsbereiche, Ausdrucksformen des unter 1 bis 3-jährigen Kindes, pädagogisches Handeln.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1604,7 +1610,7 @@ im Bereich „Lernen“
 
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 
-- – Maßnahmen zur Qualitätssicherung und –entwicklung erkennen und dokumentieren,
+- – Maßnahmen zur Qualitätssicherung und -entwicklung erkennen und dokumentieren,
 
 - – Öffentlichkeitsarbeit mitgestalten.
 
@@ -1618,13 +1624,13 @@ im Bereich „Intervention“
 
 - – Entwicklungs- und Bildungsprozesse nach inklusiven Gesichtspunkten gestalten,
 
-- – Formen der Bildungspartnerschaft umsetzen.
+- – Formen der Bildungskooperation umsetzen.
 
 ### Lehrstoff:
 
 Bereich „Orientierung an Werten und Normen“:
 
-Werte, Wertepluralismus, Normen, Einstellungen und Haltungen, didaktische Prinzipien
+Werte, Wertepluralismus, Normen, Einstellungen und Haltungen, didaktische Prinzipien.
 
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 
@@ -1640,21 +1646,21 @@ Partizipation von Kindern und Eltern, Situationsorientierung, Dokumentation von 
 
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
-Pädagogische Qualität, Qualitätskriterien für das unter 1 bis 3 jährige Kind, Qualitätssicherung, Qualitätsentwicklung, Öffentlichkeitsarbeit
+Pädagogische Qualität, Qualitätskriterien für das unter 1 bis 3-jährige Kind, Qualitätssicherung, Qualitätsentwicklung, Öffentlichkeitsarbeit.
 
 Bereich „Diversity“:
 
-Kindliche Lebenswelten, Lernbereiche, Einschätzen des Entwicklungsstands, individuelle Förderung
+Kindliche Lebenswelten, Lernbereiche, Einschätzen des Entwicklungsstands, individuelle Förderung.
 
 Bereich „Intervention“:
 
-Förderkonzepte einschließlich Begabungs- und Begabtenförderung, Bildungspartnerschaft.
+Förderkonzepte einschließlich Begabungs- und Begabtenförderung, Bildungskooperation.
 
 ### Praxiswochen:
 
 Praxis umfasst Unterricht im Kolleg und dislozierten Unterricht (Tages- und Blockpraktika) in ausgewählten elementarpädagogischen Einrichtungen.
 
-8 Praxiswochen: Praktizieren in unterschiedlichen Einrichtungen mit Kindern von unter 1 bis 6 Jahren ist im Laufe der Ausbildung unter Miteinbeziehung regionaler Gegebenheiten vielfältig zu organisieren; eine Praxiswoche ist ganz speziell der Begleitung des unter 1 bis 3 jährigen Kindes, eine Praxiswoche ist der spezifischen Ausbildung zur Hortpädagogin/zum Hortpädagogen zu widmen. 2 Wochen sind unbegleitet ab dem 2. Semester bis zu Beginn des letzten Semesters zu absolvieren. Eine Woche davon kann im Hort oder einer anderen sozialpädagogischen Einrichtung für Schulkinder verbracht werden.
+8 Praxiswochen: Praktizieren in unterschiedlichen Einrichtungen mit Kindern von unter 1 bis 6 Jahren ist im Laufe der Ausbildung unter Miteinbeziehung regionaler Gegebenheiten vielfältig zu organisieren; eine Praxiswoche ist ganz speziell der Begleitung des unter 1 bis 3-jährigen Kindes, eine Praxiswoche ist der spezifischen Ausbildung zur Hortpädagogin/zum Hortpädagogen zu widmen. 2 Wochen sind unbegleitet ab dem 2. Semester bis zu Beginn des letzten Semesters zu absolvieren. Eine Woche davon kann im Hort oder einer anderen sozialpädagogischen Einrichtung für Schulkinder verbracht werden.
 
 In jedem Fall ist mindestens eine Praxiswoche pro Semester in einer elementaren Bildungseinrichtung zu absolvieren.
 
@@ -1664,11 +1670,177 @@ In jedem Fall ist mindestens eine Praxiswoche pro Semester in einer elementaren 
 
 - – „Pflichtpraktikum“ – Teil C)
 
-## 2.5 DEUTSCH
+## 2.5 FRÜHE SPRACHLICHE BILDUNG UND FÖRDERUNG
+
+1. Semester – Kompetenzmodul 1:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können
+
+im Bereich „Sprachbewusstsein/Deutsch“
+
+- – die zentralen Funktionen der Sprache benennen und sie in Beziehung zu Gebrauchskontexten und Sprachregistern setzen,
+
+- – zentrale, spracherwerbsrelevante Merkmale und Inhalte der sprachlichen Ebenen benennen und zuordnen.
+
+im Bereich „Kommunikation und Sprache/Didaktik“
+
+- – die eigene sprachliche Sozialisation reflektieren,
+
+- – die Ressource der Erstsprachen für den Erwerb einer weiteren Sprache argumentieren,
+
+- – förderliche Bedingungen des Erst- und Zweitspracherwerbs beschreiben und Schlussfolgerungen für die pädagogische Arbeit in elementaren Bildungseinrichtungen ableiten,
+
+- – Aspekte der sprachlichen Vielfalt reflektieren,
+
+- – die Bedeutung früher sprachlicher Bildung und Förderung von mehrsprachigen Kindern erklären.
+
+im Bereich „Kommunikation und Sprache/Praxis“
+
+- – kulturell bedingte Haltungen und Einstellungen von Familien zu (institutioneller) Bildung reflektieren,
+
+- – Beobachtungsbögen zur Erfassung der Sprachkompetenz entsprechend der Vorgaben in ausgewählten Aspekten adäquat anwenden,
+
+- – individuelle Sprachförderpläne entwickeln,
+
+- – Alltagssituationen und Bildungsmittel für Sprachförderung gezielt einsetzen.
+
+### Lehrstoff:
+
+Bereich „Sprachbewusstsein/Deutsch“:
+
+Funktionen der Sprache, Sprachregister: Alltags-/Bildungssprache; sprachliche Ebenen, zentrale Inhalte und Funktionen mit Relevanz für den Spracherwerb; Sprachsystem: Phonetik, Phonologie, Morphologie, Syntax, Lexikon/Semantik, Sprachhandlung: Pragmatik, Diskurs; ko-konstruktive Lernprozesse.
+
+Bereich „Kommunikation und Sprache/Didaktik“:
+
+Kulturelle, sprachliche und familiäre Wurzeln; Sprach(en)biografie; Erstsprache als Basis für den Zweitspracherwerb; Qualitätskriterien, Bedeutung des Sprachvorbilds: Entwicklungsorientiertheit unter dem Blickwinkel der Ganzheitlichkeit; Sprache als Querschnittsdomäne, Bedingungen des Zweitspracherwerbs, sprachanregendes Umfeld: frühe Sprachenbildung als Basis der Bildungsbiografie.
+
+Bereich „Kommunikation und Sprache/Praxis“:
+
+Frühe institutionelle Bildung, Haltung, kulturelle Wertesysteme; Instrumente zur Sprachstandserhebung, zB (Bogen zur Erfassung der Sprachkompetenz von Kindern mit Deutsch als Zweitsprache) BESK (DaZ) KOMPAKT; Sprachkonzepte, pädagogische Impulse, Beobachtung; Spielbereiche, Kinderliteratur: inhaltliche sowie sprachliche Aspekte, dialogische Bilderbuchbetrachtung, Lernspiele, Sprechanlässe.
+
+2. Semester – Kompetenzmodul 2:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können
+
+im Bereich „Entwicklungs- und Bildungsprozesse/Inklusive Pädagogik“
+
+- – biologische, kognitive und soziale Ursachen sowie zentrale Indikatoren einer Sprachentwicklungsstörung nennen,
+
+- – Sprachfördermaßnahmen bei individuellen Auffälligkeiten bei Bedarf in Kooperation mit Expertinnen- und Experten und Eltern bzw. Erziehungsberechtigten entwickeln und adäquate Maßnahmen ableiten,
+
+- – interkulturelle Sprachspiele im pädagogischen Alltag adäquat einsetzen bzw. selbst entwickeln,
+
+- – Auffälligkeiten in der Sprachentwicklung erkennen und adäquate Maßnahmen für das pädagogische Handlungsfeld ableiten.
+
+im Bereich „Hören und Erfassen/Rhythmisch-musikalische Erziehung, Musikerziehung/Stimmbildung“
+
+- – förderliche Faktoren für Sprache und Sprechen und ihr Zusammenwirken beschreiben,
+
+- – Rhythmik-Einheiten zur Sprachbildung entwickeln,
+
+- – Lieder hinsichtlich Stereotypen und Diskriminierung bewerten,
+
+- – das Potential für die Förderung der phonologischen Entwicklung und Bewusstheit beschreiben und zielgerichtet einsetzen.
+
+### Lehrstoff:
+
+Bereich „Entwicklungs- und Bildungsprozesse/Inklusive Pädagogik“:
+
+Merkmale und Ursachen von Sprachentwicklungsstörungen (Bereiche Grammatik und Wortschatz), Spracherwerbstheorien; Sprachfördermaßnahmen, Bildungskooperation; interkulturelle Materialien, Spiel- und Bildungsmittel; Auffälligkeiten in der Sprech- bzw. Sprachentwicklung, Meilensteine der Sprachentwicklung, interdisziplinäre Kooperation, Beobachtung.
+
+Bereich „Hören und Erfassen/Rhythmisch-musikalische Erziehung, Musikerziehung/Stimmbildung“:
+
+Unterschiedliche Entwicklungsbereiche, Ganzheitlichkeit, holistische Zugangsweise; Planung von Stundenbildern, prosodische Elemente; Beobachtung, Planung und Durchführung sprachfördernder rhythmischer Sequenzen und Rhythmik-Einheiten; mehrsprachige Lieder, Musikrichtungen, Weltmusik, Instrumente; Sprüche, Reime, phonologische Bewusstheit.
+
+3. Semester – Kompetenzmodul 3:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können
+
+im Bereich „Kommunikation und Sprache/Didaktik“
+
+- – pädagogische Feinfühligkeit für sprach- und kultursensibles Handeln nützen,
+
+- – Sprachprojekte vergleichen,
+
+- – Modelle des begleitenden Übergangs von der elementaren Bildungseinrichtung in die Schule insbesondere zur sprachlichen Bildung beschreiben,
+
+- – die Bedeutung der Bildungskooperation im Zusammenhang mit Sprachentwicklung und Sprachförderung argumentieren,
+
+- – Methoden zur Förderung von rezeptiven und produktiven Sprachkompetenzen diskutieren,
+
+- – verschiedene Disziplinen beschreiben und die eigene Zuständigkeit gegenüber anderen Fachbereichen abgrenzen,
+
+- – Codierungsformen von gegenständlichen bis hin zu abstrakten Spiel- und Bildungsmitteln zur sprachlichen Bildung unterscheiden und deren Einsatz für Spiel- und Lernprozesse reflektieren,
+
+- – Software/Apps zur Unterstützung der sprachlichen Bildung und Förderung für den Einsatz im Bildungsgeschehen evaluieren.
+
+im Bereich „Kommunikation und Sprache/Praxis“
+
+- – Bildungsangebote insbesondere zur Entwicklung der Sprachkompetenz im Rahmen der Bildungskooperation mit der Schule auswählen,
+
+- – Beobachtungsbögen zur Erfassung der Sprachkompetenz entsprechend der Vorgaben adäquat anwenden,
+
+- – Ergebnisse der Spracheinschätzung auswerten, als Grundlage für die Planung auf Gruppen- und individueller Ebene heranziehen und auf dieser Grundlage entsprechende Maßnahmen ableiten,
+
+- – Hospitationen an Volksschulen hinsichtlich der sprachlichen Bildung reflektieren,
+
+- – Möglichkeiten der Kommunikation zu Ergebnissen der Sprachstandfeststellung im Rahmen der Bildungskooperation reflektieren.
+
+### Lehrstoff:
+
+Bereich „Kommunikation und Sprache/Didaktik“:
+
+Sensitive Responsivität als förderliche Rahmenbedingung für den (Zweit-) Spracherwerb sprachliche Vielfalt als Chance, Kinder mit Fluchterfahrung, eigene Haltung; Sprachprojekte, Fachliteratur; Modelle am Übergang; Kooperation mit mehrsprachigen Eltern bzw. Erziehungsberechtigten, Erstsprache als Basis für den Zweitspracherwerb; Methoden zur Sprachförderung; Expertinnen- und Experten aus anderen Fachbereichen, Beratung; Codierungsformen von Bildungsmitteln (vom Gegenständlichen zum Abstrakten), rezeptive und produktive Sprachkompetenz; Bildungskooperation, Transition; Software/Apps, digitale Bilderbücher, digitale Spiele
+
+Bereich „Kommunikation und Sprache/Praxis“:
+
+Transition, Kooperation mit Schule, Angebote am Übergang, Literacy; Spracheinschätzung, Instrumente zur Sprachstandserhebung, zB BESK (DaZ) KOMPAKT, Interpretation, Bildungsangebote für die individuelle Ebene und auf der Gruppenebene; Beratung, Entwicklungsgespräche, Bildungskooperation mit Eltern bzw. Erziehungsberechtigten und der Schule, Übergangsbrief bzw. Übergangsblatt, Übergangsportfolio
+
+4. Semester – Kompetenzmodul 4:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können
+
+im Bereich „Entwicklungs- und Bildungsprozesse/Pädagogik“
+
+- – sprachliche Äußerungen von Kindern in der Erstsprache Deutsch einschätzen,
+
+- – die Notwendigkeit realer, gegenständlicher Erfahrungen mit allen Sinnen in den ersten Lebensjahren für das Wortverständnis und die Wortbedeutung erklären,
+
+- – Aspekte der Migration reflektieren.
+
+im Bereich „Kommunikation und Sprache/Praxis“
+
+- – Spiel- und Bildungsmittel zur Anregung der Sprache gezielt einsetzen,
+
+- – logische Denkprozesse im Freispiel und Alltagssituation durch Sprache aktivieren,
+
+- – Kinder im Alltag sprachsensibel begleiten und Sprachanlässe anregen,
+
+- – mehrsprachige Kinder in Orientierung auf einen gelingenden Schuleintritt in der Sprache des Bildungssystems unterstützen.
+
+### Lehrstoff:
+
+Bereich „Entwicklungs- und Bildungsprozesse/Pädagogik“:
+
+Meilensteine und Spracherwerbsprozesse in der Erstsprache Deutsch; Begriffsbildung, Wortverständnis, sensomotorische Erfahrungen; Migration, kulturelle Vielfalt, Transkulturalität.
+
+Bereich „Kommunikation und Sprache/Praxis“:
+
+Bildungs- und Spielmittel, mehrsprachige Lieder, rhythmische Sprachspiele; Denkprozesse, Freispiel, Alltagssituationen, logische Abfolge; sprachanregendes Klima, alltagsintegrierte sprachliche Bildung, Literacy; Sprachkompetenzen, Schuleingangsphase, pädagogische Impulse.
+
+## 2.6 DEUTSCH
 
 ## (einschließlich Kinder- und Jugendliteratur)
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs-und Lehraufgabe:
 
@@ -1710,7 +1882,7 @@ Bereich „Reflexion“:
 
 Eigener Sprachgebrauch, Sprache und ihre soziokulturelle Dimension, Sprache als Schlüsselqualifikation.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs-und Lehraufgabe:
 
@@ -1762,7 +1934,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Sprachstandsfeststellung, Erzählen und darstellendes Spielen in der Praxis, Fingerspiele.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs-und Lehraufgabe:
 
@@ -1806,7 +1978,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Bilderbuch, Märchen, Jugendroman.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs-und Lehraufgabe:
 
@@ -1852,9 +2024,9 @@ Wortschatzerweiterung, Wortspiele, Artikulationsspiele, Rhythmisierung.
 
 1. bis 4. Semester: je 1 einstündige Schularbeit
 
-## 2.6 DEUTSCH ALS ZWEITSPRACHE
+## 2.7 DEUTSCH ALS ZWEITSPRACHE
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1890,11 +2062,11 @@ Theoretische Grundlagen des Erst- und Zweitspracherwerbs, Konzepte für lebenswe
 
 Bereich „Transfer in das pädagogische Berufsfeld“:
 
-Sprachförderung in der Elementarpädagogik, Bildungs- und Spielmittel zur Unterstützung des Zweitspracherwerbs und zur lebensweltlichen Mehrsprachigkeit, Sprachstandsfeststellung, Bildungspartnerschaft zwischen (elementar)pädagogischer Einrichtung und Eltern im Kontext sprachlicher Bildung.
+Sprachförderung in der Elementarpädagogik, Bildungs- und Spielmittel zur Unterstützung des Zweitspracherwerbs und zur lebensweltlichen Mehrsprachigkeit, Sprachstandsfeststellung, Bildungskooperation zwischen (elementar)pädagogischer Einrichtung und Eltern im Kontext sprachlicher Bildung.
 
-## 2.7 ORGANISATION, MANAGEMENT UND RECHT, WISSENSCHAFTLICHES ARBEITEN
+## 2.8 ORGANISATION, MANAGEMENT UND RECHT, WISSENSCHAFTLICHES ARBEITEN
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1932,7 +2104,7 @@ Bereich „Präsentieren“:
 
 Traditionelle und neue Medien, Grafik.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1972,7 +2144,7 @@ Bereich „Orientierung an Werten und Normen, Rechtsgrundlagen“:
 
 Grundzüge der Rechtsordnung, Kinderbetreuungsgesetz, Aufsichtspflicht, Mitteilungs- und Meldepflicht, Gefährdungsabklärung, Methoden der strukturierten und detaillierten Einschätzung von Kindeswohlgefährdung, Verdachtsfälle, Verschwiegenheitspflicht, Datenschutz.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2010,9 +2182,9 @@ Bereich „Orientierung an Werten und Normen, Rechtsgrundlagen“:
 
 Haftung, Schadenersatz, Jugendschutzgesetz, Risiko- und Schutzfaktoren hinsichtlich Kindeswohlgefährdung, Dienstrecht Kinder- und Jugendhilfegesetz, Dienstrecht, Familienrecht.
 
-## 2.8 GESUNDHEIT, ERNÄHRUNG, PHYSIOLOGISCHE GRUNDLAGEN
+## 2.9 GESUNDHEIT UND ERNÄHRUNG, PHYSIOLOGISCHE GRUNDLAGEN
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2034,7 +2206,7 @@ im Bereich „Systeme“
 
 - – Methoden der Gesunderhaltung und richtigen Pflege des Kindes beschreiben,
 
-- – Grundsätze einer ausgewogenen Ernährung beschreiben unter Bedachtnahme der Schwangerschaft und des unter 1 bis 3 jährigen Kindes,
+- – Grundsätze einer ausgewogenen Ernährung beschreiben unter Bedachtnahme der Schwangerschaft und des unter 1 bis 3-jährigen Kindes,
 
 - – gesetzliche Rahmenbedingungen beschreiben.
 
@@ -2050,7 +2222,7 @@ im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
 
 Bereich „Wechselwirkungen“:
 
-Ernährung, psycho-soziale Faktoren, Einzeller, Pilze, Bakterien, Viren, Parasiten beim Menschen, Lebensmittelhygiene, Betriebshygiene.
+Ernährung, psychosoziale Faktoren, Einzeller, Pilze, Bakterien, Viren, Parasiten beim Menschen, Lebensmittelhygiene, Betriebshygiene.
 
 Bereich „Entwicklungen und Prozesse“:
 
@@ -2058,13 +2230,13 @@ Physiologische Entwicklung des Kindes in den ersten drei Lebensjahren.
 
 Bereich „Systeme“:
 
-Infektionskrankheiten Ernährungsformen, Essstörungen, Ernährung des Säuglings, Nahrungsmittelunverträglichkeiten und –allergien, Rechtssituation zu Schwangerschaft, Geburt, Wohlbefinden des Kindes, Vernachlässigung und Missbrauch.
+Infektionskrankheiten Ernährungsformen, Essstörungen, Ernährung des Säuglings, Nahrungsmittelunverträglichkeiten und -allergien, Rechtssituation zu Schwangerschaft, Geburt, Wohlbefinden des Kindes, Vernachlässigung und Missbrauch.
 
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 
 Fachbegriffe, Erste Hilfe.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2104,9 +2276,9 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Schmetterlingskind, Hämophilie, Trisomie 21, Rot-Grün-Blindheit, Analyse von Belastungsfaktoren, Selbstwahrnehmung, Burnout – Boreout, Alltagsbewältigung, Beispiele für Hilfestellungen.
 
-## 2.9 MEDIENPÄDAGOGIK
+## 2.10 MEDIENPÄDAGOGIK
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2150,7 +2322,7 @@ Bereich „Transfer in das sozialpädagogische Berufsfeld“:
 
 Vorlesen, Erzählen, kreatives Schreiben, Dramatisieren. Filmtheorie und Videoarbeit.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2206,7 +2378,7 @@ Literarischer Spaziergang, Textverfremdung, Videoclip, Animationsfilm, Rollenwec
 
 ## 3.1.1 BILDNERISCHE ERZIEHUNG
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2264,7 +2436,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Vermittlungskonzepte.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2312,13 +2484,13 @@ Bild-Text-Bezug, Bild im Kontext.
 
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 
-Arbeitsprozess und –ergebnis, Dokumentation, Mappe, Portfolio.
+Arbeitsprozess und -ergebnis, Dokumentation, Mappe, Portfolio.
 
 Bereich „Transfer in das pädagogische Berufsfeld“:
 
-Vermittlung einfacher bildnerischer, druckgraphischer Techniken und Materialien
+Vermittlung einfacher bildnerischer, druckgraphischer Techniken und Materialien.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2376,7 +2548,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Visuelle Aufbereitung von Themen zu den Bildungsbereichen, Fest- und Feiergestaltungen, Plakate, Aushänge.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2430,7 +2602,7 @@ Gestaltungsaufgaben im Berufsfeld, unabhängig von konkreten Anlässen, Entwickl
 
 ## 3.1.2 WERKERZIEHUNG
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2488,7 +2660,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Anwendungskonzepte.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2540,7 +2712,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Projektplanung, Spiel.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2592,7 +2764,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Arbeitsplatzgestaltung, Ergonomie, Gestaltung von Spielobjekten.
 
-4 . Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2638,7 +2810,7 @@ Arbeitsräumen im pädagogischen Berufsfeld, Einrichtung, Raumstrukturierungen, 
 
 ## 3.1.3 TEXTILES GESTALTEN
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2690,7 +2862,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 ökologische und ökonomische Nachhaltigkeit, natürliche Fasern, flächenbildende Techniken.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2746,7 +2918,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Aufbereitung von Umsetzungsmöglichkeiten, Improvisation, Adaption, Materialorganisation, Ordnungssysteme.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2806,7 +2978,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Experimentieren mit dreidimensionalen Verfahren, die Arbeitsplatzgestaltung altersgerecht organisieren.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2852,7 +3024,7 @@ Textil und Körper, ökologische Aspekte von Materialien und Prozessen, historis
 
 Bereich „Produkt konzipieren“:
 
-Entwurf, Werk- und Schnittzeichnung
+Entwurf, Werk- und Schnittzeichnung.
 
 Bereich „Produkt herstellen“:
 
@@ -2868,9 +3040,9 @@ Feste, Spiele, Theater, Spielräume, Rückzugsbereiche, Fühlstraße, Kleidung i
 
 ### 3.2 Musikalischer Bereich
 
-## 3.2.1 MUSIKERZIEHUNG UND STIMMBILDUNG
+## 3.2.1 MUSIKERZIEHUNG, STIMMBILDUNG UND SPRECHTECHNIK
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2960,7 +3132,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Liedsammlung, Orff-Instrumentarium, Klanggeschichten, Improvisation mit elementaren Musikinstrumenten.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2970,19 +3142,13 @@ im Bereich „Vokales und instrumentales Musizieren“
 
 - – die Stimme weiterentwickeln,
 
-- – ein Vokalrepertoire verschiedener Genres singen,
-
-- – komplexere Notentexte erfassen und umsetzen.
+- – ein Vokalrepertoire verschiedener Genres singen.
 
 im Bereich „Hören und Erfassen“
 
 - – Musik unterschiedlicher Stile emotional-assoziativ hören und sich differenziert darüber äußern,
 
 - – einfache formale und melodisch-harmonische Abläufe in Musikstücken unterschiedlicher Genres benennen.
-
-im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
-
-- – unterschiedliche Musikbeispiele unter Anwendung von Fachsprache verbalisieren.
 
 im Bereich „Transfer in das pädagogische Berufsfeld“
 
@@ -2998,15 +3164,11 @@ Bereich „Hören und Erfassen“:
 
 Grundlegende musikalische Parameter, Hören von Musikwerken unterschiedlicher Epochen und Stile.
 
-Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
-
-Anwendung musikalischer Fachsprache.
-
 Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Liedsammlung, Jahreskreis, Orff-Instrumentarium, Klanggeschichten, Improvisation mit elementaren Musikinstrumenten.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3064,7 +3226,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Fachliteratur, Programmmusik, Filmmusik, funktionale Musik, Materialsammlung für das pädagogische Berufsfeld.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3118,7 +3280,7 @@ Methodenvielfalt bei der Liederarbeitung.
 
 ## GITARRE
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3176,7 +3338,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Anlegen einer praxisrelevanten Liedersammlung.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3222,7 +3384,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Erweiterung des praxisorientierten Liedrepertoires, Improvisation mit Klängen, perkussiven Elementen, Einführung in die Methodik der Liedvermittlung.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3276,7 +3438,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Ausbau der Barrétechnik, Tonleitern in verschiedenen Lagen, Lagewechsel, Anwendung des Kapodasters, Erweiterung des Repertoires an Zupf- und Schlagmustern in unterschiedlichen Taktarten, Erweiterung der Methodik der Liedvermittlung.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3322,7 +3484,7 @@ Transponieren von Melodien und Akkorden, Lieder adaptieren, komponieren, notiere
 
 ## KLAVIER/E-PIANO
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3380,7 +3542,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Anlegen einer praxisrelevanten Liedersammlung.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3426,7 +3588,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Erweiterung des praxisorientierten Liedrepertoires, Improvisation mit Klängen, perkussiven Elementen, Einführung in die Methodik der Liedvermittlung.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3476,7 +3638,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Tonleitern, Erweiterung der Begleitmuster in unterschiedlichen Taktarten, Erweiterung der Methodik der Liedvermittlung.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3522,7 +3684,7 @@ Transponieren von Melodien und Akkorden, Lieder adaptieren, komponieren, notiere
 
 ## BLOCKFLÖTE
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3570,7 +3732,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Rhythmische und melodische Improvisationsübungen, vorgegebene und selbst gestaltete Liedvorspiele, Signale, Bewegungsbegleitungen im 3.-5. Tonraum.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3628,7 +3790,7 @@ Lieder und Tänze aus unterschiedlichen Kulturen, Kinderlieder im Oktavraum unte
 
 ## QUERFLÖTE
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3676,7 +3838,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Rhythmische und melodische Improvisationsübungen, vorgegebene und selbst gestaltete Liedvorspiele, Signale, Bewegungsbegleitungen im 3.-5. Tonraum.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3732,7 +3894,7 @@ Lieder und Tänze aus unterschiedlichen Kulturen, Kinderlieder im Oktavraum unte
 
 ## BAMBUSFLÖTE
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3814,7 +3976,7 @@ Bereich „Transfer in das elementarpädagogische Berufsfeld“:
 
 Erstellen und Weiterführen eines praxisbezogenen Liedrepertoires, Spielen von Liedern für Kinder nach Gehör und Noten, grundlegende Methoden der Liedvermittlung mit Flöteneinsatz, solistisches Spiel im elementarpädagogischen Bildungsgeschehen, Lieder und Tänze aus unterschiedlichen Kulturen, Kinderlieder im Oktavraum unter Berücksichtigung des kindlichen Stimmapparats, musikalische Gestaltung von Reimen, Geschichten, Bilderbüchern und Bewegungsbegleitung.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3884,7 +4046,7 @@ Liedgestaltung und Liedeinführung, Auswahlkriterien für ein kind- und situatio
 
 ## AKKORDEON
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3934,7 +4096,7 @@ Bereich „Transfer in das sozialpädagogische Berufsfeld“:
 
 Praxisrelevante Liedersammlung.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -3994,7 +4156,7 @@ Praxisorientiertes musikalisches Repertoire, Kategorisierung im Hinblick auf Zie
 
 (Aufbauend auf Vorkenntnissen: 1. Übertrittsprüfung, Mittelstufe)
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4050,7 +4212,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Rhythmische und melodische Improvisationsübungen, Liedgestaltung und Liedeinführung, Lied- und Tanzrepertoire für das pädagogische Berufsfeld in der 1. und 3. Lage, Bewegungsbegleitung.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4108,7 +4270,7 @@ Lieder und Tänze aus unterschiedlichen Kulturen, Liedgestaltung und Liedeinfüh
 
 ## 3.2.3 RHYTHMISCH-MUSIKALISCHE ERZIEHUNG
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4160,13 +4322,13 @@ Gruppendynamische Bewegungsspiele, Bewegungsimprovisation und -gestaltung, senso
 
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 
-Soziales Lernen, Kommunikations- und Interaktionsspiele, Gesprächsführung, wertschätzende und konstruktive Kommunikation .
+Soziales Lernen, Kommunikations- und Interaktionsspiele, Gesprächsführung, wertschätzende und konstruktive Kommunikation.
 
 Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Ziele und Mittel der Rhythmik, Orff-Instrumentarium.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4226,7 +4388,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Reflexionskriterien, Fachsprache, Elemente für die Planung, Zusammenhang Spannung – Entspannung.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4280,7 +4442,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Materialerfahrungen, methodischen Aufbau und Planungsschritte einer Rhythmikeinheit, Zielformulierungen, Mittel, Übergänge, Prozesswechsel, Impulse für Rhythmikeinheiten aus Fachliteratur, Spiel- und Angebotsvariationen, konstruktives Feedback.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4348,7 +4510,7 @@ Fachliteratur, Rhythmik und Lernen, Aspekte angrenzender Fachbereiche, Rhythmik 
 
 ## 3.3.1 BEWEGUNGSERZIEHUNG; BEWEGUNG UND SPORT
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4446,7 +4608,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Gerätebezeichnungen, Materialkunde, Körperpositionen, Bewegungsmerkmale.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4466,7 +4628,7 @@ Bewegungsvielfalt und Kreativität
 
 - – die Bedeutung von vielfältigen Bewegungserfahrungen und Bewegungsmustern für die Entwicklung der Kinder beschreiben,
 
-- – Angebote zur Sensibilisierung und zur Förderung sensomotorischer Fähigkeiten des unter 1 bis 3 jährigen Kindes beschreiben,
+- – Angebote zur Sensibilisierung und zur Förderung sensomotorischer Fähigkeiten des unter 1 bis 3-jährigen Kindes beschreiben,
 
 - – elementare Bewegungsbedürfnisse beobachten, erkennen und adäquate Maßnahmen beschreiben.
 
@@ -4516,7 +4678,7 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 
 Bereich „Bewegen: Grundlagen“:
 
-Psychomotorik, Motopädagogik, Kenntnisse über Verlauf der Bewegungsentwicklung des unter 1 bis 6 jährigen Kindes, vielseitige Bewegungsangebote, selbst- und fremdbestimmte Angebote, Förderorientierung, motorische Testverfahren.
+Psychomotorik, Motopädagogik, Kenntnisse über Verlauf der Bewegungsentwicklung des unter 1 bis 6-jährigen Kindes, vielseitige Bewegungsangebote, selbst- und fremdbestimmte Angebote, Förderorientierung, motorische Testverfahren.
 
 Bereich „Spielen“:
 
@@ -4542,7 +4704,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Materialien- und Gerätekunde, Sicherheitshinweise, Didaktik und Methodik, Kenntnisse über Verlauf der Bewegungsentwicklung, Helfen und Sichern, Internetportale, Fachliteratur.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4648,7 +4810,7 @@ Bereich „Transfer in das pädagogische Berufsfeld“:
 
 Geschlechtergerechter Unterricht, Bewegungszugänge, Sozialisation, Interessen, Spiele, Bewegungsräume, Sprache, Auswahl der Inhalte, Themen und Materialien, selbst- und fremdbestimmte Angebote, methodische Wege, offene und angeleitete Bewegungseinheiten, Strukturen einer Bewegungseinheit, Phasenaufbau, Stundenbild, Ordnungs- und Betriebsformen Ziele und Aufgaben von Bewegung und Sport im pädagogischen Berufsfeld, Sinnzuschreibungen, Bewegtes Lernen, bewegter Kindergarten, exekutive Funktionen.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4738,7 +4900,7 @@ Natur als Bewegungsraum, Kenntnisse über den Verlauf der Bewegungsentwicklung, 
 
 ## 2.1 ENGLISCHE KONVERSATION
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4) :
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4758,7 +4920,7 @@ Studium von Fachliteratur, Aufbau und Anwendung von Fachvokabular, Projektplanun
 
 ## 2.2 NATUR UND TECHNIK
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3.und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4780,7 +4942,7 @@ Naturwissenschaftliche Themen und Informationen, naturwissenschaftliche Methoden
 
 ## 2.3 SUPERVISORISCHE BEGLEITUNG
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4800,7 +4962,7 @@ Grundlagen systemischer Beratung, Verfahren und Techniken supervisorischer Begle
 
 ## 2.4 VERTIEFUNG IN MEDIENPÄDAGOGIK
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4818,11 +4980,11 @@ Die Studierenden können
 
 ### Lehrstoff:
 
-Multimediale Techniken, Selbstreflexion, Medien in der Bildungspartnerschaft, medienbezogene Projekte, Erziehung – Sozialisation – Handlungskompetenzen.
+Multimediale Techniken, Selbstreflexion, Medien in der Bildungskooperation, medienbezogene Projekte, Erziehung – Sozialisation – Handlungskompetenzen.
 
 ## 2.5 INTERKULTURELLE PÄDAGOGIK
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4838,11 +5000,11 @@ Die Studierenden können
 
 ### Lehrstoff:
 
-Sensibilität für kultur- und geschlechtsspezifische Aspekte in der Bildungspartnerschaft, ethische, religiöse und soziale Werten als Basis eines allgemeinen Wertesystems, interkulturelle Kooperationskonzepte der Zusammenarbeit, Stereotypen und Vorurteile.
+Sensibilität für kultur- und geschlechtsspezifische Aspekte in der Bildungskooperation, ethische, religiöse und soziale Werten als Basis eines allgemeinen Wertesystems, interkulturelle Kooperationskonzepte der Zusammenarbeit, Stereotypen und Vorurteile.
 
 ## 2.6 VERTIEFUNG IN FRÜHERZIEHUNG
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4886,7 +5048,7 @@ Diversity, der Schnuller und seine Auswirkungen, Stillen versus Flaschennahrung,
 
 ## 2.7 GENDER UND DIVERSITY
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4908,7 +5070,7 @@ Gender- und Diversityforschung, Mechanismen der Marginalisierung und Stigmatisie
 
 ## 2.8 THEATERPÄDAGOGIK
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4926,11 +5088,11 @@ Die Studierenden können
 
 ### Lehrstoff:
 
-Stimm- Sprach-, Körperübungen, szenische Arbeit, unterschiedliche Ausdrucks- und Gestaltungsmöglichkeiten, Vorlesen, Erzählen, kreatives Schreiben, Dramatisieren, unterschiedliche Medien, Jeux dramatiques.
+Stimm- Sprach-, Körperübungen, szenische Arbeit, unterschiedliche Ausdrucks- und Gestaltungsmöglichkeiten, Vorlesen, Erzählen, kreatives Schreiben, Dramatisieren, unterschiedliche Medien, Jeux Dramatiques.
 
 ## 2.9 STIMMBILDUNG
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4952,7 +5114,7 @@ Bewegung zur Unterstützung der Stimmqualität, Atem- und Entspannungsübungen, 
 
 ## 2.10 PSYCHOMOTORIK
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4972,7 +5134,7 @@ Bewegungslandschaft, Bewegungsbaustelle, Clownerie und Zirkus, psychomotorisch g
 
 ## 2.11 VERTIEFUNG IN AUSDRUCK, GESTALTUNG, BEWEGUNG
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4996,7 +5158,7 @@ Kreativität in unterschiedlichen Bereichen, Kreativität als Problemlösungsstr
 
 ## 2.12 SCHULAUTONOMER SCHWERPUNKT
 
-1.+2. Semester oder 3.+4. Semester:
+1. und 2. Semester (Kompetenzmodul 1 und 2) oder 3. und 4. Semester (Kompetenzmodul 3 und 4):
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5010,61 +5172,33 @@ Die Studierenden können
 
 ### A.3. Verbindliche Übungen
 
-## 3.1 KOMMUNIKATIONSPRAXIS UND GRUPPENDYNAMIK
+## 1. KOMMUNIKATIONSPRAXIS UND GRUPPENDYNAMIK
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
 Die Studierenden können
-
-im Bereich „Orientierung an Werten und Normen“
-
-- – unterschiedliche Perspektiven beschreiben,
-
-- – Kommunikationsmodelle beschreiben und vergleichen,
-
-- – verbale und nonverbale Kommunikation zielgruppengerecht anwenden.
 
 im Bereich „Selbstmanagement und berufliche Sozialisation“
 
 - – einen Standpunkt argumentativ vertreten,
 
-- – Kritik konstruktiv annehmen und geben.
-
-### Lehrstoff:
-
-Bereich „Orientierung an Werten und Normen“:
-
-Sprache und ihre Kommunikationsfunktionen, Kongruenz, unterschiedliche Wirklichkeiten, Perspektivenwechsel, Kommunikationsmodelle.
-
-Bereich „Selbstmanagement und berufliche Sozialisation“:
-
-Selbst – und Fremdwahrnehmung, Grundlagen und Techniken des Miteinander- Redens, Methoden der Reflexion, Feedback, Zeit- und Selbstmanagement, Konfliktlösungsmodelle.
-
-2. Semester:
-
-### Bildungs- und Lehraufgabe:
-
-Die Studierenden können
-
-im Bereich „Orientierung an Werten und Normen“
-
-- – verbale und nonverbale Kommunikation zielgruppengerecht weiterentwickeln.
-
-im Bereich „Selbstmanagement und berufliche Sozialisation“
-
-- – einen Standpunkt argumentativ vertreten und verteidigen,
-
 - – Kritik konstruktiv annehmen und geben,
 
-- – Stärken erkennen und benennen.
+- – grundlegende Verfahren der Psychohygiene reflektieren,
+
+- – Entspannungsmethoden für unterschiedliche Zielgruppen vergleichen,
+
+- – altersadäquate Strategien zur Stärkung der Gesundheit analysieren.
 
 im Bereich „Kommunikation und Sprache“
 
-- – verbale und nonverbale Kommunikation einsetzen,
+- – Gesprächssituationen reflektieren,
 
-- – eine freie Rede entwerfen und gestalten.
+- – unterschiedliche Perspektiven diskutieren,
+
+- – verbale und nonverbale Kommunikation zielgruppengerecht anwenden und reflektieren.
 
 im Bereich „Diversity“
 
@@ -5074,79 +5208,47 @@ im Bereich „Diversity“
 
 ### Lehrstoff:
 
-Bereich „Orientierung an Werten und Normen“:
-
-Werte, Normen, Haltungen, Sprache und ihre Kommunikationsfunktionen, Kongruenz, unterschiedliche Wirklichkeiten, Perspektivenwechsel.
-
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 
-Stärken der eigenen Persönlichkeit, Selbst – und Fremdwahrnehmung, Grundlagen und Techniken des Miteinander- Redens, Methoden der Reflexion, Feedback, kompensatorische Maßnahmen zur Stressbewältigung, Zeit- und Selbstmanagement, Konfliktlösungsmodelle.
+Selbst – und Fremdwahrnehmung, Grundlagen und Techniken des Miteinander- Redens, Methoden der Reflexion, Feedback, Zeit- und Selbstmanagement, Konfliktlösungsmodelle, Psychohygiene, Entspannungsverfahren, Salutogenese.
 
 Bereich „Kommunikation und Sprache“:
 
-Kommunikationsmittel, – modelle, – techniken, freie Rede, Bildungspartnerschaften.
+Planung und Reflexion von Gruppensituationen, Moderation, Kommunikationsmodelle, Kommunikationstechniken, Kongruenz.
 
 Bereich „Diversity“:
 
 Transfer in Bildungsinstitutionen unterschiedlicher Altersstufen, gender- und diversitygerechte Kommunikation, Sensibilität für interkulturelle Prozesse, Sprache und ihre Kommunikationsform, bildhafte Kommunikationsmittel.
 
-3.Semester:
+2. Semester – Kompetenzmodul 2:
 
-### Bildungs – und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden können
 
-im Bereich „Selbstmanagement und berufliche Sozialisation“
+im Bereich „Kooperation, Sozial- und Projektmanagement“
 
-- – grundlegende Verfahren der Psychohygiene reflektieren,
-
-- – Entspannungsmethoden für unterschiedliche Zielgruppen vergleichen,
-
-- – altersadäquate Strategien zur Stärkung der Gesundheit analysieren.
-
-im Bereich „Kooperation, Sozial – und Projektmanagement“
-
-- – Gruppen- und Teambildungsphasen und – prozesse reflektieren,
-
-- – Führungsaufgaben im Team einordnen,
+- – Gruppen- und Teambildungsphasen und -prozesse reflektieren,
 
 - – Rollenpositionen im Team analysieren.
 
-im Bereich „Kommunikation und Sprache“
-
-- – Gesprächssituationen reflektieren,
-
-- – Kommunikationsmodelle situationsadäquat erläutern.
-
-im Bereich „Basistechniken wissenschaftlichen Arbeitens“
+Basistechniken wissenschaftlichen Arbeitens“
 
 - – unterschiedliche Präsentationstechniken reflektieren,
 
-- – Fachliteratur kriterienorientiert beurteilen.
+- – eine freie Rede entwerfen und gestalten.
 
-im Bereich „Intervention“
+im Bereich „im Bereich „Intervention“
 
-- – grundlegende Aspekte zum Konfliktmanagement beschreiben,
+- – Konflikte wahrnehmen, analysieren und eigenständige Konfliktlösungsstrategien entwickeln,
 
-- – Konflikte analysieren,
-
-- – Konfliktlösungsstrategien darstellen,
-
-- – professionelle Unterstützungsmaßnahmen zielgruppenorientiert und situationsadäquat erläutern.
+- – professionelle Unterstützungsmaßnahmen zielgruppenorientiert und situationsadäquat auswählen.
 
 ### Lehrstoff:
-
-Bereich „Selbstmanagement und berufliche Sozialisation“:
-
-Psychohygiene, Entspannungsverfahren, Salutogenese.
 
 Bereich „Kooperation, Sozial – und Projektmanagement“:
 
 Transfer in Bildungsinstitutionen unterschiedlicher Altersstufen hinsichtlich Modellen der Gruppenbildung, Phasen von Gruppenbildungsprozessen, Mechanismen in Gruppen- und Teambildungsprozessen, Rollenposition.
-
-Bereich „Kommunikation und Sprache“:
-
-Planung, Durchführung und Reflexion von Gesprächssituationen, situations- und mediengerechte Gestaltung von Mitteilungen, Öffentlichkeitsarbeit, zielgruppenbezogene Interaktion und Kommunikation, Moderation, Supervision, Coaching, Mentoring, Mediation.
 
 Bereich „Basistechniken wissenschaftlichen Arbeitens“:
 
@@ -5156,9 +5258,9 @@ Bereich „Intervention“:
 
 Konfliktkultur, Konflikttheorie, Konfliktmanagement, Deeskalation.
 
-## 3.2 FACHSPEZIFISCHES SEMINAR
+## 2. FACHSPEZIFISCHES SEMINAR
 
-1.- 3. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5172,27 +5274,7 @@ im Bereich „Selbstkompetenz und Selbstmanagement“
 
 - – unterschiedliche Möglichkeiten der Kontaktaufnahme zielgruppenorientiert umsetzen.
 
-im Bereich „Kommunikations- und Sprachkompetenz“
-
-- – Möglichkeiten der Sprachförderung vergleichen.
-
-im Bereich „Lernen“
-
-- – ergänzende Fähigkeiten und Fertigkeiten in Bildungsprozesse übertragen,
-
-- – spezielle Spiel- und Lernmaterialien gestalten und vergleichen.
-
-im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
-
-- – Medien zur Unterstützung von Lernprozessen einsetzen.
-
-im Bereich „Diversity“
-
-- – die Vielfalt heterogener Lebenswelten und Lebenslagen beschreiben und situationsspezifische Reaktionen ableiten.
-
 im Bereich „Intervention“
-
-- – ergänzende Methoden der Beobachtung beschreiben und reflektieren,
 
 - – unterstützende Maßnahmen für professionelles Agieren vergleichen.
 
@@ -5206,31 +5288,15 @@ Bereich „Selbstkompetenz und Selbstmanagement“:
 
 Kontakt- und Beziehungsaufbau, Reflexion.
 
-Bereich „Kommunikations- und Sprachkompetenz“:
-
-Formen des Darstellenden Spiels, Rollenbild, Rollenverständnis, Interaktionen.
-
-Bereich- „Lernen“:
-
-Spiel- und Interaktionspädagogik.
-
-Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
-
-Spiel- und Bildungsmittel, Medien.
-
-Bereich „Diversity“:
-
-Interkulturelle Spezifika, vorurteilsbewusste Kommunikation, entwicklungsgerechte Transitionsbegleitung.
-
 Bereich „Intervention“:
 
-Spiel- und Bildungsprozesse, Beobachtung in konkreten Situationen, Teamarbeit und Konfliktmanagement, gruppendynamische Prozesse, Moderation und Präsentation.
+Teamarbeit und Konfliktmanagement, gruppendynamische Prozesse, Moderation und Präsentation.
 
-### B. Pflichtgegenstände der Ausbildung zur Hortpädagogin/zum Hortpädagogen (Qualifikation der Hortpädagogik):
+### B. Pflichtgegenstände der Qualifikation für Hortpädagogik (Ausbildung zur Erzieherin und zum Erzieher an Horten)
 
-## 1 PÄDAGOGIK HORT
+## 1. PÄDAGOGIK HORT
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5292,7 +5358,7 @@ Bereich „Intervention“:
 
 Selbstkonzept nach C. Rogers, Entwicklung der Identität nach Erikson, präventive Ansätze zu Mobbing, Gewalt, Sucht, Missbrauch.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5334,9 +5400,9 @@ Gewalt – Gewaltprävention, Konfliktlösung, der Hort und sein Umfeld, aktuell
 
 2. und 4. Semester: je eine 1 stündige Schularbeit
 
-## 2 DIDAKTIK DER HORTERZIEHUNG
+## 2. DIDAKTIK DER HORTERZIEHUNG
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5394,7 +5460,7 @@ Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
 Strukturqualität, Situationsanalyse, Planung von Aktivitäten im freizeitpädagogischen Bereich zur Förderung der Gesamtpersönlichkeit.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5418,7 +5484,7 @@ im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 
 - – Kriterien differenzierter Planungsformen interpretieren.
 
-Lehrstoff:
+### Lehrstoff:
 
 Bereich „Sozial- und Projektmanagement“:
 
@@ -5436,7 +5502,7 @@ Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
 Methoden und Modelle für Lern- und Arbeitszeiten, prozessorientierte Planungsformen.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5456,7 +5522,7 @@ im Bereich „Lernen“
 
 im Bereich „Intervention“
 
-- – Bildungspartnerschaft modellhaft darstellen,
+- – Bildungskooperation modellhaft darstellen,
 
 - – interdisziplinäre Zusammenarbeit beschreiben.
 
@@ -5482,13 +5548,13 @@ Medien als Ressource sowie als mögliche Gefahrenquelle.
 
 Bereich „Intervention“:
 
-Methoden der Bildungspartnerschaft, Kooperationsmodelle, Gestaltung von Transitionen, Interdisziplinäre Zusammenarbeit.
+Methoden der Bildungskooperation, Kooperationsmodelle, Gestaltung von Transitionen, Interdisziplinäre Zusammenarbeit.
 
 Bereich „Diversity“:
 
 Hort als soziale Begegnungsstätte, Inklusion, Interkulturelle Erziehung, geschlechter- und diversitätsrelevante Pädagogik, Partizipation, Mobbing.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5508,7 +5574,7 @@ im Bereich „Selbstkompetenz und Selbstmanagement“
 
 Bereich „Orientierung an Werten und Normen“:
 
-Probleme die Kinder beschäftigen wie Armut, Scheidung, Familienkonstellationen, Leistungsdruck
+Probleme die Kinder beschäftigen wie Armut, Scheidung, Familienkonstellationen, Leistungsdruck.
 
 Bereich „Selbstkompetenz und Selbstmanagement“:
 
@@ -5518,9 +5584,9 @@ Methoden und Formen der Teamarbeit, Qualitätsbereiche, Qualitätsmanagement, Ö
 
 1. bis 4. Semester: je eine 1 stündige Schularbeit
 
-## 3 HORTPRAXIS
+## 3. HORTPRAXIS
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5578,7 +5644,7 @@ Bereich „Diversity“:
 
 Wertschätzung, Vorurteilsbewusstsein, Neugierde und Offenheit.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5618,7 +5684,7 @@ Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 
 Planung, Durchführung und Reflexion als pädagogische Einheit.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5660,7 +5726,7 @@ Projektmethoden im Bereich Natur und Technik, Alltagsroutine, Lernbegleitung, Fr
 
 Bereich „Kommunikations- und Sprachkompetenz“:
 
-Bildungspartnerschaft, Öffentlichkeitsarbeit.
+Bildungskooperation, Öffentlichkeitsarbeit.
 
 Bereich „Lernen“:
 
@@ -5670,7 +5736,7 @@ Bereich „Intervention“:
 
 Beobachtung, Dokumentation, Reflexion.
 
-4. Semester :
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5694,9 +5760,9 @@ Bereich „Diversity“:
 
 Konfliktmanagement, Inklusion, Heterogenität.
 
-## 4 DEUTSCH (LERNHILFE)
+## 4. DEUTSCH (LERNHILFE)
 
-1. Semester:
+1. Semester – Kompetenzmodul 1:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5730,7 +5796,7 @@ im Bereich „Textproduktion“
 
 Bereich „Lesen und Leseförderung“:
 
-Voraussetzungen zum Lesenlernen und Leselernprozess, Bedeutung des Lesens für das Kind, Lesererziehung und –förderung, Erstleser/innen, Lesemotivation.
+Voraussetzungen zum Lesenlernen und Leselernprozess, Bedeutung des Lesens für das Kind, Lesererziehung und -förderung, Erstleser/innen, Lesemotivation.
 
 Bereich „Sprachbewusstsein, Textkorrektur und Fehleranalyse“:
 
@@ -5740,7 +5806,7 @@ Bereich „Textproduktion“:
 
 Stufen der Textproduktion, Gattungskriterien.
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5764,9 +5830,9 @@ Bereich „Textproduktion“:
 
 Sprach- und Schreibspiele.
 
-## 5 ENGLISCH (LERNHILFE)
+## 5. ENGLISCH (LERNHILFE)
 
-2. Semester:
+2. Semester – Kompetenzmodul 2:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5810,7 +5876,7 @@ Bereich „Sprachrichtigkeit und Fehleranalyse“:
 
 Authentische und konstruierte Korrekturübungen, Rechtschreibung, Grammatik, Ausdruck und Aussprache.
 
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5838,11 +5904,9 @@ Bereich „Rezeptive und produktive Fertigkeiten“:
 
 Hören, Lesen, Schreiben, Sprechen, Übungstechniken und Übungsmaterialien auf A1/A2 Level nach GER (Referenzniveau A1/A2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER).
 
-.
+## 6. MATHEMATIK (LERNHILFE)
 
-## 6 MATHEMATIK (LERNHILFE)
-
-3. Semester:
+3. Semester – Kompetenzmodul 3:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5882,7 +5946,7 @@ Bereich „Arbeitsmaterialien“:
 
 Didaktische Spiele, Anwendungen für computerunterstütztes Lernen, Schulbücher, Arbeitsblätter.
 
-4. Semester:
+4. Semester – Kompetenzmodul 4:
 
 ### Bildungs- und Lehraufgabe:
 
