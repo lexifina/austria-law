@@ -3494,6 +3494,18 @@
 
 | Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau | 1. | voll |
 
+| Pflegeassistenz (Ausbildungsversuch) | 3 | Pflegefachassistenz | 1. | voll |
+
+| 2. | voll |
+
+| 3. | voll |
+
+| Pflegefachassistenz (Ausbildungsversuch) | 4 | Pflegeassistenz | 1. | voll |
+
+| 2. | voll |
+
+| 3. | voll |
+
 | Pharmatechnologie | 3,5 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 
 | Drogist/Drogistin | 1. | voll |
