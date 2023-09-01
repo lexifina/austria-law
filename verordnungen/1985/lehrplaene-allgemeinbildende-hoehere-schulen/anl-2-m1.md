@@ -10,25 +10,39 @@ Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musisch
 
 ## ZWEITER TEIL
 
-## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## KOMPETENZORIENTIERUNG
 
 Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
 
 ## DRITTER TEIL
 
-## SCHUL- UND UNTERRICHTSPLANUNG
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
+
+## VIERTER TEIL
+
+## ÜBERGREIFENDE THEMEN
 
 Wie Anlage A.
 
-## VIERTER TEIL: STUNDENTAFELN
+## FÜNFTER TEIL
 
-## a) PFLICHTGEGENSTÄNDE
+## ORGANISATORISCHER RAHMEN
 
-| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+Wie Anlage A.
 
-| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
+## SECHSTER TEIL
 
-| Religion/Ethik4) | 2 | 2 | 2 | 2 | 8 | (III)/III |
+## STUNDENTAFELN
+
+### a) PFLICHTGEGENSTÄNDE
+
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrver-pflichtungs-gruppe |
+
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Ober-stufe |
+
+| Religion/Ethik1) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
 
@@ -36,13 +50,13 @@ Wie Anlage A.
 
 | Zweite lebende Fremdsprache / Latein | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
+| Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
 | Mathematik | 4 | 3 | 3 | 3 | 13 | (II) |
 
-| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
+| Biologie und Umweltbildung | 2 | 2 | – | 2 | 6 | III |
 
 | Chemie | – | – | 2 | 2 | 4 | (III) |
 
@@ -50,59 +64,71 @@ Wie Anlage A.
 
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-| 1) | 1) | 1) | 1) | I |
+| Musik2) | 4/4/2/–3) | 5/5/2/–3) | 4/4/2/–3) | 3/3/2/–3) | /Dokumente/Bundesnormen/NOR40250531/hauptdokument.img1is.png | (IVa)4) |
 
-| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40234983/hauptdokument.img1is.png | (IVa) 3) |
+| Instrumentalmusik und Gesang2) | 2/–/–/–3) | 2/–/–/–3) | 2/–/–/–3) | 2/–/–/–3) | 245) | IV |
 
-| Instrumentalmusik und Gesang *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
+| Kunst und Gestaltung2) | –/2/4/63) | –/2/5/73) | –/2/4/63) | –/2/3/53) | (IVa)4) |
 
-| Bildnerische Erziehung *) | –/2/4/6 | –/2/5/7 | –/2/4/6 | –/2/3/5 | (IVa) 3) |
-
-| Werkerziehung *) | 2 | – | – | – | 2 | (IV) |
+| Technik und Design2) | 2 | – | – | – | 2 | (IV) |
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Bewegung und Sport *) | 3 | 2 | 2 | 2 | 9 | (IVa) |
+| Bewegung und Sport2) | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
 | Summe der Pflichtgegenstände | 35 | 30 | 32 | 33 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40234983/hauptdokument.img2is.png |
+| /Dokumente/Bundesnormen/NOR40250531/hauptdokument.img2is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
 
-_________________________
+___________________
 
-*) Typenbildende Pflichtgegenstände.
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-1) Alternativ.
+2 Typenbildende Pflichtgegenstände.
 
-2) Summe in der 5. und 7. Klasse jeweils 6, in der 6. Klasse 7 und in der 8. Klasse 5 Wochenstunden.
+3 Bezieht sich auf die schulstufenbezogene Summenbildung der drei alternativen Pflichtgegenstände.
 
-3) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
+4 In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
 
-4) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+5 Summe in der 5. und 7. Klasse jeweils 6, in der 6. Klasse 7 und in der 8. Klasse 5 Wochenstunden.
 
-Im übrigen wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalunterricht bzw. mit Bildnerischem Gestalten und Werkerziehung.
+bb) Wahlpflichtgegenstände
 
-### b) Deutschförderklassen
+Wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung.
+
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
+
+Wie Anlage A.
+
+### b) FREIGEGENSTÄNDE
+
+Wie Anlage A.
+
+### c) UNVERBINDLICHE ÜBUNGEN
+
+Wie Anlage A.
+
+### d) FÖRDERUNTERRICHT
+
+Wie Anlage A.
+
+### e) DEUTSCHFÖRDERKLASSEN
 
 | Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 
-| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+| Deutsch in der Deutschförderklasse | 20 | (I) |
 
-| Religion………………………………………. | 2 | (III) |
+| Religion | 2 | (III) |
 
-| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1……………………... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1) | x2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
 
-| Gesamtwochenstundenzahl…………………... | x3 |
+| Gesamtwochenstundenzahl | x3) |
 
-### Freigegenstände und unverbindliche Übungen:
-
-Wie Anlage B für das Oberstufengymnasium mit Instrumentalunterricht bzw. mit Bildnerischem Gestalten und Werkerziehung.
-
-______________________
+___________________
 
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
 
@@ -110,19 +136,27 @@ ______________________
 
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung.
 
-## FÜNFTER TEIL
+Freigegenstände und unverbindliche Übungen:
 
-## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Wie Anlage B für das Oberstufengymnasium mit Instrumentalmusik und Gesang oder mit Bildnerischem Gestalten und Werkerziehung.
+
+## SIEBENTER TEIL
+
+## LEHRPLÄNTE FÜR DEN RELIGIONSUNTERRICHT
 
 Wie Anlage A.
 
-## SECHSTER TEIL
+## ACHTER TEIL
 
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
+## A) PFLICHTGEGENSTÄNDE
+
+## a) Pflichtgegenstände
+
 Wie Anlage B, mit folgenden Abweichungen:
 
-### MUSIKERZIEHUNG
+### MUSIK
 
 ### Bildungs- und Lehraufgabe:
 
@@ -130,7 +164,7 @@ Wie Lehrplan des Realgymnasiums unter besonderer Berücksichtigung der musischen
 
 ### Lehrstoff:
 
-### 5. bis 8. Klasse:
+5. bis 8. Klasse:
 
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
 
@@ -138,15 +172,15 @@ Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Kl
 
 Wie Anlage A/m2.
 
-### BILDNERISCHE ERZIEHUNG
+### KUNST UND GESTALTUNG
 
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
 
-## WERKERZIEHUNG
+## TECHNIK UND DESIGN
 
 ### Bildungs- und Lehraufgabe (5. Klasse):
 
-Wie die Bildungs- und Lehraufgabe im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
+Wie die Bildungs- und Lehraufgabe im Pflichtgegenstand Technik und Design der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
 
 Der Unterricht soll technisches Grundwissen und Technikverständnis sowie manuelle Fertigkeiten und technische Fähigkeiten weiter ausbilden und altersadäquate Zugänge zur technisch orientierten Lebenswelt erschließen.
 
@@ -168,7 +202,7 @@ Die praktische und theoretische Auseinandersetzung mit technischen Produkten und
 
 - – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.) ermöglichen
 
-- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext geben
+- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im soziokulturellen Kontext geben
 
 - – Qualitätsbewusstsein, Urteilsfähigkeit und Werthaltungen entwickeln helfen
 
@@ -222,7 +256,7 @@ Erkennen ergonomischer Aspekte bei Gebrauchsgegenständen und ihre Bedeutung in 
 
 ### Didaktische Grundsätze (5. Klasse):
 
-Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt „Lehrstoff“ sind auf die Sachbereiche „Gebaute Umwelt“, „Technik“ und „Produktgestaltung bzw. Design“ (vgl. Lehrplan der Unterstufe) zu beziehen.
+Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden.
 
 Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen.
 
@@ -236,11 +270,11 @@ Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen u
 
 ### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### 5. Klasse (1. und 2. Semester)
+5. Klasse (1. und 2. Semester):
 
 ### Werkpraxis
 
-- – sich mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
+- – sich mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinandersetzen
 
 - – Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
 
@@ -260,11 +294,11 @@ Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen u
 
 ### Reflexion
 
-- – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
+- – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinandersetzen
 
 - – Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
 
-- – klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
+- – klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer soziokulturellen Einbettung kennen lernen
 
 - – Kenntnisse über Werkstoffe, Werkzeug und Maschinen erwerben
 
@@ -284,10 +318,22 @@ Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen u
 
 - – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
 
-### UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+## b) Wahlpflichtgegenstände
 
-Wie Anlage A, mit folgender Abweichung:
+Wie Anlage B.
 
-### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+## B) FREIGEGENSTÄNDE
 
-Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Wie Anlage B.
+
+## C) UNVERBINDLICHE ÜBUNGEN
+
+Wie Anlage B.
+
+## D) FÖRDERUNTERRICHT
+
+Wie Anlage B.
+
+## E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Anlage B.

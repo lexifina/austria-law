@@ -10,45 +10,57 @@ Wie Anlage A.
 
 ## ZWEITER TEIL
 
+## KOMPETENZORIENTIERUNG
+
+Wie Anlage A.
+
+## DRITTER TEIL
+
 ## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
-Da die Schülerinnen und Schüler verschiedenen Altersstufen angehören, über eine unterschiedliche Bildungsreife verfügen, unterschiedliche Vorkenntnisse und oft auch verschiedene sprachliche Eigenart mitbringen, hat der Unterricht in jedem Gegenstand bedachtsam zu beginnen. Bei Bedarf ist den Schülerinnen und Schülern eine Einführung in die Technik des Lernens und eine Beratung in schwierigen Lernsituationen zu gewähren. Grundlegende Kenntnisse und Fertigkeiten sind, vor allem auf der Übergangstufe, aber auch in der 5. und 6. Klasse, in einem Nachholverfahren, das eine besondere Betreuung der Schülerinnen und Schüler erforderlich macht, aufzufrischen und zu ergänzen. Wo bei größeren Altersunterschieden die Führung gesonderter Klassen nicht erfolgen kann, ist durch innere Differenzierung auf die unterschiedlichen Altersgruppen Bedacht zu nehmen.
+Da die Schülerinnen und Schüler verschiedenen Altersstufen angehören, über eine unterschiedliche Bildungsreife verfügen, unterschiedliche Vorkenntnisse und oft auch verschiedene sprachliche Eigenart mitbringen, hat der Unterricht in jedem Unterrichtsgegenstand bedachtsam zu beginnen. Bei Bedarf ist den Schülerinnen und Schülern eine Einführung in die Technik des Lernens und eine Beratung in schwierigen Lernsituationen zu gewähren. Grundlegende Kenntnisse und Fertigkeiten sind, vor allem auf der Übergangstufe, aber auch in der 5. und 6. Klasse, in einem Nachholverfahren, das eine besondere Betreuung der Schülerinnen und Schüler erforderlich macht, aufzufrischen und zu ergänzen. Wo bei größeren Altersunterschieden die Führung gesonderter Klassen nicht erfolgen kann, ist durch innere Differenzierung auf die unterschiedlichen Altersgruppen Bedacht zu nehmen.
 
-## DRITTER TEIL
+## VIERTER TEIL
 
-## SCHUL- UND UNTERRICHTSPLANUNG
+## ÜBERGREIFENDE THEMEN
 
 Wie Anlage A.
 
-## VIERTER TEIL
+## FÜNFTER TEIL
+
+## ORGANISATORISCHER RAHMEN
+
+Wie Anlage A.
+
+## SECHSTER TEIL
 
 ## STUNDENTAFELN
 
 ### a) PFLICHTGEGENSTÄNDE
 
-1. Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaugymnasium:
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaugymnasium:
 
-| Pflichtgegenstände (Kernbereich) | Summe Oberstufe 1 | Lehrverpflichtungsgruppe 2 |
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrver-pflichtungs-gruppe2) |
 
-| Religion/Ethik1a) | 8 | (III)/III |
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
 
-| Deutsch | mindestens 12 3 | (I) |
+| Deutsch | mindestens 124) | (I) |
 
-| Erste lebende Fremdsprache | mindestens 11 3 | (I) |
+| Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Latein | mindestens 10 3 | (I) |
+| Latein | mindestens 104) | (I) |
 
-| Griechisch/Zweite lebende Fremdsprache | mindestens 11 3) | (I) |
+| Griechisch/Zweite lebende Fremdsprache | mindestens 114) | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
+| Geschichte und Politische Bildung | mindestens 6 | III |
 
-| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 
-| Mathematik | mindestens 11 3 | (II) |
+| Mathematik | mindestens 114) | (II) |
 
-| Biologie und Umweltkunde | mindestens 6 | III |
+| Biologie und Umweltbildung | mindestens 6 | III |
 
 | Chemie | mindestens 4 | (III) |
 
@@ -58,145 +70,135 @@ Wie Anlage A.
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung | mindestens 3 | (IVa) |
+| Musik | mindestens 3 | (IVa) |
 
-| Bildnerische Erziehung | mindestens 3 | (IVa) |
+| Kunst und Gestaltung | mindestens 3 | (IVa) |
 
-| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
+| alternativ Musik oder Kunst und Gestaltung | mindestens 4 | (IVa) |
 
-| Bewegung und Sport | mindestens 8 3 | (IVa) |
+| Bewegung und Sport | mindestens 84) | (IVa) |
 
 | Summe der Pflichtgegenstände – Kernbereich | 114 |
 
 | autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 
-| schulautonom 4 | höchstens 13 |
+| Schulautonom5) | höchstens 13 |
 
 | Summe autonomer Bereich | 17 |
 
 | Gesamtwochenstundenzahl | 131 |
 
-_______________________________
+_________________
 
-1 In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+4 Mindestens zwei Wochenstunden pro Klasse.
 
-2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
+5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
 
-mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II);
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
-Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV;
+Wie Anlage A.
 
-Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+### 2. Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaurealgymnasium:
 
-3 Mindestens zwei Wochenstunden pro Klasse.
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrver-pflichtungs-gruppe2) |
 
-4 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
 
-2. Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaurealgymnasium:
+| Deutsch | mindestens 114) | (I) |
 
-| Pflichtgegenstände (Kernbereich) | Summe Oberstufe 1 | Lehrverpflichtungsgruppe 2 |
+| Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Religion/Ethik1a) | 8 | (III)/III |
+| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
 
-| Deutsch | mindestens 11 3 | (I) |
+| Geschichte und Politische Bildung | mindestens 6 | III |
 
-| Erste lebende Fremdsprache | mindestens 11 3 | (I) |
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 10 3 | (I) |
+| Mathematik | mindestens 134 | (II) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
-
-| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
-
-| Mathematik | mindestens 13 3 | (II) |
-
-| Biologie und Umweltkunde | mindestens 7 | III 4 |
+| Biologie und Umweltbildung | mindestens 7 | III5) |
 
 | Chemie | mindestens 5 | (III) |
 
-| Physik | mindestens 7 | (III) 5 |
+| Physik | mindestens 7 | (III)6) |
 
-| Darstellende Geometrie 6 | (II) |
+| Darstellende Geometrie7) | - | (II) |
 
 | Psychologie und Philosophie | mindestens 4 | III |
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung | mindestens 3 | (IVa) |
+| Musik | mindestens 3 | (IVa) |
 
-| Bildnerische Erziehung | mindestens 3 | (IVa) |
+| Kunst und Gestaltung | mindestens 3 | (IVa) |
 
-| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
+| alternativ Musik oder Kunst und Gestaltung | mindestens 4 | (IVa) |
 
-| Bewegung und Sport | mindestens 8 3 | (IVa) |
+| Bewegung und Sport | mindestens 84) | (IVa) |
 
 | Summe der Pflichtgegenstände – Kernbereich | 109 |
 
 | autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 
-| schulautonom 7 | höchstens 18 |
+| Schulautonom8) | höchstens 18 |
 
 | Summe autonomer Bereich | 22 |
 
 | Gesamtwochenstundenzahl | 131 |
 
-_______________________________
+_____________________
 
-1 In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 2 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaurealgymnasium) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung
+4 Mindestens zwei Wochenstunden pro Klasse.
 
-zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+5 Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
 
-1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+6 Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
 
-2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+7 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
 
-3 Mindestens zwei Wochenstunden pro Klasse.
+8 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
-4 Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
-5 Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
+Wie Anlage A.
 
-6 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
-
-7 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
-
-- 3. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+### 3. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 ## Aufbaugymnasium
 
-| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrver-pflich-tungs-gruppe |
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
+| Religion/Ethik1) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
-| Deutsch | (8) 4) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
+| Deutsch | (8)2) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
-| Erste lebende Fremdsprache | (8) 4) | 3 | 3 | 3 | 3 | 12 (+8) | (I) |
+| Erste lebende Fremdsprache | (8)2) | 3 | 3 | 3 | 3 | 12 (+8) | (I) |
 
-| Zweite lebende Fremdsprache/ Latein 1) | – | 4 | 3 | 3 | 3 | 13 | (I) |
+| Zweite lebende Fremdsprache/ Latein3) | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Griechisch/Zweite lebende Fremdsprache 2) *) | – | 5 | 4 | 3 | 12 | (I) |
+| Griechisch/Zweite lebende Fremdsprache4)5) | – | 5 | 4 | 3 | 12 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | – | 1 | 2 | 2 | 2 | 7 | III |
+| Geschichte und Politische Bildung | – | 1 | 2 | 2 | 2 | 7 | III |
 
-| Geographie und Wirtschaftskunde | – | 2 | 1 | 2 | 2 | 7 | (III) |
+| Geographie und wirtschaftliche Bildung | – | 2 | 1 | 2 | 2 | 7 | (III) |
 
-| Mathematik | (7) 4) | 3 | 3 | 3 | 3 | 12 (+7) | (II) |
+| Mathematik | (7)2) | 3 | 3 | 3 | 3 | 12 (+7) | (II) |
 
-| Biologie und Umweltkunde | – | 2 | 2 | – | 2 | 6 | III |
+| Biologie und Umweltbildung | – | 2 | 2 | – | 2 | 6 | III |
 
 | Chemie | – | – | – | 2 | 2 | 4 | (III) |
 
@@ -206,101 +208,161 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img1is.png | 3 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img2is.png | (+2) | (IVa) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img1is.png | 3 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img2is.png | (+2) | (IVa) |
 
-| 2 3) | 2 3) | +4 |
+| 26) | 26) | +4 |
 
-| Bildnerische Erziehung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
+| Kunst und Gestaltung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 
 | Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 
 | Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img3is.png |
+| /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img3is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
 | Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 
+__________________
+
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+2 Einschließlich 2 Wochenstunden Übungen.
+
+3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
+
+4 Am Aufbaugymnasium.
+
+5 Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
+
+6 Alternative Pflichtgegenstände.
+
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
+
+Wie Anlage A.
+
 ## Aufbaurealgymnasium
 
-| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehr-ver-pflich-tungs-gruppe |
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
+| Religion/Ethik1) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
-| Deutsch | (8) 4) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
+| Deutsch | (8)2) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
-| Erste lebende Fremdsprache | (8) 4) | 3 | 3 | 3 | 3 | 12 (+8) | (I) |
+| Erste lebende Fremdsprache | (8)2) | 3 | 3 | 3 | 3 | 12 (+8) | (I) |
 
-| Zweite lebende Fremdsprache/ Latein 1) | – | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache/ Latein3) | – | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | – | 1 | 2 | 2 | 2 | 7 | III |
+| Geschichte und Politische Bildung | – | 1 | 2 | 2 | 2 | 7 | III |
 
-| Geographie und Wirtschaftskunde | – | 2 | 1 | 2 | 2 | 7 | (III) |
+| Geographie und wirtschaftliche Bildung | – | 2 | 1 | 2 | 2 | 7 | (III) |
 
-| Mathematik **) | (7) 4) | 4 | 4 | 3 | 3 | 14 (+7) | (II) |
+| Mathematik4) | (7)2) | 4 | 4 | 3 | 3 | 14 (+7) | (II) |
 
-| Biologie und Umweltkunde **) | – | 2 | 3 | –/2 | 2 | 7/9 | III 5) |
+| Biologie und Umweltbildung4) | – | 2 | 3 | –/2 | 2 | 7/9 | III5) |
 
-| Chemie **) | – | – | – | 3 | 2/3 | 5/6 | (III) |
+| Chemie4) | – | – | – | 3 | 2/3 | 5/6 | (III) |
 
-| Physik **) | – | 2 | 3 | 2 | 2/3 | 9/10 | (III) 6) |
+| Physik4) | – | 2 | 3 | 2 | 2/3 | 9/10 | (III)6) |
 
-| Darstellende Geometrie **) | – | – | – | 2/– | 2/– | 4/– | (II) |
+| Darstellende Geometrie4) | – | – | – | 2/– | 2/– | 4/– | (II) |
 
 | Psychologie und Philosophie | – | – | – | 2 | 2 | 4 | III |
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img4is.png | 3 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img5is.png | (+2) | (IVa) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img4is.png | 3 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img5is.png | (+2) | (IVa) |
 
-| 2 3) | 2 3) | +4 |
+| 27) | 27) | +4 |
 
-| Bildnerische Erziehung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
+| Kunst und Gestaltung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 
 | Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 
 | Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img6is.png |
+| /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img6is.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
 | Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 
-______________________
+___________________
 
-*)/**) Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-1) Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
+2 Einschließlich 2 Wochenstunden Übungen.
 
-1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
 
-2) Am Aufbaugymnasium.
+4 Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
 
-3) Alternative Pflichtgegenstände.
+5 In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch II.
 
-4) Einschließlich 2 Wochenstunden Übungen.
+6 In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch (II).
 
-5) In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch II.
+7 Alternative Pflichtgegenstände.
 
-6) In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch (II).
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
-## FÜNFTER TEIL
+Wie Anlage A.
+
+### b) FREIGEGENSTÄNDE
+
+Wie Anlage A.
+
+### c) UNVERBINDLICHE ÜBUNGEN
+
+Wie Anlage A.
+
+### d) FÖRDERUNTERRICHT
+
+Wie Anlage A.
+
+### e) DEUTSCHFÖRDERKLASSEN
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| Religion | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1) | x2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3) |
+
+__________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel des Aufbaugymnasiums bzw. des Aufbaurealgymnasiums entsprechend dem gewählten Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Aufbaugymnasiums bzw. des Aufbaurealgymnasiums.
+
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
+
+Wie Anlage A.
+
+## SIEBENTER TEIL
 
 ## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Wie Anlage A.
 
-## SECHSTER TEIL
+## ACHTER TEIL
 
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
+## A) PFLICHTGEGENSTÄNDE
+
+## a) Pflichtgegenstände
+
 Wie Anlage B, mit folgenden Abweichungen:
 
-### Übergangsstufe
+## Übergangsstufe
 
 ### Bildungs- und Lehraufgabe:
 
@@ -308,7 +370,7 @@ Der Unterricht auf der Übergangsstufe soll die Schüler, die aufgrund der mitge
 
 Durch die systematische Vermittlung der Grundlagen einer effektiven Lerntechnik soll vor allem den älteren Schülern eine angemessene Hilfe für die Bewältigung des Lehrstoffes geboten werden.
 
-Den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung und Bewegung und Sport kommt auch die Bedeutung eines Ausgleiches durch musische Bildung und körperliche Übung zu.
+Den Pflichtgegenständen Musik, Kunst und Gestaltung und Bewegung und Sport kommt auch die Bedeutung eines Ausgleiches durch musische Bildung und körperliche Übung zu.
 
 ### Didaktische Grundsätze:
 
@@ -324,13 +386,13 @@ Der Unterricht aus Englisch bringt für manche (ältere) Schüler die erste Bege
 
 Je 2 Wochenstunden sind planmäßigen Übungen zu widmen.
 
-### 5. bis 8. Klasse
+5. bis 8. Klasse:
 
 ## GRIECHISCH
 
 ### Bildungs- und Lehraufgabe (6. bis 8. Klasse):
 
-Der Griechischunterricht
+Der Griechisch Unterricht
 
 - – eröffnet durch intensive, exemplarische und diachrone Auseinandersetzung mit sprachlichen Phänomenen und Textinhalten vielfältige Zugangsmöglichkeiten zu zentralen Bereichen von Wissenschaft, Politik und Kultur
 
@@ -374,7 +436,7 @@ Gesundheit und Bewegung
 
 Bewusstmachen der politisch-gesellschaftlich-religiösen Bedeutung von Sport und des agonalen Gedankens in der Antike und ihrer Wirkung bis in die Gegenwart
 
-Die grundlegenden Kompetenzen des Fachs Griechisch manifestieren sich im Übersetzen von griechischen Originaltexten und im Lösen von Arbeitsaufgaben.
+Die grundlegenden Kompetenzen des Unterrichtsgegenstandes Griechisch manifestieren sich im Übersetzen von griechischen Originaltexten und im Lösen von Arbeitsaufgaben.
 
 ### Didaktische Grundsätze (6. bis 8. Klasse):
 
@@ -402,7 +464,7 @@ Die Ergänzung des Unterrichts durch Exkursionen, Lehrausgänge und Studienreise
 
 Schriftliche Leistungsfeststellungen
 
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des Dritten Teiles der Anlage A zu entnehmen. Die Verwendung von Wörterbüchern ist bei Schularbeiten ab der Lektürephase zu gestatten.
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Schularbeiten“ des fünften Teils der Anlage A zu entnehmen. Die Verwendung von Wörterbüchern ist bei Schularbeiten ab der Lektürephase zu gestatten.
 
 Um festzustellen, ob die Schülerinnen und Schüler über die erforderlichen Kompetenzen verfügen, müssen Schwierigkeitsgrad und Umfang der zu übersetzenden bzw. zu bearbeitenden Texte in Korrelation zu der zur Verfügung stehenden Arbeitszeit gesetzt werden.
 
@@ -434,9 +496,9 @@ Interpretationskompetenzen
 
 - – mit zunehmender Kompetenz auf der Textebene: Zusammenfassen und Paraphrasieren, Gegenüberstellen und Vergleichen, Belegen und Nachweisen, Kommentieren und Stellung nehmen, Kreatives Auseinandersetzen und Gestalten
 
-### 6. Klasse
+6. Klasse:
 
-### 3. Semester – Kompetenzmodul 3
+3. Semester – Kompetenzmodul 3:
 
 - – Vertrautheit gewinnen mit der griechischen Schrift und den Grundzügen der attischen Morphologie, Kasuslehre und Syntax
 
@@ -446,7 +508,7 @@ Interpretationskompetenzen
 
 - – Einblick gewinnen in Aspekte der Wortbildungslehre (Präfixe, Suffixe etc.)
 
-### 4. Semester – Kompetenzmodul 4
+4. Semester – Kompetenzmodul 4:
 
 - – Kenntnisse der griechischen Morphologie (wichtige unregelmäßige Verba, Verba auf –μι) und Syntax (komplexere Satzstrukturen) erweitern und vertiefen
 
@@ -464,9 +526,9 @@ Das Neue Testament als Basistext Europas
 
 - – einen Überblick über den Aufbau und die verschiedenen Textsorten der biblischen Schriften gewinnen und dabei das Bibelgriechische in Grundzügen als einen entscheidenden Schritt hin zum Neugriechischen kennen lernen
 
-### 7. Klasse
+7. Klasse:
 
-### 5. Semester – Kompetenzmodul 5
+5. Semester – Kompetenzmodul 5:
 
 Sokrates als Typ und Archetyp des Philosophierens
 
@@ -478,7 +540,7 @@ Spott und Satire als Phänomene einer kritischen Gesellschaft
 
 - – Verständnis dafür entwickeln, wie und warum traditionelle Götter- und Wertvorstellungen unter dem Einfluss philosophischer und gesellschaftlicher Entwicklungen kritisch hinterfragt und ins Lächerliche gezogen worden sind
 
-### 6. Semester – Kompetenzmodul 6
+6. Semester – Kompetenzmodul 6:
 
 Das griechische Denken als Fundament der Wissenschaften
 
@@ -496,9 +558,9 @@ Das griechische Epos als Prototyp europäischer Literatur
 
 - – einen Überblick über den Aufbau der homerischen Epen gewinnen und Verständnis für die enorme Bedeutung des Mythos im Hinblick auf die Ausbildung der griechischen Identität sowie seine Wirkung auf Literatur und Geistesgeschichte entwickeln
 
-### 8. Klasse – Kompetenzmodul 7
+8. Klasse – Kompetenzmodul 7:
 
-### 7. Semester
+7. Semester:
 
 Das griechische Drama als Ursprung des europäischen Theaters
 
@@ -512,17 +574,17 @@ Die griechische Historiographie als Grundlage europäischen Geschichtsdenkens
 
 - – die Vorstufen und Voraussetzungen der Geschichtsschreibung und deren bedeutendste Vertreter kennen lernen
 
-- – sich anhand ausgewählter Passagen mit unterschiedlichen Geschichtsauffassungen und mit der Problematik objektiver Darstellung auseinander setzen
+- – sich anhand ausgewählter Passagen mit unterschiedlichen Geschichtsauffassungen und mit der Problematik objektiver Darstellung auseinandersetzen
 
-### 8. Semester
+8. Semester:
 
 Die griechische Lyrik als Impuls für die Darstellung subjektiven Empfindens
 
-- – zu verschiedenen Formen griechischer Lyrik Zugang finden, deren Wirkung auf spätere Literaturen kennen lernen und sich mit einzelnen Gedichten kreativ auseinander setzen
+- – zu verschiedenen Formen griechischer Lyrik Zugang finden, deren Wirkung auf spätere Literaturen kennen lernen und sich mit einzelnen Gedichten kreativ auseinandersetzen
 
 ## LEBENDE FREMDSPRACHE (Zweite)
 
-### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
+### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Romanes)
 
 ### Didaktische Grundsätze (6. bis 8. Klasse):
 
@@ -536,9 +598,9 @@ Wie Lehrplan des Pflichtgegenstandes mit der Maßgabe, dass für die einzelnen L
 
 Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
 
-6. Klasse
+6. Klasse:
 
-3. Semester – Kompetenzmodul 3
+3. Semester – Kompetenzmodul 3:
 
 Hören
 
@@ -564,7 +626,7 @@ Schreiben
 
 - – einfache, isolierte Wendungen und Sätze schreiben können
 
-4. Semester – Kompetenzmodul 4
+4. Semester – Kompetenzmodul 4:
 
 Hören
 
@@ -596,9 +658,9 @@ Schreiben
 
 - – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können
 
-7. Klasse
+7. Klasse:
 
-5. Semester – Kompetenzmodul 5
+5. Semester – Kompetenzmodul 5:
 
 Hören
 
@@ -626,13 +688,13 @@ Schreiben
 
 - – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder sich entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
 
-6. Semester – Kompetenzmodul 6
+6. Semester – Kompetenzmodul 6:
 
 Hören
 
 - – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
 
-- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+- – bei Gesprächen zwischen Erstsprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
 
 - – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können
 
@@ -662,9 +724,9 @@ Schreiben
 
 - – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
 
-8. Klasse – Kompetenzmodul 7
+8. Klasse – Kompetenzmodul 7:
 
-7. Semester
+7. Semester:
 
 Hören
 
@@ -698,7 +760,7 @@ Schreiben
 
 - – über Erfahrungen, Gefühle und Ereignisse berichten können
 
-8. Semester
+8. Semester:
 
 Hören
 
@@ -729,3 +791,27 @@ Schreiben
 - – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
 
 - – über Erfahrungen, Gefühle und Ereignisse berichten können*
+
+## b) Wahlpflichtgegenstände
+
+Wie Anlage B.
+
+## B) FREIGEGENSTÄNDE
+
+Wie Anlage B.
+
+## C) UNVERBINDLICHE ÜBUNGEN
+
+Wie Anlage B.
+
+## D) FÖRDERUNTERRICHT
+
+Wie Anlage B.
+
+## E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Anlage A mit folgenden Abweichungen:
+
+## Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
