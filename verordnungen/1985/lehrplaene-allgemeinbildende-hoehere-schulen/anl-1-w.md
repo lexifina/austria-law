@@ -10,169 +10,189 @@ Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der handwer
 
 ## ZWEITER TEIL
 
-## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## KOMPETENZORIENTIERUNG
 
 Wie Anlage A.
 
 ## DRITTER TEIL
 
-## SCHUL- UND UNTERRICHTSPLANUNG
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Wie Anlage A.
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der handwerklichen Ausbildung in der Oberstufe.
 
 ## VIERTER TEIL
 
+## ÜBERGREIFENDE THEMEN
+
+Wie Anlage A.
+
+## FÜNFTER TEIL
+
+## ORGANISATORISCHER RAHMEN
+
+Wie Anlage A.
+
+## SECHSTER TEIL
+
 ## STUNDENTAFELN
+
+## (Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
 ## 1. Unterstufe
 
-1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-| Pflichtgegenstände | Klassen und Wochenstunden | Summe1) Unterstufe | Lehrverpflich-tungsgruppe1a) |
+### Pflichtgegenstände und verbindliche Übungen:
 
-| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Pflichtgegenstände | Summe Unterstufe1) | Lehrverpflich-tungsgruppe2) |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion | 2 – 2 – 2 – 2 | (III) |
 
-| Deutsch | 15-21 | (I) 2) |
+| Sprachen |
 
-| Lebende Fremdsprache: Englisch | 12-18 | (I) 2) |
+| Deutsch | mind. 15 | (I) |
 
-| Latein | - | - | 7-11 | (I) |
+| Lebende Fremdsprache | mind. 12 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
+| Mathematik und Naturwissenschaften |
 
-| Geographie und Wirtschaftskunde | 7-12 | (III) |
+| Mathematik | mind. 13 | (II) |
 
-| Mathematik | 13-18 | (II) 2) |
+| Geometrisches Zeichnen | mind. 2 | (III) |
 
-| Geometrisches Zeichnen | 2-3 | (III) |
+| Digitale Grundbildung | mind. 4 | III |
 
-| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
+| Chemie | mind. 2 | (III) |
 
-| Biologie und Umweltkunde | 7-12 | III |
+| Physik | mind. 5 | (III) |
 
-| Chemie | 3-5 | (III) |
+| Biologie und Umweltbildung | mind. 7 | III |
 
-| Physik | 5-9 | (III) |
+| Wirtschaft und Gesellschaft |
 
-| Musikerziehung | 6-11 | (IVa) |
+| Geschichte und Politische Bildung | mind. 5 | (III) |
 
-| Bildnerische Erziehung | 7-12 | (IVa) |
+| Geographie und wirtschaftliche Bildung | mind. 7 | (III) |
 
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img1is.png | - | - | 10+102a) | IV |
+| Musik, Kunst und Kreativität |
 
-| Textiles Werken | IV |
+| Musik | mind. 6 | (IVa) |
 
-| Bewegung und Sport | 13-19 | (IVa) |
+| Kunst und Gestaltung | mind. 7 | (IVa) |
+
+| Technik und Design | mind. 19 | IV |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | mind. 13 | (IVa) |
 
 | Verbindliche Übungen |
 
-| Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 3) | III4) |
+| Bildungs- und Berufsorientierung | mind. 13) | III4) |
 
-| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
+| Sonstige verbindliche Übungen | -5) |
 
-| Gesamtwochenstundenzahl | 31-34 | 33-36 | 33-37 | 33-37 | 134-143 |
+| Schulautonome Vertiefung6) |
 
-________________
+| Gesamtwochenstundenzahl | 133-141 |
 
-1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden abweichen.
+_______________________
 
-1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafeln (Ermächtigung für schulautonome Lehrplanbestimmungen, ausgenommen ist der Pflichtgegenstand Religion) um jeweils eine Wochenstunde zulässig: 1) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und 2) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
 
-2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen nicht im Lehrplan vorgesehene Unterrichtsgegenstände geschaffen werden, hat sich die Einstufung an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren, sowie nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrs- und Mobilitätsbildung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände Iva; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
 
-2a) In der 1. und 2. Klasse Technisches und Textiles Werken als alternativer Pflichtgegenstand mit zehn Wochenstunden, in der 3. und 4. Klasse nur Technisches Werken mit insgesamt zehn Wochenstunden.
+3 Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-3) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+4 Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+5 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
 
-(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 24, BGBl. II Nr. 267/2022)
+6 Zur Vertiefung von Kompetenzen im Bereich der allgemeinbildenden Pflichtgegenstände oder zur Ausgestaltung eines typenbildenden, die jeweilige Form ergänzenden, Schwerpunkts durch die Einrichtung von schulautonomen schwerpunktspezifischen Unterrichtsgegenständen.
 
-Freigegenstände, unverbindliche Übungen, Förderunterricht:
+### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
 
-2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-| Pflichtgegenstände | Klassen und Wochenstunden | Summe Unterstufe | Lehrverpflich-tungsgruppe |
+### Pflichtgegenstände und verbindliche Übungen:
+
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe Unterstufe | Lehrver-pflichtungs-gruppe |
 
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) 1) |
+| Sprachen |
 
-| Lebende Fremdsprache: Englisch | 4 | 4 | 3 | 3 | 14 | (I) 1) |
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
 
-| Latein | - | - | 5 | 4 | 9 | (I) |
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | - | 2 | 6 | (III) |
+| Mathematik und Naturwissenschaften |
 
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
+| Mathematik | 4 | 4 | 4 | 3 | 15 | (II) |
 
-| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
-
-| Geometrisches Zeichnen | - | - | - | 2 | 2 | (III) |
+| Geometrisches Zeichnen | - | - | 2 | 2 | 4 | (III) |
 
 | Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 
-| Biologie und Umweltkunde | 3 | 4 | - | - | 7 | III |
-
 | Chemie | - | - | 3 | - | 3 | (III) |
 
-| Physik | - | 1 | 2 | 2 | 5 | (III) |
+| Physik | - | 1 | 2 | 3 | 6 | (III) |
 
-| Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
+| Biologie und Umweltbildung | 3 | 3 | 2 | 8 | III |
 
-| Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
+| Wirtschaft und Gesellschaft |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img2is.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Geschichte und Politische Bildung | 2 | 2 | - | 2 | 6 | (III) |
 
-| Textiles Werken 2) | - | - |
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
-| Bewegung und Sport | 4 | 4 | 3 | 3 | 13 | (IVa) |
+| Musik, Kunst und Kreativität |
+
+| Musik | 2 | 2 | 2 | 1 | 7 | (IVa) |
+
+| Kunst und Gestaltung | 2 | 2 | 2 | 2 | 8 | (IVa) |
+
+| Technik und Design | 5 | 5 | 5 | 6 | 21 | IV |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
 | Verbindliche Übung |
 
-| Berufsorientierung | x 3) | x 3) | III 4) |
+| Bildungs- und Berufsorientierung | x1) | x1) | x | III2) |
 
-| Gesamtwochenstundenzahl | 35 | 36 | 36 | 36 | 143 |
+| Gesamtwochenstundenzahl | 35 | 35 | 35 | 36 | 141 |
 
-_________________
+_____________________
 
-1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
+1 In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
-2) In der 1. und 2. Klasse als alternativer Pflichtgegenstand.
+2 Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
-
-4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-
-(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 27, BGBl. II Nr. 267/2022)
-
-Freigegenstände, unverbindliche Übungen, Förderunterricht:
+### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
 
-3. Deutschförderklassen (Unterstufe)
+### Deutschförderklassen (Unterstufe)
 
-| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+### Pflichtgegenstände und verbindliche Übungen
 
-| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
 
-| Religion………………………………………. | 2 | (III) |
+| Deutsch in der Deutschförderklasse | 20 |
 
-| Weitere Pflichtgegenstände und verbindliche Übungen1…………………………………... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+| Religion | 2 |
 
-| Gesamtwochenstundenanzahl | x3 |
+| Weitere Pflichtgegenstände und verbindliche Übungen1) | x2) |
 
-Freigegenstände und unverbindliche Übungen:
+| Gesamtwochenstundenanzahl | x3) |
 
-Wie Anlage A.
-
-_______________________
+____________________________
 
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Werkschulheims; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
@@ -180,9 +200,73 @@ _______________________
 
 3 Die Gesamtwochenstundenanzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Werkschulheims.
 
+### Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
 ## 2. Oberstufe
 
-| a) Pflichtgegenstände für die gymnasiale Ausbildung | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
+## a.) PFLICHTGEGENSTÄNDE
+
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+
+| a) Pflichtgegenstände für die realgymnasiale Ausbildung (Kernbereich) | Summe Oberstufe1) | Lehrver-pflichtungsgruppe2) |
+
+| Religion/Ethik3) | 2 – 2 – 2 – 2 – 2 | (III)/III |
+
+| Deutsch | mindestens 134) | (I) |
+
+| Erste lebende Fremdsprache | mindestens 134) | (I) |
+
+| Zweite lebende Fremdsprache/Latein | mindestens 11 | (I) |
+
+| Geschichte und Politische Bildung | mindestens 6 | III |
+
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
+
+| Mathematik | mindestens 134) | (II) |
+
+| Biologie und Umweltbildung | mindestens 6 | III |
+
+| Chemie | mindestens 4 | (III) |
+
+| Physik | mindestens 7 | (III) |
+
+| Darstellende Geometrie | mindestens 4 | (II) |
+
+| Psychologie und Philosophie | mindestens 4 | III |
+
+| Informatik | mindestens 2 | II |
+
+| Musik | /Dokumente/Bundesnormen/NOR40255231/hauptdokument.img1is.jpg | mindestens 6 | (IVa) |
+
+| Kunst und Gestaltung |
+
+| Bewegung und Sport | mindestens 8 | (IVa) |
+
+| Summe der Pflichtgegenstände – Kernbereich | 113 |
+
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 0-8 |
+
+| schulautonom | mindestens 75) |
+
+| Gesamtwochenstundenzahl | 120 – 130 |
+
+______________________
+
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafeln (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+4 Mindestens zwei Wochenstunden pro Klasse.
+
+5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+
+| a) Pflichtgegenstände für die realgymnasiale Ausbildung | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8 Kl. | 9. Kl. |
 
@@ -190,17 +274,17 @@ _______________________
 
 | Deutsch | 3 | 3 | 2 | 3 | 3 | 14 | (I) |
 
-| Lebende Fremdsprache: Englisch | 3 | 3 | 3 | 2 | 3 | 14 | (I) |
+| Erste Lebende Fremdsprache | 3 | 3 | 3 | 2 | 3 | 14 | (I) |
 
-| Latein | 4 | 4 | 3 | - | - | 11 | (I) |
+| Zweite lebende Fremdsprache/ Latein | 4 | 4 | 3 | - | - | 11 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | - | 2 | 2 | - | 3 | 7 | III |
+| Geschichte und Politische Bildung | - | 2 | 2 | - | 3 | 7 | III |
 
-| Geographie und Wirtschaftskunde | 3 | 2 | 2 | - | - | 7 | (III) |
+| Geographie und wirtschaftliche Bildung | 3 | 2 | 2 | - | - | 7 | (III) |
 
 | Mathematik | 3 | 3 | 3 | 2 | 3 | 14 | (II) |
 
-| Biologie und Umweltkunde | 2 | 2 | 2 | - | - | 6 | III |
+| Biologie und Umweltbildung | 2 | 2 | 2 | - | - | 6 | III |
 
 | Chemie | - | - | - | 2 | 2 | 4 | (III) |
 
@@ -212,73 +296,37 @@ _______________________
 
 | Informatik | 2 | - | - | - | - | 2 | II |
 
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img3is.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musik | /Dokumente/Bundesnormen/NOR40255231/hauptdokument.img2is.jpg | - | 22) | 22) | 22) | 22) | 8 | (IVa) |
 
-| Bildnerische Erziehung |
+| Kunst und Gestaltung |
 
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | 10 | (IVa) |
 
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img4is.png |
+| /Dokumente/Bundesnormen/NOR40255231/hauptdokument.img3is.png |
 
 | b) Wahlpflichtgegenstände | 8 | 8 |
 
-### Gesamtwochenstundenzahl a) + b) 130
+| Gesamtwochenstundenzahl a) + b) | 130 |
 
-_______________________
+______________________
 
-*) Alternative Pflichtgegenstände
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-1) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+2 Alternative Pflichtgegenstände.
 
-| b) Wahlpflichtgegenstände | Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
+### b) Wahlpflichtgegenstände
 
-| 6. Kl. | 7. Kl. | 8 Kl. | 9. Kl. |
+Wie Anlage A für die Oberstufe des Gymnasiums, Realgymnasiums und des wirtschaftskundlichen Realgymnasiums unter Berücksichtigung der Führung von (schulautonomen) Wahlpflichtgegenständen von der 6. bis zur 9. Klasse.
 
-| aa) Lebende Fremdsprache | - | - | 3 | 3 | 6 | (I) |
+| c) Pflichtgegenstände für die Handwerksausbildung | Klassen- und Wochenstunden | Summe | Lehrver-pflichtungs- gruppe |
 
-| Informatik | (2) | (2) | (2) | (2) | 6 | II |
-
-| Musikerziehung/ Bildnerische Erziehung | (2) | (2) | (2) | (2) | 6 | (IVa) |
-
-| bb) Zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände: |
-
-| Religion/Ethik | - | - | (2) | 2 | 4/2 | (III)/III |
-
-| Deutsch | - | - | (2) | 2 | 4/2 | (I) |
-
-| Englisch | - | - | (2) | 2 | 4/2 | (I) |
-
-| Geschichte und Sozialkunde/ Politische Bildung | - | - | (2) | 2 | 4/2 | III |
-
-| Mathematik | - | - | (2) | 2 | 4/2 | (II) |
-
-| Chemie | - | - | (2) | 2 | 4/2 | (III) |
-
-| Physik | - | - | (2) | 2 | 4/2 | (III) |
-
-| Musikerziehung | - | - | (2) | 2 | 4/2 | (IV a) |
-
-| Bildnerische Erziehung | - | - | (2) | 2 | 4/2 | (IV a) |
-
-| Latein 1) | - | - | 2 | 2 | 4 | (I) |
-
-| Geographie und Wirtschaftskunde 1) | - | - | 2 | 2 | 4 | (III) |
-
-| Biologie und Umweltkunde 1) | - | - | 2 | 2 | 4 | III |
-
-___________
-
-1) Für die Reifeprüfung müssen die Wahlpflichtgegenstände über zwei Jahre gewählt werden.
-
-| c) Pflichtgegenstände für die Handwerksausbildung | Klassen- und Wochenstunden | Summe | LVG |
-
-| 5. Klasse | 6. Klasse | 7. Klasse | 8. Klasse |
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 
 | aa) Maschinenbautechnik |
 
-| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | V |
+| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | IV |
 
 | Fachkunde | 4 | 5 | 3 | 2 | 14 | I |
 
@@ -286,9 +334,11 @@ ___________
 
 | Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
 
+| Summe | 16 | 17 | 18 | 18 | 69 |
+
 | bb) Mechatronik |
 
-| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | V |
+| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | IV |
 
 | Fachkunde | 7 | 5 | 3 | 3 | 18 | I |
 
@@ -296,9 +346,11 @@ ___________
 
 | Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
 
+| Summe | 17 | 16 | 17 | 19 | 69 |
+
 | cc) Tischlereitechnik |
 
-| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | V |
+| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | IV |
 
 | Fachkunde (Werkzeug-, Material- und Stilkunde) | 2 | 3 | 1 | 1 | 7 | I |
 
@@ -306,45 +358,89 @@ ___________
 
 | Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
 
-| Summe | 16/17/16 | 17/16/16 | 18/17/18 | 18/19/19 | 69 |
+| Summe | 16 | 16 | 18 | 19 | 69 |
 
-d) Freigegenstände
+| dd) Tischlerei |
+
+| Fachpraxis | 11 | 11 | 13 | 13 | 48 | IV |
+
+| Fachkunde | 2 | 2 | 2 | 2 | 8 | I |
+
+| Fachzeichnen | 3 | 3 | 2 | 2 | 10 | I |
+
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+
+| Summe | 16 | 16 | 17 | 20 | 69 |
+
+| ee) Gold- und Silberschmied/in und Juwelier/in |
+
+| Werkstätte | 11 | 12 | 12 | 12 | 47 | IV |
+
+| Fachkunde | 4 | 3 | 3 | 3 | 13 | I |
+
+| Fachzeichnen | 1 | 1 | 2 | 2 | 6 | I |
+
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+
+| Summe | 16 | 16 | 17 | 20 | 69 |
+
+| Ermächtigung zur schulautonomen Handwerksausbildung |
+
+| ff) Metalltechnik mit Spezialmodul1) |
+
+| Technologie | I |
+
+| Technische Dokumentation | I |
+
+| Laboratoriumsübungen | IV |
+
+| Werkstätte | IV |
+
+| Summe | 13 | 13 | 13 | 14 | 53 |
+
+| gg) Mechatronik mit Spezialmodul1) |
+
+| Technologie | I |
+
+| Technische Dokumentation | I |
+
+| Laboratoriumsübungen | IV |
+
+| Werkstätte | IV |
+
+| Summe | 13 | 13 | 13 | 14 | 53 |
+
+_____________________
+
+1 Die Festlegung der Wochenstunden, die auf die einzelnen Pflichtgegenstände entfallen sowie des Lehrstoffes hat schulautonom unter Berücksichtigung der Zulassungsvoraussetzungen gemäß § 23 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969 in der Fassung BGBl. II Nr. 18/2020, zu erfolgen.
+
+## b) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-e) Unverbindliche Übungen
+## c) UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A.
 
-| f) Pflichtpraktikum für die Handwerksausbildung |
+## d) PFLICHTPRAKTIKUM FÜR DIE HANDWERKSAUSBILDUNG
 
-| aa) Maschinenbautechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
+| Pflichtpraktikum für die Handwerksausbildung |
 
-| bb) Mechatronik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
+| aa) Maschinenbautechnik bb) Mechatronik cc) Tischlereitechnik dd) Tischlerei ee) Gold- und Silberschmied/in und Juwelier/in | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
 
-| cc) Tischlereitechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
+| ff) Metalltechnik mit Spezialmodul gg) Mechatronik mit Spezialmodul | 4 Wochen zwischen 6. Klasse und 7. Klasse und 4 Wochen zwischen 7. Klasse und 8. Klasse |
 
-g) Deutschförderklassen (Oberstufe)
-
-| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| e) DEUTSCHFÖRDERKLASSEN (OBERSTUFE) Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 
 | Deutsch in der Deutschförderklasse………….. | 20 | (I) |
 
 | Religion………………………………………. | 2 | (III) |
 
-| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1)…………………….. | x2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
 
 | Gesamtwochenstundenzahl | x3 |
 
-Freigegenstände und unverbindliche Übungen:
-
-Wie Anlage A.
-
-Pflichtpraktikum für die Handwerksausbildung:
-
-Wie Abschnitt f)
-
-________________________
+______________________
 
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Werkschulheims; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
 
@@ -352,135 +448,397 @@ ________________________
 
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Werkschulheims.
 
-## FÜNFTER TEIL
+### Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+### Pflichtpraktikum für die Handwerksausbildung:
+
+Wie Abschnitt d).
+
+## SIEBTER TEIL
 
 ## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-Siehe Anlage A.
+Wie Anlage A.
 
-## SECHSTER TEIL
+## ACHTER TEIL
 
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
-Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
+Wie Anlage A, mit folgenden Abweichungen:
 
 ## A. PFLICHTGEGENSTÄNDE
 
 ## 1. Unterstufe
 
-Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
+Wie Anlage A, mit folgenden Abweichungen:
 
-## GESCHICHTE UND SOZIALKUNDE
+## GESCHICHTE UND POLITISCHE BILDUNG
 
-### Lehrstoff:
+Wie Anlage A mit sinngemäßer Aufteilung der Kompetenzbeschreibungen und Anwendungsbereiche sowie des Lehrstoffes.
 
-Wie Anlage A für das Gymnasium, mit sinngemäßer Aufteilung des Lehrstoffes.
+## BIOLOGIE UND UMWELTBILDUNG
 
-## LEBENDE FREMDSPRACHE (Englisch)
-
-### Didaktische Grundsätze:
-
-Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
-
-## LATEIN
-
-### Didaktische Grundsätze:
-
-Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
-
-## GEOMETRISCHES ZEICHNEN
-
-### Bildungs- und Lehraufgabe:
-
-Wie Anlage A für das Realgymnasium.
-
-## BIOLOGIE UND UMWELTKUNDE
-
-### Lehrstoff:
-
-Wie Anlage A mit sinngemäßer Aufteilung des Lehrstoffes.
+Wie Anlage A mit sinngemäßer Aufteilung der Kompetenzbeschreibungen und Anwendungsbereiche sowie des Lehrstoffes.
 
 ## CHEMIE
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (1. bis 4. Klasse):
 
 Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen und va. für Schülerexperimente zu nutzen.
 
-## TECHNISCHES WERKEN/TEXTILES WERKEN
+## TECHNIK UND DESGIN
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
 
-Entsprechend der hohen Wochenstundenzahl und der Aufgabe des Werkschulheims sind umfangreiche und realitätsbezogene Projekte durchzuführen.
+Technik und Design bildet in der Sonderform Werkschulheim einen Schwerpunkt, der sich durch die Vertiefung und Erweiterung aller Inhalte auszeichnet und auf die technisch-handwerkliche Berufsausbildung vorbereitet.
 
-### Didaktische Grundsätze:
+Technik und Design stehen in vielen Bereichen der Lebensbewältigung und -gestaltung miteinander in Beziehung. Design ist als ganzheitlicher Gestaltungs- und Problemlösungsprozess zu verstehen. Der Prozess berücksichtigt bereits im Entwurf alle Schritte des Lebenszyklus: Entwicklung von Systemen und Gegenständen, Herstellung, Reparatur, Recycling, Abbau oder Entsorgung. Zur Technik gehören Produkte oder Sachsysteme und alle Prozesse und Handlungen (Verfahren, Fertigkeiten), in denen diese entstehen, verwendet und entsorgt werden. Design- und Technikprozesse münden in Erkenntnis-, Kompetenz- und Wissensgewinn. Damit hat der Unterrichtsgegenstand Relevanz für die aktuellen und zukünftigen Erlebniswirklichkeiten und Lebensrealitäten von Schülerinnen und Schülern und schafft so die Basis für Innovation und Weiterentwicklung in modernen Wissensgesellschaften.
 
-Im Hinblick auf die weiterführende Handwerksausbildung soll die Designpädagogik durchlaufendes Unterrichtsprinzip sein.
+Handwerkliche Grundfertigkeiten werden ganzheitlich über den fachgerechten und sicheren Umgang mit Werkstoffen, Werkzeugen, Maschinen und Verfahren erlernt.
 
-## TECHNISCHES WERKEN
+Ausgehend vom praktischen Handeln werden im Unterricht in der Sonderform Werkschulheim Technik und Design die Kenntnisse, das Wissen und die Kompetenzen vertieft.
 
-Wie Anlage A für das Realgymnasium mit folgender Abweichung:
+Durch die wertschätzende Haltung für das Selbstgeschaffene und durch die Befassung mit der materiellen Kultur wird Bewusstsein für Qualität und Nachhaltigkeit entwickelt und geschärft.
 
-### Lehrstoff:
+Forschende, experimentierende und kreative Prozesse sowie die Gestaltung und Herstellung von funktionalen Produkten ermöglichen Technikmündigkeit, Interesse an Innovation und nachhaltiges Handeln. Selbstständiges, reflektierendes Denken und Tun fördern die Orientierung in der sich wandelnden hochtechnisierten, digitalisierten Lebens-, Arbeits- und Wirtschaftswelt.
 
-### 3. Klasse:
+Der Unterricht bietet und fördert Einblicke in die Berufs- und Arbeitswelt, den Zugang von Schülerinnen und Schülern zu allen Berufsfeldern und berufsnahe Informationen über die Vorgänge in Betrieben und Ausbildungseinrichtungen sowie die Reflexion der Berufs- und Bildungswahlentscheidung sowie die für die Berufswelt notwendigen Kompetenzen der Eigenverantwortlichkeit, Teamfähigkeit, Durchhaltevermögen und Lösungsorientierung.
 
-Schwerpunkte:
+Die Sonderform Werkschulheim bereitet auf handwerkliche Berufe vor und es findet eine Heranführung an die handwerkliche Lehrausbildung in der Oberstufe statt.
 
-Maschinentechnik und Produktgestaltung.
+Der Unterrichtsgegenstand ermöglicht durch all diese Zugänge vielfältige Querverbindungen zu anderen Unterrichtsgegenständen (zB im Bereich Mathematik, Informatik, Naturwissenschaften, Technik, Kunst und Gestaltung) und den allgemeinen Unterrichtsprinzipien der Schule.
 
-### 4. Klasse:
+### Didaktische Grundsätze (1. bis 4. Klasse):
 
-Schwerpunkte:
+Die Aufgabenstellungen ermöglichen Designprozesse, die Schülerinnen und Schüler ausgehend von einer Fragestellung oder einem Bedürfnis über die eigene Idee bis zur Fertigstellung des eigenen Produkts oder zur Lösung eines spezifischen Problems führen.1,2 Die Kompetenzbereiche Entwicklung, Herstellung und Reflexion bilden diesen Zugang ab.
 
-Maschinentechnik und Produktgestaltung.
+Der projekt- und prozessorientierte Unterricht verstärkt handwerkliche Fertigkeiten. Im Unterricht werden durch komplexere und umfassendere Aufgabenstellungen Handlungsabläufe geübt, strategisches Denken, forschendes Lernen und Reflexionsfähigkeit weiterentwickelt.
 
-Maschinentechnik:
+Die Komplexität der Aufgabenstellungen und der Verfahren ist im Sinne eines Spiral-Curriculums kontinuierlich zu steigern Spezifisches Fachwissen wird aufgebaut, die Fachsprache10 wird erweitert sowie problemlösende, gestalterische und technische Kompetenzen vertieft.
 
-Bau von Arbeits- und Energiemaschinen nach Werkzeichnung.
+Die Freude am Tun, Neugier, Motivation und Sinnlichkeit sind als essenzielle Grunderfahrungen wie Selbstvertrauen, Eigeninitiative, Selbstständigkeit und Frustrationstoleranz zu fördern. Das Lernen durch Versuch und Irrtum lässt eine Vielzahl an Lernerfahrungen zu, die das Suchen und Finden von eigenen kreativen und innovativen Lösungswegen ebenso unterstützen wie die angemessene Selbsteinschätzung und Kritikfähigkeit.1, 2 Schülerinnen und Schüler sind dabei individuell zu begleiten und zu fordern.
 
-Produktgestaltung:
+Längerfristige Projekte sind anzustreben und bedingen vorausschauendes Planen, eigenständiges Handeln sowie eine intensive Auseinandersetzung und Ausdauer.
 
-Bau eines Musikinstruments.
+Der Unterricht soll Schülerinnen und Schüler motivieren und befähigen, Projekte eigenständig auch im Alltagsleben umzusetzen.1, 2 Bei der Auswahl und Vermittlung von Inhalten sind der unmittelbare und aktuelle Lebensraum und die Interessen der Schülerinnen und Schüler zu berücksichtigen. Exkursionen und außerschulische Lernorte unterstützen den praktischen Unterricht.13
 
-### Didaktische Grundsätze:
+Analoge und digitale Verfahren sind einzusetzen und miteinander zu verschränken.4 Forschendes und prozesshaftes Lernen schließt die Verwendung von fertigen Werkpackungen und rezeptartigen Anleitungen aus. Der Einsatz von didaktischen Lern- und Forschungsmaterialien, wie zB Lernbaukästen und Experimentierkästen kann durchaus sinnvoll sein, um modellhaft Sach- und Technikzusammenhänge zu veranschaulichen.
 
-Im Hinblick auf die weiterführende Handwerksausbildung auf der Oberstufe soll die Designpädagogik durchgehendes Unterrichtsprinzip sein.
+Die Sicherheit der Schülerinnen und Schüler muss in jedem Fall durch die Bereitstellung entsprechender Rahmenbedingungen wie ausreichende Arbeitsplätze gewährleistet sein.
 
-## BEWEGUNG UND SPORT
+Um der Komplexität des praktischen Unterrichts gerecht zu werden, geben die folgenden Auflistungen einen Überblick:
 
-### Didaktische Grundsätze:
+Materialien
 
-Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
+ua. Abfallmaterialien, Baustoffe, Fäden, Fasern, Filamente, Garne, Gestricke, Gewebe, Gips, Holz, industrielle Halbzeuge, Karton, keramische Massen, Kunststoff, Leder, Lehm, Metall, Modelliermassen, Naturmaterialien, Papier, Pflanzenfasern, Stein, Verbundstoffe, Wachs, Wolle
+
+Werkzeuge
+
+material- und verfahrensadäquat
+
+Maschinen und Geräte
+
+Bandschleifer, Biegevorrichtungen für thermoplastische Materialien, Bohrmaschinen, Bügeleisen, Dekupiersäge, Heißklebepistole, Heißluftfön, Keramikbrennofen, Lötkolben, Overlockmaschine, Thermosäge, Töpferscheibe, Waschmaschine, Webrahmen
+
+Digital ansteuerbare Geräte und Maschinen (inkl. Computer und Software) wie zB 3D-Drucker, Nähmaschine, Schneideplotter, Stickmaschine
+
+Verfahren
+
+- – Darstellen (analog/digital): ua. Design, Entwurf, Modell, Plan, Schnittkonstruktion, Simulationen (von Abläufen, Prozessen, Belastungen, Verformungen), Skizze
+
+- – Fügen: ua. Filzen, Flechten, Häkeln, Knoten, Kleben, Laminieren, Löten, Nageln, Nähen, Nieten, Schmelzen, Schrauben, Stricken, Verschweißen, Weben
+
+- – Materialeigenschaften ändern: ua. Applizieren, Aufrauen, Belichten, Beschichten, Brennen, Glätten, Glühen, Härten, Imprägnieren, Magnetisieren, Polieren, Versteifen
+
+- – Messen: ua. Druck, Masse, Längen, Materialstärken, PH-Wert, Spannung, Stromstärke, Temperatur, Torsionsfestigkeit, Widerstand, Winkel, Zugfestigkeit
+
+- – Oberflächen gestalten: ua. Batiken, Beschichten, Drucken, Einbrennen, Färben, Falten, Glasieren, Kaschieren, Lasieren, Sticken
+
+- – Steuern und Regeln (analog/digital): u.a. Coding und Programmierung; mechanische/elektrische/digitale/ua. Steuerungen
+
+- – Trennen: ua. Bohren, Feilen, Lochen, Perforieren, Raspeln, Reißen, Sägen, Scheren, Schleifen, Schneiden (ua. auch Vinyl-Cut), Schnitzen, Sprengen, Stanzen
+
+- – Umformen: ua. Biegen, Bügeln, Dehnen, Füllen, Nähen, thermoplastisches Verformen
+
+- – Urformen: ua. 3D-Drucken, Gießen, Modellieren
+
+Für den praxisorientierten Unterricht ist die Nutzung von geeigneten Sonderunterrichtsräumen mit ausreichenden Arbeitsplätzen und entsprechender Ausstattung wie zum Beispiel Sicherheitsschaltern und Not-Halt-Tastern für Maschinen erforderlich. Den Schülerinnen und Schülern ist ein Sicherheits- und Gesundheitsbewusstsein im Zusammenhang mit dem Einsatz von Werkzeugen, Werkstoffen und Verfahren zu vermitteln.
+
+Alle Werkzeuge, Geräte und Maschinen dürfen erst nach entsprechender Einschulung der Schülerinnen und Schüler verwendet werden. Nur unter Beaufsichtigung durch fachkundige Lehrkräfte einzusetzen sind: Bandschleifmaschine, Bohrmaschine, 3D-Drucker, Dekupiersäge, Hebelblechschere, Heißluftfön, Nähmaschine, Plattenkocher, Schlagschere, Stickmaschine, Stichsäge, Tellerschleifer.
+
+Ausschließlich von fachkundigen Lehrkräften zu bedienen sind: Bandsäge, Fräsmaschine, Drehbank, Hobelmaschine, Keramikbrennofen, Kreissäge, Winkelschleifer.
+
+Werkstücke dürfen nur über Batterien (Lithium-Ionen-Akkus sind zu vermeiden) oder ein Labornetzteil bis zu einer Spannung von maximal 24 Volt betrieben werden.
+
+Standortspezifische Werkraumordnungen sind seitens der Schule zu erstellen und von Lehrerinnen und Lehrern wie Schülerinnen und Schülern einzuhalten. Auf unfallverhütende Maßnahmen ist zu achten.
+
+Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Informatische Bildung4, Medienbildung6, Reflexive Geschlechterpädagogik und Gleichstellung8, Sprachliche Bildung und Lesen10, Umweltbildung für nachhaltige Entwicklung11, Verkehrs- und Mobilitätsbildung12, Wirtschafts- Finanz und Verbraucher/innenbildung13
+
+### Zentrale fachliche Konzepte (1. bis 4. Klasse):
+
+Das Konzept Produkt und Produktion umfasst vergangene, gegenwärtige und zukünftige materielle Kulturen. Dabei spielen die Eigenschaften von Werkstoffen und das sich mit dem Einsatz von Werkzeugen und Maschinen wandelnde Handwerk eine wesentliche Rolle.
+
+Das Konzept Mensch und Umwelt beinhaltet den ganzheitlichen, sinnlichen, handelnden und reflektierten Umgang mit natürlichen Ressourcen und Rohstoffen sowie Erfahrungen mit Konsum- und Produktkreisläufen. Daraus ergeben sich Zugänge zu Ökonomie, Ökologie und Nachhaltigkeit sowie zu Technikfolgenabschätzung und Produktethik.
+
+Das Konzept Lebens- und Arbeitswelt definiert die Bedeutung von Planung, Produktion, Qualität und Normen sowie von analogen und digitalen Technologien.
+
+Das Thema Sicherheit durchdringt alle fachlichen Konzepte.
+
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
+
+Das Kompetenzmodell für Design und Technik gliedert sich in die Kompetenzbereiche Entwicklung, Herstellung und Reflexion. Diese werden über die Anwendungsbereiche aufgebaut.
+
+So werden im Kompetenzbereich Entwicklung Kompetenzen zu Wahrnehmung, Problemstellung, Recherche, Erforschung, Ideenfindung, Planung, Gestaltung und zur Erschließung von Funktionen und Prinzipien ausgebildet. Dabei werden Fakten zu Verfahren, Materialien, Bezugsquellen, Entsorgung und Verwertung analog und digital recherchiert und deren Zweckmäßigkeit und Anwendung ausgelotet. Es gilt, das Arbeitsumfeld und Arbeitsschritte zu organisieren, zu planen sowie Lösungsstrategien zu entwickeln.
+
+Der Kompetenzbereich Herstellung beschreibt den Umgang mit Werkstoffen, Werkzeugen, Maschinen und analogen sowie digitalen Verfahren. Fähigkeiten werden weiterentwickelt und Fertigkeiten erlernt, handwerkliche Kompetenz wird aufgebaut und selbstständig in spezifischen Kontexten eingesetzt. Ästhetische und funktionale Gestaltungskriterien werden erstellt und berücksichtigt. Sicherheitsbewusstsein wird durch das Einhalten der Werkraumordnung und das Wissen zur Unfallverhütung entwickelt.
+
+Im Kompetenzbereich Reflexion werden Kompetenzen zu Dokumentation und Kontextualisierung auf- und ausgebaut. Dabei werden Bezüge zur Lebens-, Arbeits- und Wirtschaftswelt hergestellt. Die Alltagsrelevanz von Technik und Design wird in kulturellen, ökologischen, ökonomischen, gestalterischen und technischen Zusammenhängen sichtbar. Sowohl der Herstellungsprozess als auch das Produkt selbst werden evaluiert, mit fachspezifischem Wortschatz dokumentiert und entsprechend präsentiert.
+
+### Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):
+
+1. Klasse:
+
+### Kompetenzbereich Entwicklung
+
+Die Schülerinnen und Schüler können
+
+- – Werkzeuge erkunden, Materialien erforschen und Ergebnisse beschreiben, Zusammenhang von Form und Funktion erläutern.10
+
+- – Gegenstände und Räume bewusst wahrnehmen, vermessen und im Maßstab darstellen (Risse).
+
+- – Ideen skizzieren und Funktionspläne lesen.
+
+### Kompetenzbereich Herstellung
+
+Die Schülerinnen und Schüler können
+
+- – Werkstoffe fachgerecht und ressourcenschonend ver- und bearbeiten.11
+
+- – Werkzeuge und Maschinen sachgemäß einsetzen.
+
+- – grundlegende Technologien und Verfahren erlernen und anwenden.
+
+- – Probleme erkennen und einfache Lösungswege entwickeln.
+
+- – den eigenen Arbeitsplatz organisieren, die Werkraumordnung sowie Sicherheitsbestimmungen zur Unfallverhütung erklären und umsetzen.
+
+### Kompetenzbereich Reflexion
+
+Die Schülerinnen und Schüler können
+
+- – Technik und Design als Bestandteil der Alltags-, Berufs-, Konsum- und Wirtschaftswelt erkennen.8, 13
+
+- – die Gestaltung des eigenen Produkts beschreiben und Entscheidungen begründen.1, 2
+
+### Anwendungsbereiche
+
+Die grundlegenden Kompetenzen sowie die zentralen fachlichen Konzepte werden anhand folgender Anwendungsbereiche entwickelt:
+
+- – Energie/Elektrizität
+
+- – Textildesign/Textiltechnologie/textile Objekte
+
+- – Lebensräume/Wohnkonzepte/textile Raumkonzepte
+
+- – Maschinen/Bohrmaschine/Nähmaschine
+
+- – Microcomputer4
+
+Dabei ist die Verwendung unterschiedlicher Materialien und Verfahren sicherzustellen.
+
+2. Klasse:
+
+### Kompetenzbereich Entwicklung
+
+Die Schülerinnen und Schüler können
+
+- – Recherchemethoden nutzen4, Probleme erkennen, Lösungswege entwickeln2 und technische Prinzipien erklären.
+
+- – Arbeitsschritte anhand von Skizzen und Modellen planen1, 2 und analoge und digitale Darstellungsformen nutzen4.
+
+- – Gegenstände und Räume vermessen und im Maßstab darstellen.
+
+### Kompetenzbereich Herstellung
+
+Die Schülerinnen und Schüler können
+
+- – physikalische Grundlagen anwenden und erproben.
+
+- – einfache Produkte herstellen.
+
+- – Werkstoffe nachhaltig einsetzen, Bezugsquellen nennen und Entsorgungssysteme richtig verwenden.11, 13
+
+- – Verfahren, Werkzeuge und Maschinen auswählen, sicher und fachgerecht anwenden.
+
+### Kompetenzbereich Reflexion
+
+Die Schülerinnen und Schüler können
+
+- – funktionelle, gestalterische und technische Zusammenhänge erklären, testen und präsentieren.
+
+- – alltagstaugliche Qualitätsprüfungen durchführen.
+
+- – Ausprägungen der materiellen Kultur erkennen und den persönlichen Umgang damit reflektieren.13
+
+### Anwendungsbereiche
+
+Die grundlegenden Kompetenzen sowie die zentralen fachlichen Konzepte werden anhand folgender Anwendungsbereiche entwickelt:
+
+- – Baukonstruktion/Statik
+
+- – Körper/Kleidung/Mode
+
+- – Mobilität/Strömungstechnik
+
+- – Textile Produkte/Werkzeuge/Objekt/Spiel
+
+- – Nachhaltigkeit/Reparatur/Re- und Upcycling11
+
+Dabei ist die Verwendung unterschiedlicher Materialien und Verfahren sicherzustellen.
+
+3. Klasse:
+
+### Kompetenzbereich Entwicklung
+
+Die Schülerinnen und Schüler können
+
+- – Bedürfnisse, Sachverhalte und Anforderungen bei der Entwicklung von Ideen, Lösungen und Planungen berücksichtigen.
+
+- – Recherchequellen nutzen und kritisch hinterfragen.4
+
+- – Gegenstände und Räume dreidimensional darstellen.
+
+### Kompetenzbereich Herstellung
+
+Die Schülerinnen und Schüler können
+
+- – Projekte eigenständig umsetzen.
+
+- – Fehlerquellen benennen und konstruktiv korrigieren.
+
+- – Materialien auswählen, ressourcenschonend verarbeiten und entsprechend entsorgen.11
+
+- – Werkzeuge und Maschinen sachgemäß und verantwortungsbewusst einsetzen.
+
+- – das eigene Verhalten in den Werkräumen auf Sicherheits- und Gefahrenaspekte abstimmen.
+
+### Kompetenzbereich Reflexion
+
+Die Schülerinnen und Schüler können
+
+- – Alltagsrelevanz und Auswirkungen von Technik und Design erklären8, 10 und die eigenen Prozesse reflektieren und bewerten.
+
+- – die Qualität von Produkten in Bezug auf Material, Funktion, Form und Verarbeitung erkennen und beurteilen.13
+
+### Anwendungsbereiche
+
+Die grundlegenden Kompetenzen sowie die zentralen fachlichen Konzepte werden anhand folgender Anwendungsbereiche entwickelt:
+
+- – Bauwerk/Gebäude/Architektur
+
+- – Elektronik/Sensorik/Robotik4
+
+- – Mobilität/Mechanik/Kinetik
+
+- – Produktdesign/Gebrauchsgegenstände
+
+Dabei ist die Verwendung unterschiedlicher Materialien und Verfahren sicherzustellen.
+
+4. Klasse:
+
+### Kompetenzbereich Entwicklung
+
+Die Schülerinnen und Schüler können
+
+- – in der Gestaltung kreativ und innovativ auf neue Herausforderungen reagieren und eigene Lösungswege finden.8, 11, 13
+
+- – wirtschaftliche, soziale, kulturelle und ökologische Aspekte zu Produkten und Produktionsbedingungen recherchieren und berichten.
+
+- – Entwürfe, technische Zeichnungen, Pläne, Schablonen und Modelle für Projekte herstellen.
+
+### Kompetenzbereich Herstellung
+
+Die Schülerinnen und Schüler können
+
+- – handwerkliche und digitale Grundfertigkeiten sachgemäß, flexibel und innovativ einsetzen.
+
+- – Verfahren auf neue Aufgabenstellungen übertragen und eigene Projekte umsetzen.
+
+- – Eigenschaften und Einsatzmöglichkeiten von Materialien bewusst berücksichtigen.
+
+- – Gefahren und deren Ursachen erkennen und vermeiden.
+
+### Kompetenzbereich Reflexion
+
+Die Schülerinnen und Schüler können
+
+- – Gestaltungskriterien, den Herstellungsprozess und eigene Lösungswege begründen, dokumentieren und präsentieren.1, 2
+
+- – Rohstoffnutzung, Produktion und Produktkreisläufe beschreiben.11, 13
+
+- – Wert der Planung und Umsetzung von längerfristigen Projekten erkennen.2
+
+### Anwendungsbereiche
+
+Die grundlegenden Kompetenzen sowie die zentralen fachlichen Konzepte werden anhand folgender Anwendungsbereiche entwickelt:
+
+- – Selbstständiges Planen von Arbeitsabläufen2
+
+- – Musikinstrumentenbau
+
+- – Maschinen
+
+- – Smart Textiles/Smart Materials4
+
+- – Städtebau/Raumplanung
+
+Dabei ist die Verwendung unterschiedlicher Materialien und Verfahren sicherzustellen.
+
+| 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
 
 ## 2. Oberstufe
 
+## A) PFLICHTGEGENSTÄNDE
+
 ## a) Pflichtgegenstände
 
-Wie Anlage A für das Gymnasium mit folgenden Abweichungen:
+Wie Anlage A mit folgenden Abweichungen:
 
-Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre (ab der 10. Schulstufe auch mit entsprechender Semestrierung) zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
+Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Erste Lebende Fremdsprache, Zweite lebende Fremdsprache/Latein, sowie Musik/Kunst und Gestaltung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre (ab der 10. Schulstufe auch mit entsprechender Semestrierung) zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Politische Bildung sowie Geographie und wirtschaftliche Bildung sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
 
 ## DEUTSCH
 
-### Didaktische Grundsätze:
+Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
 
-Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
+## LEBENDE FREMDSPRACHE (ERSTE, ZWEITE)
 
-## LEBENDE FREMDSPRACHE (Englisch)
-
-### Didaktische Grundsätze (5. bis 9. Klasse):
+### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Romanes)
 
 Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
 
 ### Bildungs- und Lehraufgabe, Lehrstoff:
 
-Wie Anlage A mit der Maßgabe, dass für die einzelnen Semester die unten angeführten Teilkompetenzen gelten.
+Wie Anlage A mit der Maßgabe, dass für die einzelnen Semester und die erste bzw. zweite lebende Fremdsprache die untenstehenden Teilkompetenzen gelten.
 
-Zielniveau
+Zielniveau in den einzelnen Sprachen
 
-Die Schülerinnen und Schüler erreichen am Ende der 13. Schulstufe in der lebenden Fremdsprache Englisch in allen Fertigkeitsbereichen das Niveau B2
+Die Schülerinnen und Schüler erreichen am Ende der dreizehnten Schulstufe:
 
-## Lebende Fremdsprache (Englisch)
+- – in der ersten lebenden Fremdsprache in allen Fertigkeitsbereichen das Niveau B2
+
+- – in der zweiten lebenden Fremdsprache in allen Fertigkeitsbereichen das Niveau B1
+
+## Erste Lebende Fremdsprache
 
 Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
 
@@ -758,37 +1116,325 @@ Schreiben
 
 - – klare detaillierte Texte zu einem breiten Spektrum an Themen verfassen, darin den Zusammenhang zwischen verschiedenen Ideen deutlich machen und die für das betreffende Genre geltenden Konventionen beachten können*
 
-## GEOGRAPHIE UND WIRTSCHAFSKUNDE
+## Zweite lebende Fremdsprache
 
-### Didaktische Grundsätze:
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+
+5. Klasse (1. und 2. Semester)
+
+Hören
+
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird langsam und deutlich gesprochen
+
+Lesen
+
+- – kurze einfache Texte Satz für Satz lesen und verstehen können, indem man bekannte Namen, Wörter und einfachste Wendungen heraussucht und – wenn nötig – den Text mehrmals liest
+
+- – kurze, einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen
+
+- – einfache Fragen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+
+- – einfache Wendungen und Sätze gebrauchen können, um Leute, die man kennt, zu beschreiben und um zu beschreiben, wo man wohnt
+
+Schreiben
+
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können
+
+6. Klasse
+
+3. Semester – Kompetenzmodul 3
+
+Hören
+
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+
+Lesen
+
+- – kurze, einfache Texte mit einem frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+
+- – in einfachen kurzen Texten konkrete, vorhersehbare Informationen auffinden können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen*
+
+- – einfache Fragen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt*
+
+- – einfache Wendungen und Sätze gebrauchen können, um Leute, die man kennt, zu beschreiben und um zu beschreiben, wo man wohnt*
+
+Schreiben
+
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können*
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können*
+
+4. Semester – Kompetenzmodul 4
+
+Hören
+
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird*
+
+Lesen
+
+- – kurze, einfache Texte mit einem frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können*
+
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)*
+
+- – in einfachen kurzen Texten konkrete, vorhersehbare Informationen auffinden können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht
+
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen
+
+- – über gegenwärtige und vergangene Aktivitäten erzählen können
+
+Schreiben
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können*
+
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder sich entschuldigen
+
+- – über gegenwärtige und vergangene Aktivitäten erzählen können
+
+7. Klasse
+
+5. Semester – Kompetenzmodul 5
+
+Hören
+
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+
+Lesen
+
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht*
+
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen*
+
+- – gegenwärtige und vergangene Aktivitäten beschreiben können*
+
+Schreiben
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können*
+
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
+
+6. Semester – Kompetenzmodul 6
+
+Hören
+
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird*
+
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird*
+
+- – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können
+
+Lesen
+
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird*
+
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können
+
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen geben können
+
+Schreiben
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können*
+
+- – einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten berichten können
+
+8. Klasse
+
+7. Semester – Kompetenzmodul 7
+
+Hören
+
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird*
+
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird*
+
+- – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können*
+
+Lesen
+
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können*
+
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können*
+
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können*
+
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können
+
+Schreiben
+
+- – kurze unkomplizierte, zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
+
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
+
+8. Semester – Kompetenzmodul 8
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+
+- – kurze Erzählungen verstehen können
+
+Lesen
+
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können
+
+- – die eigene Meinung und Gefühle (zB Überraschung, Freude, Interesse) sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+
+- – Vergleiche anstellen können
+
+Schreiben
+
+- – kurze unkomplizierte, zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können*
+
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können*
+
+9. Klasse – Kompetenzmodul 9
+
+9. Semester
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, auch in Radiosendungen und Filmen, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird
+
+- – kurze Erzählungen verstehen können*
+
+Lesen
+
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+
+- – die eigene Meinung und Gefühle (zB Überraschung, Freude, Interesse) sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen (auch Filme, literarische Texte) geben können, wobei einzelne Punkte linear aneinandergereiht werden
+
+- – Vergleiche anstellen können*
+
+Schreiben
+
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können
+
+10. Semester
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird*
+
+- – kurze Erzählungen verstehen können*
+
+Lesen
+
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können*
+
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden*
+
+- – Vergleiche anstellen können*
+
+Schreiben
+
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
+
+## LATEIN
+
+Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
+
+## GEOGRAPHIE UND WIRTSCHAFTLICHE BILDUNG
+
+### Didaktische Grundsätze (5. bis 9. Klasse):
 
 Auf die Querverbindungen zur Betriebswirtschaftslehre ist besonderes Augenmerk zu richten.
 
 ## MATHEMATIK
 
-### Lehrstoff:
-
-Wie Anlage A für das Realgymnasium.
-
-### Didaktische Grundsätze:
-
-Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
+Wie Anlage A für das Realgymnasium mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse für die 9. Klasse gilt.
 
 ## PHYSIK
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 9. Klasse):
 
 Auf die Querverbindungen zur Fachkunde der einzelnen Ausbildungszweige ist besonderes Augenmerk zu richten.
 
 ## DARSTELLENDE GEOMETRIE
 
-### Lehrstoff:
-
-Wie Anlage A für das Realgymnasium.
-
-### Didaktische Grundsätze:
-
-Die allgemeine Schularbeitenregelung 7. und 8. Klasse gilt hier sinngemäß für die 8. und 9. Klasse.
+Wie Anlage A für das Realgymnasium mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 7. und 8. Klasse hier für die 8. und 9. Klasse gilt.
 
 ## b) Wahlpflichtgegenstände
 
@@ -798,9 +1444,9 @@ Wie Anlage A mit folgenden Abweichungen:
 
 ## LEBENDE FREMDSPRACHE
 
-### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
+### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Romanes)
 
-Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
+Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihren Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
 ### Didaktische Grundsätze:
 
@@ -954,13 +1600,13 @@ An Gesprächen teilnehmen und zusammenhängendes Sprechen
 
 Schreiben
 
-- – kurze unkomplizierte zusammenhängende Texte über alltägliche Aspekte des eigenen Umfeld schreiben können
+- – kurze unkomplizierte zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
 
 - – eine sehr kurze, elementare Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
 
 ## bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen
 
-Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und Wirtschaftskunde sowie Biologie und Umweltkunde nur für die 8. und 9. Klasse zulässig ist.
+Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und wirtschaftliche Bildung sowie Biologie und Umweltbildung nur für die 8. und 9. Klasse zulässig ist.
 
 ## c) Pflichtgegenstände für die Handwerksausbildung
 
@@ -1516,7 +2162,7 @@ In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu
 
 - – Komplexe Konstruktionsaufgaben lösen können
 
-- – 3D-Zeichentechniken festigen
+- – 3 D-Zeichentechniken festigen
 
 - – Planen und Steuern von Arbeitsabläufen mit Hilfe des Projektmanagement-Systems anwenden
 
@@ -2242,7 +2888,7 @@ Kompetenz in Informatik und Informationstechnologie
 
 ## BETRIEBSWIRTSCHAFTSLEHRE
 
-Siehe aa) Maschinenbautechnik
+Wie aa) Maschinenbautechnik.
 
 ## cc) Tischlereitechnik
 
@@ -2516,7 +3162,7 @@ Die Schüler sind mit der CAD-Software und deren Bedienung vertraut zu machen
 
 Die holzspezifische Zeichennorm im Zeichenprogramm definieren
 
-Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiter ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Bildnerische Erziehung bzw. Design anzustreben
+Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiter ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Kunst und Gestaltung anzustreben
 
 Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8. Klasse ist pro Semester eine zweistündige Schularbeit durchzuführen
 
@@ -2554,7 +3200,7 @@ Die Möbelbaugrundkonstruktionen wie Bretterbau, Rahmenbau, Stollenbau, Plattenb
 
 ### 5. Semester – Kompetenzmodul 5
 
-- – Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege)erstellen
+- – Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege) erstellen
 
 - – Grundrisse von Küchen und aus ihnen resultierenden Ansichten darstellen
 
@@ -2584,4 +3230,1324 @@ Die Möbelbaugrundkonstruktionen wie Bretterbau, Rahmenbau, Stollenbau, Plattenb
 
 ## BETRIEBSWIRTSCHAFTSLEHRE
 
-Siehe aa) Maschinenbautechnik
+Wie aa) Maschinenbautechnik.
+
+## dd) TISCHLEREI
+
+## FACHPRAXIS
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Das Bildungsziel ist auf die Entwicklung einer umfassenden Handlungskompetenz sowohl im privaten, beruflichen als auch im gesellschaftlichen Leben ausgerichtet.
+
+Die Absolventinnen und Absolventen
+
+- – sind im Gegenstand Fachpraxis zum selbstständigen, eigenverantwortlichen und lösungsorientierten Handeln motiviert und befähigt,
+
+- – sind fähig, berufsbezogene und gesundheitliche Belastungen zu erkennen und möglichen Fehlentwicklungen entgegenzuwirken.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Die Unterrichtsplanung (Vorbereitung) im Unterrichtsgegenstand Fachpraxis erfordert von den Lehrerinnen und Lehrern die Konkretisierung des allgemeinen Bildungszieles sowie der Bildungs- und Lehraufgaben durch die Festlegung der Unterrichtsziele sowie der Methoden und Medien für den Unterricht.
+
+Die Unterrichtsplanung im Gegenstand Fachpraxis hat einerseits den Erfordernissen des Lehrplanes zu entsprechen und andererseits didaktisch angemessen auf die Fähigkeiten, Bedürfnisse und Interessen der Schülerinnen und Schüler sowie auf aktuelle Ereignisse und Berufsnotwendigkeiten zur Ablegung der praktischen Lehrabschlussprüfung einzugehen. Bei der Einschätzung der individuellen Lernfähigkeit von Schülerinnen und Schülern mit einer anderen Erstsprache ist immer eine etwaige Diskrepanz zwischen vorhandenen Möglichkeiten und tatsächlicher Ausdrucksfähigkeit zu berücksichtigen.
+
+Bei der qualitativen und quantitativen Aufbereitung der Lehrinhalte des Gegenstandes Fachpraxis und der Festlegung der Unterrichtsmethoden ist vom Bildungsstand der Schülerinnen und Schüler sowie von deren Lebens- und Berufswelt auszugehen.
+
+Der fachpraktische Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforderungen der beruflichen Praxis und der Lehrabschlussprüfung zu orientieren. Bei der Unterrichtsgestaltung sind die Wissens-, Erkenntnis- und Anwendungsdimension sowie die personale und soziale Dimension zu berücksichtigen.
+
+Eine detaillierte Rückmeldung über die jeweiligen Lernfortschritte, über die aktuelle Ausprägung von Stärken und Schwächen sowie über die erreichte Leistung (erworbene Kompetenzen) ist wichtig und steht auch bei der Leistungsbeurteilung im Vordergrund. Klar definierte und transparente Bewertungskriterien sollen Anleitung zur Selbsteinschätzung bieten sowie Motivation, Ausdauer und Selbstvertrauen der Schülerinnen und Schüler positiv beeinflussen.
+
+Zur Leistungsfeststellung sollen praxis- und lebensnahe Aufgabenstellungen herangezogen werden, auf rein reproduzierendes Wissen ausgerichtete Leistungsfeststellungen sind zu vermeiden.
+
+Zum Zweck der koordinierten Unterrichtsarbeit und zur Vermeidung von Doppelgleisigkeiten hat die Abstimmung der Lehrerinnen und Lehrer untereinander zu erfolgen.
+
+Eine detaillierte Rückmeldung über die jeweiligen Lernfortschritte, über die aktuelle Ausprägung von Stärken und Schwächen sowie über die erreichte Leistung (erworbene Kompetenzen) ist wichtig und steht auch bei der Leistungsbeurteilung im Vordergrund. Klar definierte und transparente Bewertungskriterien sollen Anleitung zur Selbsteinschätzung bieten sowie Motivation, Ausdauer und Selbstvertrauen der Schülerinnen und Schüler positiv beeinflussen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 5. Klasse (1. und 2. Semester)
+
+Arbeitsplatzvorbereitung
+
+- – Die Schülerinnen und Schüler kennen die Werkstättenordnung und wissen über den Werkstättenbetrieb und Unfallverhütung Bescheid. Sie kennen den Alarmplan und den kürzesten Fluchtweg.
+
+- – Die Schülerinnen und Schüler kennen die einzelnen Werkzeuge und deren Verwendungszweck.
+
+- – Die Schülerinnen und Schüler können an einer Hobelbank mit dem Werkstoff Holz arbeiten, ohne sich oder andere zu gefährden.
+
+Einfache Arbeiten
+
+- – Die Schülerinnen und Schüler können Einfache Arbeiten mit Säge, Hobel und Stemmeisen durchführen.
+
+Werkzeuge
+
+- – Die Schülerinnen und Schüler kennen die korrekte Handhabung der Werkzeuge und sind in der Lage diese instandzuhalten. Sie kennen Arbeitsbehelfe und können Schutzausrüstungen fachgerecht verwenden.
+
+Manuelle Arbeiten
+
+- – Die Schülerinnen und Schüler können grundlegend messen, anreißen, hobeln, sägen, stemmen, bohren, putzen, schleifen, schweifen, schlitzen, zinken und dübeln.
+
+Arbeiten mit Maschinen
+
+- – Die Schülerinnen und Schüler kennen die einschlägigen Sicherheitsvorschriften für das Arbeiten an Holzverarbeitungsmaschinen und können diese in der Praxis anwenden.
+
+- – Die Schülerinnen und Schüler können an Holzbearbeitungsmaschinen einfache Arbeiten durchführen.
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Lesen von Zeichnungen, Plänen und Skizzen
+
+- – Die Schülerinnen und Schüler verstehen den Inhalt von Zeichnungen und Plänen und können darauf basierende Arbeiten verrichten.
+
+Manuelle Arbeiten
+
+- – Die Schülerinnen und Schüler können messen, anreißen, aufreißen, hobeln, sägen, stemmen, bohren, putzen, schleifen, schweifen, fügen, schlitzen, zinken, dübeln, fräsen, graten, lamellieren, leimen und kleben.
+
+- – Die Schülerinnen und Schüler können komplette Werkstücke zusammenbauen und deren Funktion prüfen.
+
+Arbeiten mit Maschinen
+
+- – Die Schülerinnen und Schüler können Holzbearbeitungsmaschinen rüsten, einstellen, bedienen und überwachen.
+
+### 4. Semester – Kompetenzmodul 4
+
+Manuelle Arbeiten
+
+- – Die Schülerinnen und Schüler perfektionieren ihre Kenntnisse des Messens, Anreißens, Aufreißens, Hobelns, Sägens, Stemmens, Bohrens, Putzens, Schleifens, Schweifens, Fügens, Schlitzens, Zinkens, Dübelns, Fräsens, Gratens, Lamellierens, Leimens und Klebens.
+
+Oberflächenbearbeitung
+
+- – Die Schülerinnen und Schüler können passende Furniere auswählen, diese bearbeiten und aufleimen.
+
+- – Die Schülerinnen und Schüler können Massivholz und furnierten Möbelteile materialschonend schleifen.
+
+- – Die Schülerinnen und Schüler können beizen und mit Pinseln und Spritze lackieren
+
+- – Die Schülerinnen und Schüler können Holz imprägnieren und Lasuren aufbringen.
+
+Arbeiten mit Maschinen
+
+- – Die Schülerinnen und Schüler können Holzbearbeitungsmaschinen und deren Zusatzgeräte und Anlagen, auch unter Verwendung rechnergestützter Systeme bedienen.
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Planung und Qualitätskontrolle
+
+- – Die Schülerinnen und Schüler können einfache Werkstücke planen, entwerfen und herstellen.
+
+- – Die Schülerinnen und Schüler können die Funktion fertig zusammengebauter Werkstücke prüfen und einer Qualitätskontrolle unterziehen.
+
+Manuelle Arbeiten
+
+- – Die Schülerinnen und Schüler können Beschläge einlassen bzw. montieren und beherrschen facheinschlägige Montage- und Befestigungstechniken.
+
+- – Die Schülerinnen und Schüler können Oberflächen mittels Aufleimern und Furnieren gestalten.
+
+Arbeiten mit Maschinen
+
+- – Die Schülerinnen und Schüler rüsten Standardholzbearbeitungsmaschinen und stellen diese entsprechend den Anforderungen ein.
+
+- – Die Schülerinnen und Schüler wenden rationeller Fertigungsmethoden um Arbeitsabläufe effizient durchzuführen.
+
+- – Die Schülerinnen und Schüler fräsen Profile an geraden und geschweiften Möbelteilen.
+
+### 6. Semester – Kompetenzmodul 6
+
+Manuelle Arbeiten
+
+- – Die Schülerinnen und Schüler fertigen auftragsbezogen Möbelstücke an und perfektionieren dabei das bislang gelernte.
+
+Arbeiten mit Maschinen
+
+- – Die Schülerinnen und Schüler arbeiten an Spezialholzbearbeitungsmaschinen.
+
+- – Die Schülerinnen und Schüler beherrschen die Grundkenntnisse von Drechselarbeiten.
+
+- – Die Schülerinnen und Schüler beherrschen die Grundkenntnisse der CNC-Technik.
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Wirtschaftliche Grundlagen der Tischlerei
+
+- – Die Schülerinnen und Schüler führen Vor- und Nachkalkulation von Aufträgen durch. Sie können Bestellvorgänge durchführen, sie können eine sinnvolle Lagerhaltung organisieren und EDV-geschützt Aufträge abwickeln.
+
+Anfertigen kompletter Möbel
+
+- – Die Schülerinnen und Schüler können Fräseschablonen herstellen.
+
+- – Die Schülerinnen und Schüler können programmgesteuerten Holzbearbeitungsmaschinen bedienen.
+
+- – Die Schülerinnen und Schüler können Fenster und Türen mit Spezialbeschlägen herstellen.
+
+CNC-Technik
+
+- – Die Schülerinnen und Schüler sind in der Lage, CNC-Technik unter Verwendung verschiedener Spannvorrichtungen praktisch anzuwenden.
+
+### 8. Semester – Kompetenzmodul 8
+
+Qualitätsmanagement
+
+- – Die Schülerinnen und Schüler sind in der Lage die Qualität der erzeugten Stücke zu kontrollieren.
+
+Anfertigen kompletter Möbel
+
+- – Die Schülerinnen und Schüler sind in der Lage anspruchsvolle Möbel herzustellen.
+
+CNC-Technik
+
+- – Die Schülerinnen und Schüler sind in der Lage, mittels CNC-Technik komplex geformte Möbelteile herzustellen.
+
+## FACHKUNDE
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Die Absolventinnen und Absolventen
+
+- – können unter Einsatz ihrer Fach- und Methodenkompetenz sowie ihrer sozialen und personalen Kompetenz berufliche und außerberufliche Herausforderungen bewältigen,
+
+- – haben Lerntechniken und Lernstrategien weiterentwickelt und können diese für das lebenslange Lernen einsetzen,
+
+- – kennen die Bedeutung eines wertschätzenden Umgangs mit ihrer Umwelt, sind sich ihrer sozialen Verantwortung bewusst und verfügen über entsprechende Handlungskompetenz.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Es ist im Unterrichtsfach Fachkunde auf die Vermittlung einer gut fundierten Basisausbildung für den Lehrberuf Tischlerei sowie zur Vorbereitung des Fachgespräches bei der Lehrabschlussprüfung Bedacht zu nehmen. Der gründlichen Erarbeitung in der notwendigen Beschränkung und der nachhaltigen Festigung grundlegender Fertigkeiten und Kenntnisse ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Die Kompetenzbereiche sind gegenstandsübergreifend aufgebaut, daher sind Teamabsprachen zwischen den Lehrerinnen und Lehrern erforderlich.
+
+Normen und Richtlinien sind nicht gesondert zu unterrichten, sondern in die jeweilige Handlungssituation anwendungsbezogen zu integrieren.
+
+Im Unterricht im Gegenstand Fachkunde und insbesondere bei Präsentationen durch Schülerinnen und Schüler ist auf die adäquate Verwendung von Fachbegriffen zu achten.
+
+Produktorientierte Arbeitsformen mit schriftlicher oder dokumentierender Komponente – wie zB Portfolio-Präsentationen oder Projektarbeiten – sind für die Entwicklung der personalen Kompetenz sowie zur Förderung der Fähigkeit zur Selbsteinschätzung geeignet. Die Anwendung elektronischer Medien im Unterricht wird ausdrücklich empfohlen.
+
+Bei der Unterrichtsplanung für den Gegenstand Fachkunde und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
+
+Bei der Gestaltung von schriftlichen Überprüfungen und Schularbeiten im Gegenstand Fachkunde ist zu berücksichtigen, dass das Lösen anwendungsbezogener Aufgabenstellungen mehr Zeit erfordert. Dem Berufsleben entsprechend empfiehlt es sich, Unterlagen, Nachschlagewerke und technische Hilfsmittel auch bei der Leistungsfeststellung zuzulassen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 5. Klasse (1. und 2. Semester)
+
+Hygroskopie
+
+- – Die Schülerinnen und Schüler verstehen die wasseranziehende Eigenschaft des Holzes und wissen deren Auswirkungen auf Dimension und Form des Holzes.
+
+- – Die Schülerinnen und Schüler kennen Quell und Schwundverhalten von Holz und können Näherungswerte in Prozent sowohl in axialer, radialer und tangentialer Holzrichtung nennen.
+
+- – Die Schülerinnen und Schüler können die Vorgänge bei der Trocknung des Holzes bis zum Fasersättigungspunkt erklären, kennen den Feuchtegehalt in Prozent im Bereich des Fasersättigungspunktes und wissen über dessen Bedeutung auf das Schwind- und Quellverhalten.
+
+- – Die Schülerinnen und Schüler können die zu erwartende Holzfeuchte in Prozent in einem gegebenen Raumklima (abgängig von Luftfeuchte und Temperatur) bestimmen.
+
+- – Die Schülerinnen und Schüler können die zu erwartende Dimensionsänderung bei Trocknung eines Stück Holzes von einem Ausgangsfeuchtegehalt zum Zielfeuchtegehalt berechnen.
+
+Werkstoff Holz – Holzhandelsware
+
+- – Die Schülerinnen und Schüler kennen Holzbestandteile wie Lignin, Zellulose und Begleitstoffe.
+
+- – Die Schülerinnen und Schüler kennen den makroskopischen Aufbau eines Holzstammes (Stammscheibe) und können Baumarten anhand der Art der Verkernung unterscheiden sowie die Laubbaumarten anhand ihrer Porenverteilung klassifizieren.
+
+- – Die Schülerinnen und Schüler wissen über die Gebräuchlichkeit des Holzhandels Bescheid.
+
+- – Die Schülerinnen und Schüler kennen die gebräuchlichen Holzeinschnittverfahren und die entsprechenden Maschinen/Anlagen dazu.
+
+- – Die Schülerinnen und Schüler kennen Schnittholzhandelsbegriffe und die entsprechenden Holzhandelsmaßeinheiten.
+
+- – Die Schülerinnen und Schüler kennen die Definition von „Holzfehler“, können diese nennen und wissen über deren positive oder negative Auswirkung auf den Wert des Holzes
+
+Werkzeuge
+
+- – Die Schülerinnen und Schüler kennen einfache Handwerkzeuge und deren Verwendung.
+
+- – Die Schülerinnen und Schüler können für das für die entsprechende Aufgabe passende Messwerkzeug wählen.
+
+- – Die Schülerinnen und Schüler können Winkelkontrollwerkzeuge auf Richtigkeit überprüfen.
+
+- – Die Schülerinnen und Schüler können die Schneidengeometrie anhand von Handsägeblättern und Hobeleisen erklären.
+
+- – Die Schülerinnen und Schüler können die Abhängigkeiten von verschiedenen Spanwinkeln auf Schnittqualität, Schnittleistung und Schnittkraft erklären.
+
+Holzbestimmung/Holzerkennung
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten heimischen Nadelbaumarten sowie deren Holzmerkmale, deren Holzeigenschaften sowie Verwendungsmöglichkeiten.
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten heimischen ringporigen Laubholzarten sowie deren Holzmerkmale, deren Holzeigenschaften sowie Verwendungsmöglichkeiten.
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten heimischen zerstreutporigen Laubholzarten sowie deren Holzmerkmale, deren Holzeigenschaften sowie Verwendungsmöglichkeiten.
+
+Oberflächenbehandlung
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Vorbereitungsarbeiten zur Oberflächenbearbeitung.
+
+- – Die Schülerinnen und Schüler kennen Auftragsgeräte und Methoden für einfache Oberflächenbehandlungsmittel wie Öl oder Wachs, Lacke und Beizen.
+
+- – Die Schülerinnen und Schüler kennen Gefahren im Zusammenhang mit diesen Oberflächenbehandlungsmitteln und können diese nach ökologischen Gesichtspunkten bewerten.
+
+- – Die Schülerinnen und Schüler kennen den Unterschied zwischen diesen Oberflächenbehandlungsmitteln und können Kunden bei der Entscheidung zwischen diesen beiden Möglichkeiten beraten.
+
+Handmaschinen
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Handmaschinen, deren Gefahren, Bedienung und Einsatzmöglichkeiten.
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Tischlereimaschinen
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Tischlereimaschinen wie Tischkreissäge, Tischfräse, Abrichthobelmaschine, Dickenhobelmaschine, Bandsäge.
+
+- – Die Schülerinnen und Schüler kennen die Bestandteile der Tischlereimaschinen.
+
+- – Die Schülerinnen und Schüler kennen die verschiedenen Werkzeuge der Tischfräse, Fräserprüfzeichen, Maßnahmen zur Unfallverhütung, können Schnittgeschwindigkeiten berechnen und an der Maschine einstellen. Zudem kennen sie die gängigsten Arbeitsvorgänge, die an der Tischfräse möglich sind. Sie kennen Begriffe wie Gleich- und Gegenlauf und können die gelernten Erkenntnisse aus dem Bereich Schneidengeometrie auf die Schneiden der Fräswerkzeuge übertragen.
+
+- – Die Schülerinnen und Schüler können das für den jeweiligen Werkstoff entsprechende Kreissägeblatt mit entsprechender Zahnform und Zahnanzahl wählen, kennen Maßnahmen zur Unfallverhütung und kennen die gängigsten Arbeitsvorgänge, die an der Tischkreissäge möglich sind. Sie können die gelernten Erkenntnisse aus dem Bereich Schneidengeometrie auf die Zahnformen der Kreissägeblätter übertragen.
+
+- – Die Schülerinnen und Schüler können die beiden Tische der Abrichthobelmaschine nach ihren Anforderungen einstellen, kennen verschiedene Messerwellenarten und Messerbefestigungsarten, Maßnahmen zu Unfallverhütung und Lärmschutz sowie die gängigsten Arbeitsvorgänge, die an der Abrichthobelmaschine möglich sind.
+
+- – Die Schülerinnen und Schüler können das für den jeweiligen Werkstoff entsprechende Bandsägeblatt mit entsprechender Zähne Anzahl wählen, kennen Methoden zum Wechseln und Verstauen von Bandsägeblättern kennen Maßnahmen zur Unfallverhütung und kennen die gängigsten Arbeitsvorgänge, die an der Bandsäge möglich sind.
+
+- – Die Schülerinnen und Schüler kennen die am Dickenhobelprozess teilhabenden Bestandteile der Dickenhobelmaschine, Maßnahmen zu Unfallverhütung und Lärmschutz sowie die gängigsten Arbeitsvorgänge, die an der Abrichthobelmaschine möglich sind.
+
+Furnier/Furnieren
+
+- – Die Schülerinnen und Schüler kennen die Vorteile von Furnier, kennen Furnierherstellungsarten, wissen Bescheid über Messer- und Schälfurnier, können Furnierproduktion beschreiben.
+
+- – Die Schülerinnen und Schüler kennen die Anforderungen an Lagerung und Bezeichnungen am Furnierbund.
+
+- – Die Schülerinnen und Schüler können anhand eines Fertigungsplans Stücklisten inkl. Bestimmung von Zuschnittmaß und Furniermaß.
+
+- – Die Schülerinnen und Schüler kennen den Arbeitsablauf beim Furnieren, können Trägermaterial vorbereiten und Furniere zusammensetzen.
+
+- – Die Schülerinnen und Schüler kennen Leime, die zum Furnieren verwendet werden können.
+
+- – Die Schülerinnen und Schüler können den notwendigen Pressdruck bestimmen und an den Furnierpressen einstellen.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Möglichkeiten, um Furnierstreifen zusammenzusetzen (Furnierbilder).
+
+Oberflächen
+
+- – Die Schülerinnen und Schüler kennen Notwendigkeit und Begründung für die Oberflächenbehandlung.
+
+- – Die Schülerinnen und Schüler kennen Vorbereitungsarbeiten und können verschiedenen Schleifarbeiten die entsprechende Methode nach Anforderung zuordnen.
+
+- – Die Schülerinnen und Schüler wissen über die Herstellung von Schleifpapieren und können Schleifpapierkörnungen dem Arbeitsschritt entsprechend auswählen.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Methoden zur Oberflächensanierung.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Methoden zur mechanischen Oberflächenbehandlung wie Schruppen, Bürsten, Brennen, Kalken, etc.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Methoden zur chemischen Oberflächenbehandlung wie Bleichen, Aufhellen, Räuchern, Beizen.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Beizsysteme, können Positiv- und Negativbeizen erklären, kennen Handelsformen von Beizen, Beizauftragsgeräte.
+
+- – Die Schülerinnen und Schüler kennen die Definition von Lösemittel, kennen Lösemittelarten und Eigenschaften sowie die gesundheitlichen Gefahren von Lösemitteln.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Oberflächenüberzugssysteme wie Schellack-Politur, Lasuren, Lack, Öl, Wachs und können diese entsprechend der Anforderungen an die Oberfläche auswählen.
+
+- – Die Schülerinnen und Schüler kennen die Komponenten von Lacken und deren Aufgabe im Lack.
+
+- – Die Schülerinnen und Schüler verstehen verschiedene lackspezifische Begriffe wie Viskosität, Thixotropie, Anfeuerung, Lagerbeständigkeit, Topfzeit, etc. und können diese Begriffe erklären.
+
+- – Die Schülerinnen und Schüler können verschiedene Reaktions-Lacksysteme wie Einkomponentenlack, Zweikomponentenlack, PU-Lack, wasserverdünnbare Reaktionslacke, säurehärtende Lacke, etc. unterscheiden.
+
+- – Die Schülerinnen und Schüler können technische Merkblätter zu Lacken lesen, interpretieren und entsprechende Informationen daraus ziehen.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Lackierfehler und Ursachen dazu.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Lackauftragsgeräte und Lackauftragsmöglichkeiten.
+
+- – Die Schülerinnen und Schüler kennen die Anatomie und Funktion von Lackierpistolen und deren Bestandteile.
+
+- – Die Schülerinnen und Schüler kennen Lackbeanspruchungsklassen nach Ö-NORM 1605.
+
+### 4. Semester – Kompetenzmodul 4
+
+Werkstoffe
+
+- – Die Schülerinnen und Schüler kennen Plattenwerkstoffe aus Massivholz, aus Holzspänen, aus Holzfasern, und sonstige Plattenwerkstoffe wie Schichtstoffplatten, Compactplatten und Mineralstoffplatten.
+
+- – Die Schülerinnen und Schüler wissen Bescheid über die Bearbeitung von Kanten von Plattenwerkstoffen, kennen verschiedene Kantenmaterialien und deren Eigenschaften.
+
+- – Die Schülerinnen und Schüler kennen den Werkstoff Glas, wissen über dessen Herstellungsverfahren und Verarbeitung und kennen verschiedene Glasarten.
+
+- – Die Schülerinnen und Schüler haben Wissen über Metalle, können Eisen und Nichteisen Metalle unterscheiden und beschreiben.
+
+Kunststoffe/Hilfsstoffe
+
+- – Die Schülerinnen und Schüler wissen über die Bedeutung der Kunststoffe für die Tischlerei, können Kunststoffen nach verschiedenen Aspekten unterscheiden.
+
+- – Die Schülerinnen und Schüler wissen über die Herstellung und Verarbeitung von Kunststoffen.
+
+- – Die Schülerinnen und Schüler kennen den Unterschied zwischen Leim und Klebstoff und verstehen die physikalischen Vorgänge beim Leimen(Kleben).
+
+- – Die Schülerinnen und Schüler kennen verschiedene Leimsysteme wie Ein- und Mehrkomponentenleime und können diese Anhand der Anforderungen des Werkstückes den Leim(Klebstoff) auswählen. Zudem kennen sie die Vor- und Nachteile, sowie die Zusammensetzung dieser Leimsysteme.
+
+- – Die Schülerinnen und Schüler können den Aushärtevorgang bei Leimen erklären und kennen leimspezifische Begriffe wie Reifezeit, Topfzeit, Abbindezeit, und Lagerbeständigkeit.
+
+- – Die Schülerinnen und Schüler kennen Beanspruchungsgruppen von Leimen nach Ö-NORM EN 204 (D1-D4).
+
+- – Die Schülerinnen und Schüler kennen verschiedene Leimauftragsgeräte und die verschiedenen möglichen Verleimtemperaturbereiche.
+
+Arbeitssicherheit
+
+- – Die Schülerinnen und Schüler kennen sicherheitstechnische Ausrüstungen an Tischlereimaschinen.
+
+- – Die Schülerinnen und Schüler kennen Gefahrenstellen an Tischlereimaschinen und Vorkehrungen zur Gefahrensicherung.
+
+- – Die Schülerinnen und Schüler kennen Anforderungen an NOT-AUS-Leinen, NOT-AUS-Schalter, Zweihandschaltungen sowie sicherheitstechnische Anforderungen an Bedienelemente, sowie Bremseinrichtungen.
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Arbeitsvorbereitung – Planung und Organisation
+
+- – Die Schülerinnen und Schüler können die Instrumente der computerunterstützten Planung von Produktionsabläufen und der computerunterstützten Erstellung von Fertigungs- sowie Kalkulationsunterlagen anwenden.
+
+Bereich Anlagenorientierte Fertigung (CNC)
+
+- – Die Schülerinnen und Schüler können Konstante und Variable in einer Datenstruktur mittels einer anlagenspezifischen Programmiersprache darstellen und ihre Befehlsstrukturen anwenden.
+
+Bereich Materialtechnologie
+
+- – Die Schülerinnen und Schüler können Materialien und Hilfsstoffe sowie deren Eigenschaften beurteilen und analysieren.
+
+Bautischlerei
+
+- – Die Schülerinnen und Schüler kennen die Konstruktion von Türen, Fenstern, Wand- und Deckenverkleidung sowie Holzfußböden.
+
+- – Die Schülerinnen und Schüler haben Grundkenntnisse über Konstruktion und Montage von Holzstiegen.
+
+### 6. Semester – Kompetenzmodul 6
+
+Bereich Arbeitsvorbereitung- Planung und Organisation
+
+- – Die Schülerinnen und Schüler können computerunterstützt Produktionsabläufe planen, nach handwerklichen, wirtschaftlichen und technischen Gesichtspunkten beurteilen und dokumentieren.
+
+Bereich Anlagenorientierte Fertigung (CNC)
+
+- – Die Schülerinnen und Schüler können zur produktionstechnischen Umsetzung CNC-Anlagen projektorientiert programmieren, eine Auswahl serieller Fertigungsverfahren treffen sowie Verfahrensparameter festlegen.
+
+Bereich Werkzeuge und Maschinen
+
+- – Die Schülerinnen und Schüler können Werkzeug- und Maschineneinsatz prozessbezogen anwenden und industrielle Fertigungskonzepte entwickeln.
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Bereich Arbeitsvorbereitung- Planung und Organisation
+
+- – Die Schülerinnen und Schüler können computerunterstützt Produktionsabläufe planen, nach handwerklichen, wirtschaftlichen und technischen Gesichtspunkten beurteilen und dokumentieren sowie alternative Fertigungskonzepte erarbeiten und die gewonnenen Datenstrukturen zur innerbetrieblichen Datenmigration aufbereiten.
+
+Bereich Anlagenorientierte Fertigung
+
+- – Die Schülerinnen und Schüler können die Auswahl serieller Fertigungsverfahren sowie deren Verfahrensparameter analysieren und Varianten erarbeiten.
+
+Bereich Ökologische Aspekte von Materialien und Arbeitsstoffen
+
+- – Die Schülerinnen und Schüler können Materialien, Halbfertig- und Fertigprodukte in einem ökologischen Zusammenhang bewerten und analysieren.
+
+### 8. Semester – Kompetenzmodul 8
+
+Bereich Materialtechnologie
+
+- – Die Schülerinnen und Schüler können Materialien, Hilfsstoffe und daraus entstehende Produkte sowie deren Eigenschaften ihrem Einsatz entsprechend optimieren und durch Modifikationen Verbesserungsmöglichkeiten erarbeiten.
+
+Bereich Werkzeuge und Maschinen
+
+- – Die Schülerinnen und Schüler können Werkzeug- und Maschineneinsatz prozessbezogen anwenden und industrielle Fertigungskonzepte entwickeln.
+
+Bereich Normen und Regelwerke, Qualitätsprüfung und -entwicklung
+
+- – Die Schülerinnen und Schüler können Methoden zur Qualitätsbestimmung und -sicherung anwenden und analysieren sowie Strategien zur Qualitätssteigerung entwickeln.
+
+## FACHZEICHNEN
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Die Absolventinnen und Absolventen haben ihre Individualität und Kreativität weiterentwickelt sowie ihren Selbstwert gefestigt.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Es ist insbesondere auf die Vermittlung einer gut fundierten Basisausbildung für den Lehrberuf Tischlerei Bedacht zu nehmen. Der gründlichen Erarbeitung in der notwendigen Beschränkung und der nachhaltigen Festigung grundlegender Fertigkeiten und Kenntnisse ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Die Kompetenzbereiche sind gegenstandsübergreifend aufgebaut, daher sind Teamabsprachen zwischen den Lehrerinnen und Lehrern erforderlich.
+
+Normen und Richtlinien im Gegenstand Fachzeichnen sind nicht gesondert zu unterrichten, sondern in die jeweilige Handlungssituation anwendungsbezogen zu integrieren.
+
+Mathematische Grundlagen sind in Zusammenhang mit den Handlungssituationen zu vermitteln.
+
+Eine detaillierte Rückmeldung über die im Gegenstand Fachzeichnen jeweiligen Lernfortschritte, über die aktuelle Ausprägung von Stärken und Schwächen sowie über die erreichte Leistung (erworbene Kompetenzen) ist wichtig und steht auch bei der Leistungsbeurteilung im Vordergrund. Klar definierte und transparente Bewertungskriterien sollen Anleitung zur Selbsteinschätzung bieten sowie Motivation, Ausdauer und Selbstvertrauen der Schülerinnen und Schüler positiv beeinflussen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 5. Klasse (1. und 2. Semester)
+
+Technisches Zeichnen nach Norm
+
+- – Die Schülerinnen und Schüler kennen die Ö-Norm A6210 und können die darin dargestellten Inhalte in Ihren Zeichnungen verwenden
+
+Holzverbindungen
+
+- – Die Schülerinnen und Schüler kennen die gängigsten Längsholz-, Rahmen-, und Kastenverbindungen und können diese in 3 Tafelprojektion zeichnerisch darstellen
+
+Normalrisse und Schnitte
+
+- – Die Schülerinnen und Schüler können die Begriffe Übersichtszeichnung, Schnittzeichnung und Detailzeichnung erklären und die Zusammenhänge zwischen diesen Zeichnungsarten herstellen.
+
+- – Die Schülerinnen und Schüler sind in der Lage, einfache Möbel (Stockerl) als Übersichtszeichnung Ö-Norm-gerecht darzustellen.
+
+- – Die Schülerinnen und Schüler sind in der Lage, einfache Möbel (Stockerl) als Schnittzeichnung (abgeleitet aus einer Übersichtszeichnung) ö-normgerecht darzustellen.
+
+- – Die Schülerinnen und Schüler sind in der Lage, sinnvolle Details aus einer Schnittzeichnung auszuwählen und als Detailzeichnung ö-normgerecht darzustellen.
+
+Möbelzeichnen
+
+- – Die Schülerinnen und Schüler sind in der Lage Möbelelemente, deren wahre Größe, aufgrund Ihrer Lage, nicht in einer der drei Ansichten einer Dreitafelprojektion ersichtlich ist, in ein der drei Hauptlagen zu drehen (traditioneller Schemel mit geschweiften, schrägen Fußteilen).
+
+- – Die Schülerinnen und Schüler können aus diesen, in Hauptlage gedrehten Ansichten, die verzerrten Ansichten in Grund-, Auf- oder Kreuzriss entwickeln.
+
+Möbelbauarten – Möbelarten
+
+- – Die Schülerinnen und Schüler kennen die vier gebräuchlichsten Möbelbauarten und sind in der Lage, diese zu beschreiben.
+
+- – Die Schülerinnen und Schüler können Möbel anhand derer konstruktiven Elemente einer Möbelbauart zuweisen.
+
+- – Die Schülerinnen und Schüler kennen die vorwiegenden Anwendungen für jede Möbelbauart.
+
+- – Die Schülerinnen und Schüler können Teile einer Fertigungszeichnung jede dieser Möbelbauarten als Skizze darstellen und erklären.
+
+- – Die Schülerinnen und Schüler können Möbel nach Kasten- und Gestellmöbel einteilen, und eine Möbelart entsprechend der Anforderungen an das Möbel auswählen.
+
+- – Die Schülerinnen und Schüler können Möbel nach deren Funktion (Aufbewahren, Sitzen/Ruhen, Arbeiten, ...) einteilen und kennen einige grundlegende Möbelmaße.
+
+Konstruktive Bestandteile eines Möbels
+
+- – Die Schülerinnen und Schüler kennen Sonderkonstruktionen von Möbeln wie Profilelemente, Sockelausschnitte, Kranz- oder Sockelprofile und können solche anhand ästhetischer Kriterien selbst entwickeln.
+
+- – Die Schülerinnen und Schüler kennen die Anatomie eines Möbels und können die Hauptteile von Möbelkorpussen kennen.
+
+- – Die Schülerinnen und Schüler kennen verschieden Möglichkeiten zur Gestaltung von Sockeln oder Fußgestellen.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Möglichkeiten zur konstruktiven Umsetzung von Rückwänden und können diese, anhand von Anforderungen an eine Rückwand auswählen.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Möglichkeiten zur konstruktiven Umsetzung von Fächern und können diese, anhand von Anforderungen an ein Fach auswählen.
+
+- – Die Schülerinnen und Schüler kennen Funktion und Konstruktionsmöglichkeiten von Drehtüren. Sie kennen allgemeine Regeln für Drehtüren und können Türen anhand der Bandseite und Aufgehrichtung fachlich unterscheiden.
+
+- – Die Schülerinnen und Schüler können Drehtüren nach ihrer Lage zum Korpus einteilen und entsprechend der Anforderungen an eine Drehtür auswählen. Zudem können sie entsprechende Bänder für diese Anschlagart auswählen.
+
+- – Die Schülerinnen und Schüler kennen verschieden Bänder für Drehtüren und diese als Skizze darstellen.
+
+- – Die Schülerinnen und Schüler kennen verschiedene Möglichkeiten für Mittelanschlüsse bei Möbeldoppeltüren.
+
+- – Die Schülerinnen und Schüler kennen die Anatomie von Schubladen und können die Einzelteile fachlich richtig bezeichnen.
+
+- – Die Schülerinnen und Schüler können Schuladen nach ihrer Lage zum Korpus einteilen und entsprechend der Anforderungen an eine Schublade auswählen.
+
+- – Die Schülerinnen und Schüler kennen Varianten verschiedener, konstruktiver Details von Schubladen und können diese als Skizze darstellen.
+
+- – Die Schülerinnen und Schüler kennen die Anatomie von Schubladenführungen, können die Einzelteile fachlich richtig bezeichnen und als Skizze darstellen.
+
+- – Die Schülerinnen und Schüler kennen Varianten von klassischen Schubladenführungen, und können diese als Skizze darstellen.
+
+- – Die Schülerinnen und Schüler kennen Varianten von mechanischen Schubladenführungen
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Konstruktive Bestandteile eines Möbels
+
+- – Die Schülerinnen und Schüler kennen Funktion und Konstruktionsmöglichkeiten von Klappen. Sie können Klappen anhand ihrer Öffnungsrichtung (stehend, hängend, liegend) und anhand ihrer Lage zum Korpus unterscheiden.
+
+- – Die Schülerinnen und Schüler können verschiedene Klappensituationen (stumpf auf- und einschlagend konstruktiv skizzieren.
+
+- – Die Schülerinnen und Schüler kennen Beschläge für Klappen wie Zapfenbänder, Klappenbänder, Klappen-stützen und -scheren sowie Beschläge die ein selbstständiges Aufgehen der Klappe verhindern und können diese als Skizze darstellen.
+
+- – Die Schülerinnen und Schüler kennen spezielle, mechanische Klappenbeschläge wie Hochklappe, Hochschwenkklappe, Hochfaltklappe und Hochliftklappe.
+
+- – Die Schülerinnen und Schüler kennen Funktion und Konstruktionsmöglichkeiten von Schiebetüren, sowie Ihren Vorteil gegenüber Drehtüren. Sie können Schiebetüren anhand Öffnungsrichtung (gleitend, hängend,) und anhand ihrer Lage zum Korpus unterscheiden.
+
+- – Die Schülerinnen und Schüler kenne konstruktive Besonderheiten von Schiebetüren und können Varianten von Schiebetürkonstruktionen als Skizze darstellen.
+
+- – Die Schülerinnen und Schüler kennen Funktion und Konstruktionsmöglichkeiten von Klappen. Sie können Klappen anhand Öffnungsrichtung (stehend, hängend, liegend) und anhand ihrer Lage zum Korpus unterscheiden.
+
+- – Die Schülerinnen und Schüler kennen Funktion und Konstruktionsmöglichkeiten von Rollläden. Sie können Klappen anhand ihrer Bewegungsrichtung (vertikal, horizontal) und anhand ihrer Lage zum Korpus unterscheiden.
+
+- – Die Schülerinnen und Schüler können konstruktive Details von Rollläden als Skizze darstellen.
+
+CAD-Grundlagen
+
+- – Die Schülerinnen und Schüler kennen die Grundfunktionen eines CAD-Programmes.
+
+- – Die Schülerinnen und Schüler können mithilfe des CAD-Programmes komplexe Möbel modellieren.
+
+- – Die Schülerinnen und Schüler können mithilfe des CAD-Programmes komplexe Möbel in Grund-, Auf- und Kreuzriss darstellen, bemaßen und als Entwurfszeichnung ausgeben.
+
+Möbelbeschläge
+
+- – Die Schülerinnen und Schüler kennen die Definition von „Möbelbeschlag“, kennen die Ö-Norm-konforme Darstellung von Möbelbeschlagssymbolen und können diese in ihren Skizzen und Zeichnungen anwenden.
+
+- – Die Schülerinnen und Schüler können Beschlagsarten nach Funktion unterscheiden. Die Schülerinnen und Schüler kennen Beschläge zum Öffnen von Schubladen und Möbeltüren wie Griffe und Knöpfe sowie grifflose Lösungen.
+
+- – Die Schülerinnen und Schüler kennen Beschläge für Drehtüren wie Bänder, Scharniere sowie deren Montage (Montagehilfen und Schablonen).
+
+- – Die Schülerinnen und Schüler kennen Beschläge für Schubladen, kennen deren Funktionen und Varianten und können diese nach Bedarf auswählen. Zudem kennen sie die Montage (Montagehilfen und Schablonen) von Auszügen.
+
+- – Die Schülerinnen und Schüler kennen Verbindungsbeschläge von Möbel.
+
+- – Die Schülerinnen und Schüler kennen Beschläge für Möbelschiebetüren und Klappen.
+
+- – Die Schülerinnen und Schüler kennen Beschläge zum Verschließen oder Zuhalten wie: Schlösser, Riegel, Schnapper.
+
+### 4. Semester – Kompetenzmodul 4
+
+Sonderkonstruktionen
+
+- – Die Schülerinnen und Schüler könne konstruktiv die Winkel und wahren Längen bestimmen von Trichter und Schrägem Tischfuß.
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Bereich Konstruktive Umsetzung
+
+- – Die Schülerinnen und Schüler können Konstruktionsvorschläge auf Grund gestalterischer Vorgaben erarbeiten, beurteilen und entwickeln.
+
+Bereich Innenraum- und Objektkonstruktionen
+
+- – Die Schülerinnen und Schüler können Aufgabenstellungen im Bereich des Innenausbaues sowie des Objektbaues mit geeigneten Materialien den Herstellungsabläufen entsprechend lösen, Konstruktionsweisen vergleichen und bewerten sowie eigenständig Lösungen entwickeln.
+
+Bereich Darstellen und Konstruieren
+
+- – Die Schülerinnen und Schüler können räumlich konstruktive Aufgabenstellungen erfassen, eine geeignete Bildannahme wählen und mit einem selbst gewählten Abbildungsverfahren darstellen.
+
+### 6. Semester – Kompetenzmodul 6
+
+Bereich Konstruktive Umsetzung
+
+- – Die Schülerinnen und Schüler können Konstruktionsvorschläge auf Grund gestalterischer Vorgaben erarbeiten, beurteilen und entwickeln.
+
+Bereich Innenraum-und Objektkonstruktionen
+
+- – Die Schülerinnen und Schüler können Aufgabenstellungen im Bereich des Innenausbaues sowie des Objektbaues mit geeigneten Materialien den Herstellungsabläufen entsprechend lösen, Konstruktionsweisen vergleichen, und bewerten sowie eigenständig Lösungen entwickeln.
+
+Bereich Visuelle Präsentation
+
+- – Die Schülerinnen und Schüler können Planungsaufgaben in Einzelschritte zerlegen und für deren normgemäße technische Darstellung geeignete computerunterstütze Methoden auswählen und anwenden.
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Konstruktive Umsetzung
+
+- – Die Schülerinnen und Schüler können Konstruktionsvorschläge auf Grund gestalterischer Vorgaben erarbeiten, beurteilen und entwickeln.
+
+Darstellen und Konstruieren
+
+- – Die Schülerinnen und Schüler können Darstellungsaufgaben mit geeigneten, selbst gewählten Abbildungsverfahren lösen.
+
+Visuelle Präsentation
+
+- – Die Schülerinnen und Schüler können geeignete Mittel für eine Präsentation erstellen.
+
+### 8. Semester – Kompetenzmodul 8
+
+Konstruktive Umsetzung
+
+- – Die Schülerinnen und Schüler können Konstruktionsvorschläge auf Grund gestalterischer Vorgaben erarbeiten, beurteilen und entwickeln.
+
+Darstellen und Konstruieren
+
+- – Die Schülerinnen und Schüler können das Ergebnis verschiedener Abbildungsverfahren und Darstellungstechniken in ihrer visuellen Wirkung bewerten und Verbesserungen erarbeiten.
+
+Visuelle Präsentation
+
+- – Die Schülerinnen und Schüler können Präsentationsmittel in ihrer visuellen Wirkung bewerten und Verbesserungen erarbeiten.
+
+## BETRIEBSWIRTSCHAFTSLEHRE
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Die Absolventinnen und Absolventen
+
+- – haben unternehmerisches Potenzial, Leistungsbereitschaft und Eigeninitiative entwickelt und können sich konstruktiv in ein Team einbringen,
+
+- – können sich mit sozialen, wirtschaftlichen und gesellschaftlichen Benachteiligungen kritisch auseinandersetzen sowie geschlechtersensibel agieren.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Die Unterrichtsplanung im Fach Betriebswirtschaftslehre ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurship-orientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+
+Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen betriebswirtschaftlichen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes Tischlerei und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
+
+Im Unterricht der Betriebswirtschaftslehre sind aktuelle Medien unter Berücksichtigung von Datensicherheit und Datenschutz einzusetzen. Die für den außerberuflichen und beruflichen Alltag notwendigen Schriftstücke und Berechnungen sind computergestützt anzufertigen. Die Möglichkeiten von EGovernment sind zu nutzen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Arbeits- und Sozialrecht
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Eckpunkte des Arbeitsvertrags- und Arbeitszeitrechts. Sie wissen über den Arbeitnehmerschutz Bescheid und über Schadenersatz im Arbeitsrecht.
+
+- – Sie sind in der Lage als Dienstnehmer oder Dienstgeber ein Arbeitsverhältnis zu beenden.
+
+- – Sie wissen über Kollektivverträge und Betriebsvereinbarung Bescheid und kennen die gesetzlichen und freiwilligen Interessensvertretungen. Sie können den Begriff der Sozialpartnerschaft erklären.
+
+- – Die Schülerinnen und Schüler verstehen das Sozialversicherungssystem und kennen die einzelnen Versicherungszweige (Arbeitslosen-, Kranken-, Unfall-, und Pensionsversicherung).
+
+Zivilrecht
+
+- – Die Schülerinnen und Schüler kennen den Unterschied zwischen natürlichen und juristischen Personen und wissen über Rechts-, Geschäfts- und Deliktsfähigkeit Bescheid.
+
+- – Die Schülerinnen und Schüler können den Unterschied zwischen Kauf-, Miet- und Leasingvertrag erklären sowie zwischen Unternehmenskauf und Privatkauf unterscheiden. Außerdem sind sie in der Lage, den Schriftverkehr im Rahmen von Kaufverträgen zu verfassen.
+
+- – Die Schülerinnen und Schüler können Wurzelmängel beschreiben, die zur Nichtigkeit eines Vertrags führen und kennen die wichtigsten Leistungsstörungen beim Vertragsabschluss.
+
+- – Die Schülerinnen und Schüler können die Voraussetzungen für den Abschluss und die Erfüllung eines Vertrages erläutern sowie Gewährleistungs-, Garantie- und Schadenersatzansprüche geltend machen.
+
+- – Weiters kennen die Schülerinnen und Schüler die wichtigsten Eckpunkte des Konsumentenschutzrechts.
+
+Volkswirtschaftslehre
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Wirtschaftssysteme und Marktformen.
+
+- – Sie können die einzelnen Produktionsfaktoren erklären.
+
+- – Sie können das Konzept von Angebot und Nachfrage am Markt erläutern (Marschall‘sches Kreuz, Marginalprinzipien).
+
+- – Sie können die Begriffe Geld und Währung definieren und kennen deren Funktion im Zusammenhang mit Inflation und Deflation.
+
+- – Sie können die Entstehung von Konjunkturzyklen erklären und verstehen die Bedeutungen von Budget und Leistungsbilanz.
+
+Betriebswirtschaftslehre
+
+- – Die Schülerinnen und Schüler können die wichtigsten Begriffe der Betriebswirtschaft erklären sowie die Aufgaben, Strukturen und die Teilbereiche eines Wirtschaftsbetriebes erläutern.
+
+- – Die Schülerinnen und Schüler können die wichtigsten Kostenbegriffe erklären, eine einfache Kostenstellenrechnung durchführen, mit vorgegebenen Daten Kalkulationen durchführen, Deckungsbeiträge ermitteln und beurteilen.
+
+### 8. Semester – Kompetenzmodul 8
+
+Unternehmens- und Gesellschaftsrecht
+
+- – Die Schülerinnen und Schüler können die verschiedenen Rechtsformen von Unternehmen und deren Organisation erläutern und sich Informationen aus dem Firmenbuch beschaffen.
+
+- – Sie können den Begriff der Firma definieren.
+
+- – Sie wissen über Handlungsvollmachten und Prokura Bescheid.
+
+- – Sie können die wesentlichen Bestimmungen des Gewerberechts und des Insolvenzrechts erläutern und im beruflichen Umfeld einsetzen.
+
+- – Sie kennen die wichtigsten Gesellschaftsformen und verstehen deren Vor- und Nachteile.
+
+Betriebswirtschaftslehre
+
+- – Sie können die verschiedenen Erscheinungsformen der Ertragsteuern erläutern, das System der Umsatzsteuer, der Personalnebenkosten und den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären.
+
+- – Die Schülerinnen und Schüler kennen die Möglichkeiten des Zahlungsverkehrs und können die Vor- und Nachteile von Eigen- und Fremdfinanzierung darstellen.
+
+- – Sie können verschiedene Kalkulationsverfahren und Preisfindungsstrategien erklären und anwenden.
+
+- – Die Schülerinnen und Schüler können einfache Organigramme und Abläufe in Unternehmen interpretieren, Ziele und Aufgaben der Logistik sowie Vertriebs- und Beschaffungsprozesse beschreiben.
+
+- – Die Schülerinnen und Schüler können eine Ablauf- und Aufbauorganisation planen und kennen unterschiedliche Organisationsformen.
+
+- – Sie kennen die unterschiedlichen Arten betrieblicher Kommunikation und können sie sinnvoll einsetzen.
+
+- – Sie kennen die Grundsätze des Rechnungswesens und einer ordnungsgemäßen Buchführung.
+
+- – Sie können das Einkommen mittels Ein- und Ausgabenrechnung bestimmen und verstehen die Grundsätze der doppelten Buchführung.
+
+Unternehmensgründung
+
+- – Die Schülerinnen und Schüler können Chancen und Risiken einer Unternehmensgründung abschätzen und kennen die wesentlichen notwendigen Schritte zur Gründung eines Unternehmens.
+
+- – Sie kennen die wichtigsten Faktoren der Standortentscheidung und die wichtigsten Finanzierungsformen.
+
+- – Sie kennen die Vor- und Nachteile des Erwerbs eines bestehenden Betriebes gegenüber einer Neugründung.
+
+## ee) GOLD- UND SILBERSCHMIED/IN UND JUWELIER/IN
+
+### WERKSTÄTTE Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Das Bildungsziel ist auf die Entwicklung einer umfassenden Handlungskompetenz sowohl im privaten, beruflichen als auch im gesellschaftlichen Leben ausgerichtet.
+
+Die Absolventinnen und Absolventen
+
+- – sind im Gegenstand Werkstätte zum selbstständigen, eigenverantwortlichen und lösungsorientierten Handeln motiviert und befähigt,
+
+- – sind fähig, berufsbezogene und gesundheitliche Belastungen zu erkennen und möglichen Fehlentwicklungen entgegenzuwirken.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Die Unterrichtsplanung (Vorbereitung) im Unterrichtsgegenstand Werkstätte erfordert von den Lehrerinnen und Lehrern die Konkretisierung des allgemeinen Bildungszieles sowie der Bildungs- und Lehraufgaben durch die Festlegung der Unterrichtsziele sowie der Methoden und Medien für den Unterricht.
+
+Die Unterrichtsplanung des fachpraktischen Unterrichts hat einerseits den Erfordernissen des Lehrplanes zu entsprechen und andererseits didaktisch angemessen auf die Fähigkeiten, Bedürfnisse und Interessen der Schülerinnen und Schüler sowie auf aktuelle Ereignisse und Berufsnotwendigkeiten zur Ablegung der praktischen Lehrabschlussprüfung einzugehen. Bei der Einschätzung der individuellen Lernfähigkeit von Schülerinnen und Schülern mit einer anderen Erstsprache ist immer eine etwaige Diskrepanz zwischen vorhandenen Möglichkeiten und tatsächlicher Ausdrucksfähigkeit zu berücksichtigen.
+
+Bei der qualitativen und quantitativen Aufbereitung der Lehrinhalte des Gegenstandes Werkstätte und der Festlegung der Unterrichtsmethoden ist vom Bildungsstand der Schülerinnen und Schüler sowie von deren Lebens- und Berufswelt auszugehen.
+
+Der fachpraktische Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforderungen der beruflichen Praxis und der Lehrabschlussprüfung zu orientieren. Bei der Unterrichtsgestaltung sind die Wissens-, Erkenntnis- und Anwendungsdimension sowie die personale und soziale Dimension zu berücksichtigen.
+
+Eine detaillierte Rückmeldung über die jeweiligen Lernfortschritte, über die aktuelle Ausprägung von Stärken und Schwächen sowie über die erreichte Leistung (erworbene Kompetenzen) ist wichtig und steht auch bei der Leistungsbeurteilung im Vordergrund. Klar definierte und transparente Bewertungskriterien sollen Anleitung zur Selbsteinschätzung bieten sowie Motivation, Ausdauer und Selbstvertrauen der Schülerinnen und Schüler positiv beeinflussen.
+
+Zur Leistungsfeststellung sollen praxis- und lebensnahe Aufgabenstellungen herangezogen werden, auf rein reproduzierendes Wissen ausgerichtete Leistungsfeststellungen sind zu vermeiden.
+
+Zum Zweck der koordinierten Unterrichtsarbeit und zur Vermeidung von Doppelgleisigkeiten hat die Abstimmung der Lehrerinnen und Lehrer untereinander zu erfolgen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 5. Klasse (1. und 2. Semester)
+
+Arbeitsregeln und Werkstättenordnung
+
+- – Die Schülerinnen und Schüler kennen die einschlägigen Sicherheitsvorschriften und sind in der Lage die Werkzeuge fachgerecht handzuhaben und korrekt zu pflegen.
+
+- – Die Schülerinnen und Schüler trennen korrekt alle anfallenden Abfälle und sind in der Lage bestimmte Stoffe korrekt zu recyceln.
+
+Trennende Techniken
+
+- – Die Schülerinnen und Schüler können Maße korrekt ablesen, anwenden und verwenden dazu die korrekten Hilfsmittel.
+
+- – Die Schülerinnen und Schüler beherrschen manuelles Bearbeiten von Werkstoffen wie Anreißen, Feilen, Sägen, Schneiden, Schaben, Schmirgeln, Bohren, Gewindeschneiden.
+
+Verformungstechniken
+
+- – Die Schülerinnen und Schüler beherrschen die verformenden Techniken Biegen, Walzen, Ziehen, Tiefen und Treiben grundlegend.
+
+Verbindungstechniken
+
+- – Die Schülerinnen und Schüler beherrschen grundlegende Löttechniken.
+
+Montieren
+
+- – Die Schülerinnen und Schüler beherrschen die Montage und die Gestaltung einfacher Objekte (z. B. Ringschiene mit Fassung).
+
+- – Die Schülerinnen und Schüler haben Kenntnis beim Auswählen und Vorbereiten von Werk- und Hilfsstoffen.
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Umformen
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die Umformungstechniken wie Schmelzen und Gießen.
+
+Verfomungstechniken
+
+- – Die Schülerinnen und Schüler beherrschen das Ziselieren und sind in der Lage komplexe Formen anzufertigen.
+
+Oberflächentechniken
+
+- – Die Schülerinnen und Schüler beherrschen die Oberflächentechniken Schleifen, Bürsten, Polieren sowie Mattieren und Sandstrahlen.
+
+Verbindungstechniken
+
+- – Die Schülerinnen und Schüler haben Kenntnis über einschlägig lösbare (wie Schraub-, Stift- und Nietverbindungen) und unlösbaren Verbindungen (wie Löten, Kleben, Punkt- und Laserschweißungen).
+
+### 4. Semester – Kompetenzmodul 4
+
+Montieren
+
+- – Die Schülerinnen und Schüler beherrschen die Grundlagen der Schließtechnik, das projektbezogene Montieren von Fassungen und das Herstellen von beweglichen Verbindungen (Scharnier- und Ösenverbindungen)
+
+Fassen
+
+- – Die Schülerinnen und Schüler haben Grundkenntnisse in der Anfertigung von Krappen- und Zargenfassungen und das Fassen von Steinen.
+
+Gießen
+
+- – Die Schülerinnen und Schüler können Gussmodelle anfertigen.
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Verbindende Techniken
+
+- – Die Schülerinnen und Schüler beherrschen die verbindenden Techniken Kleben, Nieten, Stiften und Schraubverbindungen.
+
+- – Die Schülerinnen und Schüler beherrschen das Schweißen (PUK) und fortgeschrittene Löttechniken.
+
+Spezielle Techniken
+
+- – Die Schülerinnen und Schüler haben Kenntnisse über verzierenden Oberflächentechniken z. B. Gravieren, Tauschieren und Filigran. Fassungstechniken, komplexere Sägetechniken
+
+- – Die Schülerinnen und Schüler können Funktionsteile wie Verschlüssen, Patente (Ohrring, Manschettenknöpfe) oder Broschierungen anfertigen
+
+### 6. Semester – Kompetenzmodul 6
+
+Trennende Techniken
+
+- – Die Schülerinnen und Schüler beherrschen die maschinelle Spantechnik, Bohren, Fräsen und Drehen.
+
+Spezielle Techniken
+
+- – Die Schülerinnen und Schüler haben Kenntnisse über Gusstechniken, verzierenden und veredelnde Oberflächentechniken wie zB. Emaillieren, Mokume Gane, gravieren, granulieren, ziselieren,...
+
+Modellieren
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die Erstellung von Wachsmodellen, Folien- und Abformtechniken.
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die Herstellung von beweglichen Verbindungen (Scharnier- und Ösenverbindungen).
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Maschinelle Fertigung von Schmuckstücken
+
+- – Die Schülerinnen und Schüler erstellen aus 3D-Modellen unter Verwendung moderner CAM-Techniken (Stereolithographie, 3D-Druck) Gußformen.
+
+Montieren
+
+- – Die Schülerinnen und Schüler beherrschen das Montieren von komplexen Fassungen und Aufbauten.
+
+- – Die Schülerinnen und Schüler haben Kenntnisse über komplexe Fasstechniken.
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die Herstellung von Hilfsvorrichtungen und einfachen Werkzeugen und Wärmebehandlungen wie Härten und Anlassen
+
+### 8. Semester – Kompetenzmodul 8
+
+Montieren
+
+- – Die Schülerinnen und Schüler perfektionieren ihre Ausführung von unterschiedlichen Formgebungs- und Montagetechniken.
+
+Servicearbeiten
+
+- – Die Schülerinnen und Schüler sind in der Lage Reparaturen, Umarbeitungen, Ringweitenänderungen, durchzuführen.
+
+## FACHKUNDE
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Die Absolventinnen und Absolventen
+
+- – können unter Einsatz ihrer Fach- und Methodenkompetenz sowie ihrer sozialen und personalen Kompetenz berufliche und außerberufliche Herausforderungen bewältigen,
+
+- – haben Lerntechniken und Lernstrategien weiterentwickelt und können diese für das lebenslange Lernen einsetzen,
+
+- – kennen die Bedeutung eines wertschätzenden Umgangs mit ihrer Umwelt, sind sich ihrer sozialen Verantwortung bewusst und verfügen über entsprechende Handlungskompetenz.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Es ist im Unterrichtsfach Fachkunde insbesondere auf die Vermittlung einer gut fundierten Basisausbildung für den Lehrberuf Gold- und Silberschmied/in und Juwelier/in sowie zur Vorbereitung des Fachgespräches bei der Lehrabschlussprüfung Bedacht zu nehmen. Der gründlichen Erarbeitung in der notwendigen Beschränkung und der nachhaltigen Festigung grundlegender Fertigkeiten und Kenntnisse ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Die Kompetenzbereiche sind gegenstandsübergreifend aufgebaut, daher sind Teamabsprachen zwischen den Lehrerinnen und Lehrern erforderlich.
+
+Normen und Richtlinien sind nicht gesondert zu unterrichten, sondern in die jeweilige Handlungssituation anwendungsbezogen zu integrieren.
+
+Im Unterricht im Gegenstand Fachkunde und insbesondere bei Präsentationen durch Schülerinnen und Schüler ist auf die adäquate Verwendung von Fachbegriffen zu achten.
+
+Produktorientierte Arbeitsformen mit schriftlicher oder dokumentierender Komponente – wie zB Portfolio-Präsentationen oder Projektarbeiten – sind für die Entwicklung der personalen Kompetenz sowie zur Förderung der Fähigkeit zur Selbsteinschätzung geeignet. Die Anwendung elektronischer Medien im Unterricht wird ausdrücklich empfohlen.
+
+Bei der Unterrichtsplanung für den Gegenstand Fachkunde und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
+
+Bei der Gestaltung von schriftlichen Überprüfungen und Schularbeiten im Gegenstand Fachkunde ist zu berücksichtigen, dass das Lösen anwendungsbezogener Aufgabenstellungen mehr Zeit erfordert. Dem Berufsleben entsprechend empfiehlt es sich, Unterlagen, Nachschlagewerke und technische Hilfsmittel auch bei der Leistungsfeststellung zuzulassen.
+
+Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 5. Klasse (1. und 2. Semester)
+
+Prüfen, Messen und Rechnen
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Maßeinheiten, die in der Gold- und Silberschmiede zum Einsatz kommen und können zwischen unterschiedlichen Einheiten umrechnen. Sie können Messgeräte wie z. B. eine Schublehre bedienen.
+
+Trennende Techniken
+
+- – Die Schülerinnen und Schüler sind in der Lage, die fachspezifischen Werkzeuge (z. B. Keil, Sägen, Feilen) korrekt zu benennen und sind in der Lage, diese korrekt und sicher zu benutzen.
+
+Verbindende Techniken
+
+- – Die Schülerinnen und Schüler kennen die unterschiedlichen Techniken des Lötens und Schweißens, die korrekte Verwendung der einzelnen Lote und Hilfsmittel, die Gefahren und korrekte Handhabung der Geräte.
+
+Grundlagen Edelsteinkunde
+
+- – Die Schülerinnen und Schüler beherrschen gemmologische Grundbegriffe (z. B. Farb und-Lichteffekte, Definition von Edel- und Schmucksteinen und Synthesen) und können Edelsteine korrekt unter Benutzung von Fachvokabular beschreiben. Sie verstehen den Entstehungsprozess von Edelsteinen und kennen die wichtigsten Lagerstätten.
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten handelsüblichen Informationen über die Diamant-, Korund- und Beryll Gruppe.
+
+Umformen
+
+- – Die Schülerinnen und Schüler sind in der Lage, die fachspezifischen umformenden Techniken (z. B. Schmieden, Hämmern, Biegen, Walzen) korrekt zu benennen und sind in der Lage, diese korrekt und sicher anzuwenden.
+
+Naturwissenschaftliche Und Metallurgische Grundlagen
+
+- – Die Schülerinnen und Schüler verstehen den für die Gold- und Silberschmiede relevanten Teile des Periodensystems der Elemente, den Atomaufbau und den Aufbau der Metalle.
+
+- – Die Schülerinnen und Schüler sind in der Lage über die in der Gold- und Silberschmiede verwendeten Edelmetalle kompetent Auskunft zu geben.
+
+Edelsteinkunde
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten handelsüblichen Informationen über Chrysoberyll Gruppe, Spinell, Topas, Granat Gruppe, Zirkon und Turmalin Gruppe.
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Metalle
+
+- – Die Schülerinnen und Schüler sind in der Lage über die in der Gold- und Silberschmiede verwendeten edlen und unedlen Metalle und deren Legierungen kompetent Auskunft zu geben.
+
+- – Sie kennen die Bestandteile einer Legierung und können die benötigten Gewichte berechnen.
+
+Urformen
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Grundlagen alter und neuer Gusstechniken (z. B. Wachsausschmelzverfahren), die dazu benötigten Hilfsmittel und den korrekten Ablauf des Gießens und Schmelzens.
+
+Verbindende Techniken
+
+- – Die Schülerinnen und Schüler kennen die unterschiedlichen einschlägigen lösbaren (wie Schraub-, Stift- und Nietverbindungen) und unlösbaren Verbindungen (wie Löten, Kleben, Punkt- und Laserschweißen).
+
+Chemikalien und Hilfsstoffe
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die berufsspezifischen Hilfsstoffe und Säuren, Basen, Salze, Kitte und Kleber. Deren sicheren Umgang, Handhabung, Lagerung (Sicherheitsdatenblätter) und Anwendungsgebiete z. B.Galvanik
+
+Edelsteinkunde
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten handelsüblichen Informationen über Spodumen-Gruppe, Quarz-Gruppe, Opal, Jade-Gruppe, Peridot und Zoisit-Gruppe.
+
+### 4. Semester – Kompetenzmodul 4
+
+Urformen und Umformen
+
+- – Die Schülerinnen und Schüler kennen moderne Guss- und Verfahrenstechniken (z. B. 3D-Druck). Sie können über die Techniken Prägen, Stanzen und Tiefziehen, sowie deren Vor- und Nachteile Auskunft geben.
+
+Fassen
+
+- – Die Schülerinnen und Schüler können die unterschiedlichen Arten von Krappen- und Zargenfassungen beschreiben.
+
+Oberflächen
+
+- – Die Schülerinnen und Schüler kennen die unterschiedlichen Techniken der Oberflächengestaltung von Metallen (Schleifen und Polieren).
+
+Berufsspezifischen Mathematik
+
+- – Die Schülerinnen und Schüler kennen die berufsspezifischen Legierungsberechnungen, Auf-, Ab- und Umlegierungsberechnungen.
+
+Edelsteinkunde
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten handelsüblichen Edel- und Schmucksteine, z.B Feldspat Gruppe, Hämatit, Pyrit, Rhodochrosit, Rhodonit, Türkis, Lapis Lazuli, Sodalith, Azurit und Malachit.
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die unterschiedlichen handelsüblichen Behandlungsmethoden von Edel- und Schmucksteinen. Sie kennen die handelsüblichen Synthesen und Imitationen.
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Spezielle Techniken
+
+- – Die Schülerinnen und Schüler kennen die unterschiedlichen alten und neuen Techniken des Goldschmiedehandwerks wie Granulieren, Filigrantechnik, Gravieren und Tauschieren.
+
+Bewegliche Verbindungen
+
+- – Die Schüler kennen die unterschiedlichen Techniken zur Anfertigung von Schlössern, Patenten und Broschierungen.
+
+- – Kenntnis der gesetzlichen Bestimmungen über Edelmetalle wie zB Punzierungsgesetz.
+
+Edelsteinkunde
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten handelsüblichen Informationen über organische Materialien wie Perlen, Korallen, Bernstein, Elfenbein, Grandeln, Hölzer.
+
+### 6. Semester – Kompetenzmodul 6
+
+Spezielle Techniken
+
+- – Die Schülerinnen und Schüler kennen die unterschiedlichen alten und neuen Techniken des Goldschmiedehandwerks wie z. B. Emaillieren, Granulieren, Niello, Gravurtechniken, Mokume Gane.
+
+- – Sie kennen weitere maschinelle Techniken wie Bohren, Drehen, Drücken und Fassungstechniken.
+
+Oberflächen
+
+- – Die Schülerinnen und Schüler kennen und erkennen die unterschiedlichen mechanischen und chemischen Techniken der farbigen Gestaltungsmöglichkeiten von Oberflächen. Die Schülerinnen und Schüler haben Kenntnis über die Gefahren bei der Anwendung dieser Techniken.
+
+Projektbezogenes planen von Schmuckstücken
+
+- – Materialliste erstellen, Gewichtsberechnungen, Legierungsberechnungen Planung und Einkauf.
+
+Stilkunde
+
+- – Die Schülerinnen und Schüler erhalten eine Einführung über die Stilmittel von Schmuck und Geräten von der Antike bis zur Gegenwart.
+
+Edelsteinkunde
+
+- – Die Schülerinnen und Schüler sind sich der Problematik des Artenschutzes im Zusammenhang mit organischen Materialien bewusst.
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die Herstellung von Synthesen und die Grundlagen der Edelstein Untersuchung.
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Prüfen
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Methoden zur Überprüfung der Echtheit von Edelmetallen (z. B. Strichprobe, Kupellation, Röntgenfluoreszenzanalyse). Im Sinne der Nachhaltigkeit wissen sie über das Recycling der bei der Herstellung von Schmuckstücken entstehenden Edelmetall Abfällen Bescheid (z. B. Gekrätz-Recycling).
+
+Metalle
+
+- – Die Schülerinnen und Schüler können über altes und aktuelles Punzierung Recht Auskunft erteilen. Sie erkennen alte und neue österreichische Punzen.
+
+- – Die Schülerinnen und Schüler können weiterführende Legierungsrechnungen wie z. B. das Auf- und Ablegieren durchführen, Volumen- und Gewichtsberechnung
+
+Edelsteinkunde
+
+- – Die Schülerinnen und Schüler kennen aufwändigere Methoden der Edelstein Untersuchung
+
+- – Die Schülerinnen und Schüler haben Kenntnis über die wichtigsten handelsüblichen Edel-und Schmucksteinsteinraritäten.
+
+- – Die Schülerinnen und Schüler können einfache Untersuchungen über die Echtheit von Edelsteinen praktisch durchführen.
+
+Projektmanagement
+
+- – Die Schülerinnen und Schüler können Projekte präsentieren.
+
+- – Die Schülerinnen und Schüler können einen realistischen Zeitplan für ein Projekt aufstellen.
+
+- – Die Schülerinnen und Schüler können potenzielle Risiken abschätzen.
+
+- – Die Schülerinnen und Schüler können die Kosten (Material- und Arbeitskosten) kalkulieren.
+
+### 8. Semester – Kompetenzmodul 8
+
+Metalle
+
+- – Die Schülerinnen und Schüler kennen die rechtlichen Grundlagen bez. des Punzierungsrecht im Falle der selbständigen Ausführung des Berufs der Gold- und Silberschmiede.
+
+- – Die Schülerinnen und Schüler können die Gewichte von Schmuckstücken berechnen und als Basis zur Kostenkalkulation verwenden.
+
+Reparaturen
+
+- – Die Schülerinnen und Schüler können die Machbarkeit der Reparatur von Schmuckstücken beurteilen und den Kostenaufwand abschätzen
+
+Stilkunde
+
+- – Die Schülerinnen und Schüler erhalten einen vertiefenden Überblick über die Stilmittel von Schmuck und Geräten von der Antike bis zur Gegenwart
+
+- – Die Schülerinnen und Schüler kennen Grundbegriffe der Heraldik und Numismatik.
+
+Edelsteinkunde
+
+- – Die Schülerinnen und Schüler kennen Richtlinien, Zertifikate, internationale Organisationen und Ausbildungen im Zusammenhang mit Edelsteinen.
+
+## FACHZEICHNEN
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Die Absolventinnen und Absolventen haben ihre Individualität und Kreativität weiterentwickelt sowie ihren Selbstwert gefestigt.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Es ist insbesondere auf die Vermittlung einer gut fundierten Basisausbildung für den Lehrberuf Gold- und Silberschmied/in und Juwelier/in Bedacht zu nehmen. Der gründlichen Erarbeitung in der notwendigen Beschränkung und der nachhaltigen Festigung grundlegender Fertigkeiten und Kenntnisse ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Die Kompetenzbereiche sind gegenstandsübergreifend aufgebaut, daher sind Teamabsprachen zwischen den Lehrerinnen und Lehrern erforderlich.
+
+Normen und Richtlinien im Gegenstand Fachzeichnen sind nicht gesondert zu unterrichten, sondern in die jeweilige Handlungssituation anwendungsbezogen zu integrieren.
+
+Mathematische Grundlagen sind in Zusammenhang mit den Handlungssituationen zu vermitteln.
+
+Eine detaillierte Rückmeldung über die im Gegenstand Fachzeichnen jeweiligen Lernfortschritte, über die aktuelle Ausprägung von Stärken und Schwächen sowie über die erreichte Leistung (erworbene Kompetenzen) ist wichtig und steht auch bei der Leistungsbeurteilung im Vordergrund. Klar definierte und transparente Bewertungskriterien sollen Anleitung zur Selbsteinschätzung bieten sowie Motivation, Ausdauer und Selbstvertrauen der Schülerinnen und Schüler positiv beeinflussen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 5. Klasse (1. und 2. Semester)
+
+Körper
+
+- – Die Schülerinnen und Schüler können grundlegende Körper (Quader, Pyramide, Zylinder, Kugel) in perspektivisch zeichnen und schattieren.
+
+Entwürfe für Schmuckstücke
+
+- – Die Schülerinnen und Schüler können einfache Schmuckstücke aus grundlegenden Elementen zusammensetzen, zeichnen und schattieren.
+
+Oberflächen und Materialien
+
+- – Die Schülerinnen und Schüler können unterschiedliche Oberflächen und Materialien von Schmuckstücken darstellen.
+
+Technische Zeichnungen
+
+- – Die Schülerinnen und Schüler sind in der Lage händisch technische Zeichnungen zu erstellen.
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Schmuckzeichnungen
+
+- – Die Schülerinnen und Schüler können Schmuckstücke mit Edelsteinen (z. B. Ring, Brosche) in Perspektive zeichnen und schattieren.
+
+Technische Zeichnungen
+
+- – Die Schülerinnen und Schüler sind in der Lage mittels CAD einfache technische Zeichnungen zu erstellen.
+
+### 4. Semester – Kompetenzmodul 4
+
+Schmuckzeichnungen/Technische Zeichnungen
+
+- – Die Schülerinnen und Schüler haben Grundkenntnisse des rechnergestützten Konstruierens und Zeichnens (CAD, CAM).
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Schmuckzeichnungen
+
+- – Die Schülerinnen und Schüler können projektbezogen Broschen, Anhänger und Colliers designen und sowohl händisch zeichnen als auch mittels CAD konstruieren.
+
+Technische Zeichnungen
+
+- – Die Schülerinnen und Schüler können präzise technische Zeichnungen per Hand und mittels CAD erstellen.
+
+### 6. Semester – Kompetenzmodul 6
+
+Schmuckzeichnungen
+
+- – Die Schülerinnen und Schüler können projektbezogen Broschen, Anhänger und Colliers designen und sowohl händisch zeichnen als auch mittels CAD konstruieren und die designten Modelle rendern.
+
+Technische Zeichnungen
+
+- – Die Schülerinnen und Schüler können aufwändige technische Zeichnungen lesen und per Hand und mittels CAD erstellen.
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Schmuckzeichnungen
+
+- – Die Schülerinnen und Schüler erstellen projektbezogene Schmuckzeichnungen per Hand und mittels CAD.
+
+Technische Zeichnungen
+
+- – Die Schülerinnen und Schüler erstellen projektbezogene technische Zeichnungen per Hand und mittels CAD, sowie 3D-Modelle von Gußformen.
+
+- – Die Schülerinnen und Schüler können technische Zeichnungen lesen.
+
+### 8. Semester – Kompetenzmodul 8
+
+Schmuckfotografie
+
+- – Die Schülerinnen und Schüler beherrschen die Grundlagen der Schmuckfotografie.
+
+- – Präsentation von Schmuckstücken
+
+- – Die Schülerinnen und Schüler sind in der Lage Schmuckstücke und Projekte professionell zu präsentieren.
+
+- – Die Schülerinnen und Schüler können Edelsteine unterschiedlicher Schliffarten und Perlen zeichnen und schattieren.
+
+## BETRIEBSWIRTSCHAFTSLEHRE
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Die Absolventinnen und Absolventen
+
+- – haben unternehmerisches Potenzial, Leistungsbereitschaft und Eigeninitiative entwickelt und können sich konstruktiv in ein Team einbringen,
+
+- – können sich mit sozialen, wirtschaftlichen und gesellschaftlichen Benachteiligungen kritisch auseinandersetzen sowie geschlechtersensibel agieren.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Die Unterrichtsplanung im Fach Betriebswirtschaftslehre ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurship-orientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+
+Der betriebswirtschaftliche Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen betriebswirtschaftlichen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes Tischlerei und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
+
+Im Unterricht der Betriebswirtschaftslehre sind aktuelle Medien unter Berücksichtigung von Datensicherheit und Datenschutz einzusetzen. Die für den außerberuflichen und beruflichen Alltag notwendigen Schriftstücke und Berechnungen sind computergestützt anzufertigen. Die Möglichkeiten von EGovernment sind zu nutzen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Arbeits- und Sozialrecht
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Eckpunkte des Arbeitsvertrags- und Arbeitszeitrechts. Sie wissen über den Arbeitnehmerschutz Bescheid und über Schadenersatz im Arbeitsrecht.
+
+- – Sie sind in der Lage als Dienstnehmer oder Dienstgeber ein Arbeitsverhältnis zu beenden.
+
+- – Sie wissen über Kollektivverträge und Betriebsvereinbarung Bescheid und kennen die gesetzlichen und freiwilligen Interessensvertretungen. Sie können den Begriff der Sozialpartnerschaft erklären.
+
+- – Die Schülerinnen und Schüler verstehen das Sozialversicherungssystem und kennen die einzelnen Versicherungszweige (Arbeitslosen-, Kranken-, Unfall-, und Pensionsversicherung).
+
+Zivilrecht
+
+- – Die Schülerinnen und Schüler kennen den Unterschied zwischen natürlichen und juristischen Personen und wissen über Rechts-, Geschäfts- und Deliktsfähigkeit Bescheid.
+
+- – Die Schülerinnen und Schüler können den Unterschied zwischen Kauf-, Miet- und Leasingvertrag erklären sowie zwischen Unternehmenskauf und Privatkauf unterscheiden. Außerdem sind sie in der Lage, den Schriftverkehr im Rahmen von Kaufverträgen zu verfassen.
+
+- – Die Schülerinnen und Schüler können Wurzelmängel beschreiben, die zur Nichtigkeit eines Vertrags führen und kennen die wichtigsten Leistungsstörungen beim Vertragsabschluss.
+
+- – Die Schülerinnen und Schüler können die Voraussetzungen für den Abschluss und die Erfüllung eines Vertrages erläutern sowie Gewährleistungs-, Garantie- und Schadenersatzansprüche geltend machen.
+
+- – Weiters kennen die Schülerinnen und Schüler die wichtigsten Eckpunkte des Konsumentenschutzrechts.
+
+Volkswirtschaftslehre
+
+- – Die Schülerinnen und Schüler kennen die wichtigsten Wirtschaftssysteme und Marktformen.
+
+- – Sie können die einzelnen Produktionsfaktoren erklären.
+
+- – Sie können das Konzept von Angebot und Nachfrage am Markt erläutern (Marschall‘sches Kreuz, Marginalprinzipien).
+
+- – Sie können die Begriffe Geld und Währung definieren und kennen deren Funktion im Zusammenhang mit Inflation und Deflation.
+
+- – Sie können die Entstehung von Konjunkturzyklen erklären und verstehen die Bedeutungen von Budget und Leistungsbilanz.
+
+Betriebswirtschaftslehre
+
+- – Die Schülerinnen und Schüler können die wichtigsten Begriffe der Betriebswirtschaft erklären sowie die Aufgaben, Strukturen und die Teilbereiche eines Wirtschaftsbetriebes erläutern.
+
+- – Die Schülerinnen und Schüler können die wichtigsten Kostenbegriffe erklären, eine einfache Kostenstellenrechnung durchführen, mit vorgegebenen Daten Kalkulationen durchführen, Deckungsbeiträge ermitteln und beurteilen.
+
+### 8. Semester – Kompetenzmodul 8
+
+Unternehmens- und Gesellschaftsrecht
+
+- – Die Schülerinnen und Schüler können die verschiedenen Rechtsformen von Unternehmen und deren Organisation erläutern und sich Informationen aus dem Firmenbuch beschaffen.
+
+- – Sie können den Begriff der Firma definieren.
+
+- – Sie wissen über Handlungsvollmachten und Prokura Bescheid.
+
+- – Sie können die wesentlichen Bestimmungen des Gewerberechts und des Insolvenzrechts erläutern und im beruflichen Umfeld einsetzen.
+
+- – Sie kennen die wichtigsten Gesellschaftsformen und verstehen deren Vor- und Nachteile.
+
+Betriebswirtschaftslehre
+
+- – Sie können die verschiedenen Erscheinungsformen der Ertragsteuern erläutern, das System der Umsatzsteuer, der Personalnebenkosten und den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären.
+
+- – Die Schülerinnen und Schüler kennen die Möglichkeiten des Zahlungsverkehrs und können die Vor- und Nachteile von Eigen- und Fremdfinanzierung darstellen.
+
+- – Sie können verschiedene Kalkulationsverfahren und Preisfindungsstrategien erklären und anwenden.
+
+- – Die Schülerinnen und Schüler können einfache Organigramme und Abläufe in Unternehmen interpretieren, Ziele und Aufgaben der Logistik sowie Vertriebs- und Beschaffungsprozesse beschreiben.
+
+- – Die Schülerinnen und Schüler können eine Ablauf- und Aufbauorganisation planen und kennen unterschiedliche Organisationsformen.
+
+- – Sie kennen die unterschiedlichen Arten betrieblicher Kommunikation und können sie sinnvoll einsetzen.
+
+- – Sie kennen die Grundsätze des Rechnungswesens und einer ordnungsgemäßen Buchführung.
+
+- – Sie können das Einkommen mittels Ein- und Ausgabenrechnung bestimmen und verstehen die Grundsätze der doppelten Buchführung.
+
+Unternehmensgründung
+
+- – Die Schülerinnen und Schüler können Chancen und Risiken einer Unternehmensgründung abschätzen und kennen die wesentlichen notwendigen Schritte zur Gründung eines Unternehmens.
+
+- – Sie kennen die wichtigsten Faktoren der Standortentscheidung und die wichtigsten Finanzierungsformen.
+
+- – Sie kennen die Vor- und Nachteile des Erwerbs eines bestehenden Betriebes gegenüber einer Neugründung.
+
+## ff) METALLTECHNIK MIT SPEZIALMODUL
+
+Die Festlegung der Bildungs- und Lehraufgaben, der Didaktischen Grundsätze sowie des Lehrstoffes hat schulautonom unter Berücksichtigung der Zulassungsvoraussetzungen gemäß Berufsausbildungsgesetz zu erfolgen.
+
+## gg) MECHATRONIK MIT SPEZIALMODUL
+
+Die Festlegung der Bildungs- und Lehraufgaben, der Didaktischen Grundsätze sowie des Lehrstoffes hat schulautonom unter Berücksichtigung der Zulassungsvoraussetzungen gemäß Berufsausbildungsgesetz zu erfolgen.

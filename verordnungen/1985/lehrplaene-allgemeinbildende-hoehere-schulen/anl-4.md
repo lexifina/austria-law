@@ -464,13 +464,13 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Latein / Zweite lebende Fremdsprache 3 4 | mindestens 24 | (I) |
 
-| Geschichte und Sozialkunde/Politische Bildung | mindestens 8 | III |
+| Geschichte und Politische Bildung | mindestens 8 | III |
 
-| Geographie und Wirtschaftskunde | mindestens 7 | (III) |
+| Geographie und wirtschaftliche Bildung | mindestens 7 | (III) |
 
 | Mathematik | mindestens 26 | (II) |
 
-| Biologie und Umweltkunde | mindestens 7 | III |
+| Biologie und Umweltbildung | mindestens 7 | III |
 
 | Chemie | mindestens 5 | (III) |
 
@@ -480,9 +480,9 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung 4 | mindestens 5 | (IVa) |
+| Musik 4 | mindestens 5 | (IVa) |
 
-| Bildnerische Erziehung 4 | (IVa) |
+| Kunst und Gestaltung 4 | (IVa) |
 
 | Summe der Pflichtgegenstände | 157 |
 
@@ -504,13 +504,13 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Latein / Zweite lebende Fremdsprache 3 4 | - | 4 | 3 | 4 | 3 | 4 | 4 | 4 | 26 | (I) |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
+| Geschichte und Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
 
-| Geographie und Wirtschaftskunde | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
+| Geographie und wirtschaftliche Bildung | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
 
 | Mathematik | 4 | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 28 | (II) |
 
-| Biologie und Umweltkunde | - | - | 4 | 4 | - | - | - | - | 8 | III |
+| Biologie und Umweltbildung | - | - | 4 | 4 | - | - | - | - | 8 | III |
 
 | Chemie | - | - | - | 3 | 3 | - | - | - | 6 | (III) |
 
@@ -520,9 +520,9 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik | 2 | - | - | - | - | - | - | - | 2 | II |
 
-| Musikerziehung4 | - | - | - | - | - | - | 3 | 3 | (IVa) |
+| Musik4 | - | - | - | - | - | - | 3 | 3 | (IVa) |
 
-| Bildnerische Erziehung4 | - | - | - | - | - | - | 3 | - | 3 | (IVa) |
+| Kunst und Gestaltung4 | - | - | - | - | - | - | 3 | - | 3 | (IVa) |
 
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
 
@@ -540,15 +540,15 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Latein/Zweite lebende Fremdsprache | mindestens 16 | (I) |
 
-| Geschichte und Sozialkunde/Politische Bildung | mindestens 8 | III |
+| Geschichte und Politische Bildung | mindestens 8 | III |
 
-| Geographie und Wirtschaftskunde | mindestens 7 | (III) |
+| Geographie und wirtschaftliche Bildung | mindestens 7 | (III) |
 
 | Mathematik4 | mindestens 29 | (II) |
 
 | Darstellende Geometrie4 | mindestens 8 | (II) |
 
-| Biologie und Umweltkunde | mindestens 7 | III |
+| Biologie und Umweltbildung | mindestens 7 | III |
 
 | Chemie | mindestens 5 | (III) |
 
@@ -558,9 +558,9 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img1is.png | mindestens 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img1is.png | mindestens 2 | (IVa) |
 
-| Bildnerische Erziehung5 | (IVa) |
+| Kunst und Gestaltung5 | (IVa) |
 
 | Summe der Pflichtgegenstände | 157 |
 
@@ -582,15 +582,15 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Latein / Zweite lebende Fremdsprache | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
+| Geschichte und Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
 
-| Geographie und Wirtschaftskunde | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
+| Geographie und wirtschaftliche Bildung | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
 
 | Mathematik4 | 4 | 3 | 3 | 3 | 3 | 4 | 6 | 5 | 31 | (II) |
 
 | Darstellende Geometrie4 | - | - | - | - | - | - | 5 | 4 | 9 | (II) |
 
-| Biologie und Umweltkunde | - | - | 4 | 4 | - | - | - | - | 8 | III |
+| Biologie und Umweltbildung | - | - | 4 | 4 | - | - | - | - | 8 | III |
 
 | Chemie | - | - | - | 3 | 3 | - | - | - | 6 | (III) |
 
@@ -600,9 +600,9 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik | 2 | - | - | - | - | - | - | - | 2 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img2is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img2is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
-| Bildnerische Erziehung5 | (IVa) |
+| Kunst und Gestaltung5 | (IVa) |
 
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
 
@@ -620,13 +620,13 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Latein/Zweite lebende Fremdsprache | mindestens 16 | (I) |
 
-| Geschichte und Sozialkunde/Politische Bildung | mindestens 8 | III |
+| Geschichte und Politische Bildung | mindestens 8 | III |
 
-| Geographie und Wirtschaftskunde | mindestens 7 | (III) |
+| Geographie und wirtschaftliche Bildung | mindestens 7 | (III) |
 
 | Mathematik | mindestens 26 | (II) |
 
-| Biologie und Umweltkunde | mindestens 7 | III |
+| Biologie und Umweltbildung | mindestens 7 | III |
 
 | Chemie | mindestens 5 | (III) |
 
@@ -636,9 +636,9 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik4 | mindestens 8 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img3is.png | mindestens 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img3is.png | mindestens 2 | (IVa) |
 
-| Bildnerische Erziehung5 | (IVa) |
+| Kunst und Gestaltung5 | (IVa) |
 
 | Ökonomie4 | mindestens 5 | III |
 
@@ -662,13 +662,13 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Latein / Zweite lebende Fremdsprache | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
+| Geschichte und Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
 
-| Geographie und Wirtschaftskunde | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
+| Geographie und wirtschaftliche Bildung | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
 
 | Mathematik | 4 | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 28 | (II) |
 
-| Biologie und Umweltkunde | - | - | 4 | 4 | - | - | - | - | 8 | III |
+| Biologie und Umweltbildung | - | - | 4 | 4 | - | - | - | - | 8 | III |
 
 | Chemie | - | - | - | 3 | 3 | - | - | - | 6 | (III) |
 
@@ -678,13 +678,15 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik4 | 2 | - | - | - | - | - | 3 | 3 | 8 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img4is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img4is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
-| Bildnerische Erziehung5 | (IVa) |
+| Kunst und Gestaltung5 | (IVa) |
 
 | Ökonomie4 | - | - | - | - | - | - | 4 | 2 | 6 | III |
 
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
+
+______________________
 
 1 Diese Stundentafel gilt auch für den Fernunterricht. Wird der Unterricht als Fernunterricht gestaltet, so ist das Verhältnis von Sozialphase und Individualphase so einzurichten, dass die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
 
@@ -2214,11 +2216,11 @@ Mythos und Rezeption
 
 - – wirkungsmächtige Beispiele des antiken Mythos kennen lernen und sein Fortleben in verschiedenen Bereichen der Kunst und Literatur anhand von Beispielen nachvollziehen
 
-## GESCHICHTE UND SOZIALKUNDE / POLITISCHE BILDUNG
+## GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe (2. und 3. Semester):
 
-Gemäß § 6 Abs. 4 des Schulorganisationsgesetzes können mehrere Gegenstände zu einem einzigen Gegenstand zusammengefasst werden. Der Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung fasst die Gegenstände Geschichte und Sozialkunde und Geschichte und Politische Bildung zusammen. Ziel ist es, in allen Schulstufen historisches Denken sowie politisches Denken und Handeln zu vermitteln, um das angestrebte reflektierte und (selbst)reflexive Geschichts- und Politikbewusstsein zu erreichen.
+Gemäß § 6 Abs. 4 des Schulorganisationsgesetzes können mehrere Gegenstände zu einem einzigen Gegenstand zusammengefasst werden. Der Pflichtgegenstand Geschichte und Politische Bildung fasst die Gegenstände Geschichte und Sozialkunde und Geschichte und Politische Bildung zusammen. Ziel ist es, in allen Schulstufen historisches Denken sowie politisches Denken und Handeln zu vermitteln, um das angestrebte reflektierte und (selbst)reflexive Geschichts- und Politikbewusstsein zu erreichen.
 
 Im Unterricht sind dazu Einsichten in die Grundstrukturen und den Wandel zwischen Vergangenheit, Gegenwart und Zukunft zu vermitteln.
 
@@ -2238,7 +2240,7 @@ Der Unterricht soll Einsichten in die Pluralität von politischen Leitbildern ve
 
 ### Beitrag zu den Aufgabenbereichen der Schule
 
-Geschichte und Sozialkunde/Politische Bildung soll über fundiertes Wissen zu einem reflektierten und (selbst-)reflexiven historischen und politischen Bewusstsein führen. Das Verstehen historischer Entwicklungen und Handlungsweisen und die wertschätzende Auseinandersetzung mit dem Eigenen und dem Fremden sollen zum Abbau von Vorurteilen, zur Entwicklung von Toleranz und integrativem und verantwortungsvollem Handeln führen. Die Auseinandersetzung mit verschiedenen Weltanschauungen bietet den Studierenden mögliche Antworten und Erklärungsmuster für eine eigenständige Wertorientierung an. Gesamteuropäisches Denken und Weltoffenheit stellen die Grundlage für ein friedliches und gleichberechtigtes Zusammenleben in einem globalen und überregionalen Zusammenhang dar. Der Gegenstand Geschichte und Sozialkunde/Politische Bildung befähigt die Studierenden nicht nur, gesellschaftliche und politische Situationen und Entwicklungen zu verstehen, sondern auch alle Möglichkeiten der Mitbestimmung im demokratischen Willensbildungsprozess verantwortungsbewusst zu nützen.
+Geschichte und Politische Bildung soll über fundiertes Wissen zu einem reflektierten und (selbst-)reflexiven historischen und politischen Bewusstsein führen. Das Verstehen historischer Entwicklungen und Handlungsweisen und die wertschätzende Auseinandersetzung mit dem Eigenen und dem Fremden sollen zum Abbau von Vorurteilen, zur Entwicklung von Toleranz und integrativem und verantwortungsvollem Handeln führen. Die Auseinandersetzung mit verschiedenen Weltanschauungen bietet den Studierenden mögliche Antworten und Erklärungsmuster für eine eigenständige Wertorientierung an. Gesamteuropäisches Denken und Weltoffenheit stellen die Grundlage für ein friedliches und gleichberechtigtes Zusammenleben in einem globalen und überregionalen Zusammenhang dar. Der Gegenstand Geschichte und Politische Bildung befähigt die Studierenden nicht nur, gesellschaftliche und politische Situationen und Entwicklungen zu verstehen, sondern auch alle Möglichkeiten der Mitbestimmung im demokratischen Willensbildungsprozess verantwortungsbewusst zu nützen.
 
 ### Beiträge zu den Bildungsbereichen
 
@@ -2516,7 +2518,7 @@ Wesentliche Transformationsprozesse im 20. und 21. Jahrhundert und grundlegende 
 
 - – Akteure der internationalen Politik, zentrale Konfliktfelder und Formen von Sicherheitskonzepten und -strukturen
 
-## GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+## GEOGRAPHIE UND WIRTSCHAFTLICHE BILDUNG
 
 Bildungs- und Lehraufgabe (1. und 2. Semester):
 
@@ -2524,7 +2526,7 @@ siehe Bildungs- und Lehraufgabe, Lehrstoff
 
 Didaktische Grundsätze (1. und 2. Semester):
 
-Im Mittelpunkt des Unterrichtsfaches Geographie und Wirtschaftskunde (GW) steht der Mensch. Der Unterricht fokussiert entsprechend auf die Lebenswelten der Studierenden und lässt eine deutliche Aktualitäts- und Zukunftsorientierung erkennen. Es gilt, die Studierenden in einer Zeit des Globalen Wandels entscheidungs- und handlungsfähig für die Zukunft zu machen. Große globale Herausforderungen sollen sichtbar gemacht und mögliche Handlungsoptionen entwickelt werden. Entsprechend sind die Analyse der Hintergründe und Folgewirkungen menschlichen Handelns in Gesellschaft, Umwelt(en) und Wirtschaft sowie politisch bildende Lehr- und Lernprozesse zentrale Anliegen des Unterrichts. Die räumliche Komponente findet dabei besondere Berücksichtigung.
+Im Mittelpunkt des Unterrichtsfaches Geographie und wirtschaftliche Bildung (GW) steht der Mensch. Der Unterricht fokussiert entsprechend auf die Lebenswelten der Studierenden und lässt eine deutliche Aktualitäts- und Zukunftsorientierung erkennen. Es gilt, die Studierenden in einer Zeit des Globalen Wandels entscheidungs- und handlungsfähig für die Zukunft zu machen. Große globale Herausforderungen sollen sichtbar gemacht und mögliche Handlungsoptionen entwickelt werden. Entsprechend sind die Analyse der Hintergründe und Folgewirkungen menschlichen Handelns in Gesellschaft, Umwelt(en) und Wirtschaft sowie politisch bildende Lehr- und Lernprozesse zentrale Anliegen des Unterrichts. Die räumliche Komponente findet dabei besondere Berücksichtigung.
 
 Aus der Perspektive der Kompetenzorientierung vermittelt der Unterricht den kompetenten Umgang mit wesentlichen und komplexen Fachinhalten und Fachmethoden der Geographie und der Ökonomie, die dem letzten Stand der fachlichen und fachdidaktischen Erkenntnisse entsprechen, sich speziell aber an den bei jungen Erwachsenen ausgeprägten Motivationen, Interessen und Bedürfnissen orientieren sollen. Die Existenz verschiedener interessengeleiteter Wirklichkeiten von der lokalen bis zur globalen Ebene aufzuzeigen, zu vergleichen, zu bewerten und kritisch zu hinterfragen, ist Ziel eines multiperspektivischen Zugangs zum Unterricht. Prozesse und Phänomene interdisziplinär, integrativ und in ihrer Dynamik und Wechselwirkung zu erfassen, fördert die Synthesekompetenz. Nur aus dem fundierten Verständnis räumlicher und ökonomischer Prozesse erwachsen schließlich die Möglichkeiten zu kompetenter Kommunikation sowie zu konstruktivem Handeln, aus Sicht des Lernens also zur Ausbildung der Kommunikations- und Handlungskompetenz. Dabei gilt der Grundsatz, die Studierenden zu mündiger und aktiver gesellschaftlicher Partizipation im Sinne einer Bildung für nachhaltige Entwicklung zu befähigen, zu ermutigen und auch anzuhalten. Die Phase der Reflexion bzw. die Entwicklung der Reflexionskompetenz runden den Prozess des Kompetenzaufbaus ab und bilden den Ausgangspunkt für weiterführendes unterrichtliches Handeln. Das Unterrichtsfach Geographie und Wirtschaft leistet damit einen Beitrag zur nachhaltigen Entwicklung sowie der Entfaltung möglichst hoher Lebensqualität für alle Menschen.
 
@@ -3026,7 +3028,7 @@ Lineare Funktion [ f(x) = k ∙ x + d ]
 
 - – Charakteristische Eigenschaften kennen und im Kontext interpretieren :
 
-    - f(x + 1) = f(x) + k; (f(x2) – f(x1)) / (x2 – x1) = k
+f(x + 1) = f(x) + k; (f(x2) – f(x1)) / (x2 – x1) = k
 
 - – Direkte Proportionalität als lineare Funktion beschreiben
 
@@ -3068,15 +3070,15 @@ Funktionsbegriff, Darstellungsformen, Eigenschaften
 
 Exponentialfunktion [
 
-/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img5is.png
 
 bzw.
 
-/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img6is.png
 
 mit
 
-/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img7is.png
 
 ]
 
@@ -3090,17 +3092,21 @@ mit
 
 - – Die Begriffe Halbwertszeit und Verdoppelungszeit kennen, die entsprechenden Werte berechnen und im Kontext interpretieren
 
-- – Geometrische Folgen als exponentielle Funktionen mit ℕ als Definitionsbereich auffassen und anwenden
+- – Geometrische Folgen als exponentielle Funktionen mit
+
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img8is.png
+
+  als Definitionsbereich auffassen und anwenden
 
 Sinusfunktion, Cosinusfunktion
 
 - – Grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge der Art f(x)=a
 
-/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img9is.png
 
   sin(b
 
-/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img10is.png
 
   x) als allgemeine Sinusfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
 
@@ -3230,9 +3236,9 @@ Integralrechnung
 
 - – Einfache Regeln des Integrierens kennen und anwenden : Potenzregel, Summenregel
 
-/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img11is.png
 
-/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img12is.png
 
   ; bestimmte Integrale von Polynomfunktionen ermitteln
 
@@ -3294,7 +3300,7 @@ Sicherung der Nachhaltigkeit
 
 - – Wiederholen, Vertiefen von Fähigkeiten und Vernetzen von Inhalten, um einen umfassenden Überblick über die Zusammenhänge unterschiedlicher mathematischer Gebiete zu gewinnen
 
-## BIOLOGIE UND UMWELTKUNDE
+## BIOLOGIE UND UMWELTBILDUNG
 
 Bildungs- und Lehraufgabe (3. und 4. Semester):
 
@@ -3302,7 +3308,7 @@ Bildungs- und Lehraufgabe (3. und 4. Semester):
 
 Der Biologieunterricht ist für unsere Gesellschaft in vielen Bereichen von Bedeutung. Naturwissenschaftlicher Erkenntnisgewinn bewirkt Fortschritte auf unterschiedlichen Gebieten, beispielsweise in der Medizin, in der Bio- und Gentechnologie, in den Neurowissenschaften, in der Ökologie und bei Fragen zur Nachhaltigkeit. Andererseits birgt die naturwissenschaftliche Entwicklung auch Risiken und Gefahren, die erkannt, bedacht und bewertet werden müssen. Dazu sind biologische Kenntnisse nötig, diese sind somit ein wesentlicher Bestandteil der Allgemeinbildung.
 
-Ziel des Fachs Biologie und Umweltkunde ist es, naturwissenschaftliche Phänomene erfahrbar zu machen, sowie Erkenntnisse biologischer Forschung gewinnen, verstehen und kommunizieren zu können, und sich mit deren Grenzen auseinandersetzen zu können.
+Ziel des Fachs Biologie und Umweltbildung ist es, naturwissenschaftliche Phänomene erfahrbar zu machen, sowie Erkenntnisse biologischer Forschung gewinnen, verstehen und kommunizieren zu können, und sich mit deren Grenzen auseinandersetzen zu können.
 
 Der Unterricht führt zu naturwissenschaftlichem Verständnis auf Grundlage der Evolution und zu gesundheitsbewusstem, ethischem und umweltverträglichem Handeln. Er fördert die Fähigkeit zur aktiven Teilhabe an gesellschaftlichen Entwicklungen und Diskursen.
 
@@ -3332,7 +3338,7 @@ Entwicklung von Forschungsdesigns; Modellbildung; Wissenskommunikation durch Ein
 
 Didaktische Grundsätze (3. und 4. Semester)
 
-### Das Kompetenzmodell Naturwissenschaften als Leitlinie für den Unterricht im Fach Biologie und Umweltkunde
+### Das Kompetenzmodell Naturwissenschaften als Leitlinie für den Unterricht im Fach Biologie und Umweltbildung
 
 Das Kompetenzmodell Naturwissenschaften gibt als Handlungsdimension die Charakteristika naturwissenschaftlicher Forschungsarbeit vor. Dabei wird von drei Kompetenzbereichen ausgegangen:
 
@@ -3342,7 +3348,7 @@ Das Kompetenzmodell Naturwissenschaften gibt als Handlungsdimension die Charakte
 
   - – Anwendung des Wissens und der Erkenntnisse, im gesellschaftlichen Diskurs Standpunkte begründen und im Alltag reflektiert handeln
 
-Im Rahmen des Faches Biologie und Umweltkunde werden diese Kompetenzbereiche wie folgt beschrieben:
+Im Rahmen des Faches Biologie und Umweltbildung werden diese Kompetenzbereiche wie folgt beschrieben:
 
 Fachwissen aneignen und kommunizieren
 
@@ -3380,7 +3386,7 @@ Standpunkte begründen und reflektiert handeln
 
   - S5: Handlungsempfehlungen erstellen und gestalten (zB Naturschutzstrategien, Gesundheitskonzepte, Ernährungspläne, …).
 
-Um den Studierenden im Rahmen des Unterrichts biologische Bildung als Teil naturwissenschaftlicher Grundbildung (Scientific Literacy) zu ermöglichen, ist der Unterricht im Fach Biologie und Umweltkunde so zu gestalten, dass Kompetenzen aus allen drei oben genannten Bereichen auf Basis der Lerninhalte jedes Semesters erworben und gefördert werden.
+Um den Studierenden im Rahmen des Unterrichts biologische Bildung als Teil naturwissenschaftlicher Grundbildung (Scientific Literacy) zu ermöglichen, ist der Unterricht im Fach Biologie und Umweltbildung so zu gestalten, dass Kompetenzen aus allen drei oben genannten Bereichen auf Basis der Lerninhalte jedes Semesters erworben und gefördert werden.
 
 ### Basiskonzepte zur Unterstützung kompetenzorientierten Lernens
 
@@ -4760,7 +4766,7 @@ Datenmodelle und Datenbanksysteme
 
 - – Datenmodelle hinsichtlich der Datentypen, Redundanz, Integrität und Relevanz bewerten können
 
-## MUSIKERZIEHUNG
+## MUSIK
 
 ### Bildungs- und Lehraufgabe (8. Semester)
 
@@ -4926,11 +4932,11 @@ Musikrezeption aus den Bereichen „Das Populäre in der Musik“, „Funktion u
 
   - – die Funktion und Wirkung von Musik in politischen und soziokulturellen Zusammenhängen erfassen und erklären
 
-## BILDNERISCHE ERZIEHUNG
+## KUNST UND GESTALTUNG
 
 Bildungs- und Lehraufgabe (7. bzw. 8. Semester, je nach Schulform):
 
-Der Unterrichtsgegenstand Bildnerische Erziehung erschließt Zugänge zu ästhetisch begründeten Phänomenen unserer visuellen und haptischen Lebenswelt.
+Der Unterrichtsgegenstand Kunst und Gestaltung erschließt Zugänge zu ästhetisch begründeten Phänomenen unserer visuellen und haptischen Lebenswelt.
 
 Die Inhalte beziehen sich auf den Sachbereich bildende Kunst (Malerei. Grafik, Plastik) und nach Möglichkeit auch exemplarisch auf, Architektur, Design, Fotografie, Film, digitale Medien, Informationsdesign sowie alltagsästhetische Objekte und Phänomene.
 
@@ -5002,7 +5008,7 @@ Bildungs- und Lehraufgabe, Lehrstoff:
 
 ### Kompetenzmodell
 
-Die für den Unterrichtsgegenstand Bildnerische Erziehung an den Gymnasien, Realgymnasien und Wirtschaftskundlichen Realgymnasien für Berufstätige vorrangigen und relevanten Kompetenzen konzentrieren sich auf, die Reflexion der Phänomene bildnerischer Gestaltung und Kunst sowie Dokumentation und Präsentation soweit diese im Zusammenhang mit der theoretischen Auseinandersetzung stehen. Zur Rezeption gehören die Bereiche „Sehen und Wahrnehmen“ ebenso wie „Beschreiben, Analysieren, und Kontextualisieren“.
+Die für den Unterrichtsgegenstand Kunst und Gestaltung an den Gymnasien, Realgymnasien und Wirtschaftskundlichen Realgymnasien für Berufstätige vorrangigen und relevanten Kompetenzen konzentrieren sich auf, die Reflexion der Phänomene bildnerischer Gestaltung und Kunst sowie Dokumentation und Präsentation soweit diese im Zusammenhang mit der theoretischen Auseinandersetzung stehen. Zur Rezeption gehören die Bereiche „Sehen und Wahrnehmen“ ebenso wie „Beschreiben, Analysieren, und Kontextualisieren“.
 
 Sehen und Wahrnehmen
 
@@ -5014,7 +5020,7 @@ Die Beschäftigung mit einem weit gefassten Kunstbegriff ermöglicht grundlegend
 
 7. bzw. 8. Semester – Kompetenzmodul
 
-Bildnerische Erziehung soll die Wahrnehmungs- und Erlebnisfähigkeit im Visuellen und Haptischen erweitern und das Vorstellungsvermögen steigern
+Kunst und Gestaltung soll die Wahrnehmungs- und Erlebnisfähigkeit im Visuellen und Haptischen erweitern und das Vorstellungsvermögen steigern
 
 ### Reflexion
 

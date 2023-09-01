@@ -10,119 +10,199 @@ Wie Anlage A.
 
 ## ZWEITER TEIL
 
-## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## KOMPETENZORIENTIERUNG
 
 Wie Anlage A.
 
 ## DRITTER TEIL
 
-## SCHUL- UND UNTERRICHTSPLANUNG
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
-## Vierter Teil
+## VIERTER TEIL
 
-## Stundentafeln
+## ÜBERGREIFENDE THEMEN
 
-### (Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+Wie Anlage A.
 
-### a) PFLICHTGEGENSTÄNDE
+## FÜNFTER TEIL
 
-1. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Darstellender Geometrie oder ergänzendem Unterricht in Biologie und Umweltkunde, Physik sowie Chemie:
+## ORGANISATORISCHER RAHMEN
 
-| Pflichtgegenstände (Kernbereich) | Summe | Lehrverpflichtungsgruppe 1) |
+Wie Anlage A mit folgender Ergänzung:
 
-| Oberstufe *) |
+### Festlegung schulautonomer Schwerpunkte im Oberstufenrealgymnasium mit autonomer Schwerpunktsetzung
 
-| Religion/Ethik1a) | 8 | (III)/III |
+Bei der Auswahl eines von der Schule autonom erstellen Schwerpunktes muss dieser
 
-| Deutsch | mindestens 12 5) | (I) |
+- – der Aufgabe der allgemeinbildenden höheren Schulen gemäß § 34 Abs. 1 Schulorganisationsgesetz entsprechen,
 
-| Erste lebende Fremdsprache | mindestens 11 5) | (I) |
+- – zumindest 8 Wochenstunden umfassen,
 
-| Zweite lebende Fremdsprache/Latein | mindestens 10 5) | (I) |
+- – mit der schulautonomen Profilbildung der Schule in Einklang stehen,
 
-| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
+- – alle Pflichtgegenstände des Schwerpunktes im Rahmen der schulautonomen Profilbildung der Schule liegen und deren Bildungsinhalte miteinander ergänzend, vertiefend oder erweiternd in Beziehung stehen und
 
-| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
+- – einen Bezug zu einem Bildungsangebot aus dem tertiären Bereich aufweisen.
 
-| Mathematik | mindestens 13 5) | (II) |
+Die Schwerpunktsetzung erfolgt durch die Gestaltung des Unterrichtsangebotes in Form von schulautonomen Lehrplanbestimmungen. Im Zusammenhang mit einer Schwerpunktsetzung ist in den schulautonomen Lehrplanbestimmungen jedenfalls festzulegen, welche Bildungs- und Lehraufgaben und Lehrstoffbereiche der schulautonomen Lehrpläne über die im achten Teil (Lehrpläne der einzelnen Unterrichtsgegenstände) festgelegten Inhalte hinausgehen.
 
-| Biologie und Umweltkunde | mindestens 7 | III 2) |
+Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende schulautonome Regelungen bleiben unberührt.
 
-| Chemie | mindestens 5 | (III) |
+## SECHSTER TEIL
 
-| Physik | mindestens 7 | (III) 3) |
+## STUNDENTAFELN
 
-| Darstellende Geometrie 4) | (II) |
+## a) PFLICHTGEGENSTÄNDE
+
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit autonomer Schwerpunktsetzung:
+
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrverpflichtungsgruppe2) |
+
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
+
+| Deutsch | mindestens 124) | (I) |
+
+| Erste lebende Fremdsprache | mindestens 114) | (I) |
+
+| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+
+| Geschichte und Politische Bildung | mindestens 6 | III |
+
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
+
+| Mathematik | mindestens 124) | (II) |
+
+| Biologie und Umweltbildung | mindestens 6 | III5) |
+
+| Chemie | mindestens 4 | (III) |
+
+| Physik | mindestens 5 | (III)6) |
+
+| Darstellende Geometrie7) | (II) |
 
 | Psychologie und Philosophie | mindestens 4 | III |
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung | mindestens 3 | (IVa) |
+| Musik | mindestens 3 | (IVa) |
 
-| Bildnerische Erziehung | mindestens 3 | (IVa) |
+| Kunst und Gestaltung | mindestens 3 | (IVa) |
 
-| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
+| alternativ Musik oder Kunst und Gestaltung | mindestens 4 | (IVa) |
 
-| Bewegung und Sport | mindestens 8 5) | (IVa) |
+| Bewegung und Sport | mindestens 8 | (IVa) |
+
+| Summe der Pflichtgegenstände – Kernbereich | mindestens 104 |
+
+| Schul- und schülerautonomer Bereich8) | höchstens 26, davon je mind. 8 für einen autonomen Schwerpunkt und mind. 4 schülerautonom |
+
+| Gesamtwochenstundenzahl | 130 |
+
+________________________
+
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+4 Mindestens zwei Wochenstunden pro Klasse.
+
+5 Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
+
+6 Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
+
+7 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
+
+8 Zur Ergänzung, Erweiterung oder Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+
+### 2. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Darstellender Geometrie oder ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie:
+
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrverpflichtungsgruppe2) |
+
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
+
+| Deutsch | mindestens 124) | (I) |
+
+| Erste lebende Fremdsprache | mindestens 114) | (I) |
+
+| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+
+| Geschichte und Politische Bildung | mindestens 6 | III |
+
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
+
+| Mathematik | mindestens 134) | (II) |
+
+| Biologie und Umweltbildung | mindestens 7 | III5) |
+
+| Chemie | mindestens 5 | (III) |
+
+| Physik | mindestens 7 | (III)6) |
+
+| Darstellende Geometrie7) | (II) |
+
+| Psychologie und Philosophie | mindestens 4 | III |
+
+| Informatik | mindestens 2 | II |
+
+| Musik | mindestens 3 | (IVa) |
+
+| Kunst und Gestaltung | mindestens 3 | (IVa) |
+
+| alternativ Musik oder Kunst und Gestaltung | mindestens 4 | (IVa) |
+
+| Bewegung und Sport | mindestens 84) | (IVa) |
 
 | Summe der Pflichtgegenstände – Kernbereich | 109 |
 
 | autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 
-| schulautonom 6) | höchstens 17 |
+| Schulautonom8) | höchstens 17 |
 
 | Summe autonomer Bereich | 21 |
 
 | Gesamtwochenstundenzahl | 130 |
 
-____________________________________
+_______________________________
 
-*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung nach folgenden Kriterien zu erfolgen:
+4 Mindestens zwei Wochenstunden pro Klasse.
 
-Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+5 Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
 
-1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+6 Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
 
-2) Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
+7 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
 
-3) Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
+8 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
 
-4) In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
+### 3. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung:
 
-5) Mindestens zwei Wochenstunden pro Klasse.
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrverpflichtungsgruppe2) |
 
-6) Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
 
-2. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung:
+| Deutsch | mindestens 124) | (I) |
 
-| Pflichtgegenstände (Kernbereich) | Summe | Lehrverpflichtungsgruppe 1) |
+| Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Oberstufe *) |
+| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
 
-| Religion/Ethik1a) | 8 | (III)/III |
+| Geschichte und Politische Bildung | mindestens 6 | III |
 
-| Deutsch | mindestens 12 2) | (I) |
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 
-| Erste lebende Fremdsprache | mindestens 11 2) | (I) |
+| Mathematik | mindestens 124) | (II) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 10 2) | (I) |
-
-| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
-
-| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
-
-| Mathematik | mindestens 12 2) | (II) |
-
-| Biologie und Umweltkunde | mindestens 6 | III |
+| Biologie und Umweltbildung | mindestens 6 | III |
 
 | Chemie | mindestens 4 | (III) |
 
@@ -132,117 +212,45 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung | mindestens 8/4 | (IVa) |
+| Musik | mindestens 8/4 | (IVa) |
 
-| Bildnerische Erziehung | mindestens 4/8 | (IVa) |
+| Kunst und Gestaltung | mindestens 4/8 | (IVa) |
 
 | Instrumentalmusik und Gesang/ Bildnerisches Gestalten und Werkerziehung | mindestens 6/6 | IV |
 
-| alternativ Musikerziehung oder Bewegung und Sport | mindestens 8 2) | (IVa) |
+| Bewegung und Sport | mindestens 84) | (IVa) |
 
 | Summe der Pflichtgegenstände – Kernbereich | 112 |
 
 | autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 
-| schulautonom 3) | höchstens 14 |
+| Schulautonom5) | höchstens 14 |
 
 | Summe autonomer Bereich | 18 |
 
 | Gesamtwochenstundenzahl | 130 |
 
-__________________________________
-
-*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
-
-- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
-
-- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
-
-1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung nach folgenden Kriterien zu erfolgen:
-
-Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
-
-1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
-
-2) Mindestens zwei Wochenstunden pro Klasse.
-
-3) Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
-
-3. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
-
-## Oberstufenrealgymnasium mit Darstellender Geometrie oder ergänzendem Unterricht in Biologie und Umweltkunde, Physik sowie Chemie
-
-| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflich-tungsgruppe |
-
-| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
-
-| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
-
-| Deutsch | (6) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
-
-| Erste lebende Fremdsprache | (6) | 3 | 3 | 3 | 3 | 12 (+6) | (I) |
-
-| Zweite lebende Fremdsprache/ Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
-
-| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img1is.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img2is.png | (+2) | III |
-
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | (III) |
-
-| 7 |
-
-| Mathematik *) | (5) | 4 | 4 | 4 | 3 | 15 (+5) | (II) |
-
-| Biologie und Umweltkunde*) | (2) 1) | 2 | 3 | -/2 | 2 | 7/9 (+2) | (III 4) |
-
-| Chemie *) | – | – | – | 3 | 2/3 | 5/6 | (III) |
-
-| Physik *) | (2) 1) | – | 3 | 3 | 2/3 | 8/9/(+2) | (III) 5) |
-
-| Darstellende Geometrie | – | – | 2/– | 2/– | 4/– | (II) |
-
-| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
-
-| Informatik | 2 | – | – | – | 2 | II |
-
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img3is.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img4is.png | (+2) | (IVa) |
-
-| +4 |
-
-| Bildnerische Erziehung | (2) | 2 | 1 | 3 | (+2) |
-
-| Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
-
-| Summe der Pflichtgegenstände | (31) | 31 | 28 | 33 | 32 | 124 (+31) |
-
-| /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img5is.png |
-
-| bb) Wahlpflichtgegenstände | 6 | 6 |
-
-| Gesamtwochenstundenzahl aa) + bb) | 130 |
-
 ___________________________
 
-*)/**) Typenbildende Pflichtgegenstände.
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 2 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2.Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-1) In Form einer Arbeitsgemeinschaft.
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-2) Alternative Pflichtgegenstände.
+4 Mindestens zwei Wochenstunden pro Klasse.
 
-(Anm.: Fußnote 3 aufgehoben durch BGBl. II Nr. 359/2005)
+5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
 
-4) Bei ergänzendem Unterricht in der 7. und 8. Klasse jedoch II.
+### 4. Soweit keine schulautonomen Lehrplanbestimmungen bestehen (subsidiäre Stundentafel):
 
-5) Bei ergänzendem Unterricht in der 7. und 8. Klasse jedoch (II).
-
-## Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung
+## Oberstufenrealgymnasium mit Darstellender Geometrie oder ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie
 
 | aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
+| Religion/Ethik1) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
 | Deutsch | (6) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
@@ -250,85 +258,141 @@ ___________________________
 
 | Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img6is.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img7is.png | (+2) | III |
+| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img1is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img2is.jpg | (+2) | III |
 
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | 7 | (III) |
 
-| Mathematik *) | (5) | 4 | 3 | 3 | 3 | 13 (+5) | (II) |
+| Mathematik3) | (5) | 4 | 4 | 4 | 3 | 15 (+5) | (II) |
 
-| Biologie und Umweltkunde*) | (2) 1) | 2 | 2 | – | 2 | 6 (+2) | (III 4) |
+| Biologie und Umweltbildung3) | (2)2) | 2 | 3 | –/2 | 2 | 7/9 (+2) | (III)4) |
 
-| Chemie *) | – | – | – | 2 | 2 | 4 | (III) |
+| Chemie3) | – | – | – | 3 | 2/3 | 5/6 | (III) |
 
-| Physik *) | (2) 1) | – | 2 | 2 | 2 | 6/(+2) | (III) 5) |
+| Physik3) | (2)2) | – | 3 | 3 | 2/3 | 8/9 (+2) | (III)5) |
+
+| Darstellende Geometrie3) | – | – | 2/– | 2/– | 4/– | (II) |
 
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung **) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img8is.png | 2 3) | 2 3) | 4 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img9is.png | (+2) | (IVa) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img3is.jpg | 26) | 26) | 3 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img4is.jpg | (+2) |
 
-| +4 |
+| +4 | (IVa) |
 
-| Bildnerische Erziehung **) | (2) | 2 | 2 | 4 | (+2) | (IVa) |
-
-| Instrumentalmusik und Gesang/ Bildnerisches Gestalten und Werkerziehung **) | 2 | 2 | 2 | 2 | 8 | IV |
+| Kunst und Gestaltung | (2) | 2 | 1 | 3 | (+2) |
 
 | Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 
-| Summe der Pflichtgegenstände | (31) | 33 | 29 | 30 | 32 | 124 (+31) |
+| Summe der Pflichtgegenstände | (31) | 31 | 28 | 33 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img10is.png |
+| /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img5is.jpg |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 
-_______________________________________
+__________________________
 
-*)/**) Typenbildende Pflichtgegenstände.
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-1) In Form einer Arbeitsgemeinschaft.
+2 In Form einer Arbeitsgemeinschaft.
 
-1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Typenbildende Pflichtgegenstände.
 
-(Anm.: Fußnote 2 aufgehoben durch BGBl. II Nr. 359/2005)
+4 Bei ergänzendem Unterricht in der 7. und 8. Klasse jedoch II.
 
-3) Entsprechend dem gewählten Schwerpunkt.
+5 Bei ergänzendem Unterricht in der 7. und 8. Klasse jedoch (II).
 
-4) In der Schwerpunktform 7. und 8. Klasse jedoch II.
+6 Alternative Pflichtgegenstände.
 
-5) In der Schwerpunktform 7. und 8. Klasse jedoch (II).
+## Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung
 
-## bb) WAHLPFLICHTGEGENSTÄNDE
+| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
-Wie Anlage A, mit folgenden Abweichungen:
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Musikerziehung“ ist folgende Zeile einzufügen:
+| Religion/Ethik1) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
-| „Instrumentalmusik und Gesang 9) | – | (2) | (2) | (2) | 4/26) | IV“ |
+| Deutsch | (6) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
-Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Bildnerische Erziehung“ ist folgende Zeile einzufügen:
+| Erste lebende Fremdsprache | (6) | 3 | 3 | 3 | 3 | 12 (+6) | (I) |
 
-| „Bildnerisches Gestalten und Werkerziehung 9) | – | (2) | (2) | (2) | 4/26) | IV“ |
+| Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-Nach der Fußnote 8) ist folgende Fußnote 9) anzufügen:
+| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img6is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img7is.jpg | (+2) | III |
 
-„9) Sofern vom Schüler als Pflichtgegenstand besucht.“
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
-### b) FREIGEGENSTÄNDE
+| Mathematik3) | (5) | 4 | 3 | 3 | 3 | 13 (+5) | (II) |
+
+| Biologie und Umweltbildung3) | (2)2) | 2 | 2 | – | 2 | 6 (+2) | (III)4) |
+
+| Chemie3) | – | – | – | 2 | 2 | 4 | (III) |
+
+| Physik3 | (2)2) | – | 2 | 2 | 2 | 6 (+2) | (III5)) |
+
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
+
+| Informatik | 2 | – | – | – | 2 | II |
+
+| Musik3) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img8is.jpg | 26) | 26) | 4 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img9is.jpg | (+2) | (IVa) |
+
+| +4 |
+
+| Kunst und Gestaltung3) | (2) | 2 | 2 | 4 | (+2) | (IVa) |
+
+| Instrumentalmusik und Gesang/ Bildnerisches Gestalten und Werkerziehung3) | 2 | 2 | 2 | 2 | 8 | IV |
+
+| Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
+
+| Summe der Pflichtgegenstände | (31) | 33 | 29 | 30 | 32 | 124 (+31) |
+
+| /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img10is.jpg |
+
+| bb) Wahlpflichtgegenstände | 6 | 6 |
+
+| Gesamtwochenstundenzahl aa) + bb) | 130 |
+
+__________________________
+
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+2 In Form einer Arbeitsgemeinschaft.
+
+3 Typenbildende Pflichtgegenstände.
+
+4 In der Schwerpunktform 7. und 8. Klasse jedoch II.
+
+5 In der Schwerpunktform 7. und 8. Klasse jedoch (II).
+
+6 Entsprechend dem gewählten Schwerpunkt.
+
+bb) Wahlpflichtgegenstände
+
+Wie Anlage A mit folgender Abweichung in der die Wahlpflichtgegenstände des Gymnasiums, Realgymnasiums und Wirtschaftskundlichen Realgymnasiums betreffenden Stundentafel, sofern von der Schülerin oder dem Schüler als Pflichtgegenstand besucht:
+
+Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Musik ist folgende Zeile einzufügen:
+
+| Instrumentalmusik und Gesang | – | (2) | (2) | (2) | 4/26) | IV |
+
+Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Kunst und Gestaltung ist folgende Zeile einzufügen:
+
+| Bildnerisches Gestalten und Werkerziehung | – | (2) | (2) | (2) | 4/26) | IV |
+
+## b) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-### c) UNVERBINDLICHE ÜBUNGEN
+## c) UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A.
 
-### d) FÖRDERUNTERRICHT
+## d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
 
-e) DEUTSCHFÖRDERKLASSEN
+## e) DEUTSCHFÖRDERKLASSEN
 
 | Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 
@@ -336,11 +400,11 @@ e) DEUTSCHFÖRDERKLASSEN
 
 | Religion………………………………………. | 2 | (III) |
 
-| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1)…………………….. | x2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
 
-| Gesamtwochenstundenzahl………………….. | x3 |
+| Gesamtwochenstundenzahl………………….. | x3) |
 
-_____________________
+___________________
 
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel des Oberstufenrealgymnasiums entsprechend dem gewählten Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
 
@@ -348,25 +412,31 @@ _____________________
 
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Oberstufenrealgymnasiums.
 
-## FÜNFTER TEIL
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
-## LEHRPLÄNTE FÜR DEN RELIGIONSUNTERRICHT
+Wie Anlage A.
+
+## SIEBENTER TEIL
+
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Wien Anlage A.
 
-## SECHSTER TEIL
+## ACHTER TEIL
 
-### Lehrpläne der einzelnen Unterrichtsgegenstände
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
-### A. Pflichtgegenstände
+## A) PFLICHTGEGENSTÄNDE
 
-### Übergangsstufe
+## a) Pflichtgegenstände
+
+## Übergangsstufe
 
 ### Bildungs- und Lehraufgabe:
 
 Der Unterricht auf der Übergangsstufe soll die Schüler, die auf Grund der mitgebrachten Voraussetzungen noch nicht für den Eintritt in die 5. Klasse geeignet sind, insbesondere in den Pflichtgegenständen Deutsch, Lebende Fremdsprache (Englisch) und Mathematik durch Wiederholung, Ergänzung und Sicherung des grundlegenden Wissens und Könnens für den erfolgreichen Besuch der 5. Klasse vorbereiten.
 
-In der Form von Arbeitsgemeinschaften soll der Unterricht in Geschichte und Sozialkunde – Geographie und Wirtschaftskunde, der Unterricht in Biologie und Umweltkunde sowie in Physik die Schüler, aufbauend auf den mitgebrachten Kenntnissen, wiederholend, ergänzend und sichernd, im besonderen zu eigener Tätigkeit, zu deren Auswertung und zum Verständnis für die Aufgaben des betreffenden Pflichtgegenstandes der Oberstufe führen. Den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung und Bewegung und Sport kommt daneben auch die Bedeutung eines Ausgleichs durch musische Bildung und körperliche Übung zu.
+In der Form von Arbeitsgemeinschaften soll der Unterricht in Geschichte und Politische Bildung – Geographie und wirtschaftliche Bildung, der Unterricht in Biologie und Umweltbildung sowie in Physik die Schüler, aufbauend auf den mitgebrachten Kenntnissen, wiederholend, ergänzend und sichernd, im Besonderen zu eigener Tätigkeit, zu deren Auswertung und zum Verständnis für die Aufgaben des betreffenden Pflichtgegenstandes der Oberstufe führen. Den Pflichtgegenständen Musik, Kunst und Gestaltung und Bewegung und Sport kommt daneben auch die Bedeutung eines Ausgleichs durch musische Bildung und körperliche Übung zu.
 
 ### Didaktische Grundsätze:
 
@@ -374,11 +444,11 @@ Im Unterricht auf der Übergangsstufe ist in besonderem Maß auf die Unterschied
 
 Gegebenenfalls sind audio-visuelle Hilfsmittel einzusetzen.
 
-Im Unterricht in den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung und Bewegung und Sport sowie im Unterricht in den Unverbindlichen Übungen ist eine über die notwendige theoretische Grundlegung hinausreichende stärkere Belastung der Schüler mit Wissensstoff zu vermeiden.
+Im Unterricht in den Pflichtgegenständen Musik, Kunst und Gestaltung und Bewegung und Sport sowie im Unterricht in den Unverbindlichen Übungen ist eine über die notwendige theoretische Grundlegung hinausreichende stärkere Belastung der Schüler mit Wissensstoff zu vermeiden.
 
 ### Lehrstoff:
 
-### DEUTSCH
+## DEUTSCH
 
 Sprechen:
 
@@ -388,13 +458,13 @@ Durch Sprechen gemeinsames Lernen und Handeln ermöglichen:
 
 Überblick über Problembereiche von allgemeiner Bedeutung gewinnen;
 
-Problembewußtsein entwickeln durch Darstellen, Vergleichen und Beurteilen von Sachverhalten anhand von Themen, wie zB Bildungs- und Berufslaufbahn, Arbeitswelt, Interessengruppierung, Vorurteile, Medien, Werbung, Mode, Ernährung und Gesundheit, Beziehungen zwischen den Geschlechtern, Partnerschaft.
+Problembewusstsein entwickeln durch Darstellen, Vergleichen und Beurteilen von Sachverhalten anhand von Themen, wie zB Bildungs- und Berufslaufbahn, Arbeitswelt, Interessengruppierung, Vorurteile, Medien, Werbung, Mode, Ernährung und Gesundheit, Beziehungen zwischen den Geschlechtern, Partnerschaft.
 
-Interessen aussprechen und Klarheit über verschiedene Interessenlagen erlangen; Interessen vergleichen, gewichten, bewerten und vertreten. Interessensausgleich anstreben: Konflikte zwischen veschiedenen Gesprächspartnern (zB Erwachsene – Jugendliche, Vorgesetzte – Untergebene, Produzenten – Konsumenten) thematisieren und Lösungen suchen.
+Interessen aussprechen und Klarheit über verschiedene Interessenlagen erlangen; Interessen vergleichen, gewichten, bewerten und vertreten. Interessensausgleich anstreben: Konflikte zwischen verschiedenen Gesprächspartnern (zB Erwachsene – Jugendliche, Vorgesetzte – Untergebene, Produzenten – Konsumenten) thematisieren und Lösungen suchen.
 
 Informieren, erzählen und unterhalten:
 
-ZB Sachverhalte darstellen, über die die Schüler im Unterricht und außerhalb des Unterrichtes Erfahrungen gesammelt und Kenntnisse gewonnen haben (fächerübergreifende Thematik); von Erlebnissen, Erfahrungen und Problemen erzählen, die sich in Lern- und Arbeitssituationen ergeben (ua. auch im Hinblick auf die Schul- und Berufslaufbahn).
+zB Sachverhalte darstellen, über die die Schüler im Unterricht und außerhalb des Unterrichtes Erfahrungen gesammelt und Kenntnisse gewonnen haben (fächerübergreifende Thematik); von Erlebnissen, Erfahrungen und Problemen erzählen, die sich in Lern- und Arbeitssituationen ergeben (ua. auch im Hinblick auf die Schul- und Berufslaufbahn).
 
 Argumentieren:
 
@@ -402,7 +472,7 @@ Gründe für eigene und fremde Meinungen anführen; erläuternde Beispiele geben
 
 Appellieren:
 
-ZB Wünsche und Interessen einer Gruppe als deren Sprecher vertreten (auch im Rahmen von Unterrichtsprojekten).
+zB Wünsche und Interessen einer Gruppe als deren Sprecher vertreten (auch im Rahmen von Unterrichtsprojekten).
 
 Informationen, Argumente und Beispiele beim Appellieren einsetzen.
 
@@ -438,7 +508,7 @@ Kurze Prosatexte umformen.
 
 Mit Sprache spielen/Freies Schreiben:
 
-ZB mit Sprache experimentieren.
+zB mit Sprache experimentieren.
 
 Parodieren.
 
@@ -448,7 +518,7 @@ Informieren/Erklären/Argumentieren.
 
 Informationen speichern und Inhalte wiedergeben:
 
-ZB Stichwortzettel anlegen.
+zB Stichwortzettel anlegen.
 
 Sachtexte exzerpieren und kürzen.
 
@@ -460,11 +530,11 @@ Den Inhalt dichterischer Texte zusammenfassen und den persönlichen Eindruck dar
 
 Sachverhalte für sich und andere verständlich erklären (siehe Sprechen):
 
-ZB grafische Darstellungen, Skizzen erläutern, einfache Begriffe sowie ursächliche Zusammenhänge und Sachverhalte erklären (ua. im projektorientierten Unterricht).
+zB grafische Darstellungen, Skizzen erläutern, einfache Begriffe sowie ursächliche Zusammenhänge und Sachverhalte erklären (ua. im projektorientierten Unterricht).
 
 Begründen und Bewerten (siehe Sprechen):
 
-ZB Probleme aus dem Erfahrungsbereich der Schüler darstellen.
+zB Probleme aus dem Erfahrungsbereich der Schüler darstellen.
 
 Zu unterschiedlichen Meinungen Stellung beziehen.
 
@@ -482,7 +552,7 @@ Leserbriefe verfassen.
 
 Appellative Textsorten aus dem praktischen Schriftverkehr verfassen.
 
-ZB Inserate, Bestellungen, Stellengesuche (Bewerbungen), Anträge, Ansuchen, Beschwerden, Reklamationen schreiben
+zB Inserate, Bestellungen, Stellengesuche (Bewerbungen), Anträge, Ansuchen, Beschwerden, Reklamationen schreiben
 
 b) Übungen zur Textgestaltung
 
@@ -500,7 +570,7 @@ Kürze: Beschränkung auf das Wesentliche.
 
 c) Rechtschreiben
 
-Sicherung des Rechtschreibbewußtseins.
+Sicherung des Rechtschreibbewusstseins.
 
 Regeln und Rechtschreibhilfen gezielt anwenden.
 
@@ -590,7 +660,7 @@ ZB: Ich- und Er-Form in epischen Texten; Strophe im Gedicht; die Entwicklung der
 
 Ästhetische Merkmale in Texten erkennen.
 
-ZB: Aufbau, Sprachform, sprachliche Bilder; besondere Wirkungsmöglichkeiten gebundener Sprache.
+zB Aufbau, Sprachform, sprachliche Bilder; besondere Wirkungsmöglichkeiten gebundener Sprache.
 
 Textverständnis vertiefen durch Einbeziehung der historischen, politischen, sozialen, kulturellen und biographischen Entstehungsbedingungen.
 
@@ -676,7 +746,7 @@ Schriftliche Arbeiten:
 
 ## LEBENDE FREMDSPRACHE
 
-### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
+(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Romanes)
 
 Thematische Bereiche (Gesprächs-, Lese- und Hörstoff)
 
@@ -718,7 +788,7 @@ Das bedeutet im einzelnen:
 
 - – Gerade Wortfolge in positiven Feststellungen, Verwendung von Adjektiv und Adverb
 
-- – Fragesatz, zum Einholen von Information bzw. Negation zum Verneinen, aber auch zum Ausdruck anderer Sprachfunktionen wie Widerspruch und Korrektur (But she can`t. No, he doesn`t), so weit sie sich im Rahmen häufiger kommunikativer Verwendungszusammenhänge bewegen.
+- – Fragesatz, zum Einholen von Information bzw. Negation zum Verneinen, aber auch zum Ausdruck anderer Sprachfunktionen wie Widerspruch und Korrektur (But she can`t. No, he doesn`t), soweit sie sich im Rahmen häufiger kommunikativer Verwendungszusammenhänge bewegen.
 
 - – Bedingungssätze insbesondere nach folgenden Mustern: If it gets worse, you`ll get wet. If I knew, I would tell you. Sowie zumindest verstehensmäßig: If she had learned the new words, she would know them/would have known them.)
 
@@ -748,7 +818,7 @@ Darunter fallen etwa:
 
 - 5. Time and tense
 
-Die englischen Zeitformen und ihre Bedeutung; zB der Ausdruck der Zukünftigkeit als Voraussage oder als Absicht (I`m not going to tell you. Wait a moment. I`ll help you (unpremeditated). Es ist darauf zu achten, daß Zeitformen nur in typischen Verwendungszusammenhängen geübt und verlangt werden. Für die Festigung des Zeitengebrauches ist Kontextualisierung oder zumindest einsichtige Kontextualisierbarkeit unerläßliche Voraussetzung.
+Die englischen Zeitformen und ihre Bedeutung; zB der Ausdruck der Zukünftigkeit als Voraussage oder als Absicht (I`m not going to tell you. Wait a moment. I`ll help you (unpremeditated). Es ist darauf zu achten, dass Zeitformen nur in typischen Verwendungszusammenhängen geübt und verlangt werden. Für die Festigung des Zeitengebrauches ist Kontextualisierung oder zumindest einsichtige Kontextualisierbarkeit unerlässliche Voraussetzung.
 
 - 6. Relationen
 
@@ -842,7 +912,7 @@ Im Bereich des Schreibens:
 
 Regelmäßige mündliche und schriftliche Hausübungen
 
-- – zur Festigung von Kenntnissen und Fertigkeiten im Anschluß an die Unterrichtsarbeit
+- – zur Festigung von Kenntnissen und Fertigkeiten im Anschluss an die Unterrichtsarbeit
 
 - – zur Anwendung von Kenntnissen und Fertigkeiten aus dem Unterricht
 
@@ -854,7 +924,7 @@ Schriftliche Arbeiten:
 
 3 bis 5 Schularbeiten zu je einer Unterrichtseinheit.
 
-### GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG – GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+### GESCHICHTE UND POLITISCHE BILDUNG – GEOGRAPHIE UND WIRTSCHAFTLICHE BILDUNG
 
 ### (in Form einer Arbeitsgemeinschaft)
 
@@ -876,7 +946,7 @@ Lernziele:
 
 - 3. Grundlegende Kenntnisse und Einsichten in Mensch-Raum-Wirtschaftsbeziehungen.
 
-- 4. Erarbeiten von Grundbegriffen und Fragestellungen der Geographie und Wirtschaftskunde.
+- 4. Erarbeiten von Grundbegriffen und Fragestellungen der Geographie und wirtschaftliche Bildung.
 
 Lerninhalte:
 
@@ -896,11 +966,11 @@ Erweitern und Kürzen von Brüchen. Durchführen der vier Grundrechenoperationen
 
 (zB
 
-/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img11is.png
 
 von a =
 
-/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img12is.png
 
 . a = 0,75 . a = 75% von a);
 
@@ -908,15 +978,15 @@ Deuten des Dividierens durch natürliche Zahlen etwa als Teilen, als Umkehren de
 
 Verketten von Rechenoperationen, Arbeiten mit Rechenregeln zur Umformung von Rechenausdrücken:
 
-Kennen und Anwenden der Vereinbarungen über den Gebrauch von Klammern und über die Reihenfolge von Rechenoperationen. Verbales Beschreiben von Rechenausdrücken (Termen) und Darstellen von verbal beschriebenen Rechenanweisungen durch Rechenausdrücke; Beschreiben von Rechenausdrücken mit Variablen. Kennen, Beschreiben mit Variablen und bewußtes Anwenden von Rechenregeln zur Umformung von Rechenausdrücken. Interpretieren von Rechenregeln durch Einsetzen von Zahlen, durch geometrisches Deuten, durch Deuten in Sachsituationen. Verwenden des Bruchstriches als Divisionszeichen, Übertragen der Regel für das Erweitern von Brüchen
+Kennen und Anwenden der Vereinbarungen über den Gebrauch von Klammern und über die Reihenfolge von Rechenoperationen. Verbales Beschreiben von Rechenausdrücken (Termen) und Darstellen von verbal beschriebenen Rechenanweisungen durch Rechenausdrücke; Beschreiben von Rechenausdrücken mit Variablen. Kennen, Beschreiben mit Variablen und bewusstes Anwenden von Rechenregeln zur Umformung von Rechenausdrücken. Interpretieren von Rechenregeln durch Einsetzen von Zahlen, durch geometrisches Deuten, durch Deuten in Sachsituationen. Verwenden des Bruchstriches als Divisionszeichen, Übertragen der Regel für das Erweitern von Brüchen
 
 (zB 1,5 : 2 =
 
-/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img13is.png
 
 =
 
-/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img14is.png
 
 ).
 
@@ -926,7 +996,7 @@ Beschreiben von Zuständen (etwa Temperatur, Kontostand) und von Zustandsänderu
 
 Kennen und Darstellen reeller Zahlen, Arbeiten mit Näherungswerten:
 
-Bearbeiten von Problemen, die in der Menge der rationalen Zahlen nicht lösbar sind (zB Lösen der Gleichung x2 = 2, Berechnen des Umfanges oder Flächeninhaltes eines Kreises mit dem Radius 1); Berechnen von Näherungswerten (Schranken) für Lösungen solcher Probleme, Abschätzen der Genauigkeit; Erkennen, daß einige Probleme durch Einführung der reellen Zahlen lösbar werden. Kennen der Dezimaldarstellung reeller Zahlen, Kennen der Zuordnung zwischen den reellen Zahlen und den Punkten einer Zahlengeraden.
+Bearbeiten von Problemen, die in der Menge der rationalen Zahlen nicht lösbar sind (zB Lösen der Gleichung x2 = 2, Berechnen des Umfanges oder Flächeninhaltes eines Kreises mit dem Radius 1); Berechnen von Näherungswerten (Schranken) für Lösungen solcher Probleme, Abschätzen der Genauigkeit; Erkennen, dass einige Probleme durch Einführung der reellen Zahlen lösbar werden. Kennen der Dezimaldarstellung reeller Zahlen, Kennen der Zuordnung zwischen den reellen Zahlen und den Punkten einer Zahlengeraden.
 
 Arbeiten mit Wurzeln:
 
@@ -948,7 +1018,7 @@ Lösen von linearen Gleichungen mit einer Variablen und von Gleichungen, die sic
 
 Arbeiten mit graphischen Darstellungen in Anwendungssituationen:
 
-Untersuchen von graphischen Darstellungen (zB Temperaturkurve, Zeit-Weg-Diagramm, graphische Darstellung des Preisindex zu verschiedenen Zeitpunkten), insbesondere Ablesen von Werten, Beschreiben von Änderungen; Erkennen von Abweichungen von der Realität (zB den Verbindungsstrecken der Meßpunkte einer Fieberkurve entsprechen keine gemessenen Temperaturen); Erkennen von unterschiedlichen Interpretationsmöglichkeiten (zB: Welche Ursachen kann eine Ausgabensteigerung haben?). Graphisches Darstellen von Zusammenhängen, die durch (vorgegebene oder selbst erarbeitete) Tabellen oder durch Formeln gegeben sein können; Wählen geeigneter Maßstäbe auf den Achsen; Wählen geeigneter Abschnitte (Intervalle) auf den Achsen.
+Untersuchen von graphischen Darstellungen (zB Temperaturkurve, Zeit-Weg-Diagramm, graphische Darstellung des Preisindex zu verschiedenen Zeitpunkten), insbesondere Ablesen von Werten, Beschreiben von Änderungen; Erkennen von Abweichungen von der Realität (zB den Verbindungsstrecken der Messpunkte einer Fieberkurve entsprechen keine gemessenen Temperaturen); Erkennen von unterschiedlichen Interpretationsmöglichkeiten (zB: Welche Ursachen kann eine Ausgabensteigerung haben?). Graphisches Darstellen von Zusammenhängen, die durch (vorgegebene oder selbst erarbeitete) Tabellen oder durch Formeln gegeben sein können; Wählen geeigneter Maßstäbe auf den Achsen; Wählen geeigneter Abschnitte (Intervalle) auf den Achsen.
 
 Arbeiten mit verschiedenen Darstellungsformen einfacher reeller Funktionen:
 
@@ -980,13 +1050,13 @@ Schriftliche Arbeiten:
 
 3 bis 5 Schularbeiten zu je einer Unterrichtseinheit.
 
-### BIOLOGIE UND UMWELTKUNDE, CHEMIE
+### BIOLOGIE UND UMWELTBILDUNG, CHEMIE
 
 (in Form einer Arbeitsgemeinschaft):
 
 Planmäßige Beobachtungen, Experimente und Übungen in der Schule und nach Gelegenheit im Freien, durch die die Schüler Einblicke in das Leben der Organismen und seine Bedingungen und damit Verständnis für die Natur und ihre Zusammenhänge gewinnen sollen; dabei auch einschlägige chemische und physikalische Aspekte. Planmäßiger Einsatz audio-visueller Unterrichtsmittel, Diskussion und Auswertung, Protokollierung.
 
-### PHYSIK
+## PHYSIK
 
 (in Form einer Arbeitsgemeinschaft):
 
@@ -996,7 +1066,7 @@ Dabei sind folgende Lernziele besonders anzustreben:
 
 Erarbeiten einer exakten physikalischen Begriffsbildung;
 
-Förderung einer dem Gegenstand angepaßten Sprache;
+Förderung einer dem Gegenstand angepassten Sprache;
 
 Erkennen der zentralen Rolle des Experiments in der Physik durch möglichst zahlreiche Lehrer- und Schülerversuche;
 
@@ -1004,43 +1074,43 @@ Fähigkeit, einfache Versuche zu planen, auszuführen und auszuwerten;
 
 Fähigkeit, naturwissenschaftliche Berichte und Meldungen der Medien zu verstehen und sich kritisch mit ihnen auseinanderzusetzen.
 
-### MUSIKERZIEHUNG
+## MUSIK
 
 Wiederholung, Ergänzung und Vertiefung des Lehrstoffes der Unterstufe (siehe Anlage A).
 
-### BILDNERISCHE ERZIEHUNG
+## KUNST UND GESTALTUNG
 
 Wiederholung, Ergänzung und Vertiefung des Lehrstoffes der Unterstufe (siehe Anlage A).
 
-### BEWEGUNG UND SPORT
+## BEWEGUNG UND SPORT
 
 Wie Anlage A für die 5. Klasse.
 
-### 5. bis 8. Klasse
+5. bis 8. Klasse:
 
 Wie Anlage A für das Gymnasium mit der Maßgabe, dass, sofern die Stundensumme von jener des Gymnasiums abweicht, die Lehrerinnen und Lehrer dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen haben, sowie weiters mit folgenden Abweichungen:
 
-### DEUTSCH
+## DEUTSCH
 
 ### Didaktische Grundsätze:
 
 In der 5. Klasse soll durch eine den Kenntnissen der Schülerinnen und Schüler angepasste Wiederholung des wesentlichen Lehrstoffes der Unterstufe gesichert werden, dass von einem einiger Maßen gleichen Kenntnisniveau zur Bewältigung des Lehrstoffes ausgegangen werden kann.
 
-### LEBENDE FREMDSPRACHE (ERSTE)
+## LEBENDE FREMDSPRACHE (ERSTE)
 
-### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
+(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Romanes)
 
 ### Didaktische Grundsätze:
 
 In der 5. Klasse soll durch eine den Kenntnissen der Schülerinnen und Schüler angepasste Wiederholung des wesentlichen Lehrstoffes der Unterstufe gesichert werden, dass von einem einiger Maßen gleichen Kenntnisniveau zur Bewältigung des Lehrstoffes ausgegangen werden kann.
 
-### LATEIN
+## LATEIN
 
 Wie Anlage A für das Realgymnasium.
 
-### MATHEMATIK
+## MATHEMATIK
 
-Lehrstoff am Oberstufenrealgymnasium mit ergänzendem Unterricht in Biologie und Umweltkunde, Physik sowie Chemie und am Oberstufenrealgymnasium mit Darstellender Geometrie:
+Lehrstoff am Oberstufenrealgymnasium mit ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie und am Oberstufenrealgymnasium mit Darstellender Geometrie:
 
 Wie Anlage A für das Realgymnasium.
 
@@ -1052,23 +1122,23 @@ Wie Anlage A für das Gymnasium.
 
 In der 5. Klasse soll durch eine den Kenntnissen der Schülerinnen und Schüler angepasste Wiederholung des wesentlichen Lehrstoffes der Unterstufe gesichert werden, dass von einem einiger Maßen gleichen Kenntnisniveau zur Bewältigung des Lehrstoffes ausgegangen werden kann.
 
-### BIOLOGIE UND UMWELTKUNDE, CHEMIE
+## BIOLOGIE UND UMWELTBILDUNG, CHEMIE
 
 Am Oberstufenrealgymnasium mit Darstellender Geometrie:
 
 Wie Anlage A für das Realgymnasium mit Darstellender Geometrie.
 
-Am Oberstufenrealgymnasium mit ergänzendem Unterricht in Biologie und Umweltkunde, Physik sowie Chemie:
+Am Oberstufenrealgymnasium mit ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie:
 
-Wie Anlage A für das Realgymnasium mit ergänzendem Unterricht in Biologie und Umweltkunde, Physik sowie Chemie.
+Wie Anlage A für das Realgymnasium mit ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie.
 
 Am Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder mit Bildnerischem Gestalten und Werkerziehung:
 
 Wie Anlage A für das Gymnasium.
 
-### PHYSIK
+## PHYSIK
 
-Lehrstoff am Oberstufenrealgymnasium mit ergänzendem Unterricht in Biologie und Umweltkunde, Physik sowie Chemie und am Oberstufenrealgymnasium mit Darstellender Geometrie:
+Lehrstoff am Oberstufenrealgymnasium mit ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie und am Oberstufenrealgymnasium mit Darstellender Geometrie:
 
 Wie Anlage A für das Realgymnasium.
 
@@ -1076,7 +1146,7 @@ Lehrstoff am Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder mit B
 
 Wie Anlage A für das Gymnasium.
 
-### DARSTELLENDE GEOMETRIE
+## DARSTELLENDE GEOMETRIE
 
 Wie Anlage A für das Realgymnasium.
 
@@ -1084,7 +1154,7 @@ Wie Anlage A für das Realgymnasium.
 
 Wie Anlage A/m2.
 
-### BILDNERISCHE ERZIEHUNG
+## KUNST UND GESTALTUNG
 
 Didaktische Grundsätze am Oberstufenrealgymnasium mit Bildnerischem Gestalten und Werkerziehung:
 
@@ -1094,7 +1164,7 @@ Fächerübergreifender Unterricht mit Bildnerischem Gestalten und Werkerziehung 
 
 ### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Bildungs- und Lehraufgaben der Unterrichtgegenstände Bildnerische Erziehung und Technisches Werken/Textiles Werken bzw. Werkerziehung sind in ihren grundlegenden Aussagen zu beachten und sinngemäß anzuwenden. Durch praktische und theoretische Auseinandersetzung mit bildnerisch und technisch begründeten Aufgaben und Problemstellungen soll ein gemeinsamer Bildungsertrag gewonnen werden.
+Die Bildungs- und Lehraufgaben der Unterrichtgegenstände Kunst und Gestaltung und Technik und Design bzw. Werkerziehung sind in ihren grundlegenden Aussagen zu beachten und sinngemäß anzuwenden. Durch praktische und theoretische Auseinandersetzung mit bildnerisch und technisch begründeten Aufgaben und Problemstellungen soll ein gemeinsamer Bildungsertrag gewonnen werden.
 
 Ziel ist es, bildnerische Produkte und Werkstücke zu gestalten, die in ihrer Aufgabenstellung sowohl technisch-funktionale Notwendigkeiten als auch formal-ästhetische Gesichtspunkte enthalten und sowohl spontanes und intuitives als auch systembezogenes und planmäßig organisiertes Denken und Handeln herausfordern sowie eine vielfältige Differenzierung und Vertiefung der werktechnischen Erfahrungen und des Gestaltungsvermögens bewirken.
 
@@ -1126,13 +1196,13 @@ Im gemeinsamen werktechnischen Bereich sollen die Schülerinnen und Schüler
 
 - – Intensität in der Auseinandersetzung mit der Aufgabe
 
-  - – Phantasie und Systematik im Erarbeiten der Lösungsansätze
+- – Phantasie und Systematik im Erarbeiten der Lösungsansätze
 
-  - – Ausdauer und Flexibilität im Problemlösungsprozess
+- – Ausdauer und Flexibilität im Problemlösungsprozess
 
-  - – Streben nach persönlicher Perfektionierung
+- – Streben nach persönlicher Perfektionierung
 
-  - – als Faktoren für Erfolg erleben
+- – als Faktoren für Erfolg erleben
 
 - – in Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
 
@@ -1148,11 +1218,11 @@ Im gemeinsamen werktechnischen Bereich sollen die Schülerinnen und Schüler
 
 ### Beitrag zu den Aufgabenbereichen der Schule; Beiträge zu den Bildungsbereichen
 
-Wie in den Pflichtgegenständen Bildnerische Erziehung und Technisches Werken/Textiles Werken (Anlagen A, A/m1, A/m2, B/m1).
+Wie in den Pflichtgegenständen Kunst und Gestaltung und Technik und Design (Anlagen A, A/m1, A/m2, B/m1).
 
 ### Didaktische Grundsätze (5. bis 8. Klasse):
 
-Die didaktischen Grundsätze der Unterrichtgegenstände Bildnerische Erziehung und Technisches Werken/Textiles Werken bzw. Werkerziehung (Anlage A, A/m1, A/m2, B/m1) sind in ihren grundlegenden Aussagen zu beachten und sinngemäß anzuwenden.
+Die didaktischen Grundsätze der Unterrichtgegenstände Kunst und Gestaltung und Technik und Design bzw. Werkerziehung (Anlage A, A/m1, A/m2, B/m1) sind in ihren grundlegenden Aussagen zu beachten und sinngemäß anzuwenden.
 
 Durch übergreifende Projektarbeiten und besondere Arbeitsaufgaben in den einzelnen Fachbereichen des Lehrstoffes sind den Schülerinnen und Schülern kreative, gestalterische und organisatorische Fähigkeiten und Sachkenntnisse zu vermitteln.
 
@@ -1168,7 +1238,7 @@ Die Auseinandersetzung mit Originalwerken im Rahmen von Schulveranstaltungen wie
 
 Die drei für den Unterrichtsgegenstand Bildnerisches Gestalten und Werkerziehung relevanten Kompetenzbereiche setzen sich zusammen aus Bildnerische/Textile/Technische Praxis, Reflexion sowie Dokumentation und Präsentation. Die Kompetenzen und Teilkompetenzen der fünften Klasse benennen die Basiskompetenzen, welche in den aufsteigenden Klassen kontinuierlich vertieft und verdichtet werden. Die angeführten exemplarischen Inhalte dienen als Beispiele zur Erarbeitung der fachlichen Teilkompetenzen.
 
-### 5. Klasse (1. und 2. Semester)
+5. Klasse (1. und 2. Semester):
 
 ### Bildnerische/Textile/Technische Praxis
 
@@ -1202,9 +1272,9 @@ Produktanalyse, Designprozess, Fachvokabular des Gestaltens und Reflektierens, U
 
 Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Werktagebuch, Plakat
 
-### 6. Klasse
+6. Klasse:
 
-### 3. Semester – Kompetenzmodul 3
+3. Semester – Kompetenzmodul 3:
 
 ### Bildnerische/Textile/Technische Praxis
 
@@ -1240,7 +1310,7 @@ Vergleichende Betrachtung von Objekten, Fachvokabular, Form und Funktion
 
 Skizzen, Werkzeichnungen, Objektfotografie, Arbeitsberichte, weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign
 
-### 4. Semester – Kompetenzmodul 4
+4. Semester – Kompetenzmodul 4:
 
 ### Bildnerische/Textile/Technische Praxis
 
@@ -1278,13 +1348,13 @@ Skizzen, Werkzeichnungen, Objektfotografie, Arbeitsberichte, weiterführende Dok
 
 Ideenskizze, Entwurfszeichnung, Plan, Werkzeichnung, dreidimensionale Gestaltungstechniken, Schnittzeichnung, Bedarfs- und Gebrauchsgüter, textile/technische Gestaltungen, Schmuckdesign, Unikat, Prototyp, Serie
 
-Designanalyse, Funktionen des Design, Designgeschichte, österreichisches und internationales Design
+Designanalyse, Funktionen des Designs, Designgeschichte, österreichisches und internationales Design
 
 Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse: Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Projektmanagement, Zeitmanagement, Präsentationen, Objektfotografie, Ausstellungen, Modeschau, Videodokumentation, Plakat, Homepage
 
-### 7. Klasse
+7. Klasse:
 
-### 5. Semester – Kompetenzmodul 5
+5. Semester – Kompetenzmodul 5:
 
 ### Bildnerische/Textile/Technische Praxis
 
@@ -1324,7 +1394,7 @@ Gesellschaftliche Normen und Klischees in visuellen Darstellungen, Fotomontage, 
 
 Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse: Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Reprofotografie, Dokumentationsfotografie, Film, Ausstellungsdesign, Webauftritt
 
-### 6. Semester – Kompetenzmodul 6
+6. Semester – Kompetenzmodul 6:
 
 ### Bildnerische/Textile/Technische Praxis
 
@@ -1360,9 +1430,9 @@ Vitrinen- und Schaufenstergestaltung, Bühnenbild, Farbe und Raum, Textilien in 
 
 Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse: Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Homepage, Portfolio, Präsentationen im Schulraum und im öffentlichen Raum, Zusammenarbeit mit außerschulischen Einrichtungen
 
-### 8. Klasse – Kompetenzmodul 7
+8. Klasse – Kompetenzmodul 7:
 
-### 7. Semester
+7. Semester:
 
 ### Bildnerische/Textile/Technische Praxis
 
@@ -1402,7 +1472,7 @@ Einrichtungen und Medien der Kunstvermittlung, Museen, Sammlungen, Ausstellungen
 
 Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse: Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungen in der Schule oder in öffentlichen Bereichen
 
-### 8. Semester
+8. Semester:
 
 ### Bildnerische/Textile/Technische Praxis
 
@@ -1432,27 +1502,33 @@ Eigene bildnerische Arbeit, Bildersammlungen, Themenbereiche
 
 Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Werktagebuch, Präsentationstechniken
 
-## WAHLPLFICHTGEGENSTÄNDE
+## b) Wahlpflichtgegenstände
+
+Wie Anlage A für das Gymnasium mit folgenden Abweichungen:
 
 ## INSTRUMENTALMUSIK UND GESANG
 
 Wie Anlage A/m2.
 
-### BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
+## BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
 
 Wie Anlage A/m1.
 
-### B. FREIGEGENSTÄNDE
+## B) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-### C) UNVERBINDLICHE ÜBUNGEN
+## C) UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A.
 
-### D. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+## D) FÖRDERUNTERRICHT
 
-Wie Anlage B mit folgenden Abweichungen:
+Wie Anlage A.
+
+## E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Anlage A mit folgenden Abweichungen:
 
 ### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
 

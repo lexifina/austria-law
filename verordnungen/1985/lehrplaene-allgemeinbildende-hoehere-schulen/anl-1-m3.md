@@ -8,165 +8,195 @@
 
 Wie Anlage A, mit folgender Anfügung:
 
-Darüber hinaus soll das Realgymnasium für Studierende der Musik musikbegabten jungen Menschen die Möglichkeit bieten, parallel mit einem vollen Musikstudium eine allgemein bildende höhere Schule zu besuchen und zur Reifeprüfung der allgemein bildenden höheren Schule zu gelangen.
+Darüber hinaus soll das Realgymnasium für Studierende der Musik musikbegabten jungen Menschen die Möglichkeit bieten, parallel mit einer Ausbildung an einer Universität für Musik oder einem Musikinstitut mit Öffentlichkeitsrecht eine allgemein bildende höhere Schule zu besuchen und zur Reifeprüfung der allgemein bildenden höheren Schule zu gelangen.
 
 ## ZWEITER TEIL
+
+## KOMPTENZORIENTIERUNG
+
+Wie Anlage A.
+
+## DRITTER TEIL
 
 ## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A, mit folgender Anfügung:
 
-Darüber hinaus ist darauf Bedacht zu nehmen, dass es sich bei den Schülerinnen und Schülern um Studierende einer Universität für Musik oder eines Konservatoriums mit Öffentlichkeitsrecht (Vorbereitungs- oder Ausbildungslehrgänge) handelt.
-
-## DRITTER TEIL
-
-## SCHUL- UND UNTERRICHTSPLANUNG
-
-Wie Anlage A.
+Darüber hinaus ist darauf Bedacht zu nehmen, dass es sich bei den Schülerinnen und Schülern um Studierende einer Universität für Musik oder um Schülerinnen und Schüler an einem Musikinstitut mit Öffentlichkeitsrecht handelt.
 
 ## VIERTER TEIL
 
-## STUNDENTAFEL
+## ÜBERGREIFENDE THEMEN
 
-## Unterstufe
+Wie Anlage A.
 
-- 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+## FÜNFTER TEIL
 
-| Pflichtgegenstände | Klassen und Wochenstunden | Summe 1) | Lehrverpflichtungsgruppe 1a) |
+## ORGANISATORISCHER RAHMEN
 
-| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
+Wie Anlage A.
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+## SECHSTER TEIL
 
-| Deutsch | 15-21 | (I) 2) |
+## STUNDENTAFELN
 
-| Erste lebende Fremdsprache | 12-18 | (I) 2) |
+## (Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
-| Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
+### 1. Unterstufe
 
-| Geographie und Wirtschaftskunde | 7-12 | (III) |
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-| Mathematik | 13-18 | (II) 2) |
+Pflichtgegenstände und verbindliche Übungen:
 
-| Geometrisches Zeichnen | 2-5 | (III) |
+| Pflichtgegenstände | Summe Unterstufe1) | Lehrverpflichtungsgruppe2) |
 
-| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
+| Religion | 2 – 2 – 2 – 2 | (III) |
 
-| Biologie und Umweltkunde | 7-12 | III |
+| Sprachen |
 
-| Chemie | 2-4 | (III) |
+| Deutsch | mind. 15 | (I) |
 
-| Physik | 5-9 | (III) |
+| Lebende Fremdsprache | mind. 13 | (I) |
 
-| Musikkunde | 4 | 4 | 4 | 3 | 15 | III |
+| Mathematik und Naturwissenschaften |
 
-| Bildnerische Erziehung | 7-12 | (IVa) |
+| Mathematik | mind. 13 | (II) |
 
-| Technisches und textiles Werken | 7-12 | IV |
+| Geometrisches Zeichnen3) | mind. 2 | (III) |
 
-| Bewegung und Sport | 13-19 | (IVa) |
+| Digitale Grundbildung | mind. 4 | III |
+
+| Chemie | mind. 2 | (III) |
+
+| Physik | mind. 5 | (III) |
+
+| Biologie und Umweltbildung | mind. 7 | III |
+
+| Wirtschaft und Gesellschaft |
+
+| Geschichte und Politische Bildung | mind. 5 | (III) |
+
+| Geographie und wirtschaftliche Bildung | mind. 7 | (III) |
+
+| Musik, Kunst und Kreativität |
+
+| Musikkunde | mind.15 | III |
+
+| Kunst und Gestaltung | mind. 7 | (IVa) |
+
+| Technik und Design | mind. 4 | IV |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | mind. 13 | (IVa) |
 
 | Verbindliche Übungen |
 
-| Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 4) | III 5) |
+| Bildungs- und Berufsorientierung | mind. 14) | III5) |
 
-| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
+| Sonstige verbindliche Übungen | –6) |
 
-| Gesamtwochenstundenzahl | 29-32 | 30-34 | 30-34 | 32-36 | 125-131 |
+| Schulautonome Vertiefung7) |
 
-_____________________
+| Gesamtwochenstundenzahl | 125-131 |
 
-1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
+____________________________
 
-1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereicheder einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
 
-2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen nicht im Lehrplan vorgesehene Unterrichtsgegenstände geschaffen werden, hat sich die Einstufung an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren, sowie nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrs- und Mobilitätsbildung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
 
-(Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 31, BGBl. II Nr. 337/2017)
+3 Die Verbindung der Pflichtgegenstände Mathematik und Geometrisches Zeichnen ist zulässig, wobei als Summe der Wochenstunden 15 nicht unterschritten werden darf. Sofern Geometrisches Zeichnen im Unterricht von Mathematik integriert wird, sind die Kompetenzbeschreibungen und Anwendungsbereiche zu Geometrisches Zeichnen zu vermitteln.
 
-4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+4 Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+5 Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 42, BGBl. II Nr. 267/2022)
+6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
 
-### Freigegenstände, unverbindliche Übungen, Förderunterricht:
-
-Wie Anlage A für das Realgymnasium.
-
-- 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
-
-| Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
-
-| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
-
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
-
-| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) 1) |
-
-| Erste lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) 1) |
-
-| Geschichte und Sozialkunde/ Politische Bildung | – | 2 | 2 | 2 | 6 | (III) |
-
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
-
-| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
-
-| Geometrisches Zeichnen | – | – | – | 2 | 2 | (III) |
-
-| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
-
-| Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 | III |
-
-| Chemie | – | – | – | 2 | 2 | (III) |
-
-| Physik | – | 1 | 2 | 2 | 5 | (III) |
-
-| Musikkunde | 4 | 4 | 4 | 3 | 15 | III |
-
-| Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-
-| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
-
-| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
-
-| Verbindliche Übung |
-
-| Berufsorientierung4) | – | – | x 3) | x 3) | III |
-
-| Gesamtwochenstundenzahl | 31 | 33 | 32 | 35 | 131 |
-
-________________________
-
-1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
-
-(Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 33, BGBl. II Nr. 337/2017)
-
-3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht der Pflichtgegenstände.
-
-4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-
-(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 45, BGBl. II Nr. 267/2022)
+7 Zur Vertiefung von Kompetenzen im Bereich der allgemeinbildenden Pflichtgegenstände oder zur Ausgestaltung eines typenbildenden, die jeweilige Form ergänzenden, Schwerpunkts durch die Einrichtung von schulautonomen schwerpunktspezifischen Unterrichtsgegenständen.
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
-Wie Anlage A.
+Wie Anlage A für das Realgymnasium.
 
-3. Deutschförderklassen (Unterstufe)
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+Pflichtgegenstände und verbindliche Übungen:
 
-| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe Unterstufe | Lehrver-pflichtungs-gruppe |
 
-| Religion………………………………………. | 2 | (III) |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
-| Weitere Pflichtgegenstände und verbindliche Übungen1…………………………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-| Gesamtwochenstundenzahl…………………... | x3 |
+| Sprachen |
 
-Freigegenstände und unverbindliche Übungen:
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
 
-Wie Anlage A.
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) |
+
+| Mathematik und Naturwissenschaften |
+
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
+
+| Geometrisches Zeichnen | - | - | - | 2 | 2 | (III) |
+
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
+
+| Chemie | - | - | - | 2 | 2 | (III) |
+
+| Physik | - | 1 | 2 | 2 | 5 | (III) |
+
+| Biologie und Umweltbildung | 2 | 2 | 2 | 2 | 8 | III |
+
+| Wirtschaft und Gesellschaft |
+
+| Geschichte und Politische Bildung | - | 2 | 2 | 2 | 6 | (III) |
+
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
+
+| Musik, Kunst und Kreativität |
+
+| Musikkunde | 4 | 4 | 4 | 3 | 15 | III |
+
+| Kunst und Gestaltung | 2 | 2 | 2 | 2 | 8 | (IVa) |
+
+| Technik und Design | 2 | 2 | 2 | 2 | 8 | IV |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
+
+| Verbindliche Übungen |
+
+| Bildungs- und Berufsorientierung | - | - | x1) | x1) | III2) |
+
+| Gesamtwochenstundenzahl | 31 | 33 | 32 | 35 | 131 |
+
+______________________________
+
+1 In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht vonPflichtgegenständen.
+
+2 Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
+
+Wie Anlage A für das Realgymnasium.
+
+### 3. Deutschförderklassen
+
+Pflichtgegenstände und verbindliche Übungen:
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+
+| Deutsch in der Deutschförderklasse | 20 |
+
+| Religion | 2 |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1) | x2) |
+
+| Gesamtwochenstundenanzahl | x3) |
 
 ______________________
 
@@ -176,107 +206,157 @@ ______________________
 
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik.
 
-## Oberstufe
+Freigegenstände und unverbindliche Übungen:
 
-### a) PFLICHTGEGENSTÄNDE
+Wie Anlage A für das Realgymnasium.
 
-| Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+## 2. Oberstufe
 
-| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | 9. Kl. | Oberstufe |
+## a) PFLICHTGEGENSTÄNDE
 
-| Religion/Ethik1) | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-| Deutsch | 3 | 2 | 3 | 2 | 3 | 13 | (I) |
+| Pflichtgegenstände | Summe Oberstufe1) | Lehrverpflichtungsgruppe2) |
 
-| Erste lebende Fremdsprache | 3 | 3 | 2 | 2 | 3 | 13 | (I) |
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
 
-| Zweite lebende Fremdsprache/ Latein | 3 | 2 | 2 | 3 | 3 | 13 | (I) |
+| Deutsch | mindestens 124) | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | – | 2 | 2 | 2 | 2 | 8 | III |
+| Erste lebende Fremdsprache | mindestens 124) | (I) |
 
-| Geographie und Wirtschaftskunde | 2 | 2 | 2 | 1 | – | 7 | (III) |
+| Zweite lebende Fremdsprache/Latein | mindestens 124) | (I) |
 
-| Mathematik | 3 | 2 | 2 | 3 | 3 | 13 | (II) |
+| Geschichte und Politische Bildung | mindestens 6 | III |
 
-| Biologie und Umweltkunde | 2 | 2 | 2 | – | – | 6 | III |
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 
-| Chemie | – | – | – | 2 | 2 | 4 | (III) |
+| Mathematik | mindestens 124) | (II) |
 
-| Physik | – | – | 2 | 2 | 2 | 6 | (III) |
+| Biologie und Umweltbildung | mindestens 6 | III |
 
-| Psychologie und Philosophie | – | – | – | 2 | 2 | 4 | III |
+| Chemie | mindestens 4 | (III) |
 
-| Informatik | 2 | – | – | – | – | 2 | II |
+| Physik | mindestens 6 | (III) |
 
-| Musikkunde *) | 5 | 5 | 5 | 5 | 5 | 25 | III |
+| Psychologie und Philosophie | mindestens 4 | III |
 
-| Bewegung und Sport | 2 | 2 | 2 | – | – | 6 | (IVa) |
+| Informatik | mindestens 2 | II |
 
-| Summe der Pflichtgegenstände | 27 | 24 | 26 | 26 | 27 | 130 |
+| Musikkunde5) | mindestens 20 | III |
 
-____________________
+| Kunst und Gestaltung | mindestens 4 | (IVa) |
 
-*) Typenbildender Pflichtgegenstand.
+| Bewegung und Sport | mindestens 84) | (IVa) |
 
-1) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+| Gesamtwochenstundenzahl | 122-130 |
 
-### b) FREIGEGENSTÄNDE
+___________________________
+
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+4 Mindestens zwei Wochenstunden pro Klasse.
+
+5 Typenbildender Pflichtgegenstand.
+
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
+
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
+
+| Religion/Ethik1) | 2 | 2 | 2 | 2 | 8 | (III)/III |
+
+| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
+
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
+
+| Zweite lebende Fremdsprache/ Latein | 3 | 3 | 3 | 3 | 12 | (I) |
+
+| Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
+
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
+
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
+
+| Biologie und Umweltbildung | 2 | 3 | – | 2 | 7 | III |
+
+| Chemie | – | – | 3 | 2 | 5 | (III) |
+
+| Physik | – | 2 | 3 | 2 | 7 | (III) |
+
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
+
+| Informatik | 2 | – | – | – | 2 | II |
+
+| Musikkunde2) | 5 | 5 | 5 | 5 | 20 | III |
+
+| Kunst und Gestaltung | 2 | 2 | – | – | 4 | (IVa) |
+
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
+
+| Gesamtwochenstundenzahl | 32 | 32 | 33 | 33 | 130 |
+
+____________________________
+
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+2 Typenbildender Pflichtgegenstand.
+
+## b) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-### c) UNVERBINDLICHE ÜBUNGEN
+## c) UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A.
 
-### d) FÖRDERUNTERRICHT
+## d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
 
-e) DEUTSCHFÖRDERKLASSEN (OBERSTUFE)
+## e) DEUTSCHFÖRDERKLASSEN (OBERSTUFE)
 
-| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 
 | Deutsch in der Deutschförderklasse………….. | 20 | (I) |
 
 | Religion………………………………………. | 2 | (III) |
 
-| Weitere Pflichtgegenstände1………………… | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Weitere Pflichtgegenstände1)………………… | x2) | Einstufung wie entsprechender Pflichtgegenstand |
 
-| Gesamtwochenstundenzahl………………….. | x3 |
+| Gesamtwochenstundenzahl………………….. | x3) |
 
-Freigegenstände und unverbindliche Übungen:
+___________________________
 
-Wie Anlage A.
-
-________________________
-
-1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+1 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik.
 
-## FÜNFTER TEIL
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+## SIEBTER TEIL
 
 ## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-Siehe Anlage A.
+Wie Anlage A.
 
-## SECHSTER TEIL
+## ACHTER TEIL
 
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
-### A. PFLICHTGEGENSTÄNDE
+## A) PFLICHTGEGENSTÄNDE
 
-Wie Lehrplan des Realgymnasiums, Anlage A, mit folgender Abweichung:
-
-Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, deren Stundensumme in der Oberstufe höher oder niedriger als in Anlage A ist. Die Lehrstoffe sind in diesen Gegenständen sinngemäß zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze.
+Wie Lehrplan des Realgymnasiums, Anlage A, mit folgenden Abweichungen:
 
 ### DEUTSCH
-
-### Lehrstoff:
-
-Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
 
 ### Didaktische Grundsätze:
 
@@ -286,181 +366,343 @@ Gemäß der Aufgabe dieser Sonderform sind die Bereiche der Musik und der Bedeut
 
 ### LEBENDE FREMDSPRACHE (Erste, Zweite)
 
-### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
+### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Romanes)
 
-Wie Anlage B/m2.
+### Didaktische Grundsätze:
 
-### LATEIN
+Wie Anlage A mit folgendem Zusatz:
 
-### Lehrstoff:
+Gemäß der Aufgabe dieser Sonderform sind die Bereiche der Musik und der Bedeutung der Sprache für die Musik besonders zu berücksichtigen.
 
-Wie Anlage A für das Realgymnasium mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
+### BIOLOGIE UND UMWELTBILDUNG
 
-### GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG
-
-Wie Anlage A für die 5. bis 8. Klasse.
-
-### GEOGRAPHIE UND WIRTSCHAFTSKUNDE
-
-Wie Anlage A.
-
-### MATHEMATIK
-
-Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
-
-### BIOLOGIE UND UMWELTKUNDE
-
-Wie Anlage A für die 5., 6. und 8. Klasse des Gymnasiums.
+Wie Anlage A für das Gymnasium.
 
 ### CHEMIE
 
-Wie Anlage A für die 7. und 8. Klasse des Gymnasiums.
+Wie Anlage A für das Gymnasium.
 
 ### PHYSIK
 
-Wie Anlage A für die 6., 7. und 8. Klasse des Gymnasiums.
+Wie Anlage A für das Gymnasium.
 
 ### PSYCHOLOGIE UND PHILOSOPHIE
 
-Wie Anlage A für die 7. und 8. Klasse des Gymnasiums.
+Wie Anlage A für das Gymnasium.
 
 ### MUSIKKUNDE
 
 ## Unterstufe
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
 
-Wie im Pflichtgegenstand Musikerziehung (Anlage A). Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
+Der Musikkundeunterricht hat die Aufgabe, Schülerinnen und Schülern ästhetische und künstlerische Erfahrungsräume zu öffnen und sie in der Entwicklung ihres eigenen musikalischen Potenzials besonders zu fördern. Ausgehend vom praktischen Musizieren und Gestalten werden musikalische Kenntnisse und Fertigkeiten erworben und systematisch weiterentwickelt. Ziel ist die profunde Vermittlung musiktheoretischer Grundlagen und deren Vernetzung mit der musikalischen Praxis. Wahrnehmungs- und Unterscheidungsfähigkeit1, 2 bilden die Grundlage für musikalisches Qualitätsbewusstsein bezüglich des eigenen musikalischen Tuns und einer kritischen Reflexion des Musikangebots. Durch die verantwortungsvolle Nutzung digitaler Medien/Technologien6 werden zusätzliche Zugänge zur Musik ermöglicht. Die Auseinandersetzung mit Musik fördert die Entwicklung der gesamten Persönlichkeit, leistet einen wertvollen Beitrag zu erfüllter und reflektierter Lebensgestaltung sowie zum gesellschaftlichen Zusammenleben11 und eröffnet Studien- und Berufsperspektiven. Die Begegnung mit unterschiedlichen Erscheinungsformen von Musik und Musiktraditionen unterstützt die Entwicklung der eigenen Identität und befähigt zu offener und wertschätzender Haltung gegenüber kultureller Vielfalt. Die Einsicht, dass Musikausübung einen Spiegel der Gesellschaft darstellt, fördert nicht nur eine bewusste, aktive Teilhabe am musikalischen Leben, sondern leistet damit einen unverzichtbaren Beitrag zur gesellschaftlichen Mitgestaltung. Regelmäßige Auftritte im öffentlichen Raum, einschließlich der Teilnahme an Wettbewerben, erweitern und vertiefen den musikalischen Kompetenzerwerb. Dadurch werden Schülerinnen und Schüler befähigt, am regionalen Kulturleben gestaltend mitzuwirken. Konzert- und Musiktheaterbesuche sowie Kooperationen mit kulturellen Einrichtungen und außerschulischen Bildungspartnern1, 2 bereichern darüber hinaus das Lernen mit und durch Musik.
 
-Die Aufgabe des Gegenstandes Musikkunde ist die profunde Vermittlung musiktheoretischer Grundlagen sowie deren Vernetzung mit der musikalischen Praxis. Die Schülerinnen und Schüler sollen befähigt werden, am regionalen Kulturleben gestaltend mitzuwirken.
+Besondere Bedachtnahme ist auf die Situation der Schülerinnen und Schüler dieser Schulform hinsichtlich der erhöhten Belastungen durch die gleichzeitige Schul- und Instrumental-/Gesangsausbildung zu legen. Letztere findet in Kooperation mit einer Universität für Musik oder einem Musikinstitut mit Öffentlichkeitsrecht statt; die durch den Unterrichtsgegenstand Musikkunde vermittelten Inhalte ermöglichen eine Abdeckung der an diesen Institutionen obligaten musiktheoretischen und -praktischen Ergänzungsfächer.
 
-Besondere Bedachtnahme ist auf die Situation der Schülerinnen und Schüler dieser Schulform hinsichtlich der Belastungen der Schul- und Instrumentalausbildung zu legen. Die Vokal- und Instrumentalausbildung findet an einem Musikinstitut mit Öffentlichkeitsrecht statt; die an diesem Institut obligaten musiktheoretischen und -praktischen Ergänzungsfächer werden jedoch an der Schule durch den Unterrichtsgegenstand Musikkunde abgedeckt.
+### Didaktische Grundsätze (1. bis 4. Klasse):
 
-### Beitrag zu den Aufgabenbereichen der Schule und Beiträge zu den Bildungsbereichen:
+Ausgehend von den unterschiedlichen individuellen Voraussetzungen der Schülerinnen und Schüler werden durch musikalisches Handeln sowie durch regelmäßiges Üben und Wiederholen vielfältige Lernprozesse initiiert und damit Fertigkeiten, Fähigkeiten und Kenntnisse stufenweise erworben, erweitert und vertieft. Das erfordert einen methodisch sinnvollen progressiven Aufbau. Musikkundliche und musikhistorische Kenntnisse sind Ergebnisse der Unterrichtsarbeit in den Kompetenzbereichen Vokales und instrumentales Musizieren, Tanzen, Bewegen und Darstellen sowie Hören und Erfassen. Die Vernetzung der Unterrichtstätigkeit mit der in den Musikkundeunterricht integrierten Chorarbeit und dem Musizieren in Instrumentalensembles trägt zur notwendigen Verbindung von Musizierpraxis, theoretischem Wissen und Reflexion über Musik bei. Aktuelle Medien und Technologien sowie die Arbeit mit Notentexten sind in den Unterricht einzubeziehen.
 
-Wie im Pflichtgegenstand Musikerziehung (Anlage A).
+Schülerinnen und Schüler wissen über ihren Lernfortschritt Bescheid und können Verantwortung für ihren Lernprozess übernehmen.1, 2 Unter Anleitung erwerben sie Strategien und Methoden zum selbstständigen Umgang mit Musik, übernehmen Mitverantwortung für den Unterricht1, 2, beispielsweise bei der Musikauswahl. Sie entwickeln Vertrauen in die eigene Gestaltungsfähigkeit, insbesondere durch die Kooperation mit einer Universität für Musik oder einem Musikinstitut mit Öffentlichkeitsrecht. Die im Musikkundeunterricht erworbenen Kompetenzen unterstützen den Fortschritt in der individuellen Instrumental- und Gesangsausbildung. Die dabei erworbenen künstlerischen Fertigkeiten bereichern ihrerseits wiederum die Lernprozesse des Musikkundeunterrichts.
 
-### Didaktische Grundsätze:
+Dies führt zu einer Sicherung musikalisch-künstlerischer Qualitäten, die regelmäßig in der Öffentlichkeit präsentiert werden.
 
-Die Lehrplanbereiche Chor, Instrumentalensemble, Bewegen, Gestalten, Gehörbildung, Allgemeine Musiklehre/Harmonielehre sind immer im Zusammenhang zu sehen und dem jeweiligen Lernziel entsprechend zu vernetzen. Dabei sind fächerübergreifende und fächerverbindende Aspekte besonders zu berücksichtigen.
-
-Grundlage für theoretisches Wissen hat das musikalische Handeln – auch mit improvisatorischen Mitteln – und der Zusammenhang mit dem musikalischen Werk zu sein. Die einzelnen Stufen: Kennenlernen – Erfahren und Erleben – Erlernen, Erarbeiten und Üben – Wissen und Anwenden (rezeptiv, reproduktiv, kreativ) sind zielorientiert einzusetzen. Ausgehend von den Erfahrungen der Schülerinnen und Schüler ist das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen vor allem praxisorientiert zu wecken und weiter zu entwickeln. Dabei sind auch regionale musikalische Traditionen zu berücksichtigen.
-
-Instrumente, Materialien, Medien und aktuelle Technologien sind mit einzubeziehen. Durch selbstständiges Lernen in verschiedensten Sozialformen ist das Interesse zu fördern, der Lernerfolg zu sichern und zu partnerschaftlichem und kommunikativem Verhalten beizutragen.
-
-Die Schülerinnen und Schüler sollen den Lehrer bzw. die Lehrerin im Unterricht musikalisch tätig erleben.
-
-Ein unerlässlicher Bestandteil der Unterrichtsgestaltung ist die aktive Einbeziehung von Künstlerinnen, Künstlern, Expertinnen und Experten sowie die Verbindung zum regionalen und überregionalen Kulturleben in und außerhalb der Schule. Schulveranstaltungen wie der Besuch von verschiedenartigen musikalischen Veranstaltungen leisten einen wesentlichen Beitrag zur kulturellen Allgemeinbildung.
-
-Projekte und Veranstaltungen können die Schülerinnen und Schüler zu künstlerischer Tätigkeit anregen und das Gemeinschaftserlebnis fördern.
-
-Die Zusammenarbeit mit dem Instrumentalunterricht bzw. Chor oder Orchester hat zur notwendigen Verbindung von Musizierpraxis, theoretischem Wissen und Reflexion über Musik beizutragen.
+Schulische Projekte mit Künstlerinnen und Künstlern sowie Kooperationen mit regionalen und überregionalen Kulturinstitutionen1, 2, Exkursionen, Konzert- und Musiktheaterbesuche ergänzen die künstlerische Tätigkeit der Schülerinnen und Schüler, fördern ihre soziale Kompetenz und erweitern ihren kulturellen Horizont.
 
 In der 1. Klasse sind drei Schularbeiten (eine im 1. Semester, zwei im 2. Semester), in der 2. bis 4. Klasse sind vier Schularbeiten (zwei im 1. Semester, zwei im 2. Semester) durchzuführen.
 
-### Lehrstoff:
+Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Interkulturelle Bildung5, Medienbildung6, Politische Bildung7, Sprachliche Bildung und Lesen10, Umweltbildung für nachhaltige Entwicklung11, Wirtschafts-, Finanz- und Verbraucher/innenbildung13.
 
-### Kernbereich:
+### Zentrale fachliche Konzepte (1. bis 4. Klasse):
 
-### 1. und 2. Klasse:
+Der Unterrichtsgegenstand Musikkunde orientiert sich an den nachfolgenden vier zentralen fachlichen Konzepten, welche Produktion, Rezeption und Reflexion1, 2, 13 von Musik in ihren vielfältigen Erscheinungsformen prägen und zu musikalisch-ästhetischer Erfahrung führen. Sie sind untereinander vernetzt und dienen als Orientierung und Strukturierung, um eine umfassende Auseinandersetzung mit musikalischen und außermusikalischen Inhalten für Schülerinnen und Schüler und Lehrerinnen und Lehrer zu gewährleisten:
 
-### Chor:
+Das Konzept Klangsprache und Klangstruktur umfasst musikalische Parameter (Ton-Klanghöhe, Ton-/Klangdauer, Klangstärke, Klangfarbe) als Bausteine und Gestaltungsmittel für die vielfältigen musikalischen Strukturen und Formen sowie deren Notation.
 
-Stimmbildung und Sprecherziehung in Gruppen und chorisch (Lockerung, Haltung, Atmung, Ansatz, Artikulation); Repertoireerwerb auch unter Berücksichtigung der Hörerfahrung und der regionalen musikalischen Traditionen; Erarbeiten und Üben ein- und mehrstimmiger Lieder und Sprechstücke im Hinblick auf musikalische und sprachliche Genauigkeit; Gestaltung von Liedern aus verschiedenen Stilrichtungen, Epochen und Kulturkreisen mit oder ohne Begleitung, auch in Verbindung mit Bewegung
+Das Konzept Tradition und Innovation setzt einen direkten Bezug zur persönlichen Lebenswelt der Kinder und Jugendlichen und thematisiert unterschiedliche Musikstile und Aufführungspraktiken im kulturgeschichtlichen Kontext und hinsichtlich ihres Innovationspotenzials.
 
-### Instrumentalensemble:
+Das Konzept Funktion und Wirkung umfasst verschiedene Musikpraktiken in sozialen Räumen und spannt den Bogen von Musik zur gemeinschaftlichen Festgestaltung bis hin zum individuellen und kollektiven musikalischen Erleben und Gestalten.
 
-Grundlagen des Zusammenspiels: gemeinsames Stimmen, Intonationsübungen, Bedeutung von Stricharten bei Streichinstrumenten; auf die Zeichen des Dirigenten reagieren lernen; Einstudierung und Musizieren von einfachen Ensemblestücken in verschiedenen Besetzungen
+Das Konzept Wahrnehmung und Ausdruck setzt sich mit Musikbegegnung, musikalischem Handeln und ästhetischem Empfinden auseinander und thematisiert die kulturelle Vielfalt und klangliche Vielschichtigkeit von Musik.
 
-### Bewegen:
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
 
-Bewegung in Verbindung mit Stimmbildung; Erarbeiten und Üben von Körperhaltung und Bewegungsabläufen; gebundene und freie Bewegungsformen auch unter Einbeziehung von Materialien und Instrumenten; Erfahren von Metrum, Takt, Rhythmus, Melodie sowie Form, Klang und Stil durch Bewegung; Gruppentänze, vorgegebene und selbsterarbeitete Tanzformen, Tanzlieder
+Im Zentrum des Musikkundeunterrichts steht musikalisches Handeln im Kontext. Dieses umfasst die Kompetenzbereiche 1. Vokales und instrumentales Musizieren, 2. Tanzen, Bewegen und Darstellen, 3. Hören und Erfassen und führt zu ästhetischer und künstlerischer Erfahrung sowie zu musikbezogenen Kenntnissen und Fertigkeiten. Die Umsetzung erfolgt durch: Gestalten, Improvisieren, Erfinden, Informieren, Reflektieren, Lesen, Notieren, Beschreiben, Bearbeiten, Interagieren und Anleiten.
 
-### Gestalten:
+Der Kompetenzbereich Vokales und instrumentales Musizieren umfasst den gestalterischen und reflektierten Umgang mit der eigenen Stimme10, dem Körper, Instrumenten und Medien/Technologien6. Ziele sind der Erwerb eines umfassenden und zunehmend anspruchsvollen Lied- und Musizier-Repertoires aus ein- und mehrstimmigen Liedern und Stücken unterschiedlicher Stilrichtungen und Kulturen sowie der improvisatorische Einsatz von Stimme und Instrumenten.
 
-Textliches, darstellendes und bildnerisches Gestalten zur Musik; kreatives Spiel mit Rhythmen, Tönen und Klängen; Nutzung von Medien und neuen Technologien
+Der Kompetenzbereich Tanzen, Bewegen und Darstellen umfasst einerseits Körperwahrnehmung, Bewegungsabläufe und Bewegungsqualitäten, andererseits ist es das Ziel, musikalische und außermusikalische Inhalte zu gestalten. Weiters soll eine Auswahl von regionalen und internationalen Tänzen erarbeitet und die Entwicklung von eigenen Choreografien gefördert werden.
 
-### Gehörbildung:
+Der Kompetenzbereich Hören und Erfassen umfasst die Auseinandersetzung mit Klängen und Geräuschen der Lebenswelt und die bewusste Verarbeitung von Höreindrücken bis hin zu einem differenzierten Erfassen von erklingender und notierter Musik. Im Besonderen ist das eigene musikalische Gestalten darin einzubinden. Ein Ziel ist dabei die Aneignung eines Hörrepertoires aus Werken unterschiedlicher Kulturen, Gattungen und Stile. Weiters sollen Funktion und Wirkung von Musik anhand ausgewählter Beispiele beschrieben und es soll darüber reflektiert und kommuniziert werden.1, 2, 10 Dabei ist die Anwendung einer musikbezogenen Fachsprache zu vermitteln.
 
-Erfahren, Beschreiben und Bewerten der akustischen Umwelt; Entwicklung von emotionalen, aber auch kognitiven Bezügen zur Musik durch Hören ausgewählter Beispiele aus verschiedenen Epochen, Stilen, Funktionsbereichen und Kulturkreisen und beim vokalen und instrumentalen Musizieren; Solmisation und Blattsingübungen; einstimmige Melodiediktate in verschiedenen Tonarten; Hören von Dur-Dreiklängen und ihren Umkehrungen; Arbeit mit der Stimmgabel; rhythmische Übungen und Rhythmusdiktate mit steigendem Schwierigkeitsgrad; Erkennen von Taktarten
+Im Sinne der Vorgaben von Medienbildung und informatischer Bildung werden neue Medien/Technologien musikalisch adäquat eingesetzt und zur Unterstützung individueller und kooperativer Lern- und Gestaltungsprozesse6 genutzt.
 
-### Allgemeine Musiklehre/Harmonielehre:
+Ein Beitrag des Unterrichtsgegenstandes Musikkunde zur politischen Bildung ist die gesellschaftskritische Reflexion des Potenzials von Musik, politische Botschaften zu transportieren, aber auch das Aufzeigen der Gefahr, Musik für politische Zwecke zu missbrauchen.7
+
+Musik leistet einen umfassenden Beitrag zur sprachlichen Bildung, da die Auseinandersetzung damit neben der Entwicklung einer Fachsprache durch Sprecherziehung, Stimmbildung und Singen auch die sprechtechnischen Grundlagen fördert. Insbesondere die Beschäftigung mit fremdsprachigem Liedgut führt auch an die Phonetik und Semantik von Fremdsprachen heran.10 Die intensive Auseinandersetzung mit Musik fördert die Erkenntnis der künstlerischen Dimension von Sprache sowie des Sprachaspekts musikalischer Strukturen.
+
+### Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):
 
 ### 1. Klasse:
 
-Grundbegriffe der Musiklehre: Violin- und Bassschlüssel, Notenwerte, Halbtonschritte, Ganztonschritte und Intervalle in Verbindung mit Tonleitern, Pentatonik, Dreiklänge (Dur, Moll), Metrum, Takt, Rhythmus, Tempobezeichnungen; dynamische Bezeichnungen; Motiv, Thema; Wiederholung, Sequenz, Umkehrung, Variierung; zwei- und dreiteilige Liedform; Einblicke in das Leben von Musikerinnen und Musikern in Zusammenhang mit ausgewählten Musikbeispielen
+### Kompetenzbereich Vokales und instrumentales Musizieren
+
+Die Schülerinnen und Schüler können
+
+- – die eigene Stimme als Instrument wahrnehmen sowie gestaltend und improvisatorisch einsetzen.10
+
+- – Lieder ausdrucksvoll singen und gestalten sowie Liedtexte inhaltlich verstehen.10
+
+- – mit Tonmaterial, Klängen, Geräuschen und Instrumenten improvisieren sowie Vokal- und Instrumentalstücke gestalten.
+
+- – grundlegende Elemente der Klangsprache erkennen, benennen und mit unterschiedlichen Notationsmöglichkeiten aufschreiben.
+
+- – Texte, Bilder und Stimmungen mit musikalischen Mitteln umsetzen und klanglich darstellen.
+
+### Kompetenzbereich Tanzen, Bewegen und Darstellen
+
+Die Schülerinnen und Schüler können
+
+- – Musik erfassen und Bewegungsabläufe in Zeit und Raum erleben und bewusst steuern.
+
+- – freie und gebundene Bewegungen zur Musik ausführen und an Tanzspielen teilnehmen.
+
+### Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – mit gerichteter Aufmerksamkeit das eigene Singen und Musizieren insbesondere mit Blick auf rhythmische und melodische Strukturen sowie andere akustische Erscheinungen hörend erfassen und beschreiben.
+
+- – Hörbeispiele unterschiedlicher Stilrichtungen erkennen und hinsichtlich ihrer musikalischen Parameter erfassen sowie zunehmend mit Fachvokabular beschreiben.
+
+- – Singstimmen hinsichtlich ihres vielschichtigen Klangbildes unterscheiden und benennen sowie ausgewählte Instrumente visuell und akustisch erkennen und beschreiben.
+
+### Anwendungsbereiche
+
+- – Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme: spielerisches Experimentieren, Improvisieren, Reflektieren und Üben unter Berücksichtigung stimmbildnerischer Aspekte10
+
+- – Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument: Erscheinungsformen, Klangmaterialien wie Holz, Metall, Fell, Glas, Stein, Kunststoffe11
+
+- – Von Alltagsbewegungen zur Performance: freie und gebundene Bewegungen und Bewegungsmuster zur Musik, tänzerische Spiele
+
+- – Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition: musikalische Parameter in Bezug zu Vorgegebenem und Selbstgestaltetem und Grundbegriffe
+
+- – Von Puls/Metrum zu Takt und Rhythmus: rhythmische Grundlagen und Bausteine in Bezug zu Vorgegebenem und Selbstgestaltetem
+
+- – Von Motiv und Thema zur musikalischen Form und Gattung: Wiederholung, Veränderung und Kontrast als Gestaltungsprinzipien in Musik, Kunst und Alltag
+
+- – Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen: musikalische Stimmungsbilder und Klanggeschichten
+
+- – Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten: Alltag und Berufsleben1, 2
+
+- – Musik zwischen Vertrautem und Neuem: Geräusch- und Klangwelten, Aufnahmetechniken
+
+- – Musikhören vom Handwerk zur Kunst: rhythmische und melodische Strukturen, emotionale Bezüge
 
 ### 2. Klasse:
 
-Alle Dur- und Molltonleitern; Feinbestimmung der Intervalle; Chromatik; Dreiklangsarten (Dur, Moll, vermindert, übermäßig), Dreiklangsumkehrungen; Klangstrukturen neuer Musik; Quintenzirkel; Rhythmus: spezielle Rhythmusbildungen (punktierte, Synkopen), Takt, Auftakt; die menschliche Stimme: Funktionsweise, Gattungen; optisches und akustisches Erkennen der gebräuchlichen Instrumente und deren Spielweise; Variation, Reihenform, Rondo;
+### Kompetenzbereich Vokales und instrumentales Musizieren
 
-Musikerinnen und Musiker in ihrem historisch-sozialen Umfeld in Verbindung mit ausgewählten Musikbeispielen
+Die Schülerinnen und Schüler können
 
-### 3. und 4. Klasse:
+- – stimmtechnische Grundlagen (Lockerung, Haltung, Atmung, Ansatz, Artikulation) anwenden und kennen ihren Tonumfang.
 
-### Chor:
+- – rhythmische und melodische Strukturen Motive erfinden, bearbeiten und sowohl stimmlich als auch instrumental umsetzen.
 
-Stimmbildung unter Berücksichtigung der körperlichen und entwicklungspsychologischen Voraussetzungen; stilgerechter Einsatz der Stimme; Wiederholung, Festigung und Erweiterung des Repertoires; ein- und mehrstimmige Lieder und Chorsätze aus verschiedenen Kulturkreisen und Epochen in möglichst stilgerechter Umsetzung unter Berücksichtigung der mutierenden Stimmen und im Hinblick auf musikalische und sprachliche Genauigkeit
+- – eine Auswahl von regionalen, internationalen und anlassbezogenen Liedern und Stücken (auch auswendig) singen und musizieren.
 
-### Instrumentalensemble:
+- – Melodieverlauf, Rhythmus, Dynamik, Tempo und Artikulation in der Notation erfassen und umsetzen.
 
-Ensemblebildung entsprechend dem instrumentalen Ausbildungsstand und der Verfügbarkeit von Besetzungen; Musizieren von Stücken verschiedener Epochen und Stilrichtungen unter praktischer Umsetzung von musikkundlichen Inhalten; musikalisches Gestalten und technische Umsetzung von Phrasierung, Artikulation, Dynamik und Agogik
+- – Außermusikalisches mit musikalischen Mitteln umsetzen und klanglich darstellen.
 
-### Bewegen:
+### Kompetenzbereich Tanzen, Bewegen und Darstellen
 
-Bewegung in Verbindung mit Stimmbildung; kinesiologische Übungen; verschiedene Bewegungsformen und Tänze unter Berücksichtigung der aktuellen Musik; exemplarische Tänze zur Musikgeschichte und aus verschiedenen Kulturkreisen; Erfassen und Darstellen musikalischer Gestaltungsprinzipien durch Bewegung
+Die Schülerinnen und Schüler können
 
-### Gestalten:
+- – sich nach Puls/Metrum, Takt, Rhythmus, Dynamik und Form unter Berücksichtigung von gestischer und mimischer Gestaltung bewegen.
 
-Gestaltung von Musikstücken mit gegebenen oder selbst erfundenen rhythmischen und melodischen Motiven, Texten und Bewegungsabläufen; musikalische Umsetzung von Stimmungen, Gefühlen und bildlichen Darstellungen; Gestaltung szenischer Abläufe; Einbeziehung aktueller Medien
+- – einfache Tänze und Bewegungseinheiten ausführen sowie selbst und im Team erfinden.
 
-### Gehörbildung:
+### Kompetenzbereich Hören und Erfassen
 
-Hören von Musik in Bezug auf Formen, Gattungen und Stile aus verschiedenen Epochen und Kulturkreisen; kritische Auseinandersetzung mit den Wirkungen von Musik; fachliches Verbalisieren von Hörerfahrungen; ein- und zweistimmige Melodiediktate; Erkennen von Kirchentonarten und Molltonarten; Blattsingen von Melodien in allen Dur- und Molltonarten; Erkennen von harmonischen Funktionen, Chromatik, Solmisation; Singen und Erkennen von Intervallen, Dreiklängen (Dur, Moll, übermäßig und vermindert) und ihren Umkehrungen; Arbeit mit der Stimmgabel; Übungen in verschiedenen Taktarten, Rhythmusdiktate
+Die Schülerinnen und Schüler können
 
-### Allgemeine Musiklehre/Harmonielehre:
+- – rhythmische, melodische und harmonische Klangstrukturen erfassen, beschreiben und in verschiedenen Notationsformen schriftlich festhalten.
+
+- – Hörbeispiele unterschiedlicher Stilrichtungen und Kulturen hinsichtlich ihrer Gestaltungselemente und Formverläufe erfassen und mit Fachvokabular beschreiben.
+
+- – Stimmgattungen hörend unterscheiden und benennen sowie die Bau- und Spielweise von Instrumenten beschreiben.
+
+### Anwendungsbereiche
+
+- – Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme: Lockerung, Haltung, Atmung, Ansatz, Artikulation10
+
+- – Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument: Klangerzeugung und Klanggestaltung mit Hilfe von Saiten, Röhren, Fellen, Platten, Stäben, Tasten, Pedalen6
+
+- – Von Alltagsbewegungen zur Performance: gestisches und mimisches Gestalten, Bewegungsimprovisationen allein und im Dialog, einfache Tänze
+
+- – Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition: Tonsysteme, Intervalle und Akkorde in Bezug zu Vorgegebenem und Selbstgestaltetem
+
+- – Von Puls/Metrum zu Takt und Rhythmus: Vertiefung der rhythmischen Grundlagen und Erweiterung um Besonderheiten in Takt und Rhythmus
+
+- – Von Motiv und Thema zur musikalischen Form und Gattung: äußere Gestalt und innere Struktur von ausgewählten Liedern und Instrumentalstücken
+
+- – Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen: Improvisationen und klangkompositorische Gestaltungen mit Bodypercussion, Stimme, Instrumenten
+
+- – Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten: Kunstkonsum und Medienrummel1, 2, 13
+
+- – Musik zwischen Vertrautem und Neuem: Musikwelten – Weltmusik5
+
+- – Musikhören vom Handwerk zur Kunst: formale Strukturen, klangliche Vielschichtigkeit und Darstellung des Außermusikalischen
 
 ### 3. Klasse:
 
-Intervalle mit Feinbestimmung; harmonische Funktionen; Festigung des Dur/Moll Bereichs; komplexere rhythmische Strukturen, Notation in verschieden Taktarten; Lied, Oper, Oratorium, Musical, Suite, Konzert, Programmmusik; Musik und Biografien von Musikerinnen und Musikern in ihrem historisch-sozialen Umfeld; Auseinandersetzung mit der akustischen Umwelt; Umgang mit Medien, Arbeit mit dem Computer
+### Kompetenzbereich Vokales und instrumentales Musizieren
+
+Die Schülerinnen und Schüler können
+
+- – unter Berücksichtigung stimmlicher Entwicklungen (insbesondere der Mutation) Vokalstücke unterschiedlicher Stile singen und interpretieren sowie Texte kritisch hinterfragen, reflektieren und ihren Kontext erkennen.7
+
+- – zum Musizieren anleiten und einfache Dirigiertechniken ausführen.
+
+- – mit Instrumenten Stücke unterschiedlicher Stile, Arrangements und Liedbegleitungen umsetzen.
+
+- – mit rhythmischen, melodischen und harmonischen Strukturen und komplexeren musikalischen Formverläufen umgehen und diese im Singen und Musizieren erfahren.
+
+### Kompetenzbereich Tanzen, Bewegen und Darstellen
+
+Die Schülerinnen und Schüler können
+
+- – vorgegebene und erfundene Schritt- und Bewegungsabfolgen in unterschiedlichen Aufstellungsformen umsetzen und Tänze verschiedener Länder, Kulturen und Stilrichtungen ausführen sowie Choreografien selbst gestalten.
+
+- – Stimmungen, Geschichten und Handlungen in unterschiedlichen künstlerischen Darstellungsformen umsetzen und unter Einbeziehung von Ausdrucksmitteln aus den Bereichen Bewegung, Tanz, Musik und darstellendes Spiel entwickeln und szenisch interpretieren.
+
+### Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – Intervalle, Dur- und Molltonleitern, Dreiklänge und ihre Umkehrungen erkennen, benennen und notieren.
+
+- – komplexere Klangstrukturen erfassen und beschreiben sowie über eigene Musikproduktionen und damit verbundene Lernerfahrungen reflektieren.
+
+- – Hörbeispiele unterschiedlicher Stilrichtungen und Kulturen in verschiedenen Interpretationen hinsichtlich ihrer Wirkung und Funktion erfassen und mit Fachvokabular beschreiben.
+
+- – Klang und Funktion von menschlichen Stimmen und Instrumenten in unterschiedlichen Besetzungen im Kontext musikalischer Werke erfassen und beschreiben.
+
+### Anwendungsbereiche
+
+- – Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme: Entwicklungsprozesse in den verschiedenen Lebensaltern; stilgerechter Einsatz und Wirkung der Stimme10
+
+- – Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument: Klangkörper und Besetzungsformen in verschiedenen Musikstilen
+
+- – Von Alltagsbewegungen zur Performance: komplexere Schritt- und Bewegungsabfolgen (vorgegeben und erfunden) in unterschiedlichen Aufstellungsformen
+
+- – Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition: Tonsysteme, Intervalle und Akkorde in Bezug zu verschiedenen Stilrichtungen und eigenen Arrangements und Kompositionen
+
+- – Von Puls/Metrum zu Takt und Rhythmus: rhythmische Strukturen in ausgewählten Musikstücken
+
+- – Von Motiv und Thema zur musikalischen Form und Gattung: äußere Gestalt und innere Struktur von ausgewählten musikalischen Großformen
+
+- – Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen: Soundscape-Gestaltungen, Soundcollagen zu Filmszenen6, Mediengestaltung (Jingles, Podcasts, Hörspiele und Filmvertonungen) und Urheberrecht
+
+- – Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten: von der historischen Aufführungspraxis bis zu heutiger Live-Performance und Musikproduktion1, 2, 6
+
+- – Musik zwischen Vertrautem und Neuem: gegenseitige Beeinflussung unterschiedlicher Musikrichtungen und Musiktraditionen
+
+- – Musikhören vom Handwerk zur Kunst: Interpretationsvergleiche und ästhetisches Empfinden
 
 ### 4. Klasse:
 
-Alt- und Tenorschlüssel, modale Tonarten; alle Dreiklangsarten mit ihren Umkehrungen; Funktionen in Dur und Moll; Ganztonleiter; unregelmäßige Taktarten; polyphone Formen und Techniken, Sonatenhauptsatzform, Sonate und Symphonie, exemplarische Kompositionen der zeitgenössischen Musik; die großen Entwicklungslinien der Musik und ihre bedeutenden Persönlichkeiten im historischen, sozialen und wirtschaftlichen Umfeld; Arbeit mit dem Computer
+### Kompetenzbereich Vokales und instrumentales Musizieren
 
-### Erweiterungsbereich:
+Die Schülerinnen und Schüler können
 
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im Dritten Teil)
+- – Vokalwerke unterschiedlicher Stile und Kulturen mehrstimmig a cappella und mit Begleitung singen und zur Aufführungsreife bringen.
+
+- – einfache Vokal- und Instrumentalstücke vom Blatt umsetzen und Melodien transponieren.
+
+- – mit Stimme und Instrumenten Szenen und Performances künstlerisch gestalten und mit unterschiedlichen Notationsformen und Aufnahmetechniken festhalten.
+
+- – im Umgang mit Medien/Technologien musikalisch-künstlerische Gestaltungsfähigkeit zeigen und die Klang- und Ausdrucksmöglichkeiten von Stimme und Instrumenten erweitern.
+
+- – außermusikalische Inhalte unter Einbeziehung musikalischer und andere künstlerischer Ausdrucksmittel gestalten und präsentieren.
+
+### Kompetenzbereich Tanzen, Bewegen und Darstellen
+
+Die Schülerinnen und Schüler können
+
+- – historische und moderne Tänze/Choreografien ausführen sowie Choreografien selbst und im Team erfinden, entwickeln und gestalten.1, 2
+
+### Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – Tonsysteme in ihren linearen und vertikalen Ausrichtungen erkennen, benennen und notieren.
+
+- – sich in Partituren orientieren.
+
+- – Hörbeispiele hinsichtlich ihrer kulturhistorischen Bedeutung erfassen5, anhand ihrer Stilmerkmale einordnen und mit innovativen Entwicklungen ihrer Zeit in Beziehung setzen.
+
+- – ausgehend von der eigenen musikalischen Ausbildung das öffentliche Musikangebot wahrnehmen, kritisch reflektieren und sowohl kognitive, emotionale als auch soziale Bezüge zur Musik herstellen.6
+
+### Anwendungsbereiche
+
+- – Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme: Vokaltraditionen im Kontext1, 2, 10
+
+- – Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument: elektrifizierte, digitale, virtuelle Instrumente, Aufzeichnungs- und Wiedergabetechnologien6
+
+- – Von Alltagsbewegungen zur Performance: Tanz- und Bewegungsformen in Vergangenheit und Gegenwart
+
+- – Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition: Tonsysteme, Intervalle und Akkorde in vielfältigen Notationsformen und eigenen Arrangements und Kompositionen
+
+- – Von Puls/Metrum zu Takt und Rhythmus: rhythmische Strukturen in Klassik, Pop, Jazz und Weltmusik und im Vergleich zueinander
+
+- – Von Motiv und Thema zur musikalischen Form und Gattung: formale Strukturen in Klassik, Pop, Jazz und Weltmusik und im Vergleich zueinander
+
+- – Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen: Musik und Musiktheater auf der Bühne1, 2, 6, 7
+
+- – Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten: gesellschaftliche und politische Herausforderungen, Einflüsse und Zusammenhänge1, 2, 7
+
+- – Musik zwischen Vertrautem und Neuem: Musikgeschmack und Toleranz5
+
+- – Musikhören vom Handwerk zur Kunst: Stilmerkmale und Tonsymbolik auch in Wechselbeziehung von Gehörtem und Gelesenem
+
+| 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
 
 ## Oberstufe
 
-### Bildungs- und Lehraufgabe (5. bis 9. Klasse):
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Es gelten die Zielsetzungen der Pflichtgegenstände Musikerziehung (Anlage A) und Musikerziehung am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1).
+Es gelten die Zielsetzungen der Pflichtgegenstände Musik (Anlage A) und Musik am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1).
 
 Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
 
 Der praxisorientierte und intellektuelle Zugang zur Musik soll zur künstlerisch-individuellen Entwicklung der Studierenden wesentlich beitragen und mögliche Berufsperspektiven eröffnen. Die im Unterricht erworbenen musikalischen Kompetenzen sollen die Schülerinnen und Schüler zu Selbstständigkeit, Kritikfähigkeit, Teamfähigkeit und Professionalität hinführen.
 
-Auf die spezielle Situation der Schülerinnen und Schüler dieser Schulform hinsichtlich der Belastungen der Schul- und Instrumentalausbildung ist besonders Bedacht zu nehmen. Die Vokal- und Instrumentalausbildung findet an Musikinstituten mit Öffentlichkeitsrecht statt; die an diesen Instituten obligaten musiktheoretischen und –praktischen Ergänzungsfächer werden an der Schule durch den Unterrichtsgegenstand Musikkunde abgedeckt.
+Auf die spezielle Situation der Schülerinnen und Schüler dieser Schulform hinsichtlich der Belastungen der Schul- und Instrumentalausbildung ist besonders Bedacht zu nehmen. Die Vokal- und Instrumentalausbildung findet an einer Universität für Musik oder an einem Musikinstitut mit Öffentlichkeitsrecht statt; die an diesen Einrichtungen obligaten musiktheoretischen und -praktischen Ergänzungsfächer werden an der Schule durch den Unterrichtsgegenstand Musikkunde abgedeckt.
 
 Der Erwerb und die Festigung von Kompetenzen in den Bereichen Musikpraxis und Musikrezeption geschehen anhand des Lehrstoffs des jeweiligen Semesters/der jeweiligen Klasse.
 
-### Beiträge zu den Aufgabenbereichen der Schule
-
-Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiterzuentwickeln und zu vertiefen.
-
 ### Beiträge zu den Bildungsbereichen
 
-Es gelten die im Lehrplan des Pflichtgegenstandes Musikerziehung definierten Beiträge zu den Bildungsbereichen.
+Es gelten die im Lehrplan des Pflichtgegenstandes Musik (Anlage A) definierten Beiträge zu den Bildungsbereichen.
 
 Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
 
-Mensch und Gesellschaft: Der Musikunterricht soll einen vertieften Einblick in das Berufsfeld Musik geben sowie Voraussetzungen für weiterführende musikalische Studien und die Wahl eines musikbezogenen Berufes schaffen.
+Mensch und Gesellschaft: Der Musikkundeunterricht soll einen vertieften Einblick in das Berufsfeld Musik geben sowie Voraussetzungen für weiterführende musikalische Studien und die Wahl eines musikbezogenen Berufes schaffen.
 
-### Didaktische Grundsätze (5. bis 9. Klasse)
+### Didaktische Grundsätze (5. bis 8. Klasse)
 
-Es gelten die didaktischen Grundsätze der Pflichtgegenstände Musikerziehung (Anlage A) sowie Musikerziehung am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1).
+Es gelten die didaktischen Grundsätze der Pflichtgegenstände Musik (Anlage A) sowie Musik am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1).
 
 Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
 
@@ -472,33 +714,33 @@ Die im Musikkundeunterricht erworbenen Kompetenzen unterstützen die künstleris
 
 Durch die Mitwirkung an von der Schule organisierten musikalischen Veranstaltungen sollen Schülerinnen und Schüler lernen, sich öffentlich zu präsentieren sowie Arbeitsprozesse zu dokumentieren und zu reflektieren.
 
-Der Besuch von Proben und Aufführungen professioneller Ensembles soll vertiefte musikalische Erlebnisse vermitteln. Er vermag Einblick in Tätigkeitsbereiche von Berufsmusikern und -innen und damit Entscheidungshilfen hinsichtlich einer möglichen Berufswahl zu bieten.
+Der Besuch von Proben und Aufführungen professioneller Ensembles soll vertiefte musikalische Erlebnisse vermitteln. Er vermag Einblick in Tätigkeitsbereiche von Berufsmusikern und Berufsmusikerinnen und damit Entscheidungshilfen hinsichtlich einer möglichen Berufswahl zu bieten.
 
 Hausübungen dienen der Festigung der im Unterricht erworbenen Kompetenzen.
 
-Die Anzahl und der Zeitrahmen für Schularbeiten sind dem Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A zu entnehmen. Stimmbildung/Chor/Ensemble/Orchester im Kompetenzbereich Musikpraxis sind pro Schulstufe mit je zwei Wochenstunden zu führen.
+Die Anzahl und der Zeitrahmen für Schularbeiten sind dem Abschnitt „Schularbeiten“ des fünften Teiles der Anlage A zu entnehmen. Stimmbildung/Chor/Ensemble/Orchester im Kompetenzbereich Musikpraxis sind pro Schulstufe mit je zwei Wochenstunden zu führen.
 
 ### Kompetenzmodell
 
-Das zentrale Handlungsfeld des Musikunterrichts ist „Musikalisches Handeln und Wissen im Kontext“. Es umfasst die Bereiche Musikpraxis und Musikrezeption. Musiktheoretisches Wissen wird in direkter Verbindung mit Musikpraxis und Musikrezeption vermittelt.
+Das zentrale Handlungsfeld des Musikkundeunterrichts ist „Musikalisches Handeln und Wissen im Kontext“. Es umfasst die Bereiche Musikpraxis und Musikrezeption. Musiktheoretisches Wissen wird in direkter Verbindung mit Musikpraxis und Musikrezeption vermittelt.
 
 Der musikalische Kompetenzerwerb beinhaltet die Förderung dynamischer Kompetenzen, die in ständiger Wechselwirkung mit Musikpraxis und Musikrezeption stehen.
 
-Musikpraxis umfasst die Kompetenzbereiche „Vokales und instrumentales Gestalten“, „Improvisieren, Interpretieren und Gehörbildung“ sowie „Hören, Erfassen, Lesen und Notieren“. Musikrezeption umfasst den Kompetenzbereich „Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen“.
+Musikpraxis umfasst die Kompetenzbereiche „Vokales und instrumentales Gestalten, Improvisieren, Interpretieren und Gehörbildung“ und „Hören, Erfassen, Lesen und Notieren“. Musikrezeption umfasst den Kompetenzbereich „Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen“.
 
 Vokales und instrumentales Gestalten
 
 Regelmäßiges und aufbauendes musikalisches Training ist Voraussetzung für musikalische Bildung. Auf Genauigkeit, Sicherheit und künstlerischen Ausdruck ist besonderer Wert zu legen.
 
-Improvisieren, Interpretieren und Gehörbildung
+Improvisieren, Interpretieren und Gehörbildung:
 
 Regelmäßige und stilistisch vielfältige Improvisationsübungen fördern Kreativität und musikalische Phantasie. Bei der Interpretation des erarbeiteten Repertoires ist auf Präzision und musikalischen Ausdruck besonderer Wert zu legen. Eine inhaltlich breit angelegte Gehörbildung bildet die Grundlage für ein ganzheitliches Erfassen von Musik sowohl im Bereich des vokalen und instrumentalen Gestaltens als auch des Hörens.
 
-Hören, Erfassen, Lesen und Notieren
+Hören, erfassen, lesen und notieren:
 
 Auf die Förderung von Kreativität und eigenständigen Gestaltungsversuchen ist besonderer Wert zu legen.
 
-Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen
+Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen:
 
 Das sich durch die Auseinandersetzung mit Formenlehre, Werkanalyse und Musikgeschichte ergebende musikkundliche Wissen und die damit im Zusammenhang stehenden Kompetenzen sollen die Schülerinnen und Schüler dazu befähigen, Musik aus verschiedenen Bereichen zu beschreiben und zu analysieren. Dadurch wird die Fähigkeit zu emotionaler und intellektuell-argumentativer Auseinandersetzung mit Musik vertieft.
 
@@ -506,7 +748,7 @@ Das sich durch die Auseinandersetzung mit Formenlehre, Werkanalyse und Musikgesc
 
 Der Musikkundeunterricht unterstützt die Entwicklung folgender dynamischer Kompetenzen:
 
-- a) Soziale Kompetenzen:
+- a) Soziale Kompetenzen
 
   - – einander zuhören
 
@@ -574,141 +816,25 @@ Der Musikkundeunterricht unterstützt die Entwicklung folgender dynamischer Komp
 
 ### Semesterübergreifende Kompetenzen
 
-Die hier angeführten, für die gesamte Oberstufe gleichlautend formulierten Kompetenzen des Kompetenzbereichs Musikpraxis „Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung“ sind im Unterricht mit dem Lehrstoff des/der jeweiligen Semesters/Schulstufe zu verknüpfen. Sie sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine Progression innerhalb der Kompetenzen. Musikpraxis ist eine wesentliche Grundlage des gesamten Musikkundeunterrichts und erfährt in den für Stimmbildung/Chor/Ensemble/Orchester vorgesehenen Unterrichtsstunden verstärkte Berücksichtigung. In den Kompetenzbereichen Musikpraxis „Hören, erfassen, lesen, notieren“ und Musikrezeption sind die Kompetenzen für jeden Jahrgang und jedes Semester formuliert.
+Die hier angeführten, für die gesamte Oberstufe gleichlautend formulierten Kompetenzen des Kompetenzbereichs Musikpraxis „Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung“ sind im Unterricht mit dem Lehrstoff des oder der jeweiligen Semester/s bzw. Schulstufe zu verknüpfen. Sie sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine Progression innerhalb der Kompetenzen. Musikpraxis ist eine wesentliche Grundlage des gesamten Musikkundeunterrichts und erfährt in den für Stimmbildung/Chor/Ensemble/Orchester vorgesehenen Unterrichtsstunden verstärkte Berücksichtigung. In den Kompetenzbereichen Musikpraxis „Hören, erfassen, lesen, notieren“ und Musikrezeption sind die Kompetenzen für jede Klasse und jedes Semester formuliert.
 
 Musikpraxis – Vokales und instrumentales Gestalten, Improvisieren, Interpretieren und Gehörbildung
 
-  - – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
+- – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
 
-  - – einstimmig und mehrstimmig ohne und mit Instrumentalbegleitung singen
+- – einstimmig und mehrstimmig ohne und mit Instrumentalbegleitung singen
 
-  - – das eigene Instrument/die Stimme im Ensemble/Orchester bewusst und gestalterisch einsetzen
+- – das eigene Instrument/die Stimme im Ensemble/Orchester bewusst und gestalterisch einsetzen
 
-  - – ein Vokal- und Instrumentalrepertoire unterschiedlicher Stile und Kulturkreise stilgerecht, präzise und ausdrucksvoll interpretieren
+- – ein Vokal- und Instrumentalrepertoire unterschiedlicher Stile und Kulturkreise stilgerecht, präzise und ausdrucksvoll interpretieren
 
-  - – beim Singen und Musizieren in Bezug auf Klang, Dynamik, Phrasierung, und Artikulation aufeinander hören und reagieren
+- – beim Singen und Musizieren in Bezug auf Klang, Dynamik, Phrasierung, und Artikulation aufeinander hören und reagieren
 
-  - – mit Stimme und Instrument improvisieren sowie Zusammenhänge zwischen Musik und Bewegung erfassen und kreativ gestalten
+- – mit Stimme und Instrument improvisieren sowie Zusammenhänge zwischen Musik und Bewegung erfassen und kreativ gestalten
 
-  - – grundlegende Techniken der Ensembleleitung anwenden
+- – grundlegende Techniken der Ensembleleitung anwenden
 
-### 5. Klasse (1. und 2. Semester)
-
-Musikpraxis
-
-- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
-
-- b) Hören, erfassen, lesen und notieren
-
-  - – Tonsysteme, Intervalle und Akkorde erkennen und umsetzen (z. B. singen, spielen, mit der Stimmgabel angeben etc.)
-
-  - – Melodieverlauf, Rhythmus und harmonische Strukturen erfassen und umsetzen
-
-  - – gängige Computer-Musikprogramme für Musikpraxis und Musikrezeption nutzbar machen
-
-Inhalte:
-
-  - – Tonsysteme – Intervalle – Akkordlehre
-
-  - – Musik und Computer – Musikinformatik
-
-Musikrezeption:
-
-Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen:
-
-  - – grundlegende musikalische Fachbegriffe erklären und anwenden
-
-  - – verschiedene Notationsformen erkennen, unterscheiden und anwenden
-
-  - – Stimmtypen, Instrumente und Ensembles verschiedener Epochen und Kulturen erkennen, beschreiben und in einen instrumentenkundlichen, stilistischen und musikhistorischen Kontext stellen
-
-  - – Zusammenhänge zwischen akustischem Grundwissen und musikalischer Praxis herstellen
-
-Inhalte:
-
-  - – Musikalische Grundbegriffe aus der allgemeinen Musiklehre
-
-  - – Notationskunde
-
-  - – Instrumentenkunde/stimmphysiologische Grundlagen
-
-  - – Grundlagen der musikalischen Akustik
-
-### 6. Klasse
-
-### 3. Semester – Kompetenzmodul 3
-
-Musikpraxis
-
-- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
-
-- b) Hören, erfassen, lesen und notieren
-
-  - – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
-
-  - – melodische und rhythmische Motive erfinden, notieren und bearbeiten
-
-Inhalte:
-
-  - – Tonsatz: Haupt-/Nebendreiklänge, Funktions- und Stufentheorie, Akkordverbindungen, Schlüsse, Kadenz, Harmonisierung von Melodien
-
-Musikrezeption
-
-Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
-
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen und musikgeschichtlich zuordnen
-
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
-
-Inhalte:
-
-  - – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf musikhistorischen Überblick
-
-  - – Formenlehre: Gestaltungsprinzipien, Grundbegriffe (Motiv, Phrase, Thema etc.)
-
-### 4. Semester – Kompetenzmodul 4
-
-Musikpraxis
-
-- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung
-
-    - siehe semesterübergreifende Kompetenzen
-
-- b) Hören, erfassen, lesen und notieren
-
-  - – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
-
-Inhalte:
-
-  - – Tonsatz: Sextakkord, Quartsextakkord, Septakkorde, Formen der Subdominante (Sixte ajoutée), Harmonisierung von Melodien
-
-Musikrezeption
-
-  - – Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
-
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
-
-  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
-
-  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
-
-  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
-
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
-
-Inhalte:
-
-  - – Musik-/Kompositionsgeschichte, Werkkunde:
-
-    - – Schwerpunkt auf Alte Musik bis Renaissance
-
-  - – Formenlehre und Werkanalyse:
-
-    - – Überblick über Formen und Gattungen; Schwerpunkt auf Liedformen, Rondo
-
-### 7. Klasse
-
-### 5. Semester – Kompetenzmodul 5
+### 5. Klasse, 1. und 2. Semester
 
 Musikpraxis
 
@@ -716,41 +842,113 @@ Musikpraxis
 
 - b) Hören, erfassen, lesen und notieren:
 
+  - – Melodieverlauf, Rhythmus und harmonische Strukturen erfassen und umsetzen
+
   - – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
 
-  - – elementare kontrapunktische Satztechniken erfassen und anwenden
+  - – gängige Computer-Musikprogramme für Musikpraxis und Musikrezeption nutzbar machen
+
+Inhalte:
+
+- – Musik und Computer – Musikinformatik
+
+- – Tonsatz: Haupt-/Nebendreiklänge, Funktions- und Stufentheorie, Akkordverbindungen, Schlüsse, Kadenz, Harmonisierung von Melodien
+
+Musikrezeption
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen und musikgeschichtlich zuordnen
+
+- – Stimmtypen, Instrumente und Ensembles verschiedener Epochen und Kulturen erkennen, beschreiben und in einen instrumentenkundlichen, stilistischen und musikhistorischen Kontext stellen
+
+- – Zusammenhänge zwischen akustischem Grundwissen und musikalischer Praxis herstellen
+
+- – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+
+- – melodische und rhythmische Motive erfinden, notieren und bearbeiten
+
+Inhalte:
+
+- – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf musikhistorischen Überblick
+
+- – Formenlehre: Grundbegriffe (Gestaltungsprinzipien, Motiv, Phrase, Thema etc.)
+
+- – Instrumentenkunde/stimmphysiologische Grundlagen
+
+- – Grundlagen der musikalischen Akustik
+
+### 6. Klasse, 3. Semester
+
+Musikpraxis
+
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
+
+- b) Hören, erfassen, lesen und notieren: Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
+
+Inhalte:
+
+- – Tonsatz: Sextakkord, Quartsextakkord, Septakkorde, Formen der Subdominante (Sixte ajoutée), Harmonisierung von Melodien
+
+Musikrezeption
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen und musikgeschichtlich zuordnen
+
+- – Stilistische Merkmale erkennen, beschreiben und zuordnen
+
+- – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+
+- – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+
+- – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+
+Inhalte:
+
+- – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf Alte Musik bis Renaissance
+
+- – Formenlehre und Werkanalyse: Überblick über Formen und Gattungen; Schwerpunkt auf Liedformen, Rondo
+
+### 6. Klasse, 4. Semester
+
+Musikpraxis
+
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
+
+- b) Hören, erfassen, lesen und notieren:
+
+- – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
+
+- – elementare kontrapunktische Satztechniken erfassen und anwenden
 
 Inhalte:
 
   - – Tonsatz: Generalbass, Harmonisierung von Melodien, kontrapunktische Satztechniken
 
-Musikrezeption
+Musikrezeption:
 
-  - Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
 
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
 
-  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+- – Stilistische Merkmale erkennen, beschreiben und zuordnen
 
-  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+- – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
 
-  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+- – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
 
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+- – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
 
 Inhalte:
 
-  - – Musik-/Kompositionsgeschichte, Werkkunde:
+- – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf Barock
 
-  - – Schwerpunkt auf Barock
+- – Formenlehre und Werkanalyse: Schwerpunkt auf vokalen und instrumentalen Formen und Gattungen der Barockmusik
 
-  - – Formenlehre und Werkanalyse:
+### 7. Klasse, 5. Semester
 
-  - – Schwerpunkt auf vokalen und instrumentalen Formen und Gattungen der Barockmusik
-
-### 6. Semester – Kompetenzmodul 6
-
-Musikpraxis
+Musikpraxis:
 
 - a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
 
@@ -762,235 +960,171 @@ Musikpraxis
 
 Inhalte:
 
-  - – Tonsatz: Doppeldominante, Zwischendominanten, Alteration (Neapolitanischer Sextakkord, alterierte Akkorde), Möglichkeiten der Modulation, Harmonisierung von Melodien, kontrapunktische Satztechniken
+- – Tonsatz: Doppeldominante, Zwischendominanten, Alteration (Neapolitanischer Sextakkord, alterierte Akkorde), Möglichkeiten der Modulation, Harmonisierung von Melodien, kontrapunktische Satztechniken
 
-Musikrezeption
+Musikrezeption:
 
-Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
 
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
 
-  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+- – Stilistische Merkmale erkennen, beschreiben und zuordnen
 
-  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+- – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
 
-  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+- – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
 
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+- – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
 
 Inhalte:
 
-  - – Musik-/Kompositionsgeschichte, Werkkunde:
+- – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf Wiener Klassik
 
-  - – Schwerpunkt auf Wiener Klassik
+- – Formenlehre und Werkanalyse: Schwerpunkt auf Variationsform, Sonatenhauptsatzform, Sonate
 
-  - – Formenlehre und Werkanalyse:
-
-  - – Schwerpunkt auf Variationsform, Sonatenhauptsatzform, Sonate
-
-### 8. Klasse
-
-### 7. Semester – Kompetenzmodul 7
+### 7. Klasse, 6. Semester
 
 Musikpraxis
 
 - a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
 
-- b) Hören, erfassen, lesen und notieren:
-
-  - – Harmonische Strukturen und kontrapunktische Satztechniken erfassen und anwenden
+- b) Hören, erfassen, lesen und notieren: Harmonische Strukturen und kontrapunktische Satztechniken erfassen und anwenden
 
 Inhalte:
 
-  - – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken
-
-Musikrezeption
-
-Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
-
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
-
-  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
-
-  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
-
-  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
-
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
-
-Inhalte:
-
-  - – Musik-/Kompositionsgeschichte, Werkkunde:
-
-  - – Schwerpunkt auf Musik des 19. Jahrhunderts (Virtuosentum, Entwicklung des Konzertwesens etc.)
-
-  - – Formenlehre und Werkanalyse:
-
-  - – Schwerpunkt auf symphonischer Literatur und romantischem Kunstlied
-
-### 8. Klasse
-
-### 8. Semester – Kompetenzmodul 8
-
-Musikpraxis
-
-- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
-
-- b) Hören, erfassen, lesen und notieren
-
-  - – Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
-
-Inhalte:
-
-  - – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken unter besonderer Berücksichtigung zeitgenössischer Techniken
+- – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken
 
 Musikrezeption
 
 Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
 
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
 
-  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+- – Stilistische Merkmale erkennen, beschreiben und zuordnen
 
-  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+- – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
 
-  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+- – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
 
-  - – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
-
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+- – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
 
 Inhalte:
 
-  - – Musik-/Kompositionsgeschichte, Werkkunde:
+- – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf Musik des 19. Jahrhunderts (Virtuosentum, Entwicklung des Konzertwesens etc.) und der Jahrhundertwende
 
-  - – Schwerpunkt auf Musik um 1900
+- – Formenlehre und Werkanalyse: Schwerpunkt auf symphonischer Literatur und romantischem Kunstlied
 
-  - – Formenlehre und Werkanalyse:
-
-  - – Werkanalysen, Querschnitte
-
-### 9. Klasse – Kompetenzmodul 9
-
-### 9. Semester
+### 8. Klasse, 7. Semester
 
 Musikpraxis
 
-- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
 
-- b) Hören, erfassen, lesen und notieren
-
-- Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
+- b) Hören, erfassen, lesen und notieren: Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
 
 Inhalte:
 
-  - – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken unter besonderer Berücksichtigung zeitgenössischer Techniken
+- – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken unter besonderer Berücksichtigung zeitgenössischer Techniken
 
-Musikrezeption
-
-Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
-
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
-
-  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
-
-  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
-
-  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
-
-  - – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
-
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
-
-Inhalte:
-
-  - – Musik-/Kompositionsgeschichte, Werkkunde:
-
-  - – Schwerpunkt auf Musik des 20. und 21. Jahrhunderts
-
-  - – Formenlehre und Werkanalyse:
-
-  - – Werkanalysen, Querschnitte
-
-### 10. Semester
-
-Musikpraxis
-
-- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
-
-- b) Hören, erfassen, lesen und notieren
-
-  - – Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
-
-Inhalte:
-
-  - – Tonsatz: Vertiefungen und persönliche Schwerpunktsetzungen in den Bereichen Harmonielehre, Kontrapunkt und zeitgenössische Satztechniken
-
-Musikrezeption
+Musikrezeption:
 
 Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
 
-  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
 
-  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+- – Stilistische Merkmale erkennen, beschreiben und zuordnen
 
-  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+- – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
 
-  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+- – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
 
-  - – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
+- – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
 
-  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+- – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
 
 Inhalte:
 
-  - – Musik-/Kompositionsgeschichte, Werkkunde:
+- – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf Musik des 20. und 21. Jahrhunderts
 
-  - – Vertiefungen und persönliche Schwerpunktsetzungen
+- – Formenlehre und Werkanalyse: Werkanalysen, Querschnitte
 
-  - – Formenlehre und Werkanalyse:
+### 8. Klasse, 8. Semester
 
-  - – Werkanalysen, Querschnitte
+Musikpraxis
+
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
+
+- b) Hören, erfassen, lesen und notieren: Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
+
+Inhalte:
+
+- – Tonsatz: Vertiefungen und persönliche Schwerpunktsetzungen in den Bereichen Harmonielehre, Kontrapunkt und zeitgenössische Satztechniken
+
+Musikrezeption:
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+
+- – Stilistische Merkmale erkennen, beschreiben und zuordnen
+
+- – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+
+- – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+
+- – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
+
+- – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+
+Inhalte:
+
+- – Musik-/Kompositionsgeschichte, Werkkunde: Vertiefungen und persönliche Schwerpunktsetzungen
+
+- – Formenlehre und Werkanalyse: Werkanalysen, Querschnitte
 
 ## BEWEGUNG UND SPORT
 
-Siehe die Verordnung BGBl. Nr. 277/2004 in der jeweils geltenden Fassung mit folgender Ergänzung der didaktischen Grundsätze:
+Siehe die Verordnung BGBl. II Nr. 277/2004 mit folgender Ergänzung der didaktischen Grundsätze:
 
-„Der Lehrstoff ist nach den besonderen Verhältnissen der Schule auszuwählen, immer aber muss der Gesamterfolg einer vielseitigen Ausbildung gewährleistet sein. Der Übungsbedarf und im Besonderen die individuelle Leistungsfähigkeit der Schülerinnen und Schüler sind zu berücksichtigen. Da es sich um Studierende der Musik handelt, müssen alle Übungen und Anforderungen vermieden werden, die die Ausübung ihres Musikstudiums gefährden könnten.“
+„Der Lehrstoff bzw. die Kompetenzbeschreibungen und Anwendungsbereiche sind nach den besonderen Verhältnissen der Schule auszuwählen, immer aber muss der Gesamterfolg einer vielseitigen Ausbildung gewährleistet sein. Der Übungsbedarf und im Besonderen die individuelle Leistungsfähigkeit der Schülerinnen und Schüler sind zu berücksichtigen. Da es sich um Studierende der Musik handelt, müssen alle Übungen und Anforderungen vermieden werden, die die Ausübung ihres Musikstudiums gefährden könnten.“
 
-## B. VERBINDLICHE ÜBUNGEN
+## B) VERBINDLICHE ÜBUNGEN
 
-Siehe Anlage A.
+Wie Anlage A.
 
-## C. FREIGEGENSTÄNDE
+## C) FREIGEGENSTÄNDE
 
-Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundentafel.
+Wie Anlage A.
 
-## D. UNVERBINDLICHE ÜBUNGEN
+## D) UNVERBINDLICHE ÜBUNGEN
 
-Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundentafel.
+Wie Anlage A.
 
-### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+## E) FÖRDERUNTERRICHT
 
-### 1. Unterstufe
+Wie Anlage A.
+
+## F) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+## 1. Unterstufe
 
 ### Deutsch in der Deutschförderklasse
 
-Wie Anlage A Sechster Teil Abschnitt F Ziffer 1
+Wie Anlage A.
 
 ### Weitere Pflichtgegenstände und verbindliche Übungen
 
-Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ### Freigegenstände und unverbindliche Übungen
 
-Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
-### 2. Oberstufe
+## 2. Oberstufe
 
 ### Deutsch in der Deutschförderklasse
 
-Wie Anlage A Sechster Teil Abschnitt F Ziffer 1
+Wie Anlage A.
 
 ### Weitere Pflichtgegenstände
 
@@ -998,4 +1132,4 @@ Für die weiteren Pflichtgegenstände ist der jeweilige Lehrstoff wie in den Abs
 
 ### Freigegenstände und unverbindliche Übungen
 
-Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
