@@ -16,7 +16,7 @@ Kompetenzmodelle strukturieren die Bildungsstandards innerhalb eines Unterrichts
 
 ## 1. Abschnitt
 
-### Deutsch, Lesen, Schreiben
+### Deutsch
 
 ### Kompetenzbereich: Hören, Sprechen und miteinander Reden
 
