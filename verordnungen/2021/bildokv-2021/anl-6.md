@@ -1,6 +1,6 @@
 ### Anlage 6
 
-### zu § 17 Abs. 1, § 18 Abs. 1, § 19 Abs. 1 und § 20 Abs. 1
+### zu § 17 Abs. 1, § 18 Abs. 2, § 19 Abs. 1, § 19a Abs. 1 und § 20 Abs. 1
 
 ## Teil I
 
@@ -14,7 +14,9 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 1.2 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchOG“ = Schulorganisationsgesetz, BGBl. Nr. 242/1962, „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „SchPflG“ = Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
 
-1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BIST-Verordnung“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BistV“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+
+1.4 Die Verarbeitung der Daten gemäß Z 2 bis 7 erfolgt nach Maßgabe der technischen Möglichkeiten.
 
 2. Das Wurzel-Element kompetenzerhebungen muss genau einmal pro Datenübermittlung vorhanden sein und weist folgende Attribute auf:
 
@@ -100,7 +102,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | gruppe_mathematik | mit der schulinternen Bezeichnung der Gruppe, in der die Schülerin oder der Schüler im Unterrichtsgegenstand Mathematik unterrichtet wird. Gibt es keine Gruppenteilungen, so ist hier die Klassenbezeichnung analog Z 5 (Element „ausbildung“) einzugeben |
 
-| gruppe_englisch | mit der schulinternen Bezeichnung der Gruppe, in der die Schülerin oder der Schüler im Fach Englisch unterrichtet wird. Gibt es keine Gruppenteilungen, so ist hier die Klassenbezeichnung analog Z 5 (Element „ausbildung“) einzugeben; trifft nur auf Schülerinnen und Schüler der Schulstufen 7 und 8 zu. |
+| gruppe_englisch | mit der schulinternen Bezeichnung der Gruppe, in der die Schülerin oder der Schüler im Unterrichtsgegenstand Englisch unterrichtet wird. Gibt es keine Gruppenteilungen, so ist hier die Klassenbezeichnung analog Z 5 (Element „ausbildung“) einzugeben; trifft nur auf Schülerinnen und Schüler der Schulstufen 7 und 8 zu. |
 
 7. Daten aus der Testadministration, die im Laufe der Durchführung der Kompetenzerhebungen und der Reflexionsgespräche in der Datenbasis des IQS verarbeitet werden:
 
@@ -108,47 +110,31 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | erhebungs-ID | dient der Zuordnung der Testmaterialien und wird in der Datenbasis pro Schülerin und Schüler generiert |
 
-| kedat-d | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Deutsch |
+| modul | mit der Angabe über das Modul der jeweiligen Kompetenzerhebung on folgenden Ausprägungen: |
 
-| kedat-e | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Englisch; ist nur für Schülerinnen und Schüler der Schulstufen 7 und 8 anzugeben |
+| bd | Basismodul Deutsch (Lesen) |
 
-| kedat-m | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Mathematik |
+| bm | Basismodul Mathematik |
 
-| teilnahme-d | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Deutsch in folgenden Ausprägungen: |
+| be | Basismodul Englisch (Rezeptive Fertigkeiten) |
 
-| „t“ | verpflichtende Teilnahme |
+| zdv | Zyklusmodul Deutsch (Verfassen von Texten, Textproduktion) |
 
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
+| zdh | Zyklusmodul Deutsch (Zuhören) |
 
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
+| zes | Zyklusmodul Englisch (Schreiben) |
 
-| „ | „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
+| fdl | Fokusmodul Deutsch (Lesen leicht) |
 
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
+| em | Ergänzende Module lt. Bezeichnung auf der Website des IQS (www.iqs.gv.at) |
 
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
+| datum | Datum der Durchführung des jeweiligen Moduls der Kompetenzerhebung |
 
-| teilnahme-e | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Englisch in folgenden Ausprägungen: |
-
-| „t“ | verpflichtende Teilnahme |
-
-| „f_e“ | freiwillige Teilnahme, Englisch nicht als erste lebende Fremdsprache |
-
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
-
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
-
-| „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
-
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-
-| „n_e“ | Nichtteilnahme, Englisch nicht als erste lebende Fremdsprache |
-
-| teilnahme-m | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Mathematik in folgenden Ausprägungen: |
+| teilnahme | mit der Angabe der Teilnahme bzw. Nichtteilnahme im jeweiligen Modul der Kompetenzerhebung in folgenden Ausprägungen: |
 
 | „t“ | verpflichtende Teilnahme |
+
+| „f“ | freiwillige Teilnahme |
 
 | „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
 
@@ -158,15 +144,13 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
 
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
+| „n_bist“ | Nichtteilnahme, Anwendung des § 1 Abs. 3 und 5 BistV |
+
+| lehrperson | mit der Zuordnung einer Lehrerin oder eines Lehrers zur jeweiligen Gruppe/Klasse des jeweiligen Moduls der Kompetenzerhebung |
+
+| leistung | Leistungsdaten der Schüler/innen im jeweiligen Modul der Kompetenzerhebung (Schülerantworten und deren Bewertungen) |
 
 | gespraech | mit der Angabe „j“, wenn bis zum Stichtag das Gespräch durchgeführt wurde, „ke“, wenn das Gespräch aufgrund Nichtzustandekommen von Seiten der Erziehungsberechtigten nicht durchgeführt werden konnte und „ks“, wenn aus sonstigen Gründen das Gespräch nicht durchgeführt werden konnte |
-
-| lehrperson_deutsch | mit der Zuordnung einer Lehrerin oder eines Lehrers zur „gruppe_deutsch“ |
-
-| lehrperson_mathematik | mit der Zuordnung einer Lehrerin oder eines Lehrers zur „gruppe_mathematik“ |
-
-| lehrperson_englisch | mit der Zuordnung einer Lehrerin oder eines Lehrers zur „gruppe_englisch“; trifft nur auf Schülerinnen und Schüler der Schulstufen 7 und 8 zu. |
 
 ## Teil II
 
@@ -180,7 +164,9 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist das von 
 
 1.2 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „SchPflG“ = Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
 
-1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BIST-Verordnung“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BistV“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+
+1.4 Die Verarbeitung der Daten gemäß Z 2 bis 6 erfolgt nach Maßgabe der technischen Möglichkeiten.
 
 2. Das Wurzel-Element kompetenzerhebungen muss genau einmal pro Datenübermittlung vorhanden sein und weist folgende Attribute auf:
 
@@ -260,11 +246,15 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist das von 
 
 | Attribut | Wert |
 
-| kedat-d | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Deutsch, wenn zutreffend |
+| modul | mit der Angabe über das Modul der jeweiligen Kompetenzerhebung bd – Basismodul Deutsch (Lesen) bm – Basismodul Mathematik be – Basismodul Englisch (Rezeptive Fertigkeiten) zdv – Zyklusmodul Deutsch (Verfassen von Texten, Textproduktion) zdh – Zyklusmodul Deutsch (Zuhören) zes – Zyklusmodul Englisch (Schreiben) |
 
-| teilnahme-d | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Deutsch in folgenden Ausprägungen: |
+| datum | Datum der Durchführung des jeweiligen Moduls der Kompetenzerhebung |
+
+| teilnahme | mit der Angabe der Teilnahme bzw. Nichtteilnahme im jeweiligen Modul der Kompetenzerhebung in folgenden Ausprägungen: |
 
 | „t“ | verpflichtende Teilnahme |
+
+| „f“ | freiwillige Teilnahme |
 
 | „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
 
@@ -274,46 +264,8 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist das von 
 
 | „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
 
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
+| „n_bist“ | Nichtteilnahme, Anwendung des § 1 Abs. 3 und 5 BistV |
 
-| ergebnis-d | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im Unterrichtsgegenstand Deutsch |
-
-| kedat-e | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Englisch; ist nur für Schülerinnen und Schüler der Schulstufen 7 und 8 anzugeben, wenn zutreffend |
-
-| teilnahme-e | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Englisch, ist nur für Schülerinnen und Schüler der Schulstufen 7 und 8 anzugeben, in folgenden Ausprägungen: |
-
-| „t“ | verpflichtende Teilnahme |
-
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
-
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
-
-| „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
-
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-
-| „n_e“ | Nichtteilnahme, Englisch nicht als erste lebende Fremdsprache |
-
-| ergebnis-e | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im Unterrichtsgegenstand Englisch |
-
-| kedat-m | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Mathematik, wenn zutreffend |
-
-| teilnahme-m | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Mathematik in folgenden Ausprägungen: |
-
-| „t“ | verpflichtende Teilnahme |
-
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
-
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
-
-| „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
-
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-
-| ergebnis-m | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im Unterrichtsgegenstand Mathematik |
+| ergebnis | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im jeweiligen Modul der Kompetenzerhebung |
 
 | gespraech | mit der Angabe „j“, wenn bis zum Stichtag das Gespräch durchgeführt wurde, „ke“, wenn das Gespräch aufgrund Nichtzustandekommen von Seiten der Erziehungsberechtigten nicht durchgeführt werden konnte und „ks“, wenn aus sonstigen Gründen das Gespräch nicht durchgeführt werden konnte |
