@@ -80,31 +80,31 @@ Die Kompetenzorientierung wird durch das Konzept der reflexiven Grundbildung unt
 
 In diesem Lehrplan wird zwischen fachlichen, überfachlichen und fächerübergreifenden Kompetenzen unterschieden. Die fachlichen Kompetenzen sind mit dem Unterrichtsgegenstand verbunden und werden explizit im achten Teil genannt. Zu den überfachlichen Kompetenzen gehören insbesondere Motivation, Selbstwahrnehmung und Vertrauen in die eigene Person, soziale Kompetenzen und lernmethodischen Kompetenzen. Fächerübergreifende Kompetenzen sind jene Kompetenzen, die in der Auseinandersetzung mit den übergreifenden Themen erworben werden sollen. Die übergreifenden Themen werden im vierten Teil dargestellt. Dazu gehören:
 
-  - – Bildungs-, Berufs- und Lebensorientierung,
+- – Bildungs-, Berufs- und Lebensorientierung,
 
-  - – Entrepreneurship Education,
+- – Entrepreneurship Education,
 
-  - – Gesundheitsförderung,
+- – Gesundheitsförderung,
 
-  - – Informatische Bildung,
+- – Informatische Bildung,
 
-  - – Interkulturelle Bildung,
+- – Interkulturelle Bildung,
 
-  - – Medienbildung,
+- – Medienbildung,
 
-  - – Politische Bildung,
+- – Politische Bildung,
 
-  - – Reflexive Geschlechterpädagogik und Gleichstellung,
+- – Reflexive Geschlechterpädagogik und Gleichstellung,
 
-  - – Sexualpädagogik,
+- – Sexualpädagogik,
 
-  - – Sprachliche Bildung und Lesen,
+- – Sprachliche Bildung und Lesen,
 
-  - – Umweltbildung für nachhaltige Entwicklung,
+- – Umweltbildung für nachhaltige Entwicklung,
 
-  - – Verkehrs- und Mobilitätsbildung,
+- – Verkehrs- und Mobilitätsbildung,
 
-  - – Wirtschafts-, Finanz- und Verbraucher/innenbildung.
+- – Wirtschafts-, Finanz- und Verbraucher/innenbildung.
 
 Der Gesamtunterricht in der Volksschule verbindet diese drei Dimensionen miteinander und ein fächerübergreifender Unterricht über alle Pflichtgegenstände hinweg wird ermöglicht. Dem Wesen des Unterrichts in der Volksschule entspricht es, eine strenge Trennung nach Unterrichtsgegenständen zu vermeiden. Unterrichtsanlässe sind den Erfahrungen, Interessen und Bedürfnissen der Schülerinnen und Schüler situationsorientiert und bei Bedarf fächerübergreifend anzubieten. Im Schulalltag erfordert dies eine wirksame Koordination der Lehrerinnen und Lehrer einer Klasse bzw. Zusammenarbeit im Team, aber auch eine abgestimmte Planung über die Schulstufen hinweg.
 
@@ -116,23 +116,23 @@ Die Aufgabe der Lehrerinnen und Lehrer ist es, einen Rahmen bzw. Lernumgebungen 
 
 Kompetenzorientierter Unterricht ist dadurch gekennzeichnet, dass
 
-  - – klar und deutlich erkennbar ist und kommuniziert wird, was gelernt werden soll,
+- – klar und deutlich erkennbar ist und kommuniziert wird, was gelernt werden soll,
 
-  - – Aufgabenstellungen im Lernprozess eingesetzt werden, die den Erfahrungen und der Lebenswelt der Schülerinnen und Schüler entsprechen,
+- – Aufgabenstellungen im Lernprozess eingesetzt werden, die den Erfahrungen und der Lebenswelt der Schülerinnen und Schüler entsprechen,
 
-  - – die aktive Auseinandersetzung der Schülerinnen und Schüler mit dem jeweiligen Thema angestrebt wird (kognitive Aktivierung),
+- – die aktive Auseinandersetzung der Schülerinnen und Schüler mit dem jeweiligen Thema angestrebt wird (kognitive Aktivierung),
 
-  - – handlungs- und anwendungsorientiert gelehrt wird, indem erworbenes Wissen zur Lösung von Problemen und zur Bewältigung von altersgerechten Anforderungssituationen genutzt wird,
+- – handlungs- und anwendungsorientiert gelehrt wird, indem erworbenes Wissen zur Lösung von Problemen und zur Bewältigung von altersgerechten Anforderungssituationen genutzt wird,
 
-  - – die Lernangebote zu grundlegenden Einsichten bei den Schülerinnen und Schülern führen, was eine entsprechende Diagnose der Lernausgangslagen voraussetzt,
+- – die Lernangebote zu grundlegenden Einsichten bei den Schülerinnen und Schülern führen, was eine entsprechende Diagnose der Lernausgangslagen voraussetzt,
 
-  - – sich der Wissenszuwachs systematisch aufbaut, mit anderen Wissensgebieten und altersgerecht dargestellten wissenschaftlichen Erkenntnissen vernetzt und dadurch nachhaltig und anschlussfähig wird (kumulatives Lernen),
+- – sich der Wissenszuwachs systematisch aufbaut, mit anderen Wissensgebieten und altersgerecht dargestellten wissenschaftlichen Erkenntnissen vernetzt und dadurch nachhaltig und anschlussfähig wird (kumulatives Lernen),
 
-  - – überfachliche Kompetenzen wie zB Methoden- und Sozialkompetenz implizit entwickelt werden,
+- – überfachliche Kompetenzen wie zB Methoden- und Sozialkompetenz implizit entwickelt werden,
 
-  - – es eine Kultur der Selbstreflexion gibt, die den Schülerinnen und Schülern ihre erworbenen Kompetenzen bewusstmacht und ihre Lernmotivation weiter fördert,
+- – es eine Kultur der Selbstreflexion gibt, die den Schülerinnen und Schülern ihre erworbenen Kompetenzen bewusstmacht und ihre Lernmotivation weiter fördert,
 
-  - – Schülerinnen und Schüler Lernerfahrungen machen, die über den Unterricht hinausreichen und für sie sinnstiftend sind.
+- – Schülerinnen und Schüler Lernerfahrungen machen, die über den Unterricht hinausreichen und für sie sinnstiftend sind.
 
 ## DRITTER TEIL
 
@@ -206,8 +206,6 @@ In den Fachlehrplänen werden an verschiedenen Stellen Bezüge zu den übergreif
 
 | Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler | x |
 
-| Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs | x | x |
-
 | Lebende Fremdsprache | x | x | x | x |
 
 | Mathematik und Naturwissenschaften |
@@ -258,13 +256,13 @@ Eine der zentralen Herausforderungen ist, Schülerinnen und Schüler dabei zu un
 
 Die Schülerinnen und Schüler können
 
-  - – ausdrücken, was sie besonders gut können und besonders interessiert.
+- – ausdrücken, was sie besonders gut können und besonders interessiert.
 
-  - – Berufe aus ihrem persönlichen und ihrem regionalen Umfeld nennen und dem jeweiligen Berufsfeld zuordnen.
+- – Berufe aus ihrem persönlichen und ihrem regionalen Umfeld nennen und dem jeweiligen Berufsfeld zuordnen.
 
-  - – die Bedeutung von Arbeit und ihren Einfluss auf Familie und Freizeitaktivitäten erklären.
+- – die Bedeutung von Arbeit und ihren Einfluss auf Familie und Freizeitaktivitäten erklären.
 
-  - – bei Entscheidungen mehrere Gesichtspunkte berücksichtigen und Folgen benennen.
+- – bei Entscheidungen mehrere Gesichtspunkte berücksichtigen und Folgen benennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -280,19 +278,19 @@ Mit der Befähigung in den genannten drei Bereichen sollen Schülerinnen und Sch
 
 Die Schülerinnen und Schüler können
 
-  - – ihre Stärken benennen, nutzen, sich eigenständig Ziele setzen und diese zuversichtlich und konsequent verfolgen.
+- – ihre Stärken benennen, nutzen, sich eigenständig Ziele setzen und diese zuversichtlich und konsequent verfolgen.
 
-  - – Chancen in Projekten erkennen und kreative Ideen und Lösungsmöglichkeiten entwickeln.
+- – Chancen in Projekten erkennen und kreative Ideen und Lösungsmöglichkeiten entwickeln.
 
-  - – Verantwortung übernehmen und Aufgaben allein oder im Team arbeitsteilig zu Ende führen, auch wenn Probleme auftauchen.
+- – Verantwortung übernehmen und Aufgaben allein oder im Team arbeitsteilig zu Ende führen, auch wenn Probleme auftauchen.
 
-  - – Gefühle und Bedürfnisse (eigene und die anderer) erkennen und achtsam und einfühlsam damit umgehen.
+- – Gefühle und Bedürfnisse (eigene und die anderer) erkennen und achtsam und einfühlsam damit umgehen.
 
-  - – sich als aktiver Teil des Wirtschaftskreislaufs begreifen und selbst Werte schaffen.
+- – sich als aktiver Teil des Wirtschaftskreislaufs begreifen und selbst Werte schaffen.
 
-  - – mit Menschen, die Ideen mit Wert für die Gesellschaft und die Wirtschaft umsetzen, in Kontakt treten.
+- – mit Menschen, die Ideen mit Wert für die Gesellschaft und die Wirtschaft umsetzen, in Kontakt treten.
 
-  - – Vor- und Nachteile beruflicher Erwerbstätigkeit benennen.
+- – Vor- und Nachteile beruflicher Erwerbstätigkeit benennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -308,13 +306,13 @@ Diese Kompetenzen können nur erworben werden, wenn Schule als ein sicherer und 
 
 Die Schülerinnen und Schüler können
 
-  - – die Bedeutung gesunder Ernährung, täglicher Bewegung und Körperhygiene erklären und entsprechend handeln.
+- – die Bedeutung gesunder Ernährung, täglicher Bewegung und Körperhygiene erklären und entsprechend handeln.
 
-  - – eigene Stärken und Schwächen, Gefühle und belastende Situationen wahrnehmen und benennen sowie weitgehend regulieren (Mental-Health/Psychische Gesundheit).
+- – eigene Stärken und Schwächen, Gefühle und belastende Situationen wahrnehmen und benennen sowie weitgehend regulieren (Mental-Health/Psychische Gesundheit).
 
-  - – altersgemäße Methoden zur Bewältigung von Konflikten und Belastungssituationen anwenden und sich bei Gewalterfahrungen und Diskriminierung Hilfe holen.
+- – altersgemäße Methoden zur Bewältigung von Konflikten und Belastungssituationen anwenden und sich bei Gewalterfahrungen und Diskriminierung Hilfe holen.
 
-  - – altersgemäße Erste-Hilfe-Maßnahmen erklären und setzen.
+- – altersgemäße Erste-Hilfe-Maßnahmen erklären und setzen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Musik, Sachunterricht, Verkehrs- und Mobilitätsbildung
 
@@ -332,15 +330,15 @@ Die Vermittlung der Informatischen Bildung soll dabei unter Verwendung der Allta
 
 Die Schülerinnen und Schüler können
 
-  - – Informationstechnologien sicherheitsbedacht und verantwortungsvoll nutzen.
+- – Informationstechnologien sicherheitsbedacht und verantwortungsvoll nutzen.
 
-  - – einfache Anleitungen verstehen, ausführen und selbst Anleitungen erstellen.
+- – einfache Anleitungen verstehen, ausführen und selbst Anleitungen erstellen.
 
-  - – digitale Geräte und Internet beim Lernen verwenden.
+- – digitale Geräte und Internet beim Lernen verwenden.
 
-  - – digitale Zeichnungen und Bilder erstellen und gestalten.
+- – digitale Zeichnungen und Bilder erstellen und gestalten.
 
-  - – sich selbstwirksam erleben, indem sie digitale Technologien kreativ und vielfältig nutzen.
+- – sich selbstwirksam erleben, indem sie digitale Technologien kreativ und vielfältig nutzen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Deutsch, Kunst und Gestaltung, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -356,11 +354,11 @@ Interkulturelle Bildung schafft eine Voraussetzung für ein von Zusammenhalt, To
 
 Die Schülerinnen und Schüler können
 
-  - – vielfältige Lebensentwürfe und Biographien als gesellschaftliche und schulische Normalität wahrnehmen und respektvoll damit umgehen.
+- – vielfältige Lebensentwürfe und Biographien als gesellschaftliche und schulische Normalität wahrnehmen und respektvoll damit umgehen.
 
-  - – soziale, kulturelle, sprachliche und andere Gemeinsamkeiten und Verschiedenheiten wahrnehmen und ihre Bedeutung erklären.
+- – soziale, kulturelle, sprachliche und andere Gemeinsamkeiten und Verschiedenheiten wahrnehmen und ihre Bedeutung erklären.
 
-  - – ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen hinterfragen und dagegen auftreten.
+- – ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen hinterfragen und dagegen auftreten.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Erstsprachenunterricht, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Ungarisch
 
@@ -376,15 +374,15 @@ Medienbildung ermutigt Schülerinnen und Schüler zu einem kritischen und kreati
 
 Die Schülerinnen und Schüler können
 
-  - – kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten.
+- – kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten.
 
-  - – Kriterien der Mediengestaltung erkennen und benennen.
+- – Kriterien der Mediengestaltung erkennen und benennen.
 
-  - – Medienprodukte vergleichend analysieren.
+- – Medienprodukte vergleichend analysieren.
 
-  - – Medieninhalte und Mediengestaltungen kritisch bewerten.
+- – Medieninhalte und Mediengestaltungen kritisch bewerten.
 
-  - – eigene Medienbeiträge gestalten (und verbreiten).
+- – eigene Medienbeiträge gestalten (und verbreiten).
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht
 
@@ -402,15 +400,15 @@ Politische Bildung orientiert sich an den Lebensbezügen, Interessen und Vorerfa
 
 Die Schülerinnen und Schüler können
 
-  - – demokratische Mitbestimmungsmöglichkeiten im kommunalen Bereich benennen und auf Schulebene nutzen.
+- – demokratische Mitbestimmungsmöglichkeiten im kommunalen Bereich benennen und auf Schulebene nutzen.
 
-  - – gesellschaftliche Fragestellungen und Politikfelder sowie deren globale Zusammenhänge erkennen und die Relevanz für das eigene Leben beschreiben.
+- – gesellschaftliche Fragestellungen und Politikfelder sowie deren globale Zusammenhänge erkennen und die Relevanz für das eigene Leben beschreiben.
 
-  - – verschiedene Perspektiven auf politische Sachverhalte und Probleme einnehmen sowie vielfältig darstellen.
+- – verschiedene Perspektiven auf politische Sachverhalte und Probleme einnehmen sowie vielfältig darstellen.
 
-  - – sich eine eigene Meinung bilden, diese artikulieren und Möglichkeiten des eigenen Handelns erkennen.
+- – sich eine eigene Meinung bilden, diese artikulieren und Möglichkeiten des eigenen Handelns erkennen.
 
-  - – Verständnis für globale Zusammenhänge zeigen und Möglichkeiten des eigenen Handelns aufzeigen.
+- – Verständnis für globale Zusammenhänge zeigen und Möglichkeiten des eigenen Handelns aufzeigen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Sachunterricht, Ungarisch
 
@@ -428,13 +426,13 @@ Auch eine geschlechterreflexive Methodik und Didaktik kann die Schülerinnen und
 
 Die Schülerinnen und Schüler können
 
-  - – Begriffe wie „Vorurteile“ und „Rollenklischees“ anhand von Beispielen aus der eigenen Lebens- und Erfahrungswelt erklären (zB Fähigkeitszuschreibungen), sich eine eigene Meinung dazu bilden und diese zum Ausdruck bringen.
+- – Begriffe wie „Vorurteile“ und „Rollenklischees“ anhand von Beispielen aus der eigenen Lebens- und Erfahrungswelt erklären (zB Fähigkeitszuschreibungen), sich eine eigene Meinung dazu bilden und diese zum Ausdruck bringen.
 
-  - – vorurteilsfrei miteinander kommunizieren und Rollenklischees in Alltagssituationen sowie im Schulkontext und der Berufswelt ansprechen.
+- – vorurteilsfrei miteinander kommunizieren und Rollenklischees in Alltagssituationen sowie im Schulkontext und der Berufswelt ansprechen.
 
-  - – wissen, dass in den österreichischen Gesetzen das Prinzip der gleichen Rechte für die Geschlechter verankert ist und dass der Staat diese Rechte schützen muss.
+- – wissen, dass in den österreichischen Gesetzen das Prinzip der gleichen Rechte für die Geschlechter verankert ist und dass der Staat diese Rechte schützen muss.
 
-  - – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln, diese zum Ausdruck bringen und sich nicht durch geschlechtsspezifische Vorurteile und Klischees entmutigen lassen.
+- – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln, diese zum Ausdruck bringen und sich nicht durch geschlechtsspezifische Vorurteile und Klischees entmutigen lassen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Sachunterricht, Technik und Design
 
@@ -450,15 +448,15 @@ Große Bedeutung haben Informationen über Sexualität in digitalen Medien, die 
 
 Die Schülerinnen und Schüler können
 
-  - – den eigenen Körper, die Körperentwicklung und -reaktionen wahrnehmen, benennen und beschreiben.
+- – den eigenen Körper, die Körperentwicklung und -reaktionen wahrnehmen, benennen und beschreiben.
 
-  - – Fruchtbarkeit und die Entstehung einer Schwangerschaft bzw. Geburt eines Babys altersgemäß erklären.
+- – Fruchtbarkeit und die Entstehung einer Schwangerschaft bzw. Geburt eines Babys altersgemäß erklären.
 
-  - – die eigenen Emotionen (zB Freude, Angst, Zuneigung, Einsamkeit), Wünsche, Grenzen und Bedürfnisse wahrnehmen und altersadäquat ausdrücken sowie die von anderen wahrnehmen, akzeptieren und respektieren.
+- – die eigenen Emotionen (zB Freude, Angst, Zuneigung, Einsamkeit), Wünsche, Grenzen und Bedürfnisse wahrnehmen und altersadäquat ausdrücken sowie die von anderen wahrnehmen, akzeptieren und respektieren.
 
-  - – die Vielfalt von Menschen in Hinblick auf sexuelle Orientierung, Körper und Geschlechtsidentitäten respektieren.
+- – die Vielfalt von Menschen in Hinblick auf sexuelle Orientierung, Körper und Geschlechtsidentitäten respektieren.
 
-  - – Fragen stellen und sich bei Problemen an die richtigen Personen oder Stellen wenden.
+- – Fragen stellen und sich bei Problemen an die richtigen Personen oder Stellen wenden.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Musik, Sachunterricht
 
@@ -476,15 +474,15 @@ Durch das Einbeziehen der Erst-, Zweit- und Herkunftssprachen in den Unterricht 
 
 Die Schülerinnen und Schüler können
 
-  - – zwischen Alltags- und Bildungssprache unterscheiden und unter Anleitung bildungssprachlich handeln.
+- – zwischen Alltags- und Bildungssprache unterscheiden und unter Anleitung bildungssprachlich handeln.
 
-  - – einem dem Entwicklungsalter entsprechend bildungssprachlich formulierten Text wesentliche Informationen entnehmen.
+- – einem dem Entwicklungsalter entsprechend bildungssprachlich formulierten Text wesentliche Informationen entnehmen.
 
-  - – Lesestrategien zur Erschließung eines Textes anwenden (global lesen, selektiv lesen, vertiefend lesen).
+- – Lesestrategien zur Erschließung eines Textes anwenden (global lesen, selektiv lesen, vertiefend lesen).
 
-  - – Vorgänge, Phänomene und Prozesse unter Anwendung von fachspezifischem Wortschatz beschreiben, erklären und begründen.
+- – Vorgänge, Phänomene und Prozesse unter Anwendung von fachspezifischem Wortschatz beschreiben, erklären und begründen.
 
-  - – Ähnlichkeiten von und Unterschiede zwischen Sprachen und Sprachverhalten erkennen.
+- – Ähnlichkeiten von und Unterschiede zwischen Sprachen und Sprachverhalten erkennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht, Technik und Design, Ungarisch
 
@@ -500,15 +498,15 @@ Der Unterricht soll für die Anliegen und Erfordernisse des Natur-, Tier- und Um
 
 Die Schülerinnen und Schüler können
 
-  - – Lebensräume der näheren Umgebung unter Umweltaspekten erkunden und dabei lokale und globale Zusammenhänge erkennen.
+- – Lebensräume der näheren Umgebung unter Umweltaspekten erkunden und dabei lokale und globale Zusammenhänge erkennen.
 
-  - – über ökologische Kreisläufe und die verantwortungsvolle Nutzung von Ressourcen nachdenken und sich entsprechend verhalten.
+- – über ökologische Kreisläufe und die verantwortungsvolle Nutzung von Ressourcen nachdenken und sich entsprechend verhalten.
 
-  - – Umwelt mit allen Sinnen wahrnehmen und einen achtsamen Umgang mit sich selbst, mit Mitmenschen und mit der Umwelt entwickeln.
+- – Umwelt mit allen Sinnen wahrnehmen und einen achtsamen Umgang mit sich selbst, mit Mitmenschen und mit der Umwelt entwickeln.
 
-  - – Merkmale eines natur- und umweltbewussten Verhaltens benennen und die Bedeutung des eigenen Handelns erkennen.
+- – Merkmale eines natur- und umweltbewussten Verhaltens benennen und die Bedeutung des eigenen Handelns erkennen.
 
-  - – sich über Einrichtungen und Maßnahmen zu Umweltthemen selbstständig informieren.
+- – sich über Einrichtungen und Maßnahmen zu Umweltthemen selbstständig informieren.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Musik, Sachunterricht, Technik und Design, Verkehrs- und Mobilitätsbildung
 
@@ -524,13 +522,13 @@ Die schulische Verkehrs- und Mobilitätsbildung hat darüber hinaus die Aufgabe,
 
 Die Schülerinnen und Schüler können
 
-  - – als Fußgänger und als Radfahrer Gefahren einschätzen und sich entsprechend verhalten.
+- – als Fußgänger und als Radfahrer Gefahren einschätzen und sich entsprechend verhalten.
 
-  - – eigenes Verkehrsverhalten reflektieren und dadurch sicher, rücksichtsvoll und verkehrsgerecht handeln sowie Verantwortung für sich und andere übernehmen.
+- – eigenes Verkehrsverhalten reflektieren und dadurch sicher, rücksichtsvoll und verkehrsgerecht handeln sowie Verantwortung für sich und andere übernehmen.
 
-  - – verkehrsüberwachende Personen erkennen und unterstützen sowie bei Unfällen und Notsituationen altersadäquat handeln.
+- – verkehrsüberwachende Personen erkennen und unterstützen sowie bei Unfällen und Notsituationen altersadäquat handeln.
 
-  - – eine umweltbewusste Wertehaltung einnehmen und Folgerungen für die eigene Mobilität ableiten.
+- – eine umweltbewusste Wertehaltung einnehmen und Folgerungen für die eigene Mobilität ableiten.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Musik, Sachunterricht, Ungarisch
 
@@ -546,15 +544,15 @@ Die erworbenen Kompetenzen sollen Schülerinnen und Schülern dabei unterstütze
 
 Die Schülerinnen und Schüler können
 
-  - – Kaufwerte einschätzen, Einkaufsmöglichkeiten für Waren nennen sowie altersadäquate Einkäufe tätigen.
+- – Kaufwerte einschätzen, Einkaufsmöglichkeiten für Waren nennen sowie altersadäquate Einkäufe tätigen.
 
-  - – mit Geld sorgfältig umgehen sowie Vor- und Nachteile unterschiedlicher Sparformen und des Schuldenmachens kennen.
+- – mit Geld sorgfältig umgehen sowie Vor- und Nachteile unterschiedlicher Sparformen und des Schuldenmachens kennen.
 
-  - – ihr Konsumverhalten und Kriterien nachhaltigen Konsums analysieren, die Funktion von Werbung reflektieren und die Auswirkungen des eigenen Konsums abschätzen.
+- – ihr Konsumverhalten und Kriterien nachhaltigen Konsums analysieren, die Funktion von Werbung reflektieren und die Auswirkungen des eigenen Konsums abschätzen.
 
-  - – wirtschaftliche Strukturen (zB Unternehmen, Arbeitnehmerschaft, Konsum, Produktion, Weg von Gütern) und Zusammenhänge (zB Umwelt, Wohlstand, Arbeitsmarkt) altersadäquat beschreiben.
+- – wirtschaftliche Strukturen (zB Unternehmen, Arbeitnehmerschaft, Konsum, Produktion, Weg von Gütern) und Zusammenhänge (zB Umwelt, Wohlstand, Arbeitsmarkt) altersadäquat beschreiben.
 
-  - – die Bedeutung von Bildung und Ausbildung für die Gesellschaft und die Einzelne/den Einzelnen erläutern und Ursachen von Armut und Reichtum benennen.
+- – die Bedeutung von Bildung und Ausbildung für die Gesellschaft und die Einzelne/den Einzelnen erläutern und Ursachen von Armut und Reichtum benennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -634,13 +632,13 @@ Um Voraussetzungen für einen möglichst erfolgreichen Übergang zu schaffen, ha
 
 Diese Zusammenarbeit unterstützt:
 
-  - – die gemeinsame Beratung von Maßnahmen für die bestmögliche Förderung des Kindes, in der Vorschulstufe mit Blick auf die Gesamtentwicklung des Kindes
+- – die gemeinsame Beratung von Maßnahmen für die bestmögliche Förderung des Kindes, in der Vorschulstufe mit Blick auf die Gesamtentwicklung des Kindes
 
-  - – die gegenseitige Information und den Austausch über Erziehungsformen der Schule und des Elternhauses
+- – die gegenseitige Information und den Austausch über Erziehungsformen der Schule und des Elternhauses
 
-  - – die Information der Eltern über Ziele und Gestaltung des Unterrichts sowie über den individuellen Leistungsstand des Kindes
+- – die Information der Eltern über Ziele und Gestaltung des Unterrichts sowie über den individuellen Leistungsstand des Kindes
 
-  - – den intensiven Kontakt zu den Erziehungsberechtigten, wenn ein Kind zum Durchlaufen der Grundstufe I drei Jahre benötigt: Abstimmung der Erwartungen und Anforderungen, Vermeidung von Belastungen
+- – den intensiven Kontakt zu den Erziehungsberechtigten, wenn ein Kind zum Durchlaufen der Grundstufe I drei Jahre benötigt: Abstimmung der Erwartungen und Anforderungen, Vermeidung von Belastungen
 
 Für einen gelingenden Schuleintritt und die individuelle Förderung der Kinder ist die Kooperation der Lehrerin bzw. des Lehrers mit anderen Einrichtungen erforderlich und hilfreich, insbesondere die Kontaktnahme mit dem Kindergarten.
 
@@ -674,41 +672,41 @@ Die Aufgaben des Betreuungsteils sind:
 
 Allgemein:
 
-  - – Individuelle Interessens- und Begabungsförderung
+- – Individuelle Interessens- und Begabungsförderung
 
-  - – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
+- – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
 
-  - – sprachliche Förderung
+- – sprachliche Förderung
 
-  - – Leseförderung
+- – Leseförderung
 
-  - – Förderung des Gesundheitsbewusstseins inkl. Ernährungsbildung
+- – Förderung des Gesundheitsbewusstseins inkl. Ernährungsbildung
 
-  - – Förderung der Geschlechterreflexivität und Diversitätskompetenz
+- – Förderung der Geschlechterreflexivität und Diversitätskompetenz
 
-  - – Förderung des Bewusstseins für einen nachhaltigen Umgang mit Ressourcen
+- – Förderung des Bewusstseins für einen nachhaltigen Umgang mit Ressourcen
 
 Lernzeiten:
 
-  - – Förderung der Lernmotivation
+- – Förderung der Lernmotivation
 
-  - – Festigung des Unterrichtsertrages
+- – Festigung des Unterrichtsertrages
 
-  - – Unterstützung des schulischen Erfolgs
+- – Unterstützung des schulischen Erfolgs
 
-  - – Anleitung zu eigenständiger Lernorganisation
+- – Anleitung zu eigenständiger Lernorganisation
 
 Freizeit:
 
-  - – Erholung
+- – Erholung
 
-  - – individueller Freiraum
+- – individueller Freiraum
 
-  - – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
+- – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
 
-  - – Förderung der Kreativität
+- – Förderung der Kreativität
 
-  - – Anregung zu sinnvoller Freizeitgestaltung
+- – Anregung zu sinnvoller Freizeitgestaltung
 
 ### 12.1 Konzept und Planung der GTS
 
@@ -728,23 +726,23 @@ Aufgabenstellungen aus dem Unterrichtsteil (Hausübungen) sind in Absprache zwis
 
 ### Gegenstandsbezogene Lernzeit
 
-  - – Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen. Schulautonom kann eine andere Festlegung erfolgen, wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollen.
+- – Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen. Schulautonom kann eine andere Festlegung erfolgen, wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollen.
 
-  - – In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Neuer Lernstoff darf nicht erarbeitet werden.
+- – In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Neuer Lernstoff darf nicht erarbeitet werden.
 
-  - – Im Sinne der Individualisierung ist offenen Arbeitsformen mit gezielt zusammengestellten Aufgabenpaketen der Vorzug zu geben.
+- – Im Sinne der Individualisierung ist offenen Arbeitsformen mit gezielt zusammengestellten Aufgabenpaketen der Vorzug zu geben.
 
 Die Unterstützung durch die Pädagogin und den Pädagogen darf nur so weit gehen, dass die Erledigung der gestellten Aufgabe die selbstständige Leistung der Schülerin und des Schülers bleibt. Vorbereitete Lernimpulse sind zur Vertiefung und zur Förderung von spezifischen Interessen und Begabungen zu setzen.
 
 ### Individuelle Lernzeit
 
-  - – Die individuelle Lernzeit umfasst vier Wochenstunden. Schulautonom kann eine andere Festlegung erfolgen.
+- – Die individuelle Lernzeit umfasst vier Wochenstunden. Schulautonom kann eine andere Festlegung erfolgen.
 
-  - – Im Mittelpunkt der individuellen Lernzeit steht die eigenständige Vertiefung von Themen und Aufgabenstellungen.
+- – Im Mittelpunkt der individuellen Lernzeit steht die eigenständige Vertiefung von Themen und Aufgabenstellungen.
 
-  - – Jede Schülerin und jeder Schüler ist in der individuellen Lernzeit von den betreuenden Pädagoginnen und Pädagogen durch individuelle Lernunterstützung bestmöglich zu begleiten.
+- – Jede Schülerin und jeder Schüler ist in der individuellen Lernzeit von den betreuenden Pädagoginnen und Pädagogen durch individuelle Lernunterstützung bestmöglich zu begleiten.
 
-  - – Durch die Vermittlung von Lerntechniken unterstützen sie die Schülerinnen und Schüler dabei, das selbstständige Lernen (Erledigung der Aufgabenstellungen aus dem Unterricht, wie zB Hausübungen, Aneignung des Lernstoffes, Vorbereitung auf Leistungsfeststellungen usw.) effizient zu gestalten.
+- – Durch die Vermittlung von Lerntechniken unterstützen sie die Schülerinnen und Schüler dabei, das selbstständige Lernen (Erledigung der Aufgabenstellungen aus dem Unterricht, wie zB Hausübungen, Aneignung des Lernstoffes, Vorbereitung auf Leistungsfeststellungen usw.) effizient zu gestalten.
 
 Die Organisation und Struktur der Lernzeit soll eigenständiges Lernen fördern, wobei die Schülerinnen und Schüler nach Bedarf unterstützt werden. Um die angestrebte individuelle Lernunterstützung und Förderung zu gewährleisten, sind geeignete Maßnahmen zu treffen. Diese werden zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und jenen des Betreuungsteils bzw. gegebenenfalls mit Erzieherinnen und Erziehern für die Lernhilfe abgestimmt.
 
@@ -778,7 +776,9 @@ Erholungsphasen sowie Freiräume zur selbstbestimmten Planung durch Schülerinne
 
 | Sprachen2/Nyelvek |
 
-| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Nyelv- és beszédgyakorlat, az olvasás és írás előkészítése | 3,5 |
+| Deutsch/ Német | 3,5 |
+
+| Ungarisch/Magyar |
 
 | Mathematik, Naturwissenschaften, Wirtschaft und Gesellschaft/Matematika, természettudományok, gazdaság és társadalom |
 
@@ -788,15 +788,15 @@ Erholungsphasen sowie Freiräume zur selbstbestimmten Planung durch Schülerinne
 
 | Musik, Kunst und Kreativität/Zene, művészet és kreativitás |
 
-| Singen und Musizieren/Éneklés és zenélés | 1,5 |
+| Musik/ Ének-zene | 1,5 |
 
 | Kunst und Gestaltung/Művészet és ábrázolás | 1 |
 
-| Werkerziehung/Gyakorlati foglalkozás | 1 |
+| Technik und Design/Technika és dizájn | 1 |
 
 | Verkehrs- und Mobilitätsbildung/Közlekedési és mobilitási ismeretek | 0,5 |
 
-| Rhythmisch-musikalische Erziehung/Ritmikai és zenei nevelés | 1 |
+| Rhytmik/ Ritmika | 1 |
 
 | Spiel/Játék | 1 |
 
@@ -866,7 +866,7 @@ ____________
 
 5 Für zum zweisprachigen Unterricht angemeldete Schülerinnen und Schüler, deren Kenntnis der ungarischen Sprache nicht ausreichend ist, ist ein Förderunterricht in Ungarisch anzubieten.
 
-| Unverbindliche Übungen |
+| Unverbindliche Übungen/Szakkörök |
 
 | 1. Ermächtigung für schulautonome Lehrplanbestimmungen1/Az iskolai autonómia keretében meghozott tantervi határozatok alapján: |
 

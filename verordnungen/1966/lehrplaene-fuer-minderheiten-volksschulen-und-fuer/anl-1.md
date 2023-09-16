@@ -80,31 +80,31 @@ Die Kompetenzorientierung wird durch das Konzept der reflexiven Grundbildung unt
 
 In diesem Lehrplan wird zwischen fachlichen, überfachlichen und fächerübergreifenden Kompetenzen unterschieden. Die fachlichen Kompetenzen sind mit dem Unterrichtsgegenstand verbunden und werden explizit im achten Teil genannt. Zu den überfachlichen Kompetenzen gehören insbesondere Motivation, Selbstwahrnehmung und Vertrauen in die eigene Person, soziale Kompetenzen und lernmethodischen Kompetenzen. Fächerübergreifende Kompetenzen sind jene Kompetenzen, die in der Auseinandersetzung mit den übergreifenden Themen erworben werden sollen. Die übergreifenden Themen werden im vierten Teil dargestellt. Dazu gehören:
 
-  - – Bildungs-, Berufs- und Lebensorientierung,
+- – Bildungs-, Berufs- und Lebensorientierung,
 
-  - – Entrepreneurship Education,
+- – Entrepreneurship Education,
 
-  - – Gesundheitsförderung,
+- – Gesundheitsförderung,
 
-  - – Informatische Bildung,
+- – Informatische Bildung,
 
-  - – Interkulturelle Bildung,
+- – Interkulturelle Bildung,
 
-  - – Medienbildung,
+- – Medienbildung,
 
-  - – Politische Bildung,
+- – Politische Bildung,
 
-  - – Reflexive Geschlechterpädagogik und Gleichstellung,
+- – Reflexive Geschlechterpädagogik und Gleichstellung,
 
-  - – Sexualpädagogik,
+- – Sexualpädagogik,
 
-  - – Sprachliche Bildung und Lesen,
+- – Sprachliche Bildung und Lesen,
 
-  - – Umweltbildung für nachhaltige Entwicklung,
+- – Umweltbildung für nachhaltige Entwicklung,
 
-  - – Verkehrs- und Mobilitätsbildung,
+- – Verkehrs- und Mobilitätsbildung,
 
-  - – Wirtschafts-, Finanz- und Verbraucher/innenbildung.
+- – Wirtschafts-, Finanz- und Verbraucher/innenbildung.
 
 Der Gesamtunterricht in der Volksschule verbindet diese drei Dimensionen miteinander und ein fächerübergreifender Unterricht über alle Pflichtgegenstände hinweg wird ermöglicht. Dem Wesen des Unterrichts in der Volksschule entspricht es, eine strenge Trennung nach Unterrichtsgegenständen zu vermeiden. Unterrichtsanlässe sind den Erfahrungen, Interessen und Bedürfnissen der Schülerinnen und Schüler situationsorientiert und bei Bedarf fächerübergreifend anzubieten. Im Schulalltag erfordert dies eine wirksame Koordination der Lehrerinnen und Lehrer einer Klasse bzw. Zusammenarbeit im Team, aber auch eine abgestimmte Planung über die Schulstufen hinweg.
 
@@ -116,23 +116,23 @@ Die Aufgabe der Lehrerinnen und Lehrer ist es, einen Rahmen bzw. Lernumgebungen 
 
 Kompetenzorientierter Unterricht ist dadurch gekennzeichnet, dass
 
-  - – klar und deutlich erkennbar ist und kommuniziert wird, was gelernt werden soll,
+- – klar und deutlich erkennbar ist und kommuniziert wird, was gelernt werden soll,
 
-  - – Aufgabenstellungen im Lernprozess eingesetzt werden, die den Erfahrungen und der Lebenswelt der Schülerinnen und Schüler entsprechen,
+- – Aufgabenstellungen im Lernprozess eingesetzt werden, die den Erfahrungen und der Lebenswelt der Schülerinnen und Schüler entsprechen,
 
-  - – die aktive Auseinandersetzung der Schülerinnen und Schüler mit dem jeweiligen Thema angestrebt wird (kognitive Aktivierung),
+- – die aktive Auseinandersetzung der Schülerinnen und Schüler mit dem jeweiligen Thema angestrebt wird (kognitive Aktivierung),
 
-  - – handlungs- und anwendungsorientiert gelehrt wird, indem erworbenes Wissen zur Lösung von Problemen und zur Bewältigung von altersgerechten Anforderungssituationen genutzt wird,
+- – handlungs- und anwendungsorientiert gelehrt wird, indem erworbenes Wissen zur Lösung von Problemen und zur Bewältigung von altersgerechten Anforderungssituationen genutzt wird,
 
-  - – die Lernangebote zu grundlegenden Einsichten bei den Schülerinnen und Schülern führen, was eine entsprechende Diagnose der Lernausgangslagen voraussetzt,
+- – die Lernangebote zu grundlegenden Einsichten bei den Schülerinnen und Schülern führen, was eine entsprechende Diagnose der Lernausgangslagen voraussetzt,
 
-  - – sich der Wissenszuwachs systematisch aufbaut, mit anderen Wissensgebieten und altersgerecht dargestellten wissenschaftlichen Erkenntnissen vernetzt und dadurch nachhaltig und anschlussfähig wird (kumulatives Lernen),
+- – sich der Wissenszuwachs systematisch aufbaut, mit anderen Wissensgebieten und altersgerecht dargestellten wissenschaftlichen Erkenntnissen vernetzt und dadurch nachhaltig und anschlussfähig wird (kumulatives Lernen),
 
-  - – überfachliche Kompetenzen wie zB Methoden- und Sozialkompetenz implizit entwickelt werden,
+- – überfachliche Kompetenzen wie zB Methoden- und Sozialkompetenz implizit entwickelt werden,
 
-  - – es eine Kultur der Selbstreflexion gibt, die den Schülerinnen und Schülern ihre erworbenen Kompetenzen bewusstmacht und ihre Lernmotivation weiter fördert,
+- – es eine Kultur der Selbstreflexion gibt, die den Schülerinnen und Schülern ihre erworbenen Kompetenzen bewusstmacht und ihre Lernmotivation weiter fördert,
 
-  - – Schülerinnen und Schüler Lernerfahrungen machen, die über den Unterricht hinausreichen und für sie sinnstiftend sind.
+- – Schülerinnen und Schüler Lernerfahrungen machen, die über den Unterricht hinausreichen und für sie sinnstiftend sind.
 
 ## DRITTER TEIL
 
@@ -206,8 +206,6 @@ In den Fachlehrplänen werden an verschiedenen Stellen Bezüge zu den übergreif
 
 | Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler | x |
 
-| Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs | x | x |
-
 | Lebende Fremdsprache | x | x | x | x |
 
 | Mathematik und Naturwissenschaften |
@@ -258,13 +256,13 @@ Eine der zentralen Herausforderungen ist, Schülerinnen und Schüler dabei zu un
 
 Die Schülerinnen und Schüler können
 
-  - – ausdrücken, was sie besonders gut können und besonders interessiert.
+- – ausdrücken, was sie besonders gut können und besonders interessiert.
 
-  - – Berufe aus ihrem persönlichen und ihrem regionalen Umfeld nennen und dem jeweiligen Berufsfeld zuordnen.
+- – Berufe aus ihrem persönlichen und ihrem regionalen Umfeld nennen und dem jeweiligen Berufsfeld zuordnen.
 
-  - – die Bedeutung von Arbeit und ihren Einfluss auf Familie und Freizeitaktivitäten erklären.
+- – die Bedeutung von Arbeit und ihren Einfluss auf Familie und Freizeitaktivitäten erklären.
 
-  - – bei Entscheidungen mehrere Gesichtspunkte berücksichtigen und Folgen benennen.
+- – bei Entscheidungen mehrere Gesichtspunkte berücksichtigen und Folgen benennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -280,19 +278,19 @@ Mit der Befähigung in den genannten drei Bereichen sollen Schülerinnen und Sch
 
 Die Schülerinnen und Schüler können
 
-  - – ihre Stärken benennen, nutzen, sich eigenständig Ziele setzen und diese zuversichtlich und konsequent verfolgen.
+- – ihre Stärken benennen, nutzen, sich eigenständig Ziele setzen und diese zuversichtlich und konsequent verfolgen.
 
-  - – Chancen in Projekten erkennen und kreative Ideen und Lösungsmöglichkeiten entwickeln.
+- – Chancen in Projekten erkennen und kreative Ideen und Lösungsmöglichkeiten entwickeln.
 
-  - – Verantwortung übernehmen und Aufgaben allein oder im Team arbeitsteilig zu Ende führen, auch wenn Probleme auftauchen.
+- – Verantwortung übernehmen und Aufgaben allein oder im Team arbeitsteilig zu Ende führen, auch wenn Probleme auftauchen.
 
-  - – Gefühle und Bedürfnisse (eigene und die anderer) erkennen und achtsam und einfühlsam damit umgehen.
+- – Gefühle und Bedürfnisse (eigene und die anderer) erkennen und achtsam und einfühlsam damit umgehen.
 
-  - – sich als aktiver Teil des Wirtschaftskreislaufs begreifen und selbst Werte schaffen.
+- – sich als aktiver Teil des Wirtschaftskreislaufs begreifen und selbst Werte schaffen.
 
-  - – mit Menschen, die Ideen mit Wert für die Gesellschaft und die Wirtschaft umsetzen, in Kontakt treten.
+- – mit Menschen, die Ideen mit Wert für die Gesellschaft und die Wirtschaft umsetzen, in Kontakt treten.
 
-  - – Vor- und Nachteile beruflicher Erwerbstätigkeit benennen.
+- – Vor- und Nachteile beruflicher Erwerbstätigkeit benennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -308,13 +306,13 @@ Diese Kompetenzen können nur erworben werden, wenn Schule als ein sicherer und 
 
 Die Schülerinnen und Schüler können
 
-  - – die Bedeutung gesunder Ernährung, täglicher Bewegung und Körperhygiene erklären und entsprechend handeln.
+- – die Bedeutung gesunder Ernährung, täglicher Bewegung und Körperhygiene erklären und entsprechend handeln.
 
-  - – eigene Stärken und Schwächen, Gefühle und belastende Situationen wahrnehmen und benennen sowie weitgehend regulieren (Mental-Health/Psychische Gesundheit).
+- – eigene Stärken und Schwächen, Gefühle und belastende Situationen wahrnehmen und benennen sowie weitgehend regulieren (Mental-Health/Psychische Gesundheit).
 
-  - – altersgemäße Methoden zur Bewältigung von Konflikten und Belastungssituationen anwenden und sich bei Gewalterfahrungen und Diskriminierung Hilfe holen.
+- – altersgemäße Methoden zur Bewältigung von Konflikten und Belastungssituationen anwenden und sich bei Gewalterfahrungen und Diskriminierung Hilfe holen.
 
-  - – altersgemäße Erste-Hilfe-Maßnahmen erklären und setzen.
+- – altersgemäße Erste-Hilfe-Maßnahmen erklären und setzen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Musik, Sachunterricht, Verkehrs- und Mobilitätsbildung
 
@@ -332,15 +330,15 @@ Die Vermittlung der Informatischen Bildung soll dabei unter Verwendung der Allta
 
 Die Schülerinnen und Schüler können
 
-  - – Informationstechnologien sicherheitsbedacht und verantwortungsvoll nutzen.
+- – Informationstechnologien sicherheitsbedacht und verantwortungsvoll nutzen.
 
-  - – einfache Anleitungen verstehen, ausführen und selbst Anleitungen erstellen.
+- – einfache Anleitungen verstehen, ausführen und selbst Anleitungen erstellen.
 
-  - – digitale Geräte und Internet beim Lernen verwenden.
+- – digitale Geräte und Internet beim Lernen verwenden.
 
-  - – digitale Zeichnungen und Bilder erstellen und gestalten.
+- – digitale Zeichnungen und Bilder erstellen und gestalten.
 
-  - – sich selbstwirksam erleben, indem sie digitale Technologien kreativ und vielfältig nutzen.
+- – sich selbstwirksam erleben, indem sie digitale Technologien kreativ und vielfältig nutzen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Deutsch, Kunst und Gestaltung, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -356,11 +354,11 @@ Interkulturelle Bildung schafft eine Voraussetzung für ein von Zusammenhalt, To
 
 Die Schülerinnen und Schüler können
 
-  - – vielfältige Lebensentwürfe und Biographien als gesellschaftliche und schulische Normalität wahrnehmen und respektvoll damit umgehen.
+- – vielfältige Lebensentwürfe und Biographien als gesellschaftliche und schulische Normalität wahrnehmen und respektvoll damit umgehen.
 
-  - – soziale, kulturelle, sprachliche und andere Gemeinsamkeiten und Verschiedenheiten wahrnehmen und ihre Bedeutung erklären.
+- – soziale, kulturelle, sprachliche und andere Gemeinsamkeiten und Verschiedenheiten wahrnehmen und ihre Bedeutung erklären.
 
-  - – ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen hinterfragen und dagegen auftreten.
+- – ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen hinterfragen und dagegen auftreten.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Erstsprachenunterricht, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Slowenisch
 
@@ -376,15 +374,15 @@ Medienbildung ermutigt Schülerinnen und Schüler zu einem kritischen und kreati
 
 Die Schülerinnen und Schüler können
 
-  - – kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten.
+- – kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten.
 
-  - – Kriterien der Mediengestaltung erkennen und benennen.
+- – Kriterien der Mediengestaltung erkennen und benennen.
 
-  - – Medienprodukte vergleichend analysieren.
+- – Medienprodukte vergleichend analysieren.
 
-  - – Medieninhalte und Mediengestaltungen kritisch bewerten.
+- – Medieninhalte und Mediengestaltungen kritisch bewerten.
 
-  - – eigene Medienbeiträge gestalten (und verbreiten).
+- – eigene Medienbeiträge gestalten (und verbreiten).
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht
 
@@ -402,15 +400,15 @@ Politische Bildung orientiert sich an den Lebensbezügen, Interessen und Vorerfa
 
 Die Schülerinnen und Schüler können
 
-  - – demokratische Mitbestimmungsmöglichkeiten im kommunalen Bereich benennen und auf Schulebene nutzen.
+- – demokratische Mitbestimmungsmöglichkeiten im kommunalen Bereich benennen und auf Schulebene nutzen.
 
-  - – gesellschaftliche Fragestellungen und Politikfelder sowie deren globale Zusammenhänge erkennen und die Relevanz für das eigene Leben beschreiben.
+- – gesellschaftliche Fragestellungen und Politikfelder sowie deren globale Zusammenhänge erkennen und die Relevanz für das eigene Leben beschreiben.
 
-  - – verschiedene Perspektiven auf politische Sachverhalte und Probleme einnehmen sowie vielfältig darstellen.
+- – verschiedene Perspektiven auf politische Sachverhalte und Probleme einnehmen sowie vielfältig darstellen.
 
-  - – sich eine eigene Meinung bilden, diese artikulieren und Möglichkeiten des eigenen Handelns erkennen.
+- – sich eine eigene Meinung bilden, diese artikulieren und Möglichkeiten des eigenen Handelns erkennen.
 
-  - – Verständnis für globale Zusammenhänge zeigen und Möglichkeiten des eigenen Handelns aufzeigen.
+- – Verständnis für globale Zusammenhänge zeigen und Möglichkeiten des eigenen Handelns aufzeigen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Sachunterricht, Slowenisch
 
@@ -428,13 +426,13 @@ Auch eine geschlechterreflexive Methodik und Didaktik kann die Schülerinnen und
 
 Die Schülerinnen und Schüler können
 
-  - – Begriffe wie „Vorurteile“ und „Rollenklischees“ anhand von Beispielen aus der eigenen Lebens- und Erfahrungswelt erklären (zB Fähigkeitszuschreibungen), sich eine eigene Meinung dazu bilden und diese zum Ausdruck bringen.
+- – Begriffe wie „Vorurteile“ und „Rollenklischees“ anhand von Beispielen aus der eigenen Lebens- und Erfahrungswelt erklären (zB Fähigkeitszuschreibungen), sich eine eigene Meinung dazu bilden und diese zum Ausdruck bringen.
 
-  - – vorurteilsfrei miteinander kommunizieren und Rollenklischees in Alltagssituationen sowie im Schulkontext und der Berufswelt ansprechen.
+- – vorurteilsfrei miteinander kommunizieren und Rollenklischees in Alltagssituationen sowie im Schulkontext und der Berufswelt ansprechen.
 
-  - – wissen, dass in den österreichischen Gesetzen das Prinzip der gleichen Rechte für die Geschlechter verankert ist und dass der Staat diese Rechte schützen muss.
+- – wissen, dass in den österreichischen Gesetzen das Prinzip der gleichen Rechte für die Geschlechter verankert ist und dass der Staat diese Rechte schützen muss.
 
-  - – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln, diese zum Ausdruck bringen und sich nicht durch geschlechtsspezifische Vorurteile und Klischees entmutigen lassen.
+- – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln, diese zum Ausdruck bringen und sich nicht durch geschlechtsspezifische Vorurteile und Klischees entmutigen lassen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Sachunterricht, Technik und Design
 
@@ -450,15 +448,15 @@ Große Bedeutung haben Informationen über Sexualität in digitalen Medien, die 
 
 Die Schülerinnen und Schüler können
 
-  - – den eigenen Körper, die Körperentwicklung und -reaktionen wahrnehmen, benennen und beschreiben.
+- – den eigenen Körper, die Körperentwicklung und -reaktionen wahrnehmen, benennen und beschreiben.
 
-  - – Fruchtbarkeit und die Entstehung einer Schwangerschaft bzw. Geburt eines Babys altersgemäß erklären.
+- – Fruchtbarkeit und die Entstehung einer Schwangerschaft bzw. Geburt eines Babys altersgemäß erklären.
 
-  - – die eigenen Emotionen (zB Freude, Angst, Zuneigung, Einsamkeit), Wünsche, Grenzen und Bedürfnisse wahrnehmen und altersadäquat ausdrücken sowie die von anderen wahrnehmen, akzeptieren und respektieren.
+- – die eigenen Emotionen (zB Freude, Angst, Zuneigung, Einsamkeit), Wünsche, Grenzen und Bedürfnisse wahrnehmen und altersadäquat ausdrücken sowie die von anderen wahrnehmen, akzeptieren und respektieren.
 
-  - – die Vielfalt von Menschen in Hinblick auf sexuelle Orientierung, Körper und Geschlechtsidentitäten respektieren.
+- – die Vielfalt von Menschen in Hinblick auf sexuelle Orientierung, Körper und Geschlechtsidentitäten respektieren.
 
-  - – Fragen stellen und sich bei Problemen an die richtigen Personen oder Stellen wenden.
+- – Fragen stellen und sich bei Problemen an die richtigen Personen oder Stellen wenden.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Musik, Sachunterricht
 
@@ -476,15 +474,15 @@ Durch das Einbeziehen der Erst-, Zweit- und Herkunftssprachen in den Unterricht 
 
 Die Schülerinnen und Schüler können
 
-  - – zwischen Alltags- und Bildungssprache unterscheiden und unter Anleitung bildungssprachlich handeln.
+- – zwischen Alltags- und Bildungssprache unterscheiden und unter Anleitung bildungssprachlich handeln.
 
-  - – einem dem Entwicklungsalter entsprechend bildungssprachlich formulierten Text wesentliche Informationen entnehmen.
+- – einem dem Entwicklungsalter entsprechend bildungssprachlich formulierten Text wesentliche Informationen entnehmen.
 
-  - – Lesestrategien zur Erschließung eines Textes anwenden (global lesen, selektiv lesen, vertiefend lesen).
+- – Lesestrategien zur Erschließung eines Textes anwenden (global lesen, selektiv lesen, vertiefend lesen).
 
-  - – Vorgänge, Phänomene und Prozesse unter Anwendung von fachspezifischem Wortschatz beschreiben, erklären und begründen.
+- – Vorgänge, Phänomene und Prozesse unter Anwendung von fachspezifischem Wortschatz beschreiben, erklären und begründen.
 
-  - – Ähnlichkeiten von und Unterschiede zwischen Sprachen und Sprachverhalten erkennen.
+- – Ähnlichkeiten von und Unterschiede zwischen Sprachen und Sprachverhalten erkennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht, Slowenisch, Technik und Design
 
@@ -500,15 +498,15 @@ Der Unterricht soll für die Anliegen und Erfordernisse des Natur-, Tier- und Um
 
 Die Schülerinnen und Schüler können
 
-  - – Lebensräume der näheren Umgebung unter Umweltaspekten erkunden und dabei lokale und globale Zusammenhänge erkennen.
+- – Lebensräume der näheren Umgebung unter Umweltaspekten erkunden und dabei lokale und globale Zusammenhänge erkennen.
 
-  - – über ökologische Kreisläufe und die verantwortungsvolle Nutzung von Ressourcen nachdenken und sich entsprechend verhalten.
+- – über ökologische Kreisläufe und die verantwortungsvolle Nutzung von Ressourcen nachdenken und sich entsprechend verhalten.
 
-  - – Umwelt mit allen Sinnen wahrnehmen und einen achtsamen Umgang mit sich selbst, mit Mitmenschen und mit der Umwelt entwickeln.
+- – Umwelt mit allen Sinnen wahrnehmen und einen achtsamen Umgang mit sich selbst, mit Mitmenschen und mit der Umwelt entwickeln.
 
-  - – Merkmale eines natur- und umweltbewussten Verhaltens benennen und die Bedeutung des eigenen Handelns erkennen.
+- – Merkmale eines natur- und umweltbewussten Verhaltens benennen und die Bedeutung des eigenen Handelns erkennen.
 
-  - – sich über Einrichtungen und Maßnahmen zu Umweltthemen selbstständig informieren.
+- – sich über Einrichtungen und Maßnahmen zu Umweltthemen selbstständig informieren.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Musik, Sachunterricht, Technik und Design, Verkehrs- und Mobilitätsbildung
 
@@ -524,13 +522,13 @@ Die schulische Verkehrs- und Mobilitätsbildung hat darüber hinaus die Aufgabe,
 
 Die Schülerinnen und Schüler können
 
-  - – als Fußgänger und als Radfahrer Gefahren einschätzen und sich entsprechend verhalten.
+- – als Fußgänger und als Radfahrer Gefahren einschätzen und sich entsprechend verhalten.
 
-  - – eigenes Verkehrsverhalten reflektieren und dadurch sicher, rücksichtsvoll und verkehrsgerecht handeln sowie Verantwortung für sich und andere übernehmen.
+- – eigenes Verkehrsverhalten reflektieren und dadurch sicher, rücksichtsvoll und verkehrsgerecht handeln sowie Verantwortung für sich und andere übernehmen.
 
-  - – verkehrsüberwachende Personen erkennen und unterstützen sowie bei Unfällen und Notsituationen altersadäquat handeln.
+- – verkehrsüberwachende Personen erkennen und unterstützen sowie bei Unfällen und Notsituationen altersadäquat handeln.
 
-  - – eine umweltbewusste Wertehaltung einnehmen und Folgerungen für die eigene Mobilität ableiten.
+- – eine umweltbewusste Wertehaltung einnehmen und Folgerungen für die eigene Mobilität ableiten.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Musik, Sachunterricht, Slowenisch
 
@@ -546,15 +544,15 @@ Die erworbenen Kompetenzen sollen Schülerinnen und Schülern dabei unterstütze
 
 Die Schülerinnen und Schüler können
 
-  - – Kaufwerte einschätzen, Einkaufsmöglichkeiten für Waren nennen sowie altersadäquate Einkäufe tätigen.
+- – Kaufwerte einschätzen, Einkaufsmöglichkeiten für Waren nennen sowie altersadäquate Einkäufe tätigen.
 
-  - – mit Geld sorgfältig umgehen sowie Vor-und Nachteile unterschiedlicher Sparformen und des Schuldenmachens kennen.
+- – mit Geld sorgfältig umgehen sowie Vor-und Nachteile unterschiedlicher Sparformen und des Schuldenmachens kennen.
 
-  - – ihr Konsumverhalten und Kriterien nachhaltigen Konsums analysieren, die Funktion von Werbung reflektieren und die Auswirkungen des eigenen Konsums abschätzen.
+- – ihr Konsumverhalten und Kriterien nachhaltigen Konsums analysieren, die Funktion von Werbung reflektieren und die Auswirkungen des eigenen Konsums abschätzen.
 
-  - – wirtschaftliche Strukturen (zB Unternehmen, Arbeitnehmerschaft, Konsum, Produktion, Weg von Gütern) und Zusammenhänge (zB Umwelt, Wohlstand, Arbeitsmarkt) altersadäquat beschreiben.
+- – wirtschaftliche Strukturen (zB Unternehmen, Arbeitnehmerschaft, Konsum, Produktion, Weg von Gütern) und Zusammenhänge (zB Umwelt, Wohlstand, Arbeitsmarkt) altersadäquat beschreiben.
 
-  - – die Bedeutung von Bildung und Ausbildung für die Gesellschaft und die Einzelne/den Einzelnen erläutern und Ursachen von Armut und Reichtum benennen.
+- – die Bedeutung von Bildung und Ausbildung für die Gesellschaft und die Einzelne/den Einzelnen erläutern und Ursachen von Armut und Reichtum benennen.
 
 Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht, Technik und Design
 
@@ -636,13 +634,13 @@ Um Voraussetzungen für einen möglichst erfolgreichen Übergang zu schaffen, ha
 
 Diese Zusammenarbeit unterstützt:
 
-  - – die gemeinsame Beratung von Maßnahmen für die bestmögliche Förderung des Kindes, in der Vorschulstufe mit Blick auf die Gesamtentwicklung des Kindes
+- – die gemeinsame Beratung von Maßnahmen für die bestmögliche Förderung des Kindes, in der Vorschulstufe mit Blick auf die Gesamtentwicklung des Kindes
 
-  - – die gegenseitige Information und den Austausch über Erziehungsformen der Schule und des Elternhauses
+- – die gegenseitige Information und den Austausch über Erziehungsformen der Schule und des Elternhauses
 
-  - – die Information der Eltern über Ziele und Gestaltung des Unterrichts sowie über den individuellen Leistungsstand des Kindes
+- – die Information der Eltern über Ziele und Gestaltung des Unterrichts sowie über den individuellen Leistungsstand des Kindes
 
-  - – den intensiven Kontakt zu den Erziehungsberechtigten, wenn ein Kind zum Durchlaufen der Grundstufe I drei Jahre benötigt: Abstimmung der Erwartungen und Anforderungen, Vermeidung von Belastungen
+- – den intensiven Kontakt zu den Erziehungsberechtigten, wenn ein Kind zum Durchlaufen der Grundstufe I drei Jahre benötigt: Abstimmung der Erwartungen und Anforderungen, Vermeidung von Belastungen
 
 Für einen gelingenden Schuleintritt und die individuelle Förderung der Kinder ist die Kooperation der Lehrerin bzw. des Lehrers mit anderen Einrichtungen erforderlich und hilfreich, insbesondere die Kontaktnahme mit dem Kindergarten.
 
@@ -676,41 +674,41 @@ Die Aufgaben des Betreuungsteils sind:
 
 Allgemein:
 
-  - – Individuelle Interessens- und Begabungsförderung
+- – Individuelle Interessens- und Begabungsförderung
 
-  - – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
+- – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
 
-  - – sprachliche Förderung
+- – sprachliche Förderung
 
-  - – Leseförderung
+- – Leseförderung
 
-  - – Förderung des Gesundheitsbewusstseins inkl. Ernährungsbildung
+- – Förderung des Gesundheitsbewusstseins inkl. Ernährungsbildung
 
-  - – Förderung der Geschlechterreflexivität und Diversitätskompetenz
+- – Förderung der Geschlechterreflexivität und Diversitätskompetenz
 
-  - – Förderung des Bewusstseins für einen nachhaltigen Umgang mit Ressourcen
+- – Förderung des Bewusstseins für einen nachhaltigen Umgang mit Ressourcen
 
 Lernzeiten:
 
-  - – Förderung der Lernmotivation
+- – Förderung der Lernmotivation
 
-  - – Festigung des Unterrichtsertrages
+- – Festigung des Unterrichtsertrages
 
-  - – Unterstützung des schulischen Erfolgs
+- – Unterstützung des schulischen Erfolgs
 
-  - – Anleitung zu eigenständiger Lernorganisation
+- – Anleitung zu eigenständiger Lernorganisation
 
 Freizeit:
 
-  - – Erholung
+- – Erholung
 
-  - – individueller Freiraum
+- – individueller Freiraum
 
-  - – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
+- – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
 
-  - – Förderung der Kreativität
+- – Förderung der Kreativität
 
-  - – Anregung zu sinnvoller Freizeitgestaltung
+- – Anregung zu sinnvoller Freizeitgestaltung
 
 ### 12.1 Konzept und Planung der GTS
 
@@ -730,23 +728,23 @@ Aufgabenstellungen aus dem Unterrichtsteil (Hausübungen) sind in Absprache zwis
 
 ### Gegenstandsbezogene Lernzeit
 
-  - – Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen. Schulautonom kann eine andere Festlegung erfolgen, wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollen.
+- – Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen. Schulautonom kann eine andere Festlegung erfolgen, wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollen.
 
-  - – In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Neuer Lernstoff darf nicht erarbeitet werden.
+- – In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Neuer Lernstoff darf nicht erarbeitet werden.
 
-  - – Im Sinne der Individualisierung ist offenen Arbeitsformen mit gezielt zusammengestellten Aufgabenpaketen der Vorzug zu geben.
+- – Im Sinne der Individualisierung ist offenen Arbeitsformen mit gezielt zusammengestellten Aufgabenpaketen der Vorzug zu geben.
 
 Die Unterstützung durch die Pädagogin und den Pädagogen darf nur so weit gehen, dass die Erledigung der gestellten Aufgabe die selbstständige Leistung der Schülerin und des Schülers bleibt. Vorbereitete Lernimpulse sind zur Vertiefung und zur Förderung von spezifischen Interessen und Begabungen zu setzen.
 
 ### Individuelle Lernzeit
 
-  - – Die individuelle Lernzeit umfasst vier Wochenstunden. Schulautonom kann eine andere Festlegung erfolgen.
+- – Die individuelle Lernzeit umfasst vier Wochenstunden. Schulautonom kann eine andere Festlegung erfolgen.
 
-  - – Im Mittelpunkt der individuellen Lernzeit steht die eigenständige Vertiefung von Themen und Aufgabenstellungen.
+- – Im Mittelpunkt der individuellen Lernzeit steht die eigenständige Vertiefung von Themen und Aufgabenstellungen.
 
-  - – Jede Schülerin und jeder Schüler ist in der individuellen Lernzeit von den betreuenden Pädagoginnen und Pädagogen durch individuelle Lernunterstützung bestmöglich zu begleiten.
+- – Jede Schülerin und jeder Schüler ist in der individuellen Lernzeit von den betreuenden Pädagoginnen und Pädagogen durch individuelle Lernunterstützung bestmöglich zu begleiten.
 
-  - – Durch die Vermittlung von Lerntechniken unterstützen sie die Schülerinnen und Schüler dabei, das selbstständige Lernen (Erledigung der Aufgabenstellungen aus dem Unterricht, wie zB Hausübungen, Aneignung des Lernstoffes, Vorbereitung auf Leistungsfeststellungen usw.) effizient zu gestalten.
+- – Durch die Vermittlung von Lerntechniken unterstützen sie die Schülerinnen und Schüler dabei, das selbstständige Lernen (Erledigung der Aufgabenstellungen aus dem Unterricht, wie zB Hausübungen, Aneignung des Lernstoffes, Vorbereitung auf Leistungsfeststellungen usw.) effizient zu gestalten.
 
 Die Organisation und Struktur der Lernzeit soll eigenständiges Lernen fördern, wobei die Schülerinnen und Schüler nach Bedarf unterstützt werden. Um die angestrebte individuelle Lernunterstützung und Förderung zu gewährleisten, sind geeignete Maßnahmen zu treffen. Diese werden zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und jenen des Betreuungsteils bzw. gegebenenfalls mit Erzieherinnen und Erziehern für die Lernhilfe abgestimmt.
 
@@ -780,25 +778,27 @@ Erholungsphasen sowie Freiräume zur selbstbestimmten Planung durch Schülerinne
 
 | Sprachen2/Jeziki |
 
-| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Jezik in govor, priprava na branje in pisanje | 3,5 |
+| Deutsch/Nemščina | 3,5 |
+
+| Slowenisch/Slovenščina |
 
 | Mathematik, Naturwissenschaften, Wirtschaft und Gesellschaft/Matematika, naravoslovje, gospodarstvo in družba |
 
-| Mathematische Früherziehung/Matematična predvzgoja | 2 |
+| Mathematische Früherziehung/Zgodnja matematična vzgoja | 2 |
 
 | Sachbegegnung/Srečanje s stvarnim svetom | 1,5 |
 
 | Musik, Kunst und Kreativität/Glasba, umetnost in kreativnost |
 
-| Singen und Musizieren/Petje in muziciranje | 1,5 |
+| Musik/Glasba | 1,5 |
 
 | Kunst und Gestaltung/Umetnost in likovno snovanje | 1 |
 
-| Werkerziehung/Ročno delo | 1 |
+| Technik und Design/Tehnika in oblikovanje | 1 |
 
 | Verkehrs- und Mobilitätsbildung/Prometna in mobilnostna vzgoja | 0,5 |
 
-| Rhythmisch-musikalische Erziehung/Ritmično-glasbena vzgoja | 1 |
+| Rhythmik/Ritmika | 1 |
 
 | Spiel/Igra | 1 |
 
@@ -1074,55 +1074,55 @@ Die Anwendungsbereiche sind inhaltlich mit den zentralen fachlichen Konzepten un
 
 Die Schülerinnen und Schüler können
 
-  - – aufmerksam zuhören und aufbauend auf einem altersadäquaten Wortschatz ausdrucksvoll und lautrichtig sprechen.
+- – aufmerksam zuhören und aufbauend auf einem altersadäquaten Wortschatz ausdrucksvoll und lautrichtig sprechen.
 
-  - – sich mitteilen, anderen zuhören und sich an kürzeren Gesprächen zu Alltagsthemen sprachlich angemessen beteiligen.
+- – sich mitteilen, anderen zuhören und sich an kürzeren Gesprächen zu Alltagsthemen sprachlich angemessen beteiligen.
 
 ### Kompetenzbereich Lesen
 
 Die Schülerinnen und Schüler können
 
-  - – einfache Wortbausteine, Wörter, Wortgruppen, Sätze und kurze Texte unter Anleitung lesen und verstehen.
+- – einfache Wortbausteine, Wörter, Wortgruppen, Sätze und kurze Texte unter Anleitung lesen und verstehen.
 
-  - – in Vorlesesituationen altersadäquaten Texten über einen angemessenen Zeitraum mitlesend folgen.
+- – in Vorlesesituationen altersadäquaten Texten über einen angemessenen Zeitraum mitlesend folgen.
 
-  - – einfache Handlungsabläufe und Zusammenhänge aus (vor-)gelesenen einfachen Texten erfassen.
+- – einfache Handlungsabläufe und Zusammenhänge aus (vor-)gelesenen einfachen Texten erfassen.
 
 ### Kompetenzbereich Verfassen von Texten
 
 Die Schülerinnen und Schüler können
 
-  - – ausgehend vom mündlichen Erzählen ihr Mitteilungsbedürfnis bildlich oder schriftlich umsetzen und einfache (gegebenenfalls vorgegebene) Satzmuster einsetzen.
+- – ausgehend vom mündlichen Erzählen ihr Mitteilungsbedürfnis bildlich oder schriftlich umsetzen und einfache (gegebenenfalls vorgegebene) Satzmuster einsetzen.
 
-  - – Wörter und kurze Sätze schreiben und sie bei Bedarf angeleitet überarbeiten.
+- – Wörter und kurze Sätze schreiben und sie bei Bedarf angeleitet überarbeiten.
 
 ### Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
 
 Die Schülerinnen und Schüler können
 
-  - – erarbeitete Zeichen und Formen, Laute und Buchstaben ganzheitlich wahrnehmen, differenzieren und grafomotorisch umsetzen.
+- – erarbeitete Zeichen und Formen, Laute und Buchstaben ganzheitlich wahrnehmen, differenzieren und grafomotorisch umsetzen.
 
-  - – Wörter des erarbeiteten Wortschatzes akustisch, visuell und sprechmotorisch durchgliedern und durch lautes Mitsprechen richtig schreiben – zunehmend auch Wörter mit nicht eindeutiger Laut-Buchstaben-Zuordnung.
+- – Wörter des erarbeiteten Wortschatzes akustisch, visuell und sprechmotorisch durchgliedern und durch lautes Mitsprechen richtig schreiben – zunehmend auch Wörter mit nicht eindeutiger Laut-Buchstaben-Zuordnung.
 
-  - – Unterschiede in gesprochener und geschriebener Sprache auf der Laut-, Buchstaben-, Wort- und Satzebene erkennen sowie Sätze als Sinneinheit wahrnehmen.10
+- – Unterschiede in gesprochener und geschriebener Sprache auf der Laut-, Buchstaben-, Wort- und Satzebene erkennen sowie Sätze als Sinneinheit wahrnehmen.10
 
 Anwendungsbereiche
 
-  - – spielerisches Erproben von Sprechsituationen durch Rollenspiele, Dialoge, audiovisuelle und digitale Medien
+- – spielerisches Erproben von Sprechsituationen durch Rollenspiele, Dialoge, audiovisuelle und digitale Medien
 
-  - – gemeinsames Finden und Reflektieren von Gruppen- und Gesprächsregeln, kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten5, 7, 10
+- – gemeinsames Finden und Reflektieren von Gruppen- und Gesprächsregeln, kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten5, 7, 10
 
-  - – mündliches und schriftliches Experimentieren im Bereich der phonologischen Bewusstheit (lautliche Eigenheiten, Vergleichen von Laut- und Schriftbildern sowie akustische Wortgliederungen (Silbenklatschen ua.)
+- – mündliches und schriftliches Experimentieren im Bereich der phonologischen Bewusstheit (lautliche Eigenheiten, Vergleichen von Laut- und Schriftbildern sowie akustische Wortgliederungen (Silbenklatschen ua.)
 
-  - – (Ab-)Schreibübungen von Buchstaben, einfachen Wörtern und Satzstrukturen
+- – (Ab-)Schreibübungen von Buchstaben, einfachen Wörtern und Satzstrukturen
 
-  - – vielseitige Übungen zum aufbauenden Zusammenlauten, Speichern und Wiedergeben von Buchstabengruppen, Wörtern und Sätzen
+- – vielseitige Übungen zum aufbauenden Zusammenlauten, Speichern und Wiedergeben von Buchstabengruppen, Wörtern und Sätzen
 
-  - – kreatives, handlungs- und produktionsorientiertes Bearbeiten von ausgewählten literarischen Texten (Auszählreime, Verse, Gedichte, Lieder) zur Wortschatzerweiterung durch angeleitetes praktisches Handeln und aktiven Gebrauch der Sinne
+- – kreatives, handlungs- und produktionsorientiertes Bearbeiten von ausgewählten literarischen Texten (Auszählreime, Verse, Gedichte, Lieder) zur Wortschatzerweiterung durch angeleitetes praktisches Handeln und aktiven Gebrauch der Sinne
 
-  - – Ausführen von bestimmten Handlungen mit Hilfe von einfachen Sach- und Gebrauchstexten
+- – Ausführen von bestimmten Handlungen mit Hilfe von einfachen Sach- und Gebrauchstexten
 
-  - – Schreibanlässe ausgehend von bildlichen Darstellungen und ersten Wörtern oder mündlich Erzähltem unter Berücksichtigung der Schreibmotivation und individuellen Voraussetzungen
+- – Schreibanlässe ausgehend von bildlichen Darstellungen und ersten Wörtern oder mündlich Erzähltem unter Berücksichtigung der Schreibmotivation und individuellen Voraussetzungen
 
 ### 2. Schulstufe:
 
@@ -1130,57 +1130,57 @@ Anwendungsbereiche
 
 Die Schülerinnen und Schüler können
 
-  - – sich unter Nutzung von angebotenen Rede- und Sprachhilfen mitteilen, anderen aufmerksam zuhören und sich unter Einhaltung vereinbarter Regeln an einfachen Gesprächssituationen beteiligen.
+- – sich unter Nutzung von angebotenen Rede- und Sprachhilfen mitteilen, anderen aufmerksam zuhören und sich unter Einhaltung vereinbarter Regeln an einfachen Gesprächssituationen beteiligen.
 
-  - – mit zunehmender Sicherheit auf Basis eines altersadäquaten Wortschatzes deutlich, ausdrucksvoll und an der Standardsprache orientiert sprechen und in alltäglichen Sprechsituationen zunehmend normierte Sprachmuster anwenden.
+- – mit zunehmender Sicherheit auf Basis eines altersadäquaten Wortschatzes deutlich, ausdrucksvoll und an der Standardsprache orientiert sprechen und in alltäglichen Sprechsituationen zunehmend normierte Sprachmuster anwenden.
 
 ### Kompetenzbereich Lesen
 
 Die Schülerinnen und Schüler können
 
-  - – Wörter, Wortgruppen, Sätze und kurze Texte zunehmend selbständig lesen und verstehen sowie altersangemessenen (auch vorgelesenen) Texten mit konkreten Hilfestellungen (zB Bilder, Wortschatzlisten) Inhalte entnehmen, ihre Meinung dazu äußern und einfache Schlüsse ziehen.
+- – Wörter, Wortgruppen, Sätze und kurze Texte zunehmend selbständig lesen und verstehen sowie altersangemessenen (auch vorgelesenen) Texten mit konkreten Hilfestellungen (zB Bilder, Wortschatzlisten) Inhalte entnehmen, ihre Meinung dazu äußern und einfache Schlüsse ziehen.
 
-  - – einfache Handlungsabläufe und Zusammenhänge von (vor-) gelesenen einfachen Texten erschließen und wiedergeben.
+- – einfache Handlungsabläufe und Zusammenhänge von (vor-) gelesenen einfachen Texten erschließen und wiedergeben.
 
 ### Kompetenzbereich Verfassen von Texten
 
 Die Schülerinnen und Schüler können
 
-  - – ausgehend vom mündlichen Erzählen das Mitteilungsbedürfnis durch einfache Wortgruppen, Sätze oder kurze Texte umsetzen sowie einfache Satzmuster situationsbezogen anwenden.
+- – ausgehend vom mündlichen Erzählen das Mitteilungsbedürfnis durch einfache Wortgruppen, Sätze oder kurze Texte umsetzen sowie einfache Satzmuster situationsbezogen anwenden.
 
-  - – Sätze und kurze Texte schreiben und sie bei Bedarf angeleitet überarbeiten.
+- – Sätze und kurze Texte schreiben und sie bei Bedarf angeleitet überarbeiten.
 
 ### Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
 
 Die Schülerinnen und Schüler können
 
-  - – Buchstaben und Zeichen in einer der österreichischen Schulschrift angenäherten Form abschreiben, aus der Vorstellung aufschreiben sowie beim Schreiben von kurzen Sätzen oder Texten einen erarbeiteten Wortschatz in orthografisch richtiger Schreibweise zunehmend korrekt anwenden.
+- – Buchstaben und Zeichen in einer der österreichischen Schulschrift angenäherten Form abschreiben, aus der Vorstellung aufschreiben sowie beim Schreiben von kurzen Sätzen oder Texten einen erarbeiteten Wortschatz in orthografisch richtiger Schreibweise zunehmend korrekt anwenden.
 
-  - – Wörter in Wortbausteine trennen, einfache Regelhaftigkeiten der Rechtschreibung erkennen sowie erste Ordnungs- und Suchübungen mit dem Wörterbuch durchführen.
+- – Wörter in Wortbausteine trennen, einfache Regelhaftigkeiten der Rechtschreibung erkennen sowie erste Ordnungs- und Suchübungen mit dem Wörterbuch durchführen.
 
-  - – mit einfachen Wortbausteinen entsprechende Wörter bilden bzw. segmentieren, durch Wortbausteine Wörter in ihrer Form verändern und Bedeutungsunterschiede erkennen sowie zu einem Wortstamm gehörende Wörter sammeln.
+- – mit einfachen Wortbausteinen entsprechende Wörter bilden bzw. segmentieren, durch Wortbausteine Wörter in ihrer Form verändern und Bedeutungsunterschiede erkennen sowie zu einem Wortstamm gehörende Wörter sammeln.
 
-  - – die Änderung der Bedeutung eines Satzes mit Hilfe von Satzmelodien und durch Anwendung von entsprechenden Satzschlusszeichen erkennen, die wichtigsten Wortarten in ihrer Funktion verstehen, aus Wörtern syntaktisch korrekte Sätze bauen und vervollständigen sowie ein Verständnis der Zeitstufen in natürlichen Situationen und Texten aufbauen.
+- – die Änderung der Bedeutung eines Satzes mit Hilfe von Satzmelodien und durch Anwendung von entsprechenden Satzschlusszeichen erkennen, die wichtigsten Wortarten in ihrer Funktion verstehen, aus Wörtern syntaktisch korrekte Sätze bauen und vervollständigen sowie ein Verständnis der Zeitstufen in natürlichen Situationen und Texten aufbauen.
 
 Anwendungsbereiche
 
-  - – spielerisches Erproben von Sprechsituationen in Sprech-, Sprach- und Rollenspielen unter Berücksichtigung von Intonation, Mimik und Gestik5
+- – spielerisches Erproben von Sprechsituationen in Sprech-, Sprach- und Rollenspielen unter Berücksichtigung von Intonation, Mimik und Gestik5
 
-  - – Finden und Reflektieren von Gruppen- und Gesprächsregeln und gewaltfreies Gestalten von kommunikativem Handeln;7
+- – Finden und Reflektieren von Gruppen- und Gesprächsregeln und gewaltfreies Gestalten von kommunikativem Handeln;7
 
-  - – mündliches Experimentieren im Bereich der phonologischen Bewusstheit (Silbengliederung, Reimwörter, ua.)
+- – mündliches Experimentieren im Bereich der phonologischen Bewusstheit (Silbengliederung, Reimwörter, ua.)
 
-  - – Ausführen von bestimmten Handlungen mit Hilfe von Sach- und Gebrauchstexten
+- – Ausführen von bestimmten Handlungen mit Hilfe von Sach- und Gebrauchstexten
 
-  - – kreatives, handlungs- und produktionsorientiertes Bearbeiten von ausgewählten literarischen Texten (Kinderliteratur) zur Wortschatzerweiterung durch angeleitetes praktisches Handeln und aktiven Gebrauch der Sinne durch theaterpädagogische Übungen ua.
+- – kreatives, handlungs- und produktionsorientiertes Bearbeiten von ausgewählten literarischen Texten (Kinderliteratur) zur Wortschatzerweiterung durch angeleitetes praktisches Handeln und aktiven Gebrauch der Sinne durch theaterpädagogische Übungen ua.
 
-  - – Nutzen von Schreibanlässen ausgehend von bildlichen Darstellungen und ersten Wörtern oder mündlich Erzähltem, unter Berücksichtigung der Schreibmotivation und individueller Voraussetzungen
+- – Nutzen von Schreibanlässen ausgehend von bildlichen Darstellungen und ersten Wörtern oder mündlich Erzähltem, unter Berücksichtigung der Schreibmotivation und individueller Voraussetzungen
 
-  - – angeleitetes (kreatives) Schreiben (Einkaufslisten, Telefonnotiz, Tagebuch, Sprechblasentexte ua.)
+- – angeleitetes (kreatives) Schreiben (Einkaufslisten, Telefonnotiz, Tagebuch, Sprechblasentexte ua.)
 
-  - – alphabetische Ordnungs- und Suchübungen; Durchgliedern/Segmentieren, Finden von Analogien, Zusammenbauen, Zerlegen und häufiges Schreiben von Wörtern
+- – alphabetische Ordnungs- und Suchübungen; Durchgliedern/Segmentieren, Finden von Analogien, Zusammenbauen, Zerlegen und häufiges Schreiben von Wörtern
 
-  - – gemeinsames Reflektieren über sprachliche Phänomene in ausgewählten bzw. bekannten Sprech-, Lese- und Schreibsituationen10
+- – gemeinsames Reflektieren über sprachliche Phänomene in ausgewählten bzw. bekannten Sprech-, Lese- und Schreibsituationen10
 
 ### 3. Schulstufe:
 
@@ -1188,55 +1188,55 @@ Anwendungsbereiche
 
 Die Schülerinnen und Schüler können
 
-  - – Sprech- und Sprachformen adressatengerecht unter Berücksichtigung nonverbaler Kommunikation im Gespräch anwenden und Gesprächsregeln formulieren, beachten und einfordern.
+- – Sprech- und Sprachformen adressatengerecht unter Berücksichtigung nonverbaler Kommunikation im Gespräch anwenden und Gesprächsregeln formulieren, beachten und einfordern.
 
-  - – mit zunehmender Sicherheit auf Basis des erarbeiteten Wortschatzes an der Standardsprache orientiert sprechen und dabei sprachliche Ausdrucksformen und einfache normierte Sprachmuster in monologischen und dialogischen Sprechhandlungen situationsgemäß einsetzen.
+- – mit zunehmender Sicherheit auf Basis des erarbeiteten Wortschatzes an der Standardsprache orientiert sprechen und dabei sprachliche Ausdrucksformen und einfache normierte Sprachmuster in monologischen und dialogischen Sprechhandlungen situationsgemäß einsetzen.
 
 ### Kompetenzbereich Lesen
 
 Die Schülerinnen und Schüler können
 
-  - – längere Texte zunehmend selbständig lesen und verstehen und dabei mit Unterstützung Lesetechniken und Lesestrategien zur Erschließung des Textinhaltes anwenden.
+- – längere Texte zunehmend selbständig lesen und verstehen und dabei mit Unterstützung Lesetechniken und Lesestrategien zur Erschließung des Textinhaltes anwenden.
 
-  - – Informationen aus Texten entnehmen, vergleichen und dabei unterschiedliche Quellen nutzen.
+- – Informationen aus Texten entnehmen, vergleichen und dabei unterschiedliche Quellen nutzen.
 
 ### Kompetenzbereich Verfassen von Texten
 
 Die Schülerinnen und Schüler können
 
-  - – unterschiedliche Textmuster zu vorgegebenen und freien Themen bewusst nutzen und damit Texte sinnvoll planen und verfassen.
+- – unterschiedliche Textmuster zu vorgegebenen und freien Themen bewusst nutzen und damit Texte sinnvoll planen und verfassen.
 
-  - – Texte nach bestimmten Aspekten überprüfen und mit analogen und digitalen Hilfsmitteln überarbeiten.
+- – Texte nach bestimmten Aspekten überprüfen und mit analogen und digitalen Hilfsmitteln überarbeiten.
 
 ### Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
 
 Die Schülerinnen und Schüler können
 
-  - – für das richtige Schreiben von Wörtern und kurzen Sätzen auf Basis des erarbeiteten Wortschatzes die Möglichkeit des Ableitens und Verlängerns nutzen sowie analoge oder digitale Medien beim Nachschlagen von Wörtern als Rechtschreibhilfe verwenden.
+- – für das richtige Schreiben von Wörtern und kurzen Sätzen auf Basis des erarbeiteten Wortschatzes die Möglichkeit des Ableitens und Verlängerns nutzen sowie analoge oder digitale Medien beim Nachschlagen von Wörtern als Rechtschreibhilfe verwenden.
 
-  - – die Funktion von Formveränderungen in Wörtern erkennen und zunehmend wesentliche Wort- und Satzarten sowie Zeitformen unterscheiden.
+- – die Funktion von Formveränderungen in Wörtern erkennen und zunehmend wesentliche Wort- und Satzarten sowie Zeitformen unterscheiden.
 
-  - – Ausdrucksformen der Standardsprache mit dem regionalen Dialekt vergleichen.10
+- – Ausdrucksformen der Standardsprache mit dem regionalen Dialekt vergleichen.10
 
 Anwendungsbereiche
 
-  - – Besprechen und Bearbeiten von Themen aus dem Alltag der Schülerinnen und Schüler5, 7, 12
+- – Besprechen und Bearbeiten von Themen aus dem Alltag der Schülerinnen und Schüler5, 7, 12
 
-  - – spielerisches Erproben von Sprechsituationen in Sprech-, Sprach- und Rollenspielen; mündliches Präsentieren von Inhalten unter Berücksichtigung der Standardsprache sowie Mimik und Gestik
+- – spielerisches Erproben von Sprechsituationen in Sprech-, Sprach- und Rollenspielen; mündliches Präsentieren von Inhalten unter Berücksichtigung der Standardsprache sowie Mimik und Gestik
 
-  - – Ausführen von bestimmten Tätigkeiten mit Hilfe von Sach- und Gebrauchstexten (Medienbildung)
+- – Ausführen von bestimmten Tätigkeiten mit Hilfe von Sach- und Gebrauchstexten (Medienbildung)
 
-  - – Durchgliedern/Segmentieren, Ableiten, Finden von Analogien, Zerlegen, häufiges Schreiben von Wörtern
+- – Durchgliedern/Segmentieren, Ableiten, Finden von Analogien, Zerlegen, häufiges Schreiben von Wörtern
 
-  - – kurze Texte mit Hilfe von Methodenwerkzeugen (Wortlisten, Sprechblasen, Mindmap, Formulierungshilfen ua.) konzipieren und verfassen
+- – kurze Texte mit Hilfe von Methodenwerkzeugen (Wortlisten, Sprechblasen, Mindmap, Formulierungshilfen ua.) konzipieren und verfassen
 
-  - – kreatives Schreiben unter Berücksichtigung der Lebens- und Erfahrungswelt der Schülerinnen und Schüler und der individuellen Schreibinteressen
+- – kreatives Schreiben unter Berücksichtigung der Lebens- und Erfahrungswelt der Schülerinnen und Schüler und der individuellen Schreibinteressen
 
-  - – Überarbeiten von Textstellen und Texten nach bestimmten Kriterien
+- – Überarbeiten von Textstellen und Texten nach bestimmten Kriterien
 
-  - – handlungs- und produktionsorientierte Auseinandersetzung mit literarischen Texten durch praktisches, selbsttätiges Handeln und aktiven Gebrauch der Sinne7
+- – handlungs- und produktionsorientierte Auseinandersetzung mit literarischen Texten durch praktisches, selbsttätiges Handeln und aktiven Gebrauch der Sinne7
 
-  - – gemeinsames Reflektieren über sprachliche Phänomene in konkreten Sprech-, Lese- und Schreibsituationen unter Verwendung geeigneter Fachbegriffe (für Wort- und Satzarten, Zeitformen)10
+- – gemeinsames Reflektieren über sprachliche Phänomene in konkreten Sprech-, Lese- und Schreibsituationen unter Verwendung geeigneter Fachbegriffe (für Wort- und Satzarten, Zeitformen)10
 
 ### 4. Schulstufe:
 
@@ -1244,57 +1244,57 @@ Anwendungsbereiche
 
 Die Schülerinnen und Schüler können
 
-  - – verstehend zuhören, Informationen einholen, verständlich nachfragen, etwas erzählen und dabei Gesprächstechniken einsetzen und Gesprächsregeln formulieren, beachten und einfordern.
+- – verstehend zuhören, Informationen einholen, verständlich nachfragen, etwas erzählen und dabei Gesprächstechniken einsetzen und Gesprächsregeln formulieren, beachten und einfordern.
 
-  - – verständlich, ausdrucksvoll und an der Standard- und Bildungssprache orientiert über bearbeitete Themen und Inhalte sprechen (auch aus anderen Gegenständen) und dabei gelernte Fachbegriffe in monologischen und dialogischen Sprechbeiträgen anwenden.10
+- – verständlich, ausdrucksvoll und an der Standard- und Bildungssprache orientiert über bearbeitete Themen und Inhalte sprechen (auch aus anderen Gegenständen) und dabei gelernte Fachbegriffe in monologischen und dialogischen Sprechbeiträgen anwenden.10
 
 ### Kompetenzbereich Lesen
 
 Die Schülerinnen und Schüler können
 
-  - – altersgemäße Texte in verschiedenen Medien lesen und verstehen sowie mit Unterstützung die Bedeutung von unbekannten Wörtern aus dem Kontext oder mit geeigneten analogen oder digitalen Hilfsmitteln erschließen.
+- – altersgemäße Texte in verschiedenen Medien lesen und verstehen sowie mit Unterstützung die Bedeutung von unbekannten Wörtern aus dem Kontext oder mit geeigneten analogen oder digitalen Hilfsmitteln erschließen.
 
-  - – den Inhalt von Texten mit Hilfe von Lesetechniken und Lesestrategien erschließen und die Informationen daraus zum Wissenserwerb und zur Wissenserweiterung nutzen.
+- – den Inhalt von Texten mit Hilfe von Lesetechniken und Lesestrategien erschließen und die Informationen daraus zum Wissenserwerb und zur Wissenserweiterung nutzen.
 
-  - – ihre Lesemotivation für literarische Texte nutzen und mit Unterstützung Informationen bzw. Kerngedanken in diesen verstehen, eigene Gedanken zu Texten entwickeln und sich mit anderen über Leseinteressen und Gelesenes austauschen.
+- – ihre Lesemotivation für literarische Texte nutzen und mit Unterstützung Informationen bzw. Kerngedanken in diesen verstehen, eigene Gedanken zu Texten entwickeln und sich mit anderen über Leseinteressen und Gelesenes austauschen.
 
 ### Kompetenzbereich Verfassen von Texten
 
 Die Schülerinnen und Schüler können
 
-  - – unterschiedliche Schreibabsichten zu freien und vorgegebenen Themen nutzen und Texte den Textmustern entsprechend sinnvoll planen und mit bewusstem Einsatz sprachlicher Mittel und unter Nutzung unterschiedlicher Informationsquellen verfassen.
+- – unterschiedliche Schreibabsichten zu freien und vorgegebenen Themen nutzen und Texte den Textmustern entsprechend sinnvoll planen und mit bewusstem Einsatz sprachlicher Mittel und unter Nutzung unterschiedlicher Informationsquellen verfassen.
 
-  - – Texte nach bestimmten Aspekten überprüfen und mit analogen und digitalen Hilfsmitteln überarbeiten und berichtigen.
+- – Texte nach bestimmten Aspekten überprüfen und mit analogen und digitalen Hilfsmitteln überarbeiten und berichtigen.
 
 ### Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
 
 Die Schülerinnen und Schüler können
 
-  - – Regeln für normgerechtes Schreiben auf Wort- und Satzebene zunehmend selbstständig anwenden, für das richtige Schreiben von Wörtern die Möglichkeit des Ableitens und Verlängerns nutzen und analoge oder digitale Medien beim Nachschlagen von Wörtern als Rechtschreibhilfe verwenden.
+- – Regeln für normgerechtes Schreiben auf Wort- und Satzebene zunehmend selbstständig anwenden, für das richtige Schreiben von Wörtern die Möglichkeit des Ableitens und Verlängerns nutzen und analoge oder digitale Medien beim Nachschlagen von Wörtern als Rechtschreibhilfe verwenden.
 
-  - – die Funktion von Formveränderungen in Wörtern sowie die verschiedenen Zeitformen in Sätzen und Texten erkennen, adäquat anwenden und wichtige Wort-, Satzarten und Satzglieder unterscheiden und benennen.
+- – die Funktion von Formveränderungen in Wörtern sowie die verschiedenen Zeitformen in Sätzen und Texten erkennen, adäquat anwenden und wichtige Wort-, Satzarten und Satzglieder unterscheiden und benennen.
 
-  - – Merkmale und Unterschiede zwischen Alltags- und Bildungssprache im fächerübergreifenden Kontext wahrnehmen und reflektieren.10
+- – Merkmale und Unterschiede zwischen Alltags- und Bildungssprache im fächerübergreifenden Kontext wahrnehmen und reflektieren.10
 
 Anwendungsbereiche
 
-  - – Besprechen, Bearbeiten und Vortragen von Themen aus dem Alltag der Schülerinnen und Schüler (szenisches Spiel, Dialoge)5, 7, 12
+- – Besprechen, Bearbeiten und Vortragen von Themen aus dem Alltag der Schülerinnen und Schüler (szenisches Spiel, Dialoge)5, 7, 12
 
-  - – spielerisches Erproben von Sprechsituationen in Sprech-, Sprach- und Rollenspielen
+- – spielerisches Erproben von Sprechsituationen in Sprech-, Sprach- und Rollenspielen
 
-  - – Präsentieren von Inhalten unter Berücksichtigung von Standardsprache, Mimik und Gestik
+- – Präsentieren von Inhalten unter Berücksichtigung von Standardsprache, Mimik und Gestik
 
-  - – Sach- und Gebrauchstexte aus verschiedenen Medien zur Wissenserweiterung
+- – Sach- und Gebrauchstexte aus verschiedenen Medien zur Wissenserweiterung
 
-  - – individuelle Schreibinteressen und Schreibanlässe von Schülerinnen und Schülern zum zunehmenden selbstständigen Anwenden von Regeln für normgerechtes Schreiben (Steckbrief, Personenbeschreibung, Einladungen ua.)
+- – individuelle Schreibinteressen und Schreibanlässe von Schülerinnen und Schülern zum zunehmenden selbstständigen Anwenden von Regeln für normgerechtes Schreiben (Steckbrief, Personenbeschreibung, Einladungen ua.)
 
-  - – Überarbeiten von Textstellen und Texten nach bestimmten Kriterien
+- – Überarbeiten von Textstellen und Texten nach bestimmten Kriterien
 
-  - – Handlungs- und produktionsorientierte Auseinandersetzung mit ausgewählten literarischen Texten (von regionalen Autorinnen und Autoren)7 sowie durch praktisches, selbsttätiges Handeln und aktiven Gebrauch der Sinne
+- – Handlungs- und produktionsorientierte Auseinandersetzung mit ausgewählten literarischen Texten (von regionalen Autorinnen und Autoren)7 sowie durch praktisches, selbsttätiges Handeln und aktiven Gebrauch der Sinne
 
-  - – Reflektieren von konkreten Sprech-, Lese- und Schreibsituationen über sprachliche Phänomene unter Verwendung geeigneter Fachbegriffe (für Wortarten, Satzglieder, Satzarten, Zeitformen)10
+- – Reflektieren von konkreten Sprech-, Lese- und Schreibsituationen über sprachliche Phänomene unter Verwendung geeigneter Fachbegriffe (für Wortarten, Satzglieder, Satzarten, Zeitformen)10
 
-  - – Reflektieren über Gemeinsamkeiten/Unterschiede von Sprachen hinsichtlich Aussprache, Bedeutung und Schriftzeichen
+- – Reflektieren über Gemeinsamkeiten/Unterschiede von Sprachen hinsichtlich Aussprache, Bedeutung und Schriftzeichen
 
 | 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
 
