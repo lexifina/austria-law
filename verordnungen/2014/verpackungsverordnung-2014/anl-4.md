@@ -6,7 +6,7 @@
 
 Der Marktanteil ist getrennt für jedes Sammel- und Verwertungssystem je Kalendermonat zu ermitteln und jeweils bis spätestens eine Woche nach Ablauf der Meldefrist gemäß § 29b Abs. 3 und § 29d Abs. 2 und 3 AWG 2002 festzusetzen.
 
-Für die Berechnung des Monatsmarktanteils sind die von den Teilnehmern eines Sammel- und Verwertungssystems als in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten und von diesem Sammel- und Verwertungssystem gemeldeten Massen je Sammelkategorie heranzuziehen. Bei Sammel- und Verwertungssystem für gewerbliche Verpackungen sind die gemäß § 29d Abs. 3 AWG 2002 gemeldeten Massen von den gemeldeten Teilnahmemassen vor der Berechnung des monatlichen Marktanteils abzuziehen.
+Für die Berechnung des Monatsmarktanteils sind die von den Teilnehmern eines Sammel- und Verwertungssystems als in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten und von diesem Sammel- und Verwertungssystem gemeldeten Massen je Sammelkategorie heranzuziehen. Für die gemeinsame Sammlung von Leichtverpackungen und Metallen in der Haushaltssammlung kann ein gemeinsamer Marktanteil errechnet werden. Bei Sammel- und Verwertungssystem für gewerbliche Verpackungen sind die gemäß § 29d Abs. 3 AWG 2002 gemeldeten Massen von den gemeldeten Teilnahmemassen vor der Berechnung des monatlichen Marktanteils abzuziehen.
 
 Für die beiden Kalendermonate, die einer Aufnahme der Tätigkeit eines Sammel- und Verwertungssystems folgen, sind die jeweils gemeldeten geplanten Teilnahmemassen je Sammelkategorie heranzuziehen.
 
