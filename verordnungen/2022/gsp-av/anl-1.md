@@ -136,7 +136,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 
 71-01 – Zahlungen für aus naturbedingten oder anderen spezifischen Gründen benachteiligte Gebiete
 
-72-01 – Natura 2000 – Landwirtschaft
+72-01 – Natura 2000 und andere Schutzgebiete – Landwirtschaft
 
 72-02 – Wasserrahmenrichtlinie – Landwirtschaft
 

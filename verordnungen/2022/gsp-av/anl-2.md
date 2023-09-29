@@ -34,7 +34,7 @@ Im Fall von Instandhaltung bzw. -setzung bereits bestehender Entwässerungen ist
 
 ### GLÖZ 3:
 
-Das Abbrennen von Stroh auf Stoppelfeldern ist verboten, sofern nicht im Einzelfall die zuständige Behörde aufgrund phytosanitärer Gründe eine Ausnahme genehmigt.
+Das Abbrennen von Stroh auf Stoppelfeldern ist verboten, sofern nicht aufgrund phytosanitärer Gründe eine Ausnahme in Einklang mit den Bestimmungen des Bundesluftreinhaltegesetzes, BGBl. I Nr. 137/2002, anwendbar ist.
 
 ### GLÖZ 4:
 
@@ -72,7 +72,17 @@ Auf Dauer- und Spezialkulturflächen mit einer Schlaggröße von 0,75 ha und meh
 
 - 2. Flächen, die dem Obstbau, dem Weinbau oder dem Anbau von Hopfen dienen und auf denen zur Bodengesundung zwischen Rodung und Wiederanpflanzung eine Ruheperiode im Ausmaß von mindestens einer Vegetationsperiode stattfindet, sind für die Dauer der Ruheperiode zu begrünen.
 
-- 3. Mindestens 80% der Ackerflächen und mindestens 50% der Dauer- und Spezialkulturflächen des Betriebes müssen im Zeitraum zwischen 1. November und 15. Februar jedenfalls eine Mindestbodenbedeckung aufweisen.
+- 3. Mindestens 80% der Ackerflächen und mindestens 50% der Dauer- und Spezialkulturflächen des Betriebes müssen im Zeitraum zwischen 1. November und 15. Februar eine Mindestbodenbedeckung aufweisen.
+
+Von diesem Zeitraum ausgenommen sind Ackerflächen, die für bestimmte Feldgemüsearten, wie beispielsweise Kraut, Lauch, Wurzel- und Knollengemüse, verwendet werden.
+
+Vom Flächen-Mindestausmaß ausgenommen sind
+
+  - a) Flächen mit Erdäpfel, Ölkürbis, Zuckerrüben, Heil- und Gewürzpflanzen, Sommermohn, Öllein und Saatgutvermehrung für Gräser und Mais sowie
+
+  - b) Flächen auf schweren Böden bei schweine- und geflügelhaltenden Betrieben mit mindestens 0,3 GVE/ha Ackerfläche und bis zu 40 ha Ackerfläche sowie mit einem Anteil von mehr als 30% Mais,
+
+wobei die Mindestbodenbedeckung auf 55% der Ackerfläche jedes Betriebs einzuhalten ist.
 
 Auf Ackerflächen ist die Mindestbodenbedeckung erfüllt durch
 
@@ -91,12 +101,6 @@ Auf Dauer- und Spezialkulturflächen ist die Mindestbodenbedeckung erfüllt durc
   - b) mulchende, nicht wendende Bodenbearbeitung oder
 
   - c) Ausbringen von Häckselrückständen bzw. Belassen von Mulch.
-
-Ausgenommen sind
-
-  - a) Ackerflächen, die für den Anbau von Zuckerrüben genutzt werden und nach dem 15. November geerntet werden, und
-
-  - b) Ackerflächen, die für den Anbau von späträumenden Feldgemüsearten, wie beispielsweise Chinakohl, Karotten, Kohlrabi, Kraut, Kren, Rote Rüben, Sellerie und Süßkartoffeln, genutzt werden.
 
 ### GLÖZ 7:
 
