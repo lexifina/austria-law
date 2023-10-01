@@ -80,6 +80,8 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 (4) Beim Erwerb bei einer Servicestelle kann auch ein früherer Gültigkeitsbeginn des Tickets gewählt werden.
 
+(5) Der Erwerb des Tickets erfolgt über ein durch den Bund und die weiteren Gesellschafter der One Mobility GmbH gemeinsam genutztes Vertriebssystem. Durch das gemeinsam genutzte Vertriebssystem erfolgt eine Datenverarbeitung in gemeinsamer Verantwortung zur Gewährleistung einer umfassenden Servicierung des Tickets bei sämtlichen Partnern.
+
 ### Ticketpreis
 
 § 7 Für das Ticket gelten die Preise gemäß Anhang 3.
@@ -202,13 +204,15 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 - Bei monatlicher Abbuchung sind die ersten zwei Monatsraten sofort bei der Bestellung zu bezahlen. Die Abbuchung des Restbetrags erfolgt für die restlichen Gültigkeitsmonate mittels SEPA-Lastschrift in zehn gleichen Monatsraten innerhalb der ersten fünf Werktage jedes Kalendermonats. Im Falle von Zahlungsrückständen aus Altverträgen zum Ticket ist die Teilzahlungsmöglichkeit ausgeschlossen.
 
-(3) Eine Kontoänderung ist umgehend persönlich bei einer Servicestelle, dem Kundenservice schriftlich per Kontaktformular (www.klimaticket.at/kontakt) oder postalisch (empfohlen wird per Einschreiben) an KlimaTicket Kundenservice, Postfach 100, 1020 Wien bekanntzugeben.
+(3) Allfällige Spesen infolge einer von der Bank rückgeleiteten Abbuchung werden im Falle einer nicht gerechtfertigten Rückbuchung eines (Teil-)Betrages oder einer Rückbuchung aufgrund nicht ausreichender Kontodeckung an den Zahlungspflichtigen weiterverrechnet. Dieser Bankspesenbetrag wird im Rahmen der SEPA-Lastschrift bei der nächsten Abbuchung zusätzlich eingehoben.
 
-(4) Eine Änderung der Zahlungsmodalität von SEPA-Lastschrift auf Einmalzahlung ist bei einer Vertragserneuerung mit Gültigkeitsbeginn des neuen Tickets möglich.
+(4) Eine Kontoänderung ist umgehend persönlich bei einer Servicestelle, dem Kundenservice schriftlich per Kontaktformular (www.klimaticket.at/kontakt) oder postalisch (empfohlen wird per Einschreiben) an KlimaTicket Kundenservice, Postfach 100, 1020 Wien bekanntzugeben.
 
-(5) Bei Vertragserneuerung mittels SEPA-Lastschrift erfolgt die Abbuchung des Ticketentgelts in zwölf gleichen Monatsraten innerhalb der ersten fünf Werktage jedes Kalendermonats.
+(5) Eine Änderung der Zahlungsmodalität von SEPA-Lastschrift auf Einmalzahlung ist bei einer Vertragserneuerung mit Gültigkeitsbeginn des neuen Tickets möglich.
 
-(6) Bei Vertragserneuerung des Tickets mittels Einmalzahlung ist das Ticketentgelt durch Einzahlung des via Zahlschein bekanntgegebenen Gesamtbetrags zu begleichen.
+(6) Bei Vertragserneuerung mittels SEPA-Lastschrift erfolgt die Abbuchung des Ticketentgelts in zwölf gleichen Monatsraten innerhalb der ersten fünf Werktage jedes Kalendermonats.
+
+(7) Bei Vertragserneuerung des Tickets mittels Einmalzahlung ist das Ticketentgelt durch Einzahlung des via Zahlschein bekanntgegebenen Gesamtbetrags zu begleichen.
 
 (________________
 
@@ -216,9 +220,15 @@ Anm. 1: Z 13 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird 
 
 ### Zahlungsverzug
 
-§ 16 (1) Ist die bzw. der Zahlungspflichtige bei monatlicher Abbuchung mit mindestens einem Teilbetrag in Verzug, ergeht für die aushaftenden Beträge eine schriftliche Mahnung, welche eine Nachfrist für die Bezahlung der ausständigen Teilbeträge festlegt. Selbiges gilt bei Widerruf des SEPA-Lastschriftmandats oder Auflassung des Kontos ohne vorherige nachweisliche Rückgabe des Tickets bei einer Servicestelle. Sofern nach erstmaliger Mahnung die ausständigen Beträge nicht innerhalb der im Mahnschreiben angegebenen Nachfrist bezahlt werden, ergeht eine zweite schriftliche Mahnung, welche erneut eine Nachfrist für die ausständigen Teilbeträge sowie die Einhebung eines Mahnentgelts (siehe Anhang 4) festlegt. Werden die ausständigen Beträge erneut nicht innerhalb der im zweiten Mahnschreiben angegebenen Nachfrist bezahlt, wird die Forderung einem Inkassobüro übergeben und ergeht die dritte Mahnung durch dieses. Mit dem dritten Mahnschreiben liegt ein qualifizierter Zahlungsverzug vor.
+§ 16 (1) Ist die bzw. der Zahlungspflichtige bei monatlicher Abbuchung mit mindestens einem Teilbetrag in Verzug, ergeht für die aushaftenden Beträge eine schriftliche Mahnung, welche eine Nachfrist für die Bezahlung der ausständigen Teilbeträge und gegebenfalls anfallender Bankspesen gemäß § 15 Abs. 3 festlegt. Selbiges gilt bei Widerruf des SEPA-Lastschriftmandats oder Auflassung des Kontos ohne vorherige nachweisliche Rückgabe des Tickets bei einer Servicestelle. Sofern nach erstmaliger Mahnung die ausständigen Beträge nicht innerhalb der im Mahnschreiben angegebenen Nachfrist bezahlt werden, ergeht eine zweite schriftliche Mahnung, welche erneut eine Nachfrist für die ausständigen Teilbeträge (Anm. 2) und gegebenfalls anfallender Bankspesen gemäß § 15 Abs. 3 sowie die Einhebung eines Mahnentgelts (siehe Anhang 4) festlegt. Werden die ausständigen Beträge erneut nicht innerhalb der im zweiten Mahnschreiben angegebenen Nachfrist bezahlt, wird die Forderung einem Inkassobüro übergeben und ergeht die dritte Mahnung durch dieses. Mit dem dritten Mahnschreiben liegt ein qualifizierter Zahlungsverzug vor.
 
 (2) Bei qualifiziertem Zahlungsverzug ist die One Mobility Ticketing GmbH berechtigt, das Ticket zu sperren. Das Ticket wird somit ungültig, und alle Verkehrsverbundorganisationsgesellschaften und teilnehmenden Verkehrsunternehmen sind berechtigt, bei der Ticketkontrolle das ungültige Ticket gemäß § 14 einzuziehen.
+
+(3) Liegt bei monatlicher Abbuchung mit mindestens einem Teilbetrag ein qualifizierter Zahlungsverzug vor, tritt Terminverlust ein. In diesem Fall bzw. bei Widerruf des SEPA-Lastschriftmandats sowie bei Auflassung des Kontos ohne vorherige nachweisliche Rückgabe des Tickets bei einer Servicestelle wird das gesamte noch aushaftende Jahreskartenentgelt sofort zur Zahlung fällig. Diese Folge kann durch rechtzeitige Bezahlung der jeweils ausständigen Teilbeträge samt angefallener Bankspesen und Mahnentgelt innerhalb der im Mahnschreiben genannten Nachfrist vermieden werden. Wird das Ticket gemäß Punkt 17 rechtmäßig gekündigt, wird die Ticketinhaberin bzw. der Ticketinhaber so gestellt, als wäre kein Terminverlust eingetreten. In diesem Fall werden die noch nicht bezahlten Teilbeträge gemäß Punkt 17 samt angefallener Bankspesen und Mahnentgelt geltend gemacht.
+
+(________________
+
+Anm. 2: Z 5 der Novelle BGBl. II Nr. 293/2023 lautet: „5. In der Beilage 1 wird in § 16 Abs. 1 erster Satz und § 16 Abs. 1 dritter Satz jeweils nach der Wortfolge „der ausständigen Teilbeträge“ die Wortfolge „und gegebenfalls anfallender Bankspesen gemäß § 15 Abs. 3“ eingefügt. In § 16 Abs. 1 dritter Satz ist wohl nach der Wortfolge „die ausständigen Teilbeträge“ gemeint.)
 
 ### Kündigung
 
@@ -240,7 +250,7 @@ In sämtlichen Fällen ist das Ticket gemeinsam mit dem eigenhändig unterfertig
 
 Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 
-(3) Bei Todesfall der Inhaberin bzw. des Inhabers des Tickets wird dem Erbberechtigten oder dem Abwickler der Verlassenschaft jeder nicht genutzte Gültigkeitsmonat des Ticketpreises gebührenfrei erstattet. Dafür sind das Erstattungsformular mit einer Kopie der Sterbeurkunde, ein Nachweis der Erbberechtigung sowie das Ticket nachweislich bei einer Servicestelle abzugeben.
+(3) Bei Todesfall der Inhaberin bzw. des Inhabers des Tickets wird dem Erbberechtigten oder dem Abwickler der Verlassenschaft jeder nicht genutzte Gültigkeitsmonat des Ticketpreises gebührenfrei erstattet. Dafür sind das Kündigungsformular mit einer Kopie der Sterbeurkunde, ein Nachweis der Erbberechtigung sowie das Ticket nachweislich bei einer Servicestelle abzugeben.
 
 (4) Wurde bei Vertragsabschluss ein SEPA-Lastschriftmandat erteilt, kann der Vertragserneuerung innerhalb der im Einladungsschreiben zur Vertragserneuerung angegebenen Zahlungsfrist schriftlich widersprochen werden. Der schriftliche Widerspruch mit eigenhändiger Unterschrift ist entweder postalisch (empfohlen wird per Einschreiben) an KlimaTicket Kundenservice, Postfach 100, 1020 Wien zu senden, per Kontaktformular (mit eingescannter Unterschrift) zu übermitteln oder nachweislich bei einer Servicestelle abzugeben.
 
@@ -286,11 +296,11 @@ Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 
 (2) Mit dem KlimaTicket-Shop gibt es online die Möglichkeit zur selbstständigen und automationsunterstützten Bestellung und Verwaltung des Tickets sowie zur Änderung der Kundenstammdaten und der Einsicht auf das Kundenkonto. Es handelt sich hierbei um einen Selbstservice. Für die Richtigkeit der von der Inhaberin bzw. dem Inhaber des Tickets eingegebenen Kundenstammdaten sowie das Hochladen eines ordnungsgemäßen und gut erkennbaren Fotos ist ausschließlich die Inhaberin bzw. der Inhaber des Tickets verantwortlich.
 
-(3) Bei unsachgemäßer Nutzung des Online-Zugangs (Anm. 2) durch vorsätzlich falsche Angaben oder bei missbräuchlicher Verwendung kann es im Zuge von Kontrollen zu Beanstandungen gemäß diesen AGB und den Beförderungsbedingungen der Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen kommen. In weiterer Folge kann dies zur Sperre des Onlinezugangs und zum Ausschluss von der Nutzung des Tickets führen.
+(3) Bei unsachgemäßer Nutzung des Online-Zugangs (Anm. 3) durch vorsätzlich falsche Angaben oder bei missbräuchlicher Verwendung kann es im Zuge von Kontrollen zu Beanstandungen gemäß diesen AGB und den Beförderungsbedingungen der Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen kommen. In weiterer Folge kann dies zur Sperre des Onlinezugangs und zum Ausschluss von der Nutzung des Tickets führen.
 
 (_________________
 
-Anm. 2: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird in § 21 Abs. 3 erster Satz die Wortfolge „des Online-zugangs“ durch die Wortfolge „des Online-Zugangs“ ersetzt.“ Richtig lautet die zu ersetzende Wortfolge „des Onlinezugangs“.)
+Anm. 3: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird in § 21 Abs. 3 erster Satz die Wortfolge „des Online-zugangs“ durch die Wortfolge „des Online-Zugangs“ ersetzt.“ Richtig lautet die zu ersetzende Wortfolge „des Onlinezugangs“.)
 
 ### Änderung der Kundendaten
 
