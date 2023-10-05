@@ -176,7 +176,11 @@ Der Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforder
 
 Bei der Unterrichtsplanung und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
 
+Nachhaltigkeit ist als Querschnittsthema in allen Unterrichtsgegenständen zu behandeln, wobei insbesondere auch die branchenspezifisch erforderlichen „green skills“ thematisiert und sichtbar gemacht werden sollen. Darüber hinaus sind Schülerinnen und Schüler dabei anzuleiten, sich jene Kompetenzen anzueignen, die erforderlich sind, um in einer nachhaltigen und ressourceneffizienten Gesellschaft zu leben, sie zu entwickeln und zu unterstützen.
+
 Lehrmethoden sind so zu wählen, dass sie das soziale Lernen und die individuelle Förderung sicherstellen sowie beide Geschlechter gleichermaßen ansprechen. Lehrerinnen und Lehrer sind angehalten, ein (Lern-)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren sowie die Schülerinnen und Schüler anzuregen, dies gleichermaßen zu tun.
+
+Die Schülerinnen und Schüler sind durch geeignete Lernsettings auf den produktiven Umgang mit belastenden Situationen in ihrem Arbeitsalltag vorzubereiten und in ihrer Resilienz zu stärken (Mental Health/Psychische Gesundheit). Die Schülerinnen und Schüler sind für die Bedeutung von zielgruppengerechten Unterstützungssystemen zu sensibilisieren.
 
 Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
 
@@ -240,7 +244,7 @@ Verständnis für die Grammatik und das Erlernen des Wortschatzes ergeben sich a
 
 ### VIII. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN BETRIEBSWIRTSCHAFTLICHEN UNTERRICHT
 
-Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei sind sowohl soziale, ökologische als auch ökonomische Auswirkungen wirtschaftlicher Entscheidungen mit einzubeziehen und die Schülerinnen und Schüler für die Bedeutung von nachhaltigem Wirtschaften zu sensibilisieren. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Dabei ist der Schriftverkehr integrierter Bestandteil.
 
 Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
 
@@ -312,11 +316,13 @@ Die Schülerinnen und Schüler können
 
 - – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
+- – Einsatzgebiete künstlicher Intelligenz aufzeigen, Chancen und Risiken bewerten sowie Strategien zu einem verantwortungsvollen Umgang mit künstlicher Intelligenz erarbeiten,
+
 - – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
-Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Generationenvertrag.
+Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Künstliche Intelligenz. Generationenvertrag.
 
 ### Kompetenzbereich Mitgestalten in der Gesellschaft
 
@@ -334,6 +340,8 @@ Die Schülerinnen und Schüler
 
 - – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
+- – können den Begriff „Umfassende Landesverteidigung“ erklären und entsprechende Maßnahmen beschreiben,
+
 - – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
 - – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
@@ -344,7 +352,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
+Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Umfassende Landesverteidigung. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
 
 ### DEUTSCH UND KOMMUNIKATION
 

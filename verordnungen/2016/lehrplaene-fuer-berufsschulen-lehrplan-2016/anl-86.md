@@ -6,7 +6,7 @@
 
 ### I. STUNDENTAFEL
 
-Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Religionsunterricht), davon in der ersten und zweiten Schulstufe mindestens je 360 Unterrichtsstunden.
+Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Religionsunterricht), davon in der ersten, zweiten und dritten Schulstufe mindestens je 360 Unterrichtsstunden.
 
 | Pflichtgegenstände | Stunden |
 
@@ -14,23 +14,23 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 
 | Politische Bildung | 80 |
 
-| Deutsch und Kommunikation | 60 |
+| Deutsch und Kommunikation | 80 |
 
-| Berufsbezogene Fremdsprache | 60 |
+| Berufsbezogene Fremdsprache | 100 |
 
 | Betriebswirtschaftlicher Unterricht |
 
-| Angewandte Wirtschaftslehre | 140 |
+| Angewandte Wirtschaftslehre | 180 |
 
 | Fachunterricht |
 
-| Anatomie und Physiologie | 120 |
+| Anatomie und Physiologie | 180 |
 
-| Fachkunde | 120 |
+| Fachkunde | 220 |
 
-| Fachberatung und Fachpraktikum | 220 |
+| Fachberatung und Fachpraktikum | 420 |
 
-| Gesamtstundenzahl (ohne Religionsunterricht) | 800 |
+| Gesamtstundenzahl (ohne Religionsunterricht) | 1 260 |
 
 | Freigegenstände |
 
@@ -41,6 +41,8 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 | Deutsch |
 
 | Angewandte Mathematik |
+
+| Massagetechniken und -griffe |
 
 | Unverbindliche Übungen |
 
@@ -64,15 +66,15 @@ Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengef
 
 Im Fachunterricht ist der Pflichtgegenstand „Anatomie und Physiologie“ in zwei Leistungsniveaus zu führen.
 
-Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
+Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
 
-Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
+Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“, „Angewandte Mathematik“ und „Massagetechniken und -griffe“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
 
 - – ganzjährigen und saisonmäßigen Berufsschulen mindestens 20 bis maximal 40 Unterrichtsstunden je Schulstufe bzw. mindestens zehn bis maximal 20 Unterrichtsstunden je halber Schulstufe,
 
 - – lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
 
-Für den Förderunterricht gem. § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
+Für den Förderunterricht gemäß § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
 
 ### III. ALLGEMEINE BESTIMMUNGEN, ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND UNTERRICHTSPRINZIPIEN
 
@@ -126,7 +128,11 @@ Der Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforder
 
 Bei der Unterrichtsplanung und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
 
+Nachhaltigkeit ist als Querschnittsthema in allen Unterrichtsgegenständen zu behandeln, wobei insbesondere auch die branchenspezifisch erforderlichen „green skills“ thematisiert und sichtbar gemacht werden sollen. Darüber hinaus sind Schülerinnen und Schüler dabei anzuleiten, sich jene Kompetenzen anzueignen, die erforderlich sind, um in einer nachhaltigen und ressourceneffizienten Gesellschaft zu leben, sie zu entwickeln und zu unterstützen.
+
 Lehrmethoden sind so zu wählen, dass sie das soziale Lernen und die individuelle Förderung sicherstellen sowie beide Geschlechter gleichermaßen ansprechen. Lehrerinnen und Lehrer sind angehalten, ein (Lern-)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren sowie die Schülerinnen und Schüler anzuregen, dies gleichermaßen zu tun.
+
+Die Schülerinnen und Schüler sind durch geeignete Lernsettings auf den produktiven Umgang mit belastenden Situationen in ihrem Arbeitsalltag vorzubereiten und in ihrer Resilienz zu stärken (Mental Health/Psychische Gesundheit). Die Schülerinnen und Schüler sind für die Bedeutung von zielgruppengerechten Unterstützungssystemen zu sensibilisieren.
 
 Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
 
@@ -190,7 +196,7 @@ Verständnis für die Grammatik und das Erlernen des Wortschatzes ergeben sich a
 
 ### VII. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN BETRIEBSWIRTSCHAFTLICHEN UNTERRICHT
 
-Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei sind sowohl soziale, ökologische als auch ökonomische Auswirkungen wirtschaftlicher Entscheidungen mit einzubeziehen und die Schülerinnen und Schüler für die Bedeutung von nachhaltigem Wirtschaften zu sensibilisieren. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Dabei ist der Schriftverkehr integrierter Bestandteil.
 
 Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
 
@@ -242,7 +248,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
+Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz 1987. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
 
 ### Kompetenzbereich Leben in der Gesellschaft
 
@@ -258,11 +264,13 @@ Die Schülerinnen und Schüler können
 
 - – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
+- – Einsatzgebiete künstlicher Intelligenz aufzeigen, Chancen und Risiken bewerten sowie Strategien zu einem verantwortungsvollen Umgang mit künstlicher Intelligenz erarbeiten,
+
 - – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
-Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Generationenvertrag.
+Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Künstliche Intelligenz. Generationenvertrag.
 
 ### Kompetenzbereich Mitgestalten in der Gesellschaft
 
@@ -280,6 +288,8 @@ Die Schülerinnen und Schüler
 
 - – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
+- – können den Begriff „Umfassende Landesverteidigung“ erklären und entsprechende Maßnahmen beschreiben,
+
 - – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
 - – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
@@ -290,7 +300,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
+Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Umfassende Landesverteidigung. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
 
 ### DEUTSCH UND KOMMUNIKATION
 
@@ -732,11 +742,11 @@ Anatomie. Physiologie. Pathologie.
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Erste Hilfe Maßnahmen und präventive Schritte zur Unfallvermeidung beschreiben.
+Die Schülerinnen und Schüler können Erste Hilfe Maßnahmen beschreiben.
 
 ### Lehrstoff:
 
-Erste Hilfe. Unfallverhütung.
+Erste Hilfe.
 
 ### Kompetenzbereich Projektpraktikum
 
@@ -755,6 +765,8 @@ Projektspezifische Arbeitsaufträge.
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler
+
+- – können Berufe und Kompetenzen im Gesundheits- und Sozialbereich beschreiben sowie Grenzen der gewerblichen Massage aufzeigen,
 
 - – können die Theorie der klassischen Massage anhand ihrer Entwicklungsgeschichte beschreiben, Trends und neue Entwicklungen im Bereich der klassischen Massage recherchieren, den physiologischen Einfluss der Massage auf den Körper aufzeigen und Fachdiskussionen führen,
 
@@ -776,7 +788,7 @@ Die Schülerinnen und Schüler
 
 - – können die Wirkungsweise von berufsrelevanten physikalischen Anwendungen erklären,
 
-- – können die Theorie der Fußreflexzonenmassage anhand ihrer Entwicklungsgeschichte beschreiben, ihren physiologischen Einfluss auf den Körper aufzeigen sowie Indikationen und Kontraindikationen erläutern,
+- – können die Theorie der Fußreflexzonenmassage, der Segmentmassage, der Bindegewebsmassage, der Lymphdrainage sowie der Akupunkt Meridian Massage anhand ihrer Entwicklungsgeschichte beschreiben, den jeweiligen physiologischen Einfluss auf den Körper aufzeigen sowie Indikationen und Kontraindikationen erläutern,
 
 - – können die Bedeutung der Hydro- und Balneotherapie beurteilen und deren Anwendung erklären,
 
@@ -786,7 +798,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Massagetechniken und –griffe. Trends. Hygiene. Umgang mit Kundinnen und Kunden. Ernährung und gesunde Lebensführung. Physikalische Anwendungen. Hydro- und Balneotherapie. Waren und Wirkstoffe.
+Berufe und Kompetenzen im Gesundheits- und Sozialbereich. Massagetechniken und -griffe. Trends. Hygiene. Umgang mit Kundinnen und Kunden. Ernährung und gesunde Lebensführung. Physikalische Anwendungen. Hydro- und Balneotherapie. Waren und Wirkstoffe.
 
 ### Kompetenzbereich Massageinstitut
 
@@ -794,7 +806,7 @@ Massagetechniken und –griffe. Trends. Hygiene. Umgang mit Kundinnen und Kunden
 
 Die Schülerinnen und Schüler
 
-- – kennen berufseinschlägige Sicherheitsbestimmungen und vorschriften und können Erste Hilfe Maßnahmen beschreiben sowie Maßnahmen zur Vermeidung von Unfällen und berufsbedingten Erkrankungen erklären,
+- – kennen berufseinschlägige Sicherheitsbestimmungen und vorschriften und können Maßnahmen zur Vermeidung von Unfällen und berufsbedingten Erkrankungen erklären,
 
 - – können geeignete Instrumente, Apparate, Einrichtungen und Arbeitsbehelfe für berufsspezifische Behandlungen unterscheiden und fallbezogen auswählen,
 
@@ -806,7 +818,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Berufseinschlägige Sicherheitsvorschriften. Erste Hilfe. Gesundheitsförderung. Instrumente, Apparate, Einrichtungen und Arbeitsbehelfe. Umwelt-, Hygiene- und Qualitätsstandards. Produktpräsentationen.
+Berufseinschlägige Sicherheitsvorschriften. Gesundheitsförderung. Instrumente, Apparate, Einrichtungen und Arbeitsbehelfe. Umwelt-, Hygiene- und Qualitätsstandards. Produktpräsentationen.
 
 ### Kompetenzbereich Projektpraktikum
 
@@ -854,17 +866,17 @@ Die Schülerinnen und Schüler können
 
 - – physikalische Behandlungsmethoden fachgerecht anwenden,
 
-- – Indikationen und Kontraindikationen für eine Fußreflexzonenmassage erkennen und Fußreflexzonenmassagen unter Berücksichtigung dieser fachgerecht ausführen,
+- – Indikationen und Kontraindikationen für eine Massage erkennen sowie Fußreflexzonenmassagen, Segmentmassagen, Bindegewebsmassagen, Lymphdrainagen und Akupunkt Meridian Massagen unter Berücksichtigung dieser fachgerecht ausführen,
 
 - – Packungen, Wickel und Kompressen fachgerecht vorbereiten und verabreichen,
 
-- – gymnastische Übungen vorzeigen sowie Anleitungen zu deren Durchführung kundinnen- und kundengerecht geben,
+- – gymnastische Übungen vorzeigen sowie Anleitungen zu deren Durchführung und Empfehlungen in Hinblick auf die Erhaltung des Massageergebnisses kundinnen- und kundengerecht geben,
 
-- – Wirk- und Pflegestoffe unter Berücksichtigung ihrer Eigenschaften und Wirkungsweise fachgerecht anwenden.
+- – Wirk- und Pflegestoffe auswählen, prüfen und beurteilen sowie unter Berücksichtigung ihrer Eigenschaften und Wirkungsweise fachgerecht anwenden.
 
 ### Lehrstoff:
 
-Beratung. Trends. Massagetechniken und -griffe. Hygiene. Umgang mit Kundinnen und Kunden. Behandlungskonzepte und –methoden. Ernährung und gesunde Lebensführung. Behandlungsverbote. Physikalische Anwendungen. Hydro- und Balneotherapie. Berufsspezifische Gymnastik. Waren und Wirkstoffe.
+Beratung. Trends. Massagetechniken und -griffe. Hygiene. Umgang mit Kundinnen und Kunden. Behandlungskonzepte und -methoden. Ernährung und gesunde Lebensführung. Behandlungsverbote. Physikalische Anwendungen. Hydro- und Balneotherapie. Berufsspezifische Gymnastik. Waren und Wirkstoffe.
 
 ### Kompetenzbereich Massageinstitut
 
@@ -1223,6 +1235,24 @@ Eine Schularbeit (je nach Bedarf ein- oder zweistündig).
 Bei mindestens 40 Unterrichtsstunden auf der betreffenden Schulstufe:
 
 Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
+
+### MASSAGETECHNIKEN UND -GRIFFE
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Einschränkungen der gewerblichen Massage und Prinzipien der medizinischen Massage unter Berücksichtigung einschlägiger Krankheitsbilder erklären,
+
+- – mögliche Nebenwirkungen von Massagen bei pathologischen Veränderungen beschreiben,
+
+- – auf Basis eines Sicht- und Tastbefundes und unter Berücksichtigung der Einschränkungen der gewerblichen Massage Anwendungsmöglichkeiten und Kontraindikationen von klassischer Massage, Fußreflexzonenmassagen, Segmentmassagen, Bindegewebsmassagen, Lymphdrainagen und Akupunkt Meridian Massagen beschreiben, eine geeignete Behandlungsdauer und -intensität festlegen sowie Kundinnen und Kunden hinsichtlich Behandlungsintervallen beraten,
+
+- – klassische Massagen, Fußreflexzonenmassagen, Segmentmassagen, Bindegewebsmassagen, Lymphdrainagen und Akupunkt Meridian Massagen im Rahmen der Einschränkungen der gewerblichen Massage fachgerecht ausführen.
+
+### Lehrstoff:
+
+Pathologie. Klassische Massage. Fußreflexzonenmassage. Segmentmassage. Bindegewebsmassage. Lymphdrainage. Akupunkt Meridian Massage.
 
 ### UNVERBINDLICHE ÜBUNGEN
 

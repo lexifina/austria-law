@@ -76,7 +76,7 @@ Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deut
 
 - – lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
 
-Für den Förderunterricht gem. § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
+Für den Förderunterricht gemäß § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
 
 ### III. ALLGEMEINE BESTIMMUNGEN, ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND UNTERRICHTSPRINZIPIEN
 
@@ -130,7 +130,11 @@ Der Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforder
 
 Bei der Unterrichtsplanung und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
 
+Nachhaltigkeit ist als Querschnittsthema in allen Unterrichtsgegenständen zu behandeln, wobei insbesondere auch die branchenspezifisch erforderlichen „green skills“ thematisiert und sichtbar gemacht werden sollen. Darüber hinaus sind Schülerinnen und Schüler dabei anzuleiten, sich jene Kompetenzen anzueignen, die erforderlich sind, um in einer nachhaltigen und ressourceneffizienten Gesellschaft zu leben, sie zu entwickeln und zu unterstützen.
+
 Lehrmethoden sind so zu wählen, dass sie das soziale Lernen und die individuelle Förderung sicherstellen sowie beide Geschlechter gleichermaßen ansprechen. Lehrerinnen und Lehrer sind angehalten, ein (Lern-)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren sowie die Schülerinnen und Schüler anzuregen, dies gleichermaßen zu tun.
+
+Die Schülerinnen und Schüler sind durch geeignete Lernsettings auf den produktiven Umgang mit belastenden Situationen in ihrem Arbeitsalltag vorzubereiten und in ihrer Resilienz zu stärken (Mental Health/Psychische Gesundheit). Die Schülerinnen und Schüler sind für die Bedeutung von zielgruppengerechten Unterstützungssystemen zu sensibilisieren.
 
 Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
 
@@ -194,7 +198,7 @@ Verständnis für die Grammatik und das Erlernen des Wortschatzes ergeben sich a
 
 ### VII. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN BETRIEBSWIRTSCHAFTLICHEN UNTERRICHT
 
-Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei sind sowohl soziale, ökologische als auch ökonomische Auswirkungen wirtschaftlicher Entscheidungen mit einzubeziehen und die Schülerinnen und Schüler für die Bedeutung von nachhaltigem Wirtschaften zu sensibilisieren. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Dabei ist der Schriftverkehr integrierter Bestandteil.
 
 Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
 
@@ -252,7 +256,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
+Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz 1987. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
 
 ### Kompetenzbereich Leben in der Gesellschaft
 
@@ -268,11 +272,13 @@ Die Schülerinnen und Schüler können
 
 - – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
+- – Einsatzgebiete künstlicher Intelligenz aufzeigen, Chancen und Risiken bewerten sowie Strategien zu einem verantwortungsvollen Umgang mit künstlicher Intelligenz erarbeiten,
+
 - – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
-Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Generationenvertrag.
+Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Künstliche Intelligenz. Generationenvertrag.
 
 ### Kompetenzbereich Mitgestalten in der Gesellschaft
 
@@ -290,6 +296,8 @@ Die Schülerinnen und Schüler
 
 - – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
+- – können den Begriff „Umfassende Landesverteidigung“ erklären und entsprechende Maßnahmen beschreiben,
+
 - – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
 - – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
@@ -300,7 +308,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
+Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Umfassende Landesverteidigung. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
 
 ### DEUTSCH UND KOMMUNIKATION
 
@@ -662,7 +670,7 @@ Die Schülerinnen und Schüler
 
 - – kennen die gesetzlichen Vorgaben für eine Rechnung, können die notwendigen Mengen- und Preisberechnungen durchführen, Rechnungen auf ihre Richtigkeit überprüfen und eine Rechnung erstellen,
 
-- – können die Vor- und Nachteile unterschiedlicher Zahlungsarten nennen und deren betriebswirtschaftlichen sowie rechtlichen Auswirkungen erklären,
+- – können die Vor- und Nachteile unterschiedlicher Zahlungsarten nennen und deren betriebswirtschaftliche sowie rechtliche Auswirkungen erklären,
 
 - – können bei vertraglichen Unregelmäßigkeiten angemessen agieren, Konsumentenschutzeinrichtungen nutzen und ihre Handlungsweise argumentieren,
 
@@ -762,7 +770,7 @@ Finanzmanagement. Bewerbungs- und Aufnahmegespräch. Dienstzeugnis.
 
 Die Schülerinnen und Schüler können
 
-- – die Funktionen eines Computers bedarfsgerecht nutzen, auftretende Fehlermeldungen analysieren, auftretende Probleme lösen,
+- – die Funktionen eines Computers bedarfsgerecht nutzen, auftretende Fehlermeldungen analysieren sowie auftretende Probleme lösen,
 
 - – Dateien sichern und verwalten sowie unterschiedliche Dateiformate richtig einsetzen,
 
@@ -930,7 +938,7 @@ Arzneiformen.
 
 Die Schülerinnen und Schüler
 
-- – kennen heil- und lebensmittelrechtliche Vorschriften und können pharmakologische Fachbegriffe erklären,
+- – kennen heilrechtliche Vorschriften sowie lebensmittelrechtliche Vorschriften und können pharmakologische Fachbegriffe erklären,
 
 - – können die Anatomie und Physiologie der Haut und der Hautanhangsgebilde beschreiben sowie mögliche Funktionsstörungen aufzeigen und erklären,
 
@@ -940,7 +948,7 @@ Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangeb
 
 ### Lehrstoff:
 
-Heil- und lebensmittelrechtliche Vorschriften. Fachsprache. Anatomie. Physiologie. Drogeriewarensortiment. Gefahrenprävention. Umweltschutz.
+Heilrechtliche Vorschriften. Lebensmittelrechtliche Vorschriften. Fachsprache. Anatomie. Physiologie. Drogeriewarensortiment. Gefahrenprävention. Umweltschutz.
 
 ### Lehrstoff der Vertiefung:
 
@@ -1016,9 +1024,11 @@ Die Schülerinnen und Schüler
 
 - – kennen berufsspezifische Umgangsformen sowie die Bedeutung des ersten Eindrucks und des äußeren Erscheinungsbildes und können angemessene Umgangsformen situationsadäquat anwenden,
 
-- – kennen die Phasen des Verkaufsgespräches, können Verkaufsgespräche führen, auf spezifische Verhaltensweisen von Kundinnen und Kunden reagieren sowie nonverbale und verbale Kommunikationsformen einsetzen,
+- – kennen die Phasen des Verkaufsgespräches, können Verkaufsgespräche sowohl mit als auch ohne Unterstützung digitaler Medien führen, auf spezifische Verhaltensweisen von Kundinnen und Kunden reagieren sowie nonverbale und verbale Kommunikationsformen einsetzen,
 
 - – können bei Sonderfällen im Verkauf lösungsorientiert agieren,
+
+- – können digitale Geräte und Anwendungen zur Beratung und Abwicklung des Verkaufs kundinnen- und kundengerecht einsetzen,
 
 - – kennen produktspezifische Lagerungsvorschriften und können Kriterien für eine produktbezogene Lagerung beschreiben sowie Kundinnen und Kunden über diese informieren,
 
@@ -1032,19 +1042,23 @@ Die Schülerinnen und Schüler
 
 - – kennen die Grundlagen der Werbelehre bzw. des Marketings und können Möglichkeiten der Werbung unter Berücksichtigung gesetzlicher Grundlagen und Beschränkungen definieren,
 
-- – können drogeriespezifische Werbekonzepte entwickeln sowie diese zielgruppenorientiert umsetzen,
+- – können verschiedene Formen des Online-Marketings sowie unterschiedliche Marketingmöglichkeiten darstellen,
 
-- – können Marketing- und Werbemaßnahmen von Drogerien analysieren und geeignete Präsentationsmedien für die Darstellung ihrer Ergebnisse auswählen,
+- – können drogeriespezifische Werbekonzepte und E-Commerce-Strategien entwickeln sowie diese zielgruppenorientiert umsetzen,
+
+- – können E-Commerce-, Marketing- und Werbemaßnahmen von Drogerien analysieren und geeignete Präsentationsmedien für die Darstellung ihrer Ergebnisse auswählen,
 
 - – können geeignete Werbemittel auswählen sowie deren Einsatz bei Beratungsgesprächen erklären und argumentieren,
 
-- – kennen werbepsychologischer Maßnahmen und können diese fachgerecht umsetzen,
+- – kennen werbepsychologische Maßnahmen und können diese fachgerecht umsetzen,
 
-- – kennen die Bedeutung von verkaufsfördernden Maßnahmen sowie Möglichkeiten der Warenpräsentation und können themenbezogene Warenpräsentationen für Drogerien unter Berücksichtigung von Grundregeln der Werbegestaltung entwerfen und umsetzen.
+- – kennen die Bedeutung von verkaufsfördernden Maßnahmen sowie Möglichkeiten der Warenpräsentation und können themenbezogene Warenpräsentationen für Drogerien unter Berücksichtigung von Grundregeln der Werbegestaltung entwerfen und umsetzen,
+
+- – können Möglichkeiten der Verbindung des stationären mit dem digitalen Handel erklären.
 
 ### Lehrstoff:
 
-Aufbau und Organisation von Drogerien. Berufliches Anforderungsprofil. Verbale und nonverbale Kommunikation. Verkaufs- und Beratungsgespräche. Sonderfälle im Verkauf. Marketing und Werbemaßnahmen. Verkaufspsychologische Grundlagen. Gesprächsführung. Werbung und Verkaufsförderung. Warenpräsentation. Arzneiformen. Lagerungsvorschriften.
+Aufbau und Organisation von Drogerien. Berufliches Anforderungsprofil. Verbale und nonverbale Kommunikation. Verkaufs- und Beratungsgespräche. Sonderfälle im Verkauf. Marketing und Werbemaßnahmen. Verkaufspsychologische Grundlagen. Gesprächsführung. Werbung und Verkaufsförderung. Warenpräsentation. Arzneiformen. Lagerungsvorschriften. E-Commerce.
 
 ### Kompetenzbereich Drogeriesortiment
 
@@ -1062,7 +1076,7 @@ Die Schülerinnen und Schüler
 
 - – können in Beratungsgesprächen fachgerecht argumentieren, gesundheitsfördernde Empfehlungen in Bezug auf die Ernährung begründen sowie Kundinnen und Kunden hinsichtlich unterstützender Maßnahmen und Produkte aus dem Drogeriesortiment beraten,
 
-- – können Produkte aus dem Drogeriewarensortiment für Haus und Garten unter Anwendung der Fachsprache zielgruppenspezifisch empfehlen, Verkaufsargumente unter Berücksichtigung des Kundinnen- und Kundennutzens festlegen, Gebrauchsanweisungen lesen und im Rahmen von Verkaufsgesprächen erklären sowie Warn- und Hinweispflicht nachkommen.
+- – können Produkte aus dem Drogeriewarensortiment für Haus und Garten unter Anwendung der Fachsprache zielgruppenspezifisch empfehlen, Verkaufsargumente unter Berücksichtigung des Kundinnen- und Kundennutzens festlegen, Gebrauchsanweisungen lesen und im Rahmen von Verkaufsgesprächen erklären sowie ihrer Warn- und Hinweispflicht nachkommen.
 
 ### Lehrstoff:
 
@@ -1082,7 +1096,7 @@ Die Schülerinnen und Schüler
 
 - – kennen Therapiemöglichkeiten mit Produkten aus dem Pflanzenreich, können diese präsentieren sowie Kundinnen und Kunden über Verwendung und Zubereitung von Heilkräutern, Gewürzen und deren Mischungen beraten,
 
-- – können Kundinnen und Kunden über für die Abgabe in Drogerien zugelassene pflanzliche, tierische und mineralische Rohstoffe, Pharmaka und Waren sind informieren sowie deren Indikationen, Wirkungen, Nebenwirkungen, Wechselwirkungen, Gegenanzeigen, Anwendung und Dosierung fachgerecht beschreiben,
+- – können Kundinnen und Kunden über für die Abgabe in Drogerien zugelassene pflanzliche, tierische und mineralische Rohstoffe, Pharmaka und Waren informieren sowie deren Indikationen, Wirkungen, Nebenwirkungen, Wechselwirkungen, Gegenanzeigen, Anwendung und Dosierung fachgerecht beschreiben,
 
 - – sind sich ihrer Verantwortung bei der Abgabe von Arzneimitteln und Chemikalien bewusst und kommen im Rahmen von Verkaufs- und Beratungsgesprächen ihren Warn- und Hinweispflichten nach,
 

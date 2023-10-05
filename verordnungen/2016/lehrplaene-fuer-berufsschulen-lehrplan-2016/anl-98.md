@@ -24,15 +24,17 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 
 | Fachunterricht |
 
-| Fachtechnologie | 420 |
+| Molkerei- und Buttereitechnologie | 130 |
 
-| Verfahrenstechnik | 60 |
+| Käsereitechnologie | 130 |
+
+| Mikrobiologie und Chemie | 130 |
 
 | Angewandte Mathematik | 60 |
 
-| Milchtechnologisches Labor | 90 |
+| Milchmanagement und Qualitätssicherung | 100 |
 
-| Fachpraktikum | 190 |
+| Fachpraktikum | 270 |
 
 | Gesamtstundenzahl (ohne Religionsunterricht) | 1 260 |
 
@@ -76,7 +78,7 @@ Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deut
 
 - – lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
 
-Für den Förderunterricht gem. § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
+Für den Förderunterricht gemäß § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
 
 ### III. ALLGEMEINE BESTIMMUNGEN, ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND UNTERRICHTSPRINZIPIEN
 
@@ -130,7 +132,11 @@ Der Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforder
 
 Bei der Unterrichtsplanung und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
 
+Nachhaltigkeit ist als Querschnittsthema in allen Unterrichtsgegenständen zu behandeln, wobei insbesondere auch die branchenspezifisch erforderlichen „green skills“ thematisiert und sichtbar gemacht werden sollen. Darüber hinaus sind Schülerinnen und Schüler dabei anzuleiten, sich jene Kompetenzen anzueignen, die erforderlich sind, um in einer nachhaltigen und ressourceneffizienten Gesellschaft zu leben, sie zu entwickeln und zu unterstützen.
+
 Lehrmethoden sind so zu wählen, dass sie das soziale Lernen und die individuelle Förderung sicherstellen sowie beide Geschlechter gleichermaßen ansprechen. Lehrerinnen und Lehrer sind angehalten, ein (Lern-)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren sowie die Schülerinnen und Schüler anzuregen, dies gleichermaßen zu tun.
+
+Die Schülerinnen und Schüler sind durch geeignete Lernsettings auf den produktiven Umgang mit belastenden Situationen in ihrem Arbeitsalltag vorzubereiten und in ihrer Resilienz zu stärken (Mental Health/Psychische Gesundheit). Die Schülerinnen und Schüler sind für die Bedeutung von zielgruppengerechten Unterstützungssystemen zu sensibilisieren.
 
 Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
 
@@ -194,7 +200,7 @@ Verständnis für die Grammatik und das Erlernen des Wortschatzes ergeben sich a
 
 ### VII. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN BETRIEBSWIRTSCHAFTLICHEN UNTERRICHT
 
-Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei sind sowohl soziale, ökologische als auch ökonomische Auswirkungen wirtschaftlicher Entscheidungen mit einzubeziehen und die Schülerinnen und Schüler für die Bedeutung von nachhaltigem Wirtschaften zu sensibilisieren. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Dabei ist der Schriftverkehr integrierter Bestandteil.
 
 Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
 
@@ -248,7 +254,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
+Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz 1987. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
 
 ### Kompetenzbereich Leben in der Gesellschaft
 
@@ -264,11 +270,13 @@ Die Schülerinnen und Schüler können
 
 - – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
+- – Einsatzgebiete künstlicher Intelligenz aufzeigen, Chancen und Risiken bewerten sowie Strategien zu einem verantwortungsvollen Umgang mit künstlicher Intelligenz erarbeiten,
+
 - – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
-Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Generationenvertrag.
+Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Künstliche Intelligenz. Generationenvertrag.
 
 ### Kompetenzbereich Mitgestalten in der Gesellschaft
 
@@ -286,6 +294,8 @@ Die Schülerinnen und Schüler
 
 - – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
+- – können den Begriff „Umfassende Landesverteidigung“ erklären und entsprechende Maßnahmen beschreiben,
+
 - – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
 - – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
@@ -296,7 +306,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
+Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Umfassende Landesverteidigung. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
 
 ### DEUTSCH UND KOMMUNIKATION
 
@@ -706,123 +716,131 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 ### Fachunterricht
 
-### FACHTECHNOLOGIE
+### MOLKEREI- UND BUTTEREITECHNOLOGIE
 
-### Kompetenzbereich Weiße Palette
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können
-
-- – Arbeitsschritte im Rahmen der Milchannahme, Milchlagerung und Milchmengenerfassung beschreiben sowie die Funktionen und Wirkungsweisen der entsprechenden Anlagen erklären und präsentieren,
-
-- – unterschiedliche Prozessschritte im Herstellungsablauf von Konsummilch erklären sowie geeignete Herstellungsverfahren auswählen und begründen,
-
-- – verschiedene Prozesse der Rahmreifung und Butterherstellung erklären sowie deren verfahrenstechnischen Ablauf begründen und präsentieren,
-
-- – die Herstellung verschiedener Rahmsorten beschreiben und entsprechende Prozessschritte erläutern,
-
-- – unterschiedliche Herstellungsmöglichkeiten von Milchmischerzeugnissen erklären, deren Vor- und Nachteile bewerten sowie deren Umsetzung planen,
-
-- – unterschiedliche Herstellungsmöglichkeiten von fermentierten Milcherzeugnissen erklären sowie deren Prozessablauf begründen und präsentieren,
-
-- – unterschiedliche Herstellungsmöglichkeiten von Frischkäsesorten, Topfencremen, Sauermilchkäsesorten und Mozzarella erklären, ein geeignetes Verfahren auswählen sowie dessen Umsetzung beschreiben und planen,
-
-- – unterschiedliche Herstellungsmöglichkeiten von flüssigen Molkenerzeugnissen erklären sowie den entsprechenden Prozessablauf begründen und darstellen.
-
-### Lehrstoff:
-
-Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte.
-
-### Kompetenzbereich Gelbe Palette
+### Kompetenzbereich Milch-, Rahm- und Molkenerzeugnisse, Frischkäse und Butter
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
+Die Schülerinnen und Schüler
 
-- – Arbeitsschritte im Rahmen der Milchannahme und Milchlagerung beschreiben, Anlagen zur Verarbeitung von Käsereimilch nennen sowie deren Funktionen und Wirkungsweisen erklären,
+- – kennen die berufseinschlägigen Sicherheitsvorschriften der sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards in Bezug auf unterschiedliche Beschichtungsverfahren und können Unfallgefahren im beruflichen Alltag beschreiben,
 
-- – die Entwicklung der Käseherstellung erklären und präsentieren,
+- – kennen präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen und können diese erklären,
 
-- – unterschiedliche Anforderungen hinsichtlich der Qualität von Käsereimilch beschreiben und begründen,
+- – kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten im Bereich Molkerei und Butterei und können diese beschreiben,
 
-- – die Bedeutung von Milchinhaltsstoffen für die Käseherstellung begründen und erklären,
+- – können Arbeitsschritte im Rahmen der Milchannahme, Milchlagerung und Milchmengenerfassung beschreiben sowie die Funktionen und Wirkungsweisen der entsprechenden Anlagen erklären und präsentieren,
 
-- – den Einsatz von Käsereihilfsstoffen argumentieren, notwendige Schritte zu deren Vorbereitung beschreiben sowie deren Wirkungsweise erklären,
+- – können in der milchwirtschaftlichen Prozesstechnik verwendete Pumpen für Anwendungen in der Molkerei und Butterei auswählen und die Auswahl begründen,
 
-- – unterschiedliche Einteilungskriterien für Käse beschreiben sowie Käsesorten an deren Erscheinungsbild erkennen und anhand ihrer Eigenschaften einteilen,
+- – können unterschiedliche Prozessschritte im Herstellungsablauf von Konsummilch erklären sowie geeignete Herstellungsverfahren auswählen und begründen,
 
-- – geeignete Käsungstechnologien und Gerinnungsarten anwendungsbezogen auswählen sowie deren Einsatz begründen,
+- – können den Einsatz von Betriebs- und Nutzwasser in der Milchwirtschaft unter Berücksichtigung ökonomischer Kriterien beschreiben,
 
-- – unterschiedliche chemische, physikalische und mikrobiologische Anforderungen an die Salzbadherstellung und -regenerierung erklären und argumentieren,
+- – können verschiedene Prozesse der Rahmreifung und Butterherstellung erklären sowie deren verfahrenstechnischen Ablauf begründen und präsentieren,
 
-- – Käsereifungsverfahren unterscheiden und beschreiben sowie den Einfluss des Reifungsprozesses auf die Qualität des Endproduktes erklären,
+- – können die Herstellung verschiedener Rahmsorten beschreiben und entsprechende Prozessschritte erläutern,
 
-- – Kriterien zur Beurteilung der Qualität von Käse nennen, Käsefehler beschreiben sowie potenzielle Ursachen für diese aufzeigen.
+- – können unterschiedliche Herstellungsmöglichkeiten von Milchmischerzeugnissen erklären, deren Vor- und Nachteile bewerten sowie deren Umsetzung planen,
+
+- – können Funktionen und Wirkungsweisen der für die Energierückgewinnung verwendeten Maschinen erläutern,
+
+- – können unterschiedliche Herstellungsmöglichkeiten von fermentierten Milcherzeugnissen erklären sowie den entsprechenden Prozessablauf begründen und präsentieren,
+
+- – können Zentrifugalpumpen und Verdrängerpumpen unterscheiden sowie deren Funktion in der Herstellung von fermentierten Milcherzeugnissen erklären,
+
+- – können unterschiedliche Herstellungsmöglichkeiten von Frischkäsesorten, Topfencremen, Sauermilchkäsesorten und Mozzarella erklären, ein geeignetes Verfahren auswählen sowie dessen Umsetzung beschreiben und planen,
+
+- – können verschiedene Membranfiltrationstechniken den Herstellungsverfahren von Milch und Milchprodukten zuordnen und deren Anwendung begründen,
+
+- – können die Herstellung von Dampf in Kesselhäusern von Molkereibetrieben beschreiben sowie erforderliche Sicherheitsmaßnahmen erarbeiten und präsentieren,
+
+- – können unterschiedliche Herstellungsmöglichkeiten von flüssigen Molkenerzeugnissen erklären sowie den entsprechenden Prozessablauf begründen und darstellen,
+
+- – können Maßnahmen zur Abwasservermeidung und umweltgerechten Entsorgung von Reststoffen erklären und begründen.
 
 ### Lehrstoff:
 
-Milchannahme und Milchlagerung. Entwicklung der Käseherstellung. Milchinhaltsstoffe. Käsereihilfsstoffe. Käsearten. Käsungstechnologien. Gerinnungsarten. Salzbad. Käsereifung. Käsefehler. Käsebeurteilung und Qualitätskontrolle.
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimenatarius Austriacus. Gesundheitsförderung. Ergonomie. Betriebs- und Nutzwasser. Pumpen. Energierückgewinnung. Membranfiltrationstechniken. Dampferzeugung. Abwasservermeidung und Entsorgung.
+
+### Kompetenzbereich Weich-, Schnitt- und Hartkäse
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler
+
+- – kennen die berufseinschlägigen Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards in Bezug auf unterschiedliche Beschichtungsverfahren und können Unfallgefahren im beruflichen Alltag beschreiben,
+
+- – kennen präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen und können diese erklären,
+
+- – kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten und können diese beschreiben,
+
+- – können Arbeitsschritte im Rahmen der Milchannahme und Milchlagerung beschreiben, Anlagen zur Verarbeitung von Milch nennen sowie deren Funktionen und Wirkungsweisen erklären,
+
+- – können den Einsatz von Betriebs- und Nutzwasser in der Milchwirtschaft unter Berücksichtigung ökonomischer Kriterien beschreiben,
+
+- – können in der milchwirtschaftlichen Prozesstechnik verwendete Pumpen anwendungsbezogen auswählen und die Auswahl begründen,
+
+- – können die Erzeugung von Eiswasser beschreiben,
+
+- – können die Kälteerzeugung bei Verdampferanlagen in Reifungsräumen erklären,
+
+- – können Maßnahmen zur Abwasservermeidung und umweltgerechten Entsorgung von Reststoffen erklären und begründen,
+
+- – können Einsatzgebiete von unterschiedlichen Kältemitteln aufzeigen sowie geeignete Kältemittel entsprechend einer Kühlsituation auswählen und die Auswahl begründen.
+
+### Lehrstoff:
+
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Gesundheitsförderung. Ergonomie. Betriebs- und Nutzwasser. Pumpen. Eiswassererzeugung. Kälteerzeugung bei Verdampferanlagen. Membranfiltrationstechniken. Kältemittel. Abwasservermeidung und Entsorgung.
 
 ### Kompetenzbereich Milchprozessmanagement
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
+Die Schülerinnen und Schüler
 
-- – die Struktur sowie die gesetzlichen Grundlagen der österreichischen und europäischen Milchwirtschaft beschreiben,
+- – kennen die berufseinschlägigen Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards in Bezug auf unterschiedliche Beschichtungsverfahren und können Unfallgefahren im beruflichen Alltag beschreiben,
 
-- – Marketingstrategien der Milchwirtschaft sowie der milchwirtschaftlichen Organisationen und Produzenten erklären und präsentieren,
+- – kennen präventive Maßnahmen im Molkereibereich zur Verhinderung von berufsbedingten Erkrankungen und können diese erklären,
 
-- – die Struktur des Lebensmittelhandels beschreiben sowie berufsrelevante Bestimmungen des Wettbewerbsrechts recherchieren und erklären,
+- – kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten und können diese beschreiben,
 
-- – die volkswirtschaftliche und ökologische Bedeutung der Milchwirtschaft aufzeigen und begründen,
+- – können die Struktur sowie die gesetzlichen Grundlagen der österreichischen und europäischen Milchwirtschaft beschreiben,
 
-- – Grundlagen der Qualitätsüberwachung, der Abgeltung und des Auditwesens in der Milchwirtschaft erklären,
+- – können die Struktur des Lebensmittelhandels beschreiben sowie berufsrelevante Bestimmungen des Wettbewerbsrechts recherchieren und erklären,
 
-- – chemische Grundbegriffe sowie den Aufbau der Materie beschreiben, einen Zusammenhang zwischen chemischen Stoffgruppen und Milchinhaltsstoffen herstellen sowie deren Trennung im Rahmen der Milchverarbeitung erklären und begründen,
+- – können Grundlagen der Qualitätsüberwachung, der Abgeltung und des Auditwesens in der Milchwirtschaft erklären,
 
-- – Grundlagen zu Säuren und Basen erklären sowie die Bedeutung des pH-Wertes und des Säuregrades für technologische Prozesse begründen,
+- – können einen Zusammenhang zwischen chemischen Stoffgruppen und Milchinhaltsstoffen herstellen sowie deren Trennung im Rahmen der Milchverarbeitung erklären und begründen,
 
-- – die Bedeutung der Wasserhärte erklären sowie Grundlagen der Reinigung und Desinfektion erläutern,
+- – können in Molkereibetrieben eingesetzte Werkstoffe und Metalle beschreiben sowie deren Verwendung begründen,
 
-- – Abweichungen und Rückstände in Milch und Milchprodukten unter Berücksichtigung der eingesetzten Verarbeitungstechnologie begründen,
+- – können die Bedeutung des pH-Wertes und des Säuregrades für technologische Prozesse im Molkerei- und Buttereibereich begründen,
 
-- – den Bau der Milchdrüse beschreiben sowie Grundlagen der Milchbildung, der Milchabgabe und des Laktationszykluses erklären und präsentieren,
+- – können die Bedeutung der Wasserhärte in der Molkerei- und Buttereitechnik erklären sowie Grundlagen der Reinigung und Desinfektion erläutern,
 
-- – Milchinhaltsstoffe und deren Synthese sowie Gütemerkmale von Milch beschreiben, Geräte und Methoden zur Rohmilchuntersuchung auswählen und erklären sowie geeignete Kühltemperaturen für Rohmilch nennen,
+- – können die Herstellung von Dampf in Kesselhäusern von Molkereibetrieben beschreiben sowie erforderliche Maßnahmen zur Wasserenthärtung und aufbereitung beschreiben und begründen,
 
-- – Grundlagen der Milchviehhaltung unter Berücksichtigung der Personalhygiene, Melkroutine und Haltungsformen beschreiben sowie Anforderungen an Ställe beschreiben und begründen,
+- – können in Rohmilch vorkommende Keime benennen und diese für den Molkerei- und Buttereibereich relevanten Rohmilchfehlern zuordnen,
 
-- – in Rohmilch vorkommende Keime benennen und Rohmilchfehlern zuordnen,
+- – können die Bedeutung von Mikroorganismen für die Milchwirtschaft erklären und sowohl die Vermehrung von Bakterien als auch deren Abtötung im Zuge von Erhitzungsverfahren im Rahmen der Molkerei und Butterei beschreiben,
 
-- – verschiedene Arten der Mastitis sowie deren Übertragungswege nennen und beschreiben,
+- – können Grundlagen des Stoffwechsels erklären sowie den Einfluss von Enzymen, Hefen, Schimmelpilzen und Gärungsprozessen auf die Herstellung von Milch und Milchprodukten erläutern,
 
-- – die Reinigung und Desinfektion von Melkanlagen erklären sowie deren Bedeutung aufzeigen,
+- – können für die Molkerei und Butterei milchwirtschaftlich relevante Bakterien den Einsatzgebieten zuordnen sowie deren allgemeine Wachstumsparameter beschreiben,
 
-- – Rückstände und Kontaminanten in Milch nennen sowie Möglichkeiten zu deren Vermeidung beschreiben,
+- – können berufsrelevante Schadkeime und pathogene Keime nennen sowie potenzielle Gründe für deren Vorkommen in Milch und Milchprodukten aufzeigen,
 
-- – unterschiedliche Milchkühlsysteme beschreiben sowie deren Einsatz begründen,
+- – können mikrobiologische Vorgänge bei der Herstellung von unterschiedlichen Milchprodukten beschreiben und präsentieren,
 
-- – das Verdauungssystem von Wiederkäuern beschreiben, deren fachgerechte Fütterung anhand von Kenngrößen begründen, Nährstoffe in Futtermitteln und die Tätigkeit von Pansenbakterien erklären sowie Einflüsse von Futtermitteln auf die Stoffwechselvorgänge von Rindern aufzeigen,
+- – können berufsspezifische Schutzmaßnahmen gegen Bakteriophagen beschreiben sowie Hygienemaßnahmen und Sicherheitskonzepte im Bereich Molkerei und Butterei erarbeiten,
 
-- – berufsrelevante Techniken der Futterkonservierung und Grundlagen zur Bereitung von Gärfutter erklären, geeignete Siliertechniken und Silierhilfsstoffe auswählen sowie deren Einsatz begründen,
-
-- – die Bedeutung von Mikroorganismen für die Milchwirtschaft erklären und sowohl die Vermehrung von Bakterien als auch deren Abtötung im Zuge von Erhitzungsverfahren beschreiben,
-
-- – Grundlagen des Stoffwechsels erklären sowie den Einfluss von Enzymen, Hefen, Schimmelpilzen und Gärungsprozessen auf die Herstellung von Milch und Milchprodukten erläutern,
-
-- – milchwirtschaftliche relevante Bakterien Einsatzgebieten zuordnen sowie deren allgemeine Wachstumsparameter beschreiben,
-
-- – berufsrelevante Schadkeime und pathogene Keime nennen sowie potenzielle Gründe für deren Vorkommen in Milch und Milchprodukten aufzeigen,
-
-- – mikrobiologische Vorgänge bei der Herstellung von unterschiedlichen Milchprodukten beschreiben und präsentieren,
-
-- – berufsspezifische Schutzmaßnahmen gegen Bakteriophagen beschreiben sowie Hygienemaßnahmen und Sicherheitskonzepte erarbeiten und präsentieren.
+- – können Säuerungskulturen und Reifungskulturen aus dem Bereich Molkerei und Butterei fachgerecht kontrollieren und deren Aktivität beurteilen.
 
 ### Lehrstoff:
 
-Struktur der Milchwirtschaft und des Lebensmittelhandels. Rechtliche Bestimmungen. Marketingstrategien. Qualitätsüberwachung, Abgeltung und Auditwesen. Grundlagen der Chemie und Mikrobiologie. Reinigung und Desinfektion. Milch, Milchprodukte und Milchinhaltsstoffe. Fütterungstechnik.
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Gesundheitsförderung. Ergonomie. Werkstoffe und Metalle. Wasserversorgung und -enthärtung. Dampferzeugung. Abwasserreinigung. Vakuumpumpen.
 
 ### Kompetenzbereich Projektpraktikum
 
@@ -836,45 +854,47 @@ Die Schülerinnen und Schüler können
 
 - – aufgrund eines Projektplanes eine To-do-Liste erstellen und argumentieren,
 
-- – für ein Projekt die Querverbindungen zu allgemein bildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung berücksichtigen.
+- – für ein Projekt die Querverbindungen zu allgemein bildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung berücksichtigen,
+
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
-Projektkonzeption. Projektplanung.
+Projektkonzeption. Projektplanung. Projektspezifische Arbeitsaufträge.
 
-### VERFAHRENSTECHNIK
+### KÄSEREITECHNOLOGIE
 
-### Kompetenzbereich Weiße Palette
+### Kompetenzbereich Milch-, Rahm- und Molkenerzeugnisse, Frischkäse und Butter
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler
 
-- – kennen die berufseinschlägigen Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards in Bezug auf unterschiedliche Beschichtungsverfahren und können Unfallgefahren im beruflichen Alltag beschreiben,
+- – kennen die berufseinschlägigen Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards in Bezug auf unterschiedliche Beschichtungsverfahren und können Unfallgefahren im beruflichen Alltag der Käserei beschreiben,
 
-- – kennen präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen und können diese erklären,
+- – kennen präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen im Bereich Käserei und können diese erklären,
 
-- – kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten und können diese beschreiben,
+- – kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten im Bereich Käserei und können diese beschreiben,
 
-- – können den Einsatz von Betriebs- und Nutzwasser in der Milchwirtschaft unter Berücksichtigung ökonomischer Kriterien beschreiben,
+- – können in der milchwirtschaftlichen Prozesstechnik verwendete Pumpen für Anwendungen in der Käserei auswählen und die Auswahl begründen,
 
-- – können in der milchwirtschaftlichen Prozesstechnik verwendete Pumpen anwendungsbezogen auswählen und die Auswahl begründen,
+- – können Funktionen und Wirkungsweisen der für die Energierückgewinnung verwendeten Maschinen aus dem Bereich der Käserei erläutern,
 
-- – können Funktionen und Wirkungsweisen der für die Energierückgewinnung verwendeten Maschinen erläutern,
+- – können im Bereich der Käsereitechnik verwendete Zentrifugalpumpen und Verdrängerpumpen unterscheiden sowie deren Funktion in der Herstellung von fermentierten Käseerzeugnissen erklären,
 
-- – können Zentrifugalpumpen und Verdrängerpumpen unterscheiden sowie deren Funktion in der Herstellung von fermentierten Milcherzeugnissen erklären,
-
-- – können verschiedene Membranfiltrationstechniken den Herstellungsverfahren von Milch und Milchprodukten zuordnen und deren Anwendung begründen,
+- – können verschiedene Membranfiltrationstechniken den Herstellungsverfahren von Milch und Milchprodukten zuordnen und deren Anwendung in der Käserei begründen,
 
 - – können die Herstellung von Dampf in Kesselhäusern von Molkereibetrieben beschreiben sowie erforderliche Sicherheitsmaßnahmen erarbeiten und präsentieren,
 
-- – können Maßnahmen zur Abwasservermeidung und umweltgerechten Entsorgung von Reststoffen erklären und begründen.
+- – können Maßnahmen zur Abwasservermeidung und umweltgerechten Entsorgung von Reststoffen aus dem Bereich der Käserei erklären und begründen,
+
+- – können den Einsatz von Betriebs- und Nutzwasser in der Milchwirtschaft im Bereich der Käserei unter Berücksichtigung ökonomischer Kriterien beschreiben.
 
 ### Lehrstoff:
 
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Ergonomie. Betriebs- und Nutzwasser. Pumpen. Energierückgewinnung. Membranfiltrationstechniken. Dampferzeugung. Abwasservermeidung und Entsorgung.
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Gesundheitsförderung. Ergonomie. Betriebs- und Nutzwasser. Pumpen. Energierückgewinnung. Membranfiltrationstechniken. Dampferzeugung. Abwasservermeidung und Entsorgung.
 
-### Kompetenzbereich Gelbe Palette
+### Kompetenzbereich Weich-, Schnitt- und Hartkäse
 
 ### Bildungs- und Lehraufgabe:
 
@@ -886,23 +906,43 @@ Die Schülerinnen und Schüler
 
 - – kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten und können diese beschreiben,
 
+- – können Anlagen zur Verarbeitung von Käsereimilch nennen sowie deren Funktionen und Wirkungsweisen erklären,
+
+- – können die Entwicklung der Käseherstellung erklären,
+
+- – können unterschiedliche Anforderungen hinsichtlich der Qualität von Käsereimilch beschreiben und begründen,
+
 - – können den Einsatz von Betriebs- und Nutzwasser in der Milchwirtschaft unter Berücksichtigung ökonomischer Kriterien beschreiben,
 
-- – können in der milchwirtschaftlichen Prozesstechnik verwendete Pumpen anwendungsbezogen auswählen und die Auswahl begründen,
+- – können die Bedeutung von Milchinhaltsstoffen für die Käseherstellung begründen und erklären,
+
+- – können in der milchwirtschaftlichen Prozesstechnik verwendete Pumpen für Anwendungen im Bereich der Käserei auswählen und die Auswahl begründen,
+
+- – können den Einsatz von Käsereihilfsstoffen argumentieren, notwendige Schritte zu deren Vorbereitung beschreiben sowie deren Wirkungsweise erklären,
 
 - – können die Erzeugung von Eiswasser beschreiben,
 
+- – können unterschiedliche Einteilungskriterien für Käse beschreiben sowie Käsesorten an deren Erscheinungsbild erkennen und anhand ihrer Eigenschaften einteilen,
+
 - – können die Kälteerzeugung bei Verdampferanlagen in Reifungsräumen erklären,
+
+- – können geeignete Käsungstechnologien und Gerinnungsarten anwendungsbezogen auswählen sowie deren Einsatz begründen,
+
+- – können Maßnahmen zur Abwasservermeidung und umweltgerechten Entsorgung von Reststoffen erklären und begründen,
+
+- – können unterschiedliche chemische, physikalische und mikrobiologische Anforderungen an die Salzbadherstellung und regenerierung erklären und argumentieren,
 
 - – können den Einsatz von Membranfiltrationstechniken in der Käseherstellung sowie in der Regenerierung von Salzbädern erklären und begründen,
 
-- – können Einsatzgebiete von unterschiedlichen Kältemitteln aufzeigen sowie geeignete Kältemittel entsprechend einer Kühlsituation auswählen und die Auswahl begründen,
+- – können Käsereifungsverfahren unterscheiden und beschreiben sowie den Einfluss des Reifungsprozesses auf die Qualität des Endproduktes erklären,
 
-- – können Maßnahmen zur Abwasservermeidung und umweltgerechten Entsorgung von Reststoffen erklären und begründen.
+- – können Kriterien zur Beurteilung der Qualität von Käse nennen, Käsefehler beschreiben sowie potenzielle Ursachen für diese aufzeigen,
+
+- – können Einsatzgebiete von unterschiedlichen Kältemitteln aufzeigen sowie geeignete Kältemittel entsprechend einer Kühlsituation auswählen und die Auswahl begründen.
 
 ### Lehrstoff:
 
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Ergonomie. Betriebs- und Nutzwasser. Pumpen. Eiswassererzeugung. Kälteerzeugung bei Verdampferanlagen. Membranfiltrationstechniken. Kältemittel. Abwasservermeidung und Entsorgung.
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Entwicklung der Käseherstellung. Milchinhaltsstoffe. Käsereihilfsstoffe. Käsearten. Käsungstechnologien. Gerinnungsarten. Salzbad. Käsereifung. Käsefehler. Käsebeurteilung und Qualitätskontrolle. Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Gesundheitsförderung. Ergonomie. Betriebs- und Nutzwasser. Pumpen. Eiswassererzeugung. Kälteerzeugung bei Verdampferanlagen. Membranfiltrationstechniken. Kältemittel. Abwasservermeidung und Entsorgung.
 
 ### Kompetenzbereich Milchprozessmanagement
 
@@ -910,25 +950,177 @@ Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsf
 
 Die Schülerinnen und Schüler
 
-- – kennen die berufseinschlägigen Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards in Bezug auf unterschiedliche Beschichtungsverfahren und können Unfallgefahren im beruflichen Alltag beschreiben,
+- – kennen die berufseinschlägigen Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards in Bezug auf unterschiedliche Beschichtungsverfahren und können Unfallgefahren im beruflichen Alltag der Käserei beschreiben,
 
-- – kennen präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen und können diese erklären,
+- – kennen präventive Maßnahmen zur Verhinderung von berufsbedingten in der Käserei und können diese erklären,
 
 - – kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten und können diese beschreiben,
 
-- – können in Molkereibetrieben eingesetzte Werkstoffe und Metalle beschreiben sowie deren Verwendung begründen,
+- – können die Struktur sowie die gesetzlichen Grundlagen der österreichischen und europäischen Milchwirtschaft mit Schwerpunkt auf die Käsereien beschreiben,
 
-- – können die Wasserversorgung von Molkereien über Brunnen- und Quellfassungen erklären,
+- – können in Bezug auf den Lebensmittelhandel die berufsrelevanten Bestimmungen des Wettbewerbsrechts bei Käsereiprodukten recherchieren und erklären,
 
-- – können die Herstellung von Dampf in Kesselhäusern von Molkereibetrieben beschreiben sowie erforderliche Maßnahmen zur Wasserenthärtung und -aufbereitung beschreiben und begründen,
+- – können Grundlagen der Qualitätsüberwachung, der Abgeltung und des Auditwesens in der Milchwirtschaft in Bezug auf die Käserei erklären,
 
-- – können Möglichkeiten der mechanischen, biologischen und chemischen Abwasserreinigung erklären sowie deren Notwendigkeit argumentieren,
+- – können einen Zusammenhang zwischen chemischen Stoffgruppen und Milchinhaltsstoffen herstellen sowie deren Trennung im Rahmen der Milchverarbeitung in der Käserei erklären und begründen,
 
-- – können die Funktion von Vakuumpumpen beim Melken erklären sowie deren Dimensionierung und Betriebsvakuum begründen.
+- – können in Käsereibetrieben eingesetzte Werkstoffe und Metalle beschreiben sowie deren Verwendung begründen,
+
+- – können die Bedeutung des pH-Wertes und des Säuregrades für technologische Prozesse im Käsereibereich begründen,
+
+- – können die Bedeutung der Wasserhärte in der Käsereitechnik erklären sowie Grundlagen der Reinigung und Desinfektion erläutern,
+
+- – können die Herstellung von Dampf in Kesselhäusern von Käsereien beschreiben sowie erforderliche Maßnahmen zur Wasserenthärtung und -aufbereitung erläutern,
+
+- – können in Rohmilch vorkommende Keime benennen und diesen für die Käserei relevante Rohmilchfehlern zuordnen,
+
+- – können die Bedeutung von Mikroorganismen für die Milchwirtschaft erklären und sowohl die Vermehrung von Bakterien als auch deren Abtötung im Zuge von Erhitzungsverfahren im Rahmen der Käserei beschreiben,
+
+- – können Grundlagen des Stoffwechsels erklären sowie den Einfluss von Enzymen, Hefen, Schimmelpilzen und Gärungsprozessen auf die Herstellung von Käse erläutern,
+
+- – können für die Käserei relevante Bakterien den Einsatzgebieten zuordnen sowie deren allgemeine Wachstumsparameter beschreiben,
+
+- – können berufsrelevante Schadkeime und pathogene Keime nennen sowie potenzielle Gründe für deren Vorkommen in Käseprodukten aufzeigen,
+
+- – können mikrobiologische Vorgänge bei der Herstellung von Käseprodukten beschreiben und präsentieren,
+
+- – können berufsspezifische Schutzmaßnahmen gegen Bakteriophagen beschreiben sowie Hygienemaßnahmen und Sicherheitskonzepte im Bereich der Käserei erarbeiten,
+
+- – können Säuerungskulturen und Reifungskulturen aus dem Bereich Käserei fachgerecht kontrollieren und deren Aktivität beurteilen.
 
 ### Lehrstoff:
 
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Ergonomie. Werkstoffe und Metalle. Wasserversorgung und -enthärtung. Dampferzeugung. Abwasserreinigung. Vakuumpumpen.
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Gesundheitsförderung. Ergonomie. Werkstoffe und Metalle. Wasserversorgung und -enthärtung. Dampferzeugung. Abwasserreinigung. Vakuumpumpen.
+
+### Kompetenzbereich Projektpraktikum
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können projektspezifische Arbeitsaufträge durchführen.
+
+### Lehrstoff:
+
+Projektspezifische Arbeitsaufträge.
+
+### MIKROBIOLOGIE UND CHEMIE
+
+### Kompetenzbereich Milch-, Rahm- und Molkenerzeugnisse, Frischkäse und Butter
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – die Arbeitsschritte im Rahmen der Milchannahme, Milchlagerung und Milchmengenerfassung aus mikrobiologischer Sicht beschreiben sowie die Funktionen und Wirkungsweisen der entsprechenden Anlagen erklären und präsentieren,
+
+- – den pH-Wert und den Säuregrad von Konsummilch aus mikrobiologischer und chemischer Sicht bewerten sowie den pH-Wert und den Höchstwassergehalt von Butter anhand von Messergebnissen aus mikrobiologischer und chemischer Sicht interpretieren,
+
+- – verschiedene Prozesse der Rahmreifung und Butterherstellung aus mikrobiologischer und chemischer Sicht erklären sowie deren verfahrenstechnischen Abläufe beschreiben,
+
+- – unterschiedliche Herstellungsmöglichkeiten von Milchmischerzeugnissen aus mikrobiologischer und chemischer Sicht erklären, die jeweiligen Vor- und Nachteile bewerten sowie deren Umsetzung planen,
+
+- – den pH-Wert und den Säuregrad von Milchmischerzeugnissen, Molke, Salzbad und fermentierten Milcherzeugnissen messen sowie die Ergebnisse dokumentieren,
+
+- – unterschiedliche Herstellungsmöglichkeiten von fermentierten Milcherzeugnissen erklären sowie deren Prozessablauf begründen,
+
+- – die Ergebnisse chemischer und mikrobiologischer Untersuchungen an fermentierten Milcherzeugnissen beurteilen,
+
+- – die Ergebnisse unterschiedlicher Verfahren zur Trockenmassebestimmung von Frischkäse aus mikrobiologischer Sicht interpretieren,
+
+- – Ergebnisse von mikrobiologischen Untersuchungen an Dauermilchprodukten interpretieren,
+
+- – die Ergebnisse von physikalischen und mikrobiologischen Untersuchungen an Molkenerzeugnissen interpretieren.
+
+### Lehrstoff:
+
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen.
+
+### Kompetenzbereich Weich-, Schnitt- und Hartkäse
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – die Arbeitsschritte im Rahmen der Milchannahme und Milchlagerung aus mikrobiologischer und chemischer Sicht bewerten sowie die entsprechende Wirkungsweise von Anlagen zur Verarbeitung von Käsereimilch erklären,
+
+- – unterschiedliche Anforderungen hinsichtlich der Qualität von Käsereimilch beschreiben und begründen,
+
+- – die Bedeutung von Milchinhaltsstoffen für die Käseherstellung aus mikrobiologischer und chemischer Sicht begründen und erklären,
+
+- – den Einsatz von Käsereihilfsstoffen argumentieren, notwendige Schritte zu deren Vorbereitung beschreiben sowie deren Wirkungsweise erklären,
+
+- – mikroskopische Untersuchungen von Säuerungs- und Reifungskulturen hinsichtlich Morphologie und Reinheit beurteilen,
+
+- – die Ergebnisse der Trockenmassebestimmungen bei Käse und Milchprodukten aus mikrobiologischer und chemischer Sicht interpretieren,
+
+- – Nebenfruchtformen von Edelschimmelpilzen anhand von mikroskopischen Untersuchungen erkennen und von Schadschimmelformen unterscheiden,
+
+- – aufgrund des durch Titration ermittelten Säuregrades von Milch und Milchprodukten sowie von Molke und Salzbad Schwankungsbreiten aus mikrobiologischer und chemischer Sicht begründen,
+
+- – Kriterien zur Beurteilung der Qualität von Käse nennen, Käsefehler beschreiben sowie potenzielle Ursachen für diese aufzeigen.
+
+### Lehrstoff:
+
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte.
+
+### Kompetenzbereich Milchprozessmanagement
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler
+
+- – kennen die berufseinschlägigen Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards sowie Unfallgefahren im beruflichen Alltag beschreiben,
+
+- – kennen präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen und können diese erklären,
+
+- – können die gesetzlichen Grundlagen der österreichischen und europäischen Milchwirtschaft zu mikrobiologischen und chemischen Parametern beschreiben,
+
+- – können Grundlagen der Qualitätsüberwachung aus mikrobiologischer und chemischer Sicht, der Abgeltung und des Auditwesens in der Milchwirtschaft erklären,
+
+- – können chemische Grundbegriffe sowie den Aufbau der Materie beschreiben, einen Zusammenhang zwischen chemischen Stoffgruppen und Milchinhaltsstoffen herstellen sowie deren Trennung im Rahmen der Milchverarbeitung aus mikrobiologischer Sicht erklären und begründen,
+
+- – können das Risiko im Umgang mit Chemikalien anhand von Sicherheitsdatenblättern, Gefahrenpiktogrammen sowie einschlägigen Gefährdungs- und Sicherheitshinweisen beurteilen sowie geeignete Sicherheitsmaßnahmen auflisten,
+
+- – können Grundlagen zu Säuren und Basen erklären sowie die Bedeutung des pH-Wertes und des Säuregrades für technologische Prozesse aus mikrobiologischer und chemischer Sicht begründen,
+
+- – können die Bedeutung der Wasserhärte aus mikrobiologischer und chemischer Sicht erklären sowie Grundlagen der Reinigung und Desinfektion erläutern,
+
+- – können Abweichungen und Rückstände in Milch und Milchprodukten unter Berücksichtigung der eingesetzten Verarbeitungstechnologie begründen,
+
+- – können Möglichkeiten der mechanischen, biologischen und chemischen Abwasserreinigung erklären sowie deren Notwendigkeit argumentieren,
+
+- – können in Rohmilch vorkommende Keime benennen,
+
+- – können verschiedene Arten der Mastitis aus mikrobiologischer Sicht beschreiben,
+
+- – können Rückstände und Kontaminanten in Milch nennen sowie Möglichkeiten zu deren Vermeidung aus mikrobiologischer Sicht beschreiben,
+
+- – können die Reinigung und Desinfektion von Melkanlagen aus mikrobiologischer und chemischer Sicht erklären sowie deren Bedeutung aufzeigen,
+
+- – können den Einsatz unterschiedlicher Milchkühlsysteme aus mikrobiologischer Sicht begründen,
+
+- – können die Bedeutung von Mikroorganismen für die Milchwirtschaft erklären und sowohl die Vermehrung von Bakterien als auch deren Abtötung im Zuge von Erhitzungsverfahren aus mikrobiologischer und chemischer Sicht beschreiben,
+
+- – können Grundlagen des Stoffwechsels aus mikrobiologischer Sicht erklären sowie den Einfluss von Enzymen, Hefen, Schimmelpilzen und Gärungsprozessen auf die Herstellung von Milch und Milchprodukten aus mikrobiologischer Sicht erläutern,
+
+- – können mikrobiologische Untersuchungen an Kulturen sowie deren Reinheit beurteilen,
+
+- – können die Herstellung von Lebend- und Färbepräparate sowie von Kulturen aus mikrobiologischer Sicht beschreiben sowie Unterschiede zwischen Säuerungskulturen und Hefen erkennen und zeichnerisch darstellen,
+
+- – können milchwirtschaftlich relevante Bakterien geeigneten Einsatzgebieten unter Berücksichtigung mikrobiologischer Grundlagen zuordnen sowie deren allgemeine Wachstumsparameter beschreiben,
+
+- – können berufsrelevante Schadkeime und pathogene Keime nennen sowie potenzielle Gründe für deren Vorkommen in Milch und Milchprodukten aus mikrobiologischer Sicht aufzeigen,
+
+- – können hygienisch relevante Keimgruppen aus mikrobiologischer Sicht beurteilen,
+
+- – können mikrobiologische Vorgänge bei der Herstellung von unterschiedlichen Milchprodukten beschreiben und präsentieren,
+
+- – können berufsspezifische Schutzmaßnahmen gegen Bakteriophagen beschreiben sowie Hygienemaßnahmen und Sicherheitskonzepte aus mikrobiologischer Sicht erarbeiten,
+
+- – können Säuerungskulturen und Reifungskulturen aus mikrobiologischer Sicht fachgerecht kontrollieren und deren Aktivität beurteilen.
+
+### Lehrstoff:
+
+Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Ergonomie. Werkstoffe und Metalle. Wasserversorgung und -enthärtung. Dampferzeugung. Abwasserreinigung. Vakuumpumpen. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen.
 
 ### Kompetenzbereich Projektpraktikum
 
@@ -942,7 +1134,7 @@ Projektspezifische Arbeitsaufträge.
 
 ### ANGEWANDTE MATHEMATIK
 
-### Kompetenzbereich Weiße Palette
+### Kompetenzbereich Milch-, Rahm- und Molkenerzeugnisse, Frischkäse und Butter
 
 ### Bildungs- und Lehraufgabe:
 
@@ -954,7 +1146,7 @@ Die Schülerinnen und Schüler können
 
 - – milchwirtschaftliche Berechnungen durchführen und die Ergebnisse interpretieren,
 
-- – Berechnungen zu Entrahmungsgrad, Entrahmungsschärfe, Raumabnahme, Butterausbeute und Butterungsgrad durchführen und die Ergebnisse bewerten,
+- – Berechnungen zu Entrahmungsgrad, Entrahmungsschärfe, Rahmabnahme, Butterausbeute und Butterungsgrad durchführen und die Ergebnisse bewerten,
 
 - – berufsrelevante Mischungsberechnungen durchführen und die Ergebnisse auf Plausibilität überprüfen,
 
@@ -972,7 +1164,7 @@ Mengen- und Volumsberechnungen. Milchwirtschaftliche Berechnungen. Mischungsbere
 
 Milchwirtschaftliche Berechnungen. Ausbeuteberechnungen.
 
-### Kompetenzbereich Gelbe Palette
+### Kompetenzbereich Weich-, Schnitt- und Hartkäse
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1008,9 +1200,9 @@ Milchwirtschaftliche Berechnungen. Ausbeuteberechnungen.
 
 Die Schülerinnen und Schüler können
 
-- – berufsrelevante Berechnungen im Zusammenhang mit der Erfassung von Milchmengen durchführen sowie Abrechnungen von Anlieferungsmengen erstellen,
-
 - – milchwirtschaftliche Berechnungen durchführen und die Ergebnisse interpretieren,
+
+- – berufsrelevante Berechnungen im Zusammenhang mit der Erfassung von Milchmengen durchführen sowie Abrechnungen von Anlieferungsmengen erstellen,
 
 - – Berechnungen im Zusammenhang mit der Stoffmengenkonzentration durchführen und die Ergebnisse auf Plausibilität überprüfen.
 
@@ -1044,59 +1236,259 @@ Bei mindestens 40 Unterrichtsstunden auf der betreffenden Schulstufe:
 
 Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
-### MILCHTECHNOLOGISCHES LABOR
+### MILCHMANAGEMENT UND QUALITÄTSSICHERUNG
 
-### Kompetenzbereich Weiße Palette
+### Kompetenzbereich Milch-, Rahm- und Molkenerzeugnisse, Frischkäse und Butter
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler
+
+- – können Arbeitsschritte im Rahmen der Milchannahme, Milchlagerung und Milchmengenerfassung nachvollziehen und notwendige Schritte der Qualitätssicherung festlegen,
+
+- – können den pH-Wert und den Säuregrad von Milch sowie den pH-Wert und den Höchstwassergehalt von Butter anhand von Messergebnissen interpretieren,
+
+- – können den Fettgehalt von Rahm anhand von Messergebnisse interpretieren,
+
+- – kennen die berufseinschlägigen Normen für die Wasserfeinverteilung von Butter und können anhand dieser die Qualität der Butter beurteilen,
+
+- – können den pH-Wert und den Säuregrad von Milchmischerzeugnissen, Molke, Salzbad und fermentierten Milcherzeugnissen bewerten und Qualitätsstandards festlegen,
+
+- – können Qualitätsstandards für fermentierte Milcherzeugnisse beschreiben sowie anhand der Ergebnisse chemischer und mikrobiologischer Untersuchungen die Qualität fermentierter Milcherzeugnisse beurteilen,
+
+- – können unterschiedliche Ergebnisse der Trockenmassebestimmung von Frischkäse und deren Umsetzung dokumentieren,
+
+- – können anhand der Ergebnisse aus mikrobiologischen Untersuchungen an Dauermilchprodukten die Qualität dieser Produkte beschreiben,
+
+- – können anhand der Ergebnisse aus physikalischen und mikrobiologischen Untersuchungen an Molkenerzeugnissen die Qualität dieser Produkte beschreiben.
+
+### Lehrstoff:
+
+Chemische, physikalische, mikrobiologische und sensorische Untersuchungen. Qualitätsstandards.
+
+### Kompetenzbereich Weich-, Schnitt- und Hartkäse
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- – laborspezifische Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
+- – anhand der Ergebnisse aus dem Sichtbarmachen von Keimen die Einhaltung von Hygienevorschriften überprüfen und anhand der Keimzahl von Rohmilch die Qualität von Rohmilch bewerten,
+
+- – anhand der Ergebnisse der pH-Wert-Messung von Käseproben Rückschlüsse auf die Qualität des Käses ziehen,
+
+- – Ergebnisse aus der Messung der Zellzahl von Milchproben euterkranker Tiere durch Färbemethoden beurteilen,
+
+- – Nachweisgrenzen von Antibiotikarückstände in Milch aufzeigen sowie die Genauigkeit unterschiedlicher Testverfahren beschreiben und bewerten,
+
+- – die repräsentative fachgerechte Probenentnahme von Käsestücken beschreiben,
+
+- – Säuerungs- und Reifungskulturen hinsichtlich Morphologie und Reinheit beurteilen sowie die Ergebnisse dokumentieren,
+
+- – die Ergebnisse der Säuerungsaktivität von Kulturen interpretieren sowie anhand der Ergebnisse gängige Impfmengen aufzeigen,
+
+- – die Hersteller- und Produktangaben zum F.i.T. Gehalt überprüfen,
+
+- – Nebenfruchtformen von Edelschimmelpilzen anhand der Ergebnisse von mikroskopischen Untersuchungen erkennen und von Schadschimmelformen unterscheiden sowie deren Auswirkungen in qualitativer Hinsicht bewerten,
+
+- – aufgrund des durch Titration ermittelten Säuregrades von Milch und Milchprodukten sowie von Molke und Salzbad Schwankungsbreiten interpretieren,
+
+- – die Untersuchungsergebnisse der Rekontamination bei Käse interpretieren.
+
+### Lehrstoff:
+
+Chemische, physikalische, mikrobiologische und sensorische Untersuchungen. Qualitätsstandards.
+
+### Kompetenzbereich Milchprozessmanagement
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler
+
+- – können laborspezifische Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards nennen, Unfallgefahren im beruflichen Alltag analysieren und mögliche Maßnahmen zur Verhütung von Unfällen auflisten,
+
+- – können präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen aus den verschiedensten Arbeitsbereichen der Milchwirtschaft erklären,
+
+- – kennen die Bestimmungen für den Umgang mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen und können mit diesen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich,
+
+- – kennen die Struktur sowie die gesetzlichen Grundlagen der österreichischen und europäischen Milchwirtschaft und können Marketingstrategien der Milchwirtschaft sowie der milchwirtschaftlichen Organisationen und Produzenten erklären,
+
+- – die Ergebnisse von fachgerecht entnommenen repräsentativen Milchproben, von Messungen der Dichte sowie von mikrobiologischen Untersuchungen in Hinblick auf die Keimzahl von Rohmilch interpretieren und die Qualität der Milch anhand von Prüfbögen beschreiben,
+
+- – können die Struktur des Lebensmittelhandels beschreiben sowie berufsrelevante Bestimmungen des Wettbewerbsrechts recherchieren und aus Sicht des Qualitätsmanagements erläutern,
+
+- – können die volkswirtschaftliche und ökologische Bedeutung der Milchwirtschaft aufzeigen und begründen,
+
+- – können Grundlagen der Qualitätsüberwachung, der Abgeltung und des Auditwesens in der Milchwirtschaft im Sinne der Qualitätssicherung erklären,
+
+- – können geeignete Sicherheitsmaßnahmen für den Umgang mit Chemikalien nennen und Folgen der Nichteinhaltung beschreiben,
+
+- – können die Ergebnisse der pH-Wert-Bestimmung und der Bestimmung des Säuregrades von Milch interpretieren,
+
+- – können die Ergebnisse von Untersuchungen der Wasserhärte mit den Anforderungen abgleichen und die Eignung des Wassers für den Einsatz in Kesselhäusern bewerten,
+
+- – können die Wasserversorgung von Molkereien über Brunnen- und Quellfassungen erklären,
+
+- – können die Ergebnisse von physikalischen und mikrobiologischen Untersuchungen an Milch, Milchprodukten und Molkereihilfsstoffen interpretieren sowie die Qualität von Milcherzeugnissen anhand analytischer und sensorischer Untersuchungen beurteilen,
+
+- – können den Bau der Milchdrüse beschreiben sowie Grundlagen der Milchbildung, der Milchabgabe und des Laktationszykluses erklären und präsentieren,
+
+- – können die Funktion von Vakuumpumpen beim Melken erklären sowie deren Dimensionierung und Betriebsvakuum begründen,
+
+- – können mikrobiologische Untersuchungen an Rohmilch durchführen sowie anhand der Ergebnisse die Qualität der Rohmilch und deren Eignung für die Verarbeitung beurteilen,
+
+- – können Milchinhaltsstoffe und deren Synthese sowie Gütemerkmale von Milch beschreiben, Geräte und Methoden zur Rohmilchuntersuchung auswählen und erklären sowie geeignete Kühltemperaturen für Rohmilch nennen,
+
+- – können Grundlagen der Milchviehhaltung unter Berücksichtigung der Personalhygiene, Melkroutine und Haltungsformen beschreiben sowie Anforderungen an Ställe beschreiben und begründen,
+
+- – können in Rohmilch vorkommende Keime benennen und Rohmilchfehler und deren Auswirkungen bewerten,
+
+- – können verschiedene Arten der Mastitis sowie deren Übertragungswege nennen und beschreiben,
+
+- – können die Ergebnisse aus mikrobiologischen Untersuchungen an Mastitismilch erläutern und den Unterschied zur Milch von gesunden Tieren anhand der Zellzahl beurteilen,
+
+- – können Rückstände und Kontaminanten in Milch benennen sowie qualitätssichernde Maßnahmen zu deren Vermeidung beschreiben und entsprechende Umsetzungskonzepte entwickeln,
+
+- – können Ergebnisse von mikrobiologischen Untersuchungen zu Rekontaminanten in Milchprodukten analysieren und interpretieren,
+
+- – können die Reinigung und Desinfektion von Melkanlagen erklären sowie deren Bedeutung aufzeigen,
+
+- – können unterschiedliche Milchkühlsysteme beschreiben sowie deren Einsatz begründen,
+
+- – können die Bedeutung von Mikroorganismen für die Milchwirtschaft erklären und daraus den Einsatz von Erhitzungsverfahren zur Qualitätssicherung ableiten,
+
+- – können unter Bedachtnahme auf die Grundlagen des Stoffwechsels sowie auf den Einfluss von Enzymen, Hefen, Schimmelpilzen und Gärungsprozessen die Herstellung von Milch und Milchprodukten im Rahmen der Qualitätssicherung kritisch betrachten,
+
+- – können anhand der Ergebnisse mikrobiologischer Untersuchungen in Bezug auf die Sporenbelastung in Silomilch und baktofugierter Milch Qualitätsbeurteilungen vornehmen,
+
+- – können das Verdauungssystem von Wiederkäuern beschreiben, deren fachgerechte Fütterung anhand von Kenngrößen begründen, Nährstoffe in Futtermitteln und die Tätigkeit von Pansenbakterien erklären sowie Einflüsse von Futtermitteln auf die Stoffwechselvorgänge von Rindern aufzeigen,
+
+- – können im Rahmen der Qualitätssicherung die Ergebnisse mikrobiologischer Untersuchungen an Kulturen sowie deren Reinheit interpretieren,
+
+- – können berufsrelevante Techniken der Futterkonservierung und Grundlagen zur Bereitung von Gärfutter erklären, geeignete Siliertechniken und Silierhilfsstoffe auswählen sowie deren Einsatz begründen,
+
+- – können die durch Lebend- und Färbepräparate aufgezeigten Unterschiede zwischen Säuerungskulturen und Hefen interpretieren,
+
+- – können die Wachstumsparameter der relevanten Bakterien in der Milchwirtschaft im Rahmen der Qualitätssicherung erläutern,
+
+- – können im Rahmen der Qualitätsbewertung Gründe für das Vorkommen von Schadkeimen und pathogenen Keimen in Milch und Milchprodukten aufzeigen,
+
+- – können hygienisch relevante Keimgruppen beschreiben und deren Einfluss auf die Qualität fachgerecht darstellen,
+
+- – können mikrobiologische Vorgänge bei der Herstellung von unterschiedlichen Milchprodukten beschreiben und präsentieren,
+
+- – können die berufsspezifische Schutzmaßnahmen aus den Bereichen Molkerei und Butterei sowie Käserei gegen Bakteriophagen zusammenfassen sowie Hygienemaßnahmen und Sicherheitskonzepte im Rahmen des Milchmanagements aus allen Bereichen bündeln und evaluieren,
+
+- – können die Ergebnisse eines Phagennachweises, erstellt anhand von Säuerungstests, interpretieren,
+
+- – können die Aktivität von Säuerungskulturen und Reifungskulturen bewerten.
+
+### Lehrstoff:
+
+Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Gesundheitsförderung. Milchannahme, Milchlagerung und Milchmengenerfassung. Anlagen- und Prozesstechnik. Milch und Milchprodukte. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen. Struktur der Milchwirtschaft und des Lebensmittelhandels. Marketingstrategien. Qualitätsüberwachung, Abgeltung und Auditwesen. Grundlagen der Chemie und Mikrobiologie. Milch, Milchprodukte und Milchinhaltsstoffe. Fütterungstechnik.
+
+### Kompetenzbereich Projektpraktikum
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – einen Projektplan unter Einbeziehung von Maßnahmen zur Qualitätssicherung umsetzen, bedarfsbezogen anpassen und den Informationsfluss zwischen den einzelnen Projektmitgliedern steuern,
+
+- – aufgrund eines Projektplanes eine To-do-Liste erstellen und argumentieren,
+
+- – für ein Projekt die Querverbindungen zu allgemeinbildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung berücksichtigen,
+
+- – projektspezifische Arbeitsaufträge durchführen,
+
+- – die Durchführung und die Ergebnisse eines Projektes dokumentieren, reflektieren, evaluieren und präsentieren sowie Verbesserungsvorschläge aufzeigen.
+
+### Lehrstoff:
+
+Projektkonzeption. Projektplanung. Projektspezifische Arbeitsaufträge. Projektdokumentation. Projektpräsentation. Projektevaluation.
+
+### FACHPRAKTIKUM
+
+### Kompetenzbereich Milch-, Rahm- und Molkenerzeugnisse, Frischkäse und Butter
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – berufseinschlägige und laborspezifische Sicherheitsvorschriften sowie berufsspezifische Umwelt, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
 
 - – präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
 
 - – mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen,
 
+- – berufsspezifische Arbeiten in ergonomisch richtiger Haltung durchführen und präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
+
+- – berufsspezifische Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe fachgerecht handhaben und pflegen,
+
+- – Reinigungs- und Desinfektionsarbeiten unter Berücksichtigung einschlägiger lebensmittelrechtlicher Bestimmungen durchführen sowie den Reinigungserfolg mit berufsspezifischen Messverfahren und mikrobiologischen Schnelltests bestimmen und dokumentieren,
+
 - – repräsentative Milchproben fachgerecht entnehmen, die Dichte von Milch messen, mikrobiologische Untersuchungen in Hinblick auf die Keimzahl von Rohmilch durchführen, die Messergebnisse dokumentieren und interpretieren sowie die Qualität der Milch anhand von Prüfbögen beurteilen,
+
+- – Milch fachgerecht zentrifugieren und pasteurisieren sowie die entsprechenden Prozessschritte erklären,
+
+- – Zentrifugen im Rahmen von Wartungsarbeiten fachgerecht zerlegen und zusammenbauen,
 
 - – den pH-Wert und den Säuregrad von Konsummilch bestimmen sowie den pH-Wert und den Höchstwassergehalt von Butter anhand von Messungen überprüfen,
 
+- – den Fettgehalt von Rahm bestimmen sowie die Ergebnisse dokumentieren und interpretieren,
+
 - – die Wasserfeinverteilung von Butter nach berufseinschlägigen Normen überprüfen und anhand der Ergebnisse die Qualität der Butter beurteilen,
 
-- – den Fettgehalt von Rahm bestimmen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Süß- und Sauerrahmbutter herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
+
+- – Milchmischgetränke herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
 
 - – den pH-Wert und den Säuregrad von Milchmischerzeugnissen, Molke, Salzbad und fermentierten Milcherzeugnissen messen sowie die Ergebnisse dokumentieren und präsentieren,
 
+- – Joghurt, Fruchtjoghurt, Sauermilch und Acidophilusmilch herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
+
 - – chemische und mikrobiologische Untersuchungen an fermentierten Milcherzeugnissen durchführen, die Ergebnisse dokumentieren und anhand dieser die Qualität von fermentierten Milcherzeugnissen beurteilen,
+
+- – Milchsäuretopfen, Speisetopfen und Gervais herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
 
 - – unterschiedliche Verfahren zur Trockenmassebestimmung von Frischkäse anwenden und deren Umsetzung dokumentieren,
 
+- – Hoch- und Dauerhocherhitzung fachgerecht durchführen und deren Wirkungsweise erklären,
+
 - – mikrobiologische Untersuchungen an Dauermilchprodukten durchführen und anhand der Ergebnisse die Qualität der Produkte beurteilen,
+
+- – Molkegetränke herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
 
 - – physikalische und mikrobiologische Untersuchungen an Molkenerzeugnissen durchführen, die Ergebnisse dokumentieren sowie die Qualität der Produkte anhand analytischer und sensorischer Untersuchungen beurteilen.
 
 ### Lehrstoff:
 
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen.
+Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Ergonomie. Gesundheitsförderung. Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe. Reinigung und Desinfektion. Herstellung von Milch und Milchprodukten. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen.
 
-### Kompetenzbereich Gelbe Palette
+### Kompetenzbereich Weich-, Schnitt- und Hartkäse
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- – laborspezifische Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
+- – berufseinschlägige und laborspezifische Sicherheitsvorschriften sowie berufsspezifische Umwelt, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
 
-- – präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
+- – berufsspezifische Arbeiten in ergonomisch richtiger Haltung durchführen und präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
+
+- – berufsspezifische Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe fachgerecht handhaben und pflegen,
 
 - – mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen,
 
-- – feste und flüssige Nährböden herstellen sowie die Einhaltung von Hygienevorschriften durch das Sichtbarmachen von Keimen überprüfen,
+- – Reinigungs- und Desinfektionsarbeiten unter Berücksichtigung einschlägiger lebensmittelrechtlicher Bestimmungen durchführen sowie den Reinigungserfolg mit berufsspezifischen Messverfahren und mikrobiologischen Schnelltests bestimmen und dokumentieren,
+
+- – feste und flüssige Nährböden herstellen sowie die Einhaltung von Hygienevorschriften durch das Sichtbarmachen von Keimen überprüfen und dokumentieren,
 
 - – die Keimzahl von Rohmilch bestimmen sowie die Milch anhand einschlägiger Qualitätskriterien beurteilen,
 
+- – pH-Werte anhand von Versuchsplänen einstellen sowie die Auswirkungen auf die Milchinhaltsstoffe und die Käseherstellung nachvollziehen und erklären,
+
 - – den pH-Wert von Käseproben bestimmen sowie aus den Ergebnissen Rückschlüsse auf die Qualität des Käses ziehen,
+
+- – unterschiedliche Temperaturprogramme fachgerecht einsetzen sowie die Auswirkungen der Temperatur auf die Milchinhaltsstoffe und die Käseherstellung erklären,
 
 - – die Zellzahl von Milchproben euterkranker Tiere durch Färbemethoden bestimmen, dokumentieren und beurteilen,
 
@@ -1104,23 +1496,37 @@ Die Schülerinnen und Schüler können
 
 - – repräsentative Proben von Käsestücken fachgerecht entnehmen,
 
+- – unterschiedliche Labmengen zusetzen sowie anhand von Versuchsplänen die Auswirkungen der Labmenge auf die Käseherstellung nachvollziehen,
+
 - – gravimetrische Untersuchungen durchführen, aus den Ergebnissen Rückschlüsse auf die Arbeitsmethode und Genauigkeit beim Pipettieren ziehen sowie Verbesserungsvorschläge aufzeigen,
 
 - – anhand von mikroskopischen Untersuchungen Säuerungs- und Reifungskulturen hinsichtlich Morphologie und Reinheit beurteilen sowie die Ergebnisse dokumentieren und präsentieren,
 
 - – die Säuerungsaktivität von Kulturen überprüfen sowie anhand der Ergebnisse gängige Impfmengen argumentieren,
 
+- – Produkte anhand eines Prüfbeurteilungsschemas bewerten und einer Käsesorte zuordnen,
+
+- – anhand von mikroskopischen Untersuchungen Säuerungs- und Reifungskulturen hinsichtlich Morphologie und Reinheit beurteilen sowie die Ergebnisse dokumentieren und präsentieren,
+
 - – Trockenmassebestimmungen bei Käse und Milchprodukten durchführen, den Fettgehalt von Käse bestimmen, die Ergebnisse dokumentieren und interpretieren sowie Hersteller- und Produktangaben zum F.i.T. Gehalt überprüfen,
+
+- – Weichkäse mit berufsspezifischen Verfahren und unter Berücksichtigung einschlägiger Produktionspläne herstellen sowie unterschiedliche Käseherstellungs- und Gerinnungsarten beschreiben,
 
 - – Nebenfruchtformen von Edelschimmelpilzen anhand von mikroskopischen Untersuchungen erkennen und von Schadschimmelformen unterscheiden,
 
+- – Salzbäder fachgerecht herstellen,
+
 - – den Säuregrad von Milch und Milchprodukten sowie von Molke und Salzbad durch Titration bestimmen und Schwankungsbreiten feststellen,
+
+- – Vorbereitungs- und Arbeitsprozesse im Zusammenhang mit Reifungsräumen, Reifungsklima und Reifungsarten planen und umsetzen sowie einschlägigen Dokumentationspflichten nachkommen,
+
+- – Käsesorten mit unterschiedlichen Reifungsverfahren und unter Berücksichtigung einschlägiger Produktionspläne fachgerecht herstellen sowie deren Qualität anhand eines Prüfbeurteilungsschemas bewerten,
 
 - – Rekontaminationsnachweise bei Käse durchführen sowie die Ergebnisse auswerten und dokumentieren.
 
 ### Lehrstoff:
 
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen.
+Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Austriacus. Ergonomie. Gesundheitsförderung. Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe. Reinigung und Desinfektion. Herstellung von Käse.
 
 ### Kompetenzbereich Milchprozessmanagement
 
@@ -1128,15 +1534,23 @@ Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsf
 
 Die Schülerinnen und Schüler können
 
-- – laborspezifische Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
+- – berufseinschlägige Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
 
-- – präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
+- – berufsspezifische Arbeiten in ergonomisch richtiger Haltung durchführen und präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
 
-- – mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen,
+- – berufsspezifische Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe fachgerecht handhaben und pflegen,
+
+- – können mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen,
 
 - – repräsentative Milchproben fachgerecht entnehmen, die Dichte von Milch messen, mikrobiologische Untersuchungen in Hinblick auf die Keimzahl von Rohmilch durchführen, die Messergebnisse dokumentieren und interpretieren sowie die Qualität der Milch anhand von Prüfbögen beurteilen,
 
+- – Grundlagen der Qualitätsüberwachung, der Abgeltung und des Auditwesens in der Milchwirtschaft nachvollziehen,
+
+- – Einlabungsversuche durchführen sowie Voraussetzungen für die Milchgerinnung nachvollziehen,
+
 - – das Risiko im Umgang mit Chemikalien anhand von Sicherheitsdatenblättern, Gefahrenpiktogrammen sowie einschlägigen Gefährdungs- und Sicherheitshinweisen beurteilen und geeignete Sicherheitsmaßnahmen ergreifen,
+
+- – Gerinnungsversuche bei unterschiedlichen pH-Werten durchführen sowie aus den Ergebnissen Voraussetzungen für die Milchgerinnung ableiten,
 
 - – den pH-Wert und den Säuregrad von Milch bestimmen sowie die Ergebnisse dokumentieren und interpretieren,
 
@@ -1144,133 +1558,11 @@ Die Schülerinnen und Schüler können
 
 - – physikalische und mikrobiologische Untersuchungen an Milch, Milchprodukten und Molkereihilfsstoffen durchführen, die Ergebnisse dokumentieren sowie die Qualität von Milcherzeugnissen anhand analytischer und sensorischer Untersuchungen beurteilen,
 
+- – Melkmaschinen fachgerecht bedienen sowie die Reihenfolge der Arbeitsschritte beim Melken begründen,
+
 - – mikrobiologische Untersuchungen an Rohmilch durchführen sowie anhand der Ergebnisse die Qualität der Rohmilch und deren Eignung für die Verarbeitung beurteilen,
 
-- – mikrobiologische Untersuchungen an Mastitismilch durchführen, die Ergebnisse dokumentieren sowie den Unterschied zur Milch von gesunden Tieren anhand der Zellzahl darstellen und beurteilen,
-
-- – mikrobiologische Untersuchungen zu Rekontaminanten in Milchprodukten durchführen sowie die Ergebnisse dokumentieren und interpretieren,
-
-- – mikrobiologische Untersuchungen an Silomilch und baktofugierter Milch durchführen, deren Qualität anhand der Sporenbelastung beurteilen sowie die Ergebnisse dokumentieren,
-
-- – mikrobiologische Untersuchungen an Kulturen durchführen sowie deren Reinheit beurteilen,
-
-- – Lebend- und Färbepräparate herstellen, Kulturen fachgerecht mikroskopieren sowie Unterschiede zwischen Säuerungskulturen und Hefen erkennen und zeichnerisch darstellen,
-
-- – Präparate von Schimmelpilzkulturen mikroskopieren sowie Nebenfruchtformen von Edelschimmelpilzkulturen zeichnerisch darstellen,
-
-- – hygienisch relevante Keimgruppen fachgerecht nachweisen,
-
-- – Phagennachweise anhand von Säuerungstests durchführen sowie die Ergebnisse dokumentieren und interpretieren,
-
-- – Säuerungskulturen und Käsereikulturen fachgerecht kontrollieren und deren Aktivität beurteilen.
-
-### Lehrstoff:
-
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen.
-
-### Kompetenzbereich Projektpraktikum
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können projektspezifische Arbeitsaufträge durchführen.
-
-### Lehrstoff:
-
-Projektspezifische Arbeitsaufträge.
-
-### FACHPRAKTIKUM
-
-### Kompetenzbereich Weiße Palette
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können
-
-- – berufseinschlägige Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
-
-- – berufsspezifische Arbeiten in ergonomisch richtiger Haltung durchführen und präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
-
-- – berufsspezifische Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe fachgerecht handhaben und pflegen,
-
-- – mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen,
-
-- – Reinigungs- und Desinfektionsarbeiten unter Berücksichtigung einschlägiger lebensmittelrechtlicher Bestimmungen durchführen sowie den Reinigungserfolg mit berufsspezifischen Messverfahren und mikrobiologischen Schnelltests bestimmen und dokumentieren,
-
-- – Milch fachgerecht zentrifugieren und pasteurisieren sowie die entsprechenden Prozessschritte erklären,
-
-- – Zentrifugen im Rahmen von Wartungsarbeiten fachgerecht zerlegen und zusammenbauen,
-
-- – Süß- und Sauerrahmbutter herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
-
-- – Milchmischgetränke herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
-
-- – Joghurt, Fruchtjoghurt, Sauermilch und Acidophilusmilch herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
-
-- – Milchsäuretopfen, Speisetopfen und Gervais herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten,
-
-- – Hoch- und Dauerhocherhitzung fachgerecht durchführen und deren Wirkungsweise erklären,
-
-- – Molkegetränke herstellen, die Arbeitsschritte dokumentieren sowie das Ergebnis anhand eines Prüfbeurteilungsschemas bewerten.
-
-### Lehrstoff:
-
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Ergonomie. Gesundheitsförderung. Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe. Reinigung und Desinfektion. Herstellung von Milch und Milchprodukten.
-
-### Kompetenzbereich Gelbe Palette
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können
-
-- – berufseinschlägige Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
-
-- – berufsspezifische Arbeiten in ergonomisch richtiger Haltung durchführen und präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
-
-- – berufsspezifische Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe fachgerecht handhaben und pflegen,
-
-- – mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen,
-
-- – Reinigungs- und Desinfektionsarbeiten unter Berücksichtigung einschlägiger lebensmittelrechtlicher Bestimmungen durchführen sowie den Reinigungserfolg mit berufsspezifischen Messverfahren und mikrobiologischen Schnelltests bestimmen und dokumentieren,
-
-- – pH-Werte anhand von Versuchsplänen einstellen sowie die Auswirkungen auf die Milchinhaltsstoffe und die Käseherstellung nachvollziehen und erklären,
-
-- – unterschiedliche Temperaturprogramme fachgerecht einsetzen sowie die Auswirkungen der Temperatur auf die Milchinhaltsstoffe und die Käseherstellung erklären,
-
-- – unterschiedliche Labmengen zusetzen sowie anhand von Versuchsplänen die Auswirkungen der Labmenge auf die Käseherstellung nachvollziehen,
-
-- – Produkte anhand eines Prüfbeurteilungsschemas bewerten und einer Käsesorte zuordnen,
-
-- – Weichkäse mit berufsspezifischen Verfahren und unter Berücksichtigung einschlägiger Produktionspläne herstellen sowie unterschiedliche Käseherstellungs- und Gerinnungsarten beschreiben,
-
-- – Salzbäder fachgerecht herstellen,
-
-- – Vorbereitungs- und Arbeitsprozesse im Zusammenhang mit Reifungsräumen, Reifungsklima und Reifungsarten planen und umsetzen sowie einschlägigen Dokumentationspflichten nachkommen,
-
-- – Käsesorten mit unterschiedlichen Reifungsverfahren und unter Berücksichtigung einschlägiger Produktionspläne fachgerecht herstellen sowie deren Qualität anhand eines Prüfbeurteilungsschemas bewerten.
-
-### Lehrstoff:
-
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Ergonomie. Gesundheitsförderung. Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe. Reinigung und Desinfektion. Herstellung von Käse.
-
-### Kompetenzbereich Milchprozessmanagement
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können
-
-- – berufseinschlägige Sicherheitsvorschriften sowie berufsspezifische Umwelt-, Hygiene- und Qualitätsstandards anwenden, Unfallgefahren im beruflichen Alltag analysieren und Maßnahmen zur Verhütung von Unfällen ergreifen,
-
-- – berufsspezifische Arbeiten in ergonomisch richtiger Haltung durchführen und präventive Maßnahmen zur Verhinderung von berufsbedingten Erkrankungen anwenden,
-
-- – berufsspezifische Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe fachgerecht handhaben und pflegen,
-
-- – mit Reststoffen, wiederverwertbaren Materialien und belastenden Stoffen verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen,
-
-- – Einlabungsversuche durchführen sowie Voraussetzungen für die Milchgerinnung nachvollziehen,
-
-- – Gerinnungsversuche bei unterschiedlichen pH-Werten durchführen sowie aus den Ergebnissen Voraussetzungen für die Milchgerinnung ableiten,
-
-- – Melkmaschinen fachgerecht bedienen sowie die Reihenfolge der Arbeitsschritte beim Melken begründen,
+- – Milchinhaltsstoffe und deren Synthese sowie Gütemerkmale von Milch beschreiben, Geräte und Methoden zur Rohmilchuntersuchung auswählen und erklären sowie geeignete Kühltemperaturen für Rohmilch überprüfen,
 
 - – Anlagen zur Eiswassererzeugung beschreiben und fachgerecht bedienen,
 
@@ -1278,11 +1570,31 @@ Die Schülerinnen und Schüler können
 
 - – den California Mastitis Test durchführen, die Ergebnisse einstufen sowie Stallprotokolle führen,
 
-- – berufsrelevante Anlagen zur Kälteerzeugung beschreiben und fachgerecht bedienen.
+- – mikrobiologische Untersuchungen an Mastitismilch durchführen, die Ergebnisse dokumentieren sowie den Unterschied zur Milch von gesunden Tieren anhand der Zellzahl darstellen,
+
+- – mikrobiologische Untersuchungen zu Rekontaminanten in Milchprodukten durchführen sowie die Ergebnisse dokumentieren,
+
+- – mikrobiologische Untersuchungen an Silomilch und baktofugierter Milch durchführen, deren Qualität anhand der Sporenbelastung beurteilen sowie die Ergebnisse dokumentieren,
+
+- – mikrobiologische Untersuchungen an Kulturen durchführen sowie deren Reinheit beurteilen,
+
+- – Lebend- und Färbepräparate herstellen, Kulturen fachgerecht mikroskopieren sowie Unterschiede zwischen Säuerungskulturen und Hefen erkennen und zeichnerisch darstellen,
+
+- – mikrobiologische Untersuchungen an Kulturen durchführen sowie deren Reinheit beurteilen,
+
+- – Präparate von Schimmelpilzkulturen mikroskopieren sowie Nebenfruchtformen von Edelschimmelpilzkulturen zeichnerisch darstellen,
+
+- – hygienisch relevante Keimgruppen fachgerecht nachweisen,
+
+- – berufsrelevante Anlagen zur Kälteerzeugung beschreiben und fachgerecht bedienen,
+
+- – Phagennachweise anhand von Säuerungstests durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+
+- – Säuerungskulturen und Reifungskulturen fachgerecht kontrollieren und deren Aktivität dokumentieren.
 
 ### Lehrstoff:
 
-Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Ergonomie. Gesundheitsförderung. Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe. Herstellung von Milch und Milchprodukten. Anlagen- und Prozesstechnik.
+Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Codex Alimentarius Ausstriacus. Ergonomie. Gesundheitsförderung. Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe. Herstellung von Milch und Milchprodukten. Anlagen- und Prozesstechnik. Chemische, physikalische, mikrobiologische und sensorische Untersuchungen.
 
 ### Kompetenzbereich Projektpraktikum
 

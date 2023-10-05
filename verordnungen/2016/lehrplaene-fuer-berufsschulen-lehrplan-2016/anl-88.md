@@ -6,7 +6,7 @@
 
 ## (Hauptmodule: Automatisierungstechnik oder Elektromaschinentechnik oder Fertigungstechnik oder IT-, Digitalsystem- und Netzwerktechnik oder Alternative Antriebstechnik oder Medizingerätetechnik
 
-## Spezialmodule: Robotik oder SPS-Technik)
+## Spezialmodule: Robotik oder SPS-Technik oder Additive Fertigung (Additive Manufacturing AM) oder Digitale Fertigungstechnik)
 
 ### I. STUNDENTAFEL
 
@@ -116,9 +116,9 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 
-- - ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
+- – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 
-- - lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
+- – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
 
 Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 
@@ -128,9 +128,9 @@ Im Fachunterricht können die Pflichtgegenstände „Mechatronische Technologie�
 
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
 
-- - ganzjährigen und saisonmäßigen Berufsschulen mindestens 20 bis maximal 40 Unterrichtsstunden je Schulstufe bzw. mindestens zehn bis maximal 20 Unterrichtsstunden je halber Schulstufe,
+- – ganzjährigen und saisonmäßigen Berufsschulen mindestens 20 bis maximal 40 Unterrichtsstunden je Schulstufe bzw. mindestens zehn bis maximal 20 Unterrichtsstunden je halber Schulstufe,
 
-- - lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
+- – lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
 
 Für den Förderunterricht gemäß § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
 
@@ -150,21 +150,21 @@ Bildungsauftrag: Die Berufsschule dient im Sinne des § 46 unter Berücksichtigu
 
 Das Bildungsziel der Berufsschule ist auf die Entwicklung einer umfassenden Handlungskompetenz sowohl im privaten, beruflichen als auch im gesellschaftlichen Leben ausgerichtet. Die Absolventinnen und Absolventen
 
-- - sind zum selbstständigen, eigenverantwortlichen und lösungsorientierten Handeln motiviert und befähigt,
+- – sind zum selbstständigen, eigenverantwortlichen und lösungsorientierten Handeln motiviert und befähigt,
 
-- - können unter Einsatz ihrer Fach- und Methodenkompetenz sowie ihrer sozialen und personalen Kompetenz berufliche und außerberufliche Herausforderungen bewältigen,
+- – können unter Einsatz ihrer Fach- und Methodenkompetenz sowie ihrer sozialen und personalen Kompetenz berufliche und außerberufliche Herausforderungen bewältigen,
 
-- - haben ihre Individualität und Kreativität weiterentwickelt sowie ihren Selbstwert gefestigt,
+- – haben ihre Individualität und Kreativität weiterentwickelt sowie ihren Selbstwert gefestigt,
 
-- - haben Lerntechniken und Lernstrategien weiterentwickelt und können diese für das lebenslange Lernen einsetzen,
+- – haben Lerntechniken und Lernstrategien weiterentwickelt und können diese für das lebenslange Lernen einsetzen,
 
-- - haben unternehmerisches Potenzial, Leistungsbereitschaft und Eigeninitiative entwickelt und können sich konstruktiv in ein Team einbringen,
+- – haben unternehmerisches Potenzial, Leistungsbereitschaft und Eigeninitiative entwickelt und können sich konstruktiv in ein Team einbringen,
 
-- - können sich mit sozialen, wirtschaftlichen und gesellschaftlichen Benachteiligungen kritisch auseinandersetzen sowie geschlechtersensibel agieren,
+- – können sich mit sozialen, wirtschaftlichen und gesellschaftlichen Benachteiligungen kritisch auseinandersetzen sowie geschlechtersensibel agieren,
 
-- - kennen die Bedeutung eines wertschätzenden Umgangs mit ihrer Umwelt, sind sich ihrer sozialen Verantwortung bewusst und verfügen über entsprechende Handlungskompetenz,
+- – kennen die Bedeutung eines wertschätzenden Umgangs mit ihrer Umwelt, sind sich ihrer sozialen Verantwortung bewusst und verfügen über entsprechende Handlungskompetenz,
 
-- - sind fähig, berufsbezogene und gesundheitliche Belastungen zu erkennen und möglichen Fehlentwicklungen entgegenzuwirken.
+- – sind fähig, berufsbezogene und gesundheitliche Belastungen zu erkennen und möglichen Fehlentwicklungen entgegenzuwirken.
 
 ### C. Allgemeine didaktische Grundsätze:
 
@@ -172,9 +172,9 @@ Gemäß §§ 17 und 51 des Schulunterrichtsgesetzes haben Lehrerinnen und Lehrer
 
 Die Sicherung des Bildungsauftrages (§ 46 des Schulorganisationsgesetzes) und die Erfüllung des Lehrplanes erfordern die Kooperation der Lehrerinnen und Lehrer. Diese Kooperation umfasst insbesondere
 
-- - die Anordnung, Gliederung und Gewichtung der Lehrplaninhalte unter Einbindung der mitverantwortlichen Lehrerinnen und Lehrer sowie unter Berücksichtigung schulorganisatorischer und zeitlicher Rahmenbedingungen,
+- – die Anordnung, Gliederung und Gewichtung der Lehrplaninhalte unter Einbindung der mitverantwortlichen Lehrerinnen und Lehrer sowie unter Berücksichtigung schulorganisatorischer und zeitlicher Rahmenbedingungen,
 
-- - den Einsatz jener Lehr- und Lernformen sowie Unterrichtsmittel, welche die bestmögliche Entwicklung und Förderung der individuellen Begabungen ermöglichen.
+- – den Einsatz jener Lehr- und Lernformen sowie Unterrichtsmittel, welche die bestmögliche Entwicklung und Förderung der individuellen Begabungen ermöglichen.
 
 Die Unterrichtsplanung (Vorbereitung) erfordert von den Lehrerinnen und Lehrern die Konkretisierung des allgemeinen Bildungszieles sowie der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände durch die Festlegung der Unterrichtsziele sowie der Methoden und Medien für den Unterricht.
 
@@ -186,7 +186,11 @@ Der Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforder
 
 Bei der Unterrichtsplanung und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
 
+Nachhaltigkeit ist als Querschnittsthema in allen Unterrichtsgegenständen zu behandeln, wobei insbesondere auch die branchenspezifisch erforderlichen „green skills“ thematisiert und sichtbar gemacht werden sollen. Darüber hinaus sind Schülerinnen und Schüler dabei anzuleiten, sich jene Kompetenzen anzueignen, die erforderlich sind, um in einer nachhaltigen und ressourceneffizienten Gesellschaft zu leben, sie zu entwickeln und zu unterstützen.
+
 Lehrmethoden sind so zu wählen, dass sie das soziale Lernen und die individuelle Förderung sicherstellen sowie beide Geschlechter gleichermaßen ansprechen. Lehrerinnen und Lehrer sind angehalten, ein (Lern-)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren sowie die Schülerinnen und Schüler anzuregen, dies gleichermaßen zu tun.
+
+Die Schülerinnen und Schüler sind durch geeignete Lernsettings auf den produktiven Umgang mit belastenden Situationen in ihrem Arbeitsalltag vorzubereiten und in ihrer Resilienz zu stärken (Mental Health/Psychische Gesundheit). Die Schülerinnen und Schüler sind für die Bedeutung von zielgruppengerechten Unterstützungssystemen zu sensibilisieren.
 
 Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
 
@@ -200,9 +204,9 @@ Zum Zweck der koordinierten Unterrichtsarbeit und zur Vermeidung von Doppelgleis
 
 ### D. Unterrichtsprinzipien:
 
-Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht ausschließlich einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen Digitale Kompetenzen, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitsförderung, Interkulturelle Bildung, Lesererziehung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
+Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht ausschließlich einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen Digitale Kompetenzen, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitsförderung, Interkulturelle Bildung, Leseerziehung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
 
-Ein weiteres fächerübergreifendes Prinzip stellt die Förderung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Resilienz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
+Ein weiteres Unterrichtsprinzip stellt die Förderung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Resilienz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
 
 ### V. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN PFLICHTGEGENSTAND POLITISCHE BILDUNG
 
@@ -250,7 +254,7 @@ Verständnis für die Grammatik und das Erlernen des Wortschatzes ergeben sich a
 
 ### VIII. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN BETRIEBSWIRTSCHAFTLICHEN UNTERRICHT
 
-Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei sind sowohl soziale, ökologische als auch ökonomische Auswirkungen wirtschaftlicher Entscheidungen mit einzubeziehen und die Schülerinnen und Schüler für die Bedeutung von nachhaltigem Wirtschaften zu sensibilisieren. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Dabei ist der Schriftverkehr integrierter Bestandteil.
 
 Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
 
@@ -296,13 +300,13 @@ Siehe Anlage Rel-LP.
 
 Die Schülerinnen und Schüler
 
-- - können die für sie geltenden schul-, arbeits- und sozialrechtlichen Bestimmungen des dualen Ausbildungssystems recherchieren und deren Umsetzung beschreiben,
+- – können die für sie geltenden schul-, arbeits- und sozialrechtlichen Bestimmungen des dualen Ausbildungssystems recherchieren und deren Umsetzung beschreiben,
 
-- - können bei den zuständigen Interessenvertretungen sowie bei Sozialversicherungen und Behörden Informationen einholen, diese reflektieren und daraus situationsadäquate Handlungen ableiten und argumentieren,
+- – können bei den zuständigen Interessenvertretungen sowie bei Sozialversicherungen und Behörden Informationen einholen, diese reflektieren und daraus situationsadäquate Handlungen ableiten und argumentieren,
 
-- - kennen die Mitbestimmungs- und Mitgestaltungsmöglichkeiten in Interessenvertretungen und können diese zur Artikulation ihrer Standpunkte und Interessen nutzen,
+- – kennen die Mitbestimmungs- und Mitgestaltungsmöglichkeiten in Interessenvertretungen und können diese zur Artikulation ihrer Standpunkte und Interessen nutzen,
 
-- - können sich persönliche und berufliche Ziele setzen, bereits erworbene Fähigkeiten und Fertigkeiten reflektieren sowie darauf aufbauend Fort- und Weiterbildungsangebote recherchieren und darstellen.
+- – können sich persönliche und berufliche Ziele setzen, bereits erworbene Fähigkeiten und Fertigkeiten reflektieren sowie darauf aufbauend Fort- und Weiterbildungsangebote recherchieren und darstellen.
 
 ### Lehrstoff:
 
@@ -314,19 +318,21 @@ Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlic
 
 Die Schülerinnen und Schüler können
 
-- - Rollenverhalten in Gemeinschaften erkennen, hinterfragen, auf die eigene Person beziehen und darüber diskutieren,
+- – Rollenverhalten in Gemeinschaften erkennen, hinterfragen, auf die eigene Person beziehen und darüber diskutieren,
 
-- - Diskriminierungen erkennen, Vorurteile reflektieren und persönliche Strategien zur Vermeidung von diesen entwickeln,
+- – Diskriminierungen erkennen, Vorurteile reflektieren und persönliche Strategien zur Vermeidung von diesen entwickeln,
 
-- - ihr Verhalten in Bezug auf Gesundheit, Umwelt, Verkehrssicherheit und Jugendschutz hinterfragen und Konsequenzen für sich und die Gesellschaft darstellen,
+- – ihr Verhalten in Bezug auf Gesundheit, Umwelt, Verkehrssicherheit und Jugendschutz hinterfragen und Konsequenzen für sich und die Gesellschaft darstellen,
 
-- - Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
+- – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
-- - den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
+- – Einsatzgebiete künstlicher Intelligenz aufzeigen, Chancen und Risiken bewerten sowie Strategien zu einem verantwortungsvollen Umgang mit künstlicher Intelligenz erarbeiten,
+
+- – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
-Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Generationenvertrag.
+Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Künstliche Intelligenz. Generationenvertrag.
 
 ### Kompetenzbereich Mitgestalten in der Gesellschaft
 
@@ -334,27 +340,29 @@ Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien un
 
 Die Schülerinnen und Schüler
 
-- - kennen zentrale Kriterien von Demokratie und können diese im Vergleich zu anderen Regierungsformen darstellen,
+- – kennen zentrale Kriterien von Demokratie und können diese im Vergleich zu anderen Regierungsformen darstellen,
 
-- - können persönliche Standpunkte und Interessen artikulieren und reflektieren sowie die Auswirkungen politischer Entscheidungen auf die Staatsbürgerinnen bzw. Staatsbürger nachvollziehen und beurteilen,
+- – können persönliche Standpunkte und Interessen artikulieren und reflektieren sowie die Auswirkungen politischer Entscheidungen auf die Staatsbürgerinnen bzw. Staatsbürger nachvollziehen und beurteilen,
 
-- - können politische Positionen bewerten, sich ein Urteil bilden, eigene Meinungen und Haltungen formulieren und begründen sowie Möglichkeiten der Teilnahme an demokratischen Entscheidungsprozessen und zum zivilgesellschaftlichen Engagement aufzeigen,
+- – können politische Positionen bewerten, sich ein Urteil bilden, eigene Meinungen und Haltungen formulieren und begründen sowie Möglichkeiten der Teilnahme an demokratischen Entscheidungsprozessen und zum zivilgesellschaftlichen Engagement aufzeigen,
 
-- - kennen die Bedeutung der Grund- und Menschenrechte, können deren Inhalte interpretieren sowie daraus Konsequenzen für das persönliche Verhalten ableiten und beschreiben,
+- – kennen die Bedeutung der Grund- und Menschenrechte, können deren Inhalte interpretieren sowie daraus Konsequenzen für das persönliche Verhalten ableiten und beschreiben,
 
-- - können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
+- – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
-- - kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
+- – können den Begriff „Umfassende Landesverteidigung“ erklären und entsprechende Maßnahmen beschreiben,
 
-- - können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
+- – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
-- - können Leistungen der öffentlichen Hand recherchieren, deren Bedeutung für das Gemeinwohl präsentieren sowie daraus die Notwendigkeit der eigenen Beiträge ableiten und begründen,
+- – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
 
-- - kennen die Bedeutung der internationalen Zusammenarbeit und können deren Auswirkungen sowohl für Österreich als auch für die einzelne Bürgerin bzw. den einzelnen Bürger darlegen.
+- – können Leistungen der öffentlichen Hand recherchieren, deren Bedeutung für das Gemeinwohl präsentieren sowie daraus die Notwendigkeit der eigenen Beiträge ableiten und begründen,
+
+- – kennen die Bedeutung der internationalen Zusammenarbeit und können deren Auswirkungen sowohl für Österreich als auch für die einzelne Bürgerin bzw. den einzelnen Bürger darlegen.
 
 ### Lehrstoff:
 
-Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
+Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Umfassende Landesverteidigung. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
 
 ### DEUTSCH UND KOMMUNIKATION
 
@@ -364,9 +372,9 @@ Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grun
 
 Die Schülerinnen und Schüler können
 
-- - gesprochene Inhalte verstehen, Kerninformationen erkennen, strukturieren und wiedergeben,
+- – gesprochene Inhalte verstehen, Kerninformationen erkennen, strukturieren und wiedergeben,
 
-- - aktiv zuhören, verbale und nonverbale Signale deuten, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
+- – aktiv zuhören, verbale und nonverbale Signale deuten, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
 
 ### Lehrstoff:
 
@@ -378,21 +386,21 @@ Aktives Zuhören. Verbale und nonverbale Signale. Kommunikationsebenen.
 
 Die Schülerinnen und Schüler
 
-- - können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
+- – können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
 
-- - können eigene Umgangsformen reflektieren, geeignete Umgangsformen für berufliche, gesellschaftliche und kulturelle Anlässe erarbeiten sowie diese in unterschiedlichen Kommunikationssituationen einsetzen,
+- – können eigene Umgangsformen reflektieren, geeignete Umgangsformen für berufliche, gesellschaftliche und kulturelle Anlässe erarbeiten sowie diese in unterschiedlichen Kommunikationssituationen einsetzen,
 
-- - können Meinungen und Werthaltungen von Kommunikationspartnerinnen und -partnern respektieren, Gespräche und Diskussionen moderieren, sich zu berufsspezifischen und gesellschaftlichen Themen Meinungen bilden, diese äußern sowie Standpunkte sachlich und emotional argumentieren,
+- – können Meinungen und Werthaltungen von Kommunikationspartnerinnen und -partnern respektieren, Gespräche und Diskussionen moderieren, sich zu berufsspezifischen und gesellschaftlichen Themen Meinungen bilden, diese äußern sowie Standpunkte sachlich und emotional argumentieren,
 
-- - können mögliche Ursachen für Missverständnisse aufzeigen, diese in Gesprächen erkennen und vermeiden sowie durch Nachfragen klären,
+- – können mögliche Ursachen für Missverständnisse aufzeigen, diese in Gesprächen erkennen und vermeiden sowie durch Nachfragen klären,
 
-- - können Strategien für verschiedene Gesprächsformen beschreiben und umsetzen, in Konfliktsituationen sprachlich angemessen kommunizieren und fachlich argumentieren sowie kooperativ und wertschätzend agieren,
+- – können Strategien für verschiedene Gesprächsformen beschreiben und umsetzen, in Konfliktsituationen sprachlich angemessen kommunizieren und fachlich argumentieren sowie kooperativ und wertschätzend agieren,
 
-- - können berufsspezifische Inhalte unter Verwendung der Fachsprache erklären sowie Fachgespräche zielgruppen- und situationsadäquat führen,
+- – können berufsspezifische Inhalte unter Verwendung der Fachsprache erklären sowie Fachgespräche zielgruppen- und situationsadäquat führen,
 
-- - kennen unterschiedliche Präsentationstechniken und können allgemeine und berufsspezifische Inhalte strukturieren, zielgruppenspezifisch formulieren und präsentieren,
+- – kennen unterschiedliche Präsentationstechniken und können allgemeine und berufsspezifische Inhalte strukturieren, zielgruppenspezifisch formulieren und präsentieren,
 
-- - können sich in ein Team einbringen, konstruktives Feedback geben sowie mit Feedback umgehen.
+- – können sich in ein Team einbringen, konstruktives Feedback geben sowie mit Feedback umgehen.
 
 ### Lehrstoff:
 
@@ -404,13 +412,13 @@ Verbale und nonverbale Kommunikation. Gesprächsförderndes Verhalten. Gespräch
 
 Die Schülerinnen und Schüler können
 
-- - Texte flüssig lesen und verstehen, dabei unterschiedliche Lesetechniken anwenden, Textsignale nutzen, zentrale Inhalte erschließen und von irrelevanten Informationen unterscheiden, Inhalte wiedergeben sowie ein Gesamtverständnis für Texte entwickeln,
+- – Texte flüssig lesen und verstehen, dabei unterschiedliche Lesetechniken anwenden, Textsignale nutzen, zentrale Inhalte erschließen und von irrelevanten Informationen unterscheiden, Inhalte wiedergeben sowie ein Gesamtverständnis für Texte entwickeln,
 
-- - Fach- und Sachtexten Informationen zielgerichtet entnehmen und Lösungskonzepte für berufliche Problemstellungen entwickeln,
+- – Fach- und Sachtexten Informationen zielgerichtet entnehmen und Lösungskonzepte für berufliche Problemstellungen entwickeln,
 
-- - Textsorten und deren Merkmale unterscheiden, Fach- und Sachtexte sowie literarische Texte lesen und diese mit eigenen Erfahrungen und Vorwissen vernetzen,
+- – Textsorten und deren Merkmale unterscheiden, Fach- und Sachtexte sowie literarische Texte lesen und diese mit eigenen Erfahrungen und Vorwissen vernetzen,
 
-- - unbekannte Wörter aus dem Kontext erschließen und sowohl ihren allgemeinen Wortschatz als auch ihren Fachwortschatz erweitern und festigen.
+- – unbekannte Wörter aus dem Kontext erschließen und sowohl ihren allgemeinen Wortschatz als auch ihren Fachwortschatz erweitern und festigen.
 
 ### Lehrstoff:
 
@@ -422,11 +430,11 @@ Textverständnis. Allgemeiner Wortschatz und Fachwortschatz. Textsorten.
 
 Die Schülerinnen und Schüler können
 
-- - in beruflichen und außerberuflichen Situationen Informationen notieren, gliedern und zielgruppenspezifisch aufbereiten,
+- – in beruflichen und außerberuflichen Situationen Informationen notieren, gliedern und zielgruppenspezifisch aufbereiten,
 
-- - situationsadäquat, zielgruppenorientiert sowie sprachsensibel formulieren, Texte strukturieren, allgemeine und berufsbezogene Texte sowohl sachlich, formal als auch sprachlich richtig verfassen und geeignete Medien zu deren Verbreitung auswählen,
+- – situationsadäquat, zielgruppenorientiert sowie sprachsensibel formulieren, Texte strukturieren, allgemeine und berufsbezogene Texte sowohl sachlich, formal als auch sprachlich richtig verfassen und geeignete Medien zu deren Verbreitung auswählen,
 
-- - Texte inhaltlich und sprachlich überarbeiten.
+- – Texte inhaltlich und sprachlich überarbeiten.
 
 ### Lehrstoff:
 
@@ -442,13 +450,13 @@ Die Schülerinnen und Schüler, die sich auf die Berufsreifeprüfung vorbereiten
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können unter der Voraussetzung, dass langsam und deutlich gesprochen wird
+Die Schülerinnen und Schüler können unter der Voraussetzung, dass langsam und deutlich gesprochen wird,
 
-- - vertraute Wörter, alltägliche Ausdrücke und ganz einfache Sätze, die sich auf sie selbst, die Familie und das Umfeld beziehen, verstehen,
+- – vertraute Wörter, alltägliche Ausdrücke und ganz einfache Sätze, die sich auf sie selbst, die Familie und das Umfeld beziehen, verstehen,
 
-- - vertraute Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsverfahren und -techniken verstehen,
+- – vertraute Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsverfahren und -techniken verstehen,
 
-- - vertraute Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verstehen.
+- – vertraute Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verstehen.
 
 ### Lehrstoff:
 
@@ -460,9 +468,9 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können einzelne vertraute Namen und Wörter sowie ganz einfache Sätze
 
-- - aus dem persönlichen Umfeld sinnerfassend lesen,
+- – aus dem persönlichen Umfeld sinnerfassend lesen,
 
-- - aus Fachtexten, sicherheitstechnischen Richtlinien und Betriebsanleitungen sinnerfassend lesen.
+- – aus Fachtexten, sicherheitstechnischen Richtlinien und Betriebsanleitungen sinnerfassend lesen.
 
 ### Lehrstoff:
 
@@ -474,13 +482,13 @@ Persönliches Umfeld. Berufliches Umfeld. Fachtexte.
 
 Die Schülerinnen und Schüler können
 
-- - sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
+- – sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
 
-- - sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten,
+- – sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten,
 
-- - vertraute einfache Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsverfahren und -techniken verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten,
+- – vertraute einfache Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsverfahren und -techniken verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten,
 
-- - vertraute einfache Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten.
+- – vertraute einfache Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten.
 
 ### Lehrstoff:
 
@@ -492,9 +500,9 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - kurze einfache Mitteilungen, Grußkarten, kurze Notizen und kurze einfache Korrespondenz schreiben,
+- – kurze einfache Mitteilungen, Grußkarten, kurze Notizen und kurze einfache Korrespondenz schreiben,
 
-- - Basisinformationen aus dem beruflichen und persönlichen Umfeld in Formulare eintragen.
+- – Basisinformationen aus dem beruflichen und persönlichen Umfeld in Formulare eintragen.
 
 ### Lehrstoff:
 
@@ -506,13 +514,13 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
+- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
 
-- - das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen,
+- – das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen,
 
-- - einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie Arbeitsverfahren und -techniken verstehen,
+- – einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie Arbeitsverfahren und -techniken verstehen,
 
-- - einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verstehen.
+- – einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verstehen.
 
 ### Lehrstoff:
 
@@ -524,13 +532,13 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
+- – ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
 
-- - ganz kurzen einfachen berufsbezogenen Fach- und Sachtexten Informationen entnehmen,
+- – ganz kurzen einfachen berufsbezogenen Fach- und Sachtexten Informationen entnehmen,
 
-- - einfache Arbeitsanleitungen zu vertrauten Themen verstehen,
+- – einfache Arbeitsanleitungen zu vertrauten Themen verstehen,
 
-- - ganz kurze einfache persönliche und berufliche Korrespondenz sinnerfassend lesen.
+- – ganz kurze einfache persönliche und berufliche Korrespondenz sinnerfassend lesen.
 
 ### Lehrstoff:
 
@@ -542,15 +550,15 @@ Persönliches Umfeld. Berufliches Umfeld. Fach- und Sachtexte.
 
 Die Schülerinnen und Schüler können
 
-- - sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
+- – sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
 
-- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
+- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
 
-- - einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren routinemäßigen beruflichen Tätigkeiten sowie mit Arbeitsverfahren und -techniken verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
+- – einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren routinemäßigen beruflichen Tätigkeiten sowie mit Arbeitsverfahren und -techniken verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
 
-- - einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
+- – einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
 
-- - ein sehr kurzes Kontaktgespräch mit Personen aus dem beruflichen Umfeld führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
+- – ein sehr kurzes Kontaktgespräch mit Personen aus dem beruflichen Umfeld führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
 
 ### Lehrstoff:
 
@@ -562,11 +570,11 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können unter Zuhilfenahme von Vorlagen
 
-- - kurze einfache Notizen, Mitteilungen und Mails schreiben,
+- – kurze einfache Notizen, Mitteilungen und Mails schreiben,
 
-- - einfache berufsspezifische und persönliche Korrespondenz schreiben,
+- – einfache berufsspezifische und persönliche Korrespondenz schreiben,
 
-- - einen Lebenslauf und Bewerbungen schreiben.
+- – einen Lebenslauf und Bewerbungen schreiben.
 
 ### Lehrstoff:
 
@@ -578,13 +586,13 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können,
 
-- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
+- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
 
-- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit Arbeitsverfahren und -techniken Hauptpunkte entnehmen,
+- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit Arbeitsverfahren und -techniken Hauptpunkte entnehmen,
 
-- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen Hauptpunkte entnehmen,
+- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie mit Steuerungen Hauptpunkte entnehmen,
 
-- - wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und Themen aus dem eigenen Berufsumfeld oder persönlichen Interessengebieten zentrale Informationen entnehmen.
+- – wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und Themen aus dem eigenen Berufsumfeld oder persönlichen Interessengebieten zentrale Informationen entnehmen.
 
 ### Lehrstoff:
 
@@ -596,11 +604,11 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - Texte, in denen sehr gebräuchliche Alltagssprache zur Anwendung kommt, sinnerfassend lesen,
+- – Texte, in denen sehr gebräuchliche Alltagssprache zur Anwendung kommt, sinnerfassend lesen,
 
-- - berufsbezogenen Fach- und Sachtexten, in denen sehr gebräuchliche Fachsprache zur Anwendung kommt, Informationen entnehmen und Handlungen daraus ableiten,
+- – berufsbezogenen Fach- und Sachtexten, in denen sehr gebräuchliche Fachsprache zur Anwendung kommt, Informationen entnehmen und Handlungen daraus ableiten,
 
-- - persönliche und berufliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
+- – persönliche und berufliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
 
 ### Lehrstoff:
 
@@ -612,15 +620,15 @@ Persönliches Umfeld. Berufliches Umfeld. Fach- und Sachtexte.
 
 Die Schülerinnen und Schüler können
 
-- - im Alltag und auf Reisen geläufige berufliche und persönliche Situationen sprachlich bewältigen,
+- – im Alltag und auf Reisen geläufige berufliche und persönliche Situationen sprachlich bewältigen,
 
-- - über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
+- – über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
 
-- - sich einfach und zusammenhängend zu Arbeitsabläufen und -techniken im normalen Sprechtempo äußern,
+- – sich einfach und zusammenhängend zu Arbeitsabläufen und -techniken im normalen Sprechtempo äußern,
 
-- - sich einfach und zusammenhängend zu Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie zu Steuerungen im normalen Sprechtempo äußern,
+- – sich einfach und zusammenhängend zu Sicherheitstechnik, berufsspezifischen Geräten, Maschinen, Werkzeugen und Arbeitsbehelfen, Werk- und Hilfsstoffen, elektronischen und mechanischen Bauelementen sowie zu Steuerungen im normalen Sprechtempo äußern,
 
-- - initiativ an Gesprächen mit Personen aus dem beruflichen Umfeld teilnehmen.
+- – initiativ an Gesprächen mit Personen aus dem beruflichen Umfeld teilnehmen.
 
 ### Lehrstoff:
 
@@ -632,13 +640,13 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- - Notizen und Konzepte für das freie Sprechen sowie für Telefongespräche schreiben,
+- – Notizen und Konzepte für das freie Sprechen sowie für Telefongespräche schreiben,
 
-- - einfache berufsspezifische und persönliche Korrespondenz schreiben,
+- – einfache berufsspezifische und persönliche Korrespondenz schreiben,
 
-- - nach Mustern einen Lebenslauf und Bewerbungen schreiben,
+- – nach Mustern einen Lebenslauf und Bewerbungen schreiben,
 
-- - Hör- und Lesetexte einfach zusammenfassen.
+- – Hör- und Lesetexte einfach zusammenfassen.
 
 ### Lehrstoff:
 
@@ -658,21 +666,21 @@ Die Schülerinnen und Schüler, die sich auf die Berufsreifeprüfung vorbereiten
 
 Die Schülerinnen und Schüler können
 
-- - ihre Lohn- bzw. Gehaltsabrechnung rechtlich und rechnerisch kontrollieren sowie bei Abweichungen geeignete Maßnahmen setzen,
+- – ihre Lohn- bzw. Gehaltsabrechnung rechtlich und rechnerisch kontrollieren sowie bei Abweichungen geeignete Maßnahmen setzen,
 
-- - die Arbeitnehmerveranlagung online durchführen,
+- – die Arbeitnehmerveranlagung online durchführen,
 
-- - Einnahmen und Ausgaben aufzeichnen, das eigene Konsumverhalten reflektieren sowie finanzielle Entscheidungen treffen und begründen,
+- – Einnahmen und Ausgaben aufzeichnen, das eigene Konsumverhalten reflektieren sowie finanzielle Entscheidungen treffen und begründen,
 
-- - im Falle von finanziellen Problemen Schritte zur Entschuldung setzen,
+- – im Falle von finanziellen Problemen Schritte zur Entschuldung setzen,
 
-- - Bankdienstleistungen im nationalen und internationalen Zahlungsverkehr unter Berücksichtigung der Konditionen und der Datensicherheit nutzen,
+- – Bankdienstleistungen im nationalen und internationalen Zahlungsverkehr unter Berücksichtigung der Konditionen und der Datensicherheit nutzen,
 
-- - Wohnformen recherchieren, die rechtlichen und finanziellen Auswirkungen vergleichen sowie die Ergebnisse präsentieren,
+- – Wohnformen recherchieren, die rechtlichen und finanziellen Auswirkungen vergleichen sowie die Ergebnisse präsentieren,
 
-- - unterschiedliche Unterstützungsangebote für Lehrlinge recherchieren und beantragen,
+- – unterschiedliche Unterstützungsangebote für Lehrlinge recherchieren und beantragen,
 
-- - Spar- und Finanzierungsformen recherchieren, vergleichen und unter Berücksichtigung ihrer Möglichkeiten auswählen und begründen.
+- – Spar- und Finanzierungsformen recherchieren, vergleichen und unter Berücksichtigung ihrer Möglichkeiten auswählen und begründen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -690,15 +698,15 @@ Wohnraumbeschaffung. Spar- und Finanzierungsformen.
 
 Die Schülerinnen und Schüler können
 
-- - eine Struktur für eine Dokumentensammlung erstellen sowie bei Beschaffung und Verlust die notwendige Kommunikation unter Nutzung des EGovernments durchführen,
+- – eine Struktur für eine Dokumentensammlung erstellen sowie bei Beschaffung und Verlust die notwendige Kommunikation unter Nutzung des EGovernments durchführen,
 
-- - Preise, Tarife und Konditionen für Anschaffungen vergleichen und das Preis-Leistungsverhältnis beurteilen,
+- – Preise, Tarife und Konditionen für Anschaffungen vergleichen und das Preis-Leistungsverhältnis beurteilen,
 
-- - Verträge unter Berücksichtigung der rechtlichen Grundlagen abschließen, die daraus resultierenden Konsequenzen abschätzen sowie die notwendige mündliche und schriftliche Kommunikation abwickeln,
+- – Verträge unter Berücksichtigung der rechtlichen Grundlagen abschließen, die daraus resultierenden Konsequenzen abschätzen sowie die notwendige mündliche und schriftliche Kommunikation abwickeln,
 
-- - bei vertraglichen Unregelmäßigkeiten angemessen agieren, Konsumentenschutzeinrichtungen nutzen und ihre Handlungsweise argumentieren,
+- – bei vertraglichen Unregelmäßigkeiten angemessen agieren, Konsumentenschutzeinrichtungen nutzen und ihre Handlungsweise argumentieren,
 
-- - ihren Versicherungsbedarf abschätzen, das Kosten-Nutzenverhältnis beurteilen, ihre Versicherungsabschlüsse begründen sowie eine Schadensmeldung durchführen.
+- – ihren Versicherungsbedarf abschätzen, das Kosten-Nutzenverhältnis beurteilen, ihre Versicherungsabschlüsse begründen sowie eine Schadensmeldung durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -716,17 +724,17 @@ Angebotsvergleiche. Preis-, Tarif- und Konditionsvergleiche. Verträge.
 
 Die Schülerinnen und Schüler können
 
-- - die erforderlichen Schritte für eine Unternehmensgründung aufzeigen und die Umsetzung im Rahmen eines Projektes präsentieren,
+- – die erforderlichen Schritte für eine Unternehmensgründung aufzeigen und die Umsetzung im Rahmen eines Projektes präsentieren,
 
-- - anhand konkreter Belege betriebliche Abläufe erkennen, beurteilen und für die weitere buchhalterische Bearbeitung vorbereiten,
+- – anhand konkreter Belege betriebliche Abläufe erkennen, beurteilen und für die weitere buchhalterische Bearbeitung vorbereiten,
 
-- - einen branchenspezifischen Jahresabschluss lesen und daraus Schlüsse ziehen,
+- – einen branchenspezifischen Jahresabschluss lesen und daraus Schlüsse ziehen,
 
-- - betriebliche Kostenfaktoren für die Preisbildung darlegen und Möglichkeiten zur Verbesserung der Produktivität aufzeigen,
+- – betriebliche Kostenfaktoren für die Preisbildung darlegen und Möglichkeiten zur Verbesserung der Produktivität aufzeigen,
 
-- - eine branchenspezifische Preiskalkulation erstellen und argumentieren,
+- – eine branchenspezifische Preiskalkulation erstellen und argumentieren,
 
-- - Maßnahmen der Personalentwicklung recherchieren und beschreiben.
+- – Maßnahmen der Personalentwicklung recherchieren und beschreiben.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -744,11 +752,11 @@ Businessplan. Kosten. Preiskalkulation. Personalentwicklung.
 
 Die Schülerinnen und Schüler können
 
-- - volkswirtschaftliche Auswirkungen ihres Konsumverhaltens analysieren und darstellen,
+- – volkswirtschaftliche Auswirkungen ihres Konsumverhaltens analysieren und darstellen,
 
-- - anhand von Medienberichten grundlegende Mechanismen der Volkswirtschaft und Wirtschaftspolitik erklären,
+- – anhand von Medienberichten grundlegende Mechanismen der Volkswirtschaft und Wirtschaftspolitik erklären,
 
-- - Möglichkeiten, die der europäische Wirtschaftsraum und der europäische Arbeitsmarkt bieten, recherchieren und aufzeigen.
+- – Möglichkeiten, die der europäische Wirtschaftsraum und der europäische Arbeitsmarkt bieten, recherchieren und aufzeigen.
 
 ### Lehrstoff:
 
@@ -774,23 +782,23 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 Die Schülerinnen und Schüler
 
-- - können berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+- – können berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- - können berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards nennen und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
+- – können berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards nennen und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
 
-- - können Elektroinstallationsmaterialien benennen und auswählen,
+- – können Elektroinstallationsmaterialien benennen und auswählen,
 
-- - können Aufbau, Funktion und Verhalten von elektrischen passiven Bauteilen beschreiben,
+- – können Aufbau, Funktion und Verhalten von elektrischen passiven Bauteilen beschreiben,
 
-- - können Grundverknüpfungen der Digitaltechnik beschreiben sowie Schaltungen entwickeln und vereinfachen,
+- – können Grundverknüpfungen der Digitaltechnik beschreiben sowie Schaltungen entwickeln und vereinfachen,
 
-- - können elektrische, pneumatische, elektropneumatische, hydraulische und elektro-hydraulische Steuerelemente sowie Steuerungen beschreiben und geeignete Einsatzgebiete für diese in Abhängigkeit ihrer Eigenschaften aufzeigen und begründen,
+- – können elektrische, pneumatische, elektropneumatische, hydraulische und elektro-hydraulische Steuerelemente sowie Steuerungen beschreiben und geeignete Einsatzgebiete für diese in Abhängigkeit ihrer Eigenschaften aufzeigen und begründen,
 
-- - können berufsspezifische Werk- und Hilfsstoffe sowie Maschinenelemente nach deren Arten, Eigenschaften und Normung einteilen, eine produktbezogene Auswahl unter Einbeziehung technologischer, wirtschaftlicher und ökologischer Gesichtspunkte treffen und begründen sowie die vorschriftsmäßige Anwendung und Entsorgung von Werk- und Hilfsstoffen darlegen,
+- – können berufsspezifische Werk- und Hilfsstoffe sowie Maschinenelemente nach deren Arten, Eigenschaften und Normung einteilen, eine produktbezogene Auswahl unter Einbeziehung technologischer, wirtschaftlicher und ökologischer Gesichtspunkte treffen und begründen sowie die vorschriftsmäßige Anwendung und Entsorgung von Werk- und Hilfsstoffen darlegen,
 
-- - kennen berufseinschlägige Fertigungstechniken und können deren Anwendung erklären sowie eine auftragsbezogene Auswahl treffen,
+- – kennen berufseinschlägige Fertigungstechniken und können deren Anwendung erklären sowie eine auftragsbezogene Auswahl treffen,
 
-- - können berufsspezifische Methoden des Oberflächenschutzes und der Korrosionsverhinderung erklären und deren Anwendung begründen.
+- – können berufsspezifische Methoden des Oberflächenschutzes und der Korrosionsverhinderung erklären und deren Anwendung begründen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -810,23 +818,23 @@ Zusätzliche Spezifikationen für das Hauptmodul Automatisierungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+- – berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- - berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
+- – berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
 
-- - Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
+- – Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
 
-- - Aufbau und Funktion elektrischer Maschinen und Geräte beschreiben,
+- – Aufbau und Funktion elektrischer Maschinen und Geräte beschreiben,
 
-- - Funktion und Aufbau unterschiedlicher Aktoren von Automatisierungssystemen beschreiben und diese anwendungsbezogen auswählen,
+- – Funktion und Aufbau unterschiedlicher Aktoren von Automatisierungssystemen beschreiben und diese anwendungsbezogen auswählen,
 
-- - den Aufbau sowie verschiedene Funktionsbausteine von speicherprogrammierbaren Steuerungen erklären,
+- – den Aufbau sowie verschiedene Funktionsbausteine von speicherprogrammierbaren Steuerungen erklären,
 
-- - Funktion und Aufbau von unterschiedlichen Sensoren beschreiben und diese anwendungsbezogen auswählen,
+- – Funktion und Aufbau von unterschiedlichen Sensoren beschreiben und diese anwendungsbezogen auswählen,
 
-- - berufsspezifische Regelungstechniken erklären und anwendungsbezogen auswählen,
+- – berufsspezifische Regelungstechniken erklären und anwendungsbezogen auswählen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -846,25 +854,25 @@ Zusätzliche Spezifikationen für das Hauptmodul Elektromaschinentechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+- – berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- - berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
+- – berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
 
-- - Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
+- – Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
 
-- - Aufbau und Funktion elektrischer Maschinen und Geräte beschreiben,
+- – Aufbau und Funktion elektrischer Maschinen und Geräte beschreiben,
 
-- - unterschiedliche Wicklungsarten beschreiben und berufsspezifischen Anwendungen zuordnen,
+- – unterschiedliche Wicklungsarten beschreiben und berufsspezifischen Anwendungen zuordnen,
 
-- - Werk- und Hilfsstoffe einteilen und anwendungsspezifisch auswählen,
+- – Werk- und Hilfsstoffe einteilen und anwendungsspezifisch auswählen,
 
-- - den Aufbau und die Funktionsbausteine von speicherprogrammierbaren Steuerungen beschreiben und diese für entsprechende Anwendungen auswählen,
+- – den Aufbau und die Funktionsbausteine von speicherprogrammierbaren Steuerungen beschreiben und diese für entsprechende Anwendungen auswählen,
 
-- - den Aufbau und die Funktion von unterschiedlichen Sensoren für elektrische Maschinen erklären und diese einsatzbezogen auswählen,
+- – den Aufbau und die Funktion von unterschiedlichen Sensoren für elektrische Maschinen erklären und diese einsatzbezogen auswählen,
 
-- - den Aufbau und die Funktion unterschiedlicher Aktoren und Antriebssysteme beschreiben und diese anwendungsbezogen auswählen,
+- – den Aufbau und die Funktion unterschiedlicher Aktoren und Antriebssysteme beschreiben und diese anwendungsbezogen auswählen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -884,35 +892,35 @@ Zusätzliche Spezifikationen für das Hauptmodul Fertigungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+- – berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- - berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
+- – berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
 
-- - Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
+- – Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
 
-- - geeignete Einsatzgebiete für Werkstücke und Bauteile in Abhängigkeit ihrer Eigenschaften angeben und begründen sowie auf Werkstücke und Bauteile einwirkende mechanische Beanspruchungen aufzeigen,
+- – geeignete Einsatzgebiete für Werkstücke und Bauteile in Abhängigkeit ihrer Eigenschaften angeben und begründen sowie auf Werkstücke und Bauteile einwirkende mechanische Beanspruchungen aufzeigen,
 
-- - Komponenten der Fluidtechnik beschreiben und in Abhängigkeit ihrer Eigenschaften geeigneten Einsatzgebieten zuordnen,
+- – Komponenten der Fluidtechnik beschreiben und in Abhängigkeit ihrer Eigenschaften geeigneten Einsatzgebieten zuordnen,
 
-- - Merkmale elektrischer Maschinen beschreiben,
+- – Merkmale elektrischer Maschinen beschreiben,
 
-- - berufsspezifische Zerspanungstechniken beschreiben und anwendungsspezifisch auswählen,
+- – berufsspezifische Zerspanungstechniken beschreiben und anwendungsspezifisch auswählen,
 
-- - den Zweck von Normen, Passungen und Toleranzen erklären und deren berufsspezifischen Einsatz darlegen,
+- – den Zweck von Normen, Passungen und Toleranzen erklären und deren berufsspezifischen Einsatz darlegen,
 
-- - Grundzüge von betrieblichen Qualitätssicherungssystemen erklären,
+- – Grundzüge von betrieblichen Qualitätssicherungssystemen erklären,
 
-- - Abläufe und Funktionsschemata der Fertigungstechnik beschreiben,
+- – Abläufe und Funktionsschemata der Fertigungstechnik beschreiben,
 
-- - den Aufbau und verschiedene Funktionsbausteine von speicherprogrammierbaren Steuerungen darlegen sowie geeignete Einsatzgebiete für diese in Abhängigkeit ihrer Eigenschaften aufzeigen und begründen,
+- – den Aufbau und verschiedene Funktionsbausteine von speicherprogrammierbaren Steuerungen darlegen sowie geeignete Einsatzgebiete für diese in Abhängigkeit ihrer Eigenschaften aufzeigen und begründen,
 
-- - Funktion und Aufbau von Sensoren für die Fertigungstechnik darstellen und diese anwendungsbezogen auswählen,
+- – Funktion und Aufbau von Sensoren für die Fertigungstechnik darstellen und diese anwendungsbezogen auswählen,
 
-- - elektronische, pneumatische und hydraulische Steuerelemente sowie Steuerungen beschreiben und geeignete Einsatzgebiete für diese in Abhängigkeit ihrer Eigenschaften aufzeigen und begründen,
+- – elektronische, pneumatische und hydraulische Steuerelemente sowie Steuerungen beschreiben und geeignete Einsatzgebiete für diese in Abhängigkeit ihrer Eigenschaften aufzeigen und begründen,
 
-- - CNC-Fertigungstechniken erklären und geeigneten Einsatzgebieten zuordnen,
+- – CNC-Fertigungstechniken erklären und geeigneten Einsatzgebieten zuordnen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -932,21 +940,21 @@ Zusätzliche Spezifikationen für das Hauptmodul IT-, Digitalsystem- und Netzwer
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+- – berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- - berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
+- – berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
 
-- - Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
+- – Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
 
-- - Komponenten von analogen und digitalen Kommunikationssystemen beschreiben und einsatzbezogen auswählen,
+- – Komponenten von analogen und digitalen Kommunikationssystemen beschreiben und einsatzbezogen auswählen,
 
-- - Aufbau und Funktion von Anlagen der IT-, Digitalsystem- und Netzwerktechnik darstellen sowie Client-Server-Systeme und Mikrocomputersysteme beschreiben,
+- – Aufbau und Funktion von Anlagen der IT-, Digitalsystem- und Netzwerktechnik darstellen sowie Client-Server-Systeme und Mikrocomputersysteme beschreiben,
 
-- - berufseinschlägige Qualitätssicherungsmaßnahmen darlegen sowie Reklamationen analysieren und Lösungsvorschläge erarbeiten,
+- – berufseinschlägige Qualitätssicherungsmaßnahmen darlegen sowie Reklamationen analysieren und Lösungsvorschläge erarbeiten,
 
-- - unterschiedliche Kommunikationsgeräte der IT-Technik einsatzbezogen auswählen,
+- – unterschiedliche Kommunikationsgeräte der IT-Technik einsatzbezogen auswählen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -966,23 +974,23 @@ Zusätzliche Spezifikationen für das Hauptmodul Alternative Antriebstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+- – berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- - berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
+- – berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
 
-- - Sicherheitskonzepte für Hochvoltsysteme und alternative Antriebssysteme beschreiben,
+- – Sicherheitskonzepte für Hochvoltsysteme und alternative Antriebssysteme beschreiben,
 
-- - Aufbau und Funktion von unterschiedlichen Sensoren darstellen und diese geeigneten Anwendungsbereichen zuordnen,
+- – Aufbau und Funktion von unterschiedlichen Sensoren darstellen und diese geeigneten Anwendungsbereichen zuordnen,
 
-- - Aufbau und Funktion von Fluidsystemen beschreiben sowie eine anwendungsspezifische Auswahl benötigter Komponenten treffen und begründen,
+- – Aufbau und Funktion von Fluidsystemen beschreiben sowie eine anwendungsspezifische Auswahl benötigter Komponenten treffen und begründen,
 
-- - Aufbau und Funktion von elektrischen und elektronischen Steuerungs- und Regeleinrichtungen erläutern sowie benötigte Komponenten auswählen und die Auswahl argumentieren,
+- – Aufbau und Funktion von elektrischen und elektronischen Steuerungs- und Regeleinrichtungen erläutern sowie benötigte Komponenten auswählen und die Auswahl argumentieren,
 
-- - Aufbau und Funktion elektrischer Maschinen und Geräte darstellen,
+- – Aufbau und Funktion elektrischer Maschinen und Geräte darstellen,
 
-- - Funktion, Aufbau und Eigenschaften von Energieversorgungs-, Energiespeicher- und Antriebssystemen beschreiben,
+- – Funktion, Aufbau und Eigenschaften von Energieversorgungs-, Energiespeicher- und Antriebssystemen beschreiben,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1002,21 +1010,21 @@ Zusätzliche Spezifikationen für das Hauptmodul Medizingerätetechnik:
 
 Die Schülerinnen und Schüler
 
-- - können berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+- – können berufseinschlägige Sicherheitsvorschriften nennen und beschreiben sowie Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- - können berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
+- – können berufseinschlägige Umwelt-, Hygiene- und Qualitätsstandards erklären und sind in der Lage, Maßnahmen für den Umgang mit Abfällen und wiederverwertbaren Materialien aufzuzeigen,
 
-- - können Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
+- – können Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
 
-- - können Bestimmungen des Medizintechnikgesetzes, berufsspezifische Hygiene- und Sicherheitsvorschriften sowie damit verbundene Qualitätssicherungsmaßnahmen nennen und erklären,
+- – können Bestimmungen des Medizintechnikgesetzes, berufsspezifische Hygiene- und Sicherheitsvorschriften sowie damit verbundene Qualitätssicherungsmaßnahmen nennen und erklären,
 
-- - können Aufbau, Funktionsweise sowie systemrelevante Funktionsbausteine von medizinisch-technischen Geräten und Systemen unter Berücksichtigung einschlägiger Gesetze, Vorschriften und Normen beschreiben sowie deren Einsatzbereiche aufzeigen,
+- – können Aufbau, Funktionsweise sowie systemrelevante Funktionsbausteine von medizinisch-technischen Geräten und Systemen unter Berücksichtigung einschlägiger Gesetze, Vorschriften und Normen beschreiben sowie deren Einsatzbereiche aufzeigen,
 
-- - können Funktion und Aufbau von unterschiedlichen Sensoren darstellen und diese anwendungsbezogen auswählen,
+- – können Funktion und Aufbau von unterschiedlichen Sensoren darstellen und diese anwendungsbezogen auswählen,
 
-- - kennen anatomische und physiologische Grundlagen des menschlichen Körpers und können Wechselwirkungen mit medizinischen Geräten beschreiben,
+- – kennen anatomische und physiologische Grundlagen des menschlichen Körpers und können Wechselwirkungen mit medizinischen Geräten beschreiben,
 
-- - können projektspezifische Arbeitsaufträge durchführen.
+- – können projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1036,11 +1044,11 @@ Zusätzliche Spezifikationen für das Spezialmodul Robotik:
 
 Die Schülerinnen und Schüler können
 
-- - Arten und Anwendungsbereiche von Anlagen und Anlagenteilen der Robotertechnik nennen sowie deren Aufbau und Funktion beschreiben,
+- – Arten und Anwendungsbereiche von Anlagen und Anlagenteilen der Robotertechnik nennen sowie deren Aufbau und Funktion beschreiben,
 
-- - Funktion und Betriebsverhalten von Bauteilen und Geräten der Robotertechnik erklären sowie eine einsatzbezogene Auswahl treffen und begründen,
+- – Funktion und Betriebsverhalten von Bauteilen und Geräten der Robotertechnik erklären sowie eine einsatzbezogene Auswahl treffen und begründen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1060,11 +1068,11 @@ Zusätzliche Spezifikationen für das Spezialmodul SPS-Technik:
 
 Die Schülerinnen und Schüler können
 
-- - Arten und Anwendungsbereiche von Anlagen und Anlagenteilen der SPS-Technik nennen sowie deren Aufbau und Funktion beschreiben,
+- – Arten und Anwendungsbereiche von Anlagen und Anlagenteilen der SPS-Technik nennen sowie deren Aufbau und Funktion beschreiben,
 
-- - Funktion und Betriebsverhalten von Bauteilen und Geräten der SPS-Technik erklären sowie eine einsatzbezogene Auswahl treffen und begründen,
+- – Funktion und Betriebsverhalten von Bauteilen und Geräten der SPS-Technik erklären sowie eine einsatzbezogene Auswahl treffen und begründen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1076,6 +1084,52 @@ Speicherprogrammierbare Steuerungen. Projektspezifische Arbeitsaufträge.
 
 Speicherprogrammierbare Steuerungen.
 
+Zusätzliche Spezifikationen für das Spezialmodul Additive Fertigung (Additive Manufacturing AM):
+
+### Kompetenzbereich Systeme und Verfahren der Additiven Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Verfahren der additiven Fertigung nennen und beschreiben, deren Vor- und Nachteile diskutieren sowie eine einsatzbezogene Auswahl treffen und begründen,
+
+- – Funktion, Aufbau und Bedienung von Maschinen und Anlagen aus dem Bereich der additiven Fertigung erklären sowie Wartungs- und Instandhaltungserfordernisse von Systemen der additiven Fertigung aufzeigen,
+
+- – projektspezifische Arbeitsaufträge durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Verfahren der additiven Fertigung. Maschinen und Anlagen. Projektspezifische Arbeitsaufträge.
+
+### Lehrstoff der Vertiefung:
+
+Verfahren der additiven Fertigung.
+
+Zusätzliche Spezifikationen für das Spezialmodul Digitale Fertigungstechnik
+
+### Kompetenzbereich Systeme und Verfahren der Digitalen Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Grundlagen der digitalen Fertigung sowie aktueller Qualitätsmanagementsysteme fachgerecht erklären und deren Einsatz argumentieren,
+
+- – projektspezifische Arbeitsaufträge durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Digitale Fertigung. Projektspezifische Arbeitsaufträge.
+
+### Lehrstoff der Vertiefung:
+
+Digitale Fertigung.
+
 ### ANGEWANDTE MATHEMATIK
 
 ### Kompetenzbereich Mechatronische Größen und Systeme
@@ -1084,17 +1138,17 @@ Speicherprogrammierbare Steuerungen.
 
 Die Schülerinnen und Schüler können
 
-- - Berechnungen zu elektrischen Grundschaltungen durchführen sowie diese dimensionieren,
+- – Berechnungen zu elektrischen Grundschaltungen durchführen sowie diese dimensionieren,
 
-- - Berechnungen aus den Bereichen der Gleich- und Wechselstromtechnik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen aus den Bereichen der Gleich- und Wechselstromtechnik durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zur Digitaltechnik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zur Digitaltechnik durchführen und die Ergebnisse interpretieren,
 
-- - werkstoffspezifische Berechnungen durchführen und Maschinenelemente dimensionieren,
+- – werkstoffspezifische Berechnungen durchführen und Maschinenelemente dimensionieren,
 
-- - geometrische und trigonometrische Berechnungen aus dem Bereich der Mechanik durchführen und die Ergebnisse interpretieren,
+- – geometrische und trigonometrische Berechnungen aus dem Bereich der Mechanik durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zur Mechanik und Kinematik durchführen.
+- – Berechnungen zur Mechanik und Kinematik durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1114,15 +1168,15 @@ Zusätzliche Spezifikationen für das Hauptmodul Automatisierungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufsspezifische Berechnungen unter Berücksichtigung von Kriterien für die Leitungsdimensionierung durchführen und die Ergebnisse interpretieren,
+- – berufsspezifische Berechnungen unter Berücksichtigung von Kriterien für die Leitungsdimensionierung durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zu Drehstromsystemen sowie zur Elektronik und Leistungselektronik durchführen,
+- – Berechnungen zu Drehstromsystemen sowie zur Elektronik und Leistungselektronik durchführen,
 
-- - Berechnungen zu elektrischen Maschinen und Geräten durchführen,
+- – Berechnungen zu elektrischen Maschinen und Geräten durchführen,
 
-- - Berechnungen zu mechanischen Beanspruchungen sowie zur Hydraulik und Pneumatik durchführen,
+- – Berechnungen zu mechanischen Beanspruchungen sowie zur Hydraulik und Pneumatik durchführen,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1142,15 +1196,15 @@ Zusätzliche Spezifikationen für das Hauptmodul Elektromaschinentechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufsspezifische Berechnungen unter Berücksichtigung von Kriterien für die Leitungsdimensionierung durchführen und die Ergebnisse interpretieren,
+- – berufsspezifische Berechnungen unter Berücksichtigung von Kriterien für die Leitungsdimensionierung durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zu Drehstromsystemen sowie zur Elektronik und Leistungselektronik durchführen,
+- – Berechnungen zu Drehstromsystemen sowie zur Elektronik und Leistungselektronik durchführen,
 
-- - Berechnungen zu elektrischen Maschinen und Geräten durchführen,
+- – Berechnungen zu elektrischen Maschinen und Geräten durchführen,
 
-- - Berechnungen zu mechanischen Beanspruchungen sowie zur Hydraulik und Pneumatik durchführen,
+- – Berechnungen zu mechanischen Beanspruchungen sowie zur Hydraulik und Pneumatik durchführen,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1170,19 +1224,19 @@ Zusätzliche Spezifikationen für das Hauptmodul Fertigungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Berechnungen zu mechanischen Beanspruchungen von Werkstücken und Bauteilen durchführen sowie die Ergebnisse interpretieren,
+- – Berechnungen zu mechanischen Beanspruchungen von Werkstücken und Bauteilen durchführen sowie die Ergebnisse interpretieren,
 
-- - Berechnungen zur Fluidtechnik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zur Fluidtechnik durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zu Drehstromsystemen durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zu Drehstromsystemen durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zu elektrischen Maschinen und Geräten durchführen sowie die Ergebnisse interpretieren,
+- – Berechnungen zu elektrischen Maschinen und Geräten durchführen sowie die Ergebnisse interpretieren,
 
-- - Berechnungen zu berufsspezifischen Zerspanungstechniken durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zu berufsspezifischen Zerspanungstechniken durchführen und die Ergebnisse interpretieren,
 
-- - Toleranzen sowie Passungen für zu fertigende Werkstücke unter Verwendung von Tabellen bestimmen und die dazugehörigen Abmaße berechnen,
+- – Toleranzen sowie Passungen für zu fertigende Werkstücke unter Verwendung von Tabellen bestimmen und die dazugehörigen Abmaße berechnen,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1196,25 +1250,25 @@ Festigkeitslehre. Zerspanungstechnik.
 
 Zusätzliche Spezifikationen für das Hauptmodul IT-, Digitalsystem- und Netzwerktechnik:
 
-### Kompetenzbereich EDV und Telekommunikationssysteme
+### Kompetenzbereich EDV und Telekommunikation
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- - Berechnungen zur Netzwerktechnik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zur Netzwerktechnik durchführen und die Ergebnisse interpretieren,
 
-- - berufseinschlägige Leitungsberechnungen durchführen,
+- – berufseinschlägige Leitungsberechnungen durchführen,
 
-- - Berechnungen zu Spannungs- und Stromversorgungssystemen durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zu Spannungs- und Stromversorgungssystemen durchführen und die Ergebnisse interpretieren,
 
-- - berufseinschlägige Berechnungen zu analogen und digitalen Komponenten durchführen und die Ergebnisse interpretieren,
+- – berufseinschlägige Berechnungen zu analogen und digitalen Komponenten durchführen und die Ergebnisse interpretieren,
 
-- - Umrechnungen zwischen berufsrelevanten Zahlensystemen durchführen und mit Zahlen aus berufsrelevanten Zahlensystemen rechnen,
+- – Umrechnungen zwischen berufsrelevanten Zahlensystemen durchführen und mit Zahlen aus berufsrelevanten Zahlensystemen rechnen,
 
-- - Berechnungen zu Halbleiterbauelementen der Elektronik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zu Halbleiterbauelementen der Elektronik durchführen und die Ergebnisse interpretieren,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1234,13 +1288,13 @@ Zusätzliche Spezifikationen für das Hauptmodul Alternative Antriebstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Berechnungen zu Bauelementen der Elektronik und Leistungselektronik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zu Bauelementen der Elektronik und Leistungselektronik durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zu Drehstromsystemen durchführen,
+- – Berechnungen zu Drehstromsystemen durchführen,
 
-- - Berechnungen zu elektrischen Maschinen und Geräten durchführen sowie Zuleitungen fachgerecht dimensionieren,
+- – Berechnungen zu elektrischen Maschinen und Geräten durchführen sowie Zuleitungen fachgerecht dimensionieren,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1260,15 +1314,15 @@ Zusätzliche Spezifikationen für das Hauptmodul Medizingerätetechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Berechnungen zu medizinisch-technischen Geräten durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zu medizinisch-technischen Geräten durchführen und die Ergebnisse interpretieren,
 
-- - Berechnungen zu mechanischen Beanspruchungen sowie zur Fluidtechnik durchführen,
+- – Berechnungen zu mechanischen Beanspruchungen sowie zur Fluidtechnik durchführen,
 
-- - Berechnungen zu Akkumulatoren durchführen und die Ergebnisse auf Plausibilität überprüfen,
+- – Berechnungen zu Akkumulatoren durchführen und die Ergebnisse auf Plausibilität überprüfen,
 
-- - Berechnungen zu Bauelementen der Elektronik durchführen,
+- – Berechnungen zu Bauelementen der Elektronik durchführen,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1288,9 +1342,9 @@ Zusätzliche Spezifikationen für das Spezialmodul Robotik:
 
 Die Schülerinnen und Schüler können
 
-- - Berechnungen zur Robotik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zur Robotik durchführen und die Ergebnisse interpretieren,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1310,9 +1364,9 @@ Zusätzliche Spezifikationen für das Spezialmodul SPS-Technik:
 
 Die Schülerinnen und Schüler können
 
-- - Berechnungen zur SPS-Technik durchführen und die Ergebnisse interpretieren,
+- – Berechnungen zur SPS-Technik durchführen und die Ergebnisse interpretieren,
 
-- - projektspezifische Berechnungen durchführen.
+- – projektspezifische Berechnungen durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1323,6 +1377,50 @@ SPS-Technik. Projektspezifische Berechnungen.
 ### Lehrstoff der Vertiefung:
 
 SPS-Technik.
+
+Zusätzliche Spezifikationen für das Spezialmodul Additive Fertigung (Additive Manufacturing AM):
+
+### Kompetenzbereich Systeme und Verfahren der Additiven Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Berechnungen im Zusammenhang mit der additiven Fertigung durchführen und die Ergebnisse interpretieren,
+
+- – projektspezifische Berechnungen durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Additive Fertigung. Projektspezifische Berechnungen.
+
+### Lehrstoff der Vertiefung:
+
+Additive Fertigung.
+
+Zusätzliche Spezifikationen für das Spezialmodul Digitale Fertigungstechnik
+
+### Kompetenzbereich Systeme und Verfahren der Digitalen Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – berufsspezifische Berechnungen zur digitalen Fertigung durchführen,
+
+- – projektspezifische Berechnungen durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Digitale Fertigung. Projektspezifische Berechnungen.
+
+### Lehrstoff der Vertiefung:
+
+Digitale Fertigung.
 
 ### Schularbeiten:
 
@@ -1342,15 +1440,15 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 Die Schülerinnen und Schüler können
 
-- - Wirkungen des elektrischen Stromes und die damit verbundenen Gefahren erklären sowie geeignete Sicherheitsmaßnahmen vorschlagen und begründen,
+- – Wirkungen des elektrischen Stromes und die damit verbundenen Gefahren erklären sowie geeignete Sicherheitsmaßnahmen vorschlagen und begründen,
 
-- - die Arten der Spannungserzeugung nennen und beschreiben,
+- – die Arten der Spannungserzeugung nennen und beschreiben,
 
-- - Gesetzmäßigkeiten in Gleich-, Wechsel- und Drehstromkreisen aufzeigen sowie entsprechende Kenngrößen interpretieren,
+- – Gesetzmäßigkeiten in Gleich-, Wechsel- und Drehstromkreisen aufzeigen sowie entsprechende Kenngrößen interpretieren,
 
-- - Gesetzmäßigkeiten des elektrischen und magnetischen Feldes erklären,
+- – Gesetzmäßigkeiten des elektrischen und magnetischen Feldes erklären,
 
-- - das Verhalten von elektrischen und elektronischen Bauteilen sowie deren physikalische Eigenschaften beschreiben.
+- – das Verhalten von elektrischen und elektronischen Bauteilen sowie deren physikalische Eigenschaften beschreiben.
 
 ### Lehrstoff:
 
@@ -1364,11 +1462,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Automatisierungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
+- – die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
 
-- - Bauelemente der Elektronik und Leistungselektronik erklären und für Schaltungen auswählen,
+- – Bauelemente der Elektronik und Leistungselektronik erklären und für Schaltungen auswählen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1382,11 +1480,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Elektromaschinentechnik:
 
 Die Schülerinnen und Schüler können
 
-- - die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
+- – die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
 
-- - Bauelemente der Elektronik und Leistungselektronik erklären und für Schaltungen auswählen,
+- – Bauelemente der Elektronik und Leistungselektronik erklären und für Schaltungen auswählen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1400,11 +1498,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Fertigungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
+- – Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevante Sicherheitsvorschriften beschreiben,
 
-- - die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
+- – die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1418,13 +1516,13 @@ Zusätzliche Spezifikationen für das Hauptmodul IT-, Digitalsystem- und Netzwer
 
 Die Schülerinnen und Schüler können
 
-- - Eigenschaften von unterschiedlichen Leitungsarten sowie Aufbau und Funktion von unterschiedlichen Spannungs- und Stromversorgungssystemen beschreiben,
+- – Eigenschaften von unterschiedlichen Leitungsarten sowie Aufbau und Funktion von unterschiedlichen Spannungs- und Stromversorgungssystemen beschreiben,
 
-- - die Funktion von analogen und digitalen Komponenten erklären,
+- – die Funktion von analogen und digitalen Komponenten erklären,
 
-- - Halbleiterbauelemente der Elektronik erklären und für Schaltungen auswählen,
+- – Halbleiterbauelemente der Elektronik erklären und für Schaltungen auswählen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1438,11 +1536,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Alternative Antriebstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Bauelemente der Elektronik und Leistungselektronik erklären und für Schaltungen auswählen,
+- – Bauelemente der Elektronik und Leistungselektronik erklären und für Schaltungen auswählen,
 
-- - die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
+- – die Entstehung der Dreiphasenwechselspannung erklären, Verkettungsmöglichkeiten in Drehstromsystemen gegenüberstellen und Unterschiede zwischen diesen aufzeigen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1456,11 +1554,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Medizingerätetechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Akkumulatoren einsatzbezogen auswählen sowie deren fachgerechte Handhabung beschreiben,
+- – Akkumulatoren einsatzbezogen auswählen sowie deren fachgerechte Handhabung beschreiben,
 
-- - Bauelemente der Elektronik erklären und für Schaltungen auswählen,
+- – Bauelemente der Elektronik erklären und für Schaltungen auswählen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1474,11 +1572,11 @@ Zusätzliche Spezifikationen für das Spezialmodul Robotik:
 
 Die Schülerinnen und Schüler können
 
-- - Programme für Roboter erstellen sowie deren Funktionen beschreiben,
+- – Programme für Roboter erstellen sowie deren Funktionen beschreiben,
 
-- - Optimierungen an Programmen vornehmen, Vorgangsweisen und deren Auswirkungen beschreiben und interpretieren,
+- – Optimierungen an Programmen vornehmen, Vorgangsweisen und deren Auswirkungen beschreiben und interpretieren,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1492,15 +1590,39 @@ Zusätzliche Spezifikationen für das Spezialmodul SPS-Technik:
 
 Die Schülerinnen und Schüler können
 
-- - Programme für speicherprogrammierbare Steuerungen erstellen und deren Funktion beschreiben,
+- – Programme für speicherprogrammierbare Steuerungen erstellen und deren Funktion beschreiben,
 
-- - Optimierungen an Programmen vornehmen, Vorgangsweisen und deren Auswirkungen beschreiben und interpretieren,
+- – Optimierungen an Programmen vornehmen, Vorgangsweisen und deren Auswirkungen beschreiben und interpretieren,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
 SPS-Programmierung. Projektspezifische Arbeitsaufträge.
+
+Zusätzliche Spezifikationen für das Spezialmodul Additive Fertigung (Additive Manufacturing AM):
+
+### Kompetenzbereich Systeme und Verfahren der Additiven Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können projektspezifische Arbeitsaufträge durchführen.
+
+### Lehrstoff:
+
+Projektspezifische Arbeitsaufträge.
+
+Zusätzliche Spezifikationen für das Spezialmodul Digitale Fertigungstechnik:
+
+### Kompetenzbereich Systeme und Verfahren der Digitalen Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können projektspezifische Arbeitsaufträge durchführen.
+
+### Lehrstoff:
+
+Projektspezifische Arbeitsaufträge.
 
 ### TECHNISCHE DOKUMENTATION
 
@@ -1510,9 +1632,9 @@ SPS-Programmierung. Projektspezifische Arbeitsaufträge.
 
 Die Schülerinnen und Schüler können
 
-- - Schaltpläne lesen sowie diese unter Verwendung normgerechter Schaltzeichen skizzieren, zeichnen und erklären,
+- – Schaltpläne lesen sowie diese unter Verwendung normgerechter Schaltzeichen skizzieren, zeichnen und erklären,
 
-- - normgerechte maschinenbautechnische Zeichnungen lesen, skizzieren, erstellen und erklären.
+- – normgerechte maschinenbautechnische Zeichnungen lesen, skizzieren, erstellen und erklären.
 
 ### Lehrstoff:
 
@@ -1526,9 +1648,9 @@ Zusätzliche Spezifikationen für das Hauptmodul Automatisierungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Pläne aus dem Bereich der Automatisierungstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der Automatisierungstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1542,15 +1664,15 @@ Zusätzliche Spezifikationen für das Hauptmodul Elektromaschinentechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Pläne aus dem Bereich der Elektromaschinentechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der Elektromaschinentechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - Kennlinien von elektronischen und leistungselektronischen Bauteilen aufnehmen und interpretieren,
+- – Kennlinien von elektronischen und leistungselektronischen Bauteilen aufnehmen und interpretieren,
 
-- - unterschiedliche Wicklungsarten erklären sowie diese normgerecht skizzieren und zeichnen,
+- – unterschiedliche Wicklungsarten erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - Pläne aus dem Bereich der Antriebstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der Antriebstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1564,13 +1686,13 @@ Zusätzliche Spezifikationen für das Hauptmodul Fertigungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Skizzen und technische Zeichnungen zur Fluidtechnik anfertigen,
+- – Skizzen und technische Zeichnungen zur Fluidtechnik anfertigen,
 
-- - Funktionsschemata der Fertigungstechnik skizzieren und anwendungsbezogen darstellen,
+- – Funktionsschemata der Fertigungstechnik skizzieren und anwendungsbezogen darstellen,
 
-- - normgerechte fertigungstechnische Zeichnungen lesen, skizzieren, zeichnen und erklären,
+- – normgerechte fertigungstechnische Zeichnungen lesen, skizzieren, zeichnen und erklären,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1584,11 +1706,11 @@ Zusätzliche Spezifikationen für das Hauptmodul IT-, Digitalsystem- und Netzwer
 
 Die Schülerinnen und Schüler können
 
-- - berufsspezifische Dokumentationen zu Anlagen der IT-, Digitalsystem- und Netzwerktechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – berufsspezifische Dokumentationen zu Anlagen der IT-, Digitalsystem- und Netzwerktechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - Pläne aus dem Bereich der EDV-Systemtechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der IT-, Digitalsystem- und Netzwerktechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1602,13 +1724,13 @@ Zusätzliche Spezifikationen für das Hauptmodul Alternative Antriebstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Pläne aus dem Bereich der Fluidtechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der Fluidtechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - Pläne aus dem Bereich der Steuerungs- und Regelungstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der Steuerungs- und Regelungstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - Pläne aus dem Bereich der alternativen Antriebstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der alternativen Antriebstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1622,9 +1744,9 @@ Zusätzliche Spezifikationen für das Hauptmodul Medizingerätetechnik:
 
 Die Schülerinnen und Schüler können
 
-- - Pläne aus dem Bereich der Medizingerätetechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+- – Pläne aus dem Bereich der Medizingerätetechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1642,6 +1764,38 @@ Die Schülerinnen und Schüler können projektspezifische Arbeitsaufträge durch
 
 Projektspezifische Arbeitsaufträge.
 
+Zusätzliche Spezifikationen für das Spezialmodul Additive Fertigung (Additive Manufacturing AM):
+
+### Kompetenzbereich Systeme und Verfahren der Additiven Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Konstruktionen erstellen und optimieren sowie additive Fertigungsprozesse unter Einsatz einschlägiger Software vorbereiten,
+
+- – projektspezifische Arbeitsaufträge durchführen.
+
+### Lehrstoff:
+
+Konstruktionen. Vorbereitung von Fertigungsprozessen. Projektspezifische Arbeitsaufträge.
+
+Zusätzliche Spezifikationen für das Spezialmodul Digitale Fertigungstechnik:
+
+### Kompetenzbereich Systeme und Verfahren der Digitalen Fertigung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Zeichnungen für die digitale Fertigung anfertigen,
+
+- – projektspezifische Arbeitsaufträge durchführen.
+
+### Lehrstoff:
+
+Technische Zeichnungen. Projektspezifische Arbeitsaufträge.
+
 ### MECHATRONISCHES LABOR
 
 ### Kompetenzbereich Mechatronische Größen und Systeme
@@ -1650,21 +1804,21 @@ Projektspezifische Arbeitsaufträge.
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
+- – berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
 
-- - die Gefahren und Wirkungen des elektrischen Stromes beschreiben und geeignete Sicherheitsregeln anwenden,
+- – die Gefahren und Wirkungen des elektrischen Stromes beschreiben und geeignete Sicherheitsregeln anwenden,
 
-- - Stromkreise anhand von Plänen und unter Berücksichtigung sicherheitstechnischer Richtlinien aufbauen, deren Funktion überprüfen, Fehler beheben, Messungen durchführen sowie die Ergebnisse interpretieren und dokumentieren,
+- – Stromkreise anhand von Plänen und unter Berücksichtigung sicherheitstechnischer Richtlinien aufbauen, deren Funktion überprüfen, Fehler beheben, Messungen durchführen sowie die Ergebnisse interpretieren und dokumentieren,
 
-- - Versuche zum Elektromagnetismus durchführen sowie deren Ergebnisse dokumentieren und interpretieren,
+- – Versuche zum Elektromagnetismus durchführen sowie deren Ergebnisse dokumentieren und interpretieren,
 
-- - analoge und digitale Steuerungen aus Grundverknüpfungen aufbauen,
+- – analoge und digitale Steuerungen aus Grundverknüpfungen aufbauen,
 
-- - elektrische, pneumatische, elektropneumatische, hydraulische und elektro-hydraulische Steuerungen aufbauen, überprüfen und in Betrieb nehmen,
+- – elektrische, pneumatische, elektropneumatische, hydraulische und elektro-hydraulische Steuerungen aufbauen, überprüfen und in Betrieb nehmen,
 
-- - maschinenbautechnische Größen mit Hilfe geeigneter Geräte prüfen und messen sowie die Ergebnisse dokumentieren und interpretieren,
+- – maschinenbautechnische Größen mit Hilfe geeigneter Geräte prüfen und messen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Werkstücke konstruieren, manuell fertigen und diese mit Hilfe von CNC-Programmen simulieren.
+- – Werkstücke konstruieren, manuell fertigen und diese mit Hilfe von CNC-Programmen simulieren.
 
 ### Lehrstoff:
 
@@ -1678,23 +1832,23 @@ Zusätzliche Spezifikationen für das Hauptmodul Automatisierungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
+- – berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
 
-- - Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
+- – Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
 
-- - Messungen an Drehstromsystemen durchführen sowie deren Ergebnisse dokumentieren und interpretieren,
+- – Messungen an Drehstromsystemen durchführen sowie deren Ergebnisse dokumentieren und interpretieren,
 
-- - elektrische Maschinen und Geräte auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – elektrische Maschinen und Geräte auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Kennlinien von elektronischen Bauteilen aufnehmen und interpretieren,
+- – Kennlinien von elektronischen Bauteilen aufnehmen und interpretieren,
 
-- - Schaltungen aufbauen, Drücke und Durchflussmengen messen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Schaltungen aufbauen, Drücke und Durchflussmengen messen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - speicherprogrammierbare Steuerungen programmieren und in Betrieb nehmen,
+- – speicherprogrammierbare Steuerungen programmieren und in Betrieb nehmen,
 
-- - Messungen an Sensoren durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen an Sensoren durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1708,21 +1862,21 @@ Zusätzliche Spezifikationen für das Hauptmodul Elektromaschinentechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
+- – berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
 
-- - Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
+- – Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
 
-- - Messungen an Drehstromsystemen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen an Drehstromsystemen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - elektrische Maschinen und Geräte auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – elektrische Maschinen und Geräte auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Kennlinien von elektronischen und leistungselektronischen Bauteilen aufnehmen und interpretieren,
+- – Kennlinien von elektronischen und leistungselektronischen Bauteilen aufnehmen und interpretieren,
 
-- - speicherprogrammierbare Steuerungen programmieren und in Betrieb nehmen,
+- – speicherprogrammierbare Steuerungen programmieren und in Betrieb nehmen,
 
-- - Messungen an Sensoren durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen an Sensoren durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1736,31 +1890,31 @@ Zusätzliche Spezifikationen für das Hauptmodul Fertigungstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
+- – berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
 
-- - Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
+- – Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
 
-- - Messungen zu mechanischen Beanspruchungen von Werkstücken und Bauteilen durchführen, die Ergebnisse dokumentieren und interpretieren sowie erforderliche Maßnahmen ableiten,
+- – Messungen zu mechanischen Beanspruchungen von Werkstücken und Bauteilen durchführen, die Ergebnisse dokumentieren und interpretieren sowie erforderliche Maßnahmen ableiten,
 
-- - nichtelektrische Größen messen, Schaltungen aufbauen sowie die Ergebnisse dokumentieren und interpretieren,
+- – nichtelektrische Größen messen, Schaltungen aufbauen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Messungen an Drehstromsystemen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen an Drehstromsystemen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - elektrische Maschinen und Geräte auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – elektrische Maschinen und Geräte auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Werkstücke konstruieren und diese mit Hilfe berufsspezifischer Zerspanungstechniken fertigen,
+- – Werkstücke konstruieren und diese mit Hilfe berufsspezifischer Zerspanungstechniken fertigen,
 
-- - Passungen und Toleranzen anwendungsbezogen bestimmen und messen,
+- – Passungen und Toleranzen anwendungsbezogen bestimmen und messen,
 
-- - speicherprogrammierbare Steuerungen programmieren und in Betrieb nehmen,
+- – speicherprogrammierbare Steuerungen programmieren und in Betrieb nehmen,
 
-- - Messungen an Sensoren für die Fertigungstechnik durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen an Sensoren für die Fertigungstechnik durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - elektronische, pneumatische und hydraulische Steuerungen aufbauen, überprüfen und in Betrieb nehmen,
+- – elektronische, pneumatische und hydraulische Steuerungen aufbauen, überprüfen und in Betrieb nehmen,
 
-- - Bauteile und Werkstücke an CNC-Maschinen programmieren und fertigen,
+- – Bauteile und Werkstücke an CNC-Maschinen programmieren und fertigen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1774,23 +1928,23 @@ Zusätzliche Spezifikationen für das Hauptmodul IT-, Digitalsystem- und Netzwer
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
+- – berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
 
-- - Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
+- – Messungen im Zusammenhang mit Maßnahmen zum Schutz von Lebewesen und Betriebsmitteln sowie maschinen- und anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
 
-- - Aufbauten von Anlagen der IT-, Digitalsystem- und Netzwerktechnik sowie an Client-Server-Systemen funktionsgemäß durchführen, dokumentieren und evaluieren,
+- – Aufbauten von Anlagen der IT-, Digitalsystem- und Netzwerktechnik sowie an Client-Server-Systemen funktionsgemäß durchführen, dokumentieren und evaluieren,
 
-- - messtechnische Untersuchungen an unterschiedlichen Leitungsarten durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – messtechnische Untersuchungen an unterschiedlichen Leitungsarten durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Messungen an unterschiedlichen Spannungs- und Stromversorgungssystemen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen an unterschiedlichen Spannungs- und Stromversorgungssystemen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - berufseinschlägige Messungen an analogen und digitalen Komponenten durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – berufseinschlägige Messungen an analogen und digitalen Komponenten durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Kennlinien von Halbleiterbauelementen aufnehmen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Kennlinien von Halbleiterbauelementen aufnehmen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - unterschiedliche Kommunikationsgeräte der IT-Technik aufbauen, dokumentieren und deren Funktionsweise überprüfen,
+- – unterschiedliche Kommunikationsgeräte der IT-Technik aufbauen, dokumentieren und deren Funktionsweise überprüfen,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1804,23 +1958,23 @@ Zusätzliche Spezifikationen für das Hauptmodul Alternative Antriebstechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
+- – berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
 
-- - Sicherheitskonzepte für alternative Antriebssysteme umsetzen, Messungen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Sicherheitskonzepte für alternative Antriebssysteme umsetzen, Messungen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Kennlinien von elektronischen Bauteilen und Sensoren aufnehmen, dokumentieren und interpretieren,
+- – Kennlinien von elektronischen Bauteilen und Sensoren aufnehmen, dokumentieren und interpretieren,
 
-- - Schaltungen der Fluidtechnik entwickeln, aufbauen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Schaltungen der Fluidtechnik entwickeln, aufbauen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Schaltungen elektrischer und elektronischer Steuerungs- und Regeleinrichtungen aufbauen, programmieren, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Schaltungen elektrischer und elektronischer Steuerungs- und Regeleinrichtungen aufbauen, programmieren, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Messungen zum Drehstromnetz durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen zum Drehstromnetz durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - elektrische Maschinen und Geräte anwendungsbezogen auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – elektrische Maschinen und Geräte anwendungsbezogen auswählen, in Betrieb nehmen, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Energieversorgungs-, Energiespeicher- und Antriebssysteme auf deren Funktion prüfen, in Betrieb nehmen, warten, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Energieversorgungs-, Energiespeicher- und Antriebssysteme auf deren Funktion prüfen, in Betrieb nehmen, warten, Messungen an diesen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1834,21 +1988,21 @@ Zusätzliche Spezifikationen für das Hauptmodul Medizingerätetechnik:
 
 Die Schülerinnen und Schüler können
 
-- - berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
+- – berufseinschlägige Sicherheitsvorschriften nennen und Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zur Vermeidung von berufsspezifischen Erkrankungen anwenden,
 
-- - Messungen im Zusammenhang mit Schutzmaßnahmen für Lebewesen und Betriebsmitteln sowie anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
+- – Messungen im Zusammenhang mit Schutzmaßnahmen für Lebewesen und Betriebsmitteln sowie anlagenrelevanten Sicherheitsvorschriften durchführen und die Ergebnisse dokumentieren und interpretieren,
 
-- - medizingerätetechnische Steuerungen programmieren und in Betrieb nehmen,
+- – medizingerätetechnische Steuerungen programmieren und in Betrieb nehmen,
 
-- - Schaltungen aufbauen, Drücke und Durchflussmengen messen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Schaltungen aufbauen, Drücke und Durchflussmengen messen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - Überprüfungen an medizinisch-technischen Geräten nach den einschlägigen gesetzlichen Bestimmungen durchführen und die Ergebnisse dokumentieren,
+- – Überprüfungen an medizinisch-technischen Geräten nach den einschlägigen gesetzlichen Bestimmungen durchführen und die Ergebnisse dokumentieren,
 
-- - Schaltungen mit Akkumulatoren aufbauen, konfigurieren, Messungen an diesen durchführen sowie die Messergebnisse protokollieren und interpretieren,
+- – Schaltungen mit Akkumulatoren aufbauen, konfigurieren, Messungen an diesen durchführen sowie die Messergebnisse protokollieren und interpretieren,
 
-- - Messungen an Sensoren durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- – Messungen an Sensoren durchführen sowie die Ergebnisse dokumentieren und interpretieren,
 
-- - projektspezifische Arbeitsaufträge durchführen.
+- – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
@@ -1860,19 +2014,19 @@ Sicherheitsvorschriften. Gesundheitsförderung. Sicherheitstechnik. Medizingerä
 
 Die Schülerinnen und Schüler können
 
-- - eine Projektidee entwickeln, die Projektziele formulieren, einen Projektplan mit Meilensteinen aufstellen sowie die zur Projektrealisierung erforderlichen Ressourcen aufzeigen,
+- – eine Projektidee entwickeln, die Projektziele formulieren, einen Projektplan mit Meilensteinen aufstellen sowie die zur Projektrealisierung erforderlichen Ressourcen aufzeigen,
 
-- - ein Projektteam unter Berücksichtigung der Sozialformen des Arbeitsprozesses zusammenstellen, Teilaufgaben für ein Projekt festlegen und diese auf die einzelnen Projektmitglieder verteilen,
+- – ein Projektteam unter Berücksichtigung der Sozialformen des Arbeitsprozesses zusammenstellen, Teilaufgaben für ein Projekt festlegen und diese auf die einzelnen Projektmitglieder verteilen,
 
-- - aufgrund eines Projektplanes eine To-do-Liste erstellen und argumentieren,
+- – aufgrund eines Projektplanes eine To-do-Liste erstellen und argumentieren,
 
-- - für ein Projekt die Querverbindungen zu allgemein bildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung und bei der Projektdurchführung berücksichtigen,
+- – für ein Projekt die Querverbindungen zu allgemein bildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung und bei der Projektdurchführung berücksichtigen,
 
-- - einen Projektplan unter Einbeziehung von Maßnahmen zur Qualitätssicherung umsetzen, bedarfsbezogen anpassen und den Informationsfluss zwischen den einzelnen Projektmitgliedern steuern,
+- – einen Projektplan unter Einbeziehung von Maßnahmen zur Qualitätssicherung umsetzen, bedarfsbezogen anpassen und den Informationsfluss zwischen den einzelnen Projektmitgliedern steuern,
 
-- - Teile eines Projektes in der berufsbezogenen Fremdsprache entwickeln und erläutern,
+- – Teile eines Projektes in der berufsbezogenen Fremdsprache entwickeln und erläutern,
 
-- - die Durchführung und die Ergebnisse eines Projektes dokumentieren, reflektieren, evaluieren und präsentieren sowie Verbesserungsvorschläge aufzeigen.
+- – die Durchführung und die Ergebnisse eines Projektes dokumentieren, reflektieren, evaluieren und präsentieren sowie Verbesserungsvorschläge aufzeigen.
 
 ### Lehrstoff:
 
@@ -1908,9 +2062,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- - sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
+- – sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
 
-- - sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten.
+- – sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten.
 
 ### Lehrstoff:
 
@@ -1922,9 +2076,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- - kurze einfache Mitteilungen, Grußkarten und kurze einfache Korrespondenz schreiben,
+- – kurze einfache Mitteilungen, Grußkarten und kurze einfache Korrespondenz schreiben,
 
-- - Basisinformationen aus dem persönlichen Umfeld in Formulare eintragen.
+- – Basisinformationen aus dem persönlichen Umfeld in Formulare eintragen.
 
 ### Lehrstoff:
 
@@ -1936,9 +2090,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
+- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
 
-- - das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen.
+- – das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen.
 
 ### Lehrstoff:
 
@@ -1950,9 +2104,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- - ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
+- – ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
 
-- - ganz kurze einfache persönliche Korrespondenz sinnerfassend lesen.
+- – ganz kurze einfache persönliche Korrespondenz sinnerfassend lesen.
 
 ### Lehrstoff:
 
@@ -1964,11 +2118,11 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- - sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
+- – sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
 
-- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
+- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
 
-- - ein sehr kurzes Kontaktgespräch führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
+- – ein sehr kurzes Kontaktgespräch führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
 
 ### Lehrstoff:
 
@@ -1980,11 +2134,11 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können unter Zuhilfenahme von Vorlagen
 
-- - kurze einfache Notizen, Mitteilungen und Mails schreiben,
+- – kurze einfache Notizen, Mitteilungen und Mails schreiben,
 
-- - einfache persönliche Korrespondenz schreiben,
+- – einfache persönliche Korrespondenz schreiben,
 
-- - einen Lebenslauf und Bewerbungen schreiben.
+- – einen Lebenslauf und Bewerbungen schreiben.
 
 ### Lehrstoff:
 
@@ -1996,9 +2150,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können,
 
-- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
+- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
 
-- - wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und persönlichen Interessengebieten zentrale Informationen entnehmen.
+- – wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und persönlichen Interessengebieten zentrale Informationen entnehmen.
 
 ### Lehrstoff:
 
@@ -2010,9 +2164,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- - Alltagstexte und literarische Texte, in denen sehr gebräuchliche Sprache zur Anwendung kommt, sinnerfassend lesen,
+- – Alltagstexte und literarische Texte, in denen sehr gebräuchliche Sprache zur Anwendung kommt, sinnerfassend lesen,
 
-- - persönliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
+- – persönliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
 
 ### Lehrstoff:
 
@@ -2024,11 +2178,11 @@ Persönliches Umfeld. Literatur und Medien.
 
 Die Schülerinnen und Schüler können
 
-- - im Alltag und auf Reisen geläufige Situationen sprachlich bewältigen,
+- – im Alltag und auf Reisen geläufige Situationen sprachlich bewältigen,
 
-- - über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
+- – über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
 
-- - initiativ an Gesprächen teilnehmen.
+- – initiativ an Gesprächen teilnehmen.
 
 ### Lehrstoff:
 
@@ -2040,15 +2194,15 @@ Persönliches Umfeld. Freies Kommunizieren.
 
 Die Schülerinnen und Schüler können
 
-- - Notizen und Konzepte für das freie Sprechen und für Telefongespräche schreiben,
+- – Notizen und Konzepte für das freie Sprechen und für Telefongespräche schreiben,
 
-- - einfache persönliche Korrespondenz schreiben,
+- – einfache persönliche Korrespondenz schreiben,
 
-- - nach Mustern einen Lebenslauf und Bewerbungen schreiben,
+- – nach Mustern einen Lebenslauf und Bewerbungen schreiben,
 
-- - Hör- und Lesetexte einfach zusammenfassen,
+- – Hör- und Lesetexte einfach zusammenfassen,
 
-- - unterschiedliche Textsorten verfassen.
+- – unterschiedliche Textsorten verfassen.
 
 ### Lehrstoff:
 
@@ -2062,9 +2216,9 @@ Persönliches Umfeld. Kreatives Schreiben.
 
 Die Schülerinnen und Schüler können
 
-- - verbale und nonverbale Elemente sowie Gestaltungsmittel der Kommunikation erkennen und verstehen,
+- – verbale und nonverbale Elemente sowie Gestaltungsmittel der Kommunikation erkennen und verstehen,
 
-- - aktiv zuhören, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
+- – aktiv zuhören, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
 
 ### Lehrstoff:
 
@@ -2076,13 +2230,13 @@ Aktives Zuhören. Verbale und nonverbale Signale. Kommunikationsebenen.
 
 Die Schülerinnen und Schüler
 
-- - können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
+- – können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
 
-- - können zu aktuellen Themen der Gesellschaft sowie aus dem Berufs- und Privatleben mündlich Stellung nehmen, sich konstruktiv an Gesprächen und Diskussionen beteiligen und auf Gesprächsbeiträge angemessen reagieren,
+- – können zu aktuellen Themen der Gesellschaft sowie aus dem Berufs- und Privatleben mündlich Stellung nehmen, sich konstruktiv an Gesprächen und Diskussionen beteiligen und auf Gesprächsbeiträge angemessen reagieren,
 
-- - können Stil- und Sprachebenen unterscheiden sowie diese situationsadäquat einsetzen,
+- – können Stil- und Sprachebenen unterscheiden sowie diese situationsadäquat einsetzen,
 
-- - kennen unterschiedliche Präsentationstechniken und können ihre Anliegen vor Publikum vorbringen und referieren.
+- – kennen unterschiedliche Präsentationstechniken und können ihre Anliegen vor Publikum vorbringen und referieren.
 
 ### Lehrstoff:
 
@@ -2094,9 +2248,9 @@ Verbale und nonverbale Kommunikation. Gesprächsförderndes Verhalten. Gespräch
 
 Die Schülerinnen und Schüler können
 
-- - still und laut sinnerfassend sowie gestaltend lesen,
+- – still und laut sinnerfassend sowie gestaltend lesen,
 
-- - Texten Informationen entnehmen und Bezüge zu anderen Texten, zum eigenen Wissen und zu individuellen Erfahrungen sowie zu unterschiedlichen Weltansichten und Denkmodellen herstellen.
+- – Texten Informationen entnehmen und Bezüge zu anderen Texten, zum eigenen Wissen und zu individuellen Erfahrungen sowie zu unterschiedlichen Weltansichten und Denkmodellen herstellen.
 
 ### Lehrstoff:
 
@@ -2108,13 +2262,13 @@ Lesestrategien. Textinterpretation.
 
 Die Schülerinnen und Schüler können
 
-- - zu aktuellen Themen der Gesellschaft sowie des beruflichen und außerberuflichen Bereichs schriftlich Stellung nehmen,
+- – zu aktuellen Themen der Gesellschaft sowie des beruflichen und außerberuflichen Bereichs schriftlich Stellung nehmen,
 
-- - Texte mit unterschiedlichen Intentionen zielgruppenadäquat verfassen,
+- – Texte mit unterschiedlichen Intentionen zielgruppenadäquat verfassen,
 
-- - mit analogen und digitalen Medienangeboten kritisch umgehen und diese situationsgerecht nutzen,
+- – mit analogen und digitalen Medienangeboten kritisch umgehen und diese situationsgerecht nutzen,
 
-- - Rechtschreib- und Grammatikregeln anwenden, Nachschlagewerke verwenden sowie ihren Grund-, Fach- und Fremdwortschatz erweitern und festigen.
+- – Rechtschreib- und Grammatikregeln anwenden, Nachschlagewerke verwenden sowie ihren Grund-, Fach- und Fremdwortschatz erweitern und festigen.
 
 ### Lehrstoff:
 
@@ -2128,13 +2282,13 @@ Schriftliche Kommunikation. Verfassen und Lesen unterschiedlicher Textsorten. Um
 
 Die Schülerinnen und Schüler können
 
-- - die Mengen der natürlichen, ganzen, rationalen und reellen Zahlen anhand der auf ihnen durchführbaren Rechenoperationen unterscheiden, Zahlen diesen Zahlenmengen zuordnen und Berechnungen durchführen,
+- – die Mengen der natürlichen, ganzen, rationalen und reellen Zahlen anhand der auf ihnen durchführbaren Rechenoperationen unterscheiden, Zahlen diesen Zahlenmengen zuordnen und Berechnungen durchführen,
 
-- - Maßeinheiten situationsadäquat verwenden und Umrechnungen durchführen,
+- – Maßeinheiten situationsadäquat verwenden und Umrechnungen durchführen,
 
-- - Prozentangaben verstehen, berufsspezifische Berechnungen mit diesen durchführen sowie absolute Größen als Prozentwerte ausdrücken und Änderungsraten bestimmen,
+- – Prozentangaben verstehen, berufsspezifische Berechnungen mit diesen durchführen sowie absolute Größen als Prozentwerte ausdrücken und Änderungsraten bestimmen,
 
-- - Verhältnisrechnungen durchführen und den Lösungsweg erklären.
+- – Verhältnisrechnungen durchführen und den Lösungsweg erklären.
 
 ### Lehrstoff:
 
@@ -2146,13 +2300,13 @@ Zahlenmengen. Maßeinheiten. Prozentrechnung. Verhältnisrechnungen.
 
 Die Schülerinnen und Schüler können
 
-- - berufsspezifische Zusammenhänge mit Hilfe von Variablen, Termen und Formeln beschreiben, Terme vereinfachen und Formeln nach vorgegebenen Größen umformen,
+- – berufsspezifische Zusammenhänge mit Hilfe von Variablen, Termen und Formeln beschreiben, Terme vereinfachen und Formeln nach vorgegebenen Größen umformen,
 
-- - Gleichungen und Ungleichungen lösen und grafisch darstellen,
+- – Gleichungen und Ungleichungen lösen und grafisch darstellen,
 
-- - berufsspezifische Fragestellungen als lineare Gleichungssysteme darstellen und diese lösen,
+- – berufsspezifische Fragestellungen als lineare Gleichungssysteme darstellen und diese lösen,
 
-- - geometrische und trigonometrische Berechnungen durchführen.
+- – geometrische und trigonometrische Berechnungen durchführen.
 
 ### Lehrstoff:
 
@@ -2164,11 +2318,11 @@ Terme. Formeln. Gleichungen. Ungleichungen. Lineare Gleichungssysteme. Geometrie
 
 Die Schülerinnen und Schüler können
 
-- - den Begriff Funktion definieren sowie funktionale Zusammenhänge in ihrem Berufsfeld erkennen und präsentieren,
+- – den Begriff Funktion definieren sowie funktionale Zusammenhänge in ihrem Berufsfeld erkennen und präsentieren,
 
-- - Funktionen benennen, in Abhängigkeit ihrer Parameter skizzieren, anhand ihrer Eigenschaften unterscheiden sowie geeignete Funktionen für die Beschreibung berufsspezifischer Zusammenhänge auswählen und argumentieren,
+- – Funktionen benennen, in Abhängigkeit ihrer Parameter skizzieren, anhand ihrer Eigenschaften unterscheiden sowie geeignete Funktionen für die Beschreibung berufsspezifischer Zusammenhänge auswählen und argumentieren,
 
-- - Funktionsparameter interpretieren, anhand vorgegebener Daten ermitteln und die Funktionsgleichung zur Bestimmung unbekannter Funktionswerte nutzen.
+- – Funktionsparameter interpretieren, anhand vorgegebener Daten ermitteln und die Funktionsgleichung zur Bestimmung unbekannter Funktionswerte nutzen.
 
 ### Lehrstoff:
 
@@ -2214,11 +2368,11 @@ Die Schülerinnen und Schüler können Methoden zur Schulung der konditionellen,
 
 Die Schülerinnen und Schüler können
 
-- - ihr Leistungsvermögen in Bewegungshandlungen einschätzen,
+- – ihr Leistungsvermögen in Bewegungshandlungen einschätzen,
 
-- - Regeln einhalten und sich fair verhalten sowie das Verhalten auf Spielsituationen abstimmen und taktische Entscheidungen in der Gruppe bzw. Mannschaft treffen,
+- – Regeln einhalten und sich fair verhalten sowie das Verhalten auf Spielsituationen abstimmen und taktische Entscheidungen in der Gruppe bzw. Mannschaft treffen,
 
-- - ausgewählte Wettbewerbe und Sportspiele organisieren und leiten.
+- – ausgewählte Wettbewerbe und Sportspiele organisieren und leiten.
 
 ### Lehrstoff:
 
@@ -2230,9 +2384,9 @@ Wettbewerbe und Spiele. Trendsportarten.
 
 Die Schülerinnen und Schüler können
 
-- - sich durch Bewegung ausdrücken und verständigen,
+- – sich durch Bewegung ausdrücken und verständigen,
 
-- - Bewegung gestalten und kreative Ausdrucksmöglichkeiten finden.
+- – Bewegung gestalten und kreative Ausdrucksmöglichkeiten finden.
 
 ### Lehrstoff:
 
@@ -2244,9 +2398,9 @@ Pantomime. Gefühle durch Bewegungen darstellen. Tanz. Musikgymnastik. Rhythmisc
 
 Die Schülerinnen und Schüler können
 
-- - körperliche Belastungssymptome und deren Ursachen erkennen sowie mögliche Auswirkungen auf die Gesundheit beschreiben,
+- – körperliche Belastungssymptome und deren Ursachen erkennen sowie mögliche Auswirkungen auf die Gesundheit beschreiben,
 
-- - alltägliche Bewegungshandlungen durch gezielte Übungen verbessern und berufsspezifische Belastungen ausgleichen.
+- – alltägliche Bewegungshandlungen durch gezielte Übungen verbessern und berufsspezifische Belastungen ausgleichen.
 
 ### Lehrstoff:
 
@@ -2270,21 +2424,21 @@ Bergsport. Gleit- und Rollsport. Wassersport. Ballspiele. Sportveranstaltungen.
 
 Die Schülerinnen und Schüler
 
-- - sind in der Lage, Computerarbeitsplätze nach gesundheitlichen, ergonomischen, ökologischen und ökonomischen Gesichtspunkten zu analysieren sowie Optimierungsmöglichkeiten vorzuschlagen und zu präsentieren,
+- – sind in der Lage, Computerarbeitsplätze nach gesundheitlichen, ergonomischen, ökologischen und ökonomischen Gesichtspunkten zu analysieren sowie Optimierungsmöglichkeiten vorzuschlagen und zu präsentieren,
 
-- - kennen Vor- und Nachteile marktüblicher Betriebssysteme, können ein Betriebssystem in Betrieb nehmen, Software installieren und deinstallieren sowie Geräteverbindungen entsprechend ihrem Einsatzgebiet unterscheiden und fallbezogen auswählen,
+- – kennen Vor- und Nachteile marktüblicher Betriebssysteme, können ein Betriebssystem in Betrieb nehmen, Software installieren und deinstallieren sowie Geräteverbindungen entsprechend ihrem Einsatzgebiet unterscheiden und fallbezogen auswählen,
 
-- - sind in der Lage, einen sorgsamen Umgang mit privaten und beruflichen Informationen sowie mit sensiblen Daten aufzuzeigen und das eigene Verhalten zu reflektieren,
+- – sind in der Lage, einen sorgsamen Umgang mit privaten und beruflichen Informationen sowie mit sensiblen Daten aufzuzeigen und das eigene Verhalten zu reflektieren,
 
-- - können Möglichkeiten der Datensicherung anwenden sowie Daten vor unberechtigtem Zugriff im persönlichen und beruflichen Umfeld schützen,
+- – können Möglichkeiten der Datensicherung anwenden sowie Daten vor unberechtigtem Zugriff im persönlichen und beruflichen Umfeld schützen,
 
-- - können Daten in verschiedenen Formaten erkennen, geeignete Dateiformate auswählen und begründen sowie eine Dateistruktur anlegen und Dateien effizient verwalten,
+- – können Daten in verschiedenen Formaten erkennen, geeignete Dateiformate auswählen und begründen sowie eine Dateistruktur anlegen und Dateien effizient verwalten,
 
-- - können Daten importieren, exportieren, überprüfen und weiterverarbeiten,
+- – können Daten importieren, exportieren, überprüfen und weiterverarbeiten,
 
-- - können Dateien fachgerecht konvertieren,
+- – können Dateien fachgerecht konvertieren,
 
-- - können die umwelt- und fachgerechte Entsorgung von Hardware und Verbrauchsmaterialien beschreiben.
+- – können die umwelt- und fachgerechte Entsorgung von Hardware und Verbrauchsmaterialien beschreiben.
 
 ### Lehrstoff:
 
@@ -2296,15 +2450,15 @@ Computerarbeitsplätze. Betriebssysteme. Datenschutz. Datensicherheit. Dateiverw
 
 Die Schülerinnen und Schüler können
 
-- - Schriftstücke mit Hilfe von Textverarbeitungssoftware effizient und strukturiert erstellen, bearbeiten und drucken,
+- – Schriftstücke mit Hilfe von Textverarbeitungssoftware effizient und strukturiert erstellen, bearbeiten und drucken,
 
-- - unter Zuhilfenahme unterschiedlicher Software sowie Visualisierungs- und Strukturierungstechniken Besprechungs- und Präsentationsunterlagen erstellen,
+- – unter Zuhilfenahme unterschiedlicher Software sowie Visualisierungs- und Strukturierungstechniken Besprechungs- und Präsentationsunterlagen erstellen,
 
-- - E-Mails verantwortungsbewusst nutzen und verwalten,
+- – E-Mails verantwortungsbewusst nutzen und verwalten,
 
-- - mit Hilfe elektronischer Medien unter Berücksichtigung der gesetzlichen Rahmenbedingungen Informationen beschaffen und verarbeiten sowie die Möglichkeiten der Nachrichtenübermittlung situationsadäquat auswählen,
+- – mit Hilfe elektronischer Medien unter Berücksichtigung der gesetzlichen Rahmenbedingungen Informationen beschaffen und verarbeiten sowie die Möglichkeiten der Nachrichtenübermittlung situationsadäquat auswählen,
 
-- - Bilder und Grafiken mit geeigneter Software verantwortungsbewusst bearbeiten.
+- – Bilder und Grafiken mit geeigneter Software verantwortungsbewusst bearbeiten.
 
 ### Lehrstoff:
 
@@ -2316,11 +2470,11 @@ Schriftstücke. Besprechungs- und Präsentationsunterlagen. E-Mail. Dateien. Inf
 
 Die Schülerinnen und Schüler
 
-- - kennen Einsatzbereiche von Tabellenkalkulationssoftware und können mit dieser einfache Berechnungen unter Verwendung von Formeln und Funktionen durchführen,
+- – kennen Einsatzbereiche von Tabellenkalkulationssoftware und können mit dieser einfache Berechnungen unter Verwendung von Formeln und Funktionen durchführen,
 
-- - können Diagramme erstellen und Datenbestände auswerten,
+- – können Diagramme erstellen und Datenbestände auswerten,
 
-- - können einfache Datenbanken unter Verwendung eines Standardprogrammes anlegen, verwalten und bearbeiten sowie Abfragen in Datenbanken durchführen und die Ergebnisse präsentieren.
+- – können einfache Datenbanken unter Verwendung eines Standardprogrammes anlegen, verwalten und bearbeiten sowie Abfragen in Datenbanken durchführen und die Ergebnisse präsentieren.
 
 ### Lehrstoff:
 

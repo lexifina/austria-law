@@ -4,9 +4,9 @@
 
 ### METALLTECHNIK
 
-(Hauptmodule: Maschinenbautechnik oder Fahrzeugbautechnik oder Metallbau- und Blechtechnik oder Stahlbautechnik oder Schmiedetechnik oder Werkzeugbautechnik oder Schweißtechnik oder Zerspanungstechnik
+(Hauptmodule: Maschinenbautechnik oder Fahrzeugbautechnik oder Metallbau- und Blechtechnik oder Stahlbautechnik oder Schmiedetechnik oder Werkzeugbautechnik oder Schweißtechnik oder Zerspanungstechnik oder Sicherheitstechnik
 
-Spezialmodule: Automatisierungstechnik oder Designtechnik oder Konstruktionstechnik oder Prozess- und Fertigungstechnik)
+Spezialmodule: Automatisierungstechnik oder Digitale Fertigungstechnik oder Konstruktionstechnik oder Prozess- und Projektmanagement)
 
 ### I. STUNDENTAFEL
 
@@ -132,7 +132,7 @@ Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deut
 
 - – lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
 
-Für den Förderunterricht gem. § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
+Für den Förderunterricht gemäß § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
 
 ### IV. ALLGEMEINE BESTIMMUNGEN, ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND UNTERRICHTSPRINZIPIEN
 
@@ -186,7 +186,11 @@ Der Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforder
 
 Bei der Unterrichtsplanung und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
 
+Nachhaltigkeit ist als Querschnittsthema in allen Unterrichtsgegenständen zu behandeln, wobei insbesondere auch die branchenspezifisch erforderlichen „green skills“ thematisiert und sichtbar gemacht werden sollen. Darüber hinaus sind Schülerinnen und Schüler dabei anzuleiten, sich jene Kompetenzen anzueignen, die erforderlich sind, um in einer nachhaltigen und ressourceneffizienten Gesellschaft zu leben, sie zu entwickeln und zu unterstützen.
+
 Lehrmethoden sind so zu wählen, dass sie das soziale Lernen und die individuelle Förderung sicherstellen sowie beide Geschlechter gleichermaßen ansprechen. Lehrerinnen und Lehrer sind angehalten, ein (Lern-)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren sowie die Schülerinnen und Schüler anzuregen, dies gleichermaßen zu tun.
+
+Die Schülerinnen und Schüler sind durch geeignete Lernsettings auf den produktiven Umgang mit belastenden Situationen in ihrem Arbeitsalltag vorzubereiten und in ihrer Resilienz zu stärken (Mental Health/Psychische Gesundheit). Die Schülerinnen und Schüler sind für die Bedeutung von zielgruppengerechten Unterstützungssystemen zu sensibilisieren.
 
 Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
 
@@ -250,7 +254,7 @@ Verständnis für die Grammatik und das Erlernen des Wortschatzes ergeben sich a
 
 ### VIII. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN BETRIEBSWIRTSCHAFTLICHEN UNTERRICHT
 
-Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei sind sowohl soziale, ökologische als auch ökonomische Auswirkungen wirtschaftlicher Entscheidungen mit einzubeziehen und die Schülerinnen und Schüler für die Bedeutung von nachhaltigem Wirtschaften zu sensibilisieren. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Dabei ist der Schriftverkehr integrierter Bestandteil.
 
 Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
 
@@ -306,7 +310,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
+Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz 1987. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
 
 ### Kompetenzbereich Leben in der Gesellschaft
 
@@ -322,11 +326,13 @@ Die Schülerinnen und Schüler können
 
 - – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
+- – Einsatzgebiete künstlicher Intelligenz aufzeigen, Chancen und Risiken bewerten sowie Strategien zu einem verantwortungsvollen Umgang mit künstlicher Intelligenz erarbeiten,
+
 - – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
-Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Generationenvertrag.
+Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Künstliche Intelligenz. Generationenvertrag.
 
 ### Kompetenzbereich Mitgestalten in der Gesellschaft
 
@@ -344,6 +350,8 @@ Die Schülerinnen und Schüler
 
 - – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
+- – können den Begriff „Umfassende Landesverteidigung“ erklären und entsprechende Maßnahmen beschreiben,
+
 - – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
 - – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
@@ -354,7 +362,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
+Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Umfassende Landesverteidigung. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
 
 ### DEUTSCH UND KOMMUNIKATION
 
@@ -846,7 +854,7 @@ Die Schülerinnen und Schüler können
 
 - – pneumatische und hydraulische Bauteile sowie Bremssysteme, Hydrauliksysteme, Achsen, Lenkung und Federung benennen und deren Funktion erklären,
 
-- – Bauteile der Elektrotechnik, Elektronik, Energieversorgung, Beleuchtungs- und Signalanlagen sowie elektrische und elektronische Steuerungssysteme in der Fahrzeugbautechnik benennen und erklären.
+- – Bauteile der Elektrotechnik, Elektronik, Energieversorgung, Beleuchtungs- und Signalanlagen sowie elektrische und elektronische Steuerungs- und Sicherheitssysteme in der Fahrzeugbautechnik benennen und erklären.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -924,7 +932,7 @@ Die Schülerinnen und Schüler können
 
 - – die Ausführung von Metallgestaltungsarbeiten von Hand, im Gesenk und mit Krafthammer sowie das Schmieden von Metallen fachgerecht erklären und den Einsatz unterschiedlicher Arbeitsverfahren begründen,
 
-- – die Montage von elektrischen und elektronischen Tür- und Torantrieben beschreiben,
+- – die Montage von elektrischen und elektronischen Tür- und Torantrieben sowie entsprechende Sicherheitsvorschriften beschreiben,
 
 - – maschinelles Schmieden und den Einsatz von Schmiedeprodukten erklären,
 
@@ -968,7 +976,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Schweißtechnik:
 
 Die Schülerinnen und Schüler können
 
-- – Möglichkeiten der spanenden und spanlosen Formgebung in der Schweißtechnik erklären und deren Einsatz begründen,
+- – Möglichkeiten der spanenden und spanlosen Formgebung in der Schweißtechnik sowie Möglichkeiten der Nachbearbeitung und Nachbehandlung erklären und deren Einsatz begründen,
 
 - – in der Schweißtechnik eingesetzte Füge- und Trenntechniken erklären und deren Einsatz erläutern,
 
@@ -1006,27 +1014,31 @@ Spanende und spanlose Formgebung. Füge- und Trenntechnik. Zerspanungstechniken.
 
 Zerspanungstechniken.
 
-Zusätzliche Spezifikationen für das Spezialmodul Designtechnik:
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
+Die Schülerinnen und Schüler
 
-- – berufsspezifische Trends und neue Entwicklungen im Berufsfeld recherchieren und Fachdiskussionen führen,
+- – können Möglichkeiten der spanenden und spanlosen Formgebung in der Sicherheitstechnik erklären und deren Einsatz begründen,
 
-- – Produktanforderungen analysieren sowie entsprechende Werkstoffe auswählen,
+- – können in der Sicherheitstechnik eingesetzte Füge- und Trenntechniken erklären sowie deren Einsatz erläutern,
 
-- – berufsspezifische Werkstücke und Metallkonstruktionen unter Berücksichtigung von funktionalen und ästhetischen Gesichtspunkten beschreiben sowie eigene Ideen entwickeln.
+- – können sicherheitstechnische Bauteile und Metallkonstruktionen benennen und erklären sowie technische Absicherungskonzepte erstellen,
+
+- – können berufsspezifische statische Verbindungs-, Befestigungs- und Montagetechniken nennen und erklären sowie entsprechende Arbeitsverfahren beschreiben,
+
+- – kennen die Bedeutung von Wärme-, Schall-, Brand- und Objektschutz und können die Ausführung von Bauteilen unter Berücksichtigung der Bauphysik erklären.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Trends. Berufsspezifische Werkstücke und Metallkonstruktionen.
+Spanende und spanlose Formgebung. Füge- und Trenntechnik. Sicherheitstechnische Bauteile und Metallkonstruktionen. Absicherungskonzepte. Verbindungs-, Befestigungs- und Montagetechniken. Bauphysik.
 
 ### Lehrstoff der Vertiefung:
 
-Trends. Berufsspezifische Werkstücke und Metallkonstruktionen.
+Absicherungskonzepte. Verbindungs-, Befestigungs- und Montagetechniken. Bauphysik.
 
 Zusätzliche Spezifikationen für das Spezialmodul Konstruktionstechnik:
 
@@ -1036,7 +1048,7 @@ Die Schülerinnen und Schüler
 
 - – können die Herstellbarkeit von Metallkonstruktionen beurteilen sowie deren Funktionalität überprüfen,
 
-- – kennen Fertigungstechniken und können erforderliche Arbeitsschritte festlegen sowie geeignete Arbeitsmethoden und Arbeitsmittel auswählen und begründen.
+- – kennen Fertigungstechniken, Fügeverfahren und Montagetechnik in Konstruktionsprozessen und können erforderliche Arbeitsschritte festlegen sowie geeignete Arbeitsmethoden und Arbeitsmittel auswählen und begründen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1048,19 +1060,11 @@ Konstruktionen. Fertigungstechnik.
 
 Konstruktionen. Fertigungstechnik.
 
-Zusätzliche Spezifikationen für das Spezialmodul Prozess- und Fertigungstechnik:
+Zusätzliche Spezifikationen für das Spezialmodul Prozess- und Projektmanagement:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
-
-- – den Materialfluss in der Produktion sowie die Lagerhaltung fachgerecht und effizient planen,
-
-- – berufsspezifische Arbeitsverfahren und Entwicklungen in der Prozess- und Fertigungstechnik analysieren und bewerten,
-
-- – die Notwendigkeit des Qualitätsmanagements erklären, Abläufe strukturieren und mögliche Fehlerquellen aufzeigen sowie Methoden der kontinuierlichen Prozess- und Qualitätsverbesserung erläutern,
-
-- – Maßnahmen zur Überwachung und Sicherstellung der Produktqualität erarbeiten und präsentieren.
+Die Schülerinnen und Schüler können unterschiedliche Fertigungsverfahren beschreiben, die Vor- und Nachteile erläutern sowie eine Auswahl treffen und begründen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1084,9 +1088,7 @@ Die Schülerinnen und Schüler können
 
 - – die Funktion von Bauteilen mechanischer, hydraulischer, pneumatischer, elektrischer und elektronischer Steuer- und Regelsysteme erklären,
 
-- – die Grundlagen der CNC-Technik fachgerecht erklären und deren Einsatz argumentieren,
-
-- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären.
+- – die Grundlagen der computerunterstützten Fertigung fachgerecht erklären und deren Einsatz argumentieren.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1103,6 +1105,8 @@ Zusätzliche Spezifikationen für das Hauptmodul Maschinenbautechnik:
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
+
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
 
 - – elektrotechnische Bauteile aus dem Bereich der Maschinenbautechnik erklären,
 
@@ -1124,6 +1128,8 @@ Zusätzliche Spezifikationen für das Hauptmodul Fahrzeugbautechnik:
 
 Die Schülerinnen und Schüler können
 
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
+
 - – elektrotechnische Bauteile aus dem Bereich der Fahrzeugbautechnik erklären,
 
 - – den Einsatz der Automatisierungstechnik in der Fahrzeugbautechnik beschreiben und erläutern.
@@ -1143,6 +1149,8 @@ Zusätzliche Spezifikationen für das Hauptmodul Metallbau- und Blechtechnik:
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
+
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
 
 - – elektrotechnische Bauteile aus dem Bereich der Metallbau- und Blechtechnik erklären,
 
@@ -1164,6 +1172,8 @@ Zusätzliche Spezifikationen für das Hauptmodul Stahlbautechnik:
 
 Die Schülerinnen und Schüler können
 
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
+
 - – elektrotechnische Bauteile aus dem Bereich der Stahlbautechnik erklären,
 
 - – den Einsatz der Automatisierungstechnik in der Stahlbautechnik beschreiben und erläutern.
@@ -1183,6 +1193,8 @@ Zusätzliche Spezifikationen für das Hauptmodul Schmiedetechnik:
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
+
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
 
 - – elektrotechnische Bauteile aus dem Bereich der Schmiedetechnik erklären,
 
@@ -1204,6 +1216,8 @@ Zusätzliche Spezifikationen für das Hauptmodul Werkzeugbautechnik:
 
 Die Schülerinnen und Schüler können
 
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
+
 - – elektrotechnische Bauteile aus dem Bereich der Werkzeugbautechnik erklären,
 
 - – den Einsatz der Automatisierungstechnik in der Werkzeugbautechnik beschreiben und erläutern.
@@ -1223,6 +1237,8 @@ Zusätzliche Spezifikationen für das Hauptmodul Schweißtechnik:
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
+
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
 
 - – elektrotechnische Bauteile aus dem Bereich der Schweißtechnik erklären,
 
@@ -1244,9 +1260,35 @@ Zusätzliche Spezifikationen für das Hauptmodul Zerspanungstechnik:
 
 Die Schülerinnen und Schüler können
 
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
+
 - – elektrotechnische Bauteile aus dem Bereich der Zerspanungstechnik erklären,
 
 - – den Einsatz der Automatisierungstechnik in der Zerspanungstechnik beschreiben und erläutern.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Elektrotechnik. Automatisierungstechnik.
+
+### Lehrstoff der Vertiefung:
+
+Automatisierungstechnik.
+
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Funktion, Aufbau und Einsatz von mechanischen, elektromechanischen und elektronischen Steuer- und Regelsystemen erklären,
+
+- – elektrotechnische Bauteile aus dem Bereich Sicherheitstechnik erklären,
+
+- – den Einsatz der Automatisierungstechnik in der Sicherheitstechnik beschreiben und erläutern,
+
+- – drahtgebundene und drahtlose sicherheitsrelevante Automatisierungssysteme beschreiben.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1264,19 +1306,39 @@ Zusätzliche Spezifikationen für das Spezialmodul Automatisierungstechnik:
 
 Die Schülerinnen und Schüler können
 
+- – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären,
+
 - – elektrische, pneumatische, elektropneumatische, hydraulische und elektro-hydraulische Steuerelemente sowie Steuerungen beschreiben und geeignete Einsatzgebiete für diese in Abhängigkeit ihrer Eigenschaften aufzeigen und begründen,
 
-- – berufsspezifische Regelungstechniken erklären und anwendungsbezogen auswählen.
+- – berufsspezifische Regelungstechniken erklären und anwendungsbezogen auswählen,
+
+- – den Einsatz der Automatisierungstechnik in ihrem Berufsfeld beschreiben und erläutern.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Steuerungs- und Regelungstechnik.
+Automatisierungstechnik. Steuerungs- und Regelungstechnik.
 
 ### Lehrstoff der Vertiefung:
 
 Steuerungs- und Regelungstechnik.
+
+Zusätzliche Spezifikationen für das Digitale Fertigungstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können die Grundlagen der digitalen Fertigung sowie aktueller Qualitätsmanagementsysteme fachgerecht erklären und deren Einsatz argumentieren.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Digitale Fertigung.
+
+### Lehrstoff der Vertiefung:
+
+Digitale Fertigung.
 
 ### Kompetenzbereich Projektpraktikum
 
@@ -1524,69 +1586,63 @@ Antriebstechnik. Fertigungstechnik. Mechanik.
 
 Fertigungstechnik. Mechanik.
 
-Zusätzliche Spezifikationen für das Spezialmodul Automatisierungstechnik:
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Materialbedarfs- und Zeitaufwandsberechnungen für Werkstücke durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
+Die Schülerinnen und Schüler können
+
+- – Berechnungen zur spanenden und spanlosen Fertigung im sicherheitstechnischen Bereich durchführen,
+
+- – Berechnungen zu in der Sicherheitstechnik eingesetzten Füge- und Trenntechniken durchführen,
+
+- – für die Sicherheitstechnik relevante Berechnungen zur Mechanik und Antriebstechnik durchführen,
+
+- – Berechnungen zu sicherheitstechnischen Bauteilen und Metallkonstruktionen durchführen und die Ergebnisse interpretieren,
+
+- – Berechnungen aus den Bereichen der Bauphysik und Sicherheitstechnik durchführen und erklären.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Produktionswirtschaft.
+Antriebstechnik. Fertigungstechnik. Mechanik. Bauphysik.
 
 ### Lehrstoff der Vertiefung:
 
-Produktionswirtschaft.
-
-Zusätzliche Spezifikationen für das Spezialmodul Designtechnik:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können den Materialbedarfs- und Zeitaufwandsberechnungen für Werkstücke durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
-
-Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
-
-### Lehrstoff:
-
-Produktionswirtschaft.
-
-### Lehrstoff der Vertiefung:
-
-Produktionswirtschaft.
+Fertigungstechnik. Mechanik.
 
 Zusätzliche Spezifikationen für das Spezialmodul Konstruktionstechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können den Materialbedarfs- und Zeitaufwandsberechnungen für Metallkonstruktionen durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
+Die Schülerinnen und Schüler können technische Berechnungen EDV-unterstützt durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Produktionswirtschaft.
+Technische Berechnungen.
 
 ### Lehrstoff der Vertiefung:
 
-Produktionswirtschaft.
+Technische Berechnungen.
 
-Zusätzliche Spezifikationen für das Spezialmodul Prozess- und Fertigungstechnik:
+Zusätzliche Spezifikationen für das Spezialmodul Prozess- und Projektmanagement:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Materialbedarfs- und Zeitaufwandsberechnungen für Werkstücke durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
+Die Schülerinnen und Schüler können Berechnungen zu unterschiedlichen Fertigungsverfahren durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Produktionswirtschaft.
+Fertigungstechnik.
 
 ### Lehrstoff der Vertiefung:
 
-Produktionswirtschaft.
+Fertigungstechnik.
 
 ### Kompetenzbereich Automatisierung
 
@@ -1598,7 +1654,9 @@ Die Schülerinnen und Schüler können
 
 - – berufsspezifische Berechnungen zur Elektrotechnik durchführen,
 
-- – Berechnungen aus dem Bereich der CNC-Technik durchführen.
+- – Berechnungen aus dem Bereich der Automatisierungstechnik durchführen und die Ergebnisse interpretieren,
+
+- – Berechnungen zur computerunterstützten Fertigung durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1615,6 +1673,22 @@ Zusätzliche Spezifikationen für das Hauptmodul Maschinenbautechnik:
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können für die Maschinenbautechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Automatisierungstechnik.
+
+### Lehrstoff der Vertiefung:
+
+Automatisierungstechnik.
+
+Zusätzliche Spezifikationen für das Hauptmodul Fahrzeugbautechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können für die Fahrzeugbautechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
@@ -1690,6 +1764,38 @@ Automatisierungstechnik.
 
 Automatisierungstechnik.
 
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können für die Sicherheitstechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Automatisierungstechnik.
+
+### Lehrstoff der Vertiefung:
+
+Automatisierungstechnik.
+
+Zusätzliche Spezifikationen für das Spezialmodul Digitale Fertigungstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können berufsspezifische Berechnungen zur digitalen Fertigung durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Digitale Fertigung.
+
+### Lehrstoff der Vertiefung:
+
+Digitale Fertigung.
+
 ### Kompetenzbereich Projektpraktikum
 
 ### Bildungs- und Lehraufgabe:
@@ -1718,23 +1824,27 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 Die Schülerinnen und Schüler
 
+- – können berufsspezifische Arbeiten in ergonomisch richtiger Haltung ausführen,
+
 - – können Ansichten von Körpern normgerecht darstellen,
 
-- – können verschiedene genormte Kennzeichnungen von Werkstoffen erkennen und in normgerechte Handskizzen sowie technische Zeichnungen eintragen,
+- – können verschiedene genormte Kennzeichnungen von Werkstoffen erkennen und in normgerechte Skizzen sowie technische Zeichnungen eintragen,
 
-- – können normgerechte Handskizzen und technische Zeichnungen lesen, erstellen und bemaßen, Passungen und Toleranzen eintragen sowie dazugehörige Passungslisten erstellen,
+- – können normgerechte Skizzen und technische Zeichnungen lesen, erstellen und bemaßen, Passungen und Toleranzen eintragen sowie dazugehörige Passungslisten erstellen,
 
 - – können berufsspezifische Teil- und Zusammenstellungszeichnungen normgerecht anfertigen,
 
-- – können normgerechte Handskizzen und technische Zeichnungen lesen, erstellen und bemaßen sowie Härteangaben, Oberflächen- und Bearbeitungsangaben und schweißtechnische Angaben fachgerecht eintragen,
+- – können normgerechte Skizzen und technische Zeichnungen lesen, erstellen und bemaßen sowie Härteangaben, Oberflächen- und Bearbeitungsangaben und schweißtechnische Angaben fachgerecht eintragen,
 
 - – können berufsspezifische Verbindungen, Abwicklungen, Verschneidungen und Durchdringungen normgerecht darstellen,
 
-- – kennen Aufbau und Funktion von rechnergestützten Systemen zur grafischen Informationsverarbeitung und können technische Zeichnungen computergestützt anfertigen.
+- – können Informationen aus 3D-Modellen entnehmen und interpretieren,
+
+- – kennen Aufbau und Funktion von rechnerunterstützten Systemen zur grafischen Informationsverarbeitung und können technische Zeichnungen computerunterstützt anfertigen.
 
 ### Lehrstoff:
 
-Technische Zeichnungen.
+Ergonomie. Technische Zeichnungen.
 
 Zusätzliche Spezifikationen für das Hauptmodul Maschinenbautechnik:
 
@@ -1776,7 +1886,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Stahlbautechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können berufsspezifische Teil- und Werkstattzeichnungen aus dem stahlbautechnischen Bereich normgerecht anfertigen.
+Die Schülerinnen und Schüler können berufsspezifische Teil- und Zusammenstellungszeichnungen aus dem stahlbautechnischen Bereich normgerecht anfertigen.
 
 ### Lehrstoff:
 
@@ -1790,7 +1900,7 @@ Die Schülerinnen und Schüler können
 
 - – berufsspezifische Teil- und Zusammenstellungszeichnungen aus dem schmiedetechnischen Bereich normgerecht anfertigen,
 
-- – berufsspezifische Freihandskizzen anfertigen,
+- – berufsspezifische Skizzen anfertigen,
 
 - – berufsspezifische technische Unterlagen und fachspezifische Zeichnungen lesen, interpretieren und anfertigen.
 
@@ -1832,15 +1942,11 @@ Die Schülerinnen und Schüler können berufsspezifische Teil- und Zusammenstell
 
 Technische Zeichnungen.
 
-Zusätzliche Spezifikationen für das Spezialmodul Designtechnik:
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
-
-- – berufsspezifische Werkstücke planen sowie Skizzen, Entwurfspläne und perspektivische Darstellungen von diesen unter Berücksichtigung proportionaler, ergonomischer und funktioneller Aspekte erstellen,
-
-- – normgerechte Skizzen und technische Zeichnungen anfertigen, lesen und interpretieren.
+Die Schülerinnen und Schüler können berufsspezifische Teil- und Zusammenstellungszeichnungen aus dem sicherheitstechnischen Bereich normgerecht anfertigen.
 
 ### Lehrstoff:
 
@@ -1850,25 +1956,7 @@ Zusätzliche Spezifikationen für das Spezialmodul Konstruktionstechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
-
-- – berufsspezifische Werkstücke planen sowie Skizzen, Entwurfspläne und perspektivische Darstellungen von diesen unter Berücksichtigung proportionaler, ergonomischer und funktioneller Aspekte erstellen,
-
-- – normgerechte Skizzen und technische Zeichnungen anfertigen, lesen und interpretieren.
-
-### Lehrstoff:
-
-Technische Zeichnungen.
-
-Zusätzliche Spezifikationen für das Spezialmodul Prozess- und Fertigungstechnik:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können
-
-- – berufsspezifische Werkstücke planen sowie Skizzen, Entwurfspläne und perspektivische Darstellungen von diesen unter Berücksichtigung proportionaler, ergonomischer und funktioneller Aspekte erstellen,
-
-- – normgerechte Skizzen und technische Zeichnungen anfertigen, lesen und interpretieren.
+Die Schülerinnen und Schüler können Fertigungs-, Füge- und Montagetechniken in den Konstruktionsprozess integrieren und fertigungsgerechte Zeichnungen erstellen.
 
 ### Lehrstoff:
 
@@ -1888,7 +1976,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Maschinenbautechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Zeichnungen von maschinenbautechnischen Teilen mit CNCgerechter Bemaßung anfertigen.
+Die Schülerinnen und Schüler können
+
+- – automatisierungsbezogene Datenexporte und Konvertierungen durchführen,
+
+- – Zeichnungen von maschinenbautechnischen Teilen mit CNCgerechter Bemaßung anfertigen.
 
 ### Lehrstoff:
 
@@ -1898,7 +1990,13 @@ Zusätzliche Spezifikationen für das Hauptmodul Fahrzeugbautechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können fahrzeugbautechnische Zeichnungen mit CNC-gerechter Bemaßung anfertigen.
+Die Schülerinnen und Schüler können
+
+- – mechanische, hydraulische, pneumatische, elektrische, elektronische und kombinierte Schaltpläne erstellen und analysieren,
+
+- – automatisierungsbezogene Datenexporte und Konvertierungen durchführen,
+
+- – fahrzeugbautechnische Zeichnungen mit CNC-gerechter Bemaßung anfertigen.
 
 ### Lehrstoff:
 
@@ -1928,7 +2026,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Schmiedetechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können schmiedetechnische Zeichnungen mit CNC-gerechter Bemaßung anfertigen.
+Die Schülerinnen und Schüler können schmiedetechnische Zeichnungen anfertigen.
 
 ### Lehrstoff:
 
@@ -1938,7 +2036,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Werkzeugbautechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Zeichnungen von werkzeugbautechnischen Teilen mit CNCgerechter Bemaßung anfertigen.
+Die Schülerinnen und Schüler können
+
+- – automatisierungsbezogene Datenexporte und Konvertierungen durchführen,
+
+- – Zeichnungen von werkzeugbautechnischen Teilen mit CNCgerechter Bemaßung anfertigen.
 
 ### Lehrstoff:
 
@@ -1948,7 +2050,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Schweißtechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können schweißtechnische Zeichnungen mit CNC-gerechter Bemaßung anfertigen.
+Die Schülerinnen und Schüler können
+
+- – automatisierungsbezogene Datenexporte und Konvertierungen durchführen,
+
+- – schweißtechnische Zeichnungen mit CNC-gerechter Bemaßung anfertigen.
 
 ### Lehrstoff:
 
@@ -1958,7 +2064,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Zerspanungstechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Zeichnungen von zerspanungstechnischen Teilen mit CNCgerechter Bemaßung anfertigen.
+Die Schülerinnen und Schüler können
+
+- – automatisierungsbezogene Datenexporte und Konvertierungen durchführen,
+
+- – Zeichnungen von zerspanungstechnischen Teilen mit CNCgerechter Bemaßung anfertigen.
 
 ### Lehrstoff:
 
@@ -1972,7 +2082,19 @@ Die Schülerinnen und Schüler können
 
 - – Schaltpläne lesen sowie diese unter Verwendung normgerechter Schaltzeichen skizzieren, zeichnen und erklären,
 
-- – Pläne aus dem Bereich der Automatisierungstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen.
+- – Pläne aus dem Bereich der Automatisierungstechnik lesen und erklären sowie diese normgerecht skizzieren und zeichnen,
+
+- – automatisierungsbezogene Datenexporte und Konvertierungen durchführen.
+
+### Lehrstoff:
+
+Technische Zeichnungen.
+
+Zusätzliche Spezifikationen für das Spezialmodul Digitale Fertigungstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können Zeichnungen für die digitale Fertigung anfertigen.
 
 ### Lehrstoff:
 
@@ -2040,7 +2162,9 @@ Die Schülerinnen und Schüler können
 
 - – für die Fahrzeugbautechnik relevante Versuche aus dem Bereich der Mechanik und der Werkstoffprüfung durchführen, Protokolle erstellen sowie die Ergebnisse interpretieren und präsentieren,
 
-- – pneumatische und hydraulische Schaltungen nach einem Schaltplan aufbauen, Messungen durchführen, Messprotokolle erstellen sowie die Messergebnisse interpretieren und präsentieren.
+- – pneumatische und hydraulische Schaltungen nach einem Schaltplan aufbauen, Messungen durchführen, Messprotokolle erstellen sowie die Messergebnisse interpretieren und präsentieren,
+
+- – elektronische Bremssysteme analysieren, eine Fehlersuche an diesen Systemen durchführen sowie die Ergebnisse auswerten.
 
 ### Lehrstoff:
 
@@ -2114,39 +2238,19 @@ Die Schülerinnen und Schüler können für die Zerspanungstechnik relevante Ver
 
 Mechanik. Werkstoffprüfung.
 
-Zusätzliche Spezifikationen für das Spezialmodul Designtechnik:
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- – fachspezifische Arbeiten an Maschinen und Geräten im Labor durchführen, geeignete Mess- und Prüfinstrumente einsetzen sowie Messprotokolle erstellen,
+- – für die Sicherheitstechnik relevante Versuche aus dem Bereich der Mechanik und der Werkstoffprüfung durchführen, Protokolle erstellen sowie die Ergebnisse interpretieren und präsentieren,
 
-- – Werkstoffprüfungen durchführen sowie die Ergebnisse bei der Gestaltung und Planung von berufsspezifischen Werkstücken berücksichtigen.
-
-### Lehrstoff:
-
-Messen und Prüfen. Werkstoffprüfung.
-
-Zusätzliche Spezifikationen für das Spezialmodul Konstruktionstechnik:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können berufsspezifische Versuche an Maschinen und Geräten im Labor durchführen, geeignete Mess- und Prüfinstrumente einsetzen sowie Messprotokolle erstellen sowie die Ergebnisse interpretieren.
+- – berufsspezifische Versuche zu Verbindungs-, Befestigungs- und Montagetechniken durchführen, Protokolle erstellen sowie die Ergebnisse interpretieren und präsentieren.
 
 ### Lehrstoff:
 
-Messen und Prüfen.
-
-Zusätzliche Spezifikationen für das Spezialmodul Prozess- und Fertigungstechnik:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können berufsspezifische Versuche an Maschinen und Geräten im Labor durchführen, geeignete Mess- und Prüfinstrumente einsetzen sowie Messprotokolle erstellen sowie die Ergebnisse interpretieren.
-
-### Lehrstoff:
-
-Messen und Prüfen.
+Mechanik. Werkstoffprüfung. Messen und Prüfen.
 
 ### Kompetenzbereich Automatisierung
 
@@ -2158,7 +2262,7 @@ Die Schülerinnen und Schüler können
 
 - – geeignete Messgeräte für Schalt- und Messübungen an Stromkreisen auswählen und Messungen durchführen,
 
-- – CNC-Technik in fertigungstechnischen Prozessen unter Berücksichtigung der Qualitätssicherung einsetzen.
+- – computerunterstützte Fertigungsprozesse unter Berücksichtigung der Qualitätssicherung umsetzen.
 
 ### Lehrstoff:
 
@@ -2172,7 +2276,9 @@ Die Schülerinnen und Schüler können
 
 - – in der Maschinenbautechnik eingesetzte hydraulische, pneumatische, elektrische, elektronische und kombinierte Steuerungen aufbauen, Messungen durchführen und Messprotokolle erstellen,
 
-- – NC- bzw. CNC-Technik in maschinenbautechnischen Fertigungsprozessen einsetzen.
+- – NC- bzw. CNC-Technik in maschinenbautechnischen Fertigungsprozessen einsetzen,
+
+- – Automatisierungstechnik in der Maschinenbautechnik einsetzen.
 
 ### Lehrstoff:
 
@@ -2182,11 +2288,15 @@ Zusätzliche Spezifikationen für das Hauptmodul Fahrzeugbautechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können NC- bzw. CNC-Technik in fahrzeugbautechnischen Fertigungsprozessen einsetzen.
+Die Schülerinnen und Schüler können
+
+- – in der Fahrzeugbautechnik eingesetzte hydraulische, pneumatische, elektrische, elektronische und kombinierte Steuer- und Regelsysteme planen und aufbauen, Messungen durchführen und Messprotokolle erstellen,
+
+- – computerunterstützte Systeme in fahrzeugbautechnischen Fertigungsprozessen einsetzen.
 
 ### Lehrstoff:
 
-Automatisierungstechnik.
+Automatisierungstechnik. Messen und Prüfen.
 
 Zusätzliche Spezifikationen für das Hauptmodul Metallbau- und Blechtechnik:
 
@@ -2216,16 +2326,6 @@ Die Schülerinnen und Schüler können
 
 Automatisierungstechnik. Messen und Prüfen.
 
-Zusätzliche Spezifikationen für das Hauptmodul Schmiedetechnik:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können NC- bzw. CNC-Technik in schmiedetechnischen Fertigungsprozessen einsetzen.
-
-### Lehrstoff:
-
-Automatisierungstechnik.
-
 Zusätzliche Spezifikationen für das Hauptmodul Werkzeugbautechnik:
 
 ### Bildungs- und Lehraufgabe:
@@ -2234,7 +2334,9 @@ Die Schülerinnen und Schüler können
 
 - – in der Werkzeugbautechnik eingesetzte hydraulische, pneumatische, elektrische, elektronische und kombinierte Steuerungen aufbauen, Messungen durchführen und Messprotokolle erstellen,
 
-- – NC- bzw. CNC-Technik in werkzeugbautechnischen Fertigungsprozessen einsetzen.
+- – NC- bzw. CNC-Technik in werkzeugbautechnischen Fertigungsprozessen einsetzen,
+
+- – Automatisierungstechnik in der Werkzeugbautechnik einsetzen.
 
 ### Lehrstoff:
 
@@ -2244,7 +2346,11 @@ Zusätzliche Spezifikationen für das Hauptmodul Schweißtechnik:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können NC- bzw. CNC-Technik in schweißtechnischen Fertigungsprozessen einsetzen.
+Die Schülerinnen und Schüler können
+
+- – NC- bzw. CNC-Technik in schweißtechnischen Fertigungsprozessen einsetzen,
+
+- – Automatisierungstechnik in der Schweißtechnik einsetzen.
 
 ### Lehrstoff:
 
@@ -2258,7 +2364,25 @@ Die Schülerinnen und Schüler können
 
 - – in der Zerspanungstechnik eingesetzte hydraulische, pneumatische, elektrische, elektronische und kombinierte Steuerungen aufbauen, Messungen durchführen und Messprotokolle erstellen,
 
-- – NC- bzw. CNC-Technik in zerspanungstechnischen Fertigungsprozessen einsetzen.
+- – NC- bzw. CNC-Technik sowie CAM in zerspanungstechnischen Fertigungsprozessen einsetzen,
+
+- – Automatisierungstechnik in der Zerspanungstechnik einsetzen.
+
+### Lehrstoff:
+
+Automatisierungstechnik. Messen und Prüfen.
+
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – in der Sicherheitstechnik eingesetzte mechanische, elektromechanische und elektronische Steuerungen aufbauen, Messungen durchführen und Messprotokolle erstellen,
+
+- – NC- bzw. CNC-Technik in der Sicherheitstechnik einsetzen,
+
+- – drahtgebundene und drahtlose sicherheitsrelevante Automatisierungssysteme mit Standardsoftware konfigurieren, programmieren und parametrieren.
 
 ### Lehrstoff:
 
@@ -2272,11 +2396,23 @@ Die Schülerinnen und Schüler können
 
 - – elektrotechnische Installationen anhand von Plänen und unter Berücksichtigung sicherheitstechnischer Richtlinien aufbauen, deren Funktion überprüfen, Fehler beheben, Messungen durchführen sowie die Ergebnisse interpretieren und dokumentieren,
 
-- – elektrische, pneumatische, elektropneumatische, hydraulische und elektro-hydraulische Bauteile und Baugruppen der Steuerungs- und Regelungstechnik aufbauen, überprüfen und in Betrieb nehmen.
+- – elektrische, pneumatische, elektropneumatische, hydraulische und elektro-hydraulische Bauteile und Baugruppen der Steuerungs- und Regelungstechnik aufbauen, überprüfen und in Betrieb nehmen,
+
+- – Automatisierungstechnik in ihrem Berufsfeld einsetzen.
 
 ### Lehrstoff:
 
-Steuerungs- und Regelungstechnik.
+Messen und Prüfen. Automatisierungstechnik. Steuerungs- und Regelungstechnik.
+
+Zusätzliche Spezifikationen für das Spezialmodul Digitale Fertigungstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können digitale fertigungstechnische Prozesse festlegen und unter Berücksichtigung der Qualitätssicherung umsetzen.
+
+### Lehrstoff:
+
+Digitale Fertigung.
 
 ### Kompetenzbereich Projektpraktikum
 
@@ -2302,7 +2438,7 @@ Die Schülerinnen und Schüler können
 
 - – berufsspezifische Arbeiten in ergonomisch richtiger Haltung ausführen,
 
-- – nach Übertragung der Maße Halbzeuge und Werkstücke fertigen und auf Maßhaltigkeit überprüfen,
+- – nach Übertragung der Maße Halbzeuge bearbeiten und Werkstücke fertigen sowie diese auf Maßhaltigkeit überprüfen,
 
 - – für einen Arbeitsauftrag benötigte Werk- und Hilfsstoffe auswählen, beschaffen, für die Fertigung vorbereiten, fachgerecht bearbeiten bzw. verwenden und Reststoffe vorschriftsmäßig entsorgen,
 
@@ -2344,7 +2480,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Fahrzeugbautechnik:
 
 Die Schülerinnen und Schüler können
 
-- – geeignete Schweiß- und Trennverfahren unter Beachtung der zu bearbeitenden Werkstoffe auswählen und fachgerecht umsetzen,
+- – geeignete Schweißverfahren, andere Fügeverfahren sowie Trennverfahren unter Beachtung der zu bearbeitenden Werkstoffe auswählen und fachgerecht umsetzen,
 
 - – fahrzeugbautechnische Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Berücksichtigung einschlägiger Sicherheitsvorschriften verwenden und instand halten,
 
@@ -2408,7 +2544,7 @@ Die Schülerinnen und Schüler können
 
 - – geeignete Metalle auftragsbezogen auswählen und bearbeiten sowie schmiedetechnische Arbeiten fachgerecht durchführen,
 
-- – Montagearbeiten fachgerecht durchführen,
+- – Montage- und Wartungsarbeiten fachgerecht durchführen,
 
 - – vorgefertigte Schmiedeprodukte fachgerecht verarbeiten,
 
@@ -2457,6 +2593,24 @@ Die Schülerinnen und Schüler können
 - – zerspanungstechnische Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Berücksichtigung einschlägiger Sicherheitsvorschriften verwenden und instand halten,
 
 - – zerspanungsbautechnische Arbeitsverfahren und -techniken anwenden.
+
+### Lehrstoff:
+
+Arbeitsverfahren und -techniken. Werkzeuge, Maschinen, Geräte und Vorrichtungen. Sicherheitsvorschriften.
+
+Zusätzliche Spezifikationen für das Hauptmodul Sicherheitstechnik:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – geeignete Schweiß- und Trennverfahren unter Beachtung der zu bearbeitenden Werkstoffe auswählen und fachgerecht umsetzen,
+
+- – in der Sicherheitstechnik eingesetzte Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Berücksichtigung einschlägiger Sicherheitsvorschriften verwenden und instand halten,
+
+- – berufsspezifische Arbeitsverfahren und -techniken anwenden,
+
+- – statische Verbindungs-, Befestigungs- und Montagetechniken fachgerecht einsetzen.
 
 ### Lehrstoff:
 

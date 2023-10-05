@@ -4,6 +4,8 @@
 
 ### IMMOBILIENKAUFMANN/IMMOBILIENKAUFFRAU
 
+## (Schwerpunkte: Bauträger oder Makler oder Verwalter)
+
 ### I. STUNDENTAFEL
 
 Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Religionsunterricht), davon in der ersten, zweiten und dritten Schulstufe mindestens je 320 Unterrichtsstunden.
@@ -70,7 +72,7 @@ Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deut
 
 - – lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
 
-Für den Förderunterricht gem. § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
+Für den Förderunterricht gemäß § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
 
 ### III. ALLGEMEINE BESTIMMUNGEN, ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND UNTERRICHTSPRINZIPIEN
 
@@ -124,7 +126,11 @@ Der Unterricht ist handlungsorientiert zu gestalten und hat sich an den Anforder
 
 Bei der Unterrichtsplanung und Erarbeitung von Aufgabenstellungen sind die Querverbindungen zu anderen Pflichtgegenständen zu berücksichtigen. Im Unterricht sind komplexe Aufgabenstellungen einzusetzen, welche die Schülerinnen und Schüler zur selbstständigen Planung, Durchführung, Überprüfung, Korrektur und Bewertung praxisnaher Arbeiten führen und den Kompetenzaufbau fördern.
 
+Nachhaltigkeit ist als Querschnittsthema in allen Unterrichtsgegenständen zu behandeln, wobei insbesondere auch die branchenspezifisch erforderlichen „green skills“ thematisiert und sichtbar gemacht werden sollen. Darüber hinaus sind Schülerinnen und Schüler dabei anzuleiten, sich jene Kompetenzen anzueignen, die erforderlich sind, um in einer nachhaltigen und ressourceneffizienten Gesellschaft zu leben, sie zu entwickeln und zu unterstützen.
+
 Lehrmethoden sind so zu wählen, dass sie das soziale Lernen und die individuelle Förderung sicherstellen sowie beide Geschlechter gleichermaßen ansprechen. Lehrerinnen und Lehrer sind angehalten, ein (Lern-)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren sowie die Schülerinnen und Schüler anzuregen, dies gleichermaßen zu tun.
+
+Die Schülerinnen und Schüler sind durch geeignete Lernsettings auf den produktiven Umgang mit belastenden Situationen in ihrem Arbeitsalltag vorzubereiten und in ihrer Resilienz zu stärken (Mental Health/Psychische Gesundheit). Die Schülerinnen und Schüler sind für die Bedeutung von zielgruppengerechten Unterstützungssystemen zu sensibilisieren.
 
 Zur Förderung des selbsttätigen Erwerbs von Kenntnissen, Fertigkeiten und Fähigkeiten sind Methoden zur Weiterentwicklung von Lerntechniken in der Unterrichtsgestaltung zu berücksichtigen.
 
@@ -188,7 +194,7 @@ Verständnis für die Grammatik und das Erlernen des Wortschatzes ergeben sich a
 
 ### VII. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN BETRIEBSWIRTSCHAFTLICHEN UNTERRICHT
 
-Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei ist der Schriftverkehr integrierter Bestandteil.
+Die Unterrichtsplanung ist insbesondere auf die Erreichung folgender Lernergebnisse auszurichten: das Verständnis von wirtschaftlichen Zusammenhängen, entrepreneurship- und intrapreneurshiporientiertes Denken sowie reflektiertes Konsumverhalten. Aufgabenstellungen sind so zu wählen, dass die Problemlösungskompetenz im Mittelpunkt steht. Dabei sind sowohl soziale, ökologische als auch ökonomische Auswirkungen wirtschaftlicher Entscheidungen mit einzubeziehen und die Schülerinnen und Schüler für die Bedeutung von nachhaltigem Wirtschaften zu sensibilisieren. Der Kontakt zu Behörden, Beratungsstellen und Institutionen ist zu fördern. Dabei ist der Schriftverkehr integrierter Bestandteil.
 
 Der Unterricht soll von den Erfahrungen der Schülerinnen und Schüler sowie von aktuellen Anlässen ausgehen, wobei entsprechend den Besonderheiten des Lehrberufes und den regionalen Gegebenheiten Schwerpunkte zu setzen sind. Bei der Planung des Unterrichts ist auf das fachübergreifende Prinzip insbesondere auch im Zusammenhang mit projektspezifischen Arbeitsaufträgen Bedacht zu nehmen.
 
@@ -242,7 +248,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
+Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz 1987. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
 
 ### Kompetenzbereich Leben in der Gesellschaft
 
@@ -258,11 +264,13 @@ Die Schülerinnen und Schüler können
 
 - – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
+- – Einsatzgebiete künstlicher Intelligenz aufzeigen, Chancen und Risiken bewerten sowie Strategien zu einem verantwortungsvollen Umgang mit künstlicher Intelligenz erarbeiten,
+
 - – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
-Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Generationenvertrag.
+Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien und Manipulation. Künstliche Intelligenz. Generationenvertrag.
 
 ### Kompetenzbereich Mitgestalten in der Gesellschaft
 
@@ -280,6 +288,8 @@ Die Schülerinnen und Schüler
 
 - – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
+- – können den Begriff „Umfassende Landesverteidigung“ erklären und entsprechende Maßnahmen beschreiben,
+
 - – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
 - – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
@@ -290,7 +300,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
+Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grund- und Menschenrechte. Politisches System Österreichs. Umfassende Landesverteidigung. Politisches System der Europäischen Union. Öffentliche Verwaltung. Leistungen der öffentlichen Hand. Internationale Zusammenarbeit.
 
 ### DEUTSCH UND KOMMUNIKATION
 
@@ -394,7 +404,7 @@ Die Schülerinnen und Schüler können unter der Voraussetzung, dass langsam und
 
 - – vertraute Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie dem betrieblichen Leistungsangebot verstehen,
 
-- – vertraute Fachbegriffe im Zusammenhang mit Vertragsanbahnungen und –abwicklungen, Immobilien, dem Grundbuch sowie mit Spar- und Finanzierungsformen verstehen.
+- – vertraute Fachbegriffe im Zusammenhang mit Vertragsanbahnungen und -abwicklungen, Immobilien, dem Grundbuch sowie mit Spar- und Finanzierungsformen verstehen.
 
 ### Lehrstoff:
 
@@ -782,15 +792,11 @@ Konsumverhalten. Globalisierung. Ökologie.
 
 Die Schülerinnen und Schüler können
 
-- – zielgruppenspezifische Finanzierungsmöglichkeiten erklären, Beratungen betreffend Fördermöglichkeiten und steuerliche Vergünstigungen durchführen sowie über mögliche Kreditsicherungen informieren,
-
 - – branchenspezifische Verträge erklären und zielgruppenadäquat darlegen,
-
-- – rechtliche Grundlagen von Kauf-, Miet- und Pachtverträgen recherchieren und darstellen sowie bei Vertragsverletzungen situationsbezogene Maßnahmen setzen,
 
 - – dem Grundbuch Informationen entnehmen und Eintragungen veranlassen,
 
-- – Betriebskosten, Miet- und Pachtzins, Bewirtschaftungskosten, Veränderungen sowie Anpassungen berechnen und argumentieren sowie Darlehensangebote vergleichen,
+- – Nutzfläche, Betriebskosten, Miet- und Pachtzins, Bewirtschaftungskosten, Veränderungen sowie Anpassungen berechnen und argumentieren sowie Darlehensangebote vergleichen,
 
 - – in der internationalen Geschäftswelt gängige Arbeits- und Umgangsformen recherchieren und beschreiben,
 
@@ -800,11 +806,65 @@ Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangeb
 
 ### Lehrstoff:
 
-Immobilienfinanzierung. Fördermöglichkeiten. Verträge und Vertragsverletzungen. Rechtliche Grundlagen. Grundbuch. Be- und Abrechnungen. Business Behaviour. Sozialformen des Arbeitens.
+Verträge. Grundbuch. Be- und Abrechnungen. Business Behaviour. Sozialformen des Arbeitens.
 
 ### Lehrstoff der Vertiefung:
 
-Immobilienfinanzierung. Fördermöglichkeiten. Be- und Abrechnungen. Business Behaviour.
+Be- und Abrechnungen. Business Behaviour.
+
+Zusätzliche Spezifikationen für den Schwerpunkt Bauträger:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – zielgruppenspezifische Finanzierungsmöglichkeiten erklären, Beratungen betreffend Fördermöglichkeiten und steuerliche Vergünstigungen durchführen sowie über mögliche Kreditsicherungen informieren,
+
+- – Gewährleistungsansprüche im Zusammenhang mit der Bautätigkeit beurteilen sowie den entsprechenden Schriftverkehr vorbereiten.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Immobilienfinanzierung. Fördermöglichkeiten. Gewährleistung.
+
+### Lehrstoff der Vertiefung:
+
+Immobilienfinanzierung. Fördermöglichkeiten.
+
+Zusätzliche Spezifikationen für den Schwerpunkt Makler:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – zielgruppenspezifische Finanzierungsmöglichkeiten erklären, Beratungen betreffend Fördermöglichkeiten und steuerliche Vergünstigungen durchführen sowie über mögliche Kreditsicherungen informieren,
+
+- – rechtliche Grundlagen von Kauf-, Miet- und Pachtverträgen recherchieren und darstellen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Immobilienfinanzierung. Fördermöglichkeiten. Verträge. Rechtliche Grundlagen.
+
+### Lehrstoff der Vertiefung:
+
+Immobilienfinanzierung. Fördermöglichkeiten.
+
+Zusätzliche Spezifikationen für den Schwerpunkt Verwalter:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – rechtliche Grundlagen von Kauf-, Miet- und Pachtverträgen recherchieren und darstellen sowie bei Vertragsverletzungen situationsbezogene Maßnahmen setzen,
+
+- – die Bearbeitung von Schadensmeldungen beschreiben sowie Maßnahmen zur Schadensbeseitigung planen.
+
+### Lehrstoff:
+
+Verträge und Vertragsverletzungen. Rechtliche Grundlagen. Schadensmeldungen.
 
 ### Kompetenzbereich Arbeitsplatz Büro
 
@@ -818,19 +878,27 @@ Die Schülerinnen und Schüler können
 
 - – unter Berücksichtigung der gesetzlichen Rahmenbedingungen Informationen mit Hilfe elektronischer Medien beschaffen und verarbeiten sowie Möglichkeiten der Nachrichtenübermittlung situationsadäquat auswählen,
 
-- – Maßnahmen zur Immobilienverwaltung und -bestandspflege aufzeigen sowie Grundstücks-, Gebäude-, Wohnungs-, Miet- und Pachtakten führen,
-
 - – Termine mittels elektronischer Medien planen, überwachen und sind in der Lage, Optimierungsmöglichkeiten für ihr eigenes Zeitmanagement sowohl im betrieblichen als auch im persönlichen Bereich zu entwickeln und umzusetzen.
 
 Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Gesundheitsförderung. Berufliches Anforderungsprofil. Höflichkeitsnormen. Informationstechnologien. Informationsbeschaffung und –verarbeitung. Immobilienbestandspflege. Aktenverwaltung. Zeitmanagement.
+Gesundheitsförderung. Berufliches Anforderungsprofil. Höflichkeitsnormen. Informationstechnologien. Informationsbeschaffung und -verarbeitung. Zeitmanagement.
 
 ### Lehrstoff der Vertiefung:
 
 Informationsverarbeitung.
+
+Zusätzliche Spezifikationen für den Schwerpunkt Verwalter:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können Maßnahmen zur Immobilienverwaltung und -bestandspflege aufzeigen sowie Grundstücks-, Gebäude-, Wohnungs-, Miet- und Pachtakten führen.
+
+### Lehrstoff:
+
+Immobilienbestandspflege. Aktenverwaltung.
 
 ### Kompetenzbereich Unternehmensgründung und -führung
 
@@ -840,8 +908,6 @@ Die Schülerinnen und Schüler können
 
 - – Prinzipien und Methoden des Projektmanagements anwenden sowie Projekte unter Einbeziehung von Kreativitäts- und Präsentationstechniken situationsadäquat präsentieren,
 
-- – Pläne lesen, bei der Beurteilung und bei der Verkaufspreisberechnung mitwirken, den Einfluss von Lage, Beschaffenheit und Zustand der Immobilie auf den Verkaufspreis argumentieren, Miete und Pacht berechnen sowie zielgruppenadäquat darlegen,
-
 - – Rechte und Pflichten als Arbeitgeberin bzw. Arbeitgeber und Arbeitnehmerin bzw. Arbeitnehmer beschreiben, mögliche Konsequenzen bei Konflikten darstellen, Lösungen finden und begründen,
 
 - – Aufgaben und Organisationsformen von Hausverwaltungen, Maklern und Bauträgern darstellen.
@@ -850,11 +916,31 @@ Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangeb
 
 ### Lehrstoff:
 
-Projektmanagement. Pläne. Immobilienbewertung. Dienstpflichten. Arbeitsrecht. Hausverwaltung. Makler. Bauträger.
+Projektmanagement. Dienstpflichten. Arbeitsrecht. Hausverwaltung. Makler. Bauträger.
 
 ### Lehrstoff der Vertiefung:
 
-Projektmanagement. Immobilienbewertung. Arbeitsrecht.
+Projektmanagement. Arbeitsrecht.
+
+Zusätzliche Spezifikationen für die Schwerpunkte Bauträger und Makler:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – Pläne lesen, bei der Beurteilung und bei der Verkaufspreisberechnung mitwirken, den Einfluss von Lage, Beschaffenheit und Zustand der Immobilie auf den Verkaufspreis argumentieren, Miete und Pacht berechnen sowie diese zielgruppenadäquat darlegen,
+
+- – Verkaufsunterlagen und Verwertungskonzepte zielgruppengerecht präsentieren.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+
+### Lehrstoff:
+
+Pläne. Immobilienbewertung. Verkaufsunterlagen und Verwertungskonzepte.
+
+### Lehrstoff der Vertiefung:
+
+Immobilienbewertung.
 
 ### BÜROPROZESSE
 
