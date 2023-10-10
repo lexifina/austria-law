@@ -2,6 +2,4 @@
 
 ### Zusatztafel „auf Züge achten“
 
-/Dokumente/Bundesnormen/NOR40140552/hauptdokument.img1is.jpg
-
-/Dokumente/Bundesnormen/NOR40140552/hauptdokument.img2is.jpg
+/Dokumente/Bundesnormen/NOR40256232/hauptdokument.img1is.jpg
