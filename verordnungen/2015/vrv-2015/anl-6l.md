@@ -2,4 +2,4 @@
 
 ### Nachweis über verwaltete Einrichtungen
 
-(Anm.: Anlage 6l ist als PDF dokumentiert.)
+(Anm.: Anlage 6l als PDF dokumentiert)

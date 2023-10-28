@@ -2,4 +2,4 @@
 
 ### Voranschlags- und Rechnungsquerschnitt (Länder)
 
-(Anm.: Anlage 5a ist als PDF dokumentiert.)
+(Anm.: Anlage 5a als PDF dokumentiert)

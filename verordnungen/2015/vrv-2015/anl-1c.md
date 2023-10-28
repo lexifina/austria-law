@@ -2,4 +2,4 @@
 
 ### Vermögenshaushalt
 
-(Anm.: Anlage 1c ist als PDF dokumentiert.)
+(Anm.: Anlage 1c als PDF dokumentiert)

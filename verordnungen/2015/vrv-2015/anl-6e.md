@@ -2,4 +2,4 @@
 
 ### Nachweis über Geldverbindlichkeiten der ausgegliederten Krankenanstalten und betriebsgesellschaften der Länder
 
-(Anm.: Anlage 6e ist als PDF dokumentiert.)
+(Anm.: Anlage 6e als PDF dokumentiert)

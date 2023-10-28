@@ -2,4 +2,4 @@
 
 ### Nutzungsdauertabelle
 
-(Anm.: Anlage 7 ist als PDF dokumentiert.)
+(Anm.: Anlage 7 als PDF dokumentiert)

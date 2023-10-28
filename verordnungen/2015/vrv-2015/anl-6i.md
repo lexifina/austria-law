@@ -2,4 +2,4 @@
 
 ### Leasingspiegel
 
-(Anm.: Anlage 6i ist als PDF dokumentiert.)
+(Anm.: Anlage 6i als PDF dokumentiert)

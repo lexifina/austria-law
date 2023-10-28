@@ -2,4 +2,4 @@
 
 ### Nachweis über haushaltinterne Vergütungen
 
-(Anm.: Anlage 6f ist als PDF dokumentiert.)
+(Anm.: Anlage 6f als PDF dokumentiert)

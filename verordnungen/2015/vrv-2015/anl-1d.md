@@ -2,4 +2,4 @@
 
 ### Nettovermögensveränderungsrechnung
 
-(Anm.: Anlage 1d ist als PDF dokumentiert.)
+(Anm.: Anlage 1d als PDF dokumentiert)

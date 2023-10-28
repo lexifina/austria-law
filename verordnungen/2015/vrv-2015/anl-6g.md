@@ -2,4 +2,4 @@
 
 ### Anlagenspiegel
 
-(Anm.: Anlage 6g ist als PDF dokumentiert.)
+(Anm.: Anlage 6g als PDF dokumentiert)

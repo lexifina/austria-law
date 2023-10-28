@@ -2,4 +2,4 @@
 
 ### Kontenplan und Kontenzuordnungen – Gemeinden
 
-(Anm.: Anlage 3b ist als PDF dokumentiert.)
+(Anm.: Anlage 3b als PDF dokumentiert)

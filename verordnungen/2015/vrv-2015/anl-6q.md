@@ -2,4 +2,4 @@
 
 ### Rückstellungsspiegel
 
-(Anm.: Anlage 6q ist als PDF dokumentiert.)
+(Anm.: Anlage 6q als PDF dokumentiert)

@@ -2,4 +2,4 @@
 
 ### Ergebnishaushalt
 
-(Anm.: Anlage 1a ist als PDF dokumentiert.)
+(Anm.: Anlage 1a als PDF dokumentiert)

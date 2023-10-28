@@ -2,4 +2,4 @@
 
 ### Nachweis über derivative Finanzinstrumente ohne Grundgeschäft
 
-(Anm.: Anlage 6o ist als PDF dokumentiert.)
+(Anm.: Anlage 6o als PDF dokumentiert)

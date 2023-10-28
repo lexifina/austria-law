@@ -2,4 +2,4 @@
 
 ### Haftungsnachweis
 
-(Anm.: Anlage 6r ist als PDF dokumentiert.)
+(Anm.: Anlage 6r als PDF dokumentiert)

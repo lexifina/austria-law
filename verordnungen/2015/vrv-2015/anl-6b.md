@@ -2,4 +2,4 @@
 
 ### Nachweis über Haushaltsrücklagen und Zahlungsmittelreserven
 
-(Anm.: Anlage 6b ist als PDF dokumentiert.)
+(Anm.: Anlage 6b als PDF dokumentiert)

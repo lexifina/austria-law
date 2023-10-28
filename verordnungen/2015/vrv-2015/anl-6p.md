@@ -2,4 +2,4 @@
 
 ### Einzelnachweis über Risiken von Finanzinstrumenten
 
-(Anm.: Anlage 6p ist als PDF dokumentiert.)
+(Anm.: Anlage 6p als PDF dokumentiert)

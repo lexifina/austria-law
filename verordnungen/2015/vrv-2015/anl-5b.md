@@ -2,4 +2,4 @@
 
 ### Voranschlags- und Rechnungsquerschnitt (Gemeinden )
 
-(Anm.: Anlage 5b ist als PDF dokumentiert.)
+(Anm.: Anlage 5b als PDF dokumentiert)

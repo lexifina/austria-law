@@ -2,4 +2,4 @@
 
 ### Liste der nicht bewerteten Kulturgüter
 
-(Anm.: Anlage 6h ist als PDF dokumentiert.)
+(Anm.: Anlage 6h als PDF dokumentiert)

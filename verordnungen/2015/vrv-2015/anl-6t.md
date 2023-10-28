@@ -2,4 +2,4 @@
 
 ### Einzelnachweis über die nicht voranschlagswirksame Gebarung gem. § 12
 
-(Anm.: Anlage 6t ist als PDF dokumentiert.)
+(Anm.: Anlage 6t als PDF dokumentiert)

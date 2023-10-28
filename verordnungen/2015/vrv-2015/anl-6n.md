@@ -2,4 +2,4 @@
 
 ### Einzelnachweis über aktive Finanzinstrumente
 
-(Anm.: Anlage 6n ist als PDF dokumentiert.)
+(Anm.: Anlage 6n als PDF dokumentiert)

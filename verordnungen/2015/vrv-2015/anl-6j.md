@@ -2,4 +2,4 @@
 
 ### Nachweis über unmittelbare Beteiligungen der Gebietskörperschaft
 
-(Anm.: Anlage 6j ist als PDF dokumentiert.)
+(Anm.: Anlage 6j als PDF dokumentiert)
