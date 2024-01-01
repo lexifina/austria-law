@@ -1,7 +1,11 @@
-| Anlage 2, Vorderseite | Papierfarbe: weiß |
+### Anlage 2, Vorderseite
 
-/Dokumente/Bundesnormen/NOR40188403/hauptdokument.img1is.jpg
+### Papierfarbe: weiß
 
-| Anlage 2, Rückseite | Papierfarbe: weiß |
+/Dokumente/Bundesnormen/NOR40250953/hauptdokument.img1is.png
 
-/Dokumente/Bundesnormen/NOR40188403/hauptdokument.img2is.jpg
+### Anlage 2, Rückseite
+
+### Papierfarbe: weiß
+
+/Dokumente/Bundesnormen/NOR40250953/hauptdokument.img2is.png
