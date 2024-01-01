@@ -110,47 +110,47 @@ Für die Anfertigung wird, sofern die Herstellungsmenge von 1 kg der Preisberech
 
 Als Vergütungen sind in die Berechnung einzusetzen:
 
-| a) | für die Herstellung von Destillaten und kohlensäurefreiem Wasser, einschließlich aller Nebenarbeiten, für 1 kg oder weniger ........................................................................................................ | 4,40 Euro |
+| a) | für die Herstellung von Destillaten und kohlensäurefreiem Wasser, einschließlich aller Nebenarbeiten, für 1 kg oder weniger ........................................................................................................ | 7,80 Euro |
 
-| b) | für die Entkeimung nach den Bestimmungen des Arzneibuches, für 1 kg .......................................................................................... | 13,80 Euro |
+| b) | für die Entkeimung nach den Bestimmungen des Arzneibuches, für 1 kg .......................................................................................... | 24,45 Euro |
 
-| c) | für das Kochen von Ölen oder weingeisthaltigen Flüssigkeiten, einschließlich des etwa erforderlichen Abdampfens, Pressens und Filterns, für 1 kg ........................................................................... | 13,80 Euro |
+| c) | für das Kochen von Ölen oder weingeisthaltigen Flüssigkeiten, einschließlich des etwa erforderlichen Abdampfens, Pressens und Filterns, für 1 kg ........................................................................... | 24,45 Euro |
 
-| d) | für die Herstellung von Mischungen von Flüssigkeiten, für 1 kg ....................................................................................................... | 1,80 Euro |
+| d) | für die Herstellung von Mischungen von Flüssigkeiten, für 1 kg ....................................................................................................... | 3,20 Euro |
 
-| e) | für die Herstellung von Lösungen, einschließlich der Extraktion und Filtration von Salzen, für 1 kg ............................................... | 3,50 Euro |
+| e) | für die Herstellung von Lösungen, einschließlich der Extraktion und Filtration von Salzen, für 1 kg ............................................... | 6,20 Euro |
 
-| von Balsamen oder Ölen, für 1 kg ................................................ | 5,20 Euro |
+| von Balsamen oder Ölen, für 1 kg ................................................ | 9,20 Euro |
 
-| ist bei der Herstellung von Lösungen Erwärmen erforderlich, so erhöhen sich diese Vergütungen um je ......................................... | 3,50 Euro |
+| ist bei der Herstellung von Lösungen Erwärmen erforderlich, so erhöhen sich diese Vergütungen um je ......................................... | 6,20 Euro |
 
-| f) | für die Herstellung von Ceraten, Pflastern oder Seifen, für 1 kg ....................................................................................................... | 13,80 Euro |
+| f) | für die Herstellung von Ceraten, Pflastern oder Seifen, für 1 kg ....................................................................................................... | 24,45 Euro |
 
-| g) | für die Mengung von feinen Pulvern, für 1 kg ............................ | 3,50 Euro |
+| g) | für die Mengung von feinen Pulvern, für 1 kg ............................ | 6,20 Euro |
 
-| für die Mengung von Tees oder groben Pulvern, für 1 kg ........... | 1,80 Euro |
+| für die Mengung von Tees oder groben Pulvern, für 1 kg ........... | 3,20 Euro |
 
-| h) | für die Herstellung von Salben, Pasten, für 1 kg ohne Schmelzen ....................................................................................................... | 6,90 Euro |
+| h) | für die Herstellung von Salben, Pasten, für 1 kg ohne Schmelzen ....................................................................................................... | 12,20 Euro |
 
-| für die Herstellung von Emulsionen ohne Schmelzen ................. | 8,70 Euro |
+| für die Herstellung von Emulsionen ohne Schmelzen ................. | 15,40 Euro |
 
-| wenn dabei Schmelzen erforderlich ist ........................................ | 13,80 Euro |
+| wenn dabei Schmelzen erforderlich ist ........................................ | 24,45 Euro |
 
-| i) | für die Herstellung von Tinkturen, Elixieren, Weinen oder Essigen, wenn dabei eine Extraktion von Pflanzenstoffen erforderlich ist, für 1 kg .............................................................. | 17,30 Euro |
+| i) | für die Herstellung von Tinkturen, Elixieren, Weinen oder Essigen, wenn dabei eine Extraktion von Pflanzenstoffen erforderlich ist, für 1 kg .............................................................. | 30,65 Euro |
 
 | Zum Ausgleich des bei der Herstellung von Tinkturen, Elixieren, Weinen und Essigen entstehenden Stoffverlustes wird die Summe aus den Ansätzen der Bestandteile und der Vergütung für die Arbeit um ein Neuntel erhöht. |
 
-| k) | für die Herstellung von Sirupen, für 1 kg .................................... | 6,90 Euro |
+| k) | für die Herstellung von Sirupen, für 1 kg .................................... | 12,20 Euro |
 
-| wenn dabei eine Extraktion eines Arzneimittels erforderlich ist | 13,80 Euro |
+| wenn dabei eine Extraktion eines Arzneimittels erforderlich ist | 24,45 Euro |
 
-| l) | für die Herstellung von Extrakten auf je 1 kg der auszuziehenden Stoffe bei dünnen Extrakten ........................................................ | 10,40 Euro |
+| l) | für die Herstellung von Extrakten auf je 1 kg der auszuziehenden Stoffe bei dünnen Extrakten ........................................................ | 18,40 Euro |
 
-| bei dicken Extrakten .................................................................... | 20,60 Euro |
+| bei dicken Extrakten .................................................................... | 36,50 Euro |
 
-| bei Trockenextrakten ................................................................... | 41,30 Euro |
+| bei Trockenextrakten ................................................................... | 73,15 Euro |
 
-| bei Fluidextrakten ........................................................................ | 20,60 Euro |
+| bei Fluidextrakten ........................................................................ | 36,50 Euro |
 
 Im vorstehenden unter lit. a bis l nicht verzeichnete Arbeiten sind nach den Bestimmungen unter Z 16 zu vergüten.
 
@@ -188,59 +188,59 @@ d) Vergütungen für die zur Herstellung der von der Apothekerin/vom Apotheker z
 
 | Euro | Euro |
 
-| a) | für ein Arzneimittel bis 300 g, das durch Mischen mehrerer Flüssigkeiten bereitet wird | 1,10 | 0,50 |
+| a) | für ein Arzneimittel bis 300 g, das durch Mischen mehrerer Flüssigkeiten bereitet wird | 1,40 | 0,50 |
 
-| einschließlich einer Teilung bis zu 6 Teilen, | 2,20 | 0,75 |
+| einschließlich einer Teilung bis zu 6 Teilen, | 2,85 | 0,75 |
 
-| für die Anfertigung einer Teemischung bis zu 100 g | 1,10 | 0,50 |
+| für die Anfertigung einer Teemischung bis zu 100 g | 1,40 | 0,50 |
 
-| einschließlich einer Teilung bis zu 6 Teilen | 2,20 | 0,75 |
+| einschließlich einer Teilung bis zu 6 Teilen | 2,85 | 0,75 |
 
-| b) | für das Lösen oder Anreiben eines oder mehrerer nicht flüssiger Arzneimittel bis 300 g (ausgenommen das Gebrauchsfertigmachen einer Arzneispezialität) einschließlich einer Teilung bis zu 6 Teilen, | 2,65 | 1,00 |
+| b) | für das Lösen oder Anreiben eines oder mehrerer nicht flüssiger Arzneimittel bis 300 g (ausgenommen das Gebrauchsfertigmachen einer Arzneispezialität) einschließlich einer Teilung bis zu 6 Teilen, | 3,45 | 1,00 |
 
-| für die Herstellung eines wässrigen Pflanzenauszuges ohne Erwärmen bis 300 g, einschließlich einer Teilung bis zu 6 Teilen, | 2,65 | 1,00 |
+| für die Herstellung eines wässrigen Pflanzenauszuges ohne Erwärmen bis 300 g, einschließlich einer Teilung bis zu 6 Teilen, | 3,45 | 1,00 |
 
-| für die Mengung von Pulvern bis 100 g, | 2,75 | 1,00 |
+| für die Mengung von Pulvern bis 100 g, | 3,55 | 1,00 |
 
-| für die Anfertigung von abgeteilten Pulvern bis zu 6 Stück, | 2,75 | 1,00 |
+| für die Anfertigung von abgeteilten Pulvern bis zu 6 Stück, | 3,55 | 1,00 |
 
-| für die Herstellung eines topischen Arzneimittels (Creme, Gel, Paste, Salbe, Emulsion) bis zu 100 g einschließlich einer Teilung bis zu 6 Teilen, | 2,65 | 1,00 |
+| für die Herstellung eines topischen Arzneimittels (Creme, Gel, Paste, Salbe, Emulsion) bis zu 100 g einschließlich einer Teilung bis zu 6 Teilen, | 3,45 | 1,00 |
 
-| für die Herstellung von Tabletten oder Pastillen bis zu 6 Stück, | 2,75 | 1,00 |
+| für die Herstellung von Tabletten oder Pastillen bis zu 6 Stück, | 3,55 | 1,00 |
 
-| für die Herstellung von rektal oder vaginal zu verabreichenden Zäpfchen, Kugeln oder Stäbchen bis zu 3 Stück, | 2,75 | 1,00 |
+| für die Herstellung von rektal oder vaginal zu verabreichenden Zäpfchen, Kugeln oder Stäbchen bis zu 3 Stück, | 3,55 | 1,00 |
 
-| für das Gebrauchsfertigmachen von Arzneispezialitäten | 1,05 | 1,00 |
+| für das Gebrauchsfertigmachen von Arzneispezialitäten | 1,35 | 1,00 |
 
-| c) | für die Herstellung einer Abkochung oder eines Aufgusses bis 300 g einschließlich einer Teilung bis zu 6 Teilen, | 3,30 | 1,00 |
+| c) | für die Herstellung einer Abkochung oder eines Aufgusses bis 300 g einschließlich einer Teilung bis zu 6 Teilen, | 4,25 | 1,00 |
 
-| für die Herstellung einer Tinktur bis zu 300 g einschließlich einer Teilung bis zu 6 Teilen, | 3,30 | 1,00 |
+| für die Herstellung einer Tinktur bis zu 300 g einschließlich einer Teilung bis zu 6 Teilen, | 4,25 | 1,00 |
 
-| für die Herstellung einer Emulsion bis zu 300 g, einschließlich einer Teilung bis zu 6 Teilen, | 3,30 | 1,00 |
+| für die Herstellung einer Emulsion bis zu 300 g, einschließlich einer Teilung bis zu 6 Teilen, | 4,25 | 1,00 |
 
-| für das Abdampfen einer Flüssigkeit bis zu 100 g | 3,30 | 1,00 |
+| für das Abdampfen einer Flüssigkeit bis zu 100 g | 4,25 | 1,00 |
 
-| d) | für das Entkeimen (Gefäß bis zu einer Inhaltsmenge von 300 ml, Gerät, Arzneimittel bis 300 g), | 4,30 | 1,00 |
+| d) | für das Entkeimen (Gefäß bis zu einer Inhaltsmenge von 300 ml, Gerät, Arzneimittel bis 300 g), | 5,55 | 1,00 |
 
-| für die Herstellung einer Lösung unter aseptischen Bedingungen bis 300 g (ausgenommen das Lösen oder Mischen von Arzneispezialitäten unter aseptischen Bedingungen), auch bei Abgabe in geteilter oder vervielfältigter Form bis zu 3 Teilen, | 4,40 | 1,00 |
+| für die Herstellung einer Lösung unter aseptischen Bedingungen bis 300 g (ausgenommen das Lösen oder Mischen von Arzneispezialitäten unter aseptischen Bedingungen), auch bei Abgabe in geteilter oder vervielfältigter Form bis zu 3 Teilen, | 5,70 | 1,00 |
 
-| für die Herstellung von Augentropfen unter aseptischen Bedingungen bis zu 30 g, | 4,30 | 1,00 |
+| für die Herstellung von Augentropfen unter aseptischen Bedingungen bis zu 30 g, | 5,55 | 1,00 |
 
-| für das Lösen oder Mischen von Arzneispezialitäten unter aseptischen Bedingungen | 2,20 | - |
+| für das Lösen oder Mischen von Arzneispezialitäten unter aseptischen Bedingungen | 2,85 | - |
 
-| e) | Ein Zuschlag von ist für das Füllen von Kapseln (Gelatinekapseln, Pulverkapseln aus Papier) einschließlich der Vergütung für die Kapseln bis zu 6 Stück zu berechnen; | 1,10 | 0,25 |
+| e) | Ein Zuschlag von ist für das Füllen von Kapseln (Gelatinekapseln, Pulverkapseln aus Papier) einschließlich der Vergütung für die Kapseln bis zu 6 Stück zu berechnen; | 1,40 | 0,25 |
 
-| Ein Zuschlag von ist für die Herstellung einer isotonen Lösung ohne bestimmten ph-Wert unter aseptischen Bedingungen bis zu 300 g (Augentropfen bis zu 30 g) zu berechnen; | 1,10 | 0,25 |
+| Ein Zuschlag von ist für die Herstellung einer isotonen Lösung ohne bestimmten ph-Wert unter aseptischen Bedingungen bis zu 300 g (Augentropfen bis zu 30 g) zu berechnen; | 1,40 | 0,25 |
 
-| Ein Zuschlag von ist für das Einstellen des pH-Wertes einer Lösung bis zu 300 g (Augentropfen bis zu 30 g) zu berechnen. | 3,30 | 0,75 |
+| Ein Zuschlag von ist für das Einstellen des pH-Wertes einer Lösung bis zu 300 g (Augentropfen bis zu 30 g) zu berechnen. | 4,25 | 0,75 |
 
-| f) | Ein Zuschlag von ist bei Überschreitung der unter lit. a bis e angegebenen Gewichtsmengen oder Stückzahlen für jede darüber hinaus abzugebende kleinere bis gleich große Menge zu verrechnen. | 0,55 | 0,25 |
+| f) | Ein Zuschlag von ist bei Überschreitung der unter lit. a bis e angegebenen Gewichtsmengen oder Stückzahlen für jede darüber hinaus abzugebende kleinere bis gleich große Menge zu verrechnen. | 0,70 | 0,25 |
 
-| g) | Zusatzvergütung im Rahmen eines Suchtgiftprogrammes je Dauerverschreibung | 16,00 | - |
+| g) | Zusatzvergütung im Rahmen eines Suchtgiftprogrammes je Dauerverschreibung | 20,70 | - |
 
-| h) | Zusatzvergütung für die Abgabe psychotroper Substanzen in Teilmengen für PatientInnen, die an einem Substitutionsprogramm teilnehmen, für die Dauer eines Monats | 8,00 | - |
+| h) | Zusatzvergütung für die Abgabe psychotroper Substanzen in Teilmengen für PatientInnen, die an einem Substitutionsprogramm teilnehmen, für die Dauer eines Monats | 10,35 | - |
 
-| i) | Vergütung für jede Füllung von parenteralen Applikationshilfen (zB Schmerzpumpen) | 7,70 | - |
+| i) | Vergütung für jede Füllung von parenteralen Applikationshilfen (zB Schmerzpumpen) | 9,95 | - |
 
 | j) | Sind zur Herstellung eines Arzneimittels Arbeiten aus verschiedenen der oben angegebenen Gruppen lit. a bis c auszuführen, so ist nur die jeweils höchste Vergütung zu berechnen. Sind zur Herstellung eines Arzneimittels mehrere Arbeiten derselben Gruppe erforderlich, so ist die entsprechende Vergütung nur einmal zu berechnen. |
 
