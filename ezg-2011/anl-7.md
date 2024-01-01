@@ -1,4 +1,8 @@
-### (Anm.: Anhang 7)
+### Anhang 7
+
+### zu § 10
+
+## Kriterien für die Prüfung der Emissionsmeldungen aus Luftverkehrstätigkeiten
 
 - 1. Die in Anhang 6 festgelegten allgemeinen Grundsätze und Methoden sind auf die Prüfung von Berichten über Emissionen aus Flügen im Rahmen einer Luftverkehrstätigkeit sinngemäß anzuwenden. Zu diesem Zwecke gilt Folgendes:
 

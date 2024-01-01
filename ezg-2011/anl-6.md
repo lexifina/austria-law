@@ -2,11 +2,11 @@
 
 ### zu § 10
 
-### Kriterien für die Prüfung der Emissionen aus Anlagen
+## Kriterien für die Prüfung der Emissionen aus Anlagen
 
 Allgemeine Grundsätze:
 
-- 1. Die Emissionen aus allen in Anhang 3 oder in einer Verordnung gemäß § 2 Abs. 2 aufgeführten Tätigkeiten und gemäß § 2 Abs. 5 einbezogenen Anlagen unterliegen einer Prüfung.
+- 1. Die Emissionen aus allen in Anhang 3 oder in einer Verordnung gemäß § 2 Abs. 2 aufgeführten Tätigkeiten unterliegen einer Prüfung.
 
 - 2. Im Rahmen des Prüfungsverfahrens ist auf den Bericht gemäß § 9 und auf die Überwachung im Vorjahr einzugehen. Zu prüfen sind ferner die Zuverlässigkeit, Glaubwürdigkeit und Genauigkeit der Überwachungssysteme sowie die übermittelten Daten und Angaben zu den Emissionen, insbesondere:
 

@@ -2,29 +2,29 @@
 
 ### zu §§ 8, 9, 30 und 31
 
-### Grundsätze für die Überwachung und Berichterstattung von Emissionen und Tonnenkilometern aus Luftverkehrstätigkeiten
+## Grundsätze für die Überwachung und Berichterstattung von Emissionen und Tonnenkilometern aus Luftverkehrstätigkeiten
 
 - 1. Überwachung der Kohlenstoffdioxidemissionen:
 
 Die Überwachung der Emissionen gemäß § 8 hat durch Berechnung zu erfolgen. Die Berechnung der Emissionen hat nach folgender Formel zu erfolgen:
 
-### Treibstoffverbrauch × Emissionsfaktor
+## Treibstoffverbrauch × Emissionsfaktor
 
 Zum Treibstoffverbrauch zählen auch Treibstoffe, die vom Hilfsmotor verbraucht werden. Der tatsächliche Treibstoffverbrauch jedes Flugs wird so weit wie möglich herangezogen und nach einer der folgenden Formeln berechnet:
 
 Methode A:
 
-### Treibstoffmenge in den Luftfahrzeugtanks nach abgeschlossener Betankung für den betreffenden Flug -Treibstoffmenge in den Luftfahrzeugtanks nach abgeschlossener Betankung für den Folgeflug + Treibstoffbetankung für diesen Folgeflug.
+## Treibstoffmenge in den Luftfahrzeugtanks nach abgeschlossener Betankung für den betreffenden Flug -Treibstoffmenge in den Luftfahrzeugtanks nach abgeschlossener Betankung für den Folgeflug + Treibstoffbetankung für diesen Folgeflug.
 
 Methode B:
 
-### Tatsächlicher Treibstoffverbrauch für jeden Flug = beim Block-on am Ende des vorangegangenen Flugs in den Luftfahrzeugtanks verbliebene Treibstoffmenge + Treibstoffbetankung für den Flug – beim Block-on am Ende des Flugs in den Luftfahrzeugtanks verbliebene Treibstoffmenge
+## Tatsächlicher Treibstoffverbrauch für jeden Flug = beim Block-on am Ende des vorangegangenen Flugs in den Luftfahrzeugtanks verbliebene Treibstoffmenge + Treibstoffbetankung für den Flug – beim Block-on am Ende des Flugs in den Luftfahrzeugtanks verbliebene Treibstoffmenge
 
 Liegen keine Daten über den tatsächlichen Treibstoffverbrauch vor, so ist der Treibstoffverbrauch auf der Grundlage der besten verfügbaren Informationen nach einem standardisierten Mehrstufenkonzept zu schätzen.
 
-Es sind Standardemissionsfaktoren aus den Leitlinien des Intergovernmental Panel on Climate Change (IPCC) von 2006 oder späteren Aktualisierungen dieser Leitlinien zugrunde zulegen, es sei denn, tätigkeitsspezifische Emissionsfaktoren, die von unabhängigen akkreditierten Laboratorien nach anerkannten Analysemethoden identifiziert wurden, erweisen sich als genauer. Der Emissionsfaktor für Biomasse beträgt null.
+Es sind Standardemissionsfaktoren aus den Leitlinien des Intergovernmental Panel on Climate Change (IPCC) von 2006 oder späteren Aktualisierungen dieser Leitlinien zugrunde zu legen, es sei denn, tätigkeitsspezifische Emissionsfaktoren, die von unabhängigen akkreditierten Laboratorien nach anerkannten Analysemethoden identifiziert wurden, erweisen sich als genauer. Der Emissionsfaktor für Biomasse, die den in der Richtlinie 2018/2001/EU festgelegten Kriterien für die Nachhaltigkeit und für Treibhausgaseinsparungen für die Nutzung von Biomasse entspricht, mit etwaigen erforderlichen Anpassungen entsprechend der Verordnung (EU) Nr. 2018/2066 oder einer Änderung dieser Verordnung im Einklang mit Art. 14 der Richtlinie 2003/87/EG ist null. Der Emissionsfaktor für Jetkerosin (JET A1 oder JET A) beträgt 3,16 (Tonnen CO2 pro Tonne Kraftstoff).
 
-Für jeden Flug und jeden Treibstoff ist eine gesonderte Berechnung vorzunehmen.
+Für jeden Flug und jeden Treibstoff ist eine gesonderte Berechnung vorzunehmen. Emissionen aus erneuerbaren Kraftstoffen nicht biogenen Ursprungs, bei denen Wasserstoff aus erneuerbaren Quellen gemäß Art. 25 der Richtlinie 2018/2001/EU verwendet wird, werden für Personen, die Luftfahrzeuge betreiben, die diese Kraftstoffe verwenden, als emissionsfrei eingestuft, bis ein Durchführungsrechtsakt gemäß Art. 14 Abs. 1 der Richtlinie 2003/87/EG erlassen ist.
 
 - 2. Berichterstattung über die Emissionen:
 
@@ -42,9 +42,9 @@ Jeder Luftfahrzeugbetreiber hat in seine Emissionsmeldung gemäß § 9 folgende 
 
   - – Nummer und Ausstellungsbehörde des Luftverkehrsbetreiberzeugnisses und der Betriebsgenehmigung, auf deren Grundlage die Luftverkehrstätigkeiten des Betreibers gemäß Anhang 2 durchgeführt wurden;
 
-  - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Anschrift eines Ansprechpartners;
+  - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Anschrift einer Ansprechpartnerin oder eines Ansprechpartners;
 
-  - – Name des Luftfahrzeugeigentümers.
+  - – Name der Luftfahrzeugeigentümerin oder des Luftfahrzeugeigentümers.
 
   - – Für jeden Treibstofftyp, für den Emissionen berechnet werden:
 
@@ -72,7 +72,7 @@ Jeder Luftfahrzeugbetreiber hat in seine Emissionsmeldung gemäß § 9 folgende 
 
 Zur Beantragung der Zuteilung von Emissionszertifikaten gemäß §§ 30 Abs. 1 oder 31 Abs. 1 ist der Umfang der Luftverkehrstätigkeit in Tonnenkilometern nach folgender Formel zu berechnen:
 
-### Tonnenkilometer = Flugstrecke × Nutzlast,
+## Tonnenkilometer = Flugstrecke × Nutzlast,
 
 wobei „Flugstrecke“ die Großkreisentfernung zwischen Abflug- und Ankunftsflugplatz zuzüglich einer zusätzlichen unveränderlichen Distanz von 95 km bezeichnet, und „Nutzlast“ die Gesamtmasse der beförderten Fracht, Post und Fluggäste bezeichnet.
 
@@ -98,9 +98,9 @@ Jeder Luftfahrzeugbetreiber hat in seinen Antrag gemäß §§ 30 Abs. 1 oder 31 
 
     - – Nummer und Ausstellungsbehörde des Luftverkehrsbetreiberzeugnisses und der Betriebsgenehmigung, auf deren Grundlage die Luftverkehrstätigkeiten des Betreibers gemäß Anhang 2 durchgeführt wurden;
 
-    - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Anschrift eines zustellbevollmächtigten Ansprechpartners im Inland; und
+    - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Anschrift einer zustellbevollmächtigten Ansprechpartnerin oder eines zustellbevollmächtigten Ansprechpartners im Inland; und
 
-    - – Name des Luftfahrzeugeigentümers.
+    - – Name der Luftfahrzeugeigentümerin oder des Luftfahrzeugeigentümers.
 
   - b) Tonnenkilometerdaten:
 
