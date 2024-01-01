@@ -1,5 +1,3 @@
-### Anlage 6
+### Anlage 6 Papierfarbe: beige
 
-Papierfarbe: beige
-
-/Dokumente/Bundesnormen/NOR40129396/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250978/hauptdokument.img1is.png

@@ -1,7 +1,7 @@
-Anlage 4, Vorderseite Papierfarbe: weiß
+### Anlage 4, Vorderseite Papierfarbe: weiß
 
-/Dokumente/Bundesnormen/NOR40186833/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250976/hauptdokument.img1is.png
 
-Anlage 4, Rückseite Papierfarbe: weiß
+### Anlage 4, Rückseite Papierfarbe: weiß
 
-/Dokumente/Bundesnormen/NOR40186833/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40250976/hauptdokument.img2is.png

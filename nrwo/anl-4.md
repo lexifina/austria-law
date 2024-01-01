@@ -1,3 +1,3 @@
 ### Anlage 4
 
-/Dokumente/Bundesnormen/NOR40116280/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250875/hauptdokument.img1is.jpg
