@@ -1388,6 +1388,8 @@
 
 | Mechatronik | 1. 2. | voll voll |
 
+| Metallbearbeitung | 1. | voll |
+
 | Metalltechnik | 1. | voll |
 
 | Prozesstechnik | 1. | voll |
@@ -3132,7 +3134,9 @@
 
 | Waffen- und Munitionshändler/ Waffen- und Munitionshändlerin | 1. | voll |
 
-| Metallbearbeitung | 3 | Fahrradmechatronik | 1. | voll |
+| Metallbearbeitung | 3 | Elektrotechnik | 1. | voll |
+
+| Fahrradmechatronik | 1. | voll |
 
 | Glasverfahrenstechnik | 1. | voll |
 
@@ -3814,7 +3818,9 @@
 
 | Wagner/Wagnerin | 1. | voll |
 
-| Sonnenschutztechnik | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik | 1. 1. | voll voll |
+| Sonnenschutztechnik | 3,5 | Elektrotechnik | 1. | voll |
+
+| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik | 1. 1. | voll voll |
 
 | Mechatronik | 1. | voll |
 
