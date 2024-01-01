@@ -10,9 +10,9 @@ Die Verpflichtung, das Dauergrünlandverhältnis gegenüber dem Referenzjahr 201
 
 Als Feuchtgebiete und Torfflächen gelten Flächen, die gemäß elektronischer Bodenkarte bzw. überarbeitetem nationalem Feuchtgebietsinventar zum Stichtag 6. Dezember 2021 als
 
-- 1. Moorböden oder
+- 1. Moorböden sowie
 
-- 2. Schwarzerdeböden mit einem Wasserverhältnis von feucht bis nass
+- 2. Schwarzerdeböden und Auböden mit einem Wasserverhältnis von feucht bis nass
 
 ausgewiesen sind.
 
@@ -118,7 +118,7 @@ Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben
 
 sicherzustellen.
 
-Davon ausgenommen sind folgende Kulturen: Brachefläche, Ackerflächen, die für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden, Saatmais, mehrjährige Kulturen, Leguminosen sowie Flächen mit Gräsersaatgutvermehrung.
+Davon ausgenommen sind folgende Kulturen: Brachefläche, Ackerflächen, die für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden, Saatmais, mehrjährige Kulturen, mehrjährige Leguminosen sowie Flächen mit Gräsersaatgutvermehrung.
 
 Von diesem Standard ausgenommen sind Landwirte,
 
@@ -142,13 +142,13 @@ Für das Antragsjahr 2023 ist das Erfordernis des jährlichen Wechsels der Haupt
 
   - c) gemäß GLÖZ 4 Z 2 festgelegte Pufferstreifen auf Ackerflächen und ganzjährigem Nutzungsverbot.
 
-Für brachliegende Flächen gemäß lit. a gilt ein ganzjähriges Nutzungs-, Dünge- und Pflanzenschutzmittelverbot bzw. bei einjährigen Brachen ein Pflanzenschutzmittelverbot bis zum Umbruch, wobei die Beseitigung nur mit mechanischen Methoden erfolgen darf. Für die Mindestbewirtschaftung sind die Vorgaben des § 20 Abs. 2 und 3 in Verbindung mit § 25 Abs. 3 Z 10 maßgeblich, wobei die Anlage spätestens am 15. Mai zu erfolgen hat und eine Selbstbegrünung zulässig ist. Auf 50% der brachliegenden Flächen dürfen frühestens mit 1. August Pflegemaßnahmen gesetzt werden. Ein Umbruch kann frühestens nach dem 31. Juli erfolgen, wenn dies zum Anbau einer Winterung oder Zwischenfrucht erforderlich ist. Nach dem 15. September ist der Umbruch auch für andere Nutzungszwecke zulässig.
+Für brachliegende Flächen gemäß lit. a gilt ein ganzjähriges Nutzungs-, Dünge- und Pflanzenschutzmittelverbot bzw. bei einjährigen Brachen ein Dünge- und Pflanzenschutzmittelverbot bis zum Umbruch, wobei die Beseitigung nur mit mechanischen Methoden erfolgen darf. Für die Mindestbewirtschaftung sind die Vorgaben des § 20 Abs. 2 und 3 in Verbindung mit § 25 Abs. 3 Z 10 maßgeblich, wobei die Anlage spätestens am 15. Mai zu erfolgen hat und eine Selbstbegrünung zulässig ist. Auf 50% der brachliegenden Flächen dürfen frühestens mit 1. August Pflegemaßnahmen gesetzt werden. Ein Umbruch kann frühestens nach dem 31. Juli erfolgen, wenn dies zum Anbau einer Winterung oder Zwischenfrucht erforderlich ist. Ab dem 15. September ist der Umbruch auch für andere Nutzungszwecke zulässig.
 
 Für das Antragsjahr 2023 können die in lit. a genannten brachliegenden Flächen, soweit diese Flächen nicht bereits in den Antragsjahren 2021 und 2022 als brachliegende Flächen ausgewiesen waren, für den Anbau von Getreide (ausgenommen Mais), Leguminosen (ausgenommen Soja) und Sonnenblumen genutzt werden. Ebenso kann der Aufwuchs der in lit. a genannten brachliegenden Flächen für Mahd oder Beweidung genutzt werden.
 
 Von diesem Standard ausgenommen sind Landwirte, deren Dauergrünlandanteil an den gesamten landwirtschaftlich genutzten Flächen mehr als 75% beträgt, oder bei denen mehr als 75% des Ackerlandes für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt wird, brachliegendes Land ist, dem Anbau von Leguminosen oder einer Kombination dieser Nutzungen dient.
 
-- 2. Landschaftselemente dürfen – unabhängig davon, ob sie sich auf Ackerland, Dauer-und Spezialkulturflächen, Weinflächen oder Grünland befinden – nicht ohne vorherige Genehmigung durch die zuständige Naturschutzbehörde beseitigt werden. Folgende als Punkt oder Polygon erfasste Elemente, die sich auf Referenzflächen – ausgenommen auf Flächen, auf denen das Pro-rata-System angewendet wird – befinden, an eine solche unmittelbar angrenzen oder in einem Abstand von höchstens 5 m zu einer landwirtschaftlichen Fläche liegen, kommen als Landschaftselemente in Betracht:
+- 2. Landschaftselemente dürfen – unabhängig davon, ob sie sich auf Ackerland, Dauer-und Spezialkulturflächen, Weinflächen oder Grünland befinden – nicht ohne vorheriges schriftliches Einvernehmen mit der für Naturschutz zuständigen Stelle des Landes beseitigt werden. Folgende als Punkt oder Polygon erfasste Elemente, die sich auf Referenzflächen – ausgenommen auf Flächen, auf denen das Pro-rata-System angewendet wird – befinden, an eine solche unmittelbar angrenzen oder in einem Abstand von höchstens 5 m zu einer landwirtschaftlichen Fläche liegen, kommen als Landschaftselemente in Betracht:
 
 | Größe | Typ | Zusatzkriterium | Erfassung |
 
