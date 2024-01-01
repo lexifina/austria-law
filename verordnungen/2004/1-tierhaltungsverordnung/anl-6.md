@@ -148,7 +148,7 @@
 
 | Gruppennest | 1,00 m2/120 Tiere |
 
-| 1 Tränken, die eine stehende Wasseroberfläche aufweisen und mehreren Tieren gleichzeitig ein Schöpftrinken ermöglichen, werden als Rundtränken behandelt. 2 Sitzstangen, die über dem Einstreubereich angebracht sind, sind auf die Mindestsitzstangenlänge nicht anrechenbar. Gitterroste, die es den Tieren ermöglichen, sich ungehindert darauf fortzubewegen und zu ruhen, können bei der Berechnung der Mindestsitzstangenlänge berücksichtigt werden. Die Haltung von Zuchttieren ist von diesen Erfordernissen ausgenommen. Der horizontale Abstand zur nächsten Sitzstange muss mindestens 30,00 cm und zur Wand mindestens 20,00 cm betragen. |
+| 1 Tränken, die eine stehende Wasseroberfläche aufweisen und mehreren Tieren gleichzeitig ein Schöpftrinken ermöglichen, werden als Rundtränken behandelt. 2 Sitzstangen, die über dem Einstreubereich angebracht sind, sind auf die Mindestsitzstangenlänge nicht anrechenbar. Gitterroste, die es den Tieren ermöglichen, sich ungehindert darauf fortzubewegen und zu ruhen, können bei der Berechnung der Mindestsitzstangenlänge berücksichtigt werden. Für Legehennen in Bodenhaltungen sind jedenfalls zumindest 7 cm je Tier als erhöhte Sitzstangen anzubieten. Die Haltung von Zuchttieren ist von diesen Erfordernissen ausgenommen. |
 
 | 4.2. | BEWEGUNGSFREIHEIT |
 
