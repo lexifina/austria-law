@@ -2,6 +2,6 @@
 
 ### PLANUNGSUNTERLAGEN
 
-### 2017
+### 2024
 
-(Anm.: Anlage 2 ist als PDF dokumentiert.)
+(Anm.: Anlage 2 als PDF dokumentiert)
