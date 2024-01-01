@@ -14,7 +14,7 @@
 
 - 5. Betreiben von Systemen, die die Datensouveränität der Republik Österreich gewährleisten
 
-- 6. Forschung und Entwicklung in den Bereichen Arzneimittel, Impfstoffe, Medizinprodukte und persönliche Schutzausrüstung
+(Anm.: Z 6 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## Teil 2
 
