@@ -44,7 +44,7 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
 
   - r) die Gesellschaften niederländischen Rechts mit der Bezeichnung „naamloze vennnootschap“, „besloten vennootschap met beperkte aansprakelijkheid“, „open commanditaire vennootschap“, „coöperatie“, „onderlinge waarborgmaatschappij“, „fonds voor gemene rekening“, „vereniging op coöperatieve grondslag“ und „vereniging welke op onderlinge grondslag als verzekeraar of kredietinstelling optreedt“ sowie andere nach niederländischem Recht gegründete Gesellschaften, die der niederländischen Körperschaftsteuer unterliegen;
 
-  - s) die Gesellschaften österreichischen Rechts mit der Bezeichnung „Aktiengesellschaft“, „Gesellschaft mit beschränkter Haftung“, „Erwerbs- und Wirtschaftsgenossenschaft“;
+  - s) die Gesellschaften österreichischen Rechts mit der Bezeichnung „Aktiengesellschaft“, „Gesellschaft mit beschränkter Haftung“, „Flexible Kapitalgesellschaft“, „Erwerbs- und Wirtschaftsgenossenschaft“;
 
   - t) die Gesellschaften polnischen Rechts mit der Bezeichnung „spółka akcyjna“, „spółka z ograniczoną odpowiedzialnością“;
 
