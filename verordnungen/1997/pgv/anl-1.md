@@ -48,6 +48,8 @@
 
 | Clonazepam | 4,0 |
 
+| Clonazolam | 0,5 |
+
 | Clorazepat | 8,0 |
 
 | Clotiazepam | 6,0 |
@@ -57,6 +59,8 @@
 | Delorazepam | 1,5 |
 
 | Diazepam | 4,0 |
+
+| Diclazepam | 1,5 |
 
 | Estazolam | 1,5 |
 
@@ -68,9 +72,15 @@
 
 | Etilamfetamin | 12,0 |
 
+| Etizolam | 1,0 |
+
 | Fencamfamin | 32,0 |
 
 | Fenproporex | 8,0 |
+
+| Flualprazolam | 0,5 |
+
+| Flubromazolam | 0,5 |
 
 | Fludiazepam | 0,3 |
 
