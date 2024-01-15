@@ -1,6 +1,6 @@
 ### Anhang 8
 
-## Vorarlberg
+| Vorarlberg |
 
 | ALTLAST V1: Chemische Fabrik Eberle |
 
@@ -85,3 +85,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+
+| ALTLAST V8 : Verzinkerei Zimmermann |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Dornbirn Dornbirn (92001) 8832/5, 8866, .1954, .3762 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.1.2024 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |

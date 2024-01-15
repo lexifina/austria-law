@@ -434,17 +434,15 @@
 
 | ALTLAST K26: Holzimprägnierung Leitgeb |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Völkermarkt Eberndorf Kühnsdorf (76108) .327, 624/1, 627, 628/2, 629/4, 629/5, 630, 631 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Völkermarkt Eberndorf Kühnsdorf (76108) .327, 624/3, 627, 628/2, 629/1, 1251 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.9.2007 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2007 |
-
-| *) Mit der Verordnung BGBl. II Nr. 442/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .328, 629/3, 1195 und 1196 wurden gestrichen, die Grundstücksnummern 624/1 und 629/5 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 | ALTLAST K27: Katz Klumpp |
 
@@ -569,3 +567,33 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.8.2023 |
+
+| ALTLAST K35: Deponie Sittenberg |
+
+| Bezirk: | Sankt Veit an der Glan |
+
+| Gemeinde: | Klein St. Paul |
+
+| Katastralgemeinde: | Sittenberg (74130) |
+
+| Grundstücksnummern: | 101/1, 102/1 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.1.2024 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
+
+| ALTLAST K36: Betriebsdeponie Wietersdorfer Zementwerke |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Sankt Veit an der Glan Klein St. Paul Wieting (74133) 338/3, 353/1, 355 |
+
+| Art der Altlast: | Altablagerungen |
+
+| Datum der Altlastausweisung: | 15.1.2024 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |

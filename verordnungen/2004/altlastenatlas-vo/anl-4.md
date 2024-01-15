@@ -1278,17 +1278,15 @@
 
 | ALTLAST O76: Kokerei Linz |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Linz Linz St. Peter (45208) 146/12, 147/4, 148/7, 179/1, 324/4, 366, 1063/3, 1063/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz St. Peter (45208) 146/12, 147/4, 148/7, 179/1, 324/4, 366, 1063/3, 1063/4 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.10.2009 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.10.2009 |
-
-| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 148/7 wurde ergänzt. |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 | ALTLAST O77: Altreifen- und Altgummilager Ohlsdorf |
 

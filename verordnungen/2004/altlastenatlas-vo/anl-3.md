@@ -1182,9 +1182,9 @@
 
 | Datum der Altlastausweisung: | 1.5.2013 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.5.2013 |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 | ALTLAST N73: Holzimprägnierung Rütgers Gerasdorf |
 
@@ -1609,3 +1609,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.8.2023 |
+
+| ALTLAST N100: Deponie Zirkelweg |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Schwechat Schwechat (05220) 336/2, 344, 364/25 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.1.2024 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |

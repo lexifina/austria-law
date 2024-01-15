@@ -499,3 +499,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.8.2023 |
+
+| ALTLAST ST35: Halde Pyrit- und Kupferkiesbergbau Walchen |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liezen Öblarn Sonnberg (67212) 1127/1, 1248/2 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.1.2024 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
