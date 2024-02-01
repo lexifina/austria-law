@@ -1770,13 +1770,17 @@
 
 | Garten- und Grünflächengestaltung | 1. 2. | voll voll |
 
-| Friseur (Stylist)/Friseurin (Stylistin) | 3 | Kosmetiker/Kosmetikerin | 1. | voll |
+| Friseur (Stylist)/Friseurin (Stylistin) | 3 | Kosmetik (Kosmetologie) | 1. | voll |
+
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. | voll |
 
 | Maskenbildner/Maskenbildnerin | 1. | voll |
 
-| Fußpfleger/Fußpflegerin | 2 | Masseur/Masseurin | 1. | voll |
+| Fußpflege (Podologie) | 3 | Kosmetik (Kosmetologie) | 1. 2. | voll voll |
 
-| Kosmetiker/Kosmetikerin | 1. | voll |
+| Masseur / Masseurin | 1. | voll |
+
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. 2. 3. | voll voll voll |
 
 | Garten- und Grünflächengestaltung | 3 | Florist/Floristin | 1. 2. | voll 1/3 |
 
@@ -2872,11 +2876,21 @@
 
 | Werkstofftechnik | 1. | voll |
 
-| Kosmetiker/ Kosmetikerin | 2 | Friseur (Stylist)/Friseurin (Stylistin) | 1. | voll |
+| Kosmetik (Kosmetologie) | 3 | Fußpflege (Podologie) | 1. 2. | voll voll |
 
-| Fußpfleger/Fußpflegerin | 1. | voll |
+| Friseur (Stylist) / Friseurin (Stylistin) | 1. | voll |
 
-| Masseur/Masseurin | 1. | voll |
+| Masseur / Masseurin | 1. | voll |
+
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. 2. 3. | voll voll voll |
+
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 4 | Fußpflege (Podologie) | 1. 2. 3. | voll voll voll |
+
+| Friseur (Stylist) / Friseurin (Stylistin) | 1. | voll |
+
+| Kosmetik (Kosmetologie) | 1. 2. 3. | voll voll voll |
+
+| Masseur / Masseurin | 1. | voll |
 
 | Kraftfahrzeugtechnik | 3,5 bzw. 4 | Berufskraftfahrer/ Berufskraftfahrerin | 1. | voll |
 
@@ -3026,9 +3040,11 @@
 
 | Maskenbildner/ Maskenbildnerin (Ausbildungsversuch) | 3 | Friseur (Stylist)/Friseurin (Stylistin) | 1. | voll |
 
-| Masseur/Masseurin | 3 | Fußpfleger/Fußpflegerin | 1. | voll |
+| Masseur / Masseurin | 3 | Fußpflege (Podologie) | 1. | voll |
 
-| Kosmetiker/Kosmetikerin | 1. | voll |
+| Kosmetik (Kosmetologie) | 1. | voll |
+
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. | voll |
 
 | Mechatronik | 3,5 bzw. 4 | Elektronik | 1. | voll |
 
@@ -4330,7 +4346,7 @@
 
 | Transportbetontechnik | 1. | voll |
 
-| Tierärztliche Ordinationsassistenz (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
+| Tierärztliche Ordinationsassistenz | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 
 | Tierpfleger/Tierpflegerin | 1. | voll |
 
@@ -4686,7 +4702,7 @@
 
 | Prüftechnik | 1. | voll |
 
-| Zahnärztliche Fachassistenz (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
+| Zahnärztliche Fachassistenz | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 
 | Zahntechnik | 1. | voll |
 
