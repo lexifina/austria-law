@@ -134,6 +134,10 @@
 
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
 
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Fußpflege (Podologie) |
+
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Kosmetik (Kosmetologie) |
+
 | Kunststofftechnologie | Kunststoffverfahrenstechnik |
 
 | Medizinproduktekaufmann/Medizinproduktekauffrau | Einzelhandel – alle Schwerpunkte |
