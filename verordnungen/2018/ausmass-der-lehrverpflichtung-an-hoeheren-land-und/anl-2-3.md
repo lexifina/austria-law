@@ -70,7 +70,7 @@
 
 | Qualitätsmanagement | (I) |
 
-| Psychologie und Philosophie | (I) |
+| Psychologie und Philosophie | (III) |
 
 | Bewegung und Sport | (IVa) |
 
@@ -82,7 +82,7 @@
 
 | Lerntechnik und Teambildung | III |
 
-| F. | Förderunterricht | Lehrverpflichtungsgruppe |
+| F. Förderunterricht | Lehrverpflichtungsgruppe |
 
 | Deutsch | (I) |
 
@@ -92,15 +92,13 @@
 
 | Betriebswirtschaft und Rechnungswesen | (I) |
 
-____________________
+___________________
 
 1 Im I. oder II. Jahrgang mit Übungen in elektronischer Datenverarbeitung im Ausmaß von höchstens einer Wochenstunde von der Gesamtwochenstundenzahl.
 
 2 Mit Übungen.
 
-3 Inklusive biologischer Produktion.
-
-4 Inklusive Übungsfirmen.
+3 Inklusive biologischer Produktion. 4 Inklusive Übungsfirmen.
 
 5 Vier Wochenstunden wahlweise mit „Landwirtschaft und Ernährung – Spezialgebiete“.
 

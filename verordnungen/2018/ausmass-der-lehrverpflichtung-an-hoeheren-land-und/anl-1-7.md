@@ -76,7 +76,7 @@
 
 | Qualitätsmanagement | (I) |
 
-| Psychologie und Philosophie | (I) |
+| Psychologie und Philosophie | (III) |
 
 | Bewegung und Sport | (IVa) |
 
@@ -98,16 +98,14 @@
 
 | Betriebswirtschaft und Rechnungswesen | (I) |
 
-____________________
+__________________
 
 1 Im II. oder III. Jahrgang mit Übungen in elektronischer Datenverarbeitung im Ausmaß von höchstens einer Wochenstunde von der Gesamtwochenstundenzahl.
 
 2 Mit Übungen.
 
-3 Inklusive biologischer Produktion.
+3 Inklusive biologischer Produktion. 4 Inklusive Übungsfirmen.
 
-4 Inklusive Übungsfirmen.
-
-5 Sechs Wochenstunden wahlweise mit „Landwirtschaft und Ernährung – Spezialgebiete“.
+5 Sechs Wochenstunden wahlweise mit „Landwirtschaft und Ernährung - Spezialgebiete“.
 
 6 Sechs Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
