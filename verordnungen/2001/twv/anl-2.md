@@ -18,11 +18,11 @@ KBE 22
 
 KBE 37
 
-Escherichia coli
+Escherichia coli (E. coli)
 
 coliforme Bakterien
 
-Enterokokken
+Intestinale Enterokokken
 
 Pseudomonas aeruginosa (Anmerkung 1)
 
@@ -52,9 +52,11 @@ Eisen (Anmerkung 5)
 
 Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 
+– Trübung (NTU) unmittelbar vor oder nach der Desinfektion
+
 Chlorung:
 
-– Konzentration an Chlorverbindungen
+– Konzentration an Chlordioxid
 
 Ozonung:
 
@@ -62,11 +64,11 @@ Ozonung:
 
 UV-Bestrahlung:
 
-– UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
+– UV-Transmission des Wassers UVT-100 (254 nm; 100 mm Schichtdicke) unmittelbar vor oder nach dem UV-Gerät,
 
 – Durchfluss des Wassers, Ablesung am Durchflussmessgerät
 
-– Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
+– Bestrahlungsstärke (W/m2), Ablesung an der Anzeige des Geräteradiometers (Sensor)
 
 Es werden auch sonstige Parameter gemäß § 3 Abs. 1 Z 1 berücksichtigt, die für die Überwachung als relevant ausgewiesen sind und erforderlichenfalls durch eine Risikobewertung gemäß Teil B ermittelt werden.
 
@@ -76,9 +78,11 @@ Alle Parameter des Anhangs I
 
 Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 
+– Trübung (NTU) unmittelbar vor oder nach der Desinfektion
+
 Chlorung:
 
-– Konzentration an Chlorverbindungen
+– Konzentration an Chlordioxid
 
 Ozonung:
 
@@ -86,11 +90,11 @@ Ozonung:
 
 UV-Bestrahlung:
 
-– UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
+– UV-Transmission des Wassers UVT-100 (254 nm; 100 mm Schichtdicke) unmittelbar vor oder nach dem UV-Gerät,
 
 – Durchfluss des Wassers, Ablesung am Durchflussmessgerät
 
-– Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
+– Bestrahlungsstärke (W/m2), Ablesung an der Anzeige des Geräteradiometers (Sensor)
 
 Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium).
 
@@ -100,11 +104,11 @@ KBE 22
 
 KBE 37
 
-Escherichia coli
+Escherichia coli (E. coli)
 
 coliforme Bakterien
 
-Enterokokken
+Intestinale Enterokokken
 
 Pseudomonas aeruginosa (Anmerkung 1)
 
@@ -148,9 +152,11 @@ Aluminium (Anmerkung 4)
 
 Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 
+– Trübung (NTU) unmittelbar vor oder nach der Desinfektion
+
 Chlorung:
 
-– Konzentration an Chlorverbindungen
+– Konzentration an Chlordioxid
 
 Ozonung:
 
@@ -158,11 +164,11 @@ Ozonung:
 
 UV-Bestrahlung:
 
-– UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
+– UV-Transmission des Wassers UVT-100 (254 nm; 100 mm Schichtdicke) unmittelbar vor oder nach dem UV-Gerät,
 
 – Durchfluss des Wassers, Ablesung am Durchflussmessgerät
 
-– Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
+– Bestrahlungsstärke (W/m2), Ablesung an der Anzeige des Geräteradiometers (Sensor)
 
 Zusätzlich werden jene Parameter aufgenommen, deren regelmäßige Untersuchung erforderlich ist, um eine mögliche Nichteinhaltung eines Parameterwertes rechtzeitig zu erkennen. Insbesondere werden solche Parameter einbezogen, die nachteiligen Einfluss auf die Beschaffenheit des dem Verbraucher gelieferten Wassers haben können.
 
@@ -177,6 +183,30 @@ Anmerkung 3: Nur erforderlich, wenn Chloraminierung als Desinfektionsmethode ver
 Anmerkung 4: Bei Verwendung von Aluminiumverbindungen in der Wasseraufbereitung.
 
 Anmerkung 5: Bei Verwendung von Eisenverbindungen in der Wasseraufbereitung.
+
+### 2.4 Betriebliche Überwachung
+
+Die betriebliche Überwachung ist auf Wasserversorgungsanlagen, die ˃ 10 m³ Wasser pro Tag liefern, anzuwenden. Sie kann vom Wasserversorger, soweit es die Trübung betrifft, selbst durchgeführt werden. Zur regelmäßigen Kontrolle der Wirksamkeit der physikalischen Entfernung von Partikeln durch Filtrationsverfahren wird der Parameter „Trübung im Wasserwerk“ überwacht. Dies gilt nicht für Grundwasserressourcen, deren Trübung durch Eisen und Mangan verursacht wird.
+
+| Betriebsparameter | Referenzwert |
+
+| Trübung im Wasserwerk | 0,3 NTU bei 95 % der Proben und nicht über 1,0 NTU |
+
+| Menge des abgegebenen Wassers in m³ pro Tag | Mindesthäufigkeit der Probennahme und Analyse |
+
+| ≤ 1 000 | wöchentlich |
+
+| 1 000 bis ≤ 10 000 | täglich |
+
+| 10 000 | fortlaufend |
+
+Im Rahmen der Wirksamkeitskontrolle von Desinfektionsverfahren und, sofern es die Risikobewertung gemäß § 5a ergibt, ist der Betriebsparameter „somatische Coliphagen“ zu bestimmen, wenn das Rohwasser aus einem Oberflächengewässer stammt
+
+| Betriebsparameter | Referenzwert | Einheit |
+
+| Somatische Coliphagen | 50 (für Rohwasser) | plaquebildende Einheiten (Plaque Forming Units — PFU)/100 ml |
+
+Wenn die „somatischen Coliphagen“ im Rohwasser in Konzentrationen 50 PFU/100 ml nachgewiesen werden, haben Analysen entlang der Aufbereitungsstufen zu erfolgen, damit die log-Reduktion durch die vorhandenen Barrieren bestimmt und bewertet werden kann, ob das Risiko einer ungenügenden Elimination pathogener Viren ausreichend unter Kontrolle ist.
 
 3. Probenahmehäufigkeit
 
@@ -212,7 +242,7 @@ Anmerkung 3: Für nicht desinfiziertes Wasser, das nicht von Oberflächenwasser 
 
 Anmerkung 4: Es gilt der Untersuchungsumfang gemäß Teil A Z 2.3. Bei Neuerschließung sind vom Betreiber zusätzlich jene Parameter einzubeziehen, die nachteiligen Einfluss auf die Beschaffenheit des Wassers haben können.
 
-Anmerkung 5: Es gilt der Untersuchungsumfang gemäß Teil A Z 2.3. Alle zehn Jahre sowie bei Neuerschließungen von Wasserspendern und bei Änderungen an der Wasserversorgungsanlage – sofern ein nachteiliger Einfluss auf die Beschaffenheit des Wassers zu erwarten ist – gilt der Untersuchungsumfang gemäß Teil A Z 2.2.
+Anmerkung 5: Es gilt der Untersuchungsumfang gemäß Teil A Z 2.3. Alle sechs Jahre sowie bei Neuerschließungen von Wasserspendern und bei Änderungen an der Wasserversorgungsanlage – sofern ein nachteiliger Einfluss auf die Beschaffenheit des Wassers zu erwarten ist – gilt der Untersuchungsumfang gemäß Teil A Z 2.2.
 
 Anmerkung 6: Die Indikatorparameter für die Radioaktivität sind nur einmalig zu ermitteln. Bei Änderungen an der Wasserversorgungsanlage, die eine relevante Erhöhung der Radioaktivität bewirken können (jedenfalls bei Neuerschließungen von Wasserspendern), ist eine neuerliche Untersuchung durchzuführen. Im Fall einer Überschreitung von Indikatorparameterwerten kann die zuständige Behörde im Einzelfall weitere Untersuchungen auf Radioaktivität vorschreiben.
 
@@ -238,11 +268,7 @@ Anmerkung: Für die Berechnung der Mengen werden Durchschnittswerte – ermittel
 
 1. Von den Parametern und Probenahmehäufigkeiten gemäß Teil A kann abgewichen werden, wenn eine Risikobewertung durchgeführt wird.
 
-2. Die Risikobewertung gemäß Z 1 muss sich auf die allgemeinen Grundsätze der Risikobewertung stützen, die in Verbindung mit internationalen Normen wie der Norm EN 15975-2 „Sicherheit der Trinkwasserversorgung – Leitlinien für das Risiko- und Krisenmanagement“ aufgestellt wurden.
-
-3. Bei der Risikobewertung werden die Ergebnisse aus den Überwachungsprogrammen gemäß den §§ 55c bis 55f des Wasserrechtsgesetzes 1959 berücksichtigt.
-
-4. Auf Basis der vom Betreiber einer Wasserversorgungsanlage vorgelegten Ergebnisse der Risikobewertung kann die Parameterliste verkürzt oder Probenahmehäufigkeit verringert werden, sofern folgende Bedingungen erfüllt sind:
+2. Auf Basis der vom Betreiber einer Wasserversorgungsanlage vorgelegten Ergebnisse der Risikobewertung kann die Parameterliste verkürzt oder Probenahmehäufigkeit verringert werden, sofern folgende Bedingungen erfüllt sind:
 
 - a) Ort und Häufigkeit der Probenahmen werden, unter Berücksichtigung von § 4, in Abhängigkeit vom Ursprung des Parameters und den Schwankungen und langfristigen Trends seiner Konzentration bestimmt.
 
@@ -258,17 +284,19 @@ Anmerkung: Für die Berechnung der Mengen werden Durchschnittswerte – ermittel
 
 - g) Die Verringerung der Probenahmehäufigkeit oder die Streichung eines Parameters aus der Liste der zu überwachenden Parameter gemäß lit. d und e ist nur zulässig, wenn die Risikobewertung bestätigt, dass kein Umstand abzusehen ist, der eine Verschlechterung der Qualität des für den menschlichen Gebrauch bestimmten Wassers verursachen würde.
 
-- h) Die Verringerung der Probenahmehäufigkeit oder die Streichung eines Pestizids aus der Liste der anzunehmenden und zu überwachenden Pestizide (siehe Anhang I Teil B Anmerkung 6) ist nur zulässig, wenn
+- h) Die Verringerung der Probenahmehäufigkeit oder die Streichung eines Pestizids aus der Liste der anzunehmenden und zu überwachenden Pestizide (siehe Anhang I Teil B Anmerkung 13) ist nur zulässig, wenn
 
-- – die Nutzungen der Flächen im Wassereinzugsgebiet,
+  - – die Nutzungen der Flächen im Wassereinzugsgebiet,
 
-- – mögliche Anwendungen von Pestiziden in der Vergangenheit, die noch Auswirkungen auf die gegenwärtige Wasserqualität haben könnten,
+  - – mögliche Anwendungen von Pestiziden in der Vergangenheit, die noch Auswirkungen auf die gegenwärtige Wasserqualität haben könnten,
 
-- – die örtliche Situation der Wasserspende sowie
+  - – die örtliche Situation der Wasserspende sowie
 
-- – alle weiteren Informationen, die einen Hinweis auf den Eintrag oder auf das Vorhandensein von Pestiziden geben,
+  - – alle weiteren Informationen, die einen Hinweis auf den Eintrag oder auf das Vorhandensein von Pestiziden geben,
 
 berücksichtigt wurden.
+
+Sind aktuelle Überwachungsergebnisse verfügbar, die belegen, dass die Bedingungen gemäß Z 2 lit. b bis e erfüllt sind, können diese Überwachungsergebnisse verwendet werden, um die Überwachung im Anschluss an die Risikobewertung der Wasserversorgungsanlage anzupassen.
 
 ## Teil C
 

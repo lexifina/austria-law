@@ -1,26 +1,26 @@
 ### Anhang I
 
-### Parameter und Parameterwerte
+## Parameter und Parameterwerte
 
-### Teil A
+## Teil A
 
-### Mikrobiologische Parameter
+## Mikrobiologische Parameter
 
 Für nicht desinfiziertes Wasser:
 
 | Parameter | Wert | Einheit |
 
-| Escherichia coli | 0 | Anzahl/100 ml |
+| Escherichia coli (E. coli) | 0 | Anzahl/100 ml |
 
-| Enterokokken | 0 | Anzahl/100 ml |
+| Intestinale Enterokokken | 0 | Anzahl/100 ml |
 
 Für desinfiziertes Wasser, unmittelbar nach Abschluss der Desinfektion (Die Probenahme erfolgt unmittelbar nach Abschluss der Desinfektionsmaßnahme. Diese Untersuchung dient zur Überprüfung der Wirksamkeit der Desinfektionsmaßnahme.):
 
 | Parameter | Wert | Einheit |
 
-| Escherichia coli | 0 | Anzahl/250 ml |
+| Escherichia coli (E. coli) | 0 | Anzahl/250 ml |
 
-| Enterokokken | 0 | Anzahl/250 ml |
+| Intestinale Enterokokken | 0 | Anzahl/250 ml |
 
 Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wird, gilt am Punkt der Abfüllung Folgendes:
 
@@ -30,83 +30,109 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | KBE 37 (koloniebildende Einheiten bei 37 °C Bebrütungstemperatur) | 20 | Anzahl/ml |
 
-| Escherichia coli | 0 | Anzahl/250 ml |
+| Escherichia coli (E. coli) | 0 | Anzahl/250 ml |
 
-| Enterokokken | 0 | Anzahl/250 ml |
+| Intestinale Enterokokken | 0 | Anzahl/250 ml |
 
 | Pseudomonas aeruginosa | 0 | Anzahl/250 ml |
 
-### Teil B
+## Teil B
 
-### Chemische Parameter
+## Chemische Parameter
 
 | Parameter | Parameterwert | Einheit | Anmerkungen |
 
-| Acrylamid | 0,10 | µg/l | Anm. 1 |
+| Acrylamid | 0,10 | µg/l | Anmerkung 1 |
 
-| Antimon | 5,0 | µg/l | Anm. 12 |
+| Antimon | 5,0 | µg/l | Anmerkung 2 |
 
-| Arsen | 10 | µg/l | Anm. 12 |
+| Arsen | 10 | µg/l |
 
 | Benzol | 1,0 | µg/l |
 
 | Benzo-(a)-pyren | 0,010 | µg/l |
 
-| Blei | 10 | µg/l | Anm. 3 und 4 |
+| Bisphenol A | 2,5 | µg/l | Anmerkung 3 |
 
-| Bor | 1,0 | mg/l |
+| Blei | 5 | µg/l | Anmerkung 4 und 5 |
 
-| Bromat | 10 | µg/l | Anm. 2 |
+| Bor | 1,0 | mg/l | Anmerkung 6 |
+
+| Bromat | 10 | µg/l |
 
 | Cadmium | 5,0 | µg/l |
 
-| Chrom | 50 | µg/l |
+| Chlorat | 0,25 | mg/l | Anmerkung 3 und 7 |
+
+| Chlorit | 0,25 | mg/l | Anmerkung 3 und 7 |
+
+| Chrom | 25 | µg/l | Anmerkung 8 |
 
 | Cyanid | 50 | µg/l |
 
 | 1,2-Dichlorethan | 3,0 | µg/l |
 
-| Epichlorhydrin | 0,10 | µg/l | Anm. 1 |
+| Epichlorhydrin | 0,10 | µg/l | Anmerkung 1 |
 
 | Fluorid | 1,5 | mg/l |
 
-| Kupfer | 2,0 | mg/l | Anm. 3 |
+| Halogenessigsäuren (HAA5) | 60 | µg/l | Anmerkung 3, 7, 9 und 10 |
 
-| Nickel | 20 | µg/l | Anm. 3 |
+| Kupfer | 2,0 | mg/l | Anmerkung 4 |
 
-| Nitrat | 50 | mg/l | Anm. 5 |
+| Microcystin-LR | 1,0 | µg/l | Anmerkung 3 und 11 |
 
-| Nitrit | 0,1 | mg/l | Anm. 11 |
+| Nickel | 20 | µg/l | Anmerkung 4 |
 
-| Pestizide | 0,10 | µg/l | Anm. 6 und 7 |
+| Nitrat | 50 | mg/l | Anmerkung 12 |
 
-| Pestizide insgesamt | 0,50 | µg/l | Anm. 6 und 8 |
+| Nitrit | 0,10 | mg/l | Anmerkung 12 |
 
-| Polyzyklische aromatische Kohlenwasserstoffe | 0,10 | µg/l | Summe der Konzentrationen der spezifizierten Verbindungen; Anm. 9 |
+| Pestizide | 0,10 | µg/l | Anmerkung 13 und 14 |
+
+| Pestizide insgesamt | 0,50 | µg/l | Anmerkung 10, 13 und 15 |
+
+| PFAS Summe | 0,10 | µg/l | Anmerkung 3, 10 und 16 |
+
+| Polyzyklische aromatische Kohlenwasserstoffe | 0,10 | µg/l | Summe der Konzentrationen der spezifizierten Verbindungen; Anmerkung 10 und 17 |
 
 | Quecksilber | 1,0 | µg/l |
 
-| Selen | 10 | µg/l |
+| Selen | 20 | µg/l | Anmerkung 18 |
 
-| Tetrachlorethen und Trichlorethen | 10 | µg/l | Summe der Konzentrationen der spezifizierten Parameter |
+| Tetrachlorethen und Trichlorethen | 10 | µg/l | Summe der Konzentrationen der spezifizierten Parameter; Anmerkung 10 |
 
-| Trihalomethane insgesamt | 30 | µg/l | Summe der Konzentrationen der spezifizierten Verbindungen; Anm. 10 |
+| Trihalogenmethane insgesamt | 30 | µg/l | Summe der Konzentrationen der spezifizierten Verbindungen; Anmerkung 10 und 19 |
 
-| Uran | 15 | µg/l |
+| Uran | 15 | µg/l | Anmerkung 20 |
 
-| Vinylchlorid | 0,50 | µg/l | Anm. 1 |
+| Vinylchlorid | 0,50 | µg/l | Anmerkung 1 |
 
 | Anmerkung 1: | Der Parameter bezieht sich auf die Restmonomerkonzentration im Wasser, berechnet aus den Spezifikationen der maximalen Freisetzung aus dem entsprechenden Polymer in Berührung mit dem Wasser. Der Nachweis der Einhaltung des Grenzwertes kann auch durch die Analyse des Trinkwassers erbracht werden. |
 
-| Anmerkung 2: | Im Fall von Wasser gemäß § 4 Z 1, 3 und 4 ist der Wert spätestens am 1. Dezember 2008 einzuhalten. Der Parameterwert für Bromat beträgt für den Zeitraum zwischen 1. Dezember 2003 und 1. Dezember 2008 25 µg/l. |
+| Anmerkung 2: | In Regionen, in denen die geologischen Bedingungen zu hohen Konzentrationen von Antimon im Grundwasser führen, kann ein Parameterwert von bis zu 10 µg/l von der zuständigen Behörde akzeptiert werden. |
 
-| Anmerkung 3: | Der Wert gilt für eine Probe von Wasser für den menschlichen Gebrauch, die mit einem geeigneten Probenahmeverfahren an der Wasserentnahmestelle in der Weise entnommen wird, dass sich eine für die durchschnittliche wöchentliche Wasseraufnahme durch Verbraucher repräsentative Probe ergibt. |
+| Anmerkung 3: | Der Wert ist ab 12. Jänner 2026 einzuhalten. Der Parameter ist bis dahin von der Untersuchungspflicht gemäß § 5 Z 2 ausgenommen. |
 
-| Anmerkung 4: | Im Fall von Wasser gemäß § 4 Z 1 und 3 ist der Wert spätestens ab 1. Dezember 2013 einzuhalten. Der Parameterwert für Blei beträgt bis 1. Dezember 2003 50 µg/l und für den Zeitraum zwischen 1. Dezember 2003 und 1. Dezember 2013 25 µg/l. |
+| Anmerkung 4: | Das Probenahmeverfahren ist in Anhang II Teil C beschrieben. |
 
-| Anmerkung 5: | Es ist die Bedingung, [Nitrat]/50 + [Nitrit]/3 ≤ 1 einzuhalten (die eckigen Klammern stehen für Konzentrationen in mg/l, und zwar für Nitrate [NO3] und für Nitrite [NO2]). |
+| Anmerkung 5: | Im Fall von Wasser gemäß § 4 Z 1 und 3 ist der Wert spätestens ab 12. Jänner 2036 einzuhalten. Bis dahin beträgt der Parameterwert für Blei 10 µg/l. |
 
-| Anmerkung 6: | „Pestizide“ bedeuten: |
+| Anmerkung 6: | In Regionen, in denen die geologischen Bedingungen zu hohen Konzentrationen von Bor im Grundwasser führen, kann ein Parameterwert von bis zu 2,4 mg/l von der zuständigen Behörde akzeptiert werden. |
+
+| Anmerkung 7: | Dieser Parameter ist nur zu bestimmen, wenn entsprechende Desinfektionsverfahren zum Einsatz kommen. |
+
+| Anmerkung 8: | Im Fall von Wasser gemäß § 4 Z 1 und 3 ist der Wert spätestens ab 12. Jänner 2036 einzuhalten. Bis dahin beträgt der Parameterwert für Chrom 50 µg/l. |
+
+| Anmerkung 9: | Der Parameter ist die Summe der folgenden fünf repräsentativen Stoffe: Monochlor-, Dichlor- und Trichloressigsäure und Mono- und Dibromessigsäure. |
+
+| Anmerkung 10: | Messwerte für Einzelsubstanzen, die unterhalb der Bestimmungsgrenze des jeweiligen Untersuchungsverfahrens liegen, werden bei der Summenbildung nicht berücksichtigt. Die Messwerte aller Einzelsubstanzen sind separat auszuweisen. |
+
+| Anmerkung 11: | Dieser Parameter ist nur im Fall potentieller Blüten in der Ressource zu bestimmen (ansteigende Cyanobakterienabundanz bzw. Massenentwicklungspotential). |
+
+| Anmerkung 12: | Es ist die Bedingung, [Nitrat]/50 + [Nitrit]/3 ≤ 1 (die eckigen Klammern stehen für Konzentrationen in mg/l, und zwar für Nitrate [NO3] und für Nitrite [NO2]) und der Parameterwert von 0,10 mg/l für Nitrit am Ausgang des Wasserwerkes einzuhalten. In Regionen, in denen geologisch bedingt Ammonium im Grundwasser vorkommt, kann von der zuständigen Behörde ein Parameterwert für Nitrit von bis zu 0,50 mg/l akzeptiert werden, vorausgesetzt die zuvor angeführte Bedingung ist eingehalten. Abnehmer sind in diesem Fall darüber zu informieren, dass dieses Wasser nicht für die Zubereitung von Nahrung für Säuglinge verwendet wird. |
+
+| Anmerkung 13: | „Pestizide“ bedeuten: |
 
 | – organische Insektizide, |
 
@@ -124,9 +150,9 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | – organische Schleimbekämpfungsmittel, |
 
-| – verwandte Produkte (ua. Wachstumsregulatoren) |
+| – verwandte Produkte (u. a. Wachstumsregulatoren) |
 
-| und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. |
+| und ihre Metaboliten im Sinne von Artikel 3 Nummer 32 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. Nr. L 309 vom 24. November 2009, die als für Wasser für den menschlichen Gebrauch als relevant eingestuft werden. |
 
 | Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide (einschließlich der relevanten Metaboliten, Abbau- und Reaktionsprodukte) ist anzunehmen: |
 
@@ -230,11 +256,53 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | 50. Tritosulfuron |
 
-| Anmerkung 7: | Der Parameterwert gilt jeweils für die einzelnen Pestizide. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid ist der Parameterwert 0,030 µg/l. |
+| Anmerkung 14: | Der Parameterwert gilt jeweils für die einzelnen Pestizide. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid ist der Parameterwert 0,030 µg/l. |
 
-| Anmerkung 8: | „Pestizide insgesamt“ bezeichnet die Summe aller einzelnen Pestizide, die bestimmt wurden. |
+| Anmerkung 15: | „Pestizide insgesamt“ bezeichnet die Summe aller einzelnen Pestizide, die bestimmt wurden. |
 
-| Anmerkung 9: | Bei den spezifizierten Verbindungen handelt es sich um: |
+| Anmerkung 16: | „PFAS Summe“ bezeichnet die Summe folgender per- und polyfluorierter Alkylsubstanzen, die im Hinblick auf Wasser für den menschlichen Gebrauch als bedenklich erachtet werden: |
+
+| – Perfluorbutansäure (PFBA) |
+
+| – Perfluorpentansäure (PFPeA) |
+
+| – Perfluorhexansäure (PFHxA) |
+
+| – Perfluorheptansäure (PFHpA) |
+
+| – Perfluoroctansäure (PFOA) |
+
+| – Perfluornonansäure (PFNA) |
+
+| – Perfluordecansäure (PFDA) |
+
+| – Perfluorundecansäure (PFUnDA) |
+
+| – Perfluordodecansäure (PFDoDA) |
+
+| – Perfluortridecansäure (PFTrDA) |
+
+| – Perfluorbutansulfonsäure (PFBS) |
+
+| – Perfluorpentansulfonsäure (PFPeS) |
+
+| – Perfluorhexansulfonsäure (PFHxS) |
+
+| – Perfluorheptansulfonsäure (PFHpS) |
+
+| – Perfluoroctansulfonsäure (PFOS) |
+
+| – Perfluornonansulfonsäure (PFNS) |
+
+| – Perfluordecansulfonsäure (PFDS) |
+
+| – Perfluorundecansulfonsäure |
+
+| – Perfluordodecansulfonsäure |
+
+| – Perfluortridecansulfonsäure |
+
+| Anmerkung 17: | Bei den spezifizierten Verbindungen handelt es sich um: |
 
 | – Benzo-(b)-fluoranthen, |
 
@@ -244,19 +312,15 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | – Inden-(1,2,3-cd)-pyren. |
 
-| Anmerkung 10: | Die spezifizierten Verbindungen sind Chloroform, Bromoform, Dibromchlormethan, Bromdichlormethan. |
+| Anmerkung 18: | In Regionen, in denen die geologischen Bedingungen zu hohen Konzentrationen von Selen im Grundwasser führen, kann ein Parameterwert von bis zu 30 µg/l von der zuständigen Behörde akzeptiert werden. |
 
-| Anmerkung 11: | Dieser Wert gilt jedenfalls am Ausgang der Wasserwerke. Für einen begrenzten Zeitraum, dermaximal sechs Monate nicht übersteigen darf, ist eine Überschreitung des Parameterwertes bis 0,5 mg/l zulässig, |
+| Anmerkung 19: | Die spezifizierten Verbindungen sind Chloroform, Bromoform, Dibromchlormethan, Bromdichlormethan. |
 
-| – falls sie technisch bedingt ist (zB bei Verwendung von verzinkten Werkstoffen bis zur Bildung einer entsprechenden Schutzschicht) und |
-
-| – wenn sichergestellt ist, dass dieses Wasser nicht für die Zubereitung von Nahrung für Säuglinge verwendet wird. |
-
-| Anmerkung 12: | Der Parameterwert ist spätestens ab 1. Dezember 2003 einzuhalten. Der Parameterwert beträgt bis zum 30. November 2003 für Antimon 10 µg/l und für Arsen 50 µg/l. |
+| Anmerkung 20: | In Regionen, in denen die geologischen Bedingungen zu hohen Konzentrationen von Uran im Grundwasser führen, kann ein Parameterwert von bis zu 30 µg/l von der zuständigen Behörde akzeptiert werden. Abnehmer sind in diesem Fall darüber zu informieren, dass dieses Wasser nicht für die Zubereitung von Nahrung für Säuglinge verwendet wird. |
 
 ## Teil C
 
-Parameter mit Indikatorfunktion (Indikatorparameter)
+## Parameter mit Indikatorfunktion (Indikatorparameter)
 
 Werte von Indikatorparametern stellen Konzentrationen an Inhaltsstoffen, Mikroorganismen, Radioaktivität oder Strahlendosen dar, bei deren Überschreitung die Ursache zu prüfen und festzustellen ist, ob bzw. welche Maßnahmen zur Aufrechterhaltung einer einwandfreien Wasserqualität erforderlich sind. Natürliche Gehalte sind, auch wenn sie weit unter dem jeweiligen Wert liegen, vor unerwünschten Veränderungen zu schützen.
 
@@ -292,7 +356,7 @@ Chemische und physikalische Indikatorparameter
 
 | Temperatur | 25 ohne anormale Veränderung | °C |
 
-| Trübung | Für den Verbraucher annehmbar und ohne anormale Veränderung | Bei der Aufbereitung von Oberflächen- wasser gilt ein Parameterwert von 1,0 NTU (nephelometrische Trübungsein- heiten) im Wasser am Ausgang der Wasserauf- bereitungsanlage. |
+| Trübung | Für den Verbraucher annehmbar und ohne anormale Veränderung | Am Ausgang der Wasseraufbereitungsanlage bei der Aufbereitung von Oberflächenwasser gilt ein Indikatorparameterwert von 1,0 NTU (nephelometrische Trübungseinheiten) im Wasser. |
 
 | Wasserstoffionen-Konzentration | ≥ 6,5 und ≤ 9,5 | pH-Einheiten | Das Wasser sollte nicht korrosiv wirken. Bei Wasser gemäß § 4 Z 2 darf der pH-Wert am Ort der Abfüllung bis zu 4,5 pH-Einheiten betragen. Ist dieses Wasser von Natur aus kohlensäurehaltig oder ist es mit Kohlensäure versetzt, kann der Mindestwert niedriger sein. |
 
