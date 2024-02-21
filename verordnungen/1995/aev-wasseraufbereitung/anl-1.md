@@ -122,7 +122,7 @@
 
 | 22. Adsorb. org. geb. | 0,2 mg/l | 0,2 mg/l |
 
-| Halogene (AOX) | i) | i) |
+| Halogene (AOX) | j) | j) |
 
 | ber. als Cl |
 
