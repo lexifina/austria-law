@@ -248,6 +248,36 @@ Rust
 
 - 17. Zeillern
 
+### Im Bezirk Horn die Gemeinden:
+
+- 1. Japons
+
+- 2. Drosendorf-Zissersdorf
+
+- 3. Langau
+
+- 4. Geras
+
+- 5. Pernegg
+
+- 6. Irnfritz-Messern
+
+- 7. Weitersfeld
+
+### im Bezirk Waidhofen an der Thaya die Gemeinden:
+
+- 1. Raabs an der Thaya
+
+- 2. Ludweis-Aigen
+
+- 3. Groß-Siegharts
+
+- 4. Karlstein an der Thaya
+
+- 5. Waidhofen an der Thaya
+
+- 6. Dietmanns
+
 ### IV. Oberösterreich
 
 ### die Stadt:
