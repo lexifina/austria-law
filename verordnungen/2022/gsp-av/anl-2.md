@@ -170,6 +170,18 @@ Von diesem Standard ausgenommen sind Landwirte, deren Dauergrünlandanteil an de
 
 - 3. Während der Brut- und Nistzeit dürfen Hecken und Bäume – ausgenommen Pflegeschnitt bei Obstbäumen – nicht geschnitten werden. Als Brut- und Nistzeit gilt der Zeitraum von 20. Februar bis 31. August.
 
+- 4. Für das Antragsjahr 2024 können Landwirte gemäß Art. 1 der Durchführungsverordnung (EU) 2024/587 zur Ermöglichung einer Ausnahmeregelung von der Verordnung (EU) 2021/2115 hinsichtlich der Anwendung des Standards für den guten landwirtschaftlichen und ökologischen Zustand (GLÖZ-Standard) Nr. 8, der Fristen für die Förderfähigkeit von Ausgaben im Rahmen des EGFL und der Vorschriften für Änderungen von GAP-Strategieplänen zur Änderung bestimmter Öko-Regelungen für das Antragsjahr 2024 die Anforderung von Z 1 erfüllen, wenn mindestens 4% der angemeldeten Ackerfläche des Betriebs
+
+  - a) nach den Bestimmungen von Z 1 lit. a bis c ausgewiesen sind,
+
+  - b) Leguminosen angebaut werden oder
+
+  - c) Zwischenfrüchte, die innerhalb der in § 33 Abs. 2 Z 4 und 5 genannten Fristen beantragt und unter Einhaltung der in den Punkten 2.6.4 und 2.6.5 Varianten 1 bis 6 der Sonderrichtlinie ÖPUL 2023 festgelegten Bedingungen angebaut werden, wobei diese Flächen nicht in den Fördermaßnahmen 31-01 und 31-02 gefördert werden können.
+
+Für den Anbau von Leguminosen und Zwischenfrüchten gemäß lit. b und c gilt ein Pflanzenschutzmittelverbot.
+
+Als Leguminosen gelten dabei folgende Schlagnutzungsarten: Ackerbohnen-Erbsengemenge, Ackerbohnen-Getreide Gemenge, Ackerbohnen/Feldgemüse, Bitterlupinen, Erbsen-Getreide Gemenge, Erbsen-Getreide Gemenge/Buchweizen, Erbsen-Getreide Gemenge/Feldgemüse, Esparsette, Kichererbsen, Klee, Kleegras, Körnererbsen/Feldgemüse, Luzerne, Peluschken, Platterbsen, Sojabohnen, Sommerackerbohnen, Sommerkörnererbsen, Sommerlinsen, Sommerwicken, Süßlupinen, Wicken-Getreide Gemenge, Winterackerbohnen, Winterkörnererbsen, Winterlinsen, Winterwicken.
+
 ### GLÖZ 9:
 
 Umweltsensibles Dauergrünland in Natura-2000-Gebieten darf weder umgewandelt noch umgebrochen werden. Als umweltsensibles Dauergrünland in Natura-2000-Gebieten gelten Almen sowie folgende Lebensraumtypen gemäß Anhang I der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.7.1992 S. 7, welche von den zuständigen Landesdienststellen der AMA gemeldet wurden und somit gemäß § 23 Abs. 2 Z 2 lit. f und g im Invekos-GIS als solche eingezeichnet sind:
