@@ -132,13 +132,15 @@ Dipipanon
 
 Drotebanol
 
-Ecgonin, seine Ester und Derivate, die in Ecgonin und Cocain
+Ecgonin, seine Ester und Derivate, die in Ecgonin und Cocain gewandelt werden können
 
-gewandelt werden können
+Etazen
 
 Ethylmethylthiambuten
 
 Etonitazen
+
+Etonitazepyn
 
 Etorphin
 
@@ -185,6 +187,8 @@ Metazocin
 Methadon
 
 Methadon-Zwischenprodukt
+
+2-Methyl-AP-237
 
 Methyldesorphin
 
@@ -267,6 +271,8 @@ Piritramid
 Proheptazin
 
 Properidin
+
+Protonitazen
 
 Racemethorphan
 

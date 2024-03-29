@@ -8,6 +8,8 @@ AB-FUBINACA
 
 AB-PINACA
 
+ADB-BUTINACA
+
 ADB-FUBINACA
 
 AM-2201
@@ -94,7 +96,9 @@ Phencyclidin
 
 Phenmetrazin
 
-α-PHP
+α-Pyrrolidinohexanophenon, α-PHP
+
+α-Pyrrolidinoisohexanophenon, α-PiHP
 
 α-Pyrrolidinovalerophenon, α-PVP
 
