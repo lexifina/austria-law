@@ -44,7 +44,7 @@
 
 - 2.3 Die COFAG wurde vom Bundesminister für Finanzen beauftragt, einen finanziellen Ersatz an Unternehmen zu gewähren, die durch die Ausbreitung von COVID-19 Verluste erleiden.
 
-- 2.4 Die COFAG hat den Verlustersatz nach diesen Richtlinien zu gewähren. Innerhalb dieser Richtlinien sind die Organe der COFAG bei den Entscheidungen über einen Verlustersatz weisungsfrei.
+- 2.4 Die COFAG hat den Verlustersatz nach diesen Richtlinien zu gewähren.
 
 - 3 Begünstigte Unternehmen
 
