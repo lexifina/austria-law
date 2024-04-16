@@ -58,7 +58,7 @@
 
   - 3.1.6 das Unternehmen darf keinen Sitz oder eine Niederlassung in einem Staat haben, der in der EU-Liste der nicht kooperativen Länder und Gebiete für Steuerzwecke genannt ist, und an dem Sitz oder der Niederlassung in diesem Staat im ersten nach dem 31. Dezember 2018 beginnenden Wirtschaftsjahr überwiegend Passiveinkünfte im Sinne des § 10a Abs. 2 KStG 1988 erzielen. Es gilt die Fassung der EU-Liste der nicht kooperativen Länder und Gebiete für Steuerzwecke, die zum jeweiligen Abschlussstichtag des für die Beurteilung des Überwiegens der Passiveinkünfte im Sinne des § 10a Abs. 2 KStG 1988 heranzuziehenden Wirtschaftsjahres in Geltung steht;
 
-  - 3.1.7 über den Antragsteller oder dessen geschäftsführende Organe in Ausübung ihrer Organfunktion darf in den letzten fünf Jahren vor der Antragstellung keine rechtskräftige Finanzstrafe oder entsprechende Verbandsgeldbuße aufgrund von Vorsatz verhängt worden sein; ein Ausfallsbonus darf jedoch dennoch gewährt werden, sofern es sich um eine Finanzordnungswidrigkeit oder eine den Betrag von EUR 10.000 nicht übersteigende Finanzstrafe oder Verbandsgeldbuße handelt.
+  - 3.1.7 .
 
 - 3.2 Ausgenommen von der Gewährung eines Ausfallsbonus nach den gegenständlichen Richtlinien sind:
 
