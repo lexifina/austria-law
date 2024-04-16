@@ -42,7 +42,7 @@
 
 - 2.3 Die COFAG wurde vom Bundesminister für Finanzen beauftragt, Zuschüsse zur Deckung von Fixkosten für Unternehmen zu gewähren, die durch die Ausbreitung von COVID-19 im Zeitraum 16. März 2020 bis 15. September 2020 Umsatzausfälle erleiden („Fixkostenzuschüsse“).
 
-- 2.4 Die COFAG hat die Fixkostenzuschüsse nach diesen Richtlinien zu gewähren. Innerhalb dieser Richtlinien sind die Organe der COFAG bei den Entscheidungen über Fixkostenzuschüsse weisungsfrei.
+- 2.4 Die COFAG hat die Fixkostenzuschüsse nach diesen Richtlinien zu gewähren.
 
 - 3 Begünstigte Unternehmen
 
@@ -52,7 +52,7 @@
 
   - 3.1.2 das Unternehmen übt eine operative Tätigkeit in Österreich aus, die zu Einkünften gemäß §§ 21, 22 oder 23 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988 (EStG 1988), führt;
 
-  - 3.1.3 das Unternehmen darf in den letzten drei veranlagten Jahren nicht vom Abzugsverbot des § 12 Abs. 1 Z 10 des Körperschaftsteuergesetzes 1988, BGBl. Nr. 401/1988 (KStG 1988), betroffen gewesen sein (keine aggressive Steuerplanung) und über das Unternehmen darf in den letzten fünf Jahren vor der Antragstellung keine rechtskräftige Finanzstrafe (ausgenommen Finanzordnungswidrigkeiten) oder entsprechende Verbandsgeldbuße aufgrund von Vorsatz verhängt worden sein;
+  - 3.1.3 das Unternehmen darf in den letzten drei veranlagten Jahren nicht vom Abzugsverbot des § 12 Abs. 1 Z 10 des Körperschaftsteuergesetzes 1988, BGBl. Nr. 401/1988 (KStG 1988), betroffen gewesen sein (keine aggressive Steuerplanung);
 
   - 3.1.4 das Unternehmen erleidet einen durch die Ausbreitung von COVID-19 verursachten Umsatzausfall im Sinne des Punktes 4.2;
 
