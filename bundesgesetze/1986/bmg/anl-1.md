@@ -206,6 +206,22 @@ Förderungen auf dem Gebiet der Integration einschließlich Stiftungen und Fonds
 
 - 29. Angelegenheiten des Zivildienstes.
 
+- 30. Angelegenheiten der Digitalisierung einschließlich der staatlichen Verwaltung für das Service und die Interaktion mit Bürgern und Unternehmen.
+
+Dazu gehört insbesondere auch:
+
+Allgemeine Digitalisierungsstrategie.
+
+Angelegenheiten des EGovernments.
+
+Koordination und zusammenfassende Behandlung in Angelegenheiten der Informationstechnologien.
+
+Allgemeine Angelegenheiten einschließlich der Koordination, der Planung und des Einsatzes der automationsunterstützten Datenverarbeitung sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit und des ressortübergreifenden Wirkungscontrollings sowie der Verwaltungsreform und des Datenschutzes.
+
+Koordination in Angelegenheiten der elektronischen Informationsübermittlung.
+
+Bereitstellung eines ressortübergreifenden elektronischen Bürgerinformationssystems. Bereitstellung des Rechtsinformationssystems und des E-Rechts.
+
 ## B. Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport
 
 - 1. Angelegenheiten der Kunst; Bundestheater.
@@ -430,7 +446,7 @@ Die Verwaltung der Anteilsrechte des Bundes an der Schloß Schönbrunn Kultur- u
 
 - 19. Bundesmobilienverwaltung.
 
-Dazu gehören insbesondere auch die Angelegenheiten des Hofmobiliendepots - Möbel Museum Wien und der Silberkammer.
+Dazu gehören insbesondere auch die Angelegenheiten des Hofmobiliendepots – Möbel Museum Wien und der Silberkammer.
 
 - 20. Angelegenheiten des Bau-, Wohnungs- und Siedlungswesens.
 
@@ -594,23 +610,7 @@ Dazu gehört insbesondere auch das Finanzcontrolling für ausgegliederte Rechtst
 
 Dazu gehören insbesondere auch die fernmeldetechnischen Angelegenheiten des Hörfunks und des Fernsehens.
 
-- 15. Angelegenheiten der Digitalisierung einschließlich der staatlichen Verwaltung für das Service und die Interaktion mit Bürgern und Unternehmen.
-
-Dazu gehört insbesondere auch:
-
-Allgemeine Digitalisierungsstrategie.
-
-Angelegenheiten des EGovernments.
-
-Koordination und zusammenfassende Behandlung in Angelegenheiten der Informationstechnologien.
-
-Allgemeine Angelegenheiten einschließlich der Koordination, der Planung und des Einsatzes der automationsunterstützten Datenverarbeitung sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit und des ressortübergreifenden Wirkungscontrollings sowie der Verwaltungsreform und des Datenschutzes.
-
-Koordination in Angelegenheiten der elektronischen Informationsübermittlung.
-
-Bereitstellung eines ressortübergreifenden elektronischen Bürgerinformationssystems. Bereitstellung des Rechtsinformationssystems und des E-Rechts.
-
-Angelegenheiten der BRZ GmbH.
+- 15. Angelegenheiten der BRZ GmbH.
 
 ## G. Bundesministerium für Inneres
 
