@@ -4,7 +4,7 @@
 
 ## A. Definition des Aufgabengebiets
 
-Das Sonderfach Kinder- und Jugendheilkunde umfasst die Prävention, Diagnostik, Behandlung und Rehabilitation sämtlicher im Kindes- und Jugendalter auftretender Erkrankungen und Störungen des Wachstums und der Entwicklung eines heranreifenden Organismus und das Impfwesen.
+Das Sonderfach Kinder- und Jugendheilkunde umfasst die Prävention, Diagnostik, Behandlung und Rehabilitation sämtlicher im Kindes- und Jugendalter auftretender Erkrankungen und Störungen des Wachstums und der Entwicklung eines heranreifenden Organismus und das Impfwesen, sowie erforderlichenfalls bei spezifischen Krankheitsbildern eine Weiterversorgung von bereits bestehenden Erkrankungen der in Behandlung stehenden Personen im Erwachsenenalter bis zur möglichen adäquaten Behandlungsübernahme durch Ärztinnen/Ärzte anderer Fachrichtungen.
 
 ## B. Mindestdauer der Ausbildung
 
