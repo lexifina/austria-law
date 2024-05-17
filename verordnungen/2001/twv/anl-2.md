@@ -56,6 +56,10 @@ Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens)
 
 Chlorung:
 
+– Konzentration an Chlorverbindungen
+
+Behandlung mit Chlordioxid:
+
 – Konzentration an Chlordioxid
 
 Ozonung:
@@ -81,6 +85,10 @@ Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens)
 – Trübung (NTU) unmittelbar vor oder nach der Desinfektion
 
 Chlorung:
+
+– Konzentration an Chlorverbindungen
+
+Behandlung mit Chlordioxid:
 
 – Konzentration an Chlordioxid
 
@@ -155,6 +163,10 @@ Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens)
 – Trübung (NTU) unmittelbar vor oder nach der Desinfektion
 
 Chlorung:
+
+– Konzentration an Chlorverbindungen
+
+Behandlung mit Chlordioxid:
 
 – Konzentration an Chlordioxid
 

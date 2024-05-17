@@ -152,7 +152,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | – verwandte Produkte (u. a. Wachstumsregulatoren) |
 
-| und ihre Metaboliten im Sinne von Artikel 3 Nummer 32 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. Nr. L 309 vom 24. November 2009, die als für Wasser für den menschlichen Gebrauch als relevant eingestuft werden. |
+| und ihre Metaboliten im Sinne von Artikel 3 Nummer 32 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. Nr. L 309 vom 24. November 2009, die als für Wasser für den menschlichen Gebrauch als relevant eingestuft werden. Ein Pestizid-Metabolit wird als für Wasser für den menschlichen Gebrauch relevant eingestuft, wenn Grund zur Annahme besteht, dass er in Bezug auf seine pestizide Zielwirkung mit dem Ausgangswirkstoff vergleichbare inhärente Eigenschaften aufweist oder dass er an sich oder in Form seiner Transformationsprodukte ein Risiko für die menschliche Gesundheit darstellt. |
 
 | Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide (einschließlich der relevanten Metaboliten, Abbau- und Reaktionsprodukte) ist anzunehmen: |
 
