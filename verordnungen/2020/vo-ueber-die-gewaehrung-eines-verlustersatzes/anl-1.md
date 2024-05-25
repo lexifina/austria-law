@@ -272,7 +272,7 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 
 - 7.5 Eine vom Antrag abweichende Entscheidung der COFAG ist unter Beilegung der von der Finanzverwaltung übermittelten Risikoanalyse gegenüber dem Antragsteller zu begründen.
 
-- 7.6 Der Verlustersatz wird auf Grundlage einer privatrechtlichen Vereinbarung gewährt. Auf die Gewährung eines Verlustersatzes besteht kein Rechtsanspruch.
+- 7.6 Der Verlustersatz wird auf Grundlage einer privatrechtlichen Vereinbarung gewährt.
 
 - 8 Prüfung und Rückzahlung des Verlustersatzes
 
