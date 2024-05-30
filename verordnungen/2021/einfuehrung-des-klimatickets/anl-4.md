@@ -1,4 +1,4 @@
-### Beilage 4: Allgemeine Geschäftsbedingungen für das KlimaTicket Ö Bundesheer/Zivildienst/Freiwilligendienst
+### Geltungsbereich KlimaTicket Ö
 
 ### AGB Geltungsbereich und Änderungen
 
@@ -22,7 +22,7 @@
 
 - 3. KlimaTicket Ö Freiwilligendienst
 
-### Geltungsbereich Klimaticket Ö
+### Geltungsbereich KlimaTicket Ö
 
 § 4. (1) Persönlicher Geltungsbereich
 
@@ -154,7 +154,7 @@ Anm. 2: Z 20 der Novelle BGBl. II Nr. 293/2023 lautet: „20. In der Beilage 4 w
 
 ### Ungültiges Ticket
 
-§ 13. (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme eingezogen.
+§ 13. (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme ersatzlos eingezogen.
 
 (2) Das Ticket ist ungültig, wenn
 
@@ -248,7 +248,7 @@ Anm. 2: Z 20 der Novelle BGBl. II Nr. 293/2023 lautet: „20. In der Beilage 4 w
 
 - • Sopron
 
-## Anhang 2: Strecken im Ausland mit Anerkennung des Klimaticket Ö
+## Anhang 2: Strecken im Ausland mit Anerkennung des KlimaTicket Ö
 
 ## Teil 1 – Gemäß den Tarifbestimmungen der teilnehmenden Verkehrsverbundorganisationsgesellschaften
 

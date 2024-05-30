@@ -1,4 +1,4 @@
-### Beilage 1: Allgemeine Geschäftsbedingungen für den Kauf des KlimaTickets
+### Beilage 1: Allgemeine Geschäftsbedingungen für den Kauf des KlimaTicket Ö
 
 ### AGB Geltungsbereich und Änderungen
 
@@ -166,7 +166,7 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 ### Ungültiges Ticket
 
-§ 14 (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme eingezogen.
+§ 14 (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme ersatzlos eingezogen.
 
 (2) Das Ticket ist ungültig, wenn
 
