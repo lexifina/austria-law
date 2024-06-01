@@ -6,4 +6,8 @@
 
 Die Novellierungsanweisung Z 2, BGBl. II Nr. 465/2022, konnte nicht eingearbeitet werden und lautet:
 
-„In § 4 Abs. 2 Z 1, § 4 Abs. 6 Z 1, § 4 Abs. 7 Z 1 sowie in den Kapiteln 1.1, 1.2, 2.1 und 4.3 der Anlage 3 wird jeweils das Wort „7-fields“ durch die Wortfolge „Penta West“ ersetzt.“)
+„In § 4 Abs. 2 Z 1, § 4 Abs. 6 Z 1, § 4 Abs. 7 Z 1 sowie in den Kapiteln 1.1, 1.2, 2.1 und 4.3 der Anlage 3 wird jeweils das Wort „7-fields“ durch die Wortfolge „Penta West“ ersetzt.“
+
+Die Novellierungsanweisung Z 18, BGBl. II Nr. 138/2024, konnte nicht eingearbeitet werden und lautet:
+
+„In Anlage 3 wird das Datum „30.9.2024“ durch das Datum „31.12.2024“ ersetzt.“)
