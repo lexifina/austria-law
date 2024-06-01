@@ -1,8 +1,8 @@
 ### Anlage 1
 
-## Energieträger
+## Energieträger in der Einführungsphase
 
-Folgende Stoffe gelten als Energieträger im Sinne des § 3 Abs. 1 Z 1:
+Folgende Stoffe gelten als Energieträger im Sinne des § 3 Abs. 1 Z 1 in der Einführungsphase:
 
 | Stoff | Waren der (Unter-)Positionen der Kombinierten Nomenklatur | Treibhausgasemissionen je Einheit |
 
