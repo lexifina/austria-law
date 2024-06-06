@@ -12,7 +12,7 @@
 
 5. Der oben beschriebene Gegenstand der Erklärung erfüllt die einschlägigen Harmonisierungsrechtsvorschriften der Union:
 
-Richtlinie 2014/53/EU
+Richtlinie 2014/53/EU zuletzt geändert durch die Delegierte Verordnung (EU) 2023/1717, ABl. Nr. L 223 vom 11.09.2023 S. 1
 
 gegebenenfalls weitere Harmonisierungsrechtsvorschriften der Union
 
