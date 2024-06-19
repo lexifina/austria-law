@@ -1231,3 +1231,15 @@ Die Analyse der Prioritären Stoffe im Abwasser im Rahmen der Messung von Emissi
 - h) In Abweichung von der Norm ist zur Vermeidung falsch positiver Befunde von Diuron anstelle des Reversed-Phase-C18-Festphasenmaterials ein schwach polares Material (zB polar modifiziertes Polystyrol-Divinylbenzol-Copolymer) zu verwenden.
 
 - i) Die angegebene Mindestbestimmungsgrenze kann zB mit Gaschromatographie-Hochauflösungsmassenspektrometrie-Kopplung (GC-HRMS) nach Anreicherung durch Flüssig-Flüssig-Extraktion erreicht werden.
+
+## Abschnitt VII
+
+Die Analyse der in den Abwasseremissionsverordnungen genannten BVT-Beobachtungsparameter im Abwasser für die Meldung gemäß § 5 Abs. 1 EmRegV-OW 2017 ist mit folgenden Analysenmethoden vorzunehmen:
+
+| 1 | 2 | 3 | 4 | 5 |
+
+| Parameter | Methode | Probe | Messung | MBG |
+
+| Chlorid | ÖNORM EN ISO 10304-1; 2016-03-01; | M | D | 1,0 mg/l |
+
+| ÖNORM EN ISO 15682; 2002-01-01 | M | D | 1,0 mg/l |
