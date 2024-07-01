@@ -26,6 +26,8 @@
 
 | Betonbauspezialist/Betonbauspezialistin – Stahlbetonhochbau | Betonbau |
 
+| Betriebsdienstleister/ Betriebsdienstleisterin | Bürokaufmann/ Bürokauffrau |
+
 | Betriebslogistikkaufmann/Betriebslogistikkauffrau | Bürokaufmann/Bürokauffrau |
 
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin |
@@ -130,8 +132,6 @@
 
 | Karosseriebautechnik | Lackiertechnik |
 
-| Karosseriebautechnik | Spengler/Spenglerin |
-
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
 
 | Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Fußpflege (Podologie) |
@@ -169,8 +169,6 @@
 | Speditionslogistik | Bürokaufmann/Bürokauffrau |
 
 | Sportadministrator/Sportadministratorin | Bürokaufmann/Bürokauffrau |
-
-| Steinmetz/Steinmetzin | Betonfertigungstechnik |
 
 | Steinmetztechnik | Steinmetz/Steinmetzin |
 
