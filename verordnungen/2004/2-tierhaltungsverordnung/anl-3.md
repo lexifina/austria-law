@@ -3942,7 +3942,7 @@ Terrarium/Ausstattung
 
 | Bodenfeuchtigkeit: | größeren Teil des Bodengrundes permanent feucht halten |
 
-Besondere Hinweise: Verkürzung der Beleuchtungsdauer um 2-3 Stunden und Absenkung der Tagestemperatur um 8-10 °C mit Verringerung der Feuchtigkeit für ca. zwei Monate im Jahr; diese Art kann in Gruppen gehaltne werden, bei Auftreten von Territorialverhalten unterlegene Tiere aus dem Becken nehmen; die Haltung in normal temperierten Wohnräumen ist nicht zu empfehlen
+Besondere Hinweise: Verkürzung der Beleuchtungsdauer um 2-3 Stunden und Absenkung der Tagestemperatur um 8-10 °C mit Verringerung der Feuchtigkeit für ca. zwei Monate im Jahr; diese Art kann in Gruppen gehalten werden, bei Auftreten von Territorialverhalten unterlegene Tiere aus dem Becken nehmen; die Haltung in normal temperierten Wohnräumen ist nicht zu empfehlen
 
 ### 4.2.4. Chamaeleo (Trioceros) montium (Bergchamäleon)
 
@@ -4058,33 +4058,7 @@ Terrarium/Ausstattung
 
 Besondere Hinweise: Tiere können territorial sein, deshalb Vorsicht bei Haltung mehrerer Tiere in einem Terrarium; Tiere trinken Tropfen, deshalb täglich sprühen
 
-### 4.2.8. Chamaeleo (Trioceros) hoehnelii (Helmchamäleon)
-
-Terrarium/Mindestmaße
-
-| Anzahl und Größe der Tiere | Grundfläche m² | Höhe m | zusätzliche Fläche für jedes weitere Tier m² |
-
-| 1-2 Tiere, bis 10 cm | 0,10 | 0,50 | 0,05 |
-
-| 1-2 Tiere, 10-20 cm | 0,40 | 0,60 | 0,10 |
-
-| 1-2 adulte Tiere | 0,60 | 0,80 | 0,20 |
-
-Terrarium/Ausstattung
-
-| Einrichtung: | gut belüftetes Becken mit mehrere verzweigte Kletteräste; robuste Pflanzen mit dichtem Blattwerk; kleines Wasserbecken bzw. Tropftränke; Lichtquelle, die in Form von einem oder mehreren nicht zu warmen Spots, UV-Strahler |
-
-| Bodengrund: | Torf, Torf-Erde-Gemisch, Erde |
-
-| Temperatur: | tagsüber 20-25 ºC; punktuell bis 30 ºC; nachts 5-15 ºC |
-
-| Beleuchtungsdauer: | täglich 12-14 Stunden; UV-Bestrahlung täglich |
-
-| Luftfeuchtigkeit: | 60-80 %, nachts höher |
-
-| Bodenfeuchtigkeit: | größeren Teil des Bodengrundes permanent feucht halten |
-
-Besondere Hinweise: Verkürzung der Beleuchtungsdauer um 2-3 Stunden und Absenkung der Tagestemperatur um 8-10 °C mit Verringerung der Feuchtigkeit für ca. zwei Monate im Jahr; diese Art kann in Gruppen gehaltne werden, bei Auftreten von Territorialverhalten unterlegene Tiere aus dem Becken nehmen; die Haltung in normal temperierten Wohnräumen ist nicht zu empfehlen
+(Anm.: Punkt 4.2.8. aufgehoben durch BGBl. II Nr. 193/2924)
 
 ### 5. Mindestanforderungen an die Haltung von Krokodilen
 

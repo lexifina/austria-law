@@ -492,13 +492,13 @@ für bis zu 6 Ibisse 10 m2,für jedes weitere Tier 0,5 m2 mehr.
 
 (4) Mindestmaße der Außenanlage:
 
-- 1. für bis zu 10 Flamingos 100 m2, für jedes weitere Tier 2,5 m2 mehr
+- 1. für 10 Flamingos 100 m2, für jedes weitere Tier 2,5 m2 mehr
 
 - 2. davon Wasserbecken: mindestens 20 m2; für jedes weitere Tier 1 m2 mehr
 
 (5) Mindestmaße der Innenanlage:
 
-- 1. für bis zu 10 Flamingos 20 m2, für jedes weitere Tier 1 m2 mehr
+- 1. für 10 Flamingos 20 m2, für jedes weitere Tier 1 m2 mehr
 
 - 2. davon Wasserbecken: mindestens 10 m2, für jedes weitere Tier 0,5 m2 mehr
 
@@ -566,7 +566,7 @@ für subtropische Arten: 10 m2.
 
 (12) Es müssen leicht zu reinigende Fütterungseinrichtungen und ein Badebecken in einer Größe der Gesamtlänge des Vogels vorhanden sein, die ebenso wie die Sitzstangen so anzubringen sind, dass ein Verschmutzen durch Exkremente verhindert wird.
 
-(13) Die Größenangaben der nachstehenden Tabelle beziehen sich auf die Haltung eines Paares, wobei auch bei Einzelhaltung die jeweiligen Mindestmaße nicht unterschritten werden dürfen. Detaillierte Angaben zu Mindestmaßen für häufig gehaltene Arten sowie zu deren Temperaturansprüchen sind der Anlage zu entnehmen.
+(13) Die Größenangaben der nachstehenden Tabelle beziehen sich auf die Haltung eines Paares, wobei auch bei Einzelhaltung die jeweiligen Mindestmaße nicht unterschritten werden dürfen. Detaillierte Angaben zu Mindestmaßen für häufig gehaltene Arten sowie zu deren Temperaturansprüchen sind dem Punkt 11.4.3. zu entnehmen.
 
 | Tierart | Mindestfläche m2 | Mindesthöhe m | Für jedes weitere Tier Mindestfläche m2 |
 

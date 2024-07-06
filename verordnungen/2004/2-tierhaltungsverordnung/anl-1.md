@@ -28,7 +28,7 @@
 
 - 1. sich darin verhaltensgerecht bewegen und hinlegen kann und
 
-- 2. den Innenraum mit seiner Körperwärme warm halten kann, sofern die Schutzhütte nicht beheizbar ist.
+- 2. den Innenraum mit seiner Körperwärme warmhalten kann, sofern die Schutzhütte nicht beheizbar ist.
 
 (4) Werden Hunde im Freien in Gruppen gehalten, so müssen die Hundehütten und Liegeplätze so dimensioniert und in so großer Zahl vorhanden sein, dass alle Tiere der Gruppe sie gleichzeitig konfliktfrei nützen können.
 
@@ -152,6 +152,56 @@
 
 - 3. Die Teilnahme an Mitteldistanzrennen (bis max. 25 km) oder Langdistanzrennen (bis max. 70 km) ist erst erlaubt, wenn die teilnehmenden Tiere mindestens den 18. Lebensmonat vollendet haben.
 
+### 1.9. Hütehunde zum Hüten von landwirtschaftlichen Nutztieren
+
+(1) Allgemeines:
+
+- 1. Beim Einsatz mehrerer Hütehunde bei einer Herde dürfen nur miteinander verträgliche Hunde gemeinsam eingesetzt werden.
+
+- 2. Hütehunde, die während ihrer Tätigkeit ihre Leistung verweigern, dürfen, unabhängig von der Ursache, nur mit üblichen Stimmsignalen, jedoch nicht mit Zwang, Druck, physischer Einwirkung, In-Angst-Versetzen oder anderen nicht-tierschutzkonformen Methoden zum Weiterarbeiten veranlasst werden.
+
+- 3. Die fachgerechte Ausbildung und Arbeit von Hütehunden stellt keinen Verstoß gegen § 5 Abs. 2 Z 4 TSchG dar.
+
+(2) Für die Unterbringung in Boxen während des Transports sind die Bestimmungen des Punktes 1.8. Abs. 2 sinngemäß anzuwenden. Dies gilt ebenso, wenn für die allenfalls erforderliche kurzfristige Sicherung der Tiere anstelle des Anbindens eine Unterbringung in Boxen vor Ort erfolgen soll.
+
+### 1.10. Herdenschutzhunde bei der Ausbildung und beim Einsatz zum Schutz von landwirtschaftlichen Nutztieren in Alm- oder Weidehaltung vor Beutegreifern
+
+(1) Ausbildung:
+
+- 1. Die fachlichen Kriterien und Anforderungen zur Beurteilung von Betrieben und Hunden gemäß Z 2 und 3 sind von einer mit dem konfliktarmen Zusammenleben von landwirtschaftlichen Nutztieren und großen Beutegreifern befassten Institution, in der Bund und Länder vertreten sind, zu veröffentlichen.
+
+- 2. Die Ausbildung von Herdenschutzhunden darf nur in Betrieben erfolgen, die durch die Institution gemäß Z 1 oder einer anderen von der zuständigen Landesregierung dafür autorisierten Institution, entsprechend den gemäß Z 1 festgelegten Kriterien und Anforderungen, als geeignet beurteilt wurden.
+
+- 3. Es dürfen nur solche Hunde ausgebildet werden, die von einer in Z 1 oder Z 2 genannten Institution entsprechend den gemäß Z 1 festgelegten Kriterien und Anforderungen als geeignet befunden wurden. Die Ausbildung hat gemeinsam mit bereits ausgebildeten oder in Ausbildung befindlichen Hunden zu erfolgen. Die Bestimmungen der Abs. 2 Z 2, Abs. 3, 4 und 5 gelten auch während der Ausbildung der Hunde.
+
+(2) Einsatz:
+
+- 1. Herdenschutzhunde dürfen nur eingesetzt werden, wenn sie das 18. Lebensmonat vollendet haben und von einer in Abs. 1 Z 1 oder Z 2 genannten Institution in einem Gutachten als geeignet beurteilt wurden oder sich in Ausbildung befinden. Auch ausländische Gutachten und Zertifikate können von der Institution gemäß Abs. 1 Z 1 berücksichtigt werden.
+
+- 2. Der Einsatz der Herdenschutzhunde bei einer Herde in nicht eingezäunter Almhaltung darf nur unter menschlicher Anleitung und Begleitung im zumindest überwiegenden Teil des Tages erfolgen. Beim Einsatz auf eingezäunten Weiden hat mindestens zwei Mal am Tag eine Betreuung durch den Hundehalter zu erfolgen.
+
+- 3. Die Anzahl der Hunde im gemeinsamen Einsatz ist auf die Größe der zu schützenden Herde und den Bestand der Beutegreifer im Einsatzgebiet abzustimmen. Es sind mindestens zwei Hunde gemeinsam einzusetzen.
+
+- 4. Beim Einsatz mehrerer Herdenschutzhunde oder von Herdenschutzhunden gemeinsam mit Hütehunden bei einer Herde in Alm- oder Weidehaltung dürfen nur miteinander verträgliche Tiere gemeinsam eingesetzt werden.
+
+(3) Besondere Haltungsbestimmungen in Alm- oder Weidehaltung:
+
+- 1. Von den Bestimmungen des Punktes 1.2. Abs. 2 bis 4 kann für Herdenschutzhunde während ihrer Tätigkeit zum Schutz von landwirtschaftlichen Nutztieren in Alm- oder Weidehaltung vor Beutegreifern abgegangen werden, sofern sichergestellt ist, dass den Hunden ein artgerechtes Ruheverhalten ermöglicht wird und ein angemessener Schutz vor der Witterung, der jenem der Herde entspricht, möglich ist.
+
+- 2. Die Haltung hinter Zäunen oder zeitweise in geschlossenen Einrichtungen zum Schutz vor Witterung oder Beutegreifern gilt nicht als Zwingerhaltung. Die Haltung hinter stromführenden Zäunen gemeinsam mit der Herde ist zulässig.
+
+- 3. Sofern für die landwirtschaftlichen Nutztiere in Alm- oder Weidehaltung eine überdachte, trockene und eingestreute Liegefläche zur Verfügung gestellt wird, muss in diesem Bereich ein Rückzugsort vorhanden sein, der eine selbstständige Absonderung des Herdenschutzhundes von den ausgewachsenen landwirtschaftlichen Nutztieren ermöglicht. Der Rückzugsort muss trocken sein und ausreichend Schutz vor Zugluft und Kälte bieten und so dimensioniert sein, dass er von allen eingesetzten Herdenschutzhunden gleichzeitig konfliktfrei genutzt werden kann.
+
+(4) Haltung in Ställen außerhalb der Alm- oder Weidesaison:
+
+- 1. Herdenschutzhunde sollen außerhalb der Alm- oder Weidesaison gemeinsam mit landwirtschaftlichen Nutztieren gehalten werden. Dies ist auch anzustreben, wenn die Herdenschutzhunde zum Arbeitseinsatz im Herdenschutz physisch nicht mehr in der Lage sind.
+
+- 2. Die Anforderungen der Punkte 1.1. und 1.3. müssen jedenfalls auch in Stallhaltung sinngemäß erfüllt werden. Insbesondere sind die Aufrechterhaltung des Sozialkontakts mit Menschen und das Bewegungsbedürfnis entsprechend zu berücksichtigen. Ein entsprechender Rückzugsort muss vorhanden sein, der eine selbstständige Absonderung des Herdenschutzhundes von den ausgewachsenen landwirtschaftlichen Nutztieren ermöglicht.
+
+- 3. Sofern dem Hund kein entsprechender Auslauf zur Verfügung steht, ist Punkt 1.4. Abs. 1 sinngemäß anzuwenden.
+
+(5) Für die Unterbringung in Boxen während des Transports sind die Bestimmungen des Punktes 1.8. Abs. 2 sinngemäß anzuwenden. Dies gilt ebenso, wenn für die allenfalls erforderliche kurzfristige Sicherung der Tiere anstelle des Anbindens eine Unterbringung in Boxen vor Ort erfolgen soll.
+
 ### 2. Mindestanforderungen für die Haltung von Katzen
 
 (1) Katzen dürfen nicht in Käfigen. gehalten werden. Eine Ausnahme stellt die kurzfristige Unterbringung der Tiere zur veterinärmedizinischen Behandlung dar.
@@ -182,7 +232,7 @@
 
 (1) Den Tieren ist ausreichend Beschäftigungsmaterial zur Verfügung zu stellen. Nagetieren muss Nagematerial in Form von gesundheitlich unbedenklichem Holz, Ästen und dergleichen ständig zur Verfügung stehen.
 
-(2) Die Käfige müssen rechteckig sein. Und je nach Tierart hinsichtlich ihrere Größe mindestens die in 3.2. bis 3.9. festgelegten Abmessungen aufweisen.
+(2) Die Käfige müssen rechteckig sein. Und je nach Tierart hinsichtlich ihrer Größe mindestens die in 3.2. bis 3.9. festgelegten Abmessungen aufweisen.
 
 (3) Gitterkäfige müssen querverdrahtet sein und aus korrosionsbeständigem und nicht reflektierendem Material bestehen. Die Gitterweite muss so gewählt werden, dass ein Hängenbleiben der darin lebenden Tiere ausgeschlossen ist.
 
@@ -280,13 +330,13 @@
 
 (2) Der Käfig muss für ein bis zwei Tiere über eine begeh- und nutzbare Grundfläche von mindestens 2 m2 verfügen. Für jedes weitere Tier beträgt die zusätzliche Mindestgrundfläche 0,5 m2.
 
-(4) Die begeh- und nutzbare Grundfläche soll über zwei, höchstens drei Etagen verteilt sein.
+(3) Die begeh- und nutzbare Grundfläche soll über zwei, höchstens drei Etagen verteilt sein.
 
-(5) Die Käfighöhe hat mindestens 60 cm zu betragen. Bei mehretagigen Käfigen hat die Käfighöhe je Etage mindestens 60 cm zu betragen.
+(4) Die Käfighöhe hat mindestens 60 cm zu betragen. Bei mehretagigen Käfigen hat die Käfighöhe je Etage mindestens 60 cm zu betragen.
 
-(6) Der Käfig ist mit Schlafkisten, Spiel-, Versteckmöglichkeiten auszustatten, die leicht reinigbar sind.
+(5) Der Käfig ist mit Schlafkisten, Spiel-, Versteckmöglichkeiten auszustatten, die leicht reinigbar sind.
 
-(7) Der Käfig ist mit einer Grabemöglichkeit mit einer Mindestfläche von 0,3 m2 auszustatten.
+(6) Der Käfig ist mit einer Grabemöglichkeit mit einer Mindestfläche von 0,3 m2 auszustatten.
 
 ### 4.3. Permanente Käfighaltung in einem Außengehege:
 
