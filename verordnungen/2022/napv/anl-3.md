@@ -266,7 +266,7 @@ Liegt kein Ergebnis einer repreäsentativen Bodenprobe zum Anbauzeitpunkt der je
 
 Für nicht aufgelistete Gemüsekulturen sind die Werte für den Mindestvorrat im Boden und die Stickstoffnachlieferung aus Ernterückständen der Vorkultur gemäß der Richtlinie für die Sachgerechte Düngung im Garten- und Feldgemüsebau abzuleiten.
 
-Für im Folgejahr angebaute Folgekulturen sind die in Tabelle 1 Spalte 2 festgelegten Werte um 50% zu reduzieren.
+Für im Folgejahr zu erntende Folgekulturen sind die in Tabelle 1 Spalte 2 festgelegten Werte um 50% zu reduzieren.
 
 ## Abschnitt III
 
@@ -322,7 +322,7 @@ Der Stickstoffbedarf der angebauten Kultur auf Ackerflächen ist zur Berücksich
 
 | 6 t TM/ha | 110 |
 
-Für auf Gemüsekulturen nachfolgende Kulturen sind die entsprechenden Vorfruchtwirkungen gemäß Abschnitt II Tabelle 1 Spalten 1 und 2 zu berücksichtigen.
+Für auf Gemüsekulturen nachfolgende Kulturen sind die entsprechenden Vorfruchtwirkungen gemäß Abschnitt II Tabelle 1 Spalten 1 und 2 sowie den letzten beiden Sätzen des Abschnitts II zu ermitteln.
 
 ## Abschnitt IV
 
@@ -332,7 +332,7 @@ Bei Bewässerung von Kulturen ist die mit dem Bewässerungswasser zugeführte St
 
 Die Ermittlung des Nitratgehaltes im Bewässerungswasser erfolgt mit Hilfe von Teststreifen oder mit vergleichbaren Methoden. Die Berechnung der Stickstoffmenge durch das Bewässerungswasser in Abhängigkeit des Nitratgehaltes erfolgt mit folgender Formel:
 
-/Dokumente/Bundesnormen/NOR40249617/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40263402/hauptdokument.img1is.png
 
 mit
 
