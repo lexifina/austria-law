@@ -22,12 +22,10 @@
 
 | Infektiöse hämatopoetische Nekrose (IHN) | Keta-Lachs (Oncorhynchus keta), Silberlachs (O. kisutch), Japan-Lachs (O. masou), Regenbogenforelle (O. mykiss), Rotlachs (O. nerka), Biwa-Forelle (O. rhodurus), Königslachs (O. tshawytscha) und Atlantischer Lachs (Salmo salar) |
 
-| Koi-Herpes-Viruserkrankung | Karpfen (Cyprinus carpio) |
-
 | Infektiöse Anämie der Lachse (ISA): Infektion mit Genotyp HPR-deletiert der Art Isavirus (ISAV) | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar) und Forelle (Salmo trutta) |
 
 | WEICHTIERE | Infektion mit Marteilia refringens | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana), Miesmuschel (Mytilus edulis) und Mittelmeer-Miesmuschel (M. galloprovincialis) |
 
 | Infektion mit Bonamia ostreae | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Westamerikanische Auster (Ostrea conchaphila), Asiatische Auster (Ostrea denselammellosa), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana) |
 
-| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda“ |
+| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda |
