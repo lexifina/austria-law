@@ -118,7 +118,7 @@ um 2,70 Euro (Anm. 1) mehr,
 
 über 363 360 Euro 0,05 vT,
 
-jedoch nie mehr als 208,20 Euro. (Anm. 13)
+jedoch nie mehr als 208,20 Euro (Anm. 13) bzw. nie mehr als 225,20 Euro in Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO.
 
 Anmerkung zu Tarifpost 1:
 
@@ -184,7 +184,7 @@ I. Für folgende Schriftsätze:
 
 - 1. im Zivilprozeß:
 
-(Anm.: lit. a aufgehoben durch BGBl. Nr. 135/1983)
+  - a) Beitrittserklärungen gemäß § 628 ZPO sowie die Äußerungen dazu;
 
   - b) Saldoklagen, Darlehensklagen, Klagen auf Zahlung des Kaufpreises beweglicher Sachen oder des Entgeltes für Arbeiten und Dienste, Klagen auf Zahlung von Versicherungsprämien oder Beiträge zu Körperschaften, Klagen auf Bezahlung des Bestandzinses, Klagen und Anträge nach § 549 ZPO, Wechselmandatsklagen und scheckrechtliche Rückgriffsklagen, sofern eine kurze Darstellung des Sachverhaltes möglich ist;
 
@@ -305,6 +305,8 @@ Anmerkungen zu Tarifpost 2:
 - 2. Für die Zeit des Zuwartens zu einer in Tarifpost 2 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 6 Euro (Anm. 15) für die halbe Stunde.
 
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 2 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro (Anm. 1).
+
+III. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die im Abschnitt I Z 1 genannten Schriftsätze und für die erste Stunde der in Abschnitt II Z 1 genannten Tagsatzungen die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 1 068,70 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 534,40 Euro.
 
 (___________
 
@@ -474,6 +476,8 @@ für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnun
 
 III. Für die Teilnahme an der Befundaufnahme durch Sachverständige gebührt in allen Verfahren die im Abschnitt II festgesetzte Entlohnung, sofern die Beiziehung der Parteienvertreter über ausdrücklichen Auftrag des Gerichts erfolgt.
 
+IV. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die im Abschnitt I Z 1 und 5 genannten Schriftsätze und für die erste Stunde der in Abschnitt II Z 1 genannten Tagsatzungen die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 2 123,70 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 1 061,90 Euro.
+
 (___________
 
 Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 29,20 Euro
@@ -591,6 +595,8 @@ II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
 
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
+
+III. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die in den Abschnitten I und Ia genannten Schriftsätze und für die erste Stunde der in Abschnitt II genannten Verhandlungen die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 2 651,50 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 1 325,80 Euro.
 
 (___________
 
@@ -723,6 +729,8 @@ Anmerkungen zu Tarifpost 3:
 - 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage, mit einem verfahrenseinleitenden Antrag oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
 
 - 5. Bei Verbindung der Anregung auf Einholung einer Vorabentscheidung durch den Gerichtshof der Europäischen Gemeinschaften mit einem Rechtsmittelschriftsatz gebührt, wenn die Anregung eingehend rechtlich begründet ist, eine Erhöhung um 50 vH der auf den Schriftsatz entfallenden Entlohnung.
+
+IV. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die im Abschnitt I genannten Schriftsätze und für die erste Stunde der in Abschnitt II genannten Verhandlungen die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 3 182,60 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 1 591,30 Euro.
 
 (___________
 
