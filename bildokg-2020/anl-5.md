@@ -82,10 +82,10 @@ Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 7 Abs. 4 sc
 
 - 25. die Teilnahme am Unterricht in Latein, in Altgriechisch, in den Amtssprachen der Europäischen Union, in den Landessprachen der EU-Beitrittskandidatenländer, in Arabisch, Chinesisch, Japanisch, Russisch und in sonstigen lebenden Fremdsprachen im abgelaufenen Schuljahr unter Angabe, ob es sich um eine pflichtige bzw. nicht pflichtige Teilnahme handelt;
 
-- 26. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am muttersprachlichen Unterricht;
+- 26. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am Erstsprachenunterricht;
 
 - 27. die Form der Sprachförderung in der Unterrichtssprache Deutsch;
 
-- 28. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform sowie
+- 28. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
 
 - 29. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985.

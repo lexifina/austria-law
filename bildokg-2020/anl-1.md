@@ -10,7 +10,7 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 
 - 3. die Schulstufe;
 
-- 4. die Klasse bzw. den Jahrgang;
+- 4. die Klasse bzw. den Jahrgang, Klassen- bzw. Jahrgangsvorstand und Fachlehrpersonen;
 
 - 5. die Unterrichtsorganisation (ganzjährig, semesterweise, lehrgangsmäßig, saisonmäßig, modular);
 
@@ -24,7 +24,7 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 
 - 8. die Teilnahme am Unterricht in Latein, in Altgriechisch, in den Amtssprachen der Europäischen Union, in den Landessprachen der EU-Beitrittskandidatenländer, in Arabisch, Chinesisch, Japanisch, Russisch und in sonstigen lebenden Fremdsprachen im abgelaufenen Schuljahr unter Angabe, ob es sich um eine pflichtige bzw. nicht pflichtige Teilnahme handelt;
 
-- 9. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am muttersprachlichen Unterricht;
+- 9. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am Erstsprachenunterricht;
 
 - 10. Form der Sprachförderung in der Unterrichtssprache Deutsch;
 

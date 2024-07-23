@@ -8,7 +8,7 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 
 - 2. die Dokumentation des erfassten Sprachstandes vor Beginn der allgemeinen Schulpflicht durch Verwendung des „Übergabeblattes Sprachentwicklung DaE“ für Kinder mit Deutsch als Erstsprache bzw. des „Übergabeblattes Sprachentwicklung DaZ“ für Kinder mit Deutsch als Zweitsprache gemäß Anlage 11 sowie die Maßnahmen und Förderergebnisse der (Sprach-)Förderung ab der Schülerinnen- und Schülereinschreibung für das Schuljahr 2020/21;
 
-- 3. für die Ausgestaltung der Unterrichtsordnung (etwa Klassenbildung, Stundenplan, Befreiungen, Anmeldung zum Betreuungsteil) erforderliche Daten;
+- 3. für die Ausgestaltung der Unterrichtsordnung (etwa Klassenbildung, Stundenplan, Unterrichtsgruppen, Befreiungen, Anmeldung zum Betreuungsteil) erforderliche Daten;
 
 - 4. für die Anzeige von und Arbeit mit Unterrichtsmitteln und Lernplattformen erforderliche Daten;
 
@@ -20,7 +20,7 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 
 - 8. zur Durchführung von abschließenden Prüfungen, Abschlussprüfungen, Diplomprüfungen und Externistenprüfungen erforderliche Daten;
 
-- 9. Kontaktdaten der Erziehungsberechtigten, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
+- 9. Vorname(n), Familienname, Geburtsdatum, bPKBF sowie Kontaktdaten der Erziehungsberechtigten, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
 
 - 10. Kontaktdaten der Vertreterinnen und Vertreter von Schülerinnen und Schülern sowie Eltern, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
 
