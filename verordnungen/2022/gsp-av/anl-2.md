@@ -132,6 +132,12 @@ Für Zwecke des GLÖZ 7 ist „Kultur“ eine Pflanze, die einer botanischen Art
 
 Für das Antragsjahr 2023 ist das Erfordernis des jährlichen Wechsels der Hauptkultur auf mindestens 30% der Ackerfläche nicht einzuhalten.
 
+Ab dem Antragsjahr 2025 können Landwirte für die Erfüllung dieses Standards zwischen Anbaudiversifizierung und Fruchtwechsel wählen, wobei bei der Anbaudiversifizierung abweichend von Z 1 folgende Mindestanforderungen einzuhalten sind:
+
+- 1. Landwirte, die über 10 und maximal 30 ha Ackerfläche verfügen, haben mindestens 2 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen darf.
+
+- 2. Landwirte, die über 30 ha Ackerfläche verfügen, haben mindestens 3 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% und die beiden größten Kulturen zusammen nicht mehr als 95% der gesamten Ackerfläche des Betriebs einnehmen dürfen.
+
 ### GLÖZ 8:
 
 - 1. Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben mindestens 4% der angemeldeten Ackerfläche des Betriebs als nichtproduktive Flächen und Landschaftselemente (Stilllegungsfläche) auszuweisen durch
@@ -181,6 +187,8 @@ Von diesem Standard ausgenommen sind Landwirte, deren Dauergrünlandanteil an de
 Für den Anbau von Leguminosen und Zwischenfrüchten gemäß lit. b und c gilt ein Pflanzenschutzmittelverbot.
 
 Als Leguminosen gelten dabei folgende Schlagnutzungsarten: Ackerbohnen-Erbsengemenge, Ackerbohnen-Getreide Gemenge, Ackerbohnen/Feldgemüse, Bitterlupinen, Erbsen-Getreide Gemenge, Erbsen-Getreide Gemenge/Buchweizen, Erbsen-Getreide Gemenge/Feldgemüse, Esparsette, Kichererbsen, Klee, Kleegras, Körnererbsen/Feldgemüse, Luzerne, Peluschken, Platterbsen, Sojabohnen, Sommerackerbohnen, Sommerkörnererbsen, Sommerlinsen, Sommerwicken, Süßlupinen, Wicken-Getreide Gemenge, Winterackerbohnen, Winterkörnererbsen, Winterlinsen, Winterwicken.
+
+- 5. Ab dem Antragsjahr 2025 ist Z 1 nicht mehr anzuwenden.
 
 ### GLÖZ 9:
 
@@ -240,6 +248,6 @@ Umweltsensibles Dauergrünland in Natura-2000-Gebieten darf weder umgewandelt no
 
 Bei der P-Düngung sind die Richtlinien für die sachgerechte Düngung, die auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft veröffentlicht sind, einzuhalten.
 
-Erfolgt kein P-Mineraldüngereinsatz, wird bei Einhaltung der Vorgaben gemäß Nitrat-Aktionsprogramm-Verordnung für N-Düngung davon ausgegangen, dass die Richtlinien bezüglich P-Düngung eingehalten werden.
+Erfolgt kein P-Mineraldüngereinsatz, wird bei Einhaltung der Vorgaben gemäß Nitrat-Aktionsprogramm-Verordnung für N-Düngung aus Wirtschaftsdünger davon ausgegangen, dass die Richtlinien bezüglich P-Düngung eingehalten werden.
 
 Erfolgen zu Wirtschaftsdüngern zusätzliche P-Mineraldüngergaben über 100 kg P2O5/ha, ist der P-Bedarf durch Bodenuntersuchung nachzuweisen und die Anwendung zu dokumentieren. Die Bodenprobe darf nicht älter als fünf Jahre sein.

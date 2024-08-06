@@ -18,6 +18,8 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 
 31-04 – Tierwohl – Weide
 
+31-05 – Nichtproduktive Ackerflächen und Agroforststreifen
+
 32-01 – Gekoppelte Einkommensstützung für den Auftrieb von Rindern, Mutterschafen und -ziegen auf Almen (Almauftriebsprämie)
 
 47-01 – Verbesserung der Produktionsplanung und Anpassung der Erzeugung an die Nachfrage
@@ -133,6 +135,8 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 70-18 – Tierwohl – Stallhaltung Rinder
 
 70-19 – Tierwohl – Schweinehaltung
+
+70-20 – Erosionsschutz Obst, Wein und Hopfen
 
 71-01 – Zahlungen für aus naturbedingten oder anderen spezifischen Gründen benachteiligte Gebiete
 
