@@ -98,9 +98,13 @@
 
 | Ecgonin, seine Ester und Derivate, die in Ecgonin und Cocain umgewandelt werden können | 20,0 |
 
+| Etazen | 3,0 |
+
 | Ethylmethylthiambuten | 10,0 |
 
 | Etonitazen | 3,0 |
+
+| Etonitazepyn | 3,0 |
 
 | Etorphin | 20,0 |
 
@@ -149,6 +153,8 @@
 | Methadon-Zwischenprodukt | 20,0 |
 
 | Methoxyacetylfentanyl | 0,5 |
+
+| 2-Methyl-AP-237 | 1,0 |
 
 | Methyldesorphin | 20,0 |
 
@@ -234,6 +240,8 @@
 
 | Properidin | 3,0 |
 
+| Protonitazen | 3,0 |
+
 | Racemethorphan | 1,2 |
 
 | Racemoramid | 10,0 |
@@ -297,6 +305,8 @@
 | AB-FUBINACA | 0,5 |
 
 | AB-PINACA | 1,5 |
+
+| ADB-BUTINACA | 0,5 |
 
 | ADB-FUBINACA | 1,0 |
 
@@ -389,6 +399,8 @@
 | Phenmetrazin | 30,0 |
 
 | α-Pyrrolidinohexanophenon, α-PHP | 4,0 |
+
+| α-Pyrrolidinoisohexanophenon, α-PiHP | 4,0 |
 
 | α-Pyrrolidinovalerophenon, α-PVP | 5,0 |
 
