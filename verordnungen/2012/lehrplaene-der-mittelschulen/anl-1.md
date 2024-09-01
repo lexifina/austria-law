@@ -614,11 +614,7 @@ Die Unterrichtsorganisation ist die Umsetzung von rechtlichen Regelungen (zB § 
 
 Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende schulautonome Regelungen bleiben unberührt.
 
-### Content and Language Integrated Learning (CLIL)
-
-Im Sinne der Verbesserung der fremdsprachlichen Kompetenz kann „Content and Language Integrated Learning – CLIL“ eingesetzt werden. Unter „Content and Language Integrated Learning“ versteht man die Verwendung einer Fremdsprache zur integrativen Vermittlung von Lerninhalten und Sprachkompetenz außerhalb des Fremdsprachenunterrichts. Dabei muss sichergestellt sein, dass die Fachsprache des jeweiligen Unterrichtsgegenstandes auch in der Unterrichtssprache korrekt erworben wird. Ausgenommen von dieser Regelung sind Unterrichtssprache und Fremdsprachen. Wird „Content and Language Integrated Learning – CLIL“ eingesetzt, so sind Sprache und Ausmaß der Wochenstunden festzulegen.
-
-b. Gestaltungsspielräume der Schülerinnen und Schüler:
+### b. Gestaltungsspielräume der Schülerinnen und Schüler:
 
 Im Bereich der individuellen Wahl kann jede Schülerin oder jeder Schüler folgende Entscheidungen treffen:
 
@@ -819,6 +815,20 @@ Wenn es in Ermangelung des erforderlichen Personals nicht möglich ist, individu
 Im Freizeitteil ist verstärkt auf individuelle Interessen und Begabungen der Schülerinnen und Schüler einzugehen. Das Angebot unterschiedlicher Aktivitäten ist unter Einbeziehung und Mitgestaltung der Schülerinnen und Schüler zu erstellen. Es sollten, sofern es die Rahmenbedingungen zulassen, Wahlmöglichkeiten geboten werden, um bedürfnisorientierte Entscheidungen zu ermöglichen.
 
 Erholungsphasen sowie Freiräume zur selbstbestimmten Planung durch Schülerinnen und Schüler sind zu berücksichtigen. Bewegung im Freien und individuelle Rückzugsmöglichkeiten sind ausreichend vorzusehen. Projekte können unter Wahrung der Zeiteinheiten übergreifend in Lern- und Freizeit organisiert werden. Teil der Freizeit ist das Mittagessen mit einem altersgerechten, gesunden Speisenangebot. Aspekte der Ernährungspädagogik sind in dieser Betreuungsphase zu berücksichtigen.
+
+### 12. Förderung mehr- und fremdsprachlicher Kompetenz
+
+Zur Förderung mehr- und fremdsprachlicher Kompetenzen stehen unterschiedliche schulautonome Möglichkeiten zur Verfügung:
+
+- – Führung schulautonomer zusätzlicher Fremdsprachen als Pflichtgegenstände, alternative Pflichtgegenstände, Freigegenstände, verbindliche oder unverbindliche Übungen.
+
+- – Einsatz von „Content and Language Integrated Learning“ (CLIL), dh. Fremdsprache als Arbeitssprache in einzelnen Unterrichtsgegenständen: Unter CLIL ist die Verwendung einer Fremdsprache zur integrativen Vermittlung von Lerninhalten und Sprachkompetenz außerhalb des Fremdsprachenunterrichts zu verstehen. Dabei muss sichergestellt sein, dass die Fachsprache jedenfalls auf Deutsch erworben wird. Ausgenommen von dieser Regelung sind Unterrichtssprache und Fremdsprachen. Wird CLIL eingesetzt, so sind Sprache und Ausmaß der Wochenstunden festzulegen.
+
+- – Führung des Erstsprachenunterrichts: Für Schülerinnen und Schüler, die lebensweltlich mehrsprachig aufwachsen, besteht die Möglichkeit am Erstsprachenunterricht teilzunehmen. Der Erstsprachenunterricht kann grundsätzlich in jeder Sprache angeboten werden, sofern Bedarf angemeldet wird und die personellen und stellenplanmäßigen Ressourcen gegeben sind.
+
+Darüber hinaus kann die zuständige Schulbehörde auf Antrag der Schulleitung, bei Privatschulen auf Antrag des Schulerhalters, gemäß § 16 Abs. 3 SchUG die Führung einer lebenden Fremdsprache als Unterrichtssprache anordnen. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Der Lehrplan der jeweiligen Schulform bleibt davon unberührt.
+
+Bei Einrichtung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung gemäß § 21f des Schulorganisationsgesetzes (Sonderform Bilinguale Mittelschule), in der Englisch zumindest teilweise als Unterrichtssprache geführt wird, ersetzt der Unterrichtsgegenstand Englisch den Unterrichtsgegenstand (Erste) Lebende Fremdsprache (siehe Anlage 8). An Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung sind die Schülerinnen und Schüler mündlich wie auch schriftlich auf ein ausgewogenes Niveau in den Unterrichtssprachen Deutsch und Englisch hinzuführen. Dies hat sich im Unterricht sowie in der Leistungsfeststellung abzubilden. Das Fachvokabular soll in beiden Sprachen beherrscht werden. In allen Unterrichtsgegenständen, mit Ausnahme von Religion und den Sprachen, sind zweisprachige Aufgabenstellungen im Zuge von Leistungsfeststellungen zulässig. Die unterschiedlichen Ausgangs-Sprachniveaus der Schülerinnen und Schüler sind anfänglich zu berücksichtigen. In jenen Unterrichtsgegenständen, die bilingual unterrichtet werden, soll die weniger dominante Sprache zunehmend in mündlichen und schriftlichen Leistungsfeststellungen abgebildet werden.
 
 ## SECHSTER TEIL
 
@@ -2916,17 +2926,17 @@ Die Schülerinnen und Schüler können natürliche Zahlen sowie nichtnegative De
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung in einfachen Fällen (zB 0,6
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img1is.png
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img2is.png
 
     ; 1,25
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img3is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img4is.png
 
     ;
 
@@ -2942,15 +2952,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit natürlichen Zahlen
 
   - – Runden von Zahlen, Abschätzen von Rechenergebnissen, Ermitteln von Schranken (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img5is.png
 
     ist größer als
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img6is.png
 
     und kleiner als
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img7is.png
 
     );
 
@@ -3104,13 +3114,13 @@ Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen so
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung auch bei Zahlen mit einfacher periodischer Dezimaldarstellung (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img8is.png
 
     ;
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung und Prozentdarstellung (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img9is.png
 
     );
 
@@ -3128,15 +3138,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Deuten des Multiplizierens mit Bruchzahlen, zB als Teilen und nachfolgendes Vervielfachen bzw. als Vervielfachen und nachfolgendes Teilen, oder als Ermitteln eines relativen Anteils („Von-Deutung“ der Multiplikation: zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img10is.png
 
     von
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img11is.png
 
     von
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img12is.png
 
     );
 
@@ -3148,15 +3158,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken, allenfalls im Zusammenhang mit Variablen (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img13is.png
 
     wird doppelt so groß, wenn
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img14is.png
 
     gleich bleibt und
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img15is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img15is.png
 
     halbiert wird);
 
@@ -3166,19 +3176,19 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Deuten und Darstellen von Additionen und Subtraktionen der Form
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img16is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img16is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img17is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img17is.png
 
     mit
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img18is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img18is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img19is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img19is.png
 
     als Bewegungen auf der Zahlengeraden; Verwenden dieser Deutung, um entsprechende Rechenaufgaben zu lösen.
 
@@ -3188,11 +3198,11 @@ Die Schülerinnen und Schüler können mit Proportionalitäten und Prozenten arb
 
   - – Rechnen mit Prozenten in vielfältigen Situationen; Verwenden additiver und multiplikativer Berechnungen und Begründen der entsprechenden Zusammenhänge (zB Erhöhung um 20 %:
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img20is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img20is.png
 
     , oder Verringerung um 10 %:
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img21is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img21is.png
 
     );
 
@@ -3332,33 +3342,33 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
 
   - – kontextbezogenes Deuten von Termen und Formeln (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img22is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img22is.png
 
     deuten als Weg = Geschwindigkeit
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img23is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img23is.png
 
     Zeit, oder als Flächeninhalt eines Rechtecks = Länge
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img24is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img24is.png
 
     Breite);
 
   - – Beschreiben, wie sich die Änderung von Größen auf eine andere Größe in einer Formel auswirkt (zB Wie ändert sich A in
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img25is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img25is.png
 
     , wenn c verdoppelt und h verdreifacht wird? Wie ändert sich
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img26is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img26is.png
 
     in s = v ⋅ t, wenn
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img27is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img27is.png
 
     verdreifacht wird und
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img28is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img28is.png
 
     konstant bleibt?);
 
@@ -3368,33 +3378,33 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
 
   - – Beschreiben von Proportionalitäten mit Gleichungen und mithilfe von Verhältnissen (zB Beschreiben des direkt proportionalen Zusammenhangs zwischen einem Preis
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img29is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img29is.png
 
     und einer Warenmenge
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img30is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img30is.png
 
     durch
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img31is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img31is.png
 
     bzw.
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img32is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img32is.png
 
     bzw.
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img33is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img33is.png
 
     );
 
   - – Umformen von Proportionen, insbesondere durch Anwenden von
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img34is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img34is.png
 
     (für
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img35is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img35is.png
 
     ).
 
@@ -3406,27 +3416,27 @@ Die Schülerinnen und Schüler können Terme umformen, auch unter Anwendung der 
 
   - – Umformen von Termen zB durch Ausmultiplizieren, Zusammenfassen, Herausheben, Kürzen (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img36is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img36is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img37is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img37is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img38is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img38is.png
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img39is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img39is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img40is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img40is.png
 
     );
 
   - – Herleiten, grafisches Veranschaulichen und Anwenden der drei binomischen Formeln; allenfalls Herleiten weiterer Rechenregeln (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img41is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img41is.png
 
     …).
 
@@ -3442,7 +3452,7 @@ Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichu
 
   - – Umformen einfacher Formeln (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img42is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img42is.png
 
     ), insbesondere auch bei Flächeninhaltsformeln von Dreiecken und besonderen Vierecken.
 
@@ -3454,11 +3464,11 @@ Die Schülerinnen und Schüler können Wachstums- und Abnahmeprozesse modelliere
 
   - – vertiefendes Bearbeiten von Aufgaben zur Prozentrechnung in ein- und mehrstufigen Situationen, insbesondere unter Verwendung von Änderungsfaktoren (zB Erhöhen von
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img43is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img43is.png
 
     um 20 % und Verringern des neuen Wertes um 5 % ergibt
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img44is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img44is.png
 
     );
 
@@ -3482,15 +3492,15 @@ Die Schülerinnen und Schüler können Figuren zentrisch vergrößern bzw. verkl
 
   - – zentrisches Vergrößern bzw. Verkleinern von Figuren mit einem positiven Faktor
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img45is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img45is.png
 
     ; Erkennen, dass einander entsprechende Winkel gleich groß sind, dass alle neuen Strecken
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img46is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img46is.png
 
     -mal so lang wie die ursprünglichen Strecken sind und dass der neue Flächeninhalt
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img47is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img47is.png
 
     -mal so groß wie der ursprüngliche Flächeninhalt ist;
 
@@ -3568,7 +3578,7 @@ Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und n
 
   - – Wissen und allenfalls Begründen, dass es Zahlen gibt, die nicht rational sind, zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img48is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img48is.png
 
     ;
 
@@ -3578,25 +3588,25 @@ Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und n
 
   - – Kennen und Anwenden der Regeln
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img49is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img49is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img50is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img50is.png
 
     ; Begründen, dass im Allgemeinen
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img51is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img51is.png
 
     ist;
 
   - – Durchführen von Rechenoperationen mit reellen Zahlen; Kennen der Problematik des Rechnens mit Näherungswerten (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img52is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img52is.png
 
     , aber
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img53is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img53is.png
 
     ).
 
@@ -3620,11 +3630,11 @@ Die Schülerinnen und Schüler können unterschiedliche Darstellungsformen funkt
 
   - – Kennen verschiedener Darstellungsformen einfacher reeller Funktionen: verbale Beschreibung, Funktionsterm bzw. Funktionsgleichung (zB
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img54is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img54is.png
 
     ,
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img55is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img55is.png
 
     ), Wertetabelle, Funktionsgraph; Wechseln der Darstellungsform in einfachen Fällen;
 
@@ -3634,31 +3644,31 @@ Die Schülerinnen und Schüler können mit linearen Funktionen arbeiten.
 
   - – Kennen der Eigenschaften einer linearen Funktion
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img56is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img56is.png
 
     mit
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img57is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img57is.png
 
     ;
 
   - – Wechseln zwischen Funktionsgleichung und Funktionsgraph, auch mithilfe von Steigungsdreiecken unter Verwendung der Parameter
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img58is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img58is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img59is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img59is.png
 
     ;
 
   - – Deuten der Parameter
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img60is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img60is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img61is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img61is.png
 
     , auch in Sachsituationen;
 
@@ -3692,11 +3702,11 @@ Die Schülerinnen und Schüler können Umfang und Flächeninhalt von Kreisen und
 
   - – Wissen, dass bei jedem Kreis das Verhältnis von Umfang zu Durchmesser die gleiche Zahl
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img62is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img62is.png
 
     ergibt; experimentelles Ermitteln von Näherungswerten für
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img63is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img63is.png
 
     ;
 
@@ -4678,7 +4688,7 @@ Anwendungsbereiche
 
   - – Je-desto-Zusammenhang zwischen der Änderung einer Geschwindigkeit und einer Einwirkung von außen (qualitativer Zugang zur newtonschen Bewegungsgleichung in der Form
 
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img64is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img64is.png
 
     ;
 
@@ -5234,7 +5244,7 @@ Der Unterricht gibt Einblicke vom Ende des Ersten Weltkriegs bis zur Gegenwart, 
 
   - – Gesellschaftlicher Wandel im 20. und 21. Jahrhundert in Österreich (unterschiedliche Jugendkulturen; soziale Bewegungen, ua. Frauenbewegungen, Friedensbewegungen, Umweltbewegungen, antirassistische Bewegungen, und deren öffentlichkeitswirksame Strategien als Beispiele von politischer Partizipation; Formen von Extremismus und Populismus; Erscheinungsformen und Funktionen von Antisemitismus in der Gegenwart; Auswirkungen der Globalisierung auf verschiedene soziale Klassen und Schichten – ua. prekäre Arbeitsverhältnisse, „working poor“);1, 8, 11
 
-  - – Politische Mitbestimmung in Gegenwart und Zukunft (demokratische Werte und Grundrechte; Menschenrechte; Minderheitenrechte; Räume, Möglichkeiten und Strategien: politische Institutionen, außerparlamentarische Formen der Mitbestimmung – ua. Aktionen von Bürgerinnen und Bürgern im öffentlichen Raum; Machtungleichheiten in politischen Prozessen, Opposition und Regierung, NGOs); Aufgaben und Kompetenzverteilung von Gemeinden, Ländern und Bund – bundesstaatliches Prinzip/Föderalismus – Zuständigkeiten von Bürgermeister und Bürgermeisterinnen und Gemeinderat bzw. Landeshauptleuten, Landesregierung und Landtag, Bundesregierung, Parlament und Bundespräsident;
+  - – Politische Mitbestimmung in Gegenwart und Zukunft (demokratische Werte und Grundrechte; Menschenrechte; Minderheitenrechte; Räume, Möglichkeiten und Strategien: politische Institutionen, außerparlamentarische Formen der Mitbestimmung – ua. Aktionen von Bürgerinnen und Bürgern im öffentlichen Raum; Machtungleichheiten in politischen Prozessen, Opposition und Regierung, NGOs); Aufgaben und Kompetenzverteilung von Gemeinden, Ländern und Bund – bundesstaatliches Prinzip/Föderalismus – Zuständigkeiten von Bürgermeistern und Bürgermeisterinnen und Gemeinderat bzw. Landeshauptleuten, Landesregierung und Landtag, Bundesregierung, Parlament und Bundespräsident;
 
   - – Medien und politische Kommunikation in Gegenwart und Zukunft – Öffentlichkeit und Mediendemokratie (Einfluss der Medien auf Politik und Gesellschaft, politische Nutzung/Instrumentalisierung von Medien, Medien als „vierte Macht“); Umgang mit Fake News und digitaler Kommunikation).6
 

@@ -50,15 +50,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Deutsch | mind. 15 |
 
-| Lebende Fremdsprache | mind. 12 |
+| Lebende Fremdsprache | mind. 122 |
 
-| Zweite lebende Fremdsprache | -2 |
+| Zweite lebende Fremdsprache | -3 |
 
 | Mathematik und Naturwissenschaften |
 
 | Mathematik | mind. 14 |
 
-| Geometrisches Zeichnen | -3 |
+| Geometrisches Zeichnen | -4 |
 
 | Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mind. 4 |
 
@@ -84,35 +84,35 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Gesundheit und Bewegung |
 
-| Bewegung und Sport | mind. 404 |
+| Bewegung und Sport | mind. 405 |
 
 | Ernährung und Haushalt | mind. 1 |
 
 | Verbindliche Übungen |
 
-| Bildungs- und Berufsorientierung | mind. 25 |
+| Bildungs- und Berufsorientierung | mind. 26 |
 
-| Sonstige verbindliche Übungen | -6 |
+| Sonstige verbindliche Übungen | -7 |
 
-| Schulautonome Schwerpunktsetzung7 |
+| Schulautonome Schwerpunktsetzung8 |
 
 | Gesamtwochenstundenzahl | 134-141 |
 
-________________________
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen. Mit dieser Möglichkeit der Unterschreitung der Mindestwochenstundenzahl ergibt sich für die Skimittelschulen ein schulautonomer Bereich von insgesamt zehn Wochenstunden, der für schulautonome Schwerpunktsetzungen genützt werden kann.
 
-1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen. Mit dieser Möglichkeit der Unterschreitung der Mindestwochenstundenzahl ergibt sich für die Skimittelschulen ein schulautonomer Bereich von insgesamt 10 Wochenstunden, der für schulautonome Schwerpunktsetzungen genützt werden kann.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen. Der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
 
-2 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens 6 Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden.
+3 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens sechs Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden. Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist der Unterrichtsgegenstand Lebende Fremdsprache durch den Unterrichtsgegenstand Englisch zu ersetzen und der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
 
-3 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens 2 Wochenstunden zu dotieren.
+4 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens zwei Wochenstunden zu dotieren.
 
-4 Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Bildungsdirektion verbindlich vorzulegen.
+5 Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Über das gesamte Schuljahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Bildungsdirektion verbindlich vorzulegen.
 
-5 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+6 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+7 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
 
-7 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+8 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
 
 Freigegenstände und unverbindliche Übungen:
 
@@ -136,7 +136,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 
-| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 142 |
 
 | Mathematik und Naturwissenschaften |
 
@@ -172,17 +172,17 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Verbindliche Übung |
 
-| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x2 |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x4 |
 
 | Gesamtwochenstundenzahl | 33 | 35 | 35-36 | 37-38 | 141 |
 
-_________________________
+1 In den Pflichtgegenständen Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Musik, Kunst und Gestaltung sowie Technik und Design weicht die Summe der Wochenstunden von jener der Anlage 1, Sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
 
-1 In den Pflichtgegenständen Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Musik, Kunst und Gestaltung sowie Technik und Design weicht die Summe der Wochenstunden von jener der Anlage 1, sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
-
-2 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen.
 
 3 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+
+4 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
 
 ### Freigegenstände und unverbindliche Übungen:
 
@@ -235,6 +235,8 @@ Siehe Anlage 1.
 ## A. PFLICHTGEGENSTÄNDE
 
 Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Mittelschule mit regulärer Stundentafel stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musik, Kunst und Gestaltung sowie Technik und Design sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden. Darüber hinaus sind im Schwerpunktgegenstand Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
+
+Bei gleichzeitiger Führung der Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist anstatt Lebender Fremdsprache der Pflichtgegenstand Englisch zu führen (siehe Anlage 8).
 
 Der Lehrplan für den Pflichtgegenstand Bewegung und Sport lautet:
 
