@@ -98,7 +98,7 @@ Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende schulautonome Rege
 
 | Schul- und schülerautonomer Bereich8) | höchstens 26, davon je mind. 8 für einen autonomen Schwerpunkt und mind. 4 schülerautonom |
 
-| Gesamtwochenstundenzahl | 130 |
+| Gesamtwochenstundenzahl | 1309), 10) |
 
 ________________________
 
@@ -117,6 +117,10 @@ ________________________
 7 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
 
 8 Zur Ergänzung, Erweiterung oder Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+
+9 An Privatschulen, deren religionsgesellschaftliche Oberbehörde eine Israelitische Kultusgemeinde ist, können die schulautonomen Pflichtgegenstände „Hebräisch“ und „Jüdische Geschichte“ im Ausmaß von insgesamt 18 Wochenstunden geführt und kann die Gesamtwochenstundenzahl auf 136 erhöht werden.
+
+10 An den Oberstufenrealgymnasien für Schisport in Stams und in Saalfelden kann jeweils im Rahmen der Bildungsanstalt für Leistungssport (Statut) zusätzlich ein schulautonomer Pflichtgegenstand „Hochleistungstraining“ im Ausmaß von bis zu 75 Wochenstunden, in Stams darüber hinaus eine verbindliche Übung „Praktische Schiausbildung“ im Ausmaß von bis zu 40 Wochenstunden, geführt werden. Die Summe der Gesamtwochenstundenzahl ist jeweils entsprechend anzupassen.
 
 ### 2. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Darstellender Geometrie oder ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie:
 
@@ -164,7 +168,7 @@ ________________________
 
 | Summe autonomer Bereich | 21 |
 
-| Gesamtwochenstundenzahl | 130 |
+| Gesamtwochenstundenzahl | 1309) |
 
 _______________________________
 
@@ -183,6 +187,8 @@ _______________________________
 7 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
 
 8 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+
+9 An Privatschulen, deren religionsgesellschaftliche Oberbehörde eine Israelitische Kultusgemeinde ist, können die schulautonomen Pflichtgegenstände „Hebräisch“ und „Jüdische Geschichte“ im Ausmaß von insgesamt 18 Wochenstunden geführt und kann die Gesamtwochenstundenzahl auf 136 erhöht werden.
 
 ### 3. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung:
 
@@ -258,7 +264,7 @@ ___________________________
 
 | Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img1is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img2is.jpg | (+2) | III |
+| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img1is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img2is.jpg | (+2) | III |
 
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | 7 | (III) |
 
@@ -276,7 +282,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img3is.jpg | 26) | 26) | 3 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img4is.jpg | (+2) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img3is.jpg | 26) | 26) | 3 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img4is.jpg | (+2) |
 
 | +4 | (IVa) |
 
@@ -286,7 +292,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | (31) | 31 | 28 | 33 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img5is.jpg |
+| /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img5is.jpg |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -320,7 +326,7 @@ __________________________
 
 | Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img6is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img7is.jpg | (+2) | III |
+| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img6is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img7is.jpg | (+2) | III |
 
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
@@ -336,7 +342,7 @@ __________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik3) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img8is.jpg | 26) | 26) | 4 | /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img9is.jpg | (+2) | (IVa) |
+| Musik3) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img8is.jpg | 26) | 26) | 4 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img9is.jpg | (+2) | (IVa) |
 
 | +4 |
 
@@ -348,7 +354,7 @@ __________________________
 
 | Summe der Pflichtgegenstände | (31) | 33 | 29 | 30 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40255198/hauptdokument.img10is.jpg |
+| /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img10is.jpg |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -966,11 +972,11 @@ Erweitern und Kürzen von Brüchen. Durchführen der vier Grundrechenoperationen
 
 (zB
 
-/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img11is.png
 
 von a =
 
-/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img12is.png
 
 . a = 0,75 . a = 75% von a);
 
@@ -982,11 +988,11 @@ Kennen und Anwenden der Vereinbarungen über den Gebrauch von Klammern und über
 
 (zB 1,5 : 2 =
 
-/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img13is.png
 
 =
 
-/Dokumente/Bundesnormen/NOR40255198/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img14is.png
 
 ).
 

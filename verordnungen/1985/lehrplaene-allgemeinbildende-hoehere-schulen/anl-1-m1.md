@@ -18,15 +18,413 @@ Wie Anlage A.
 
 ## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Wie Anlage A.
-
-Darüber hinaus ist die Teamarbeit der Lehrerinnen und Lehrer besonders zu pflegen, weil nur auf diesem Wege das Ziel der Durchdringung aller Unterrichtsgegenstände zum zentralen Bildungsziel dieser Sonderform werden kann: Einheit der Bildungsgestaltung und Bildungsentwicklung trotz der Fächerung des Bildungsgutes. Dabei soll ein harmonischer Ausgleich zwischen intuitivem Erkennen und spontanem Erleben bis hin zu analytisch-rationalem Denken, systematischem Ordnen, Erwerben einer gesicherten Überschau und positiv kritischem Abwägen angestrebt werden. So gesehen wird dieses musische Bildungsprinzip nicht nur von den künstlerischen und sprachlich-literarischen Unterrichtsgegenständen und der Bewegungserziehung vertreten, vielmehr haben sämtliche Unterrichtsgegenstände die Aufgabe, auf alle Aspekte der musischen Bildung Bezug zu nehmen. Vornehmste Mittel dieser musischen Bildung sind schöpferisch-freudebetontes Spiel und nachschöpferische Gestaltung im weitesten Rahmen, die den jungen Menschen befähigen, unter behutsamer Lenkung wissenschaftliche und künstlerische Entdeckungen selbstständig nachzuvollziehen und damit nachzuerleben.
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
 
 ## VIERTER TEIL
 
 ## ÜBERGREIFENDE THEMEN
 
-Wie Anlage A.
+Mit der Verankerung der übergreifenden Themen in den Fachlehrplänen werden die fächerübergreifende Kompetenzentwicklung sowie das vernetzte Lernen der Schülerinnen und Schüler über die fachspezifischen Grenzen hinaus unterstützt und mit gesellschaftlich relevanten aktuellen Themen verbunden. Die Auswahl der nachfolgend dargestellten dreizehn übergreifenden Themen erfolgte aufgrund ihrer Aktualität und der zu erwartenden Bedeutsamkeit für die künftige Lebenswelt von Schülerinnen und Schülern. Kompetenzen in gesellschaftlich relevanten Themen können wirksam entwickelt werden, wenn im Unterricht ein fächerverbindendes und fachliche Grenzen überschreitendes Vorgehen forciert wird. Erst dadurch können Zusammenhänge und Wechselwirkungen gesellschaftlicher Phänomene für die Schülerinnen und Schüler begreifbar werden.
+
+Bildung für eine nachhaltige Entwicklung muss als allgemeines Anliegen und Leitidee an der ganzen Schule gesehen werden. Für das als Standard geforderte integrative Denken der ökologischen, ökonomischen und sozialen Dimension sind sowohl fachspezifische als auch cross-curriculare Bezüge von großer Bedeutung. Bildung für nachhaltige Entwicklung, Politische Bildung mit ihren globalen Perspektiven, Global Citizenship Education, Friedenserziehung und Menschenrechtsbildung sowie weitere ausgeführte übergreifende Themen sind Bildungskonzepte, die einander ergänzend und unterstützend nachhaltige Entwicklung in all ihren Dimensionen pädagogisch aufbereiten. Im Lernprozess sollen Wissen, Kompetenzen und Fähigkeiten, Werte und Einstellungen erarbeitet werden, die junge Menschen befähigen, bei der Bewältigung der gesellschaftlichen, ökonomischen und ökologischen Herausforderungen auf lokaler bis hin zur globalen Ebene eine aktive Rolle einzunehmen.
+
+Folgende übergreifende Themen unterstützen maßgeblich und gleichermaßen den Erwerb wesentlicher Kompetenzen der Schülerinnen und Schüler und stellen sicher, dass diese in der heutigen und zukünftigen Lebens- und Arbeitswelt bestehen können: Bildungs-, Berufs- und Lebensorientierung, Entrepreneurship Education, Gesundheitsförderung, Informatische Bildung, Interkulturelle Bildung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Sprachliche Bildung und Lesen, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätsbildung, Wirtschafts-, Finanz- und Verbraucher/innenbildung.
+
+In den Fachlehrplänen werden an verschiedenen Stellen Bezüge zu den übergreifenden Themen hergestellt. Die didaktischen Grundsätze der jeweiligen Fachlehrpläne listen jene übergreifenden Themen auf, die sich besonders eignen, im Unterricht aufgegriffen zu werden und sich vor allem in den Kompetenzbeschreibungen oder Anwendungsbereichen wiederfinden. Die Gestaltung der Fachlehrpläne bietet zudem die Möglichkeit, jedes der übergreifenden Themen schulautonom in der Umsetzung der jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche an geeigneter Stelle im Unterricht aufzugreifen. Alle Bezüge zu übergreifenden Themen in den Fachlehrplänen werden durch Hochzahlen (1 bis 13) hervorgehoben, die auf das jeweilige übergreifende Thema hinweisen. Von einem Verweis in Fachlehrplänen wurde dort abgesehen, wo sich das Fachgebiet mit dem Kompetenzerwerb im selben Thema beschäftigt. So erfolgt zB im Fachlehrplan „Deutsch“ kein Verweis auf das übergreifende Thema „Sprachliche Bildung und Lesen“.
+
+| 1. Bildungs-, Berufs- und Lebensorientierung | 2. Entrepreneurship Education | 3. Gesundheitsförderung | 4. Informatische Bildung | 5. Interkulturelle Bildung | 6. Medienbildung | 7. Politische Bildung | 8. Reflexive Geschlechterpädagogik und Gleichstellung | 9. Sexualpädagogik | 10. Sprachliche Bildung und Lesen | 11. Umweltbildung für nachhaltige Entwicklung | 12. Verkehrs- und Mobilitätsbildung | 13. Wirtschafts-, Finanz- und Verbraucher/innenbildung |
+
+| Pflichtgegenstände |
+
+| Religion1 |
+
+| Sprachen |
+
+| Deutsch | x | x | x | x | x | x | x | x | x | x | x |
+
+| Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler | x | x |
+
+| Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs | x | x |
+
+| Lebende Fremdsprache | x | x | x | x | x | x | x |
+
+| Latein | x | x | x | x | x | x | x |
+
+| Mathematik und Naturwissenschaften |
+
+| Mathematik | x | x | x | x | x | x | x | x | x | x |
+
+| Geometrisches Zeichnen | x | x | x |
+
+| Digitale Grundbildung | x | x | x | x | x | x | x | x | x |
+
+| Chemie (2-stündig bzw. 4-stündig) | x | x | x | x | x | x | x | x | x | x |
+
+| Physik | x | x | x | x | x | x | x | x |
+
+| Biologie und Umweltbildung | x | x | x | x | x | x | x |
+
+| Wirtschaft und Gesellschaft |
+
+| Geschichte und Politische Bildung | x | x | x | x | x | x | x | x |
+
+| Geographie und wirtschaftliche Bildung | x | x | x | x | x | x | x | x | x | x | x |
+
+| Musik, Kunst und Kreativität |
+
+| Musik | x | x | x | x | x | x | x | x | x |
+
+| Musik (im Schwerpunkt) | x | x | x | x | x | x | x | x |
+
+| Chor | x | x | x | x | x | x |
+
+| Orchester | x | x | x | x | x | x |
+
+| Kunst und Gestaltung | x | x | x | x | x | x | x | x | x | x | x | x |
+
+| Kunst und Gestaltung (im Schwerpunkt) | x | x | x | x | x | x | x | x | x | x | x |
+
+| Technik und Design | x | x | x | x | x | x | x | x | x |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | x | x | x | x | x | x | x | x |
+
+| Verbindliche Übungen |
+
+| Bildungs- und Berufsorientierung | x | x | x | x | x | x | x | x |
+
+| Erstsprachenunterricht | x |
+
+_______________________
+
+1 Keine Angaben bezüglich der Übergreifenden Themen, da die Lehrpläne der Kirchen und Religionsgesellschaften inhaltlich voneinander abweichen.
+
+Die Vorbereitung und Durchführung von Unterricht zu den übergreifenden Themen erfordert eine zielgerichtete Abstimmung der Lehrerinnen und Lehrer einer Klasse, einer Schule und (im Idealfall) eine vorausschauende Planung in Bezug auf sinnvolle Schwerpunktsetzungen in den vier Schulstufen. Die nachfolgende, alphabetisch geordnete, Darstellung der übergreifenden Themen folgt einer einheitlichen Struktur: Zunächst wird die gesellschaftliche Bedeutung des übergreifenden Themas erläutert. Anschließend werden die Kompetenzziele genannt, die bis zum Ende der Sekundarstufe I von den Schülerinnen und Schülern erreicht werden sollen. Im dritten Schritt werden jene Unterrichtsgegenstände angeführt, in deren Fachlehrplänen auf die jeweiligen übergreifenden Themen verwiesen wird.
+
+In der Oberstufe gelten die Ausführungen zu den übergreifenden Themen als Orientierung für den fächerübergreifenden bzw. fachliche Grenzen überschreitenden Unterricht. In den Fachlehrplänen der Oberstufe werden keine verbindlichen oder optionalen Bezüge zu den übergreifenden Themen hergestellt. Die folgenden allgemeinen Ausführungen (Bedeutung des jeweiligen übergreifenden Themas) haben für den Unterricht in der Oberstufe insofern Relevanz, als sie den bisher schon geltenden „Unterrichtsprinzipien“ nachfolgen und in enger inhaltlicher Abstimmung mit den Ausführungen der Grundsatzerlässe stehen, die sowohl für Unter- als auch Oberstufe gelten. Die nachfolgend angeführten Kompetenzziele in den einzelnen übergreifenden Themen gelten explizit nur für die Unterstufe.
+
+### 1. Bildungs-, Berufs- und Lebensorientierung
+
+- 1.1 Bedeutung des übergreifenden Themas
+
+Die Schule unterstützt Schülerinnen und Schüler dabei, ihren individuellen Bildungs- und in weiterer Folge Berufsweg unter Berücksichtigung ihrer Stärken und mit der nötigen Eigenverantwortung zu beschreiten und bestärkt sie in ihrem gewählten Weg. Ziel ist es, dass Schülerinnen und Schüler ihre Interessen, Begabungen und Talente erkennen sowie wichtige Lebenskompetenzen (wie Entscheidungs- und Reflexionsfähigkeit) erwerben. Dieses Kompetenzlernen soll über die gesamte Schullaufbahn hinweg und speziell vor schulischen Übergängen oder Abschlüssen erfolgen.
+
+Eine der zentralen Herausforderungen ist, Schülerinnen und Schüler dabei zu unterstützen, aus den zahlreichen zur Verfügung stehenden Möglichkeiten diejenigen auszuwählen, die ihnen aufgrund ihrer Leistungsfähigkeit, ihrer Persönlichkeit und ihrer Lebenssituation die bestmöglichen Chancen bieten und diese möglichst auch praktisch ausprobieren zu können. Lehrerinnen und Lehrer tragen als wichtige Bezugspersonen in hohem Maße dazu bei, dass sich Schülerinnen und Schüler zu eigenverantwortlichen Menschen entwickeln können – unabhängig von Herkunft, Geschlecht, Sprache, Religionszugehörigkeit oder etwaiger Behinderung. Dabei sind Bezüge zu Themen wie zB Arbeitsabläufe, Tätigkeitsbereiche, Arbeitsbedingungen, untypische sowie nicht traditionelle Frauen- und Männerberufe, die Wichtigkeit von überfachlichen Kompetenzen (Selbst- und Sozialkompetenz; Stärken, Interessen und Talente; Erwartungen und Ziele im Hinblick auf das Leben), ehrenamtliches Engagement, aber auch der Zusammenhang von Bildung und Beruf, Lieblingsbeschäftigungen und „Traumberufe“, die sinnstiftende Funktion von Arbeit, Work-Life-Balance, Arbeitsteilung in der Familie, bezahlte und unbezahlte Arbeit und die Notwendigkeit vielfältige (außer)schulische Erfahrungen zu sammeln, herzustellen.
+
+- 1.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – bei sich selbst Stärken und Interessen erkennen, die für eine selbstgesteuerte, reflektierte Berufslaufbahn- und Lebensgestaltung wichtig sind und diesbezüglich Feedback einholen;
+
+- – in Ansätzen Stärken und Interessen bei anderen erkennen und diesbezüglich anderen Feedback geben;
+
+- – gesellschaftliche und wirtschaftliche Rahmenbedingungen und Trends der Ausbildungs- und Berufswelt in Bezug auf die Bedeutung für sich selbst reflektieren;
+
+- – Unterstützung in Fragen der Bildungs- und Berufslaufbahn einholen und wichtige Informationen bei Entscheidungsprozessen einbeziehen;
+
+- – reflektierte Bildungs- und Berufsentscheidungen treffen und deren Auswirkungen auf die eigene Lebensgestaltung einschätzen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Chemie, Chor, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Latein, Lebende Fremdsprache, Musik, Musik (im Schwerpunkt), Orchester, Physik, Technik und Design
+
+### 2. Entrepreneurship Education
+
+- 2.1 Bedeutung des übergreifenden Themas
+
+Entrepreneurship ist im Europäischen Referenzrahmen für das lebenslange Lernen als Schlüsselkompetenz definiert (Brüssel KOM(05)548). Entrepreneurship Education umfasst – nach der ganzheitlichen Definition des TRIO-Modells (Aff/Lindner 2005) – drei Bereiche: Entwicklung innovativer Ideen und deren strukturierte Umsetzung, Persönlichkeitsentwicklung und die Befähigung dazu, eigeninitiativ zu sein, an sich zu glauben, empathisch und teamfähig zu agieren sowie sich selbst und anderen Mut zu machen, Verantwortung für sich, andere und die Umwelt zu übernehmen.
+
+Mit der Befähigung in den genannten drei Bereichen sollen Schülerinnen und Schüler spielerisch lernen, (unternehmerische und gesellschaftliche) Ideen zu entwickeln und umzusetzen (mit Design Thinking, Lernen mit kleinen und größeren Herausforderungen, Perma.teach, Projekte wie eine Marktwoche oder eine Changemaker-Woche), Werte zu schaffen, die Wertschöpfungskette zu analysieren, sich als Teil von Wirtschaft und Gesellschaft zu begreifen und ihre Rolle im Wirtschaftskreislauf – als Arbeitnehmerinnen und Arbeitnehmer, Unternehmerinnen und Unternehmer, Verbraucherinnen und Verbraucher, aktive Staatsbürgerinnen und Staatsbürger – zu erkennen. Sie erkennen und entwickeln dabei persönliche Stärken, Engagement, Selbstmotivation, empathische Kommunikation, Teamfähigkeit und bewussten Umgang mit Risiken.
+
+- 2.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Ideen mit einem positiven Wert für Dritte und Gesellschaft entwickeln und umsetzen;
+
+- – Risiken erkennen und lernen damit vorausschauend umzugehen;
+
+- – Verantwortung für Projekte übernehmen und diese im Team arbeitsteilig nach vereinbarten Regeln zu Ende führen, auch wenn Probleme auftauchen;
+
+- – aus Fehlern in der Verfolgung von Projekt- und Lernzielen die richtigen Schlüsse ziehen, um ihre Ziele zuversichtlich und konsequent weiterzuverfolgen;
+
+- – Ursachen einer Problemlage in Projekt- und Lernsituationen erkennen sowie kreativ nachhaltige Ideen zur Problemlösung entwickeln;
+
+- – empathisch kommunizieren, wertschätzendes Feedback geben und Argumente für die eigene Meinung in eine Debatte einbringen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Chemie, Chor, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Lebende Fremdsprache, Mathematik, Musik, Musik (im Schwerpunkt), Orchester, Physik, Technik und Design
+
+### 3. Gesundheitsförderung
+
+- 3.1 Bedeutung des übergreifenden Themas
+
+Schulische Gesundheitsförderung zielt auf einen Prozess ab, Schülerinnen und Schülern ein höheres Ausmaß an Wissen und Selbstbestimmung über ihre Gesundheit zu ermöglichen (Gesundheitskompetenz) und sie damit zur selbstbewussten Stärkung ihrer Gesundheit zu befähigen. Gesundheit steht für ein positives Konzept, das in gleicher Weise die physische, psychische und soziale Gesundheit umfasst (vgl. Ottawa Charta, WHO 1986).
+
+Diese Kompetenzen können nur erworben werden, wenn Schule als ein sicherer und gesundheitsfördernder Ort wahrgenommen wird, was zB durch ein lernförderliches und angstfreies Klassen- und Schulklima, durch ein Stärken des sozialen Miteinanders, durch Maßnahmen zum Schutz vor (sexualisierter) Gewalt, Mobbing und Diskriminierung, durch eine rauchfreie und ansprechende Schulumgebung (Raumklima, Licht, Lärmschutz, etc.), durch Förderung von Bewegung und Sport, durch Veranstaltungen wie zB „ein Tag der psychischen Gesundheit“, Workshops sowie durch das Angebot eines gesunden und nachhaltigen Essens in der Schule erreicht werden kann. Diese Maßnahmen beeinflussen das individuelle Gesundheitsverhalten und den individuellen Bildungserfolg und haben damit auch einen direkten Einfluss auf die Gesundheit von Schülerinnen und Schülern sowie Lehrerinnen und Lehrer.
+
+- 3.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – die Zusammenhänge zwischen Gesundheitsverhalten, Ernährung, Wohlbefinden und Leistungsfähigkeit beschreiben;
+
+- – Schutz- und Risikofaktoren für Gesundheit erklären und sich altersgemäß vorbeugend verhalten;
+
+- – Belastungssituationen erkennen und sich für das eigene Wohlbefinden (Mental Health/Psychische Gesundheit) aktiv einsetzen;
+
+- – altersgemäße Maßnahmen zur konstruktiven Bearbeitung von Belastungssituationen und Konflikten setzen und in kritischen Situationen sowie bei Diskriminierung Hilfe in Anspruch nehmen;
+
+- – altersgemäße Erste-Hilfe-Maßnahmen anwenden und Gesundheitsversorgungsangebote nennen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Biologie und Umweltbildung, Chemie, Chor, Deutsch, Digitale Grundbildung, Kunst und Gestaltung, Orchester
+
+### 4. Informatische Bildung
+
+- 4.1 Bedeutung des übergreifenden Themas
+
+Die Digitalisierung beeinflusst und verändert das private und berufliche Leben. Geräte der Informations- und Kommunikationstechnologie halten Einzug in den Alltag der Gesellschaft und verändern das Kommunikationsverhalten und die Wahrnehmung von Realitäten.
+
+Funktionsweise und Auswirkungen der Informations- und Kommunikationstechnologien beruhen auf Prinzipien, Konzepten und Methoden, die zu erklären, zu hinterfragen und deren gesellschaftliche Auswirkungen sowohl kritisch als auch im Lichte ihrer Chancen zu reflektieren sind. Im Bewusstsein über Folgen und Auswirkungen des Einsatzes bestimmter Technologien sollen Schülerinnen und Schüler eine sinnvolle Nutzung von Informations- und Kommunikationstechnologien in der Schule und im Alltag vornehmen können.
+
+Die Vermittlung der Informatischen Bildung soll dabei unter Verwendung der Alltagsprache, aber auch durch die Verwendung der formalisierten Fachsprache erfolgen. Die kurzen Halbwertszeiten technischer Entwicklung bedingen, dass nicht das Bedienen aktueller Hard- und Software Informatische Bildung ausmacht, sondern das Verstehen der Prinzipien und der grundsätzlichen Technologien. Dadurch können auch künftige technische Entwicklungen besser beurteilt und Vorkenntnisse und Fähigkeiten selbstständig weiterentwickelt werden.
+
+- 4.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Daten, Informationen und digitale Inhalte sowohl im passenden Format als auch in einer sinnvollen Struktur speichern;
+
+- – mit einer Tabellenkalkulation einfache Berechnungen altersgemäßer Aufgabenstellungen (wie Textgleichungen) durchführen;
+
+- – Informationen automatisiert verarbeiten, übermitteln, auswerten und darstellen;
+
+- – eindeutige Handlungsanleitungen (Algorithmen) nachvollziehen, diese ausführen und eigene Algorithmen formulieren;
+
+- – die Auswirkungen der zunehmenden Digitalisierung auf das eigene Leben und die Gesellschaft beschreiben und in Bezug auf Chancen und Risiken kritisch bewerten.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Geographie und wirtschaftliche Bildung, Geometrisches Zeichnen, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Latein, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Physik, Technik und Design
+
+### 5. Interkulturelle Bildung
+
+- 5.1 Bedeutung des übergreifenden Themas
+
+Interkulturelle Bildung befähigt Schülerinnen und Schüler mit Vielfalt in einer diversen Gesellschaft umzugehen. Sie ermöglicht die Auseinandersetzung mit und die Teilhabe an aktuellen gesellschaftlichen und kulturellen Entwicklungen. Die Einhaltung der Menschenrechte, welche in den unterschiedlichen Menschenrechtskonventionen (zB Frauenrechts-Konvention, Kinderrechts-Konvention, Konvention über die Rechte von Menschen mit Behinderung) festgeschrieben sind, sowie demokratischer Prinzipien ist dabei zentraler Bezugspunkt.
+
+Interkulturelle Bildung schafft eine Voraussetzung für ein von Zusammenhalt, Toleranz und Solidarität getragenes Schulklima und trägt zu einer wertschätzenden und respektvollen Lernatmosphäre bei. Darüber hinaus ist sie für die Persönlichkeitsentwicklung essenziell und baut interkulturelle Handlungskompetenzen der Schülerinnen und Schüler auf. Interkulturelle Bildung ist den Menschenrechten sowie den Prinzipien der Menschenwürde und der Gleichheit aller Menschen verpflichtet und fördert das Verständnis von und den Umgang mit Vielfalt, macht Potenziale sicht- und nutzbar und leistet einen Beitrag zur Dialogkompetenz innerhalb der Klassen- und Schulgemeinschaft. Sie setzt an den Vorerfahrungen und Sichtweisen von Schülerinnen und Schülern an und nützt biographische, linguistische und weitere geeignete Ansätze, um die Vielfalt von Kulturen, Biographien und Lebensentwürfen zu bearbeiten.
+
+- 5.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – vielfältige Lebensentwürfe und Biographien als gesellschaftliche und schulische Normalität wahrnehmen und respektvoll damit umgehen;
+
+- – die eigene Biographie als Grundlage des Erlebens, Denkens und Handelns einbringen;
+
+- – eine kritische und wertschätzende Grundhaltung einnehmen – als Grundlage für Zivilcourage und konstruktive Konfliktkultur ohne kulturelle Zuschreibungen;
+
+- – Stereotype, (Fremd-)Zuschreibungen und Klischees identifizieren sowie ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen erkennen, hinterfragen und dagegen auftreten;
+
+- – Entwicklungen in der migrationsgeprägten und individualisierten Gesellschaft aus unterschiedlichen Blickwinkeln betrachten, sich daraus eine Meinung bilden und eigene Standpunkte vertreten.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Chor, Deutsch, Erstsprachenunterricht, Geographie und wirtschaftliche Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Latein, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Musik, Musik (im Schwerpunkt), Orchester
+
+### 6. Medienbildung
+
+- 6.1 Bedeutung des übergreifenden Themas
+
+Analoge und digitale Medien dienen der Verbreitung von Informationen, unterstützen Kommunikations- und Verständigungsprozesse und erweitern die Ausdrucksmöglichkeiten des Menschen. Zugleich werden durch Medien auch Werte, Orientierungen und Weltanschauungen vermittelt. Digitale Medien ermöglichen schnelle, orts- und zeitunabhängige Kommunikation. Das bietet Chancen zur Entwicklung von Weltoffenheit und zur Weiterentwicklung der Demokratie, birgt aber auch die Gefahr der Manipulation. Medienbildung soll dazu beitragen, diese Chancen und Risiken in Relation setzen zu können. Medienbildung reflektiert die verschiedenen Interessen, die die Auswahl und den Inhalt von Informationen und die Form der Vermittlung bestimmen, und trägt damit wesentlich zur Urteilsbildung der Schülerinnen und Schüler bei.
+
+Medienbildung ermutigt Schülerinnen und Schüler zu einem kritischen und kreativen Umgang mit Medientechnologien und zur Gestaltung von eigenen Medieninhalten. Indem die Wirkungsmöglichkeiten der einzelnen Medienarten erkannt und genutzt werden, erweitern Schülerinnen und Schüler ihre Selbstwirksamkeit und können verstärkt an der Gesellschaft und ihrer Weiterentwicklung teilhaben.
+
+- 6.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – eigene Medienbeiträge planen, Kreativität in der Umsetzung und Gestaltung zeigen und sich als selbstwirksam erleben;
+
+- – Medienangebote kritisch und bewusst auswählen sowie entnommene Informationen kreativ und interaktiv nutzen, präsentieren und sich darüber austauschen;
+
+- – Glaubwürdigkeit und Wertvorstellungen von Medien einschätzen sowie Werbung und Fake News erkennen;
+
+- – Medieninhalte kritisch hinterfragen und die damit verbundenen Interessen erkennen;
+
+- – mithilfe von Medien und aktuellen Technologien weltoffen und zielgerichtet mit Personen kooperieren und interagieren.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Geographie und wirtschaftliche Bildung, Geometrisches Zeichnen, Geschichte und Politische Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Latein, Lebende Fremdsprache, Mathematik, Musik, Musik (im Schwerpunkt), Technik und Design
+
+### 7. Politische Bildung
+
+- 7.1 Bedeutung des übergreifenden Themas
+
+Politische Bildung trägt maßgeblich zu einer partizipativen und inklusiven Gestaltung der Gesellschaft sowie zur Verwirklichung und Weiterentwicklung von Demokratie und Menschenrechten bei. Politische Bildung stützt sich insbesondere auf Empfehlungen und Richtlinien der Kinderechtskonvention und den Referenzrahmen für Demokratiekompetenz des Europarats, die den hohen Stellenwert der Politischen Bildung und das Recht junger Menschen darauf betonen.
+
+Ein grundlegendes Ziel der Politischen Bildung besteht darin, „die Lernenden nicht nur mit Wissen, Verständnis und Kompetenzen auszustatten, sondern sie auch dazu zu befähigen, im Dienste der Menschenrechte, der Demokratie und der Rechtsstaatlichkeit in der Gesellschaft aktiv werden zu wollen“ (Europarats-Charta zur Politischen Bildung und Menschenrechtsbildung 2010: 4). Politische Bildung stellt kontroverse Themen in der Gesellschaft auch als kontrovers im Unterricht dar, vermeidet jede Form der Indoktrination und hat die politisch selbstbestimmte Bürgerin und den politisch selbstbestimmten Bürger als Ziel vor Augen.
+
+Politische Bildung orientiert sich an den Lebensbezügen, Interessen und Vorerfahrungen der Schülerinnen und Schüler, greift aktuelle politische Fragestellungen (zB Klimagerechtigkeit, Nachhaltiges Leben und Wirtschaften, Umweltschutz, Migration) auf und setzt sich mit den vielen Facetten politischer Kommunikation im Rahmen des Unterrichts (zB Debattierclub, Rollen- und Planspiele, Kinder- und Jugendparlament) auseinander. Sie vermittelt ein Verständnis für lokale und globale Zusammenhänge und Probleme der Menschheit und legt dar, dass eine faire Verteilung und Nutzung von Ressourcen, eine gerechte Friedens- und Sicherheitsordnung und die Einhaltung von Menschenrechten Voraussetzungen für ein friedliches Zusammenleben auf dieser Welt sind.
+
+- 7.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – verschiedene politische Ideen und Konzepte wie zB Macht, Autorität und Gerechtigkeit sowie Prinzipien der österreichischen Verfassung verstehen und bewerten;
+
+- – wesentliche politische Fragestellungen wie zB Gerechtigkeit, Toleranz, Rechtsstaatlichkeit, Gewaltenteilung und demokratische Willensbildung aufgreifen, deren globale Aspekte erkennen und ihre Bedeutung verstehen;
+
+- – Überzeugungen von politisch Andersdenkenden kritisch reflektieren und sich mit kontroversen Ansichten auseinandersetzen;
+
+- – unterschiedliche gesellschaftliche Strukturen, Machtverhältnisse, Interessen und Wertvorstellungen beschreiben sowie im Hinblick auf eigene Auffassungen bewerten;
+
+- – verantwortlich an Meinungsbildungs- und Entscheidungsprozessen im eigenen Lebens- und Erfahrungsbereich teilnehmen, demokratische Lösungen finden und sich damit selbst als aktiv Handelnde in der Gestaltung von Demokratie vertreten und erleben (zB im Klassenverband, in der Schülerinnen- und Schüler- oder Jugendvertretung).
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Latein, Lebende Fremdsprache, Mathematik, Musik, Musik (im Schwerpunkt)
+
+### 8. Reflexive Geschlechterpädagogik und Gleichstellung
+
+- 8.1 Bedeutung des übergreifenden Themas
+
+Die Gleichstellung der Geschlechter ist als universelles Menschenrecht in mehreren internationalen Übereinkommen verankert, sowohl als eigenes Ziel als auch als Querschnittsthema (zB UN-Agenda 2030 /Nachhaltigkeitsziele: Ziele für nachhaltige Entwicklung (Sustainable Development Goals, SDGs) 4 Inklusive Bildung und SDG 5 Geschlechtergleichstellung; Istanbul-Konvention des Europarates zum Abbau von geschlechterbezogener Gewalt; UN-Frauenrechtskonvention). Geschlechtergleichstellung wurde damit als wichtiger Hebel für die Weiterentwicklung von Gesellschaften in Richtung Nachhaltigkeit, Demokratie und Gewaltfreiheit identifiziert. Durch die Verankerung in der österreichischen Bundesverfassung ist die Förderung der Gleichstellung auch als staatliche Aufgabe definiert. Bildung kommt dabei eine zentrale Rolle zu.
+
+Im Schulbereich schafft eine reflexive Geschlechterpädagogik unter dem Aspekt der Geschlechtergleichstellung geeignete Lernräume, in denen sich alle Jugendlichen unter professioneller Begleitung mit Geschlechterthemen unter verschiedenen Blickwinkeln auseinandersetzen können. Dies kann sowohl auf Fachebene erfolgen als auch auf persönlicher Ebene (zB Auseinandersetzung mit Sexismus und Identitätsfragen). Derartige Lernprozesse erzeugen Wissen und Bewusstsein für Bedingungsfaktoren von Geschlechterungleichheiten und deren Veränderbarkeit, wodurch auch die Bereitschaft gestärkt werden kann, sich im Alltag für mehr Gleichstellung einzusetzen. Durch die Auseinandersetzung mit Rollenklischees können geschlechterstereotype Zuschreibungen erkannt und überwunden werden, sowie eigene Lebens- und Berufsperspektiven erweitert werden.
+
+Eine geschlechterreflexive Methodik und Didaktik soll Jugendliche dabei unterstützen, ihre Potentiale und Interessen (zB im MINT-, Kreativ- oder CARE-Bereich) unabhängig von geschlechterspezifischen Rollenzuschreibungen zu entwickeln bzw. zu entfalten und dadurch reflektierte Entscheidungen für die eigene Berufs- und Lebensplanung zu treffen (zB gleichberechtigte Aufteilung von bezahlter und unbezahlter Arbeit in der Partnerschaft, gleichberechtigte Elternschaft, Stärkung des Interesses von Schülerinnen und Schülern an bislang geschlechtsuntypischen Berufen/Studien).
+
+- 8.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Begriffe wie „Geschlechterstereotypen“, „Diskriminierung“, „Chancengleichheit“ und „Sexismus“ anhand von Beispielen auch aus der eigenen Lebens- und Erfahrungswelt erklären (zB Fähigkeitszuschreibungen, Verhaltensnormen, Einkommensunterschiede, sexuelle Gewalt, Geschlechtervielfalt) sowie eigene Positionen zu diesen Themen entwickeln;
+
+- – die Begriffe „Frauenbewegung“ und „Gleichstellungspolitik“ mit einfachen Worten erklären und einen Zusammenhang herstellen zu bestimmten Errungenschaften in der Gleichstellungspolitik (zB Wahlrecht, Zugang zu gleicher Bildung, Gesetze gegen sexuelle Gewalt);
+
+- – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln und diese konsequent weiterverfolgen, ohne sich dabei von Geschlechterstereotypen entmutigen zu lassen;
+
+- – vorurteilsfrei miteinander kommunizieren und in von Sexismus und Diskriminierung geprägten Situationen Zivilcourage zeigen;
+
+- – argumentieren, mit welchen Zielsetzungen in den österreichischen Gesetzen der Grundsatz der Gleichberechtigung verankert ist.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Latein, Mathematik, Physik, Technik und Design
+
+### 9. Sexualpädagogik
+
+- 9.1 Bedeutung des übergreifenden Themas
+
+Eine ganzheitliche Sexualpädagogik orientiert sich inhaltlich an den „Standards zur Sexualaufklärung“ der WHO (WHO 2011). Sexualpädagogik umfasst den Erwerb von evidenzbasiertem Wissen und von Kompetenzen, die zu einem positiven Zugang zur Sexualität, einer positiven Grundhaltung sich selbst gegenüber sowie eigenem Wohlbefinden führen. Der positive Körperbezug ist sowohl Voraussetzung für einen wertschätzenden und schützenden Umgang mit dem eigenen Körper, aber auch für den positiven Kontakt mit anderen Menschen. Sexualinformationen sollen daher nach individuellen, sozialen, medizinischen und ethischen Gesichtspunkten bewertet werden.
+
+Große Bedeutung haben Informationen über Sexualität in digitalen Medien, die kritisch zu reflektieren sind, um etwaige Mythen identifizieren zu können. Es ist darauf zu achten, dass das Pluralitätsgebot und Indoktrinationsverbot eingehalten werden und die Auseinandersetzung mit anderen Haltungen respektvoll geführt wird. Das sind wichtige Voraussetzungen für die Entwicklung einer respektvollen Haltung bei Schülerinnen und Schülern.
+
+- 9.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – selbstbestimmt und verantwortungsvoll mit dem eigenen Körper umgehen und nutzen ihr Wissen über Fruchtbarkeit, Zyklus und die Wirkungsweise von Verhütungsmitteln, um eigene Einstellungen und Werthaltungen zu Körper und Sexualität kritisch zu reflektieren;
+
+- – die Vielfalt von Menschen in Hinblick auf sexuelle Orientierung, Körper inklusive Geschlechtsmerkmalen und Geschlechtsidentitäten respektieren und stereotype Erwartungshaltungen und Normen kritisch reflektieren;
+
+- – mit Gefühlen (wie Verliebtheit, Enttäuschung, Wut, Angst und Unsicherheit) umgehen, darüber sprechen und Selbstsicherheit in Bezug auf die eigenen Wünsche und Grenzen aufbauen;
+
+- – diskriminierendes und übergriffiges Verhalten ansprechen und Hilfe in Anspruch nehmen;
+
+- – ihre sexuellen und reproduktiven Rechte sowie die gesetzlichen Bestimmungen in Österreich erklären.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Biologie und Umweltbildung, Deutsch, Geschichte und Politische Bildung, Kunst und Gestaltung, Musik
+
+### 10. Sprachliche Bildung und Lesen
+
+- 10.1 Bedeutung des übergreifenden Themas
+
+Sprachliche Bildung und Lesefertigkeiten nehmen im Bildungsprozess eine Schlüsselfunktion ein, da sie wesentliche Voraussetzungen für erfolgreiches fachliches Lernen in allen Unterrichtsgegenständen darstellen: Je besser sie entwickelt sind, desto leichter können Schülerinnen und Schüler dem Unterricht folgen, aus Texten zielgerichtet Informationen entnehmen, sich eigenständig Wissen aneignen und dieses mit anderen teilen. Neben Hören und Schreiben sind damit Sprechen und Lesefertigkeiten zentral für die selbstständige Erschließung von Wissens- und Erfahrungswelten. Die angeführten Kompetenzen dieses übergreifenden Themas tragen damit besonders zu einer Steigerung der Chancen- und Bildungsgerechtigkeit sowie zur individuellen Identitätsbildung bei.
+
+Eine sprachbewusste Haltung der Lehrerinnen und Lehrer sowie ein Unterricht, der sprachsensible Lernangebote setzt, sind Voraussetzungen, um Schülerinnen und Schülern in ihrer Sprach- und Leseentwicklung gut begleiten und unterstützen zu können. Ziel der Leseförderung ist, dass alle Schülerinnen und Schüler die Kulturtechnik Lesen als Zugang zur Welt der Schrift und zu anderen interpretierbaren Zeichensysteme (wie zB Grafiken, Bilder, Symbole, Filme, Hörtexte etc.) einsetzen können.
+
+Durch das Einbeziehen der Erst-, Zweit- und Herkunftssprachen in den Unterricht kann das Sprachenrepertoire der Schülerinnen und Schüler erweitert sowie die Sensibilisierung und die Bewusstseinsbildung für sprachliche Vielfalt gefördert werden. Eine besondere Bedeutung kommt dabei den Minderheitensprachen der in Österreich ansässigen Volksgruppen zu.
+
+- 10.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Lesestrategien zur Erschließung eines Textes erfolgreich anwenden, Informationen zielgerichtet entnehmen und entsprechend der jeweiligen Zielsetzung von Aufgabenstellungen verarbeiten;
+
+- – ihre Meinung kundtun und miteinander angemessen kommunizieren – auch in Diskussionen;
+
+- – Sachverhalte, Vorgänge, Phänomene, Prozesse und Argumente unter Anwendung von fachspezifischem Wortschatz erklären, begründen und beurteilen;
+
+- – die eigenen sprachlichen Fertigkeiten in der Unterrichtssprache Deutsch, in der Fremdsprache und ggf. in der Erstsprache einschätzen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Chor, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geometrisches Zeichnen, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Latein, Lebende Fremdsprache, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Mathematik, Musik, Musik (im Schwerpunkt), Orchester, Physik, Technik und Design
+
+### 11. Umweltbildung für nachhaltige Entwicklung
+
+- 11.1 Bedeutung des übergreifenden Themas
+
+Die Verschwendung natürlicher Ressourcen, der Verlust der Biodiversität und die Folgen des Klimawandels gefährden die Lebensgrundlagen der gegenwärtigen und der künftigen Generationen und verlangen verantwortungsbewusstes Handeln. Umweltbildung will Kompetenzen und Haltungen zur demokratischen Gestaltung einer zukunftsfähigen Gesellschaft fördern, in der Ressourcenschonung und Verteilungsgerechtigkeit wichtige Anliegen sind. Ziel ist es, Schülerinnen und Schüler zu befähigen, im Spannungsfeld von individuellen und gesellschaftlichen sowie ökologischen und ökonomischen Interessen verantwortungsvoll urteilen und handeln zu können.
+
+Der Unterricht soll für die Anliegen und Erfordernisse des Natur-, Tier- und Umweltschutzes und für die Gestaltung eines umweltbewussten Alltags sensibilisieren. Geeignete Methoden sind vor allem Naturbegegnung, Projektunterricht, forschendes und entdeckendes Lernen und die Durchführung von Rollen-, Plan- sowie Simulationsspielen. Neben dem Verständnis für Ökosysteme sind verstärkt Fragestellungen einzubeziehen, die sich an den Interessen der Schülerinnen und Schüler und dem aktuellen Tages- und Weltgeschehen orientieren. Als Kernthemen werden ua. Artenvielfalt und -schutz; Klimawandel und -schutz; Lebensräume und deren Vernetzung und Schutz von Boden, Wasser, Luft, Wäldern und Meeren; nachhaltige und sozial gerechte Ressourcen- und Energienutzung; Vermeidung von Lebensmittelabfällen, Abfall und Emissionen; Recycling; Ernährung und verantwortungsvoller Konsum gesehen.
+
+- 11.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – das Zusammenwirken von ökologischen, ökonomischen und sozialen Faktoren bei Umweltproblemen verstehen und mögliche Lösungsvorschläge ableiten;
+
+- – die Bedeutung des Einsatzes ressourcen- und umweltschonender sowie sozial verantwortlicher Verfahren, Produkte und Dienstleistungen in Beruf und Wirtschaft erkennen und sich mit gegensätzlichen Interessen und deren Auswirkungen auseinandersetzen;
+
+- – sich als Teil der Natur und Gesellschaft erfahren und Bereitschaft zeigen, an der Erhaltung der Biodiversität (Arten, Boden, Landschaft) und an der nachhaltigen Entwicklung der Lebensgrundlagen mitzuwirken;
+
+- – die eigenen Lebensgewohnheiten auf Prinzipien der Nachhaltigkeit überprüfen und daraus Konsequenzen für das eigene verantwortliche Handeln ableiten;
+
+- – Visionen für eine umweltverträgliche und nachhaltige Zukunft entwickeln und Handlungen, die einen nachhaltigen Beitrag dazu darstellen, planen und umsetzen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung (im Schwerpunkt), Mathematik, Musik, Musik (im Schwerpunkt), Physik, Technik und Design
+
+### 12. Verkehrs- und Mobilitätsbildung
+
+- 12.1 Bedeutung des übergreifenden Themas
+
+Verkehrs- und Mobilitätsbildung ermöglicht Schülerinnen und Schülern, sich selbstständig und nachhaltig im Verkehr fortzubewegen, seinen Auswirkungen auf die Gesundheit und die Umwelt sowie mit der Entwicklung einer zukunftsfähigen klimafreundlichen Mobilität auseinanderzusetzen. Schülerinnen und Schüler lernen beim Zufußgehen, beim Radfahren oder beim Mitfahren sicher, gesund, eigenständig sowie sozial- und umweltverträglich mobil zu sein. Einsichten und Erkenntnisse über gesetzliche Vorschriften und Regeln sollen ein gutes soziales Miteinander und die eigene Sicherheit bei der Teilnahme am Verkehr gewährleisten.
+
+Die schulische Verkehrs- und Mobilitätsbildung hat darüber hinaus die Aufgabe, das komplexe, vernetzte System Verkehr aus unterschiedlichen Blickwinkeln hinsichtlich des Raum- und Ressourcenverbrauchs, des Klimaschutzes, der Verkehrssicherheit, der ökologischen und gesellschaftlichen Auswirkungen zu beleuchten und zu hinterfragen und für die Erfordernisse einer umweltverträglichen Mobilität zu sensibilisieren. An Verkehrssicherheits- und Mobilitätstagen können entsprechende Unterrichtsanlässe hergestellt werden.
+
+- 12.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Verkehrsvorschriften erklären und einhalten;
+
+- – Kriterien für ein unfallfreies Miteinander im Verkehr beschreiben und bei der Teilnahme am Verkehr vorausschauend und verkehrsgerecht, aufmerksam, rücksichts- und verantwortungsvoll handeln;
+
+- – die Risikofaktoren Ablenkung, überhöhte Geschwindigkeit, Alkohol, Drogen, gruppendynamische Prozesse und Selbstüberschätzung reflektieren und Konsequenzen für das eigene Verhalten ziehen;
+
+- – Auswirkungen der Mobilität auf die Umwelt beschreiben, das eigene Mobilitätsverhalten reflektieren und eine umweltbewusste Werthaltung einnehmen;
+
+- – Kriterien für ein zukunftsfähiges, nachhaltiges Verkehrssystem benennen und für das eigene Umfeld reflektieren.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Chemie, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Lebende Fremdsprache, Mathematik, Physik, Technik und Design
+
+### 13. Wirtschafts-, Finanz- und Verbraucher/innenbildung
+
+- 13.1 Bedeutung des übergreifenden Themas
+
+Die Produktion von Gütern, die Bereitstellung von Dienstleistungen, der Handel und der Konsum sowie deren Auswirkung auf Betriebe, Preisbildung, Märkte (zB Arbeits-, Handels- und Finanzmärkte), Marktplätze und Börsen, Inflation, Gewinne und Wertschöpfung sind beispielhafte (globale) wirtschaftliche Aspekte, die auch die Lebensrealität der Schülerinnen und Schüler beeinflussen und gesellschaftliche sowie ökologische Fragestellungen aufwerfen. Im Rahmen der Wirtschafts-, Finanz und Verbraucher/innenbildung sollen junge Menschen befähigt werden, an wirtschaftlichen Prozessen kompetent, verantwortungsbewusst und mündig mitzuwirken, sich zu orientieren und sich eine begründete Meinung zu bilden.
+
+Die erworbenen Kompetenzen sollen Schülerinnen und Schüler dabei unterstützen, in den Handlungsbereichen privater Haushalt (zB bezahlte und unbezahlte Arbeit, Einkommen, Konsum, Geld, Sparen, Veranlagung, Verbraucherrechte und -pflichten, Werbung), Arbeitswelt und Interessensvertretungen (zB Arbeitnehmer/in, Unternehmer/in) sowie Gesellschaft (zB Staat und Gemeinwesen, Steuern und Ausgaben der öffentlichen Hand, Selbstbestimmung und Mitbestimmung, Wohlstand und nachhaltige Entwicklung) eigenbestimmt und altersadäquat agieren zu können.
+
+- 13.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – verantwortungsvoll mit Geld umgehen (zB beim Sparen und Veranlagen, beim Konsum, Übersicht über Einnahmen/Ausgaben bewahren, Risiko von Verschuldung abwägen), Bankmodalitäten recherchieren, vergleichen und bewerten, die Funktion von Geld einschätzen;
+
+- – sich über Geschäftsfähigkeit und das Wesen von Verträgen informieren;
+
+- – ökonomische Phänomene und Zusammenhänge (Einkommens- bzw. Vermögensunterschiede, Wohlstand, Verteilungsgerechtigkeit, alternative Konsumformen, Sozialversicherung) beschreiben und analysieren;
+
+- – ihre Rechte und Pflichten als Verbraucherinnen und Verbraucher in konkreten Lebenssituationen beschreiben und nutzen, zur Funktion von Werbung sowie zum Datenschutz recherchieren und sich im Bedarfsfall an die zuständige Verbraucherschutzinstitution wenden;
+
+- – die Aufgabe von Wirtschaft und Staat sowie den Sinn für die Einzelne, den Einzelnen und die Gesellschaft in Zusammenhang mit dem Wirtschaftskreislauf beschreiben sowie ihren Lebensstil und ihr ökologisches, politisches, soziales, wirtschaftliches Handeln anhand von nachhaltigen, umweltfreundlichen und sozial verträglichen Kriterien reflektieren und ausrichten;
+
+- – das Wesen von selbstständiger und unselbstständiger Erwerbstätigkeit sowie bezahlter und unbezahlter Arbeit beschreiben und voneinander unterscheiden sowie gesellschaftliche und ökonomische Aufgaben von Unternehmen anhand von Beispielen illustrieren.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Chemie, Chor, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Kunst und Gestaltung (im Schwerpunkt), Lebende Fremdsprache, Mathematik, Musik, Musik (im Schwerpunkt), Orchester, Physik, Technik und Design
 
 ## FÜNFTER TEIL
 
@@ -38,13 +436,15 @@ Wie Anlage A.
 
 ## STUNDENTAFELN
 
+### (Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+
 ### 1. Unterstufe
 
 ### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände | Summe Unterstufe1) | Lehrverpflichtungsgruppe2) |
+| Pflichtgegenstände | Summe Unterstufe1) | Lehrverpflichtungs-gruppe2) |
 
 | Religion | 2 – 2 – 2 – 2 | (III) |
 
@@ -76,13 +476,17 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Musik, Kunst und Kreativität |
 
-| Musik Kunst und Gestaltung | /Dokumente/Bundesnormen/NOR40250513/hauptdokument.img1is.png | (IVa) (IVa) |
+| Musik | /Dokumente/Bundesnormen/NOR40264297/hauptdokument.img1is.jpg | mind. 243) | (IVa) |
 
-| Technik und Design | mind. 7 | IV |
+| alternativ Chor oder Orchester | IV/IV |
+
+| Kunst und Gestaltung | (IVa) |
+
+| Technik und Design | mind. 3 | IV |
 
 | Gesundheit und Bewegung |
 
-| Bewegung und Sport | mind. 12 | (IVa) |
+| Bewegung und Sport | mind. 13 | (IVa) |
 
 | Verbindliche Übungen |
 
@@ -94,13 +498,11 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Gesamtwochenstundenzahl | 128-136 |
 
-____________________
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
 
-1 Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 1 nur um insgesamt acht Stunden vermehrt um die für „Bildungs- und Berufsorientierung” vorgesehenen Stundenanzahl abweichen; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen nicht im Lehrplan vorgesehene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren, sowie nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrs- und Mobilitätsbildung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
 
-2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrs- und Mobilitätsbildung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
-
-3 Alternativ: Chor oder Orchester oder Kunst und Gestaltung.
+3 Die Schule hat zwischen dem Schwerpunkt „Musik“ und dem Schwerpunkt „Kunst und Gestaltung“ zu wählen. In dem Fall, dass eine Schule mehrere Schwerpunkte führt, ist jeweils pro Klasse zwischen dem Schwerpunkt „Musik“ und dem Schwerpunkt „Kunst und Gestaltung“ zu wählen. Der Schwerpunkt „Musik“ setzt sich aus den Pflichtgegenständen „Musik“ nach Anlage A/m1 (mind. acht Wochenstunden), „Kunst und Gestaltung“ nach Anlage A (mind. acht Wochenstunden) und nach Wahl der Schule entweder dem Pflichtgegenstand „Chor“ oder dem Pflichtgegenstand „Orchester“ (mind. acht Wochenstunden) zusammen. Der Schwerpunkt „Kunst und Gestaltung“ setzt sich aus dem Pflichtgegenstand „Musik“ nach Anlage A (mind. acht Wochenstunden) und dem Pflichtgegenstand „Kunst und Gestaltung“ nach Anlage A/m1 (mind. 16 Wochenstunden) zusammen. Anstelle des Schwerpunktes „Musik“ und „Kunst und Gestaltung“ kann auch ein schulautonomer musischer Schwerpunkt geführt werden. Der schulautonome musische Schwerpunkt setzt sich aus dem Pflichtgegenstand „Musik“ (mind. acht Wochenstunden), dem Pflichtgegenstand „Kunst und Gestaltung“ (mind. acht Wochenstunden) und einem schulautonomen musischen Pflichtgegenstand (mind. acht Wochenstunden) zusammen. Der schulautonome musische Pflichtgegenstand ist am Schulstandort durch die Gestaltung des Unterrichtsangebotes in Form von schulautonomen Lehrplanbestimmungen festzulegen, wobei die Auswahl des schulautonomen Pflichtgegenstandes unter besonderer Berücksichtigung der musischen Ausbildung zu erfolgen und ausschließlich musische Fächer, wie Darstellendes Spiel, Kreatives Schreiben und Tanz, zu umfassen hat.
 
 4 Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -110,15 +512,15 @@ ____________________
 
 7 Zur Vertiefung von Kompetenzen im Bereich der allgemeinbildenden Pflichtgegenstände oder zur Ausgestaltung eines typenbildenden, die jeweilige Form ergänzenden, Schwerpunkts durch die Einrichtung von schulautonomen schwerpunktspezifischen Unterrichtsgegenständen.
 
-### Freigegenstände, unverbindliche Übungen, Förderunterricht:
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
-Wie Anlage A.
+Wie Anlage A für das Gymnasium.
 
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände | Klassen und Wochenstunden | Summe Unterstufe | Lehrverpflichtungs-gruppe |
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe Unterstufe | Lehrverpflichtungsgruppe |
 
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
@@ -130,7 +532,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Erste lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) |
 
-| Latein/Zweite lebende Fremdsprache | - | - | 4 | 3 | 7 | (I) |
+| Latein/Zweite lebende Fremdsprache | – | – | 4 | 3 | 7 | (I) |
 
 | Mathematik und Naturwissenschaften |
 
@@ -138,47 +540,45 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 
-| Chemie | - | - | - | 2 | 2 | (III) |
+| Chemie | – | – | – | 2 | 2 | (III) |
 
-| Physik | - | 1 | 2 | 2 | 5 | (III) |
+| Physik | – | 1 | 2 | 2 | 5 | (III) |
 
 | Biologie und Umweltbildung | 2 | 2 | 1 | 2 | 7 | III |
 
 | Wirtschaft und Gesellschaft |
 
-| Geschichte und Politische Bildung | - | 2 | 2 | 2 | 6 | (III) |
+| Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 | (III) |
 
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
 | Musik, Kunst und Kreativität |
 
-| Musik Kunst und Gestaltung | /Dokumente/Bundesnormen/NOR40250513/hauptdokument.img2is.png 1) | /Dokumente/Bundesnormen/NOR40250513/hauptdokument.img3is.png 1) | /Dokumente/Bundesnormen/NOR40250513/hauptdokument.img4is.png 1) | /Dokumente/Bundesnormen/NOR40250513/hauptdokument.img5is.png 1) | /Dokumente/Bundesnormen/NOR40250513/hauptdokument.img6is.png 1) | (IVa) (IVa) |
+| Musik | 3/2 | 3/2 | 3/2 | 3/2 | /Dokumente/Bundesnormen/NOR40264297/hauptdokument.img2is.jpg | 281) | (IVa) |
 
-| Technik und Design | 2 | 2 | 2 | 2 | 8 | IV |
+| alternativ Chor oder Orchester | 2/– | 2/– | 2/– | 2/– | IV/IV |
+
+| Kunst und Gestaltung | 2/5 | 2/5 | 2/5 | 2/5 | (IVa) |
+
+| Technik und Design | 2 | 2 | – | – | 4 | IV |
 
 | Gesundheit und Bewegung |
 
-| Bewegung und Sport | 3 | 3 | 3 | 3 | 12 | (IVa) |
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
-| Verbindliche Übungen |
+| Verbindliche Übung |
 
 | Bildungs- und Berufsorientierung | x2) | x2) | x | III3) |
 
-| Gesamtwochenstundenzahl | 32 | 32 | 35 | 37 | 136 |
+| Gesamtwochenstundenzahl | 32 | 34 | 34 | 36 | 136 |
 
-_________________________
-
-1 Alternativ: Chor oder Orchester oder Kunst und Gestaltung.
+1 Die Schule hat zwischen dem Schwerpunkt „Musik“ (Stundenangaben vor dem Schrägstrich) und dem Schwerpunkt „Kunst und Gestaltung“ (Stundenangaben nach dem Schrägstich) zu wählen. In dem Fall, dass eine Schule mehrere Schwerpunkte führt, ist jeweils pro Klasse zwischen dem Schwerpunkt „Musik“ und dem Schwerpunkt „Kunst und Gestaltung“ zu wählen. Für die Pflichtgegenstände „Musik“ und „Kunst und Gestaltung“ kommen als schwerpunktspezifische Unterrichtsgegenstände die Lehrpläne nach Anlage A/m1, anderenfalls die Lehrpläne nach Anlage A zur Anwendung. Der Schwerpunkt umfasst insgesamt 28 Wochenstunden, wobei in Summe in der 1. bis 4. Klasse jeweils sieben Wochenstunden aus dem Bereich dieser Pflichtgegenstände vorzusehen sind.
 
 2 In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
 3 Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-### Freigegenstände:
-
-Wie Anlage A für das Gymnasium, jedoch ohne den Freigegenstand Technik und Design.
-
-### Unverbindliche Übungen, Förderunterricht:
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A für das Gymnasium.
 
@@ -196,25 +596,87 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Gesamtwochenstundenanzahl | x3) |
 
-________________________
-
-1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafel der Unterstufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
-3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Unterstufe.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Unterstufe des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung.
 
-### Freigegenstände und unverbindliche Übungen:
+Freigegenstände und unverbindliche Übungen:
 
-Wie Anlage A.
+Wie Anlage A für das Gymnasium.
 
 ### 2. Oberstufe
 
-### a) PFLICHTGEGENSTÄNDE
+## a) PFLICHTGEGENSTÄNDE
 
-| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Unterstufe |
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrverpflichtungs-gruppe2) |
+
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
+
+| Deutsch | mindestens 114) | (I) |
+
+| Erste Lebende Fremdsprache | mindestens 114) | (I) |
+
+| Latein | mindestens 104) | (I) |
+
+| Griechisch/Zweite lebende Fremdsprache | mindestens 104) | (I) |
+
+| Geschichte und Politische Bildung | mindestens 6 | III |
+
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
+
+| Mathematik | mindestens 114) | (II) |
+
+| Biologie und Umweltbildung | mindestens 6 | III |
+
+| Chemie | mindestens 4 | (III) |
+
+| Physik | mindestens 5 | (III) |
+
+| Psychologie und Philosophie | mindestens 4 | III |
+
+| Informatik | mindestens 2 | II |
+
+| Musik | /Dokumente/Bundesnormen/NOR40264297/hauptdokument.img3is.jpg | mindestens 185) | (IVa)6) |
+
+| alternativ Chor oder Orchester | IV/IV |
+
+| Kunst und Gestaltung | (IVa)6) |
+
+| Bewegung und Sport | mindestens 84) | (IVa) |
+
+| Summe der Pflichtgegenstände – Kernbereich | 120 |
+
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
+
+| Schulautonom7) | 0-12 |
+
+| Summe autonomer Bereich | höchstens 16 |
+
+| Gesamtwochenstundenzahl | 130-136 |
+
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen nicht im Lehrplan vorgesehene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren, sowie nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
+
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+4 Mindestens zwei Wochenstunden pro Klasse.
+
+5 Die Schule hat zwischen dem Schwerpunkt „Musik“ und dem Schwerpunkt „Kunst und Gestaltung“ zu wählen. In dem Fall, dass eine Schule mehrere Schwerpunkte führt, ist jeweils pro Klasse zwischen dem Schwerpunkt „Musik“ und dem Schwerpunkt „Kunst und Gestaltung“ zu wählen. Der Schwerpunkt „Musik“ setzt sich aus den Pflichtgegenständen „Musik“ nach Anlage A/m1, „Kunst und Gestaltung“ nach Anlage A und nach Wahl der Schule entweder dem Pflichtgegenstand „Chor“ oder dem Pflichtgegenstand „Orchester“ zusammen. Der Schwerpunkt „Kunst und Gestaltung“ setzt sich aus dem Pflichtgegenstand „Musik“ nach Anlage A und dem Pflichtgegenstand „Kunst und Gestaltung“ nach Anlage A/m1 zusammen. Der Schwerpunkt umfasst insgesamt mindestens 18 Wochenstunden, wobei die Pflichtgegenstände „Musik“ und „Kunst und Gestaltung“ jedenfalls jeweils im Ausmaß von mindestens drei Wochenstunden vorzusehen sind. Anstelle des Schwerpunktes „Musik“ und „Kunst und Gestaltung“ kann auch ein schulautonomer musischer Schwerpunkt geführt werden. Der schulautonome musische Schwerpunkt setzt sich aus dem Pflichtgegenstand „Musik“ nach Anlage A (mind. drei Wochenstunden), dem Pflichtgegenstand „Kunst und Gestaltung“ nach Anlage A (mind. drei Wochenstunden) und einem schulautonomen musischen Pflichtgegenstand (mind. zwölf Wochenstunden) zusammen. Der schulautonome musische Pflichtgegenstand ist am Schulstandort durch die Gestaltung des Unterrichtsangebotes in Form von schulautonomen Lehrplanbestimmungen festzulegen, wobei die Auswahl des schulautonomen Pflichtgegenstandes unter besonderer Berücksichtigung der musischen Ausbildung zu erfolgen und ausschließlich musische Fächer, wie Darstellendes Spiel, Kreatives Schreiben und Tanz, zu umfassen hat.
+
+6 In der Schwerpunktform 7. und 8. Klasse jedoch (IVb).
+
+7 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
+
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
+
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 
 | Religion/Ethik1) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
@@ -222,7 +684,9 @@ Wie Anlage A.
 
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Latein | 3 | 3 | 3 | 12 | (I) |
+| Latein | 3 | 3 | 2 | 2 | 10 | (I) |
+
+| Griechisch/Zweite lebende Fremdsprache | 3 | 3 | 2 | 2 | 10 | (I) |
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | (III) |
 
@@ -240,73 +704,69 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik 2) | 4/2 | 3/2 | 4/2 | 3/2 | 14/83) | (IVa)4) |
+| Musik2) | 2/2 | 3/1 | 2/– | 2/– | /Dokumente/Bundesnormen/NOR40264297/hauptdokument.img4is.jpg | 203) | (IVa)4) |
 
-| Kunst und Gestaltung2) | 2/4 | 2/3 | 2/4 | 2/3 | 8/143) | (IVa)4) |
+| alternativ Chor oder Orchester2) | 2/– | 2/– | 2/– | 2/– | IV/IV |
 
-| Technik und Design2) | 2 | 2 | – | – | 4 | IV |
+| Kunst und Gestaltung2) | 2/4 | 1/5 | –/4 | –/4 | (IVa)4) |
 
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-| Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
-
-| /Dokumente/Bundesnormen/NOR40250513/hauptdokument.img7is.png |
+| Summe der Pflichtgegenstände | 33 | 33 | 31 | 33 | 130 |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
-| Gesamtwochenstundenzahl aa) + bb) | 134 |
-
-_____________________
+| Gesamtwochenstundenzahl aa) + bb) | 136 |
 
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2 Typenbildende Pflichtgegenstände.
 
-3 Alternative Pflichtgegenstände.
+3 Die Schule hat zwischen dem Schwerpunkt „Musik“ (Stundenangaben vor dem Schrägstrich) und dem Schwerpunkt „Kunst und Gestaltung“ (Stundenangaben nach dem Schrägstich) zu wählen. In dem Fall, dass eine Schule mehrere Schwerpunkte führt, ist jeweils pro Klasse zwischen dem Schwerpunkt „Musik“ und dem Schwerpunkt „Kunst und Gestaltung“ zu wählen. Der Schwerpunkt umfasst insgesamt 20 Wochenstunden, wobei in Summe in der 5. und 6. Klasse jeweils sechs Wochenstunden und in der 7. und 8. Klasse jeweils vier Wochenstunden aus dem Bereich dieser Pflichtgegenstände vorzusehen sind.
 
-4 In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
+4 In der Schwerpunktform 7. und 8. Klasse jedoch (IVb).
 
-### bb) Wahlpflichtgegenstände
+bb) Wahlpflichtgegenstände
 
-Wie Anlage A für das Gymnasium, mit folgender Abweichung:
+Wie Anlage A für das Gymnasium, mit folgender Abweichung, sofern der Pflichtgegenstand von der Schülerin oder vom Schüler besucht wurde:
 
-Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Kunst und Gestaltung ist folgende Zeile einzufügen:
+Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Musik ist folgende Zeile einzufügen:
 
-| Bildnerisches Gestalten und Werkerziehung .. | – | (2) | 2 | 2 | 4/2 | IV |
+| Chor | (2) | (2) | (2) | 4/2 | IV |
 
-### b) FREIGEGENSTÄNDE
+| Orchester | (2) | (2) | (2) | 4/2 | IV |
 
-Wie Anlage A.
-
-### c) UNVERBINDLICHE ÜBUNGEN
+## b) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-### d) FÖRDERUNTERRICHT
+## c) UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A.
 
-### e) DEUTSCHFÖRDERKLASSEN
+## d) FÖRDERUNTERRICHT
+
+Wie Anlage A.
+
+## e) DEUTSCHFÖRDERKLASSEN
 
 | Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 
-| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+| Deutsch in der Deutschförderklasse | 20 | (I) |
 
-| Religion………………………………………. | 2 | (III) |
+| Religion | 2 | (III) |
 
-| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1)…………………….. | x2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1) | x2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
 
-| Gesamtwochenstundenzahl…………………... | x3) |
+| Gesamtwochenstundenzahl | x3) |
 
-___________________________
-
-1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel der Oberstufe; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
 
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
-3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Oberstufe.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung.
 
-### Freigegenstände und unverbindliche Übungen:
+Freigegenstände und unverbindliche Übungen:
 
 Wie Anlage A.
 
@@ -314,7 +774,7 @@ Wie Anlage A.
 
 ## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-Siehe Anlage A.
+Wie Anlage A.
 
 ## ACHTER TEIL
 
@@ -324,67 +784,17 @@ Siehe Anlage A.
 
 ### a) Pflichtgegenstände
 
-### DEUTSCH
-
-Wie Anlage A, mit folgenden Abweichungen:
-
-Im Abschnitt „Bildungs- und Lehraufgabe (1. bis 4. Klasse)” ist anzufügen:
-
-Als vordringliche Aufgaben müssen gelten: Erhaltung und Stärkung der kindlichen Phantasie; Erziehung zu produktivem Denken, zu Selbständigkeit und Kritikfähigkeit; Weckung der Freude an der Dichtung, Förderung des Verständnisses ihrer Formen und Gehalte; Anleitung zu eigenen – wenn auch bescheidenen – schöpferischen Gestaltungsversuchen; Pflege der verschiedensten Arten des darstellenden Spieles.
-
-### ERSTE LEBENDE FREMDSPRACHE
-
-### ENGLISCH
-
-Wie Anlage A.
-
-### LATEIN
-
-Wie Anlage A für das Gymnasium.
-
-### GESCHICHTE UND POLITISCHE BILDUNG
-
-Wie Anlage A, mit folgender Ergänzung:
-
-Im Abschnitt „Didaktische Grundsätze (2. bis 4. Klasse)” ist anzufügen:
-
-Den kulturgeschichtlichen Aspekten und den Querverbindungen zu anderen Unterrichtsgegenständen ist besondere Bedeutung zuzumessen.
-
-### GEOGRAPHIE UND WIRTSCHAFTLICHE BILDUNG
-
-Wie Anlage A.
-
-### MATHEMATIK
-
-Wie Anlage A.
-
-### DIGITALE GRUNDBILDUNG
-
-Wie Anlage A.
-
-### BIOLOGIE UND UMWELTBILDUNG
-
-Wie Anlage A.
-
-### PHYSIK
-
-Wie Anlage A.
-
-### PSYCHOLOGIE UND PHILOSOPHIE
-
-Wie Anlage A für das Gymnasium.
-
-### INFORMATIK
-
-Wie Anlage A.
+Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
 
 ### MUSIK
+
+Als Pflichtgegenstand im Schwerpunkt Musik:
 
 ### Unterstufe
 
 ### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
 
-Der Musikunterricht hat die Aufgabe, Schülerinnen und Schülern ästhetische und künstlerische Erfahrungsräume zu öffnen und sie in der Entwicklung ihres eigenen musikalischen Potenzials zu fördern. Ausgehend vom praktischen Musizieren und Gestalten im Klassenverband, dem instrumentalen und vokalen Musizieren im Ensemble sowie im Bereich Chor und Orchester werden musikalische Kenntnisse und Fertigkeiten erworben und systematisch weiterentwickelt. Wahrnehmungs- und Unterscheidungsfähigkeit1, 2 bilden die Grundlage für musikalisches Qualitätsbewusstsein bezüglich des eigenen musikalischen Tuns und einer kritischen Reflexion des Musikangebots. Durch die verantwortungsvolle Nutzung digitaler Medien/Technologien6 werden zusätzliche Zugänge zur Musik ermöglicht. Die Auseinandersetzung mit Musik fördert die Entwicklung der gesamten Persönlichkeit, leistet einen wertvollen Beitrag zu erfüllter und reflektierter Lebensgestaltung sowie zum gesellschaftlichen Zusammenleben11 und eröffnet Berufsperspektiven. Die Begegnung mit unterschiedlichen Erscheinungsformen von Musik und Musiktraditionen unterstützt die Entwicklung der eigenen Identität und befähigt zu offener und wertschätzender Haltung gegenüber kultureller Vielfalt. Die Einsicht, dass Musikausübung einen Spiegel der Gesellschaft darstellt, fördert nicht nur eine bewusste, aktive Teilhabe am musikalischen Leben, sondern leistet damit einen unverzichtbaren Beitrag zur gesellschaftlichen Mitgestaltung. Regelmäßige Auftritte im öffentlichen Raum, einschließlich der Teilnahme an Wettbewerben, erweitern und vertiefen den musikalischen Kompetenzerwerb. Konzert- und Musiktheaterbesuche sowie Kooperationen mit kulturellen Einrichtungen und außerschulischen Bildungspartnern1, 2 bereichern darüber hinaus das Lernen mit und durch Musik.
+Der Musikunterricht hat die Aufgabe, Schülerinnen und Schülern ästhetische und künstlerische Erfahrungsräume zu öffnen und sie in der Entwicklung ihres eigenen musikalischen Potenzials zu fördern. Ausgehend vom praktischen Musizieren und Gestalten im Klassenverband, dem instrumentalen und vokalen Musizieren im Ensemble werden musikalische Kenntnisse und Fertigkeiten erworben und systematisch weiterentwickelt. Wahrnehmungs- und Unterscheidungsfähigkeit1, 2 bilden die Grundlage für musikalisches Qualitätsbewusstsein bezüglich des eigenen musikalischen Tuns und einer kritischen Reflexion des Musikangebots. Durch die verantwortungsvolle Nutzung digitaler Medien/Technologien6 werden zusätzliche Zugänge zur Musik ermöglicht. Die Auseinandersetzung mit Musik fördert die Entwicklung der gesamten Persönlichkeit, leistet einen wertvollen Beitrag zu erfüllter und reflektierter Lebensgestaltung sowie zum gesellschaftlichen Zusammenleben11 und eröffnet Berufsperspektiven. Die Begegnung mit unterschiedlichen Erscheinungsformen von Musik und Musiktraditionen unterstützt die Entwicklung der eigenen Identität und befähigt zu offener und wertschätzender Haltung gegenüber kultureller Vielfalt. Die Einsicht, dass Musikausübung einen Spiegel der Gesellschaft darstellt, fördert nicht nur eine bewusste, aktive Teilhabe am musikalischen Leben, sondern leistet damit einen unverzichtbaren Beitrag zur gesellschaftlichen Mitgestaltung. Regelmäßige Auftritte im öffentlichen Raum, einschließlich der Teilnahme an Wettbewerben, erweitern und vertiefen den musikalischen Kompetenzerwerb. Konzert- und Musiktheaterbesuche sowie Kooperationen mit kulturellen Einrichtungen und außerschulischen Bildungspartnern1, 2 bereichern darüber hinaus das Lernen mit und durch Musik.
 
 ### Didaktische Grundsätze (1. bis 4. Klasse):
 
@@ -400,7 +810,7 @@ Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- un
 
 ### Zentrale fachliche Konzepte (1. bis 4. Klasse):
 
-Der Unterrichtsgegenstand Musik orientiert sich an den nachfolgenden vier zentralen fachlichen Konzepten, welche Produktion, Rezeption und Reflexion1, 2, 13 von Musik in ihren vielfältigen Erscheinungsformen prägen und zu musikalisch-ästhetischer Erfahrung führen. Sie sind untereinander vernetzt und dienen als Orientierung und Strukturierung, um eine umfassende Auseinandersetzung mit musikalischen und außermusikalischen Inhalten für Schülerinnen und Schüler und Lehrerinnen und Lehrer zu gewährleisten:
+Der Unterrichtsgegenstand Musik orientiert sich an den nachfolgenden vier zentralen fachlichen Konzepten, welche Produktion, Rezeption und Reflexion 1, 2, 13 von Musik in ihren vielfältigen Erscheinungsformen prägen und zu musikalisch-ästhetischer Erfahrung führen. Sie sind untereinander vernetzt und dienen als Orientierung und Strukturierung, um eine umfassende Auseinandersetzung mit musikalischen und außermusikalischen Inhalten für Schülerinnen und Schüler und Lehrerinnen und Lehrer zu gewährleisten:
 
 Das Konzept Klangsprache und Klangstruktur umfasst musikalische Parameter (Ton-/Klanghöhe, Ton-/Klangdauer, Klangstärke, Klangfarbe) als Bausteine und Gestaltungsmittel für die vielfältigen musikalischen Strukturen und Formen sowie deren Notation.
 
@@ -434,11 +844,11 @@ Kompetenzbereich Vokales und instrumentales Musizieren
 
 Die Schülerinnen und Schüler können
 
-- – die eigene Stimme als Instrument wahrnehmen sowie gestaltend und improvisatorisch einsetzen;10
+- – die eigene Stimme als Instrument wahrnehmen sowie gestaltend und improvisatorisch einsetzen.10
 
-- – Lieder ausdrucksvoll singen und gestalten sowie Liedtexte inhaltlich verstehen;10
+- – Lieder ausdrucksvoll singen und gestalten sowie Liedtexte inhaltlich verstehen.10
 
-- – mit Bodypercussion und Instrumenten improvisieren und Lieder begleiten;
+- – mit Bodypercussion und Instrumenten improvisieren und Lieder begleiten.
 
 - – grundlegende Elemente der Klangsprache erkennen, benennen und mit unterschiedlichen Notationsmöglichkeiten aufschreiben.
 
@@ -446,9 +856,9 @@ Kompetenzbereich Tanzen, Bewegen und Darstellen
 
 Die Schülerinnen und Schüler können
 
-- – Musik erfassen und Bewegungsabläufe in Zeit und Raum in entsprechender Körperhaltung erleben und bewusst steuern;
+- – Musik erfassen und Bewegungsabläufe in Zeit und Raum in entsprechender Körperhaltung erleben und bewusst steuern.
 
-- – freie und gebundene Bewegungen zur Musik ausführen und an Tanzspielen teilnehmen;
+- – freie und gebundene Bewegungen zur Musik ausführen und an Tanzspielen teilnehmen.
 
 - – Texte, Bilder und Stimmungen umsetzen und szenisch darstellen.
 
@@ -456,53 +866,53 @@ Kompetenzbereich Hören und Erfassen
 
 Die Schülerinnen und Schüler können
 
-- – mit gerichteter Aufmerksamkeit das eigene Singen und Musizieren sowie vielfältige andere akustische Erscheinungen hörend erfassen und beschreiben;
+- – mit gerichteter Aufmerksamkeit das eigene Singen und Musizieren sowie vielfältige andere akustische Erscheinungen hörend erfassen und beschreiben.
 
-- – ausgewählte Hörbeispiele unterschiedlichster Stilrichtungen und Kulturen hinsichtlich ihrer musikalischen Parameter erfassen und zunehmend mit Fachvokabular beschreiben;
+- – ausgewählte Hörbeispiele unterschiedlichster Stilrichtungen und Kulturen hinsichtlich ihrer musikalischen Parameter erfassen und zunehmend mit Fachvokabular beschreiben.
 
 - – Singstimmen hinsichtlich ihres Ausdrucks und Klangbildes unterscheiden und benennen sowie ausgewählte Instrumente visuell und akustisch erkennen und beschreiben.
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme
 
-- – spielerisches Experimentieren, Improvisieren, Reflektieren und Üben unter Berücksichtigung stimmbildnerischer Aspekte.10
+- – spielerisches Experimentieren, Improvisieren, Reflektieren und Üben unter Berücksichtigung stimmbildnerischer Aspekte10
 
 Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument
 
-- – Erscheinungsformen, Klangmaterialien wie Holz, Metall, Fell, Glas, Stein, Kunststoffe.11
+- – Erscheinungsformen, Klangmaterialien wie Holz, Metall, Fell, Glas, Stein, Kunststoffe11
 
 Von Alltagsbewegungen zur Performance
 
-- – freie und gebundene Bewegungen und Bewegungsmuster zur Musik, tänzerische Spiele.
+- – freie und gebundene Bewegungen und Bewegungsmuster zur Musik, tänzerische Spiele
 
 Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition
 
-- – musikalische Parameter in Bezug zu Vorgegebenem und Selbstgestaltetem und Grundbegriffe.
+- – musikalische Parameter in Bezug zu Vorgegebenem und Selbstgestaltetem und Grundbegriffe
 
 Von Puls/Metrum zu Takt und Rhythmus
 
-- – rhythmische Grundlagen und Bausteine in Bezug zu Vorgegebenem und Selbstgestaltetem.
+- – rhythmische Grundlagen und Bausteine in Bezug zu Vorgegebenem und Selbstgestaltetem
 
 Von Motiv und Thema zur musikalischen Form und Gattung
 
-- – Wiederholung, Veränderung und Kontrast als Gestaltungsprinzipien in Musik, Kunst und Alltag.
+- – Wiederholung, Veränderung und Kontrast als Gestaltungsprinzipien in Musik, Kunst und Alltag
 
 Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen
 
-- – musikalische Stimmungsbilder und Klanggeschichten.
+- – musikalische Stimmungsbilder und Klanggeschichten
 
 Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten
 
-- – Alltag und Berufsleben.1, 2
+- – Alltag und Berufsleben1, 2
 
 Musik zwischen Vertrautem und Neuem
 
-- – Geräusch- und Klangwelten, Aufnahmetechniken.
+- – Geräusch- und Klangwelten, Aufnahmetechniken
 
 Musikhören vom Handwerk zur Kunst
 
-- – rhythmische und melodische Strukturen, emotionale Bezüge.
+- – rhythmische und melodische Strukturen, emotionale Bezüge
 
 2. Klasse:
 
@@ -510,9 +920,9 @@ Kompetenzbereich Vokales und instrumentales Musizieren
 
 Die Schülerinnen und Schüler können
 
-- – stimmtechnische Grundlagen (Lockerung, Haltung, Atmung, Ansatz, Artikulation) anwenden und kennen ihren Tonumfang;
+- – stimmtechnische Grundlagen (Lockerung, Haltung, Atmung, Ansatz, Artikulation) anwenden und kennen ihren Tonumfang.
 
-- – eine Auswahl von regionalen (Österreich und Nachbarländer), internationalen und anlassbezogenen Liedern singen – auch auswendig und mehrstimmig;
+- – eine Auswahl von regionalen (Österreich und Nachbarländer), internationalen und anlassbezogenen Liedern singen – auch auswendig und mehrstimmig.
 
 - – Melodieverlauf, Rhythmus, Dynamik, Tempo und Artikulation in der Notation erfassen und umsetzen.
 
@@ -520,9 +930,9 @@ Kompetenzbereich Tanzen, Bewegen und Darstellen
 
 Die Schülerinnen und Schüler können
 
-- – sich nach Puls/Metrum, Takt, Rhythmus, Dynamik und Form unter Berücksichtigung von gestischer und mimischer Gestaltung bewegen;
+- – sich nach Puls/Metrum, Takt, Rhythmus, Dynamik und Form unter Berücksichtigung von gestischer und mimischer Gestaltung bewegen.
 
-- – einfache Tänze und Bewegungseinheiten ausführen sowie selbst und im Team erfinden;
+- – einfache Tänze und Bewegungseinheiten ausführen sowie selbst und im Team erfinden.
 
 - – musikalische Spielszenen zu Texten, Bildern und Stimmungen mit verschiedenen künstlerischen Ausdrucksmitteln gestalten.
 
@@ -530,47 +940,47 @@ Kompetenzbereich Hören und Erfassen
 
 Die Schülerinnen und Schüler können
 
-- – mit gerichteter Aufmerksamkeit rhythmische, melodische und harmonische Strukturen erfassen und beschreiben;
+- – mit gerichteter Aufmerksamkeit rhythmische, melodische und harmonische Strukturen erfassen und beschreiben.
 
-- – ausgewählte Hörbeispiele unterschiedlicher Stilrichtungen und Kulturen hinsichtlich ihrer Gestaltungselemente und Formverläufe erfassen und mit Fachvokabular beschreiben;
+- – ausgewählte Hörbeispiele unterschiedlicher Stilrichtungen und Kulturen hinsichtlich ihrer Gestaltungselemente und Formverläufe erfassen und mit Fachvokabular beschreiben.
 
-- – Gehörtes in verschiedenen Notationsformen schriftlich festhalten;
+- – Gehörtes in verschiedenen Notationsformen schriftlich festhalten.
 
 - – Stimmgattungen hörend unterscheiden und benennen sowie die Bau- und Spielweise von Instrumenten beschreiben.
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme
 
-- – Lockerung, Haltung, Atmung, Ansatz, Artikulation.10
+- – Lockerung, Haltung, Atmung, Ansatz, Artikulation10
 
 Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument
 
-- – Klangerzeugung und Klanggestaltung mit Hilfe von Saiten, Röhren, Fellen, Platten, Stäben, Tasten, Pedalen.6
+- – Klangerzeugung und Klanggestaltung mit Hilfe von Saiten, Röhren, Fellen, Platten, Stäben, Tasten, Pedalen6
 
 Von Alltagsbewegungen zur Performance
 
-- – gestisches und mimisches Gestalten, Bewegungsimprovisationen allein und im Dialog, einfache Tänze.
+- – gestisches und mimisches Gestalten, Bewegungsimprovisationen allein und im Dialog, einfache Tänze
 
 Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition
 
-- – Tonsysteme, Intervalle und Akkorde in Bezug zu Vorgegebenem und Selbstgestaltetem.
+- – Tonsysteme, Intervalle und Akkorde in Bezug zu Vorgegebenem und Selbstgestaltetem
 
 Von Puls/Metrum zu Takt und Rhythmus
 
-- – Vertiefung der rhythmischen Grundlagen und Erweiterung um Besonderheiten in Takt und Rhythmus.
+- – Vertiefung der rhythmischen Grundlagen und Erweiterung um Besonderheiten in Takt und Rhythmus
 
 Von Motiv und Thema zur musikalischen Form und Gattung
 
-- – äußere Gestalt und innere Struktur von ausgewählten Liedern und Instrumentalstücken.
+- – äußere Gestalt und innere Struktur von ausgewählten Liedern und Instrumentalstücken
 
 Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen
 
-- – Improvisationen und klangkompositorische Gestaltungen mit Bodypercussion, Stimme, Instrumenten.
+- – Improvisationen und klangkompositorische Gestaltungen mit Bodypercussion, Stimme, Instrumenten
 
 Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten
 
-- – Kunstkonsum und Medienrummel.1, 2, 13
+- – Kunstkonsum und Medienrummel1, 2, 13
 
 Musik zwischen Vertrautem und Neuem
 
@@ -586,13 +996,13 @@ Kompetenzbereich Vokales und instrumentales Musizieren
 
 Die Schülerinnen und Schüler können
 
-- – außermusikalische Inhalte (ua. Texte, Bilder, Stimmungen) mit Stimme und Instrumenten improvisatorisch gestalten;10
+- – außermusikalische Inhalte (ua. Texte, Bilder, Stimmungen) mit Stimme und Instrumenten improvisatorisch gestalten.10
 
-- – unter Berücksichtigung stimmlicher Entwicklungen (insbesondere der Mutation) Lieder unterschiedlicher Stile singen und interpretieren sowie Liedtexte kritisch hinterfragen, reflektieren und ihren Kontext erkennen;7
+- – unter Berücksichtigung stimmlicher Entwicklungen (insbesondere der Mutation) Lieder unterschiedlicher Stile singen und interpretieren sowie Liedtexte kritisch hinterfragen, reflektieren und ihren Kontext erkennen.7
 
 - – mit Instrumenten Stücke unterschiedlicher Stile, Arrangements und Liedbegleitungen umsetzen;
 
-- – zum Musizieren anleiten und einfache Dirigiertechniken ausführen;
+- – zum Musizieren anleiten und einfache Dirigiertechniken ausführen.
 
 - – mit rhythmischen, melodischen und harmonischen Strukturen und komplexeren musikalischen Formverläufen umgehen und diese im Singen und Musizieren erfahren.
 
@@ -600,7 +1010,7 @@ Kompetenzbereich Tanzen, Bewegen und Darstellen
 
 Die Schülerinnen und Schüler können
 
-- – vorgegebene und erfundene Schritt- und Bewegungsabfolgen in unterschiedlichen Aufstellungsformen umsetzen und Tänze verschiedener Länder, Kulturen und Stilrichtungen ausführen sowie Choreografien selbst gestalten;
+- – vorgegebene und erfundene Schritt- und Bewegungsabfolgen in unterschiedlichen Aufstellungsformen umsetzen und Tänze verschiedener Länder, Kulturen und Stilrichtungen ausführen sowie Choreografien selbst gestalten.
 
 - – Stimmungen, Geschichten und Handlungen in unterschiedlichen künstlerischen Darstellungsformen umsetzen und unter Einbeziehung von Ausdrucksmitteln aus den Bereichen Bewegung, Tanz, Musik und darstellendes Spiel entwickeln und szenisch interpretieren.
 
@@ -608,53 +1018,53 @@ Kompetenzbereich Hören und Erfassen
 
 Die Schülerinnen und Schüler können
 
-- – mit gerichteter Aufmerksamkeit komplexere Klangstrukturen erfassen und beschreiben sowie über eigene Musikproduktionen und damit verbundene Lernerfahrungen reflektieren;
+- – mit gerichteter Aufmerksamkeit komplexere Klangstrukturen erfassen und beschreiben sowie über eigene Musikproduktionen und damit verbundene Lernerfahrungen reflektieren.
 
-- – ausgewählte Hörbeispiele unterschiedlicher Stilrichtungen und Kulturen in verschiedenen Interpretationen hinsichtlich ihrer Wirkung und Funktion erfassen und mit Fachvokabular beschreiben;
+- – ausgewählte Hörbeispiele unterschiedlicher Stilrichtungen und Kulturen in verschiedenen Interpretationen hinsichtlich ihrer Wirkung und Funktion erfassen und mit Fachvokabular beschreiben.
 
 - – Klang und Funktion von menschlichen Stimmen und Instrumenten in unterschiedlichen Besetzungen im Kontext musikalischer Werke erfassen und beschreiben.
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme
 
-- – Entwicklungsprozesse in den verschiedenen Lebensaltern; stilgerechter Einsatz und Wirkung der Stimme.10
+- – Entwicklungsprozesse in den verschiedenen Lebensaltern; stilgerechter Einsatz und Wirkung der Stimme10
 
 Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument
 
-- – Klangkörper und Besetzungsformen in verschiedenen Musikstilen.
+- – Klangkörper und Besetzungsformen in verschiedenen Musikstilen
 
 Von Alltagsbewegungen zur Performance
 
-- – komplexere Schritt- und Bewegungsabfolgen (vorgegeben und erfunden) in unterschiedlichen Aufstellungsformen.
+- – komplexere Schritt- und Bewegungsabfolgen (vorgegeben und erfunden) in unterschiedlichen Aufstellungsformen
 
 Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition
 
-- – Tonsysteme, Intervalle und Akkorde in Bezug zu verschiedenen Stilrichtungen und eigenen Arrangements und Kompositionen.
+- – Tonsysteme, Intervalle und Akkorde in Bezug zu verschiedenen Stilrichtungen und eigenen Arrangements und Kompositionen
 
 Von Puls/Metrum zu Takt und Rhythmus
 
-- – rhythmische Strukturen in ausgewählten Musikstücken.
+- – rhythmische Strukturen in ausgewählten Musikstücken
 
 Von Motiv und Thema zur musikalischen Form und Gattung
 
-- – äußere Gestalt und innere Struktur von ausgewählten musikalischen Großformen.
+- – äußere Gestalt und innere Struktur von ausgewählten musikalischen Großformen
 
 Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen
 
-- – Soundscape-Gestaltungen, Soundcollagen zu Filmszenen6, Mediengestaltung (Jingles, Podcasts, Hörspiele und Filmvertonungen) und Urheberrecht.
+- – Soundscape-Gestaltungen, Soundcollagen zu Filmszenen6, Mediengestaltung (Jingles, Podcasts, Hörspiele und Filmvertonungen) und Urheberrecht
 
 Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten
 
-- – von der historischen Aufführungspraxis bis zu heutiger Live-Performance und Musikproduktion.1, 2, 6
+- – von der historischen Aufführungspraxis bis zu heutiger Live-Performance und Musikproduktion1, 2, 6
 
 Musik zwischen Vertrautem und Neuem
 
-- – gegenseitige Beeinflussung unterschiedlicher Musikrichtungen und Musiktraditionen.
+- – gegenseitige Beeinflussung unterschiedlicher Musikrichtungen und Musiktraditionen
 
 Musikhören vom Handwerk zur Kunst
 
-- – Interpretationsvergleiche und ästhetisches Empfinden.
+- – Interpretationsvergleiche und ästhetisches Empfinden
 
 4. Klasse:
 
@@ -662,11 +1072,11 @@ Kompetenzbereich Vokales und instrumentales Musizieren
 
 Die Schülerinnen und Schüler können
 
-- – Vokalwerke unterschiedlicher Stile und Kulturen mehrstimmig a cappella und mit Begleitung singen und zur Aufführungsreife bringen;
+- – Vokalwerke unterschiedlicher Stile und Kulturen mehrstimmig a cappella und mit Begleitung singen und zur Aufführungsreife bringen.
 
-- – mit Stimme und Instrumenten Szenen und Performances künstlerisch gestalten und mit unterschiedlichen Notationsformen und Aufnahmetechniken festhalten;6
+- – mit Stimme und Instrumenten Szenen und Performances künstlerisch gestalten und mit unterschiedlichen Notationsformen und Aufnahmetechniken festhalten.6
 
-- – im Umgang mit Medien/Technologien musikalisch-künstlerische Gestaltungsfähigkeit zeigen und die Klang- und Ausdrucksmöglichkeiten von Stimme und Instrumenten erweitern;
+- – im Umgang mit Medien/Technologien musikalisch-künstlerische Gestaltungsfähigkeit zeigen und die Klang- und Ausdrucksmöglichkeiten von Stimme und Instrumenten erweitern.
 
 - – außermusikalische Inhalte unter Einbeziehung musikalischer und anderer künstlerischer Ausdrucksmittel gestalten und präsentieren.
 
@@ -674,7 +1084,7 @@ Kompetenzbereich Tanzen, Bewegen und Darstellen
 
 Die Schülerinnen und Schüler können
 
-- – historische und moderne Tänze/Choreografien ausführen sowie Choreografien selbst und im Team erfinden, gestalten und zur Aufführungsreife bringen;1, 2
+- – historische und moderne Tänze/Choreografien ausführen sowie Choreografien selbst und im Team erfinden, gestalten und zur Aufführungsreife bringen.1, 2
 
 - – eigene Spielszenen mit außermusikalischen und musikalischen Inhalten unter Einbeziehung verschiedener künstlerischer Ausdrucksmittel planen, gestalten und präsentieren sowie die selbst gestaltete Szene hinsichtlich zuvor festgelegter Beobachtungskriterien (ua. mimische Gestaltung) beschreiben und die Ergebnisse vergleichen.
 
@@ -684,53 +1094,53 @@ Die Schülerinnen und Schüler können
 
 - – Tonsysteme in ihren linearen und vertikalen Ausrichtungen erkennen, benennen und notieren.
 
-- – sich in Partituren orientieren;
+- – sich in Partituren orientieren.
 
-- – Hörbeispiele unterschiedlichster Stilrichtungen und Kulturen hinsichtlich ihrer kulturhistorischen Bedeutung erfassen5 und mit innovativen Entwicklungen ihrer Zeit in Beziehung setzen;
+- – Hörbeispiele unterschiedlichster Stilrichtungen und Kulturen hinsichtlich ihrer kulturhistorischen Bedeutung erfassen5 und mit innovativen Entwicklungen ihrer Zeit in Beziehung setzen.
 
 - – ausgehend von der eigenen musikalischen Ausbildung das öffentliche Musikangebot wahrnehmen, kritisch reflektieren und sowohl kognitive, emotionale als auch soziale Bezüge zur Musik herstellen.6
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Stimmtechnische Grundlagen – von der Sprechstimme bis zur ausgebildeten Singstimme
 
-- – Vokaltraditionen im Kontext.1, 2, 10
+- – Vokaltraditionen im Kontext1, 2, 10
 
 Vom einfachen Klangwerkzeug zum hochentwickelten Musikinstrument
 
-- – elektrifizierte, digitale, virtuelle Instrumente, Aufzeichnungs- und Wiedergabetechnologien.6
+- – elektrifizierte, digitale, virtuelle Instrumente, Aufzeichnungs- und Wiedergabetechnologien6
 
 Von Alltagsbewegungen zur Performance
 
-- – Tanz- und Bewegungsformen in Vergangenheit und Gegenwart.
+- – Tanz- und Bewegungsformen in Vergangenheit und Gegenwart
 
 Musikalische Grundlagen – von der einzelnen Note zur komplexen Komposition
 
-- – Tonsysteme, Intervalle und Akkorde in vielfältigen Notationsformen und eigenen Arrangements und Kompositionen.
+- – Tonsysteme, Intervalle und Akkorde in vielfältigen Notationsformen und eigenen Arrangements und Kompositionen
 
 Von Puls/Metrum zu Takt und Rhythmus
 
-- – rhythmische Strukturen in Klassik, Pop, Jazz und Weltmusik und im Vergleich zueinander.
+- – rhythmische Strukturen in Klassik, Pop, Jazz und Weltmusik und im Vergleich zueinander
 
 Von Motiv und Thema zur musikalischen Form und Gattung
 
-- – formale Strukturen in Klassik, Pop, Jazz und Weltmusik und im Vergleich zueinander.
+- – formale Strukturen in Klassik, Pop, Jazz und Weltmusik und im Vergleich zueinander
 
 Von einfachen Improvisationselementen zur Gestaltung musikalischer Szenen
 
-- – Musik und Musiktheater auf der Bühne.1, 2, 6, 7
+- – Musik und Musiktheater auf der Bühne1, 2, 6, 7
 
 Lebensblitzlichter berühmter Musikerinnen und Musiker zwischen Geschichte und Geschichten
 
-- – gesellschaftliche und politische Herausforderungen, Einflüsse und Zusammenhänge.1, 2, 7
+- – gesellschaftliche und politische Herausforderungen, Einflüsse und Zusammenhänge1, 2, 7
 
 Musik zwischen Vertrautem und Neuem
 
-- – Musikgeschmack und Toleranz.5
+- – Musikgeschmack und Toleranz5
 
 Musikhören vom Handwerk zur Kunst
 
-- – Stilmerkmale und Tonsymbolik auch in Wechselbeziehung von Gehörtem und Gelesenem.
+- – Stilmerkmale und Tonsymbolik auch in Wechselbeziehung von Gehörtem und Gelesenem
 
 | 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
 
@@ -782,7 +1192,7 @@ Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der mus
 
 - – Hausübungen dienen der Festigung der im Unterricht erworbenen Kompetenzen;
 
-- – Die Anzahl und der Zeitrahmen für Schularbeiten sind dem Abschnitt „Schularbeiten“ des fünften Teiles der Anlage A zu entnehmen.
+- – In der 5. und 6. Klasse können Schularbeiten durchgeführt werden. In der 7. und 8. Klasse sind Schularbeiten verpflichtend durchzuführen. Anzahl und Umfang richten sich nach dem Abschnitt „Schularbeiten“ des fünften Teils der Anlage A.
 
 ### Kompetenzmodell
 
@@ -884,7 +1294,7 @@ Thematischer Bezugsrahmen
 
 Musikpraxis aus dem Bereich „Das Populäre in der Musik im Wandel der Zeit, Funktion von Musik“
 
-a) Vokales und instrumentales Gestalten
+- a) Vokales und instrumentales Gestalten
 
 - – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen;
 
@@ -894,7 +1304,7 @@ a) Vokales und instrumentales Gestalten
 
 - – mit Stimme und/oder Instrument auf elementarer Ebene improvisieren.
 
-b) Hören, erfassen, lesen und notieren
+- b) Hören, erfassen, lesen und notieren
 
 - – einfache melodische und harmonische Strukturen erkennen und anwenden;
 
@@ -946,7 +1356,7 @@ Thematischer Bezugsrahmen
 
 Musikpraxis aus dem Bereich „Unterschiedliche Erscheinungsformen von Vokalmusik“
 
-a) Vokales und instrumentales Gestalten
+- a) Vokales und instrumentales Gestalten
 
 - – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen;
 
@@ -956,7 +1366,7 @@ a) Vokales und instrumentales Gestalten
 
 - – mit Stimme und/oder Instrument mit erweiterten musikalischen Mitteln improvisieren.
 
-b) Hören, erfassen, lesen und notieren
+- b) Hören, erfassen, lesen und notieren
 
 - – melodische und harmonische Strukturen erkennen und anwenden;
 
@@ -996,7 +1406,7 @@ Thematischer Bezugsrahmen
 
 Musikpraxis aus dem Bereich „Unterschiedliche Erscheinungsformen von Instrumentalmusik“
 
-a) Vokales und instrumentales Gestalten
+- a) Vokales und instrumentales Gestalten
 
 - – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen;
 
@@ -1006,7 +1416,7 @@ a) Vokales und instrumentales Gestalten
 
 - – mit Stimme und/oder Instrument mit erweiterten musikalischen Mitteln improvisieren.
 
-b) Hören, erfassen, lesen und notieren
+- b) Hören, erfassen, lesen und notieren
 
 - – melodische und harmonische Strukturen erkennen und anwenden;
 
@@ -1052,7 +1462,7 @@ Thematischer Bezugsrahmen
 
 Musikpraxis aus dem Bereich „Regionale, nationale und internationale Ausprägungen der Musik“
 
-a) Vokales und instrumentales Gestalten
+- a) Vokales und instrumentales Gestalten
 
 - – ein anspruchsvolleres Repertoire melodisch und rhythmisch richtig sowie textsicher singen;
 
@@ -1062,7 +1472,7 @@ a) Vokales und instrumentales Gestalten
 
 - – Klassenensembles leiten.
 
-b) Hören, erfassen, lesen und notieren
+- b) Hören, erfassen, lesen und notieren
 
 - – melodische und harmonische Strukturen erkennen und anwenden;
 
@@ -1108,7 +1518,7 @@ Thematischer Bezugsrahmen
 
 Musikpraxis aus dem Bereich „Wirkung und Effekt“
 
-a) Vokales und instrumentales Gestalten
+- a) Vokales und instrumentales Gestalten
 
 - – ein Repertoire mit gesteigerten Anforderungen melodisch und rhythmisch richtig sowie textsicher singen;
 
@@ -1118,7 +1528,7 @@ a) Vokales und instrumentales Gestalten
 
 - – Klassenensembles leiten.
 
-b) Hören, erfassen, lesen und notieren
+- b) Hören, erfassen, lesen und notieren
 
 - – melodische und harmonische Strukturen erkennen und anwenden;
 
@@ -1164,7 +1574,7 @@ Thematischer Bezugsrahmen
 
 Musikpraxis aus dem Bereich „Musik und Gesellschaft“
 
-a) Vokales und instrumentales Gestalten
+- a) Vokales und instrumentales Gestalten
 
 - – ein stilistisch vielfältiges Repertoire melodisch und rhythmisch richtig sowie textsicher und stilgerecht singen;
 
@@ -1172,7 +1582,7 @@ a) Vokales und instrumentales Gestalten
 
 - – Klassenensembles leiten.
 
-b) Hören, erfassen, lesen und notieren
+- b) Hören, erfassen, lesen und notieren
 
 - – komplexe melodische und harmonische Strukturen erkennen und anwenden;
 
@@ -1214,13 +1624,13 @@ Thematischer Bezugsrahmen
 
 Musikpraxis aus dem Bereich „Erweiterung, Vertiefung, persönliche Schwerpunkte“
 
-a) Vokales und instrumentales Gestalten
+- a) Vokales und instrumentales Gestalten
 
 - – ein stilistisch vielfältiges Repertoire melodisch und rhythmisch richtig sowie textsicher und stilgerecht singen;
 
 - – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen.
 
-b) Hören, erfassen, lesen und notieren
+- b) Hören, erfassen, lesen und notieren
 
 - – komplexe melodische und harmonische Strukturen erkennen und anwenden.
 
@@ -1242,7 +1652,1175 @@ Exemplarische Inhalte
 
 - – Themenzentrierte Querschnitte.
 
+### CHOR
+
+### Unterstufe
+
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
+
+Ziele des Unterrichts sind die Erschließung der eigenen Stimme und deren Gebrauch als Mittel gemeinsamer musikalischer Äußerung, das Kennenlernen von Chorliteratur als Weg zum besseren Musikverständnis und die Förderung von musikalischen Gemeinschaftserlebnissen. Dabei sollen den Schülerinnen und Schülern vielfältige Möglichkeiten praktischen Musizierens im Chor- und Ensemblegesang eröffnet werden, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen1. Schülerinnen und Schüler sollen befähigt werden, auf die Gesundheit ihrer Stimme zu achten3, selbständig Chorstimmen zu erarbeiten und in vielfältigen Chorformationen mitzuwirken.
+
+### Didaktische Grundsätze (1. bis 4. Klasse):
+
+Ziel einer umfassenden Ausbildung im Unterrichtsgegenstand Chor ist einerseits der Erwerb gesanglicher und interpretatorischer Fähigkeiten und Fertigkeiten und andererseits die Entwicklung differenzierter musikalischer Ausdrucksfähigkeit in Verbindung mit Reflexionsvermögen, Selbstständigkeit und Kreativität. Chorsingen fördert durch die Beschäftigung mit der menschlichen Stimme als elementarem und ureigenem Klangwerkzeug des Menschen zudem die Persönlichkeitsentwicklung und stärkt Selbstwert und Identität.
+
+Bei der Auswahl der Chorliteratur ist auf Stilvielfalt zu achten und der Interessensbereich der Schülerinnen und Schüler mit einzubeziehen. Dabei ist besonderes Augenmerk auf den verantwortungsvollen Umgang mit der Kinder- und Jugendstimme zu legen.
+
+Textverständnis ist als Grundlage für die musikalische Interpretation zu sehen10. Chorsätze sind nach den jeweiligen schulischen Gegebenheiten auszuwählen und einzurichten. Besonders interessierten und begabten Schülerinnen und Schülern können solistische Aufgaben nach ihren jeweiligen technischen Fähigkeiten ermöglicht werden.
+
+Vielfältige Auftritte des Chores bei verschiedenen Anlässen und Wettbewerben sowie gegebenenfalls die Einbindung des Chores in musikdramatische Produktionen sind vorzusehen. Die Mitwirkung am regionalen Musikleben, Begegnungen mit Kunstschaffenden, die Zusammenarbeit mit Kulturinstitutionen, Konzertbesuche, Exkursionen sowie Chor-Projekttage und -wochen bereichern und ergänzen die Unterrichtsarbeit.2, 13
+
+Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Gesundheitsförderung3, Interkulturelle Bildung5, Sprachliche Bildung und Lesen10, Wirtschafts-, Finanz- und Verbraucher/innenbildung13
+
+### Zentrale fachliche Konzepte (1. bis 4. Klasse):
+
+Der Unterrichtsgegenstand Chor orientiert sich an den nachfolgenden drei zentralen fachlichen Konzepten, welche Produktion, Rezeption und Reflexion1, 2, 13 von Chormusik in ihren vielfältigen Erscheinungsformen prägen und das gemeinsame Singen charakterisieren. Sie sind untereinander vernetzt und dienen als Orientierung und Strukturierung, um eine umfassende Auseinandersetzung mit Chormusik für Schülerinnen und Schüler sowie Lehrerinnen und Lehrer zu gewährleisten:
+
+Singen in Gemeinschaft
+
+Schulchöre sind Gruppen von Schülerinnen und Schülern mit gemeinsamen musikalischen Interessen und Zielen, die mittels musikalischer Betätigung intensive Gemeinschaftserlebnisse ermöglichen. Gegenseitige Rücksichtnahme und Engagement für die Gruppe dienen dem sozialen Lernen.1
+
+Stimmliche und interpretatorische Qualität
+
+Die Erarbeitung einer hohen Qualität des Einsatzes der Stimme ist ein wesentlicher Aspekt des Unterrichtsgegenstandes Chor. Der physiologisch richtige und gesundheitsfördernde Einsatz der Stimme und das Wissen um Stimmtechnik unterstützen die Schülerinnen und Schüler auf einem gesundheitsbewussten Lebensweg3 und bereiten sie auf ihr Berufsleben vor1. Das Streben nach stilistisch adäquater Interpretation erweitert den musikalischen Horizont der Schülerinnen und Schüler.
+
+Ausbildung eines vielfältigen Repertoires
+
+Chorliteratur bildet unterschiedliche musikalische Stile und musikgeschichtliche Epochen ab5. Durch die intensive Beschäftigung mit ausgewählten Werken wird eine Vertiefung der musikalischen Bildung erreicht.
+
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
+
+Im Zentrum des Unterrichtsgegenstandes Chor steht das künstlerische Handeln im Kontext. Das vokale Musizieren umfasst die drei Kompetenzbereiche 1. Singen, Interpretieren und Gestalten, 2. Stimmliche Grundlagen sowie 3. Hören und Erfassen.
+
+Die für den Unterrichtsgegenstand Chor relevanten Kompetenzen werden in Verbindung mit der gesungenen Literatur erarbeitet und ständig weiterentwickelt.
+
+Singen, Interpretieren und Gestalten
+
+Der Kompetenzbereich Singen, Interpretieren und Gestalten umfasst Körperwahrnehmung, Atmung, Stimmeinsatz, Registerausgleich, Intonation sowie die Umsetzung und das Verständnis von Notentexten in Verbindung mit vielfältigen klanglichen und performativen Ausdrucksmöglichkeiten. Ziele sind ein physiologisch richtiger Stimmeinsatz3 und eine qualitätsvolle künstlerische Produktion.
+
+Stimmliche Grundlagen
+
+Der Kompetenzbereich Stimmliche Grundlagen umfasst Kenntnisse über die Physiologie der Stimme, die Entwicklung der Stimme, den effizienten und ökonomischen Stimmeinsatz3, Besonderheiten des chorischen Singens und verschiedene Gesangsstile.
+
+Hören und Erfassen
+
+Der Kompetenzbereich Hören und Erfassen umfasst die Begegnung mit und die Kenntnis von vielfältiger Chorliteratur. Dabei soll die Fähigkeit zum Erfassen formaler und harmonischer Strukturen geschult werden.
+
+### Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):
+
+1. Klasse:
+
+Kompetenzbereich Singen, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – einstimmige Lieder intonationsrichtig, rhythmisch exakt und ausdrucksvoll singen.
+
+- – bei einfachen Kanons die Stimme halten.
+
+- – einfache Bewegungsgestaltungen zu Liedern erfinden.
+
+Kompetenzbereich Stimmliche Grundlagen
+
+Die Schülerinnen und Schüler können
+
+- – einfache Warm-ups für den Körper durchführen.
+
+- – Übungen zu Zwerchfellatmung und Atemreflex durchführen.
+
+- – den Atmungsapparat beschreiben.
+
+Kompetenzbereich Hören und erfassen
+
+Die Schülerinnen und Schüler können
+
+- – beim Singen aufeinander hören und auf musikalische Zeichengebung reagieren.
+
+- – den Aufbau einfacher Lieder beschreiben.
+
+- – das Tongeschlecht einfacher Lieder erkennen.
+
+Anwendungsbereiche
+
+Die Anwendungsbereiche verweisen auf typische fachspezifische Themenfelder. Sie sind inhaltlich mit den zentralen fachlichen Konzepten und Kompetenzbereichen vernetzt, unterstützen den Kompetenzerwerb und sind verbindlich zu behandeln.
+
+- – Entwicklung eines Liedrepertoires
+
+- – einfache Kanons
+
+- – Warm-ups für den Körper und Bewegungsgestaltungen
+
+- – Der Atmungsapparat und seine Funktionen
+
+- – Elementare Zeichengebung
+
+- – Abgrenzung von Teilen von Liedern
+
+- – Hörübungen zu den Tongeschlechtern Dur und Moll
+
+2. Klasse:
+
+Kompetenzbereich Singen, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – zweistimmige Lieder intonationsrichtig, rhythmisch exakt und ausdrucksvoll singen.
+
+- – bei Kanons die Stimmen halten.
+
+- – rhythmische Gestaltungen von Texten erfinden.
+
+- – Abschnitte von Chorstimmen mit sehr einfachen Strukturen (zB Tonleiterausschnitten) selbständig erarbeiten. 10
+
+Kompetenzbereich Stimmliche Grundlagen
+
+Die Schülerinnen und Schüler können
+
+- – Warm-ups für die Stimme anwenden.
+
+- – Vokalbildungs- und Artikulationsübungen durchführen.
+
+- – den Stimmapparat beschreiben.
+
+Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – einfache Koordinationsaufgaben in der Stimmgruppe übernehmen.
+
+- – Formelemente in einfachen Liedern erkennen.
+
+Anwendungsbereiche
+
+- – Weiterentwicklung des Liedrepertoires
+
+- – Kanons
+
+- – Kreative Gestaltung von Texten
+
+- – Der Stimmapparat und seine Funktionen, Warm-ups für die Stimme
+
+- – Elementare Ensembleleitung
+
+- – Formelemente (Motiv, Phrase, Thema)
+
+3. Klasse:
+
+Kompetenzbereich Singen, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – mehrstimmige Lieder intonationsrichtig, rhythmisch exakt und ausdrucksvoll singen.
+
+- – verschiedene Möglichkeiten der Interpretation und Präsentation ausprobieren.
+
+- – Abschnitte von Chorstimmen mit einfachen Strukturen (zB Dreiklangszerlegungen) selbständig erarbeiten.10
+
+Kompetenzbereich Stimmliche Grundlagen
+
+Die Schülerinnen und Schüler können
+
+- – chorische Lockerungsübungen und Resonanzübungen durchführen.
+
+- – wesentliche Aspekte der Stimmhygiene beschreiben.3
+
+- – die Auswirkungen des bewussten Körpereinsatzes auf die Stimme erkennen.
+
+Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – Merkmale von Interpretationen erkennen und unterscheiden.
+
+- – einfache harmonische Abläufe erkennen.
+
+- – homophone und polyphone Satzweise unterscheiden.
+
+Anwendungsbereiche
+
+- – Weiterentwicklung des Liedrepertoires
+
+- – Interpretation und Präsentation
+
+- – Stimmhygiene3
+
+- – Einfache harmonische Strukturen
+
+- – Homophonie und Polyphonie
+
+4. Klasse:
+
+Kompetenzbereich Singen, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – Chor- und Ensembleliteratur aus verschiedenen Epochen und Stilrichtungen auch unter Einbeziehung von Instrumenten singen.
+
+- – Gestaltungsaufgaben in Bezug auf Text und Bewegung lösen.
+
+- – Abschnitte von Chorstimmen selbständig erarbeiten und einfache Chorsätze vom Blatt singen.10
+
+Kompetenzbereich Stimmliche Grundlagen
+
+Die Schülerinnen und Schüler können
+
+- – Übungen zum Registerausgleich durchführen.
+
+- – den Vorgang der stimmlichen Mutation beschreiben.3
+
+- – eine aktive Körperhaltung für das Singen bewusst einsetzen und reflektieren.
+
+Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – stilistische Merkmale wichtiger Chorstücke erkennen.
+
+- – formale und harmonische Strukturen von Chorstücken erkennen.
+
+Anwendungsbereiche
+
+- – Erweiterung des Repertoires
+
+- – Mutation
+
+- – Einfache Stilkunde
+
+- – Formale und harmonische Strukturen in Chorwerken
+
+| 1Bildungs-, Berufs- und Lebensorientierung | 2 Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
+
+### Oberstufe
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Singen im Chor ist Teil individueller Lebensgestaltung und ermöglicht vielfältige soziale sowie persönliche musikalische Erfahrungen. Die Vermittlung von Freude und Begeisterung für das gemeinschaftliche Singen, die künstlerische Auseinandersetzung mit Musik und gegenseitige Wertschätzung sind essentiell für den Unterrichtsgegenstand Chor.
+
+Wesentliche Ziele des Chorunterrichts sind Erwerb und Festigung von Kompetenzen in folgenden Bereichen: Singen, Interpretieren und Gestalten; Stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren. Diese werden anhand der von der Lehrkraft ausgewählten Chorliteratur erreicht.
+
+### Beiträge zu den Bildungsbereichen
+
+Mensch und Gesellschaft
+
+Der Unterrichtsgegenstand Chor soll das Erkennen der vielfältigen Aspekte von Musik in verschiedenen Lebensbereichen ermöglichen. Er soll Einblick in die Bereiche öffentliches Kulturleben, Chorwesen, Musik als Wirtschaftsfaktor, Freizeit, Konsum und Unterhaltung sowie neue Medien vermitteln. Dadurch soll ein wesentlicher Beitrag zur Entwicklung eines Kulturverständnisses geleistet werden, das von Toleranz und Kritikfähigkeit geprägt ist.
+
+Natur und Technik
+
+Im Chorunterricht soll das Verständnis für Klang und Funktionsweise der Stimme sowie für neue Medien gefördert werden.
+
+Gesundheit und Bewegung
+
+Die Schülerinnen und Schüler sollen Chorsingen als persönliche Bereicherung erfahren. Die Beschäftigung damit trägt zu einer Steigerung kognitiver Fähigkeiten bei und fördert die psychische Gesundheit. Die Anwendung stimmtechnischer Grundlagen sowie bewusstes Hörverhalten tragen zu einer gesunden Lebensführung bei.
+
+Kreativität und Gestaltung
+
+Der Unterrichtsgegenstand Chor soll die Entwicklung von Fantasie und Kreativität sowie die Entwicklung eines Bewusstseins für künstlerisches Gestalten fördern. Die dabei gewonnenen Erfahrungen sollen den Prozess musikalischer Bildung und Identitätsfindung unterstützen.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Ziel des Unterrichtsgegenstandes Chor ist einerseits der Erwerb sängerischer Fähigkeiten und Fertigkeiten im Chor- und Ensemblegesang sowie musikkundlichen Wissens und andererseits die Entwicklung differenzierter musikalischer Ausdrucksfähigkeit in Verbindung mit Reflexionsvermögen, Selbstständigkeit und Kreativität. Das Singen fördert zudem die Persönlichkeitsentwicklung und stärkt Selbstwert und Identität.
+
+Selbstdisziplin und Konzentration sind Voraussetzungen für kontinuierliche, erfolgreiche Übetätigkeit und lassen positive Auswirkungen auf Motivation und zielstrebiges Handeln erwarten.
+
+Interne und öffentliche Auftrittsmöglichkeiten, die Mitwirkung am regionalen Musikleben, Begegnungen mit Kunstschaffenden, die Zusammenarbeit mit Kulturinstitutionen, Konzertbesuche, Exkursionen und Musik-Projektwochen oder -tage bereichern und ergänzen die Unterrichtsarbeit.
+
+Im Zentrum des Unterrichtsgegenstandes Chor steht das Musizieren in kleineren und größeren Ensembles. Die kontinuierliche Verknüpfung des Singens mit musiktheoretischem Wissen bildet dabei die Grundlage der pädagogischen Arbeit. Die individuellen Voraussetzungen der Schülerinnen und Schüler sowie die verschiedenen gesangsspezifischen Aspekte sind zu berücksichtigen. Neue Medien sind in ihren vielfältigen Möglichkeiten zu nutzen.
+
+In jedem Semester sind Auftritte, beispielsweise im Rahmen von Schulfeiern und Schulkonzerten sowie im öffentlichen Rahmen, vorzusehen. Für Beurteilung, Reflexion und Sicherung des Unterrichtsertrages ist eine kontinuierliche schriftliche Dokumentation des Unterrichts, beispielsweise in Form eines Portfolios oder einer Repertoiremappe notwendig.
+
+### Kompetenzmodell
+
+Chor- und Ensemblesingen als zentrales Handlungsfeld des Unterrichtsgegenstandes Chor umfasst die vier Kompetenzbereiche:
+
+- – Singen, Interpretieren und Gestalten
+
+- – Stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten
+
+- – Hören und Erfassen
+
+- – Wissen und Reflektieren.
+
+Die für den Unterrichtsgegenstand Chor relevanten Kompetenzen werden in Verbindung mit der musizierten Literatur in der 5. Klasse und in den einzelnen Semestern erarbeitet und ständig weiterentwickelt. Die Semester beinhalten folgende thematische Schwerpunkte:
+
+- – Entwicklung sängerischer Fertigkeiten in Chor und Ensemble
+
+- – Üben
+
+- – Analyse
+
+- – Musikgeschichte/Stilkunde
+
+- – Interpretation/Improvisation
+
+- – prägende Komponistinnen und Komponisten, Chöre und Ensembles
+
+Je einer der thematischen Schwerpunkte wird in jedem Semester bzw. in der 5. Klasse in den Vordergrund gestellt. Neben diesem fließen auch die übrigen Schwerpunkte ständig in die praktische Arbeit mit ein. Das 8. Semester wird zur Erweiterung, Vertiefung und persönlichen Schwerpunktsetzung genutzt.
+
+### Fachspezifische dynamische Kompetenzen
+
+Der Unterricht in Chor unterstützt die Entwicklung folgender dynamischer Kompetenzen:
+
+- – in der Gruppe singen
+
+- – selbstständig, eigenverantwortlich und kontinuierlich üben
+
+- – Arbeits- und Übeprozesse in der Gruppe mitgestalten
+
+- – Leitungsfunktionen in der Stimmgruppe, im Ensemble und im Chor übernehmen
+
+- – Präsentationen vorbereiten und moderieren
+
+- – eigene Stärken einschätzen und konstruktiv in die Gruppe einbringen
+
+- – Feedback geben und annehmen
+
+- – Strategien für das eigene Zeitmanagement erstellen
+
+- – die Gefahr von Hörschäden im Zusammenhang mit Musikausübung und -konsum abschätzen
+
+- – aktuelle Technologien und Medien nutzen und einsetzen
+
+- – Emotionen/Gefühle durch das eigene Musizieren vermitteln
+
+- – sich auf Präsentationen mental und körperlich vorbereiten
+
+- – sich in Aufführungssituationen adäquat verhalten
+
+### Bildungs- und Lehraufgabe, Lehrstoff (5. bis 8. Klasse):
+
+Semesterübergreifende Kompetenzen
+
+Die hier angeführten, für alle Semester gleichlautenden Kompetenzen sind mit dem thematischen Schwerpunkt des jeweiligen Semesters bzw. der 5. Klasse zu verknüpfen. Sie sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine individuelle, beurteilungsrelevante Progression innerhalb der semesterübergreifenden Kompetenzen.
+
+a) Singen, Interpretieren und Gestalten
+
+- – Notentext verstehen, deuten und umsetzen
+
+- – entsprechende stilistische Kenntnisse in vielfältiger Literatur anwenden
+
+- – einen homogenen Chorklang mitgestalten
+
+- – freies Gestalten und Improvisieren
+
+- – sich in Chor und Ensemble künstlerisch präsentieren
+
+- – eigene Ideen entwickeln und musikalisch darstellen
+
+b) Stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten
+
+- – grundlegende gesangsspezifische Fertigkeiten vorweisen
+
+- – musikalische Gestaltungsmöglichkeiten anwenden
+
+- – den Körper bewusst wahrnehmen und einsetzen
+
+- – intonieren und Strategien in diesem Bereich anwenden
+
+- – differenzierte Gesangstechniken einsetzen
+
+- – die eigene Stimme in einen homogenen Chorklang integrieren
+
+- – verschiedene Übetechniken anwenden
+
+- – vom Blatt singen
+
+- – Literatur auswendig singen
+
+- – in Chor und Ensemble Soli übernehmen und im solistisch besetzten Ensemble mitwirken
+
+c) Hören und Erfassen
+
+- – beim Singen aufeinander hören
+
+- – Intonation wahrnehmen
+
+- – die eigene Stimme in Bezug auf einen homogenen Chorklang wahrnehmen
+
+- – Chorklänge differenziert wahrnehmen und beschreiben
+
+- – musikalische Parameter und Gestaltungsmittel erkennen und unterscheiden
+
+- – formale Abläufe mitverfolgen
+
+- – Musik in ihrer Komplexität wahrnehmen und beschreiben
+
+d) Wissen und Reflektieren
+
+- – musiktheoretisches und musikgeschichtliches Wissen anwenden
+
+- – Wissen über die Funktion der Stimme und über Stimmhygiene anwenden
+
+- – chorspezifische Literaturkenntnisse vorweisen
+
+- – musikalisches Fachvokabular verstehen und anwenden
+
+- – Komponistinnen und Komponisten sowie Chöre und Ensembles in einen musikgeschichtlichen Kontext stellen
+
+- – musikalische Qualitäten erkennen und darüber reflektieren
+
+- – Unterrichtsinhalte dokumentieren
+
+5. Klasse (1. und 2. Semester):
+
+Singen, Interpretieren und Gestalten; stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Entwicklung sängerischer Fertigkeiten in Chor und Ensemble
+
+Exemplarische Inhalte
+
+- – gesangsspezifisches Wissen
+
+- – musikalische Gestaltungsmöglichkeiten
+
+- – Körperbewusstsein – Atmung – Haltung
+
+- – Klanggestaltung und Tonbildung
+
+- – Stimmhygiene
+
+- – physiologische Grundlagen der Stimme
+
+- – Musiktheoretische Grundlagen in Verbindung mit dem Singen
+
+- – musikalische Fachausdrücke
+
+- – Notationsformen
+
+- – Rhythmen
+
+- – harmonische Strukturen
+
+6. Klasse:
+
+3. Semester – Kompetenzmodul 3:
+
+Singen, Interpretieren und Gestalten; stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Üben
+
+Exemplarische Inhalte
+
+- – verschiedene Übetechniken
+
+- – Strategien des Übens
+
+- – gesangstechnische Fertigkeiten
+
+- – Strategien für Textsicherheit und Auswendigsingen
+
+- – zielgerichtete Übeprozesse – individuell und in der Gruppe
+
+- – Reflexion individuellen Übeverhaltens
+
+- – Mentales Üben
+
+- – Übeplan
+
+- – Haltungs-, Lockerungs- und Entspannungsübungen
+
+- – Planung und Durchführung von Auftritten und Präsentationen
+
+4. Semester – Kompetenzmodul 4:
+
+Singen, Interpretieren und Gestalten; stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Analyse
+
+Exemplarische Inhalte
+
+- – Erfassen und Beschreiben von musikalischen Abläufen
+
+- – formaler Aufbau von Musikstücken
+
+- – rhythmische und melodische Strukturen
+
+- – motivisch – thematische Aspekte
+
+- – harmonische Zusammenhänge
+
+7. Klasse:
+
+5. Semester – Kompetenzmodul 5:
+
+Singen, Interpretieren und Gestalten; stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Musikgeschichte/Stilkunde
+
+Exemplarische Inhalte
+
+- – Verbindung musikhistorischer Zusammenhänge mit der Chor- und Ensembleliteratur
+
+- – Stilkunde und Aufführungspraxis anhand der gesungenen Literatur
+
+- – historische Aufführungspraxen
+
+- – stilistisch adäquate Gesangstechniken und Tongebung
+
+- – zeitgenössische Klangsprachen
+
+- – performative Ausdrucksmöglichkeiten
+
+- – Phrasierungen
+
+6. Semester – Kompetenzmodul 6:
+
+Singen, Interpretieren und Gestalten; stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Interpretation/Improvisation
+
+Exemplarische Inhalte
+
+- – stiladäquate Interpretationen
+
+- – verschiedene Notationen (traditionelle, historische und graphische Notation)
+
+- – Interpretationsvergleiche
+
+- – Coverversionen
+
+- – Chor- und Ensemblearrangements
+
+- – Improvisation über rhythmische, melodische und harmonische Muster
+
+8. Klasse – Kompetenzmodul 7:
+
+7. Semester:
+
+Singen, Interpretieren und Gestalten; stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – prägende Komponistinnen und Komponisten, Chöre und Ensembles
+
+Exemplarische Inhalte
+
+- – Biographien relevanter Komponistinnen und Komponisten
+
+- – prägende Chöre und Vokalensembles
+
+- – regionale Chorszene
+
+- – Entstehungsgeschichte von bahnbrechenden Werken
+
+- – herausragende Chorleiterinnen und Chorleiter
+
+- – Werkverzeichnisse
+
+8. Semester:
+
+Singen, Interpretieren und Gestalten; stimmliche Grundlagen, Erwerben sängerischer Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Erweiterung, Vertiefung, persönliche Schwerpunkte
+
+Exemplarische Inhalte
+
+- – Persönliche Schwerpunktsetzungen aus den Inhalten der Oberstufe
+
+- – Themenzentrierte Querschnitte
+
+- – Eigenkompositionen
+
+### ORCHESTER
+
+### Unterstufe
+
+### Bildungs- und Lehraufgabe (1. bis. 4. Klasse):
+
+Ziele des Unterrichts sind die Entwicklung der Fähigkeit zum adäquaten Einsatz des jeweiligen Instruments im Ensemblespiel und sein Gebrauch als Mittel gemeinsamer musikalischer Äußerung, das Kennenlernen von Orchesterliteratur als Weg zum besseren Musikverständnis und die Förderung von musikalischen Gemeinschaftserlebnissen. Dabei sollen den Schülerinnen und Schülern vielfältige Möglichkeiten praktischen Musizierens in Instrumentalensembles und Orchestern eröffnet werden, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen.1 Schülerinnen und Schüler sollen befähigt werden, selbständig Orchesterstimmen zu erarbeiten und in vielfältigen Ensembles und Orchestern mitzuwirken.
+
+### Didaktische Grundsätze (1. bis. 4. Klasse):
+
+Ziel einer umfassenden Ausbildung im Unterrichtsgegenstand Orchester ist einerseits der Erwerb reproduzierender, interpretatorischer und gestalterischer Fähigkeiten und Fertigkeiten und andererseits die Entwicklung differenzierter musikalischer Ausdrucksfähigkeit in Verbindung mit Reflexionsvermögen, Selbstständigkeit und Kreativität. Musizieren in Instrumentalensembles und Orchestern fördert zudem die Persönlichkeitsentwicklung und stärkt Selbstwert und Identität.
+
+Bei der Auswahl der Literatur ist auf das technische Können der Schülerinnen und Schüler sowie auf Stilvielfalt zu achten und der Interessensbereich der Schülerinnen und Schüler mit einzubeziehen.
+
+Ensemble- und Orchesterstücke sind nach den jeweiligen schulischen Gegebenheiten auszuwählen und einzurichten. Besonders interessierten und begabten Schülerinnen und Schülern können solistische Aufgaben nach ihren jeweiligen technischen Fähigkeiten ermöglicht werden.
+
+Vielfältige Auftritte des Orchesters bei verschiedenen Anlässen, bei Konzerten und Wettbewerben sind vorzusehen. Die Mitwirkung am regionalen Musikleben, Begegnungen mit Kunstschaffenden, die Zusammenarbeit mit Kulturinstitutionen, Konzertbesuche, Exkursionen sowie Orchester-Projekttage und -wochen bereichern und ergänzen die Unterrichtsarbeit.2, 13
+
+Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Gesundheitsförderung3, Interkulturelle Bildung5, Sprachliche Bildung und Lesen10, Wirtschafts-, Finanz- und Verbraucher/innenbildung13
+
+### Zentrale fachliche Konzepte (1. bis. 4. Klasse):
+
+Der Unterrichtsgegenstand Orchester orientiert sich an den nachfolgenden drei zentralen fachlichen Konzepten, welche Produktion, Rezeption und Reflexion1, 2, 13 von Orchestermusik in ihren vielfältigen Erscheinungsformen prägen und das gemeinsame Musizieren charakterisieren. Sie sind untereinander vernetzt und dienen als Orientierung und Strukturierung, um eine umfassende Auseinandersetzung mit Orchestermusik für Schülerinnen und Schüler sowie Lehrerinnen und Lehrer zu gewährleisten:
+
+Instrumentales Musizieren in Gemeinschaft
+
+Schulorchester sind Gruppen von Schülerinnen und Schülern mit gemeinsamen musikalischen Interessen und Zielen, die mittels musikalischer Betätigung intensive Gemeinschaftserlebnisse ermöglichen. Gegenseitige Rücksichtnahme und Engagement für die Gruppe dienen dem sozialen Lernen.1
+
+Instrumentale und interpretatorische Qualität
+
+Die Erarbeitung einer hohen Qualität des Zusammenspiels ist ein wesentlicher Aspekt des Unterrichtsgegenstandes Orchester. Die dabei erworbenen Kompetenzen befähigen die Schülerinnen und Schüler zur Teilnahme am musikalischen Leben, zum Mitspielen in unterschiedlichen Ensembles und Orchestern und können Berufsperspektiven im musikalischen Bereich eröffnen.1 Das Streben nach stilistisch adäquater Interpretation erweitert den musikalischen Horizont der Schülerinnen und Schüler.
+
+Ausbildung eines vielfältigen Repertoires
+
+Orchesterliteratur bildet unterschiedliche musikalische Stile und musikgeschichtliche Epochen ab.5 Durch die intensive Beschäftigung mit ausgewählten Werken wird eine Vertiefung der musikalischen Bildung erreicht.
+
+### Kompetenzmodell und Kompetenzbereiche (1. bis. 4. Klasse):
+
+Im Zentrum des Unterrichtsgegenstandes Orchester steht das künstlerische Handeln im Kontext. Das instrumentale Musizieren umfasst die beiden Kompetenzbereiche 1. Reproduzieren, Interpretieren und Gestalten sowie 2. Hören und Erfassen.
+
+Die für den Unterrichtsgegenstand Orchester relevanten Kompetenzen werden in Verbindung mit der gespielten Literatur erarbeitet und ständig weiterentwickelt.
+
+Reproduzieren, Interpretieren und Gestalten
+
+Der Kompetenzbereich Reproduzieren, Interpretieren und Gestalten umfasst Intonation, Rhythmus, Tonbildung, Dynamik, Agogik, Phrasierung, Atmung, Haltung, die Umsetzung und das Verständnis von Notentexten 10 in Verbindung mit vielfältigen klanglichen und performativen Ausdrucksmöglichkeiten sowie improvisatorische und elementare kompositorische Gestaltung. Ziele sind die Entwicklung differenzierten Hörens in Bezug auf das eigene Spiel und den Zusammenklang des Ensembles, die Förderung von Klangvorstellung und interpretatorischer und gestalterischer Kreativität sowie eine qualitätsvolle künstlerische Produktion.
+
+Hören und Erfassen
+
+Der Kompetenzbereich Hören und Erfassen umfasst die Begegnung mit und die Kenntnis von vielfältiger Orchesterliteratur. Dabei soll die Fähigkeit zum Erfassen formaler und harmonischer Strukturen geschult werden. Ein weiteres Ziel sind Kenntnisse über Orchesterinstrumente und Besetzungen sowie deren auditives Erkennen und Zuordnen. Die Schülerinnen und Schüler sollen Stilbewusstsein entwickeln und ihre Fähigkeit zur Klangempfindung soll gestärkt werden.
+
+### Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis. 4. Klasse):
+
+1. Klasse:
+
+Kompetenzbereich Reproduzieren, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – einfache Orchesterstücke intonationsrichtig, rhythmisch exakt und ausdrucksvoll musizieren.
+
+- – auf ihre Körperhaltung achten und das gemeinsame Atmen als Phrasierungshilfe einsetzen.
+
+- – auf musikalische Zeichengebung reagieren.
+
+Kompetenzbereich Hören und erfassen
+
+Die Schülerinnen und Schüler können
+
+- – beim Musizieren aufeinander hören.
+
+- – den Aufbau einfacher Stücke beschreiben.
+
+- – das Tongeschlecht einfacher Stücke erkennen.
+
+- – die im Schulorchester vorhandenen Instrumente beschreiben und ihren Klang erkennen.
+
+Anwendungsbereiche
+
+Die Anwendungsbereiche verweisen auf typische fachspezifische Themenfelder. Sie sind inhaltlich mit den Konzepten und Kompetenzbereichen vernetzt, unterstützen den Kompetenzerwerb und sind verbindlich zu behandeln.
+
+- – Entwicklung eines Repertoires
+
+- – Traditionelle und grafische Notation10
+
+- – Tipps zu Körperhaltung und Atmung3
+
+- – Elementare Zeichengebung
+
+- – Abgrenzung von Teilen von Stücken
+
+- – Hörübungen zu den Tongeschlechtern Dur und Moll
+
+- – Instrumente des Schulorchesters
+
+2. Klasse:
+
+Kompetenzbereich Reproduzieren, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – etwas anspruchsvollere Orchesterstücke intonationsrichtig, rhythmisch exakt und ausdrucksvoll musizieren.
+
+- – Abschnitte von Orchesterstimmen mit sehr einfachen Strukturen (zB Tonleiterausschnitte) selbständig erarbeiten.10
+
+- – durch musikalische Zeichengebung angedeutete dynamische Verläufe umsetzen.
+
+Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – Formelemente in Orchesterstücken erkennen.
+
+- – in Orchesterstücken verwendete Skalen erkennen.
+
+- – Typische Spieltechniken und Artikulationsarten der im Schulorchester vorhandenen Instrumente beschreiben und hörend erkennen.
+
+Anwendungsbereiche
+
+- – Weiterentwicklung des Repertoires
+
+- – Dynamik
+
+- – Formelemente (Motiv, Phrase, Thema)
+
+- – Praktische Übungen zu musikalischen Skalen (Dur, Moll, Pentatonik)
+
+- – Spieltechniken und Artikulationsarten von Orchesterinstrumenten
+
+3. Klasse:
+
+Kompetenzbereich Reproduzieren, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – Orchesterstücke aus Barock bis Romantik sowie einfache Literatur des 20. und 21. Jahrhunderts musizieren.
+
+- – Abschnitte von Orchesterstimmen mit einfachen Strukturen (zB Dreiklangszerlegungen) selbständig erarbeiten.10
+
+- – durch musikalische Zeichengebung angedeutete agogische Verläufe umsetzen.
+
+- – verschiedene Möglichkeiten der Interpretation und Präsentation ausprobieren.
+
+Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – im Schulorchester nicht vorhandene Orchesterinstrumente beschreiben und am Klang erkennen.
+
+- – einfache harmonische Abläufe erkennen.
+
+- – homophone und polyphone Satzweise unterscheiden.
+
+- – Merkmale von Interpretationen erkennen und unterscheiden.
+
+Anwendungsbereiche
+
+- – Weiterentwicklung des Repertoires
+
+- – Agogik
+
+- – Interpretation und Präsentation
+
+- – Praktische Übungen zu musikalischen Skalen (Ganztonleiter, Modi)
+
+- – Einfache harmonische Strukturen
+
+- – Homophonie und Polyphonie
+
+4. Klasse:
+
+Kompetenzbereich Reproduzieren, Interpretieren und Gestalten
+
+Die Schülerinnen und Schüler können
+
+- – Orchesterstücke aus Barock bis Romantik sowie etwas anspruchsvollere Literatur des 20. und 21. Jahrhunderts musizieren.
+
+- – gemeinsam mit Solistinnen oder Solisten und anderen Klangkörpern wie Chören musizieren.
+
+- – auf klangliche Homogenität in ihrer Stimmgruppe achten.
+
+- – Abschnitte von Orchesterstimmen selbständig erarbeiten und einfache Stücke vom Blatt spielen.10
+
+Kompetenzbereich Hören und Erfassen
+
+Die Schülerinnen und Schüler können
+
+- – Ensemble- und Orchesterbesetzungen beschreiben und am Klang erkennen.
+
+- – formale und harmonische Strukturen von Orchesterstücken erkennen.
+
+- – stilistische Merkmale wichtiger Orchesterstücke erkennen.
+
+Anwendungsbereiche
+
+- – Weiterentwicklung des Repertoires
+
+- – Klangbewusstsein
+
+- – Interpretation und Präsentation
+
+- – Orchesterbesetzungen
+
+- – Formale und harmonische Strukturen
+
+- – Einfache Stilkunde
+
+| 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
+
+### Oberstufe
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+Musizieren im Orchester ist Teil individueller Lebensgestaltung und ermöglicht vielfältige soziale sowie persönliche musikalische Erfahrungen. Die Vermittlung von Freude und Begeisterung für das gemeinschaftliche Musizieren, die künstlerische Auseinandersetzung mit Musik und gegenseitige Wertschätzung sind essentiell für den Unterrichtsgegenstand Orchester.
+
+Wesentliche Ziele des Orchesterunterrichts sind Erwerb und Festigung von Kompetenzen in folgenden Bereichen: Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren. Diese werden anhand der von der Lehrkraft ausgewählten Orchesterliteratur erreicht.
+
+### Beiträge zu den Bildungsbereichen
+
+Mensch und Gesellschaft
+
+Der Unterrichtsgegenstand Orchester soll das Erkennen der vielfältigen Aspekte von Musik in verschiedenen Lebensbereichen ermöglichen. Er soll Einblick in die Bereiche öffentliches Kulturleben, Musik als Wirtschaftsfaktor, Berufswelt Musik, Freizeit, Konsum und Unterhaltung sowie neue Medien vermitteln. Dadurch soll ein wesentlicher Beitrag zur Entwicklung eines Kulturverständnisses geleistet werden, das von Toleranz und Kritikfähigkeit geprägt ist.
+
+Natur und Technik
+
+Im Orchesterunterricht soll das Verständnis für akustische Phänomene, Klang und Funktionsweise von Instrumenten sowie für neue Medien gefördert werden.
+
+Gesundheit und Bewegung
+
+Die Schülerinnen und Schüler sollen das Musizieren im Orchester als persönliche Bereicherung erfahren. Die Beschäftigung damit trägt zu einer Steigerung kognitiver Fähigkeiten bei und fördert die psychische Gesundheit. Ein bewusstes Hörverhalten trägt zu einer gesunden Lebensführung bei.
+
+Kreativität und Gestaltung
+
+Der Unterrichtsgegenstand Orchester soll die Entwicklung von Fantasie und Kreativität sowie die Entwicklung eines Bewusstseins für künstlerisches Gestalten fördern. Die dabei gewonnenen Erfahrungen sollen den Prozess musikalischer Bildung und Identitätsfindung unterstützen.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Ziel des Unterrichtsgegenstandes Orchester ist einerseits der Erwerb von Fähigkeiten und Fertigkeiten im Orchestermusizieren sowie von musikkundlichem Wissen und andererseits die Entwicklung differenzierter musikalischer Ausdrucksfähigkeit in Verbindung mit Reflexionsvermögen, Selbstständigkeit und Kreativität. Das Musizieren fördert zudem die Persönlichkeitsentwicklung und stärkt Selbstwert und Identität.
+
+Selbstdisziplin und Konzentration sind Voraussetzungen für kontinuierliche, erfolgreiche Übetätigkeit und lassen positive Auswirkungen auf Motivation und zielstrebiges Handeln erwarten.
+
+Interne und öffentliche Auftrittsmöglichkeiten, die Mitwirkung am regionalen Musikleben, Begegnungen mit Kunstschaffenden, die Zusammenarbeit mit Kulturinstitutionen, Konzertbesuche, Exkursionen und Musik-Projektwochen oder -tage bereichern und ergänzen die Unterrichtsarbeit.
+
+Im Zentrum des Unterrichtsgegenstandes Orchester steht das Musizieren in kleineren und größeren Ensembles. Die kontinuierliche Verknüpfung des Musizierens mit musiktheoretischem Wissen bildet dabei die Grundlage der pädagogischen Arbeit. Die individuellen Voraussetzungen der Schülerinnen und Schüler sowie die verschiedenen instrumentenspezifischen Aspekte sind zu berücksichtigen. Neue Medien sind in ihren vielfältigen Möglichkeiten zu nutzen.
+
+In jedem Semester sind Auftritte, beispielsweise im Rahmen von Schulfeiern und Schulkonzerten sowie im öffentlichen Rahmen, vorzusehen. Für Beurteilung, Reflexion und Sicherung des Unterrichtsertrages ist eine kontinuierliche schriftliche Dokumentation des Unterrichts, beispielsweise in Form eines Portfolios oder einer Repertoiremappe notwendig.
+
+### Kompetenzmodell
+
+Musizieren im Orchester oder in Ensembles als zentrales Handlungsfeld des Unterrichtsgegenstandes Orchester umfasst die vier Kompetenzbereiche:
+
+- – Musizieren, Interpretieren und Gestalten
+
+- – Erwerben instrumentaler Fertigkeiten
+
+- – Hören und Erfassen
+
+- – Wissen und Reflektieren.
+
+Die für den Unterrichtsgegenstand Orchester relevanten Kompetenzen werden in Verbindung mit der musizierten Literatur in der 5. Klasse und in den einzelnen Semestern erarbeitet und ständig weiterentwickelt. Die Semester beinhalten folgende thematische Schwerpunkte:
+
+- – Entwicklung instrumentaler Fertigkeiten in Orchester und Ensemble
+
+- – Üben
+
+- – Analyse
+
+- – Musikgeschichte/Stilkunde
+
+- – Interpretation/Improvisation
+
+- – prägende Komponistinnen und Komponisten, Orchester und Ensembles
+
+Je einer der thematischen Schwerpunkte wird in jedem Semester bzw. in der 5. Klasse in den Vordergrund gestellt. Neben diesem fließen auch die übrigen Schwerpunkte ständig in die praktische Arbeit mit ein. Das 8. Semester wird zur Erweiterung, Vertiefung und persönlichen Schwerpunktsetzung genutzt.
+
+### Fachspezifische dynamische Kompetenzen
+
+Der Unterricht in Orchester unterstützt die Entwicklung folgender dynamischer Kompetenzen:
+
+- – in der Gruppe musizieren
+
+- – selbstständig, eigenverantwortlich und kontinuierlich üben
+
+- – Arbeits- und Übeprozesse in der Gruppe mitgestalten
+
+- – Leitungsfunktionen im Stimmregister, im Ensemble und im Orchester übernehmen
+
+- – Präsentationen vorbereiten und moderieren
+
+- – eigene Stärken einschätzen und konstruktiv in die Gruppe einbringen
+
+- – Feedback geben und annehmen
+
+- – Strategien für das eigene Zeitmanagement erstellen
+
+- – die Gefahr von Hörschäden im Zusammenhang mit Musikausübung und -konsum abschätzen
+
+- – aktuelle Technologien und Medien nutzen und einsetzen
+
+- – Emotionen/Gefühle durch das eigene Musizieren vermitteln
+
+- – sich auf Präsentationen mental und körperlich vorbereiten
+
+- – sich in Aufführungssituationen adäquat verhalten
+
+### Bildungs- und Lehraufgabe, Lehrstoff (5. bis 8. Klasse):
+
+Semesterübergreifende Kompetenzen
+
+Die hier angeführten, für alle Semester gleichlautenden Kompetenzen sind mit dem thematischen Schwerpunkt des jeweiligen Semesters bzw. der 5. Klasse zu verknüpfen. Sie sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine individuelle, beurteilungsrelevante Progression innerhalb der semesterübergreifenden Kompetenzen.
+
+a) Musizieren, Interpretieren und Gestalten
+
+- – Notentext verstehen, deuten und umsetzen
+
+- – entsprechende stilistische Kenntnisse in vielfältiger Literatur anwenden
+
+- – einen stiladäquaten Orchester- bzw. Ensembleklang mitgestalten
+
+- – sich in Orchester und Ensemble künstlerisch präsentieren
+
+- – eigene Ideen entwickeln und musikalisch darstellen
+
+- – freies Gestalten und Improvisieren
+
+b) Erwerben instrumentaler Fertigkeiten
+
+- – grundlegende instrumentenspezifische Fertigkeiten vorweisen
+
+- – musikalische Gestaltungsmöglichkeiten anwenden
+
+- – den Körper bewusst wahrnehmen und einsetzen
+
+- – intonieren und Strategien in diesem Bereich anwenden
+
+- – differenzierte Spielweisen auf dem Instrument einsetzen
+
+- – das eigene Instrument in den Orchesterklang integrieren
+
+- – verschiedene Übetechniken anwenden
+
+- – vom Blatt spielen
+
+- – in solistisch besetzten Ensembles mitwirken
+
+c) Hören und Erfassen
+
+- – beim Musizieren aufeinander hören
+
+- – Intonation wahrnehmen
+
+- – das eigene Instrument in Bezug auf den Orchesterklang wahrnehmen
+
+- – Orchesterklänge differenziert wahrnehmen und beschreiben
+
+- – musikalische Parameter und Gestaltungsmittel erkennen und unterscheiden
+
+- – formale Abläufe mitverfolgen
+
+- – Musik in ihrer Komplexität wahrnehmen und beschreiben
+
+d) Wissen und Reflektieren
+
+- – musiktheoretisches und musikgeschichtliches Wissen anwenden
+
+- – Wissen über Bauweise, Funktion und Pflege des Instruments anwenden
+
+- – orchesterspezifische Literaturkenntnisse vorweisen
+
+- – musikalisches Fachvokabular verstehen und anwenden
+
+- – Komponistinnen und Komponisten sowie Orchester und Ensembles in einen musikgeschichtlichen Kontext stellen
+
+- – musikalische Qualitäten erkennen und darüber reflektieren
+
+- – Unterrichtsinhalte dokumentieren
+
+5. Klasse (1. und 2. Semester):
+
+Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Entwicklung instrumentaler Fertigkeiten in Orchester und Ensemble
+
+Exemplarische Inhalte
+
+- – instrumentenspezifisches Wissen
+
+- – musikalische Gestaltungsmöglichkeiten
+
+- – Körperbewusstsein – Atmung – Haltung
+
+- – Klanggestaltung und Tonbildung
+
+- – Pflege des Instruments
+
+- – Musiktheoretische Grundlagen in Verbindung mit dem Musizieren
+
+- – musikalische Fachausdrücke
+
+- – Notationsformen
+
+- – Rhythmen
+
+- – harmonische Strukturen
+
+6. Klasse:
+
+3. Semester – Kompetenzmodul 3:
+
+Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Üben
+
+Exemplarische Inhalte
+
+- – verschiedene Übetechniken
+
+- – Strategien des Übens
+
+- – instrumentale Fertigkeiten
+
+- – zielgerichtete Übeprozesse – individuell und in der Gruppe
+
+- – Reflexion individuellen Übeverhaltens
+
+- – Mentales Üben
+
+- – Übeplan
+
+- – Haltungs-, Lockerungs- und Entspannungsübungen
+
+- – Planung und Durchführung von Auftritten und Präsentationen
+
+4. Semester – Kompetenzmodul 4:
+
+Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Analyse
+
+Exemplarische Inhalte
+
+- – Erfassen und Beschreiben von musikalischen Abläufen
+
+- – formaler Aufbau von Musikstücken
+
+- – rhythmische und melodische Strukturen
+
+- – motivisch – thematische Aspekte
+
+- – harmonische Zusammenhänge
+
+7. Klasse:
+
+5. Semester – Kompetenzmodul 5:
+
+Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Musikgeschichte/Stilkunde
+
+Exemplarische Inhalte
+
+- – Verbindung musikhistorischer Zusammenhänge mit der Orchester- und Ensembleliteratur
+
+- – Stilkunde und Aufführungspraxis anhand der musizierten Literatur
+
+- – historische Aufführungspraxen
+
+- – stilistisch adäquate Spieltechniken und Tongebung
+
+- – zeitgenössische Klangsprachen
+
+- – performative Ausdrucksmöglichkeiten
+
+- – Phrasierungen
+
+6. Semester – Kompetenzmodul 6:
+
+Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Interpretation/Improvisation
+
+Exemplarische Inhalte
+
+- – stiladäquate Interpretationen
+
+- – verschiedene Notationen (traditionelle, historische und graphische Notation)
+
+- – Interpretationsvergleiche
+
+- – Bearbeitungen
+
+- – Orchester- und Ensemblearrangements
+
+- – Improvisation über rhythmische, melodische und harmonische Muster
+
+8. Klasse – Kompetenzmodul 7:
+
+7. Semester:
+
+Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – prägende Komponistinnen und Komponisten, Orchester und Ensembles
+
+Exemplarische Inhalte
+
+- – Biographien relevanter Komponistinnen und Komponisten
+
+- – prägende Orchester und Ensembles
+
+- – Entstehungsgeschichte von bahnbrechenden Werken
+
+- – herausragende Dirigentinnen und Dirigenten
+
+- – Werkverzeichnisse
+
+8. Semester:
+
+Musizieren, Interpretieren und Gestalten; Erwerben instrumentaler Fertigkeiten; Hören und Erfassen; Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Erweiterung, Vertiefung, persönliche Schwerpunkte
+
+Exemplarische Inhalte
+
+- – Persönliche Schwerpunktsetzungen aus den Inhalten der Oberstufe
+
+- – Themenzentrierte Querschnitte
+
+- – Eigenkompositionen
+
 ### KUNST UND GESTALTUNG
+
+Als Pflichtgegenstand im Schwerpunkt Kunst und Gestaltung:
 
 ### Unterstufe
 
@@ -1332,11 +2910,11 @@ Kompetenzbereich Bildnerische Praxis
 
 Die Schülerinnen und Schüler können
 
-- – mit verschiedenen Materialien, einfachen analogen und digitalen Werkzeugen, Techniken und Medien spielerisch experimentieren und sie grundlegend handhaben;
+- – mit verschiedenen Materialien, einfachen analogen und digitalen Werkzeugen, Techniken und Medien spielerisch experimentieren und sie grundlegend handhaben.
 
-- – verschiedene Materialien, analoge und digitale Medien, Techniken und Werkzeuge den Aufgaben gemäß einsetzen und einfache bildnerische Verfahren und künstlerische Strategien anwenden;
+- – verschiedene Materialien, analoge und digitale Medien, Techniken und Werkzeuge den Aufgaben gemäß einsetzen und einfache bildnerische Verfahren und künstlerische Strategien anwenden.
 
-- – ausgehend von Aufgaben, basierend auf eigenem Erleben, Gedanken, Gefühlen, Vorstellungen und Fantasien Gestaltungsideen entwickeln und überarbeiten;
+- – ausgehend von Aufgaben, basierend auf eigenem Erleben, Gedanken, Gefühlen, Vorstellungen und Fantasien Gestaltungsideen entwickeln und überarbeiten.
 
 - – unter Einsatz analoger und digitaler Bildproduktion bildnerische Gestaltungen im Zusammenwirken von Vorstellung, Darstellung und Mitteilung realisieren.
 
@@ -1344,9 +2922,9 @@ Kompetenzbereich Wahrnehmen und Reflektieren
 
 Die Schülerinnen und Schüler können
 
-- – bildnerische Gestaltungselemente erkennen, unterscheiden sowie Zusammenhänge zwischen ihnen herstellen;
+- – bildnerische Gestaltungselemente erkennen, unterscheiden sowie Zusammenhänge zwischen ihnen herstellen.
 
-- – eigene Arbeiten und jene von Mitschülerinnen und Mitschülern betrachten, darüber reflektieren und sich kriterienorientiert und respektvoll darüber austauschen;
+- – eigene Arbeiten und jene von Mitschülerinnen und Mitschülern betrachten, darüber reflektieren und sich kriterienorientiert und respektvoll darüber austauschen.
 
 - – anhand von Beispielen aus bildender und angewandter Kunst und Alltagsästhetik elementare Funktionen sowie Absichten und Wirkungen erkennen und deren Zusammenhänge herstellen.
 
@@ -1354,23 +2932,23 @@ Kompetenzbereich Bildsprachen und Kommunizieren
 
 Die Schülerinnen und Schüler können
 
-- – mit analogen und digitalen bildnerischen Gestaltungen altersgemäß kommunizieren;
+- – mit analogen und digitalen bildnerischen Gestaltungen altersgemäß kommunizieren.
 
-- – unter Verwendung einer elementaren Fachsprache den Zusammenhang zwischen Absicht und Ausführung bei ihren eigenen bildnerischen Arbeiten und weiterer Gestaltungen beschreiben;
+- – unter Verwendung einer elementaren Fachsprache den Zusammenhang zwischen Absicht und Ausführung bei ihren eigenen bildnerischen Arbeiten und weiterer Gestaltungen beschreiben.
 
 - – eigene und andere Gestaltungen dokumentieren, präsentieren, angeleitet arrangieren und sich wertschätzend darüber austauschen.1, 2, 10, 13
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Die Anwendungsbereiche sind als repräsentative Themengebiete zu verstehen, gleichermaßen produkt- und prozessorientiert.
 
-- – Das alles bin ich – ich stelle mich vor;8
+- – Das alles bin ich – ich stelle mich vor8
 
-- – Was Bilder erzählen und wie Bilder erzählen;
+- – Was Bilder erzählen und wie Bilder erzählen
 
-- – Das alles ist Kunst – Vielfalt und Fülle der künstlerischen und bildnerischen Produktion aus aller Welt;5
+- – Das alles ist Kunst – Vielfalt und Fülle der künstlerischen und bildnerischen Produktion aus aller Welt5
 
-- – Skulptur und Plastik – Experimentieren mit Materialien.
+- – Skulptur und Plastik – Experimentieren mit Materialien
 
 2. Klasse:
 
@@ -1378,11 +2956,11 @@ Kompetenzbereich Bildnerische Praxis
 
 Die Schülerinnen und Schüler können
 
-- – mit verschiedenen Materialien, analogen und digitalen Werkzeugen, Techniken und Medien angeleitet experimentieren und sie handhaben;
+- – mit verschiedenen Materialien, analogen und digitalen Werkzeugen, Techniken und Medien angeleitet experimentieren und sie handhaben.
 
 - – verschiedene Materialien, analoge und digitale Medien, Techniken und Werkzeuge den Aufgaben gemäß einsetzen und grundlegende bildnerische Verfahren und künstlerische Strategien anwenden;
 
-- – ausgehend von Aufgaben, basierend auf Gefühlen, Vorstellungen und Fantasien sowie Strategien der Ideenfindung Gestaltungsideen entwickeln und überarbeiten;1, 2
+- – ausgehend von Aufgaben, basierend auf Gefühlen, Vorstellungen und Fantasien sowie Strategien der Ideenfindung Gestaltungsideen entwickeln und überarbeiten.1, 2
 
 - – unter Einsatz analoger und digitaler Bildproduktion bildnerische Gestaltungen im Zusammenwirken von Vorstellung, Darstellung und Mitteilung weitgehend selbstständig realisieren.
 
@@ -1400,23 +2978,23 @@ Kompetenzbereich Bildsprachen und Kommunizieren
 
 Die Schülerinnen und Schüler können
 
-- – mit analogen und digitalen bildnerischen Gestaltungen zielgruppenorientiert kommunizieren;
+- – mit analogen und digitalen bildnerischen Gestaltungen zielgruppenorientiert kommunizieren.
 
-- – unter Verwendung einer elementaren Fachsprache den Zusammenhang zwischen Absicht und Ausführung eigener Arbeiten und weiterer Gestaltungen begründen;
+- – unter Verwendung einer elementaren Fachsprache den Zusammenhang zwischen Absicht und Ausführung eigener Arbeiten und weiterer Gestaltungen begründen.
 
 - – sich über eigene und andere Gestaltungen wertschätzend austauschen, sie dokumentieren, präsentieren und angeleitet arrangieren.1, 2, 13
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Die Anwendungsbereiche sind als repräsentative Themengebiete zu verstehen, gleichermaßen produkt- und prozessorientiert.
 
-- – Schriftbild und Schriftgestaltung;
+- – Schriftbild und Schriftgestaltung
 
-- – Mit Bilderabfolgen darstellen und erzählen;6, 10
+- – Mit Bilderabfolgen darstellen und erzählen6, 10
 
-- – Vervielfältigung und Variation;
+- – Vervielfältigung und Variation
 
-- – Der Raum um uns – gebauter Raum, Naturraum und soziale Umgebung.7, 11, 12
+- – Der Raum um uns – gebauter Raum, Naturraum und soziale Umgebung7, 11, 12
 
 3. Klasse:
 
@@ -1424,11 +3002,11 @@ Kompetenzbereich Bildnerische Praxis
 
 Die Schülerinnen und Schüler können
 
-- – mit vielfältigen Materialien, analogen und digitalen Werkzeugen, Techniken und Medien experimentieren und sie weitgehend selbstständig handhaben;
+- – mit vielfältigen Materialien, analogen und digitalen Werkzeugen, Techniken und Medien experimentieren und sie weitgehend selbstständig handhaben.
 
-- – vielfältige Materialien, analoge und digitale Medien, Techniken und Werkzeuge den Aufgaben gemäß einsetzen und bildnerische Verfahren und künstlerische Strategien anwenden;
+- – vielfältige Materialien, analoge und digitale Medien, Techniken und Werkzeuge den Aufgaben gemäß einsetzen und bildnerische Verfahren und künstlerische Strategien anwenden.
 
-- – ausgehend von Aufgaben, orientiert an Absichten, Anlässen und Vorstellungen, Strategien der Ideenfindung sowie Recherche anwenden, um Gestaltungsideen zu entwickeln und kriterienorientiert und begründet zu überarbeiten;1, 2
+- – ausgehend von Aufgaben, orientiert an Absichten, Anlässen und Vorstellungen, Strategien der Ideenfindung sowie Recherche anwenden, um Gestaltungsideen zu entwickeln und kriterienorientiert und begründet zu überarbeiten.1, 2
 
 - – komplexe bildnerische Gestaltungen im Zusammenwirken von Vorstellung, Darstellung und Mitteilung selbstständig realisieren, auch unter Einsatz medienübergreifender Bildproduktion.4
 
@@ -1436,9 +3014,9 @@ Kompetenzbereich Wahrnehmen und Reflektieren
 
 Die Schülerinnen und Schüler können
 
-- – Genres, Bildmotive und Darstellungsweisen erfassen sowie verschiedene Funktionen und Zwecke ausgewählter bildnerischer Gestaltungen unterscheiden und analysieren;
+- – Genres, Bildmotive und Darstellungsweisen erfassen sowie verschiedene Funktionen und Zwecke ausgewählter bildnerischer Gestaltungen unterscheiden und analysieren.
 
-- – eigene Arbeiten und jene von Mitschülerinnen und Mitschülern differenziert betrachten, darüber reflektieren und sich kriterienorientiert darüber austauschen;
+- – eigene Arbeiten und jene von Mitschülerinnen und Mitschülern differenziert betrachten, darüber reflektieren und sich kriterienorientiert darüber austauschen.
 
 - – anhand von Beispielen aus bildender und angewandter Kunst und Alltagsästhetik Funktionen sowie Absichten und Wirkungen untersuchen und begründet beurteilen sowie deren Zusammenhänge, auch zur eigenen praktischen Arbeit, herstellen.
 
@@ -1446,23 +3024,23 @@ Kompetenzbereich Bildsprachen und Kommunizieren
 
 Die Schülerinnen und Schüler können
 
-- – mit analogen und digitalen bildnerischen Gestaltungen zielgruppenorientiert kommunizieren und ihre gestalterischen Entscheidungen begründen;
+- – mit analogen und digitalen bildnerischen Gestaltungen zielgruppenorientiert kommunizieren und ihre gestalterischen Entscheidungen begründen.
 
-- – unter Verwendung einer zunehmend komplexeren Fachsprache den Zusammenhang zwischen Absicht und Ausführung eigener Arbeiten und weiterer Gestaltungen begründen und eigene Meinungen auf Basis eines konstruktiven Umgangs mit Vielfalt und Heterogenität formulieren;5
+- – unter Verwendung einer zunehmend komplexeren Fachsprache den Zusammenhang zwischen Absicht und Ausführung eigener Arbeiten und weiterer Gestaltungen begründen und eigene Meinungen auf Basis eines konstruktiven Umgangs mit Vielfalt und Heterogenität formulieren.5
 
-- – eigene und andere Gestaltungen dokumentieren, zielgruppengerecht präsentieren, zielgerichtet arrangieren und sich wertschätzend darüber austauschen1, 2, 10, 13
+- – eigene und andere Gestaltungen dokumentieren, zielgruppengerecht präsentieren, zielgerichtet arrangieren und sich wertschätzend darüber austauschen.1, 2, 10, 13
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Die Anwendungsbereiche sind als repräsentative Themengebiete zu verstehen, gleichermaßen produkt- und prozessorientiert.
 
-- – Figuren und Charaktere;
+- – Figuren und Charaktere
 
-- – Verschiedene Arten von Bildern lesen – kulturelle und visuelle Codes entdecken und einsetzen;6, 5, 10
+- – Verschiedene Arten von Bildern lesen – kulturelle und visuelle Codes entdecken und einsetzen6, 5, 10
 
-- – Das alles kann Kunst – Kunst jenseits des Museums;2, 13
+- – Das alles kann Kunst – Kunst jenseits des Museums2, 13
 
-- – Raumdarstellung, Positionen und Perspektiven – Wirkung und Bedeutung.7, 8
+- – Raumdarstellung, Positionen und Perspektiven – Wirkung und Bedeutung7, 8
 
 4. Klasse:
 
@@ -1470,11 +3048,11 @@ Kompetenzbereich Bildnerische Praxis
 
 Die Schülerinnen und Schüler können
 
-- – mit vielfältigen Materialien, analogen und digitalen Werkzeugen, Techniken und Medien experimentieren und sie selbstständig handhaben;
+- – mit vielfältigen Materialien, analogen und digitalen Werkzeugen, Techniken und Medien experimentieren und sie selbstständig handhaben.
 
-- – vielfältige Materialien, analoge und digitale Medien, Techniken und Werkzeuge kriteriengeleitet einsetzen und bildnerische Verfahren und künstlerische Strategien anwenden;
+- – vielfältige Materialien, analoge und digitale Medien, Techniken und Werkzeuge kriteriengeleitet einsetzen und bildnerische Verfahren und künstlerische Strategien anwenden.
 
-- – ausgehend von komplexen Aufgaben orientiert an Absichten, Anlässen und Vorstellungen Strategien der Ideenfindung sowie der Recherche anwenden, um unterschiedliche Gestaltungsideen zu entwickeln und kriterienorientiert und begründet zu überarbeiten;1
+- – ausgehend von komplexen Aufgaben orientiert an Absichten, Anlässen und Vorstellungen Strategien der Ideenfindung sowie der Recherche anwenden, um unterschiedliche Gestaltungsideen zu entwickeln und kriterienorientiert und begründet zu überarbeiten.1
 
 - – komplexe bildnerische Gestaltungen im Zusammenwirken von Vorstellung, Darstellung und Mitteilung selbstständig realisieren, auch unter Einsatz medienübergreifender Bildproduktion.4
 
@@ -1482,9 +3060,9 @@ Kompetenzbereich Wahrnehmen und Reflektieren
 
 Die Schülerinnen und Schüler können
 
-- – Genres, Bildmotive, Darstellungsweisen und künstlerische Strategien erfassen sowie unterschiedliche Funktionen und Zwecke ausgewählter bildnerischer Gestaltungen unterscheiden, analysieren und interpretieren;
+- – Genres, Bildmotive, Darstellungsweisen und künstlerische Strategien erfassen sowie unterschiedliche Funktionen und Zwecke ausgewählter bildnerischer Gestaltungen unterscheiden, analysieren und interpretieren.
 
-- – sich mit den eigenen Arbeiten kritisch auseinandersetzen, die eigenen Arbeiten und die Arbeiten der Mitschülerinnen und Mitschülern differenziert betrachten, darüber reflektieren und sich kriterienorientiert und respektvoll darüber austauschen;
+- – sich mit den eigenen Arbeiten kritisch auseinandersetzen, die eigenen Arbeiten und die Arbeiten der Mitschülerinnen und Mitschülern differenziert betrachten, darüber reflektieren und sich kriterienorientiert und respektvoll darüber austauschen.
 
 - – anhand von Beispielen aus der bildenden und angewandten Kunst und Alltagsästhetik Funktionen sowie Absichten und Wirkungen kritisch reflektieren und begründet beurteilen sowie Zusammenhänge, auch zur eigenen praktischen Arbeit, herstellen.
 
@@ -1492,25 +3070,25 @@ Kompetenzbereich Bildsprachen und Kommunizieren
 
 Die Schülerinnen und Schüler können
 
-- – mit analogen und digitalen bildnerischen Gestaltungen zielgruppenorientiert kommunizieren und ihre gestalterischen Entscheidungen präzise begründen;
+- – mit analogen und digitalen bildnerischen Gestaltungen zielgruppenorientiert kommunizieren und ihre gestalterischen Entscheidungen präzise begründen.
 
-- – unter Verwendung einer zunehmend komplexeren und differenzierteren Fachsprache den Zusammenhang zwischen Absicht und Ausführung eigener Arbeiten und weiterer Gestaltungen begründen und eigene Meinungen auf Basis eines konstruktiven Umgangs mit Vielfalt und Heterogenität formulieren;5
+- – unter Verwendung einer zunehmend komplexeren und differenzierteren Fachsprache den Zusammenhang zwischen Absicht und Ausführung eigener Arbeiten und weiterer Gestaltungen begründen und eigene Meinungen auf Basis eines konstruktiven Umgangs mit Vielfalt und Heterogenität formulieren.5
 
 - – eigene und andere Gestaltungen dokumentieren, zielgruppengerecht präsentieren, wirkungsvoll und zielgerichtet arrangieren und sich wertschätzend darüber austauschen.1, 2, 10, 13
 
-### Anwendungsbereiche
+Anwendungsbereiche
 
 Die Anwendungsbereiche sind als repräsentative Themengebiete zu verstehen, gleichermaßen produkt- und prozessorientiert.
 
-- – Visuelle Gestaltung von Informationen – auffordern, beeindrucken, manipulieren – Funktionen und Wirkungen der Kombination von Bild und Wort;6, 7, 13
+- – Visuelle Gestaltung von Informationen – auffordern, beeindrucken, manipulieren – Funktionen und Wirkungen der Kombination von Bild und Wort6, 7, 13
 
-- – Bewegte Bilder, Bewegende Bilder – Funktionen und Wirkungen der Kombination von Bild, Bewegung und Ton;6, 10
+- – Bewegte Bilder, Bewegende Bilder – Funktionen und Wirkungen der Kombination von Bild, Bewegung und Ton6, 10
 
-- – Das alles darf Kunst? Freiheit der Kunst – Grenzen der Kunst, Protest, Provokation und Propaganda, Ethik und Moral im Umgang mit Bildern;2, 6, 7
+- – Das alles darf Kunst? Freiheit der Kunst – Grenzen der Kunst, Protest, Provokation und Propaganda, Ethik und Moral im Umgang mit Bildern2, 6, 7
 
-- – Was ist schön? Ästhetische Urteile und Gewohnheiten in Alltag und Kunst erfassen, begründen, beschreiben und argumentieren;8, 10
+- – Was ist schön? Ästhetische Urteile und Gewohnheiten in Alltag und Kunst erfassen, begründen, beschreiben und argumentieren8, 10
 
-- – Architektur und öffentlicher Raum – Inklusion und Exklusion, Identifikation und Partizipation, Macht und Ermächtigung.7, 11
+- – Architektur und öffentlicher Raum – Inklusion und Exklusion, Identifikation und Partizipation, Macht und Ermächtigung7, 11
 
 | 1Bildungs-,Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
 
@@ -1654,7 +3232,7 @@ Am Gymnasium/Realgymnasium unter besonderer Berücksichtigung der musischen Ausb
 
 - – In der 7. und 8. Klasse sind Schularbeiten (7. Klasse zwei zweistündige je Semester, 8. Klasse eine zweistündige und eine dreistündige Schularbeit im 1. Semester sowie eine vierstündige im 2. Semester) durchzuführen. Bei jeder Schularbeit ist ein Bezug zur praktischen Tätigkeit der Schülerinnen und Schüler herzustellen.
 
-### Bildungs- und Lehraufgabe, Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff (5. bis 8. Klasse):
 
 ### Kompetenzmodell
 
@@ -2000,104 +3578,62 @@ Eigene bildnerische Arbeit, Bildersammlungen, Themenbereiche.
 
 Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Werktagebuch, Präsentationstechniken.
 
-### TECHNIK UND DESIGN
-
-Wie Anlage A für das Realgymnasium.
-
-### BEWEGUNG UND SPORT
-
-Wie Anlage A, mit folgenden Änderungen:
-
-Im Abschnitt „Bildungs- und Lehraufgabe (1. bis 4. Klasse)“ ist anzufügen: „Die rhythmische und gymnastische Erziehung ist besonders zu berücksichtigen.“
-
-Die Stundensumme in der Unterstufe ist niedriger als in Anlage A. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
-
 ### b) Wahlpflichtgegenstände
 
-### BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
+Wie Anlage A, mit folgender Abweichung:
+
+### CHOR
 
 ### Bildungs- und Lehraufgabe (für alle Klassen):
 
-Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihren Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
+Für den Wahlpflichtgegenstand Chor gilt dieselbe Präambel wie für den Pflichtgegenstand Chor. Darüber hinaus soll im Wahlpflichtgegenstand eine Vertiefung und Erweiterung der inhaltsbezogenen Kompetenzen des Pflichtgegenstandes Chor erfolgen.
 
 ### Didaktische Grundsätze (für alle Klassen):
 
-Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind in besonderem Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
-
-Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus den besonders interessierten und begabten Schülerinnen und Schülern Lern- und Arbeitsfelder zu erschließen, die zusätzliche Fachinhalte bieten und künstlerische Kompetenzen entwickeln. Darüber hinaus sind die Schülerinnen und Schüler anzuregen, eigene Schwerpunkte und Fragestellungen in den Unterricht einzubringen und sich damit auseinander zu setzen.
+Es gelten die für den Pflichtgegenstand vorgesehenen didaktischen Grundsätze.
 
 ### Bildungs- und Lehraufgabe, Lehrstoff:
 
-Wie im Lehrplan des Pflichtgegenstandes des betreffenden Semesters der besuchten Schulstufe
+Grundlage ist der Lehrplan des Pflichtgegenstandes Chor. Die Anwendungsbereiche sollen im Wahlpflichtfach Chor vertieft, ergänzt und in Hinblick auf spezifische Interessen der Schülerinnen und Schüler gestaltet werden.
 
-Darüber hinaus sind folgende Schwerpunktsetzungen aus den drei relevanten Kompetenzbereichen vorzunehmen:
+### ORCHESTER
 
-Bildnerische/Textile/Technische Praxis
+### Bildungs- und Lehraufgabe (für alle Klassen):
 
-- – die Auseinandersetzung mit selbst gewählten Themen und Techniken aus unterschiedlichsten Fachbereichen erweitern und vertiefen;
+Für den Wahlpflichtgegenstand Orchester gilt dieselbe Präambel wie für den Pflichtgegenstand Orchester. Darüber hinaus soll im Wahlpflichtgegenstand eine Vertiefung und Erweiterung der inhaltsbezogenen Kompetenzen des Pflichtgegenstandes Orchester erfolgen.
 
-- – individuelle Interessen, Fähigkeiten und Fertigkeiten weiterentwickeln;
+### Didaktische Grundsätze (für alle Klassen):
 
-- – Reflexion unter besonderer Berücksichtigung österreichischer Kunstwerke und Künstlerpersönlichkeiten.
+Es gelten die für den Pflichtgegenstand vorgesehenen didaktischen Grundsätze.
 
-Reflexion
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-- – fachliche Inhalte exemplarisch selbstständig erschließen;
-
-- – theoretische Inhalte in den Zusammenhang mit der individuellen bildnerisch-gestaltenden Praxis setzen.
-
-Dokumentation und Präsentation
-
-- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen;
-
-- – Persönliche Leistungen und Entwicklungen adäquat dokumentieren.
-
-### Exemplarische Inhalte
-
-Projektarbeiten zu bildnerischen, technischen oder textilen Themenbereichen, experimentelles Arbeiten mit unterschiedlichen Materialien, freies künstlerisches Schaffen, Performanceformen.
-
-Einrichtungen und Medien der Kunstvermittlung, Museen, Sammlungen, Ausstellungen, Kunstmessen, Ateliers, Medien, Fachliteratur.
-
-Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse: Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungen in der Schule oder in öffentlichen Bereichen.
+Grundlage ist der Lehrplan des Pflichtgegenstandes Orchester. Die Anwendungsbereiche sollen im Wahlpflichtfach Orchester vertieft, ergänzt und in Hinblick auf spezifische Interessen der Schülerinnen und Schüler gestaltet werden.
 
 ### B) VERBINDLICHE ÜBUNGEN
 
-Wie Lehrplan des Gymnasiums, Anlage A.
+Wie Anlage A.
 
 ### C) FREIGEGENSTÄNDE
 
-Wie Lehrplan des Gymnasiums, Anlage A.
+Wie Anlage A.
 
 ### D) UNVERBINDLICHE ÜBUNGEN
 
-Wie Lehrplan des Gymnasiums, Anlage A ohne Darstellendes Spiel.
+Wie Anlage A ohne Darstellendes Spiel.
 
-### E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+### E) FÖRDERUNTERRICHT
 
-### 1. Unterstufe
+Wie Anlage A.
 
-### Deutsch in der Deutschförderklasse
+### F) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
-Wie Anlage A achter Teil Abschnitt F.
-
-### Weitere Pflichtgegenstände und verbindliche Übungen
-
-Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin des Schülers.
-
-### Freigegenstände und unverbindliche Übungen
-
-Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
-
-### 2. Oberstufe
-
-### Deutsch in der Deutschförderklasse
-
-Wie Anlage A achter Teil Abschnitt F.
+Wie Anlage A, mit folgender Abweichung:
 
 ### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
 
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
-### Freigegenstände und unverbindliche Übungen
+### Unverbindliche Übungen
 
-Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
