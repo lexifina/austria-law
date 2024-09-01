@@ -204,6 +204,8 @@ In den Fachlehrplänen werden an verschiedenen Stellen Bezüge zu den übergreif
 
 | Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs | x | x |
 
+| Englisch | x | x | x | x | x | x | x |
+
 | Lebende Fremdsprache | x | x | x | x |
 
 | Mathematik und Naturwissenschaften |
@@ -286,7 +288,7 @@ Die Schülerinnen und Schüler können
 
 - – Vor- und Nachteile beruflicher Erwerbstätigkeit benennen.
 
-Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Technik und Design
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Englisch, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht, Technik und Design
 
 ### 3. Gesundheitsförderung
 
@@ -354,7 +356,7 @@ Die Schülerinnen und Schüler können
 
 - – ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen hinterfragen und dagegen auftreten.
 
-Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Erstsprachenunterricht, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Englisch, Erstsprachenunterricht, Kunst und Gestaltung, Mathematik, Musik, Sachunterricht
 
 ### 6. Medienbildung
 
@@ -378,7 +380,7 @@ Die Schülerinnen und Schüler können
 
 - – eigene Medienbeiträge gestalten (und verbreiten).
 
-Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Deutsch, Englisch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht
 
 ### 7. Politische Bildung
 
@@ -386,7 +388,7 @@ Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Deutsch, K
 
 Politische Bildung trägt maßgeblich zu einer partizipativen und inklusiven Gestaltung der Gesellschaft sowie zur Verwirklichung und Weiterentwicklung von Demokratie und Menschenrechten bei. Politische Bildung stützt sich insbesondere auf Empfehlungen und Richtlinien der Kinderechtskonvention und den Referenzrahmen für Demokratiekompetenz des Europarats, die den hohen Stellenwert der Politischen Bildung und das Recht junger Menschen darauf betonen.
 
-Ein grundlegendes Ziel der Politischen Bildung besteht darin, „die Lernenden nicht nur mit Wissen, Verständnis und Kompetenzen auszustatten, sondern sie auch dazu zu befähigen, im Dienste der Menschenrechte, der Demokratie und der Rechtsstaatlichkeit in der Gesellschaft aktiv werden zu wollen“ (Europarats-Charta zur Politischen Bildung und Menschenrechtsbildung 2010: 4). Politische Bildung stellt kontroverse Themen in der Gesellschaft auch im Unterricht als kontrovers dar, vermeidet jede Form der Indoktrination und hat den politisch selbstbestimmten Bürger als Ziel vor Augen.
+Ein grundlegendes Ziel der Politischen Bildung besteht darin, „die Lernenden nicht nur mit Wissen, Verständnis und Kompetenzen auszustatten, sondern sie auch dazu zu befähigen, im Dienste der Menschenrechte, der Demokratie und der Rechtsstaatlichkeit in der Gesellschaft aktiv werden zu wollen“ (Europarats-Charta zur Politischen Bildung und Menschenrechtsbildung 2010). Politische Bildung stellt kontroverse Themen in der Gesellschaft auch im Unterricht als kontrovers dar, vermeidet jede Form der Indoktrination und hat den politisch selbstbestimmten Bürger als Ziel vor Augen.
 
 Politische Bildung orientiert sich an den Lebensbezügen, Interessen und Vorerfahrungen der Schülerinnen und Schüler, greift aktuelle politische Fragestellungen (zB Klimagerechtigkeit, Nachhaltiges Leben und Wirtschaften, Umweltschutz, Migration) auf und setzt sich mit den vielen Facetten politischer Kommunikation im Rahmen des Unterrichts (zB Rollen- und Planspiele, Kinder- und Jugendparlament) auseinander. Sie vermittelt ein Verständnis für lokale und globale Zusammenhänge und Probleme der Menschheit und legt dar, dass eine faire Verteilung und Nutzung von Ressourcen, eine gerechte Friedens- und Sicherheitsordnung und die Einhaltung von Menschenrechten Voraussetzungen für ein friedliches Zusammenleben auf dieser Welt sind.
 
@@ -404,7 +406,7 @@ Die Schülerinnen und Schüler können
 
 - – Verständnis für globale Zusammenhänge zeigen und Möglichkeiten des eigenen Handelns aufzeigen.
 
-Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Lebende Fremdsprache, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Mathematik, Sachunterricht
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Englisch, Kunst und Gestaltung, Lebende Fremdsprache, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Mathematik, Sachunterricht
 
 ### 8. Reflexive Geschlechterpädagogik und Gleichstellung
 
@@ -428,7 +430,7 @@ Die Schülerinnen und Schüler können
 
 - – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln, diese zum Ausdruck bringen und sich nicht durch geschlechtsspezifische Vorurteile und Klischees entmutigen lassen.
 
-Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Sachunterricht, Technik und Design, Mathematik
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Englisch, Kunst und Gestaltung, Sachunterricht, Technik und Design, Mathematik
 
 ### 9. Sexualpädagogik
 
@@ -452,7 +454,7 @@ Die Schülerinnen und Schüler können
 
 - – Fragen stellen und sich bei Problemen an die richtigen Personen oder Stellen wenden.
 
-Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Kunst und Gestaltung, Musik, Sachunterricht
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Englisch, Kunst und Gestaltung, Musik, Sachunterricht
 
 ### 10. Sprachliche Bildung und Lesen
 
@@ -478,7 +480,7 @@ Die Schülerinnen und Schüler können
 
 - – Ähnlichkeiten von und Unterschiede zwischen Sprachen und Sprachverhalten erkennen.
 
-Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht, Technik und Design
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Englisch, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Sachunterricht, Technik und Design
 
 ### 11. Umweltbildung für nachhaltige Entwicklung
 
@@ -566,7 +568,7 @@ Ziele und Vorgaben des Lehrplans werden damit in Form von überprüfbaren und tr
 
 ### 2. Schulische Gestaltungsfreiräume
 
-Die Ausgestaltung der schulischen Freiräume werden an der Schule in einem demokratischen Prozess unter Einbeziehung aller Schulpartner, entlang des Qualitätsrahmens für Schulen, erarbeitet und ausverhandelt. Voraussetzung für das Wirksamwerden schulautonomer Lehrplanbestimmungen ist eine Beratung oder Beschlussfassung im Schulforum bzw. im Klassenforum der jeweiligen Volksschule entsprechend der gesetzlichen Vorgaben.
+Die Ausgestaltung der schulischen Freiräume werden an der Schule in einem demokratischen Prozess unter Einbeziehung aller Schulpartner, entlang des Qualitätsrahmens für Schulen, erarbeitet und ausverhandelt. Voraussetzung für das Wirksamwerden schulautonomer Lehrplanbestimmungen ist eine Beratung oder Beschlussfassung im Schulforum bzw. im Klassenforum der jeweiligen Volksschule entsprechend der gesetzlichen Vorgaben. In zumindest teilweise englischsprachig geführten Schulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes sind in den teilweise englischsprachig geführten Klassen (bilingual geführte Klassen) keine weiteren Schwerpunktsetzungen möglich. Es kommt der Lehrplan für den Pflichtgegenstand Englisch zur Anwendung.
 
 Die inhaltlich-thematischen Angebote und die angestrebten Kompetenzen sind auf die Bildungsaufgabe der Volksschule sowie auf den Erhalt der Übertrittsmöglichkeiten in weiterführende Schularten abzustimmen.
 
@@ -582,7 +584,7 @@ Im Rahmen der schulautonomen Gestaltungsmöglichkeiten können in der 1. bis zur
 
 Die Gesamtstundenanzahl im Pflichtgegenstand Bewegung und Sport im Ausmaß von zehn Jahreswochenstunden darf nicht unterschritten werden. Eine gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig. Das Gesamtstundenausmaß von 90 Wochenstunden darf nicht überschritten werden.
 
-Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht bzw. verringert, sind jedenfalls die „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoffe“ und gegebenenfalls die „Bildungs- und Lehraufgabe“ sowie die „Didaktischen Grundsätze“ entsprechend zu ergänzen bzw. zu verringern. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schülerinnen und Schüler berücksichtigende Erweiterung zu handeln, die nicht Bildungsinhalte anderer Schularten in wesentlichen Bereichen vorwegnehmen darf.
+Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht bzw. verringert, dann kann allenfalls zusätzlicher Lehrstoff („Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“) ausgewiesen und können die „Bildungs- und Lehraufgabe“ sowie die „Didaktischen Grundsätze“ ergänzt werden. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schülerinnen und Schüler berücksichtigende Erweiterung zu handeln, die nicht Bildungsinhalte anderer Schularten in wesentlichen Bereichen vorwegnehmen darf.
 
 ### 4. Dauer einer unterrichtlichen Einheit
 
@@ -606,6 +608,8 @@ Sonderpädagogische Förderung unterstützt Kinder und Jugendliche mit spezifisc
 
 In den Unterrichtsgegenständen Deutsch und Mathematik sind auf der 4. Schulstufe jeweils vier bis sechs Schularbeiten im Schuljahr abzuhalten. Dabei ist sicherzustellen, dass im zweiten Semester jeweils zumindest zwei Schularbeiten stattfinden.
 
+Bei Verwendung von Englisch als Unterrichtssprache in zumindest teilweise englischsprachig geführten Schulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes sind in bilingual geführten Klassen im Unterrichtsgegenstand Deutsch auf der 4. Schulstufe zumindest vier Schularbeiten im Schuljahr abzuhalten. Dabei ist sicherzustellen, dass im zweiten Semester zumindest zwei Schularbeiten stattfinden. Im Unterrichtsgegenstand Englisch ist auf der 4. Schulstufe zumindest eine Schularbeit im zweiten Semester abzuhalten. Insgesamt sind in den Sprachgegenständen Deutsch und Englisch zusammen höchstens sechs Schularbeiten im Schuljahr abzuhalten. Im Unterrichtsgegenstand Mathematik sind auf der 4. Schulstufe vier bis sechs Schularbeiten im Schuljahr abzuhalten. Dabei ist sicherzustellen, dass im zweiten Semester jeweils zumindest zwei Schularbeiten stattfinden.
+
 ### 8. Förderunterricht
 
 Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes („Frühwarnsystem“) dar, um Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die schon früh im Unterrichtsjahr im betreffenden Pflichtgegenstand auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
@@ -614,7 +618,7 @@ Eine gezielte Förderung setzt eine genaue und sensible Beobachtung, unter Zuhil
 
 Schülerinnen und Schüler sind verpflichtet, den Förderunterricht zu besuchen, sofern der Bedarf an einer Förderung durch die Klassenlehrperson oder die unterrichtende Lehrperson festgestellt wird (§ 12 Abs. 6 Schulunterrichtsgesetz).
 
-Förderunterricht kann entweder in der dafür vorgesehenen Förderstunde laut Stundentafel oder integrativ im Unterricht stattfinden. Die voraussichtliche Dauer des Förderunterrichts, die Art der Förderung sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht („Deutsch“ und/oder „Mathematik“), ist in einem schriftlichen Förderkonzept anzugeben.
+Förderunterricht kann entweder in der dafür vorgesehenen Förderstunde laut Stundentafel oder integrativ im Unterricht stattfinden. Die voraussichtliche Dauer des Förderunterrichts, die Art der Förderung sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht („Deutsch“, „Englisch“ bei Englisch als Unterrichtssprache in bilingual geführten Klassen an zumindest teilweise englischsprachig geführten Schulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes und/oder „Mathematik“), ist in einem schriftlichen Förderkonzept anzugeben.
 
 Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht hat sich am Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnern und Schüler zu orientieren und kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
 
@@ -752,6 +756,20 @@ Im Freizeitteil ist verstärkt auf individuelle Interessen und Begabungen der Sc
 
 Erholungsphasen sowie Freiräume zur selbstbestimmten Planung durch Schülerinnen und Schüler sind zu berücksichtigen. Bewegung im Freien und individuelle Rückzugsmöglichkeiten sind ausreichend vorzusehen. Projekte können unter Wahrung der Zeiteinheiten übergreifend in Lern- und Freizeit organisiert werden. Teil der Freizeit ist das Mittagessen mit einem altersgerechten, gesunden, wenn möglich regionalen und biologischen, Speisenangebot. Aspekte der Ernährungspädagogik sind in dieser Betreuungsphase zu berücksichtigen.
 
+### 13. Förderung mehr- und fremdsprachlicher Kompetenz
+
+Zur Förderung mehr- und fremdsprachlicher Kompetenzen stehen unterschiedliche schulautonome Möglichkeiten zur Verfügung:
+
+- – Führung schulautonomer zusätzlicher Fremdsprachen als Freigegenstand, verbindliche und unverbindliche Übungen.
+
+- – Einsatz von „Content and Language Integrated Learning“ (CLIL), dh. Fremdsprache als Arbeitssprache in einzelnen Unterrichtsgegenständen: Unter CLIL ist die Verwendung einer Fremdsprache zur integrativen Vermittlung von Lerninhalten und Sprachkompetenz außerhalb des Fremdsprachenunterrichts zu verstehen. Dabei muss sichergestellt sein, dass die Fachsprache jedenfalls auf Deutsch erworben wird. Ausgenommen von dieser Regelung sind Unterrichtssprache und Fremdsprachen. Wird CLIL eingesetzt, so sind Sprache und Ausmaß der Wochenstunden festzulegen.
+
+- – Führung des Erstsprachenunterrichts: Für Schülerinnen und Schüler, die lebensweltlich mehrsprachig aufwachsen, besteht die Möglichkeit am Erstsprachenunterricht teilzunehmen. Der Erstsprachenunterricht kann grundsätzlich in jeder Sprache angeboten werden, sofern Bedarf angemeldet wird und die personellen und stellenplanmäßigen Ressourcen gegeben sind.
+
+Darüber hinaus kann die zuständige Schulbehörde auf Antrag der Schulleitung, bei Privatschulen auf Antrag des Schulerhalters, gemäß § 16 Abs. 3 SchUG die Führung einer lebenden Fremdsprache als Unterrichtssprache anordnen. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Der Lehrplan der jeweiligen Schulform bleibt davon unberührt.
+
+Bei Verwendung von Englisch als Unterrichtssprache in zumindest teilweise englischsprachig geführten Schulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes, ersetzt in den teilweise englischsprachig geführten Klassen (bilingual geführte Klassen) der Unterrichtsgegenstand Englisch den Unterrichtsgegenstand Lebende Fremdsprache. Die Alphabetisierung in der Grundstufe I erfolgt in beiden Sprachen, eine flexible Gruppenbildung gemäß § 8a Abs. 1 Z 4 des Schulorganisationsgesetzes ist möglich. An Schulen mit Klassen, die bilingual geführt werden, sind die Schülerinnen und Schüler mündlich wie auch schriftlich auf ein ausgewogenes Niveau in den Sprachen Deutsch und Englisch hinzuführen. Dies hat sich im Unterricht sowie in der Leistungsfeststellung abzubilden. Das Fachvokabular soll in beiden Sprachen beherrscht werden. In allen Unterrichtsgegenständen, mit Ausnahme von Religion und den Sprachen, sind zweisprachige Aufgabenstellungen im Zuge von Leistungsfeststellungen zulässig. Die unterschiedlichen Ausgangs-Sprachniveaus der Schülerinnen und Schüler sind anfänglich zu berücksichtigen. In jenen Unterrichtsgegenständen, die bilingual unterrichtet werden, soll die weniger dominante Sprache zunehmend in mündlichen und schriftlichen Leistungsfeststellungen abgebildet werden.
+
 ## SECHSTER TEIL
 
 ## STUNDENTAFELN
@@ -806,7 +824,7 @@ _______________________________
 
 ### b) Stundentafel der 1. bis 4. Schulstufe
 
-| Schulstufen und Wochenstunden |
+| Schulstufen und Wochenstunden1 |
 
 | Pflichtgegenstände | 1. | 2. | 3. | 4. | Gesamt |
 
@@ -814,9 +832,9 @@ _______________________________
 
 | Sprachen |
 
-| Deutsch | 7 | 7 | 7 | 7 |
+| Deutsch5 | 7 | 7 | 7 | 7 |
 
-| Lebende Fremdsprache | - | - | 1 | 1 |
+| Lebende Fremdsprache5 | - | - | 1 | 1 |
 
 | Mathematik, Naturwissenschaften, Wirtschaft und Gesellschaft |
 
@@ -838,7 +856,7 @@ _______________________________
 
 | Verbindliche Übungen |
 
-| Lebende Fremdsprache | x2 | x2 | - | - |
+| Lebende Fremdsprache5 | x2 | x2 | - | - |
 
 | Verkehrs- und Mobilitätsbildung | x3 | x3 | x3 | x3 |
 
@@ -846,15 +864,27 @@ _______________________________
 
 | Förderunterricht4 | 1 | 1 | 1 | 1 |
 
-_______________________________
-
-1 In der 1. bis 4. Schulstufe der Volksschule können im Bereich der Pflichtgegenstände und der verbindlichen Übungen die Wochenstunden pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens vier Wochenstunden, erhöht bzw. verringert werden. Eine Verringerung des Stundenausmaßes im Pflichtgegenstand Religion ist nicht zulässig. Die Gesamtstundenanzahl im Pflichtgegenstand Bewegung und Sport im Ausmaß von zehn Jahreswochenstunden darf nicht unterschritten werden. Eine gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig. Das Gesamtstundenausmaß von 90 Wochenstunden darf nicht überschritten werden.
+1 In der 1. bis 4. Schulstufe der Volksschule können im Bereich der Pflichtgegenstände und der verbindlichen Übungen die Wochenstunden pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens vier Wochenstunden, erhöht bzw. verringert werden. Eine Verringerung des Stundenausmaßes im Pflichtgegenstand „Religion“ ist nicht zulässig. Die Gesamtstundenanzahl im Pflichtgegenstand „Bewegung und Sport“ im Ausmaß von zehn Jahreswochenstunden darf nicht unterschritten werden. Eine gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig. Das Gesamtstundenausmaß von 90 Wochenstunden darf nicht überschritten werden.
 
 2 Das x² bei der verbindlichen Übung „Lebende Fremdsprache“ bedeutet, dass diese in der Grundstufe I mit 32 Jahresstunden integrativ zu unterrichten sind. Dies ist im Rahmen der zur Verfügung stehenden Gesamtwochenstundenzahl der Unterrichtsgegenstände zu berücksichtigen, die Gesamtwochenstundenzahl wird dadurch nicht verändert.
 
 3 Das x³ ist bei der verbindlichen Übung „Verkehrs- und Mobilitätsbildung“ vermerkt. Das heißt: in allen vier Schulstufen ist die „Verkehrs- und Mobilitätsbildung“ mit jeweils zehn Jahresstunden integrativ, im Rahmen der zur Verfügung stehenden Gesamtwochenstundenzahl der Unterrichtsgegenstände zu berücksichtigen. Die Gesamtwochenstundenzahl wird dadurch nicht verändert.
 
-4 Der Förderunterricht in der Grundschule ist als fachübergreifender Unterricht je Unterrichtsjahr und Klasse bei Bedarf, für Schülerinnen bzw. Schüler, die eines zusätzlichen Lernangebotes bedürfen, anzubieten. Dieser Förderunterricht kann additiv oder integrativ durchgeführt werden. Bei der Feststellung der Förderbedürftigkeit durch die Lehrerin bzw. den Lehrer gemäß § 12 Abs. 6 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichts, die Art der Förderung sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht („Deutsch“ und/oder „Mathematik“), in einem schriftlichen Förderkonzept anzugeben.
+4 Der Förderunterricht in der Grundschule ist als fachübergreifender Unterricht je Unterrichtsjahr und Klasse bei Bedarf für Schülerinnen bzw. Schüler, die eines zusätzlichen Lernangebotes bedürfen, anzubieten. Dieser Förderunterricht kann additiv oder integrativ durchgeführt werden. Bei der Feststellung der Förderbedürftigkeit durch die Lehrerin bzw. den Lehrer gemäß § 12 Abs. 6 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichts, die Art der Förderung sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht („Deutsch“, „Englisch“ bei Englisch als Unterrichtssprache für bilingual geführte Klassen an zumindest teilweise englischsprachig geführten Schulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes und/oder „Mathematik“), in einem schriftlichen Förderkonzept anzugeben.
+
+5 Anpassung in der Stundentafel für bilingual geführte Klassen an zumindest teilweise englischsprachig geführten Schulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes :
+
+Die integrativ geführte verbindliche Übung „Lebende Fremdsprache“ in der Grundstufe I wird als verbindliche Übung „Englisch“ geführt. Der Pflichtgegenstand „Lebende Fremdsprache“ in der Grundstufe II wird als Pflichtgegenstand „Englisch“ geführt.
+
+In der Grundstufe I ist als Lebende Fremdsprache der Pflichtgegenstand „Englisch“ zu führen.
+
+Für die Grundstufe I gilt: In den Pflichtgegenständen „Deutsch“ und „Englisch“ sind jeweils vier Wochenstunden vorzusehen. Die Alphabetisierung erfolgt in beiden Sprachen, eine flexible Gruppenbildung gemäß § 8a Abs. 1 Z 4 des Schulorganisationsgesetzes ist möglich.
+
+Für die Grundstufe II gilt: Im Pflichtgegenstand „Deutsch“ sind fünf Wochenstunden und im Pflichtgegenstand „Englisch“ sind vier Wochenstunden vorzusehen.
+
+Es sind die Vorgaben für die autonome Gestaltung der Stundentafel zu beachten: Eine Verringerung des Stundenausmaßes im Pflichtgegenständen „Religion“ ist nicht zulässig. Die Gesamtstundenanzahl im Pflichtgegenstand „Bewegung und Sport“ im Ausmaß von zehn Jahreswochenstunden darf nicht unterschritten werden. Eine gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig. Das Gesamtausmaß von 90 Wochenstunden darf nicht überschritten werden.
+
+Weitere schulautonome Gestaltungen der Stundentafel sind nicht möglich.
 
 | Unverbindliche Übungen |
 
@@ -897,8 +927,6 @@ _______________________________
 | Interessen- und Begabungsförderung | 2 | 2 | 2 | 2 |
 
 | Erstsprachenunterricht | 2–6 | 2–6 | 2–6 | 2–6 |
-
-__________________________
 
 1 Im Sinne einer flexiblen Organisation können die unverbindlichen Übungen bei schulautonomen Lehrplanbestimmungen geblockt oder im gleichen Wochenstundenausmaß während des ganzen Unterrichtsjahres geführt werden. „(1)“ bedeutet, dass eine unverbindliche Übung auch mit weniger als einer ganzen Wochenstunde geführt werden kann.
 
@@ -2436,7 +2464,7 @@ Anwendungsbereiche
 
 Sprache ist ein wichtiges Instrument zur Welt- und Kulturaneignung, zur Identitätsentwicklung und zum Gestalten von Gemeinschaft. Der Deutschunterricht in der Grundschule hat die Aufgabe, Schülerinnen und Schüler in ihrer Bereitschaft und Fähigkeit zu mündlicher und schriftlicher Kommunikation, zu Austausch, Information und Reflexion zu fördern. Dazu dient das Lernen mit und über Sprache unter Berücksichtigung der individuellen Voraussetzungen und der sprachlichen Vorbildung der Schülerinnen und Schüler (Deutsch als Erstsprache, Zweitsprache, Fremdsprache). Der Unterricht soll Freude am Umgang mit Sprache in ihren verschiedenen Ausprägungen wecken und so zum Sprechen, (Zu-)Hören, Lesen und Schreiben anregen.
 
-Durch geeignete Diagnose und Förderung ist die evidenzbasierte Absicherung der basalen und erweiterten Lesekompetenz anzustreben. Maßnahmen zur Lesemotivation unterstützen beim Aufbau der Lesekompetenz und knüpfen dabei an den Lernstand der Schülerinnen und Schülern an.
+Durch geeignete Diagnose und Förderung ist die evidenzbasierte Absicherung der basalen und erweiterten Lesekompetenz anzustreben. Maßnahmen zur Lesemotivation unterstützen beim Aufbau der Lesekompetenz und knüpfen dabei an den Lernstand der Schülerinnen und Schüler an.
 
 Ein sich an der Lebenswelt von Schülerinnen und Schülern der Grundschule orientierender, zeitgemäßer Unterricht integriert den Einsatz digitaler Medien. Durch einen konstruktiven, kreativen, reflexiven und kritischen Umgang mit Medien sammeln die Lernenden vielfältige Erfahrungen. Sie nutzen digitale Medien und Angebote als Informationsquelle, zur Unterhaltung sowie zur Produktion eigener Texte und Medienbeiträge und reflektieren diese kritisch. Handlungs- und produktionsorientierte Lernszenarien ermöglichen dabei eine ganzheitliche und kreative Auseinandersetzung mit Texten.
 
@@ -2680,7 +2708,7 @@ Die Schülerinnen und Schüler können
 
 - – unter Berücksichtigung von Hörverstehen, Sprechhandlungen und sprachlichen Gestaltungsmitteln eine Kommunikationskultur anwenden und einfordern.
 
-- – ausdrucksvoll und an der Standardsprache ausgerichtet Beobachtungen und Sachverhalte in monologischen wie dialogischen Sprechbeiträgen adressatengerecht und situationsgerecht sprechen.7
+- – ausdrucksvoll und an der Standardsprache ausgerichtet über Beobachtungen und Sachverhalte in monologischen wie dialogischen Sprechbeiträgen adressatengerecht und situationsgerecht sprechen.7
 
 ### Kompetenzbereich Lesen
 
@@ -3223,6 +3251,326 @@ Anwendungsbereiche haben repräsentativen Charakter und bezeichnen handlungsorie
 Im Sprachunterricht gilt allgemein das Prinzip der sukzessiven Erweiterung der Lebenswelt. Themen werden daher innerhalb der gesamten Primarstufe wiederkehrend und vertiefend behandelt und im Sinne des Transferlernens auf ähnliche Situationen angewendet. Im Laufe der Primarstufe wird der Blick von der persönlichen Lebenswelt um einzelne Aspekte der fremdsprachlichen Kultur erweitert, und die Wahrnehmung und Akzeptanz von kulturellen Unterschieden wird gefördert.
 
 | 1Bildungs-,Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
+
+### ENGLISCH
+
+### Bildungs- und Lehraufgabe (1. bis 4. Schulstufe):
+
+Sprache ist ein wichtiges Instrument zur Welt- und Kulturaneignung und maßgeblich für die Identitätsentwicklung in einer globalisierten, mehrsprachig geprägten Welt.5, 7 Der Englischunterricht in der bilingualen Primarstufe hat zum Ziel, eine grundlegende Sprachhandlungsfähigkeit zu entwickeln, die in lebensnahen, kindgerechten und kognitiv anregenden Situationen erlernt und erprobt wird. Englisch kann für die einzelne Schülerin und den einzelnen Schüler Erst-, Zweit- oder Fremdsprache sein. Diese unterschiedlichen Sprachausgangslagen sind zu berücksichtigen. Die Schülerinnen und Schüler werden bei der Entwicklung von Sprachkompetenz und Sprachbewusstsein sowie ihrer individuellen Zwei- und Mehrsprachigkeit und interkulturellen Kompetenz5 unterstützt.
+
+Der Unterricht soll Freude am Umgang mit der englischen Sprache wecken, zum (Zu)Hören/Sprechen, Lesen, Verfassen von Texten und (Recht-)Schreiben/Sprachbetrachtung anregen und den Wert der Zwei- und Mehrsprachigkeit bewusst machen. Dabei wird auch auf die globale Rolle von Englisch als Lingua Franca eingegangen.7
+
+Ein systematischer Aufbau von standard- und bildungssprachlichen Kompetenzen10 (mündlich und schriftlich) unter Rücksichtnahme auf Englisch und seine Varietäten ist im Unterricht zentral und in Verbindung mit den anderen Gegenständen des bilingualen Unterrichts zu sehen.
+
+### Didaktische Grundsätze (1. bis 4. Schulstufe):
+
+Der Fokus der Unterrichtsgestaltung liegt auf der Bereitstellung einer förderlichen Lernumgebung und auf dem Lernprozess, in dem ein kontinuierlicher Kompetenzaufbau erfolgt. Direkte Begegnungen mit Native Speakers und internationalen Sprecherinnen und Sprechern schaffen zusätzliche Möglichkeiten für die Auseinandersetzung mit authentischen Sprachvorbildern.
+
+Die vier Kompetenzbereiche (Zu-)Hören/Sprechen, Lesen, Verfassen von Texten und (Recht-)Schreiben/Sprachbetrachtung sind miteinander vernetzt zu vermitteln. Die mündliche und schriftliche Mitteilungsfähigkeit der Schülerinnen und Schüler entwickelt sich kontinuierlich durch einen differenzierenden Unterricht, der die unterschiedlichen Ausgangslagen der Schülerinnen und Schüler berücksichtigt.
+
+Eine Aufgabenkultur, die geprägt ist durch vielfältige Methoden, Materialien und (digitale) Medien, ermöglicht ein individualisiertes Lernen. Die Lehrperson setzt abwechslungsreiche Arbeits- und Sozialformen ein, in denen Schülerinnen und Schüler Englisch in für sie inhaltlich bedeutsamen Situationen und Kontexten anwenden. Der Einsatz eines Sprachenportfolios kann sie beim Reflektieren ihres Sprachlernfortschritts unterstützen.
+
+Der Aufbau einer basalen Lesekompetenz ermöglicht es den Schülerinnen und Schülern, annähernd fehlerfrei und flüssig altersadäquate Texte zu lesen bzw. vorzulesen. Lesekompetenz und Lesemotivation bilden gemeinsam die Grundlage dafür, dass Schülerinnen und Schüler Freude am Lesen entwickeln und diese erhalten bleibt. Dadurch können sie kontinuierliche Fortschritte in der Lesefertigkeit erzielen und ein stabiles Lese-Selbstkonzept aufbauen.10
+
+Beim Verfassen von Texten steht der Schreibprozess im Mittelpunkt. Das Planen, Formulieren und Überarbeiten von Texten unterschiedlicher Schreibintentionen wird schrittweise durch Strategien entwickelt.
+
+Der Bereich (Recht-)Schreiben und Sprachbetrachtung zielt auf das nachhaltige Beherrschen eines begrenzten Schreibwortschatzes sowie Grundeinsichten in Funktionen und Strukturen der englischen Sprache ab. Der Rechtschreiberwerb wird durch angemessene Rechtschreibstrategien und Übungstechniken unterstützt.
+
+Durch einen konstruktiven, kreativen und kritischen Medienumgang6 sammeln die Schülerinnen und Schüler Erfahrungen beim Sprachhandeln und bei der Sprachreflexion. Sie nutzen und reflektieren digitale Medien und Angebote als Informationsquelle und zur Produktion eigener Texte.
+
+Englisch ist auf allen Schulstufen auch in anderen Gegenständen (mit Ausnahme von Deutsch) als Unterrichts- und Arbeitssprache einzusetzen.
+
+Dieser Lehrplan greift folgende übergreifende Themen auf: Entrepreneurship Education2, Interkulturelle Bildung5, Medienbildung6, Politische Bildung7, Reflexive Geschlechterpädagogik und Gleichstellung8, Sexualpädagogik9, Sprachliche Bildung und Lesen10.
+
+### Zentrale fachliche Konzepte (1. bis 4. Schulstufe):
+
+Die inhaltliche Konzeption des Faches Englisch orientiert sich an den zentralen fachlichen Konzepten Kommunikation und Wirkung, Inhalt und Form, Norm und Wandel sowie Mehrsprachigkeit und Gesellschaft. Sie bilden in ihrer Gesamtheit grundlegende Aspekte des konzeptionellen Wissens für den Englischunterricht und stellen einen übergeordneten Orientierungsrahmen für die Auswahl der Anwendungsbereiche sowie der damit verknüpften Kompetenzen dar.
+
+### Kommunikation und Wirkung
+
+Dieses Konzept fokussiert auf das sprachlich angemessene Interagieren in alltagsnahen Kommunikationssituationen. Der Zweck der Kommunikation steht im Vordergrund (zB Darstellungs-, Ausdrucks- und Appellfunktion). Schülerinnen und Schüler verstehen, dass Äußerungen immer in einen bestimmten Kontext eingebettet sind.
+
+### Inhalt und Form
+
+Sprachhandlungen können unterschiedliche Funktionen haben. Das Konzept verschränkt die rezeptiven (Hören, Lesen) und produktiven (Sprechen, Schreiben) Kompetenzbereiche mit den Strukturen einer Sprache. Schülerinnen und Schüler erkennen die Bedeutung verschiedener sprachlicher Mittel (Aussprache/Intonation, Wortschatz, Strukturen, Rechtschreibung) für die praktische Nutzung der Sprache. Inhaltliches Lernen und der Aufbau von Sprachstrukturen sind miteinander verwoben.
+
+### Norm und Wandel
+
+Sprache ist als ein System von Zeichen zu verstehen, das Regeln unterworfen ist. Schülerinnen und Schüler kennen verschiedene sprachliche Systeme (zB Erstsprachen, Alltagssprachen, Bildungssprachen, Bildsprachen, Fremdsprachen) und können diese miteinander vergleichen. Sie erleben, dass sprachliche Normen von gesellschaftlichen Veränderungen beeinflusst werden und sich ständig weiterentwickeln.
+
+### Mehrsprachigkeit und Gesellschaft
+
+Dieses Konzept bezieht sich auf individuelle und gesellschaftliche Mehrsprachigkeit sowie kulturell geprägte Handlungsmuster.5, 7, 8 Schülerinnen und Schüler erfahren eine umfassende sprachliche Bildung, die gesellschaftliche Teilhabe ermöglicht, das gesamte sprachliche Repertoire eines Menschen als identitätsbildend anerkennt und dessen Entwicklung unterstützt.
+
+Die fachlichen Konzepte sind miteinander zu vernetzen, altersgemäß zu bearbeiten und bei der Auswahl und Vermittlung von Themen und Inhalten zu berücksichtigen.
+
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Schulstufe):
+
+Der Englischunterricht orientiert sich am Lehrplan für Deutsch und am Gemeinsamen europäischen Referenzrahmen für Sprachen des Europarates. Die zu erwerbenden Kompetenzen gliedern sich in die vier Kompetenzbereiche
+
+- – (Zu-) Hören/Sprechen,
+
+- – Lesen,
+
+- – Verfassen von Texten und
+
+- – (Recht-) Schreiben/Sprachbetrachtung.
+
+Die Kompetenzbereiche sind eng miteinander verknüpft, bedingen einander, ergeben gemeinsam mit den zentralen fachlichen Konzepten den Kern des Unterrichtsfaches und bauen sich in Synergie zum Deutschunterricht auf. Sie sind nicht hierarchisch, sondern miteinander vernetzt zu denken.
+
+Der Bereich (Zu-)Hören/Sprechen ist eine grundlegende Voraussetzung für die Entwicklung des Sprechens und fokussiert auf das Erfassen einzelner Laute, Wörter, Wortgruppen und das Verstehen von Äußerungen in einfachen alltagsnahen Sprechsituationen. Ausgehend vom bewussten Hören und deutlich artikulierten Sprechen als Grundlage für den Schriftspracherwerb führt die Kompetenzerweiterung zum aktiven Zuhören sowie zum monologischen und dialogischen Sprechen.
+
+Lesen bildet die Grundlage für lebenslanges Lernen im Sinne einer reflexiven Grundbildung.10 Es umfasst das Verstehen auf Wort-, Satz- und Textebene sowie das Erschließen von Informationen und Inhalten aus Texten unterschiedlicher Länge und reicht von einem globalen Verständnis bis zum Erfassen von Details.
+
+Im Verfassen von Texten geht es um einen kreativen, inhaltsadäquaten, situationsangemessenen und adressatengerechten Umgang mit konzeptionell mündlichen und schriftlichen Texten auf der Grundlage der Mitteilungsbereitschaft und entsprechend dem individuellen Sprachniveau.
+
+Der Bereich (Recht-)Schreiben/Sprachbetrachtung umfasst die Alphabetisierung, das nachhaltige Beherrschen eines begrenzten Schreibwortschatzes sowie Grundeinsichten in Funktion und Struktur der englischen Sprache. Durch Untersuchen und Vergleichen von gesprochenen und geschriebenen Sprachen werden Ähnlichkeiten und Unterschiede bewusstgemacht.
+
+### Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Schulstufe):
+
+Schülerinnen und Schüler erwerben die nachfolgenden Kompetenzen unter Berücksichtigung ihrer sprachlichen Vorkenntnisse und ihres individuellen Sprach- und Lernstands.
+
+Die Anwendungsbereiche sind inhaltlich mit den zentralen fachlichen Konzepten und Kompetenzbereichen vernetzt, unterstützen den Kompetenzerwerb, sind verbindlich umzusetzen und eigenverantwortlich zu gestalten. Es obliegt der Lehrperson, mit welchen Themen sie die Anwendungsbereiche erarbeitet.
+
+1. Schulstufe:
+
+Kompetenzbereich (Zu-)Hören/Sprechen
+
+Die Schülerinnen und Schüler können
+
+- – aufmerksam zuhören und aufbauend auf einem altersadäquaten Wortschatz ausdrucksvoll und lautrichtig sprechen,
+
+- – sich unter Nutzung von angebotenen Rede- und Sprachhilfen (Scaffolds) mitteilen, anderen zuhören und sich an Gesprächen zu Alltagsthemen sprachlich angemessen beteiligen.2
+
+Kompetenzbereich Lesen
+
+Die Schülerinnen und Schüler können
+
+- – eine Graphem-Phonem-Korrespondenz herstellen,
+
+- – einfache Wortbausteine, Wörter, Wortgruppen, Sätze und kurze Texte unter Anleitung lesen und verstehen,
+
+- – in Vorlesesituationen altersadäquaten Texten über einen angemessenen Zeitraum mitlesend folgen,
+
+- – einfache Handlungsabläufe und Zusammenhänge aus (vor-)gelesenen einfachen Texten erfassen.
+
+Kompetenzbereich Verfassen von Texten
+
+Die Schülerinnen und Schüler können
+
+- – ausgehend vom mündlichen Erzählen ihr Mitteilungsbedürfnis bildlich oder schriftlich umsetzen und einfache (gegebenenfalls vorgegebene) Satzmuster einsetzen,
+
+- – Wörter und kurze Sätze schreiben und sie (bei Bedarf) angeleitet überarbeiten.
+
+Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
+
+Die Schülerinnen und Schüler können
+
+- – erarbeitete Zeichen und Formen, Laute und Buchstaben ganzheitlich wahrnehmen, differenzieren und grafomotorisch umsetzen,
+
+- – Wörter des erarbeiteten Wortschatzes akustisch, visuell und sprechmotorisch durchgliedern und zunehmend richtig schreiben,
+
+- – Unterschiede in gesprochener und geschriebener Sprache auf der Laut-, Buchstaben-, Wort- und Satzebene erkennen sowie Sätze als Sinneinheit wahrnehmen.10
+
+Anwendungsbereiche
+
+- – spielerisches Erproben von Sprechsituationen durch Sprach-, Bewegungs- und Rollenspiele unter Berücksichtigung von Mimik und Gestik; Einsatz audiovisueller und digitaler Medien
+
+- – gemeinsames Finden und Reflektieren von Gruppen- und Gesprächsregeln, kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten5, 7
+
+- – mündliches und schriftliches Experimentieren im Bereich der phonologischen Bewusstheit (lautliche Eigenheiten, Vergleichen von Laut- und Schriftbildern sowie akustische Wortgliederungen (Silbenklatschen ua.)
+
+- – Schreibübungen von Buchstaben, einfachen Wörtern und Satzstrukturen
+
+- – vielseitige Übungen zum aufbauenden Zusammenlauten, Speichern und Wiedergeben von Buchstabengruppen, Wörtern und Sätzen
+
+- – kreatives, handlungs- und produktionsorientiertes Bearbeiten von ausgewählten literarischen Texten (Reime, Gedichte, Lieder) zur Wortschatzerweiterung durch angeleitetes praktisches Handeln und aktiven Gebrauch der Sinne
+
+- – Nutzen von zielgruppenadäquaten Sach- und Gebrauchstexten
+
+- – Nutzen von Schreibanlässen ausgehend von mündlichem Erzählen, bildlichem Darstellen und ersten Wörtern unter Berücksichtigung der individuellen Voraussetzungen
+
+2. Schulstufe:
+
+Kompetenzbereich (Zu-)Hören/Sprechen
+
+Die Schülerinnen und Schüler können
+
+- – deutlich, ausdrucksvoll und an der Standardsprache orientiert sprechen und in alltäglichen Sprechsituationen mit zunehmender Sicherheit auf Basis eines altersadäquaten Wortschatzes anwenden,
+
+- – sich unter Nutzung von angebotenen Rede- und Sprachhilfen (Scaffolds) mitteilen, anderen aufmerksam zuhören und sich unter Einhaltung vereinbarter Regeln an einfachen Gesprächssituationen beteiligen.2
+
+Kompetenzbereich Lesen
+
+Die Schülerinnen und Schüler können
+
+- – ihre Leseflüssigkeit steigern, zunehmend klanglich strukturiert lesen sowie erste Strategien in Texten für ein Textverständnis einsetzen,
+
+- – Wörter, Wortgruppen, Sätze und kurze Texte zunehmend selbständig lesen und verstehen sowie altersangemessenen (auch vorgelesenen) Texten mit konkreten Hilfestellungen (zB Bilder, Wortschatzlisten) Inhalte entnehmen und ihre Meinung dazu äußern,10
+
+- – einfache Handlungsabläufe und Zusammenhänge von (vor-) gelesenen einfachen Texten erschließen und wiedergeben.
+
+Kompetenzbereich Verfassen von Texten
+
+Die Schülerinnen und Schüler können
+
+- – ausgehend vom mündlichen Erzählen das Mitteilungsbedürfnis durch einfache Wortgruppen, Sätze oder kurze Texte umsetzen sowie einfache Satzmuster situationsbezogen anwenden,
+
+- – Sätze und kurze Texte schreiben und sie (bei Bedarf) angeleitet überarbeiten.
+
+Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
+
+Die Schülerinnen und Schüler können
+
+- – Buchstaben und Zeichen in einer der Schulschrift angenäherten Form auf- und abschreiben sowie beim Schreiben von kurzen Sätzen oder Texten einen erarbeiteten Wortschatz in orthografisch richtiger Schreibweise zunehmend korrekt anwenden,
+
+- – Wörter in Wortbausteine trennen, einfache Regelhaftigkeiten der Rechtschreibung erkennen sowie Ordnungs- und Suchübungen als Vorbereitung für die Wörterbucharbeit durchführen,
+
+- – die Interpunktion als Hinweis für die Stimmführung nutzen, die wichtigsten Wortarten in ihrer Funktion verstehen und aus Wörtern syntaktisch korrekte Sätze bauen.
+
+Anwendungsbereiche
+
+- – spielerisches Erproben von Sprechsituationen durch Sprach-, Bewegungs- und Rollenspiele unter Berücksichtigung von Mimik, Gestik und Intonation8; Einsatz audiovisueller und digitaler Medien6
+
+- – gemeinsames Finden und Reflektieren von Gruppen- und Gesprächsregeln, kommunikatives Handeln reflektiert wahrnehmen, verstehen und gewaltfrei gestalten5, 7
+
+- – mündliches Experimentieren im Bereich der phonologischen Bewusstheit (Silbengliederung, Reimwörter, ua.)
+
+- – kreatives, handlungs- und produktionsorientiertes Bearbeiten von ausgewählten literarischen Texten (Kinderliteratur)2, 5, 7, 8 zur Wortschatzerweiterung durch angeleitetes praktisches Handeln und aktiven Gebrauch der Sinne zB durch theaterpädagogische Übungen
+
+- – Ausführen von bestimmten Handlungen mit Hilfe von Sach- und Gebrauchstexten
+
+- – Nutzen von Schreibanlässen ausgehend von mündlichem Erzählen, bildlichem Darstellen und ersten Wörtern unter Berücksichtigung der individuellen Voraussetzungen
+
+- – kreatives Schreiben (Notizen, Sprechblasentexte, Assoziationen ua.)
+
+- – alphabetische Ordnungs- und Suchübungen; Durchgliedern/Segmentieren, Finden von Analogien, Zusammenbauen, Zerlegen und häufiges Schreiben von Wörtern
+
+- – gemeinsames Reflektieren über sprachliche Phänomene in ausgewählten bzw. bekannten Sprech, Lese- und Schreibsituationen10
+
+3. Schulstufe:
+
+Kompetenzbereich (Zu-)Hören/Sprechen
+
+Die Schülerinnen und Schüler können
+
+- – Sprech- und Sprachformen adressatengerecht unter Berücksichtigung nonverbaler Kommunikation im Gespräch anwenden und Gesprächsregeln formulieren, beachten und einfordern,
+
+- – mit zunehmender Sicherheit auf Basis des erarbeiteten Wortschatzes an der Standardsprache orientiert sprechen und dabei sprachliche Ausdrucksformen in monologischen und dialogischen Sprechhandlungen situationsgemäß einsetzen.
+
+Kompetenzbereich Lesen
+
+Die Schülerinnen und Schüler können
+
+- – längere Texte lesen und verstehen und dabei mit Unterstützung Lesetechniken und Lesestrategien zur Erschließung des Textinhaltes anwenden,
+
+- – Informationen aus Texten entnehmen, vergleichen und dabei unterschiedliche Quellen nutzen,10
+
+- – aus der Begegnung mit literarischen Texten5, 7, 8 eigene Gedanken entwickeln und für Anschlusskommunikation nutzen2
+
+Kompetenzbereich Verfassen von Texten
+
+- Die Schülerinnen und Schüler können
+
+- – unterschiedliche Textmuster zu vorgegebenen und freien Themen bewusst nutzen und damit Texte sinnvoll planen und verfassen,
+
+- – Texte nach bestimmten Aspekten überprüfen und mit analogen und digitalen Hilfsmitteln6 überarbeiten.
+
+Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
+
+Die Schülerinnen und Schüler können
+
+- – für das richtige Schreiben von Wörtern und kurzen Sätzen auf Basis des erarbeiteten Wortschatzes die Möglichkeit des Ableitens nutzen sowie analoge oder digitale Medien beim Nachschlagen von Wörtern als Rechtschreibhilfe verwenden,6
+
+- – die Funktion von Formveränderungen in Wörtern erkennen und zunehmend wesentliche Wort- und Satzarten sowie Zeitformen unterscheiden.
+
+Anwendungsbereiche
+
+- – Besprechen und Bearbeiten von Themen aus dem Alltag der Schülerinnen und Schüler5, 7, 9
+
+- – spielerisches Erproben von Sprechsituationen in szenischen Spielformen; mündliches Präsentieren von Inhalten unter Einsatz von Mimik, Gestik und Intonation
+
+- – Ausführen von bestimmten Tätigkeiten mit Hilfe von Sach- und Gebrauchstexten
+
+- – Durchgliedern/Segmentieren, Ableiten, Finden von Analogien, Zerlegen, häufiges Schreiben von Wörtern
+
+- – kurze Texte mit Hilfe von Methodenwerkzeugen (Wortlisten, Sprechblasen, Tabellen, Mindmaps, Formulierungshilfen ua.) konzipieren und verfassen
+
+- – kreatives Schreiben unter Berücksichtigung der Lebens- und Erfahrungswelt der Schülerinnen und Schüler und der individuellen Schreibinteressen
+
+- – Überarbeiten von Textstellen und Texten nach bestimmten Kriterien
+
+- – kreative, handlungs- und produktionsorientierte Auseinandersetzung mit literarischen Texten5, 7, 8 (Kinderliteratur) durch praktisches und selbsttätiges Handeln; Medieneinsatz6
+
+- – gemeinsames Reflektieren über sprachliche Phänomene in konkreten Sprech-, Lese- und Schreibsituationen unter Verwendung geeigneter Fachbegriffe (für Wort- und Satzarten, Zeitformen)10
+
+4. Schulstufe:
+
+Kompetenzbereich (Zu-)Hören/Sprechen
+
+Die Schülerinnen und Schüler können
+
+- – verstehend zuhören, Informationen einholen, verständlich nachfragen, etwas erzählen und dabei Gesprächstechniken einsetzen und Gesprächsregeln formulieren, beachten und einfordern,2
+
+- – verständlich, ausdrucksvoll und an der Standard- und Bildungssprache orientiert über bearbeitete Themen und Inhalte sprechen (auch aus anderen Gegenständen) und dabei gelernte Fachbegriffe in monologischen und dialogischen Sprechbeiträgen anwenden.10
+
+Kompetenzbereich Lesen
+
+Die Schülerinnen und Schüler können
+
+- – altersgemäße Texte in verschiedenen Medien lesen und verstehen sowie mit Unterstützung die Bedeutung von unbekannten Wörtern aus dem Kontext oder mit geeigneten analogen oder digitalen Hilfsmitteln erschließen,
+
+- – den Inhalt von Texten mit Hilfe von Lesetechniken und Lesestrategien erschließen und die Informationen daraus zum Wissenserwerb und zur Wissenserweiterung nutzen,10
+
+- – ihre Lesemotivation für literarische Texte5, 7, 8 nutzen und mit Unterstützung Informationen bzw. Kerngedanken in diesen verstehen, eigene Gedanken zu Texten entwickeln und sich mit anderen über Leseinteressen und Gelesenes austauschen.
+
+Kompetenzbereich Verfassen von Texten
+
+Die Schülerinnen und Schüler können
+
+- – unterschiedliche Schreibabsichten zu freien und vorgegebenen Themen nutzen, Texte sinnvoll planen und mit bewusstem Einsatz sprachlicher Mittel und unter Nutzung unterschiedlicher Informationsquellen verfassen,
+
+- – Texte nach bestimmten Aspekten überprüfen und mit analogen und digitalen Hilfsmitteln überarbeiten und berichtigen.
+
+Kompetenzbereich (Recht-)Schreiben/Sprachbetrachtung
+
+Die Schülerinnen und Schüler können
+
+- – Regeln für normgerechtes Schreiben auf Wort- und Satzebene zunehmend selbstständig anwenden, für das richtige Schreiben von Wörtern die Möglichkeit des Ableitens nutzen und analoge oder digitale Medien beim Nachschlagen von Wörtern als Rechtschreibhilfe verwenden,6
+
+- – die Funktion von Formveränderungen in Wörtern sowie die verschiedenen Zeitformen in Sätzen und Texten erkennen, adäquat anwenden und wichtige Wort- und Satzarten unterscheiden und benennen,
+
+- – Merkmale und Unterschiede zwischen Alltags- und Bildungssprache im fächerübergreifenden Kontext wahrnehmen und reflektieren.10
+
+Anwendungsbereiche
+
+- – Besprechen, Bearbeiten und Klären von Themen aus dem Alltag der Schülerinnen und Schüler2, 5, 7, 9
+
+- – spielerisches Erproben von Sprechsituationen (szenisches Spiel, Dialoge) und Präsentieren von Inhalten unter Berücksichtigung von Standardsprache, Mimik und Gestik
+
+- – Sach- und Gebrauchstexte aus verschiedenen Medien6 zur Wissenserweiterung
+
+- – Nutzen von Schreibanlässen und kreatives Schreiben unter Berücksichtigung der Lebenswelt der Schülerinnen und Schüler und deren individuelle Schreibinteressen
+
+- – Überarbeiten von Textstellen und Texten nach bestimmten Kriterien
+
+- – Handlungs- und produktionsorientierte Auseinandersetzung mit ausgewählten literarischen Texten5, 7, 8
+
+- – Anwenden von Strategien für normgerechtes Schreiben
+
+- – Reflektieren von konkreten Sprech-, Lese- und Schreibsituationen über sprachliche Phänomene unter Verwendung geeigneter Fachbegriffe (für Wortarten, Satzarten, Zeitformen)10
+
+- – Reflektieren über Gemeinsamkeiten/Unterschiede von Sprachen hinsichtlich Aussprache, Bedeutung und Schriftzeichen
+
+| 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
 
 | 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
 
