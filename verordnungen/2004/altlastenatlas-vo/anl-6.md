@@ -292,21 +292,15 @@
 
 | ALTLAST ST20: Gaswerk Rudersdorf |
 
-| Bezirk: | Graz |
-
-| Gemeinde: | Graz |
-
-| Katastralgemeinde: | Rudersdorf (63118) |
-
-| Grundstücksnummern: | 347/4, .350, 428/13, 573 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Graz Graz Rudersdorf (63118) .350 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 11.3.1999 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| Datum der Prioritätenklassifizierung: | 15.09.2024 |
 
 | ALTLAST ST21: Putzerei Hlatky |
 

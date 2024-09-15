@@ -868,7 +868,7 @@
 
 | ALTLAST N53: Teerfabrik Rütgers – Angern |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Gänserndorf Angern an der March Angern (6001) 616/2, 620/3, 621, 626, 627, 710, 711, 712/1, 712/2, 713, 714, 715, 716/1, 716/2, 716/3, 716/4, 716/5, 716/8, 716/9, 716/10, 716/11, 716/12, 716/13, 716/15, 716/18, 716/19, 716/20, 716/21, 716/22, 716/24, 716/26, 716/27, 716/28, 716/29, 716/30, 716/31, 716/32, 716/33, 716/34, 716/35, 716/36, 716/37, 716/38, 716/39, 716/40, 716/41, 716/42, 716/43, 716/45, 716/46, 716/47, 716/48, 716/49, 716/50, 716/51, 716/52, 716/53, 716/54, 716/55, 716/61, 716/62, 716/65, 716/69, 716/70, 716/73, 716/74, 716/78, 716/79, 716/80, 716/81, 716/82, 716/83, 716/84, 716/85, 716/86, 716/89, 716/90, 716/91, 716/92, 716/93, 716/94, 716/95, 716/96, 716/97, 716/98, 716/99, 716/100, 716/101, 716/102, 716/104, 716/105, 716/106, 716/107, 716/108, 716/109, 717, 718/1, 719/3, 721/2, 721/3, 721/4, 721/8, 723/1, 723/2, 723/3, 723/5, 723/7, 723/8, 723/9, 723/10, 723/12, 723/13, 723/14, 723/15, 723/16, 723/17, 723/18, 723/19, 724/5, 724/6, 724/7, 755, 793/1, 793/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Gänserndorf Angern an der March Angern (6001) 616/2, 620/3, 621, 626, 627, 628, 710, 711, 712/1, 712/2, 713, 714, 715, 716/1, 716/2, 716/3, 716/4, 716/5, 716/8, 716/9, 716/10, 716/11, 716/12, 716/13, 716/15, 716/18, 716/19, 716/20, 716/21, 716/22, 716/24, 716/26, 716/27, 716/28, 716/29, 716/30, 716/31, 716/32, 716/33, 716/34, 716/35, 716/36, 716/37, 716/38, 716/39, 716/40, 716/41, 716/42, 716/43, 716/45, 716/46, 716/47, 716/48, 716/49, 716/50, 716/51, 716/52, 716/53, 716/54, 716/55, 716/58, 716/61, 716/62, 716/65, 716/69, 716/70, 716/73, 716/74, 716/78, 716/79, 716/80, 716/81, 716/82, 716/83, 716/84, 716/85, 716/86, 716/89, 716/90, 716/91, 716/92, 716/93, 716/94, 716/95, 716/96, 716/97, 716/98, 716/99, 716/100, 716/101, 716/102, 716/104, 716/105, 716/106, 716/107, 716/108, 716/109, 717, 718/1, 719/3, 719/32, 721/2, 721/3, 721/4, 721/8, 723/1, 723/2, 723/3, 723/5, 723/7, 723/8, 723/9, 723/10, 723/12, 723/13, 723/14, 723/15, 723/16, 723/17, 723/18, 723/19, 724/5, 724/6, 724/7, 755, 793/1, 793/2 |
 
 | Art der Altlast: | Altstandort |
 
@@ -878,7 +878,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
-| *) Mit der Verordnung BGBl. II Nr. 221/2023 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 723/18, 723/19 wurden ergänzt, die Grundstücksnummer 710 erweitert und die Grundstücksnummern 625, 716/16, 716/17, 724/4 wurden gestrichen. |
+| *) Mit der Verordnung BGBl. II Nr. 234/2024 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 628, 716/58, 719/32 wurden ergänzt. |
 
 | ALTLAST N54: Beizschlammdeponie Ternitz |
 
@@ -976,21 +976,15 @@
 
 | ALTLAST N59: Putzerei Alaska |
 
-| Bezirk*): | Bruck an der Leitha |
-
-| Gemeinde: | Zwölfaxing |
-
-| Katastralgemeinde: | Zwölfaxing (05224) |
-
-| Grundstücksnummern: | 199/9 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummer: | Bruck an der Leitha Zwölfaxing Zwölfaxing (05224) 199/9 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.11.2006 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
 | *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
@@ -1098,11 +1092,7 @@
 
 | ALTLAST N66: Wienersdorfer Dachpappenfabrik |
 
-| Bezirk: | Baden |
-
-| Gemeinde: | Traiskirchen |
-
-| Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Oeynhausen (04022) 17/4, 345 Wienersdorf (04038) 862/7, 1189, 1405 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Baden Traiskirchen Oeynhausen (04022) 17/4, 345 Wienersdorf (04038) 862/7, 1189, 1405 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1621,3 +1611,27 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.1.2024 |
+
+| ALTLAST N101: Chemische Reinigung Irei Hollabrunn |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Hollabrunn Hollabrunn Hollabrunn (09028) .139 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2024 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2024“ |
+
+| ALTLAST N102: Chemische Reinigung Schöberl |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Hollabrunn Hollabrunn Hollabrunn (09028) .68 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2024 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2024 |

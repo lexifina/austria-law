@@ -670,13 +670,7 @@
 
 | ALTLAST O39: Glashütte Ingrid |
 
-| Bezirk: | Braunau am Inn |
-
-| Gemeinde: | Lengau |
-
-| Katastralgemeinde: | Krenwald (40114) |
-
-| Grundstücksnummern*): | 594/3, 595/1, 615/6, 990/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Braunau am Inn Lengau Krenwald (40114) 594/3, 595/1, 613/3, 613/6 |
 
 | Art der Altlast: | Altstandort |
 
@@ -686,7 +680,7 @@
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
 
-| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 613/3, 613/6, 613/13, 990/1, 990/2 und .67/3 wurden gestrichen. |
+| *) Mit der Verordnung BGBl. II Nr. 234/2024 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 613/3, 613/6 wurden ergänzt, die Grundstücksnummern 615/6, 990/4 wurden gestrichen. |
 
 | ALTLAST O40: Holzmüllerstraße |
 
@@ -1457,3 +1451,27 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.12.2022 |
+
+| ALTLAST O89: AMAG – Störfallbecken Nord |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Braunau am Inn Braunau am Inn Ranshofen (40014) 483/26, 483/91, 483/124 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.09.2024 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2024“ |
+
+| ALTLAST O90: AMAG – Lochnerfeld |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Braunau am Inn Braunau am Inn Ranshofen (40014) 1536/2 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.09.2024 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2024 |
