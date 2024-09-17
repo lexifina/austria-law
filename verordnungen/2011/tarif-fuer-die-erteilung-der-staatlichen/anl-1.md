@@ -1,21 +1,15 @@
-### Anlage 1
+Anlage 1:
 
-| Tarif der staatlichen Prüfnummer gereiht nach Weintypen |
+Tarif der staatlichen Prüfnummer gereiht nach Weintypen
 
 | Punkte | Betrag € |
 
-| DAC u.Qualitätswein weiß | 54 | 64,8 |
+| DAC und Qualitätswein (jeweils ohne Prädikatsbezeichnung), weiß | 65 | 92,30 |
 
-| DAC u.Qualitätswein rot | 62 | 74,4 |
+| DAC und Qualitätswein (jeweils ohne Prädikatsbezeichnung), rot | 73 | 103,66 |
 
-| DAC - Mittelburgenland | 66 | 79,2 |
+| DAC Mittelburgenland | 77 | 109,34 |
 
-| Spätlese | weiß | 66 | 79,2 |
+| Spätlese, Beerenauslese, Ruster Ausbruch, Trockenbeerenauslese, Eiswein und Strohwein oder Schilfwein weiß | 74 | 105,08 |
 
-| Spätlese | rot | 74 | 88,8 |
-
-| Beerenauslese, Ausbruch, Trockenbeeren- |
-
-| auslese, Eiswein und Strohwein | weiß | 70 | 84 |
-
-| rot | 78 | 93,6 |
+| Spätlese, Beerenauslese, Ruster Ausbruch, Trockenbeerenauslese, Eiswein und Strohwein oder Schilfwein rot | 82 | 116,44 |

@@ -1,47 +1,43 @@
-### Anlage 2
+Anlage 2:
 
-## Untersuchungskriterien gemäß § 25 Abs. 1 Weingesetz 2009
+Untersuchungskriterien gemäß §25 Abs. 1 Weingesetz 2009
 
-| Für Wein sowie Land- und Qualitätswein weiß und rosé | Punkte |
+| DAC-, Qualitäts-, Kabinetts- und Prädikatswein | Punkte |
 
 | Relative Dichte d (20/20) | 6 |
 
-| vorhandener Alkoholgehalt %vol oder g/l | 5 |
+| Vorhandener Alkoholgehalt %vol und g/l | 5 |
 
-| Gesamtrockenextrakt g/l | 3 |
+| Gesamttrockenextrakt g/l | 3 |
 
-| reduzierende Zucker (Glucose und Fructose) g/l | 6 |
+| Gesamtzucker (Glucose und Fructose) g/l | 6 |
 
-| zuckerfreier Extrakt (berechnet) g/l | 1 |
+| Zuckerfreier Extrakt g/l | 1 |
 
-| titrierbare Säure g/l | 6 |
+| Titrierbare Säuren g/l | 6 |
 
-| freie und gesamte schwefelige Säure mg/l | 12 |
+| Flüchtige Säuren g/l | 8 |
 
-| ursprüngliches Mostgewicht oder Gesamtalkohol °KMW | 1 |
+| Freie und gesamte schweflige Säure mg/l | 12 |
+
+| Ursprüngliches Mostgewicht ° KMW und Gesamtalkohol %vol | 1 |
+
+| Brennwert kJ/100 ml und kcal/100 ml | 3 |
 
 | Sinnenprobe | 9 |
 
 | Verwaltungsaufwand | 5 |
 
-| Zusätzliche Untersuchungen bei: |
+| Zusätzliche Untersuchungen bei DAC-, Qualitäts-, Kabinetts- und Prädikatswein rot |
 
-| Qualitätswein und Prädikatswein rot |
-
-| Fremdfarbstoff künstlich J/N | 5 |
+| Fremdfarbstoff künstlich | 5 |
 
 | Malvidindiglucosid mg/l | 3 |
 
-| Prädikatswein |
+| Zusätzliche Untersuchungen bei Prädikatswein und DAC-Prädikatswein weiß und rot |
 
-| Gesamtphosphor g/l | 6 |
+| Glycerin | 9 |
 
-| optisches Drehvermögen | 6 |
-
-| Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein und Strohwein: |
-
-| flüchtige Säure g/l | 4 |
-
-| DAC -Mittelburgenland |
+| Zusätzliche Untersuchungen bei DAC Mittelburgenland |
 
 | Äpfelsäure g/l | 4 |
