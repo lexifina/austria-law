@@ -8,7 +8,7 @@ A) Die zulässigen ortsübergreifenden Weinbaugemeinden und zugehörige Produkti
 
 - 3. Tattendorf: Zur Produktion von Tattendorfer Ortswein sind Trauben von Rebflächen in folgenden Gemeinden zulässig: Tattendorf, Traiskirchen-KG Oeynhausen, Trumau, Teesdorf, Oberwaltersdorf, Blumau, Günselsdorf, Schönau.
 
-- 4. Wiener Neustadt: Zur Produktion von Wiener Neustädter Ortswein sind Trauben von Rebflächen in folgenden Gemeinden zulässig: Bad Fischau-Brunn, Eggendorf, Matzendorf-Hölles, Katzelsdorf, Lichtenwörth und Weikersdorf.
+- 4. Wiener Neustadt: Zur Produktion von Wiener Neustädter Ortswein sind Trauben von Rebflächen in folgenden Gemeinden zulässig: Bad Fischau-Brunn, Eggendorf, Matzendorf-Hölles, Katzelsdorf, Lichtenwörth, Sollenau und Weikersdorf.
 
 - 5. Bad Vöslau: Zur Produktion von Bad Vöslauer Ortswein sind Trauben von Rebflächen in folgenden Gemeinden zulässig: Kottingbrunn, Berndorf und Bad Vöslau.
 
