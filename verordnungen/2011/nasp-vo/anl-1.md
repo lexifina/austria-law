@@ -4,46 +4,48 @@
 
 | Rechtsquelle des Unionsrechts | Durchzuführende Maßnahmen im Kapitel des Anhanges der Unionsvorschrift | Verantwortlicher für die Durchführung |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 1. Flughafensicherheit | ZivilflugplatzhalterAusnahme:Punkte 1.2.3. und 1.2.4. des Anhangs der VO 185/2010 betreffend Ausstellung der Flugbesatzungsausweise: Luftfahrtunternehmen |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 1. Flughafensicherheit | ZivilflugplatzhalterAusnahme:1.2.3. und 1.2.4. des Anhangs der DVO (EU) 2015/1998 betreffend Ausstellung der Flugbesatzungsausweise: LuftfahrtunternehmenAusnahme:1.7. des Anhangs der DVO (EU) 2015/1998: Zivilflugplatzhalter, Luftfahrtunternehmen, Reglementierter Beauftragter, Bekannter Versender, Reglementierter Lieferant |
 
 | VO (EG) Nr. 300/2008 | 2. Abgegrenzte Bereiche von Flughäfen | Zivilflugplatzhalter |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 3. Sicherheit von Luftfahrzeugen | Luftfahrtunternehmen |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 3. Sicherheit von Luftfahrzeugen | LuftfahrtunternehmenAusnahme:3.0.5. des Anhangs der DVO (EU) 2015/1998: Zivilflugplatzhalter |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 4. Fluggäste und Handgepäck | Zivilflugplatzhalter |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 4. Fluggäste und Handgepäck | ZivilflugplatzhalterAusnahme:4.3.2. letzter Absatz und 4.4.3. des Anhangs der DVO (EU) 2015/1998: Luftfahrtunternehmen |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 5. Aufgegebenes Gepäck | ZivilflugplatzhalterAusnahmen:Punkte 5.2. und 5.3. des Anhanges der VO 300/2008 und der VO 185/2010: Luftfahrtunternehmen |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 5. Aufgegebenes Gepäck | ZivilflugplatzhalterAusnahmen:5.2., 5.3., 5.4.2. zweiter Absatz und 5.4.3. des Anhanges der VO (EU) Nr. 300/2008 und der DVO (EU) 2015/1998: Luftfahrtunternehmen |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 6. Fracht und Post |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 6. Fracht und Post |
 
 | VO (EG) Nr. 300/2008 | 6.1. Sicherheitskontrollen für Fracht und Post | Luftfahrtunternehmen, Reglementierter Beauftragter |
 
-| VO (EU) Nr. 185/2010 | 6.1. Sicherheitskontrollen – Allgemeine Bestimmungen | Reglementierter Beauftragter |
+| DVO (EU) 2015/1998 | 6.1. Sicherheitskontrollen – Allgemeine Bestimmungen | Reglementierter Beauftragter |
 
 | VO (EG) Nr. 300/2008 | 6.2. Schutz der Fracht und Postsendungen | Luftfahrtunternehmen, Reglementierter Beauftragter |
 
-| VO (EU) Nr. 185/2010 | 6.2. Kontrolle | Reglementierter Beauftragter |
+| DVO (EU) 2015/1998 | 6.2. Kontrolle | Reglementierter Beauftragter |
 
-| VO (EU) Nr. 185/2010 | 6.3. Reglementierte Beauftragte | Reglementierter Beauftragter |
+| DVO (EU) 2015/1998 | 6.3. Reglementierte Beauftragte | Reglementierter Beauftragter |
 
-| VO (EU) Nr. 185/2010 | 6.4. Bekannte Versender | Bekannter Versender |
+| DVO (EU) 2015/1998 | 6.4. Bekannte Versender | Bekannter Versender |
 
-| VO (EU) Nr. 185/2010 | 6.5. Geschäftliche Versender | Reglementierter Beauftragter |
+| DVO (EU) 2015/1998 | 6.6. Schutz der Fracht und Postsendungen | 6.6.1. Reglementierter Beauftragter, Bekannter Versender 6.6.2. Luftfahrtunternehmen, Reglementierter Beauftragter, Bekannter Versender |
 
-| VO (EU) Nr. 185/2010 | 6.6. Schutz der Fracht und Postsendungen | 6.6.1. Reglementierter Beauftragter, Bekannter Versender6.6.2. Luftfahrtunternehmen, Reglementierter Beauftragter, Bekannter Versender |
+| DVO (EU) 2015/1998 | 6.7. Fracht und Post mit hohem Risiko | Luftfahrtunternehmen, Reglementierter Beauftragter, Reglementierter Beauftragter in einem Drittland (RA3) |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 7. Post und Material von Luftfahrtunternehmen | Luftfahrtunternehmen |
+| DVO (EU) 2015/1998 | 6.8. Schutz der aus einem Drittstaat in die Union beförderten Fracht und Post | Luftfahrtunternehmen, Reglementierter Beauftragter, Reglementierter Beauftragter in einem Drittland (RA3) |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 8. Bordvorräte | Luftfahrtunternehmen und reglementierte Lieferanten |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 7. Post und Material von Luftfahrtunternehmen | Luftfahrtunternehmen |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 9. Flughafenlieferungen | Zivilflugplatzhalter |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 8. Bordvorräte | Zivilflugplatzhalter, Luftfahrtunternehmen, Reglementierter Lieferant |
+
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 9. Flughafenlieferungen | Zivilflugplatzhalter, Reglementierter Lieferant |
 
 | VO (EG) Nr. 300/2008 | 10. Sicherheitsmaßnahmen während des Fluges | Luftfahrtunternehmen |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 11. Einstellung und Schulung von Personal |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 11. Einstellung und Schulung von Personal |
 
-| VO (EU) Nr. 185/2010 | 11.1. Einstellung | Zivilflugplatzhalter, Luftfahrtunternehmen, reglementierter Beauftragter, bekannter Versender, reglementierter Lieferant |
+| DVO (EU) 2015/1998 | 11.1. Einstellung | Zivilflugplatzhalter, Luftfahrtunternehmen, Reglementierter Beauftragter, Bekannter Versender, Reglementierter Lieferant |
 
-| VO (EU) Nr. 185/2010 | 11.2. Schulung 11.3. Zertifizierung oder Zulassung 11.4. Fortbildung 11.5. Qualifikation von Ausbildern und unabhängigen Validierern 11.6. Gegenseitige Anerkennung der Schulung | Zivilflugplatzhalter, Luftfahrtunternehmen, bekannter Versender, reglementierter Lieferant, reglementierter Beauftragter |
+| DVO (EU) 2015/1998 | 11.2. Schulung 11.3. Zertifizierung oder Zulassung 11.4. Fortbildung 11.5. Qualifikation von Ausbildern und unabhängigen Validierern 11.6. Gegenseitige Anerkennung der Schulung | Zivilflugplatzhalter, Luftfahrtunternehmen, Reglementierter Beauftragter, Bekannter Versender, Reglementierter Lieferant |
 
-| VO (EG) Nr. 300/2008VO (EU) Nr. 185/2010 | 12. Sicherheitsausrüstung | Zivilflugplatzhalter, reglementierter Beauftragter, reglementierter Lieferant, bekannter Versender |
+| VO (EG) Nr. 300/2008DVO (EU) 2015/1998 | 12. Sicherheitsausrüstung | Zivilflugplatzhalter, Reglementierter Beauftragter, Bekannter Versender, Reglementierter Lieferant |
