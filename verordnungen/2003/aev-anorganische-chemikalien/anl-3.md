@@ -136,4 +136,4 @@
 
 - f) Die Festlegung für den Parameter Cyanid – Gesamt erübrigt eine Festlegung für den Parameter Cyanid leicht freisetzbar.
 
-- g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB ief 5.
+- g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.

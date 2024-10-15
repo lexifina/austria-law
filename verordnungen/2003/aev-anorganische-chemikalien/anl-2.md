@@ -4,7 +4,7 @@
 
 ## (Herstellung von anorganischen Persauerstoffverbindungen)
 
-| I) Anforderungen An Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche KanalKanalisation |
+| I) Anforderungen An Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
 | B 1 Allgemeine Parameter |
 
@@ -78,7 +78,7 @@
 
 | 36. | Gesamter org. geb. | 30 mg/l | - |
 
-| Kohlenstoff TOC | g) |
+| Kohlenstoff TOC |
 
 | ber. als C |
 
@@ -86,23 +86,13 @@
 
 | 37. | Chemischer Sauerstoffbedarf | 100 mg/l | - |
 
-| CSB | h) |
+| CSB |
 
 | ber. als O2 |
 
 | f) |
 
 | 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
-
-| 40. | Summe der flüchtigen | 0,2 mg/l | 0,2 mg/l |
-
-| aromatischen Kohlenwasserstoffe |
-
-| Benzol, Toluol, Xylole und |
-
-| Ethylbenzol BTXE |
-
-| i) |
 
 - a) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -115,9 +105,3 @@
 - e) Die Emissionsbegrenzung für den Parameter Bor ist nur bei Abwasser aus der Herstellung von anorganischen borhaltigen Persauerstoffverbindungen vorzuschreiben; sie bezieht sich auf die Tonne installierte Produktionskapazität für anorganische borhaltige Persauerstoffverbindungen (ber. als Natriumperborat-Tetrahydrat).
 
 - f) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
-
-- g) Bei biologischer Reinigung von Abwasser aus der Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren ist bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 100 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 70% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
-
-- h) Bei biologischer Reinigung von Abwasser aus der Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren ist bei einer CSB – Zulaufkonzentration der Tagesmischprobe von größer als 330 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 70% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
-
-- i) Vorschreibung nur erforderlich bei Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren.
