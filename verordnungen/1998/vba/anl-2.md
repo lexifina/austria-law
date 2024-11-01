@@ -142,7 +142,7 @@ A: Bakterien
 
 | Escherichia coli (außer nichtpathogene Stämme) | 2 |
 
-| Escherichia coli, verotoxinbildende Stämme (zB 0157: H7 oder 0103) | 3 (**) | T |
+| Escherichia coli, verotoxinbildende Stämme (zB O157:H7 oder O103) | 3 (**) | T |
 
 | Fluoribacter bozemanae (Legionella) | 2 |
 
@@ -502,7 +502,7 @@ B: Viren
 
 | Rhadinovirus |
 
-| Humanes Gammaherpesvirus 8 | 2 |
+| Humanes Gammaherpesvirus 8 | 2 | D |
 
 | Roseolovirus |
 
@@ -802,7 +802,7 @@ B: Viren
 
 | Thogoto-Virus (von Zecken übertragene Orthomyxoviridae: Thogoto) | 2 |
 
-| Papillomaviridae | 2 |
+| Papillomaviridae | 2 | D* |
 
 | Parvoviridae |
 
@@ -814,9 +814,9 @@ B: Viren
 
 | Betapolyomavirus |
 
-| Humanes Polyomavirus 1 (BK-Virus) | 2 |
+| Humanes Polyomavirus 1 (BK-Virus) | 2 | D* |
 
-| Humanes Polyomavirus 2 (JC-Virus) | 2 |
+| Humanes Polyomavirus 2 (JC-Virus) | 2 | D* |
 
 | Poxviridae |
 
@@ -918,7 +918,7 @@ B: Viren
 
 | Deltavirus |
 
-| Hepatitis-Deltavirus (g) | 2 | V |
+| Hepatitis-Deltavirus (g) | 2 | V, D |
 
 - (a) Nichtproliferative diagnostische Laborarbeiten an SARS-CoV-2 sind in einer Einrichtung unter Anwendung von Verfahren durchzuführen, bei denen mindestens die Schutzmaßnahmen nach Anhang 1.RG2 getroffen werden. Proliferative Arbeiten an SARS-CoV-2 sind in einem Hochsicherheitslabor, in dem mindestens die Schutzmaßnahmen nach Anhang 1.RG3 getroffen werden, mit Unterdruck zur Atmosphäre durchzuführen.
 

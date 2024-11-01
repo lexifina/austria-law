@@ -84,7 +84,9 @@
 
 | b) | getrennte Aufbewahrungsmöglichkeiten für Schutzausrüstung einerseits und für Arbeits- |
 
-| und Privatkleidung andererseits. |
+| und Privatkleidung andererseits, |
+
+| c) | Dusche; es ist dafür zu sorgen, dass Arbeitnehmerinnen und Arbeitnehmer vor dem Verlassen des Arbeitsbereichs duschen. Die Verpflichtung zur Bereitstellung einer Duschmöglichkeit in der Schleuse und zum Duschen entfällt, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass dies zum Schutz von Sicherheit und Gesundheit der Arbeitnehmerinnen und Arbeitnehmer nicht erforderlich ist. |
 
 | RG3.3 | Arbeitgeber/innen haben dafür zu sorgen, daß |
 
@@ -158,6 +160,8 @@
 
 | RG3.12 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss jedes Labor über eine eigene Ausrüstung verfügen. |
 
+| RG3.13 | Bei industriellen Verfahren (inklusive Technikumsmaßstab) sind Abwässer aus Waschbecken und Duschen zu sammeln und vor der Ableitung zu inaktivieren, sofern die Ermittlung und Beurteilung der Gefahren nicht ergibt, dass dies zum Schutz von Sicherheit und Gesundheit der Arbeitnehmerinnen und Arbeitnehmer nicht erforderlich ist. |
+
 | RG4: Zusätzliche Schutzmaßnahmen für Risikogruppe 4 |
 
 | RG4.1 | Aus dem Anhang 1.RG2 gelten die Punkte RG2.4 bis RG2.7, RG2.9 und RG2.10 auch für |
@@ -166,7 +170,7 @@
 
 | RG4.2 | Aus dem Anhang 1.RG.3 gelten die Punkte RG3.3, RG3.6 und RG3.10 auch für |
 
-| Risikogruppe 4. |
+| Risikogruppe 4; RG3.6 mit der Maßgabe, dass auch Zuluftleitungen durch geeignete Filter (zB HEPA-Filter) gesichert sein müssen. |
 
 | RG4.3 | Biologische Arbeitsstoffe der Risikogruppe 4 dürfen nur in Arbeitsräumen verwendet werden, |
 
@@ -184,7 +188,7 @@
 
 | b) | in der zweiten Kammer: Waschraum: Dusche, Waschbecken mit Armhebel-, Fuß- oder |
 
-| Sensorbetätigung; |
+| Sensorbetätigung; es ist dafür zu sorgen, dass Arbeitnehmerinnen und Arbeitnehmer vor dem Verlassen des kontrollierten Bereichs duschen; |
 
 | c) | in der dritten Kammer: sterilisierbare Behälter für benutzte Schutzausrüstung. |
 
@@ -261,3 +265,5 @@
 | RG4.12 | Die Oberflächen von Werkbänken, Wänden, Böden und Decken müssen wasserundurchlässig und leicht zu reinigen sein. |
 
 | RG4.13 | Jedes Labor muss über eine eigene Ausrüstung verfügen. |
+
+| RG4.14 | Bei industriellen Verfahren (inklusive Technikumsmaßstab) sind Abwässer aus Waschbecken und Duschen zu sammeln und vor der Ableitung zu inaktivieren. |
