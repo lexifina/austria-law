@@ -88,8 +88,6 @@
 
 Die in dieser Anlage enthaltenen Zeitabstände der Folgeuntersuchungen und wiederkehrenden Untersuchungen der Hörfähigkeit dürfen um 10 %, höchstens aber um 30 Tage überschritten werden. § 6 Abs. 3 erster Satz bleibt unberührt.
 
-Kann eine Folgeuntersuchung oder wiederkehrende Untersuchung der Hörfähigkeit aufgrund von Maßnahmen zur Eindämmung der Covid-19-Pandemie im Kalenderjahr 2020 nicht zeitgerecht durchgeführt werden, so gilt § 6 Abs. 2a und 2b.
-
 ____________________________
 
 1 Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
