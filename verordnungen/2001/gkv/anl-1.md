@@ -1,7 +1,7 @@
-### Anhang I/2021
+### Anhang I/2024
 
 ## STOFFLISTE
 
 ## (MAK-Werte und TRK-Werte)
 
-(Anm.: Anhang I/2021 als PDF dokumentiert)
+(Anm.: Anhang I/2024 als PDF dokumentiert)

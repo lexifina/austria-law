@@ -1,10 +1,10 @@
-### Anhang VI/2021
+### Anhang VI/2024
 
 ### (LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE)
 
-## Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe
+### Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe
 
-## Liste F: Kann die Fruchtbarkeit beeinträchtigen
+### Liste F: Kann die Fruchtbarkeit beeinträchtigen
 
 Ammoniumdichromat
 
@@ -37,6 +37,8 @@ Cadmiumsulfat
 Carbendazim (ISO)
 
 Chlorierte Biphenyle
+
+Cobalt und seine Verbindungen
 
 Cobalt(II)-acetat
 
@@ -76,6 +78,8 @@ Droloxifen
 
 4-Ethoxyphenyl(3-(4-fluor-3-phenoxyphenyl)-propyl)dimethylsilan, Silafluofen
 
+Ethylenoxid
+
 3-Ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidin
 
 Galliumarsenid
@@ -114,6 +118,8 @@ Thiacloprid (ISO)
 
 Triadimenol
 
+1,2,4-Triazol
+
 Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
 
 1,2,3-Trichlorpropan
@@ -122,7 +128,9 @@ Tris(2-chlorethyl)phosphat
 
 Vinclozolin (ISO)
 
-## Liste D: Kann das Kind im Mutterleib schädigen
+4-Vinyl-1,2-cyclohexendiepoxid
+
+### Liste D: Kann das Kind im Mutterleib schädigen
 
 2-(2-Aminoethylamino)-ethanol, AEEA
 
@@ -216,6 +224,8 @@ Dinoseb (ISO), seine Salze und Ester
 
 Dinoterb (ISO), seine Salze und Ester
 
+Di-n-octylzinnverbindungen
+
 Epoxiconazol (ISO)
 
 Etacelasil (ISO)
@@ -223,6 +233,8 @@ Etacelasil (ISO)
 2-Ethoxyethanol
 
 2-Ethoxyethylacetat
+
+2-Ethylhexansäure
 
 Ethylenthioharnstoff
 
@@ -248,9 +260,13 @@ Kohlenstoffmonoxid
 
 Linuron (ISO)
 
+Mancozeb (ISO)
+
 Methoxyessigsäure
 
 2-Methoxyethanol
+
+2-(2-Methoxyethoxy)-ethanol
 
 2-Methoxyethylacetat
 
@@ -280,6 +296,8 @@ Natriumperborat
 
 Nickelverbindungen (z. B. Nickeldichlorid, Nickeldifluorid)
 
+Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
+
 Nitrofen (ISO)
 
 Nonadecafluordecansäure
@@ -290,9 +308,7 @@ Pentachlorphenol und seine Salze
 
 Perfluornonansäure
 
-Perfluornonansäure und ihre Natriumsalze
-
-Perfluornonansäure und ihre Ammoniumsalze
+Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
 
 Perfluoroctansäure und ihre Salze
 
@@ -318,7 +334,7 @@ Di-sec-octylphthalat
 
 Quecksilber und anorganische Quecksilberverbindungen
 
-Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
+Tellur und Tellurdioxid
 
 Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
 
@@ -327,6 +343,8 @@ Tetrahydrothiopyran-3-carboxaldehyd
 Thiacloprid (ISO)
 
 Triadimenol
+
+1,2,4-Triazol
 
 Tridemorph (ISO)
 
@@ -340,9 +358,9 @@ Warfarin (ISO) und seine Isomere
 
 Zinnverbindungen, organische
 
-## Arbeitsstoffe mit begründetem Verdacht auf fortpflanzungsgefährdendes Potential
+### Arbeitsstoffe mit begründetem Verdacht auf fortpflanzungsgefährdendes Potential
 
-## Liste f: Kann vermutlich die Fruchtbarkeit beeinträchtigen
+### Liste f: Kann vermutlich die Fruchtbarkeit beeinträchtigen
 
 N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5-diethylaminophenyl]-acetamid
 
@@ -496,9 +514,7 @@ Octamethylcyclotetrasiloxan
 
 Perfluornonansäure
 
-Perfluornonansäure und ihre Natriumsalze
-
-Perfluornonansäure und ihre Ammoniumsalze
+Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
 
 Phenolphthalein
 
@@ -520,7 +536,11 @@ Piperazin und seine Salze
 
 3-(Piperazin-1-yl)-benzo-[d]isothiazolhydrochlorid
 
+Pymetrozine (ISO)
+
 Quecksilber(II)-chlorid
+
+Tellur und Tellurdioxid
 
 Tepraloxydim (ISO)
 
@@ -536,7 +556,7 @@ Triethylenglykol-Dimethylether, TEGDME
 
 Valinamid
 
-## Liste d: Kann vermutlich das Kind im Mutterleib schädigen
+### Liste d: Kann vermutlich das Kind im Mutterleib schädigen
 
 Amitrol (ISO)
 
@@ -566,7 +586,7 @@ Cyanamid
 
 Dimoxystrobin (ISO)
 
-2-Ethylhexansäure
+Ethylenoxid
 
 2-Ethylhexyl-2-ethylhexanoat
 
@@ -590,13 +610,9 @@ Kohlenstoffdisulfid
 
 Malachitgrün und seine Salze
 
-Mancozeb (ISO)
-
 Maneb (ISO)
 
 Metconazol (ISO)
-
-2-(2-Methoxyethoxy)-ethanol
 
 2-Methyl-5-tert-butyl-thiophenol
 
@@ -618,6 +634,8 @@ Profoxydim (ISO)
 
 Propylenthioharnstoff
 
+Pymetrozine (ISO)
+
 Silber-Zink-Zeolith (Zeolith, Linde Typ A, Oberfläche mit Silber- und Zinkionen modifiziert) [Dieser Eintrag betrifft Zeolith vom Typ LTA (Linde Typ A), dessen Oberfläche mit Silber- und Zinkionen mit einem Gehalt von Ag+ 0,5 %-6 %, Zn2 + 5 %-16 % und möglicherweise Phospor, NH4 +, Mg2 + und/oder Ca2 + jeweils 3 % modifiziert wurde.]
 
 Spiroxamin (ISO)
@@ -634,17 +652,15 @@ Thioharnstoff
 
 Toluol
 
-1,2,4-Triazol
-
 Trichlormethan (R 20)
 
 1,3,5-Trioxan
 
 Vanadiumpentoxid
 
-## Arbeitsstoffe, die erwiesenermaßen das Kind schädigen können
+### Arbeitsstoffe, die erwiesenermaßen das Kind schädigen können
 
-## Liste L: Kann Säuglinge über die Muttermilch schädigen
+### Liste L: Kann Säuglinge über die Muttermilch schädigen
 
 Ammoniumnonadecafluordecanoat
 
@@ -663,6 +679,8 @@ Natriumnonadecafluordecanoat
 Nonadecafluordecansäure
 
 Pentabromdiphenylether
+
+Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
 
 Perfluoroctansäure und ihre Salze
 

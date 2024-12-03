@@ -1,4 +1,4 @@
-### Anhang III/2021
+### Anhang III/2024
 
 ### (LISTE KREBSERZEUGENDER ARBEITSSTOFFE)
 
@@ -8,13 +8,9 @@
 
 4-Aminobiphenyl und seine Salze
 
-Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre
+Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat, Calciumarsenat
 
-Salze, zB Bleiarsenat, Calciumarsenat
-
-Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith,
-
-Tremolit) als Feinstaub und asbesthaltiger Feinstaub
+Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und asbesthaltiger Feinstaub
 
 Benzidin und seine Salze
 
@@ -42,9 +38,7 @@ Monochlordimethylether
 
 2-Naphthylamin und seine Salze
 
-Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxide, Nickelchromat und Nickelcarbonat) und Stäube, Rauch oder Nebel von Nickelverbindungen und Nickellegierungen
-
-Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
+Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickellegierungen und Nickelverbindungen)
 
 Vinylchlorid
 
@@ -106,6 +100,8 @@ Bromethan
 
 Bromethen
 
+2-Butanonoxim
+
 2,4-Butansulton
 
 C.I. Basic Red 9
@@ -148,9 +144,7 @@ N-Chlorformyl-morpholin
 
 Chlorierte Dibenzodioxine und -furane α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
 
-Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Bleichromat, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Strontiumchromat.
-
-Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bariumchromat [aber zBZinkchromat in A 1].
+Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Bleichromat, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Strontiumchromat. Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bariumchromat [aber zBZinkchromat in A 1].
 
 Chrysen
 
@@ -220,6 +214,8 @@ Diglycidylresorcinether
 
 N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]acetamid
 
+1,2-Dihydroxybenzol
+
 3,3’-Dimethoxybenzidin (o-Dianisidin) und seine Salze
 
 3,3’-Dimethylbenzidin (o-Tolidin) und seine Salze
@@ -237,6 +233,8 @@ Dimethylsulfamoylchlorid
 Dimethylsulfat
 
 Dinitrotoluole (Isomerengemische)
+
+1,4-Dioxan
 
 1,2-Epoxybutan
 
@@ -287,6 +285,8 @@ O-Isobutyl-N-ethoxy-carbonylthiocarbamat
 Isobutylnitrit
 
 Isopren
+
+Isopropylbenzol
 
 Kaliumbromat
 
@@ -458,8 +458,6 @@ Brommethan
 
 1-Brom-2-methylpropylpropionat
 
-2-Butanonoxim
-
 1,4-Butansulton
 
 2-Butenal
@@ -564,8 +562,6 @@ Dinitrobenzol (alle Isomeren)
 
 Dinitronaphthaline (alle Isomeren)
 
-1,4-Dioxan
-
 Diphenylmethan-4,4’-diisocyanat
 
 Diuron (ISO)
@@ -614,11 +610,15 @@ Lindan (ISO)
 
 Linuron (ISO)
 
+Mancozeb (ISO)
+
 Mepanipyrim
 
 (Z)-2-Methoxyimino-2-[2-(tritylamino)thiazol-4-yl]essigsäure
 
 4,4’-Methylenbis(2-ethylanilin)
+
+4-Methylpentanon-2
 
 Mirex
 
@@ -686,6 +686,8 @@ Tetrachlorethen
 
 Tetrachlormethan (R 10)
 
+Tetrahydrofurfuryl (R)-2-[4-(6- chlorchinoxalin-2-yloxy)- phenyloxy]propionat
+
 2,2’-((3,3’',5,5’'-Tetramethyl-(1,1’-biphenyl)-4,4’-diyl)-bis(oxymethylen))-bis-oxiran
 
 Tetrahydrofuran
@@ -693,6 +695,8 @@ Tetrahydrofuran
 Thiacloprid (ISO)
 
 Thioharnstoff
+
+Titandioxid
 
 p-Toluidin
 
