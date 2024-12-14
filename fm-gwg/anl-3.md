@@ -20,6 +20,8 @@ Die nachstehende Liste ist eine nicht erschöpfende Aufzählung von Faktoren und
 
   - g) der Kunde ist ein Drittstaatsangehöriger, der Aufenthaltsrechte oder die Staatsbürgerschaft eines Mitgliedstaats im Austausch gegen die Übertragung von Kapital, den Kauf von Immobilien oder Staatsanleihen oder Investitionen in Gesellschaften in diesem Mitgliedstaat beantragt;
 
+  - h) der Kunde ist Begünstigter eines Lebensversicherungsvertrages;
+
 - 2. Risikofaktoren bezüglich Produkten, Dienstleistungen, Transaktionen oder Vertriebskanälen:
 
   - a) Banken mit Privatkundengeschäft,
