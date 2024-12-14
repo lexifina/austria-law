@@ -1,6 +1,6 @@
 ### Anlage
 
-## FACHSCHULE FÜR PÄDAGOGISCHE ASSISTENZBERUFE
+## FACHSCHULE FÜR PÄDAGOGISCHE ASSISTENZBERUFE (einschließlich der Fachschule für Berufstätige)
 
 ## I. STUNDENTAFEL1
 
@@ -74,7 +74,7 @@
 
 | Gesamtwochenstundenzahl | 34 | 37 | 33 | 104 |
 
-| B. | Pflichtpraktikum 2 Wochen in den Ferien bis vor Beginn der 3. Klasse |
+| B. | Pflichtpraktikum 2 Wochen in den Ferien bis vor Beginn der Abschlussklasse |
 
 | C. | Freigegenstände und Unverbindliche Übungen5 |
 
@@ -209,6 +209,16 @@ Die Stundentafel ist im Stammbereich der Pflichtgegenstände in fünf Cluster ge
 - 6. Wird das Wochenstundenausmaß von Pflichtgegenständen und der Verbindlichen Übung abgeändert, sind adaptierte Bildungs- und Lehraufgaben, didaktische Grundsätze sowie der Lehrstoff schulautonom festzulegen.
 
 Die Summe der Wochenstunden der Pflichtgegenstände und der Verbindlichen Übung pro Jahrgang darf 37 Wochenstunden nicht überschreiten. Die Gesamtwochenstundenzahl aller Pflichtgegenstände und der Verbindlichen Übung von 104 darf nicht über- oder unterschritten werden.
+
+### Fachschule für pädagogische Assistenzberufe geführt als Schule für Berufstätige:
+
+Gemäß § 63c des Schulorganisationsgesetzes, BGBl. Nr. 242/1962 können Fachschulen für pädagogische Assistenzberufe auch als Schulen für Berufstätige geführt werden. Fachschulen für Berufstätige sind in Semester zu gliedern und in Modulen zu organisieren. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für pädagogische Assistenzberufe zu führen.
+
+Im Falle der Führung der Fachschule als Schule für Berufstätige finden die Bestimmungen des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge – SchUG-BKV, BGBl. I Nr. 33/1997, Anwendung. In diesem Fall finden die in diesem Lehrplan auf Schülerinnen und Schüler abstellenden Bestimmungen sinngemäß auch auf Studierende Anwendung. Die Gliederung der Stundentafel erfolgt in Semestern statt in Klassen.
+
+Wenn die Fachschule mit dem Sommersemester beginnt, kann das unbegleitete Pflichtpraktikum auch bis vor Beginn des letzten Semesters absolviert werden.
+
+Die Ausbildung kann unter Einbeziehung von Formen des Fernunterrichtes erfolgen, wobei das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen ist. Die Ausbildung mit Fernunterricht ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können und die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertrifft. Die Individualphase hat grundsätzlich der selbstständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 
 ## IV. DIDAKTISCHE GRUNDSÄTZE
 
@@ -3484,7 +3494,7 @@ Für die Blockung der Praxisstunden zu einer Praxiswoche sind ausschließlich di
 
 2. Klasse: 1 Praxiswoche pro Semester
 
-3. Klasse: 2 Praxiswochen (entweder einzeln oder geblockt)
+Abschlussklasse: 2 Praxiswochen (entweder einzeln oder geblockt)
 
 Zusätzlich sind 2 Wochen Pflichtpraktikum in der unterrichtsfreien Zeit nach der 1. bis vor Beginn der 3. Klasse zu absolvieren.
 
@@ -5498,7 +5508,7 @@ Die Schülerinnen und Schüler
 
 ### Zeitlicher und sachlicher Rahmen:
 
-Nach der 1. Klasse bis vor Beginn der 3. Klasse im Ausmaß von mindestens 2 Wochen, im selben zeitlichen Umfang wie eine Praxiswoche, in einer elementaren Bildungseinrichtung. Bei Besuch des schulautonomen Erweiterungsbereiches „Betreuung im Hort“ kann davon eine Woche auch in einer einschlägigen Einrichtung absolviert werden.
+Nach der 1. Klasse bis vor Beginn der Abschlussklasse im Ausmaß von mindestens 2 Wochen, im selben zeitlichen Umfang wie eine Praxiswoche, in einer elementaren Bildungseinrichtung. Bei Besuch des schulautonomen Erweiterungsbereiches „Betreuung im Hort“ kann davon eine Woche auch in einer einschlägigen Einrichtung absolviert werden.
 
 Es sind auch Praktika in den Semesterferien oder in anderen Ferienzeiten zulässig.
 
