@@ -90,6 +90,8 @@ Bezitramid
 
 Brorphin
 
+Butonitazen
+
 Butyrfentanyl
 
 Carfentanil

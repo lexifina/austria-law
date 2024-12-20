@@ -24,6 +24,8 @@ Dexamphetamin
 
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
 
+Dipentylon
+
 Diphenidin
 
 Ethylon
@@ -39,6 +41,8 @@ Eutylon
 Fenetyllin
 
 4-Fluoroamphetamin, 4-FA
+
+2-Fluorodeschloroketamin, 2-FDCK
 
 4F-MDMB-BINACA
 
