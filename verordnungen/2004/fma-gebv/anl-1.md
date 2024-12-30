@@ -490,6 +490,8 @@
 
 | III.A.15. | Gewährung des Zugangs zu einem Handelsplatz gemäß Art. 36 Abs. 4 der Verordnung (EU) Nr. 600/2014 | 2 000 |
 
+| III.A.16. | Bewilligung des Status einer benannten veröffentlichenden Einrichtung für bestimmte Kategorien von Finanzinstrumenten gemäß Art. 21a Abs. 1 der Verordnung (EU) Nr. 600/2014 | 250 |
+
 ### Wertpapieraufsichtsgesetz 2018, Wertpapierfirmengesetz und IFR (Investment Firms Regulation) – Verordnung (EU) 2019/2033
 
 | Tarifpost | Gegenstand | Euro |
@@ -532,9 +534,9 @@
 
 | III.B.6. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung je interessiertem Erwerber (§ 15 Abs. 2 WAG 2018) | 500 |
 
-| III.B.7. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten zur Ausübung der Dienstleistungsfreiheit (§ 18 Abs. 2 WAG 2018) | 250 |
+| III.B.7. | Benachrichtigung über die Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten zur Ausübung der Dienstleistungsfreiheit (§ 18 Abs. 2 WAG 2018) | 250 |
 
-| III.B.8. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten zur Ausübung der Niederlassungsfreiheit (§ 20 Abs. 3 WAG 2018) | 300 |
+| III.B.8. | Benachrichtigung über die Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten zur Ausübung der Niederlassungsfreiheit (§ 20 Abs. 3 WAG 2018) | 300 |
 
 | III.B.9. | Erteilung der Zulassung für die Zweigstelle einer Drittlandfirma (§ 23 Abs. 1 WAG 2018) | 7 500 |
 
@@ -606,13 +608,15 @@
 
 | III.C.19. | Bewilligung der Umwandlung eines Feeder-OGAW in einen OGAW, der kein Feeder-OGAW ist, im Falle einer Verschmelzung oder Umwandlung des Master-OGAW (§ 104 Abs. 1 Z 3 InvFG 2011) | 250 |
 
-| III.C.20. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß § 139 Abs. 2 InvFG 2011 | 250 |
+| III.C.20. | Benachrichtigung über die Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß § 139 Abs. 2 InvFG 2011 | 250 |
 
 | III.C.21. | Ausstellung einer Bescheinigung gemäß § 95 Abs. 5 InvFG 2011 | 200 |
 
 | III.C.22. | Zulassung eines OGAW als Geldmarktfonds gemäß Art. 4 Abs. 2 erster oder zweiter Unterabs. der Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8, unbeschadet TP III.C.3., TP III.C.5. und TP III.C.7. | 300 |
 
 | III.C.23. | Bearbeitung der Anzeige des Widerrufs der getroffenen Vorkehrungen für den Vertrieb in Bezug auf Anteile oder Gattungen von Anteilscheinen eines im Inland bewilligten OGAW (§ 139a Abs. 4 InvFG 2011) | 200 |
+
+| III.C.24. | Unterrichtung über den Versand von Anzeigeunterlagen an zuständige Behörden von Mitgliedstaaten gemäß § 37 Abs. 2 oder 6 InvFG 2011 | 250 |
 
 ### Immobilien-Investmentfondsgesetz
 
@@ -870,7 +874,7 @@
 
 | e) | „Annahme und Übermittlung“ von Kundenaufträgen in Bezug auf übertragbare Wertpapiere und für Schwarmfinanzierungszwecke zugelassene Instrumente, die die Berechtigung für die Dienstleistung der „Platzierung“ – ohne feste Übernahmeverpflichtung – von übertragbaren Wertpapieren und für Schwarmfinanzierungszwecke zugelassenen Instrumenten, die von Projektträgern oder einer Zweckgesellschaft ausgegeben wurden, nicht umfasst | 2 000 |
 
-| III.M.2. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß Art. 18 Abs. 2 der Verordnung (EU) 2020/1503 | 300 |
+| III.M.2. | Benachrichtigung über die Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß Art. 18 Abs. 2 der Verordnung (EU) 2020/1503 | 300 |
 
 ### DLT-Pilot-Verordnung – Verordnung (EU) 2022/858
 
@@ -883,6 +887,70 @@
 | III.N.3. | Erteilung einer besonderen Genehmigung für den Betrieb eines DLT-TSS gemäß Art. 10 der Verordnung (EU) 2022/858 | 10 000 |
 
 | III.N.4. | Bewilligung einer neuen besonderen Genehmigung, Ausnahme oder Änderung gemäß Art. 8 Abs. 13, Art. 9 Abs. 13 oder Art. 10 Abs. 13 der Verordnung (EU) 2022/858 | 2 000 |
+
+### MiCAR (Markets in Crypto-Assets Regulation) – Verordnung (EU) 2023/1114
+
+| Tarifpost | Gegenstand | Euro |
+
+| III.O.1. | Erteilung einer Zulassung zur Ausgabe von vermögenswertereferenzierten Token gemäß Art. 16 Abs. 1 Buchstabe a in Verbindung mit Art. 21 der Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40 | 9 000 |
+
+| III.O.2. | Genehmigung eines Kryptowerte-Whitepapers für vermögenswertereferenzierte Token gemäß Art. 17 Abs. 1 oder Art. 21 Abs. 1 der Verordnung (EU) 2023/1114 | 2 000 |
+
+| III.O.3. | Genehmigung der Änderung eines veröffentlichten Kryptowerte-Whitepapers für vermögenswertereferenzierte Token gemäß Art. 25 Abs. 2 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.4. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung an einem Emittenten vermögenswertereferenzierter Token je interessiertem Erwerber gemäß Art. 41 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.5. | Bearbeitung der Anzeige des Sanierungsplanes eines Emittenten von vermögenswertereferenzierten Token gemäß Art. 46 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.6. | Bearbeitung der Anzeige eines Rücktauschplanes je vermögenswertereferenziertem Token gemäß Art. 47 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.7. | Erteilung einer Zulassung zur Ausgabe von E-Geld-Token gemäß Art. 48 der Verordnung (EU) 2023/1114 in Verbindung mit § 3 Abs. 1 und § 4 Abs. 4 E-Geldgesetz 2010 | 9 000 |
+
+| III.O.8. | Hinterlegung eines Kryptowerte-Whitepapers für E-Geld-Token gemäß Art. 51 Abs. 11 der Verordnung (EU) 2023/1114 | 750 |
+
+| III.O.9. | Hinterlegung eines geänderten Kryptowerte-Whitepapers für E-Geld-Token gemäß Art. 51 Abs. 12 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.10. | Bearbeitung der Anzeige des Sanierungsplanes eines Emittenten von E-Geld-Token gemäß Art. 46 in Verbindung mit Art. 55 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.11. | Bearbeitung der Anzeige eines Rücktauschplanes je E-Geld-Token gemäß Art. 47 in Verbindung mit Art. 55 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.12. | Hinterlegung eines Kryptowerte-Whitepapers für andere Kryptowerte als vermögenswertereferenzierte Token und E-Geld-Token gemäß Art. 8 Abs. 1 der Verordnung (EU) 2023/1114 | 750 |
+
+| III.O.13. | Hinterlegung eines geänderten Kryptowerte-Whitepapers für andere Kryptowerte als vermögenswertereferenzierte Token und E-Geld-Token gemäß Art. 12 Abs. 2 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.14. | Erteilung der Zulassung zur Erbringung von Kryptowerte-Dienstleistungen gemäß Art. 59 Abs. 1 Buchstabe a der Verordnung (EU) 2023/1114, die gemäß Art. 67 Abs. 1 Buchstabe a in Verbindung mit Anhang IV zur Verordnung (EU) 2023/1114 von Anbietern von Kryptowerte-Dienstleistungen |
+
+| a) | ein Mindestkapital nach Klasse 1 erfordert | 3 000 |
+
+| b) | ein Mindestkapital nach Klasse 2 erfordert | 8 000 |
+
+| c) | ein Mindestkapital nach Klasse 3 erfordert | 10 000 |
+
+| III.O.15. | Erweiterung der Zulassung zur Erbringung von Kryptowerte-Dienstleistungen gemäß Art. 59 Abs. 8 in Verbindung mit Art. 63 der Verordnung (EU) 2023/114 um die Berechtigung zur Erbringung von Kryptowerte-Dienstleistungen, die gemäß Art. 67 Abs. 1 Buchstabe a in Verbindung mit Anhang IV zur Verordnung (EU) 2023/1114 für Anbieter von Kryptowerte-Dienstleistungen |
+
+| a) | das Mindesteigenkapitalerfordernis bei demjenigen für die Klasse 1 belässt | 2 250 |
+
+| b) | das Mindesteigenkapitalerfordernis auf dasjenige für die Klasse 2 erhöht oder bei diesem belässt | 6 000 |
+
+| c) | das Mindesteigenkapitalerfordernis auf dasjenige für die Klasse 3 erhöht | 7 500 |
+
+| III.O.16. | Benachrichtigung über die Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß Art. 65 Abs. 2 der Verordnung (EU) 2023/1114 | 300 |
+
+| III.O.17. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung an einem Anbieter von Kryptowerte-Dienstleistungen je interessiertem Erwerber gemäß Art. 83 Abs. 4 in Verbindung mit Art. 84 der Verordnung (EU) 2023/1114 | 500 |
+
+| III.O.18. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch einen Zentralverwahrer gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 2 der Verordnung (EU) 2023/1114 | 4 000 |
+
+| III.O.19. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch eine Wertpapierfirma gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 3 der Verordnung (EU) 2023/1114 betreffend der dort genannten Dienstleistungen gemäß |
+
+| a) | Buchstabe d, f, g, und h | 2 250 |
+
+| b) | Buchstabe a, c und e | 6 000 |
+
+| c) | Buchstabe b | 7 500 |
+
+| III.O.20. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch eine OGAW-Verwaltungsgesellschaft oder einen Verwalter alternativer Investmentfonds (AIFM) gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 5 der Verordnung (EU) 2023/1114 | 2 000 |
+
+| III.O.21. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch einen Marktbetreiber gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 6 der Verordnung (EU) 2023/1114 | 2 000“ |
 
 ## 4. Abschnitt
 
