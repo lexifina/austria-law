@@ -1,37 +1,55 @@
-### Anlage 4 (Pflichtmodule Gerichtsvollzug)
+### Anlage 4
 
-## Lehrplan und Lernziele
+### (Dienstprüfungszeugnis)
 
-| Fächergruppe | Lernziele | Lehrinhalte | Dauer |
+## Muster-Formblatt „Zeugnis“
 
-| Modul Rechtsgrundlagen |
+## DIENSTPRÜFUNGSZEUGNIS
 
-| Zivilrecht | Grundlagenwissen über die Kernbereiche des Zivilrechtes und des streitigen Zivilverfahrens | Grundzüge des ABGB, Sachen-, Personen-, Schuld- und Vertragsrecht, ZPO (Titelverfahren), Unternehmensrecht | vier Tage |
+………………………..
 
-| Strafrecht | Schaffung eines Bewusstseins für die Grenzen, die das Strafrecht sowohl den Verfahrensparteien als auch den Gerichtsvollzieherinnen und Gerichtsvollziehern setzt | strafbare Handlungen im Zusammenhang mit Exekutionen, strafbare Handlungen gegen die Staatsgewalt, Amtsdelikte und verwandte strafbare Handlungen | zwei Tage |
+geboren am………..in…………..
 
-| Exekutionsrecht | Vermittlung des rechtlichen Wissens, das erforderlich ist, um praktisch Exekutionen durchführen zu können | Allgemeine Teile der Exekutionsordnung, Alle Teile der Exekutionsordnung die auf den Bereich Fahrnisexekution anzuwenden sind inkl. praktischer Beispiele und Anwendungen (Fibel Gerichtsvollzug), andere Exekutionsmittel, rechtliche Grundlagen der Justiz-Auktion | zwölf Tage |
+hat die Dienstprüfung über die A 3-/v3-Grundausbildung für den Kanzleidienst/Gerichtsvollzieher:innen-Dienst* nach der Verordnung des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz über die modulare Grundausbildung für den Kanzleidienst der ordentlichen Gerichte und Staatsanwaltschaften sowie für den Gerichtsvollzieherinnen- und Gerichtsvollzieherdienst (modulare Kanzlei- und Gerichtsvollzieher:innen-Grundausbildungsverordnung – MKGAV), BGBl. II Nr. 276/2018, in der geltenden Fassung, bestanden und die v3- Grundausbildung erfolgreich abgeschlossen.
 
-| Insolvenzrecht | Kenntnisse jener Insolvenzrechtlichen Bestimmungen, die für den Gerichtsvollzug relevant sind und der sich daraus im Vollzugswesen ergebenden rechtlichen und praktischen Folgen | Grundzüge des Schuldenregulierungsverfahrens und der Unternehmerinsolvenz, den Gerichtsvollzug betreffende Teile der Insolvenzordnung | zwei Tage |
+Dabei wurden folgende Prüfungsergebnisse erzielt:
 
-| Summe: 20 Tage |
+| Teilprüfung 1 – Grundmodul | mit Auszeichnung bestanden/bestanden* |
 
-| Modul Vertiefung |
+| Teilprüfung 2 – Pflichtmodule | mit Auszeichnung bestanden/bestanden* |
 
-| Exekutionsrecht | Kenntnisse über die besonderen Exekutionsarten und deren praktische Anwendung | Räumungsexekution, Kindesübergaben, einstweilige Verfügungen, exekutionsrechtliche Nebengesetze und Verordnungen, Bestimmungen des ZustellG und der Geo., soweit sie für Gerichtsvollzug von Bedeutung sind (Protokolle, Erlagswesen etc.) | drei Tage |
+Die Verhandlungsbesuche (§10 Abs. 5) wurden an folgenden Tagen absolviert:
 
-| IT | Erlangen der für den Bereich des Gerichtsvollzuges spezifischen IT-Kenntnisse, Vermittlung der bei Anwendung der Justiz-Auktion erforderlichen Kenntnisse | Informationstechnik und Anwendungen sowie Textverarbeitungen der Justiz im Exekutionsverfahren unter Berücksichtigung von Datensicherheit und Datenschutz, Justiz-Auktion im Internet | drei Tage |
+| Verhandlungsbesuch in Zivilsachen | Datum: |
 
-| Vollzugsgebühren | Grundlagenwissen über das Vollzugsgebührenwesen | Vollzugsgebühren und Vergütungen des Gerichtsvollzugs | drei Tage |
+| Verhandlungsbesuch in Strafsachen | Datum: |
 
-| Grund- und Firmenbuch | Grundlagenwissen über Grund- und Firmenbuch | Grundzüge des Grundbuches, Grundzüge des Firmenbuches Abfragen | zwei Tage |
+Die:der Auszubildende hat nachstehende Wahlmodule/Praktische Übungen absolviert:
 
-| Summe: elf Tage |
+| Wahlmodul Strafrecht* |
 
-| Modul Verhalten im Dienst |
+| Wahlmodul Zivilrecht* |
 
-| Dienst- und Besoldungsrecht | Grundlagenwissen über die für den Gerichtsvollzug spezifischen dienst- und besoldungsrechtlichen Vorschriften | Dienst- und Besoldungsrecht Personalvertretungsrecht, Reisegebührenvorschrift Disziplinarrecht | ein Tag |
+| Wahlmodul Außerstreitrecht* |
 
-| Verhalten und Sicherheit im Dienst | Erlangen jener Fähigkeiten und Kenntnisse, die einen rechtsstaatlichen, qualitätsvollen, gegenüber den Verfahrensparteien respektvollen und gleichzeitig für die Gerichtsvollzieher/innen gefahrlosen Gerichtsvollzug ermöglichen | Arbeits- und Zeiteinteilung, Umgang mit Parteien, Konfliktmanagement, Deeskalation, Selbstverteidigung, Korruptionsprävention und Integritätsmanagement (Code of Conduct), Mobbingprävention, Gleichbehandlung und Antidiskriminierung, Gender Mainstreaming, Migrantinnen/Migranten und Migrationshintergründe, staatsfeindliche Verbindungen, Fahrsicherheit | neun Tage |
+| Wahlmodul Exekutions- und Insolvenzrecht* |
 
-| Summe: zehn Tage |
+| Wahlmodul Gebühren und Kosten* |
+
+| Wahlmodul Grundbuch* |
+
+| Wahlmodul Firmenbuch* |
+
+| Wahlmodul Beglaubigung und Rechnungsführung* |
+
+Ergänzend festzuhalten ist (insbesondere Anrechnungen):
+
+…………, am………..
+
+………………………..
+
+(Vorsitzende:r der Prüfungskommission)1
+
+____________________________
+
+*Nichtzutreffendes bitte streichen
