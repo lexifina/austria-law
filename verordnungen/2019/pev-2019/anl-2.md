@@ -4,19 +4,19 @@
 
 | Erhebungsmerkmal | Anzugebende Einheit | Betrachtungszeitraum | Anmerkungen / Detaillierungen |
 
-| Umsätze aus Briefsendungen Inland | Euro | Quartal | Unterschieden nach Gewichtsklassen (bis 50g, bis 2 kg, größer 2 kg) |
+| Umsätze aus Briefsendungen Inland | Euro | Quartal | Unterschieden nach Gewichtsklassen (bis 50 g, bis 2 kg, größer 2 kg) |
 
-| Umsätze aus Paketsendungen Inland | Euro | Quartal | Unterschieden nach Gewichtsklassen (bis 10 kg und größer 10 kg) und Auftragsart (Mit dem Absender vertraglich vereinbart und Im Auftrag eines anderen Anbieters bearbeitet) |
+| Umsätze aus Paketsendungen Inland | Euro | Quartal | Unterschieden nach Gewichtsklassen (bis 10 kg und größer 10 kg) und Auftragsart (Mit dem Absender vertraglich vereinbart und im Auftrag eines anderen Anbieters bearbeitet) |
 
-| Umsätze aus Zeitungen Zeitschriften | Euro | Quartal |
+| Umsätze aus Zeitungen Zeitschriften | Euro | Jahr |
 
-| Umsätze aus Einschreibsendungen | Euro | Quartal |
+| Umsätze aus Einschreibsendungen | Euro | Jahr |
 
-| Umsätze aus Wertsendungen | Euro | Quartal |
+| Umsätze aus Wertsendungen | Euro | Jahr |
 
-| Umsätze aus behördlichen Schriftstücken (RSa, RSb) | Euro | Quartal |
+| Umsätze aus behördlichen Schriftstücken (RSa, RSb) | Euro | Jahr |
 
-| Umsätze aus sonstigen adressierten Sendungen Inland | Euro | Quartal | Unterschieden nach Gewichtsklassen (bis 2 kg, größer 2 kg) |
+| Umsätze aus sonstigen adressierten Sendungen Inland | Euro | Jahr | Unterschieden nach Gewichtsklassen (bis 2 kg, größer 2 kg) |
 
 | Umsätze aus Briefsendungen Gesamt | Euro | Quartal | Unterschieden nach Einzelsendung / Massensendung; Aufgabe Annahmestellen /Postkästen, Verteilzentrum |
 
