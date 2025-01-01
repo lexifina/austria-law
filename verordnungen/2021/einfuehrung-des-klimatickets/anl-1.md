@@ -74,7 +74,7 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 
 § 6 (1) Das Ticket kann online unter www.klimaticket.at oder persönlich bei den Servicestellen der zum Vertrieb des Tickets berechtigten Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen erworben werden.
 
-(2) Das Ticket kann maximal einen Monat vor dem gewünschten Gültigkeitsbeginn erworben werden.
+(2) Das Ticket kann maximal zwei Monate vor dem gewünschten Gültigkeitsbeginn erworben werden.
 
 (3) Beim Online-Erwerb kann der gewählte Gültigkeitsbeginn des Tickets frühestens 15 Tage nach Bestellung und Abschluss des Kaufvertrags liegen.
 
@@ -272,7 +272,7 @@ Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 
 (2) Während der Gültigkeitsdauer kann ab dem siebenten Gültigkeitsmonat das Ticket unter der Voraussetzung, dass ein Vertrag über ein regionales KlimaTicket abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Bei einem Wechsel von einem regionalen KlimaTicket auf das KlimaTicket Ö ist ein neuerlicher Wechsel auf ein regionales KlimaTicket wiederum erst ab dem siebenten Gültigkeitsmonat möglich. Die Berechnung der Kosten der Nutzung des KlimaTicket Ö entspricht § 19 Abs.1.
 
-(3) Während der Gültigkeitsdauer kann das Ticket unter der Voraussetzung, dass gleichzeitig ein Vertrag über ein KlimaTicket Ö Bundesheer/Zivildienst abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Die Berechnung der Kosten der Nutzung des ursprünglichen Tickets entspricht § 19 Abs. 1.
+(3) Während der Gültigkeitsdauer kann das Ticket unter der Voraussetzung, dass gleichzeitig ein Vertrag über ein KlimaTicket Ö Bundesheer/Zivildienst/Freiwilligendienst abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Die Berechnung der Kosten der Nutzung des ursprünglichen Tickets entspricht § 19 Abs. 1.
 
 (4) Während der Gültigkeitsdauer kann das Ticket unter der Voraussetzung, dass gleichzeitig ein Vertrag über ein KlimaTicket Ö, welches der Arbeitgeber als „Jobticket“ bereitstellt, abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Die Berechnung der Kosten der Nutzung des ursprünglichen Tickets entspricht § 19 Abs. 1. Die Gültigkeitsdauer des neuen Produktes beginnt mit dem Wechseltag, neu für zwölf Monate zu laufen.
 
@@ -384,23 +384,23 @@ Anm. 3: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird 
 
 ## Anhang 3: Ticketpreise
 
-| Ticketkategorie | Preis (inkl. 10 % USt) |
+| Ticketkategorie | Preis (inkl. 10 % Ust) |
 
-| KlimaTicket Ö Classic | € 1.095 |
+| KlimaTicket Ö Classic | € 1.179,30 |
 
-| KlimaTicket Ö Jugend | € 821 |
+| KlimaTicket Ö Jugend | € 884,20 |
 
-| KlimaTicket Ö Senior | € 821 |
+| KlimaTicket Ö Senior | € 884,20 |
 
-| KlimaTicket Ö Spezial | € 821 |
+| KlimaTicket Ö Spezial | € 884,20 |
 
-| KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie | € 1.205/€ 931 (Classic Familie/Jugend, Senior, Spezial Familie) |
+| KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie | € 1.297,80/€ 1.002,70 (Classic Familie/Jugend, Senior, Spezial Familie) |
 
 ## Anhang 4: Entgelte
 
 | Art des Entgelts | Höhe |
 
-| Kündigungsentgelt (ausgenommen außerordentliche Kündigung) | € 91,30/€ 68, 40/€ 100,40/€ 77,60 (= ein monatlicher Teilbetrag für Classic/Jugend, Senior, Spezial/Classic Familie/ Jugend, Senior, Spezial Familie) |
+| Kündigungsentgelt (ausgenommen außerordentliche Kündigung) | € 98,30/€ 73,70/€ 108,20/€ 83,60 (= ein monatlicher Teilbetrag für Classic/Jugend, Senior, Spezial/Classic Familie/ Jugend, Senior, Spezial Familie) |
 
 | Ersatzleistungsentgelt für die Ersatzausstellung bzw. Änderungsausstellung | € 10 |
 
