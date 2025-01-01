@@ -88,4 +88,6 @@ Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 7 Abs. 4 sc
 
 - 28. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
 
+- 28a. die Teilnahme an der Sommerschule gemäß § 8i SchOG bzw. § 8a Abs. 5 Land- und forstwirtschaftliches Bundesschulgesetz;
+
 - 29. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985.

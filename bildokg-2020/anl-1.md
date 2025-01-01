@@ -30,6 +30,8 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 
 - 11. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
 
+- 11a. die Teilnahme an der Sommerschule gemäß § 8i SchOG bzw. § 8a Abs. 5 Land- und forstwirtschaftliches Bundesschulgesetz;
+
 - 12. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985;
 
 - 13. die Ergebnisse der abschließenden Prüfungen Abschlussprüfungen, Diplomprüfungen, Externistenprüfungen, die einer abschließenden Prüfung, einer Abschlussprüfung oder Diplomprüfung entsprechen, sowie der Berufsreifeprüfung, einschließlich der Ergebnisse der standardisierten Prüfungsgebiete auf Aufgabenebene;
