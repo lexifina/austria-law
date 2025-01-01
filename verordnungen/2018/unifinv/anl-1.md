@@ -194,6 +194,8 @@
 
 | 0413 | Management und Verwaltung | 1 |
 
+| 0414 | Marketing und Werbung | 1 |
+
 | 0421 | Recht | 1 |
 
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 1 |
@@ -244,6 +246,8 @@
 
 | Medizinische Universität Wien |
 
+| 0511 | Biologie | 3 |
+
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 2 |
 
 | 0911 | Zahnmedizin | 4 |
@@ -268,11 +272,15 @@
 
 | 0912 | Humanmedizin | 4 |
 
+| 0916 | Pharmazie | 3 |
+
 | Universität Salzburg |
 
 | 0111 | Erziehungswissenschaft | 1 |
 
 | 0200 | Geisteswissenschaften und Künste nicht näher definiert | 1 |
+
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 1 |
 
 | 0213 | Bildende Kunst | 1 |
 
@@ -324,6 +332,8 @@
 
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 2 |
 
+| 0619 | Informatik und Kommunikationstechnologie nicht näher definiert | 2 |
+
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 2 |
 
 | 0711 | Chemie und Verfahrenstechnik | 3 |
@@ -346,7 +356,7 @@
 
 | 0542 | Statistik | 2 |
 
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 2 |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 3 |
 
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 2 |
 
@@ -376,7 +386,11 @@
 
 | 0213 | Bildende Kunst | 1 |
 
+| 0222 | Geschichte und Archäologie | 1 |
+
 | 0231 | Spracherwerb | 2 |
+
+| 0232 | Literatur und Linguistik | 1 |
 
 | 0511 | Biologie | 3 |
 
@@ -438,7 +452,11 @@
 
 | 0511 | Biologie | 3 |
 
+| 0512 | Biochemie | 3 |
+
 | 0522 | Natürliche Lebensräume und Wildtiere | 3 |
+
+| 0531 | Chemie | 3 |
 
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 3 |
 
@@ -477,6 +495,8 @@
 | 0811 | Pflanzenbau und Tierzucht | 3 |
 
 | 0841 | Tiermedizin | 5 |
+
+| 0888 | Interdisziplinäre Programme mit Schwerpunkt Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin | 3 |
 
 | Wirtschaftsuniversität Wien |
 
@@ -518,6 +538,8 @@
 
 | 0222 | Geschichte und Archäologie | 1 |
 
+| 0223 | Philosophie und Ethik | 1 |
+
 | 0231 | Spracherwerb | 2 |
 
 | 0232 | Literatur und Linguistik | 1 |
@@ -531,6 +553,8 @@
 | 0313 | Psychologie | 2 |
 
 | 0314 | Soziologie und Kulturwissenschaften | 1 |
+
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 1 |
 
 | 0410 | Wirtschaft und Verwaltung nicht näher definiert | 1 |
 
@@ -586,6 +610,8 @@
 
 | 0215 | Musik und darstellende Kunst | 1 |
 
+| 0221 | Religion und Theologie | 1 |
+
 | 0222 | Geschichte und Archäologie | 1 |
 
 | 0223 | Philosophie und Ethik | 1 |
@@ -614,6 +640,10 @@
 
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 1 |
 
+| 0511 | Biologie | 3 |
+
+| 0531 | Chemie | 3 |
+
 | 0532 | Geowissenschaften | 3 |
 
 | 0541 | Mathematik | 2 |
@@ -629,6 +659,8 @@
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 2 |
 
 | 0714 | Elektronik und Automation | 3 |
+
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 3 |
 
 | 1014 | Sport | 2 |
 
@@ -652,7 +684,7 @@
 
 | 0215 | Musik und darstellende Kunst | 7 |
 
-| 0917 | Traditionelle und alternative Heilmethoden und Therapien | 7 |
+| 0313 | Psychologie | 7 |
 
 | Universität Mozarteum Salzburg |
 
@@ -671,6 +703,8 @@
 | 0213 | Bildende Kunst | 6 |
 
 | 0215 | Musik und darstellende Kunst | 7 |
+
+| 0313 | Psychologie | 7 |
 
 | 0714 | Elektronik und Automation | 3 |
 
