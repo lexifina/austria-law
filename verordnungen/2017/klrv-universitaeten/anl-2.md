@@ -196,6 +196,8 @@
 
 | 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
 
+| 0414 | Marketing und Werbung | 8 – Wirtschaft und Verwaltung |
+
 | 0421 | Recht | 9 – Recht |
 
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
@@ -246,6 +248,8 @@
 
 | Medizinische Universität Wien |
 
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+
 | 0612 | Datenbanken, Netzwerkdesign und –administration | 13 – Informations- und Kommunikationstechnologie |
 
 | 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
@@ -270,11 +274,15 @@
 
 | 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 
+| 0916 | Pharmazie | 20 – Pharmazie |
+
 | Universität Salzburg |
 
 | 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
 
 | 0200 | Geisteswissenschaften und Künste nicht näher definiert | 2 – Bildende Kunst, Design |
+
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 2 – Bildende Kunst, Design |
 
 | 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
 
@@ -326,6 +334,8 @@
 
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
 
+| 0619 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
 
 | 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
@@ -348,7 +358,7 @@
 
 | 0542 | Statistik | 12 – Mathematik, Statistik |
 
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
 
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
 
@@ -377,8 +387,6 @@
 | Technische Universität Graz |
 
 | 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
-
-| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
 
 | 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
 
@@ -440,7 +448,11 @@
 
 | 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
 
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+
 | 0522 | Natürliche Lebensräume und Wildtiere | 10 – Biowissenschaften und Umweltforschung |
+
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
 
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
 
@@ -479,6 +491,8 @@
 | 0811 | Pflanzenbau und Tierzucht | 17 – Land- und Forstwirtschaft, Fischerei |
 
 | 0841 | Tiermedizin | 18 – Veterinärmedizin |
+
+| 0888 | Interdisziplinäre Programme mit Schwerpunkt Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin | 17 – Land- und Forstwirtschaft, Fischerei |
 
 | Wirtschaftsuniversität Wien |
 
@@ -520,6 +534,8 @@
 
 | 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
 
+| 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
+
 | 0231 | Spracherwerb | 5 – Sprachwissenschaften |
 
 | 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
@@ -533,6 +549,10 @@
 | 0313 | Psychologie | 7 – Psychologie |
 
 | 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+
+| 0321 | Journalismus und Wissenschaftskommunikation | 6 – Sozial-, Verhaltenswissenschaften, Journalismus Informationswesen |
+
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial-, Verhaltenswissenschaften, Journalismus Informationswesen |
 
 | 0410 | Wirtschaft und Verwaltung nicht näher definiert | 8 – Wirtschaft und Verwaltung |
 
@@ -588,6 +608,8 @@
 
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
 
+| 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
+
 | 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
 
 | 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
@@ -616,6 +638,10 @@
 
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
 
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+
 | 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
 
 | 0541 | Mathematik | 12 – Mathematik, Statistik |
@@ -631,6 +657,8 @@
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
 
 | 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
 
 | 1014 | Sport | 22 – Sportwissenschaft |
 
@@ -654,7 +682,9 @@
 
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
 
-| 0917 | Traditionelle und alternative Heilmethoden und Therapien | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+
+| 0313 | Psychologie | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 
 | Universität Mozarteum Salzburg |
 
@@ -666,6 +696,8 @@
 
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
 
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+
 | Universität für Musik und darstellende Kunst Graz |
 
 | 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
@@ -673,6 +705,8 @@
 | 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
 
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+
+| 0313 | Psychologie | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 
 | 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
 
