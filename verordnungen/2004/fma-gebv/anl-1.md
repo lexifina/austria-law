@@ -226,6 +226,46 @@
 
 | I.A.93. | Bewilligung der Berechnung von Eigenmittelanforderungen anhand alternativer interner Modelle nach Art. 325ba der Verordnung (EU) Nr. 575/2013 gemäß Art. 325az der Verordnung (EU) Nr. 575/2013 | 6 000 |
 
+| I.A.94. | Bewilligung für den Abzug einer Minderheitsbeteiligung vom harten Kernkapital gemäß Art. 84 Abs. 1 erster Unterabsatz Buchstabe a der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.95. | Bewilligung für den Abzug einer Minderheitsbeteiligung vom Kernkapital gemäß Art. 85 Abs. 1 erster Unterabsatz Buchstabe a der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.96. | Bewilligung für den Abzug einer Minderheitsbeteiligung von den Eigenmitteln gemäß Art. 87 Abs. 1 erster Unterabsatz Buchstabe a der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.97. | Bewilligung für die Einbeziehung von Instrumenten in Hedgefonds in das Handelsbuch gemäß Art. 104 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.98. | Anerkennung der Absicherung von Fremdwährungsrisiken für die Eigenmittelanforderungen gemäß Art. 104c Abs. 1 und 3 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.99. | Bewilligung für die Aufschlüsselung von Risiken für aufsichtliche Zwecke gemäß Art. 133 Abs. 1 Buchstabe c Punkt iv in Verbindung mit dem letzten Unterabs. der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.100. | Bewilligung für ein begünstigtes Risikogewicht für staatliche Programme gemäß Art. 133 Abs. 5 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.101. | Bewilligung für die Verwendung eines IRB-CCF für nicht in Anspruch genommene revolvierende Zusagen gemäß Art. 166 Abs. 8b der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.102. | Bewilligung für die Verwendung separater Geschäftskomponenten für spezifische Tochterinstitute für die konsolidierte Berechnung des operationellen Risikos gemäß Art. 314 Abs. 3 erster Unterabsatz der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.103. | Bewilligung einer Anpassung der Dienstleistungskomponente für die Berechnung des operationellen Risikos gemäß Art. 314 Abs. 5 dritter Unterabsatz der Verordnung (EU) Nr. 575/2013, wenn es sich um die erstmalige Bewilligung einer solchen Anpassung handelt oder wenn vorhergehende Bewilligungen den Aufwand der aufsichtsbehördlichen Bewertung im gegenständlichen Bewilligungsverfahren nicht signifikant reduzieren, bei einem Kreditinstitut, das Mitglied eines institutsbezogenen Sicherungssystems ist und |
+
+| a) | der Geschäftsindikator des betreffenden Kreditinstitutes innerhalb des Kreises der bewilligungswerbenden Kreditinstitute des institutsbezogenen Sicherungssystems den höchsten Wert aufweist oder | 2 000 |
+
+| b) | in allen von lit. a nicht umfassten Fällen | 200 |
+
+| I.A.104. | Bewilligung für den Abzug von Beträgen, die sich auf veräußerte Unternehmen oder Geschäftsbereiche beziehen, vom Geschäftsindikator bei der Berechnung des operationellen Risikos gemäß Art. 315 Abs. 2 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.105. | Bewilligung der Ausnahme von der Berechnung des durch operationelle Risiken bedingten jährlichen Verlustes gemäß Art. 316 Abs. 1 zweiter Unterabsatz der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.106. | Bewilligung für die Nichtberücksichtigung von außergewöhnlichen durch operationelle Risiken bedingten Ereignissen, die für das Risikoprofil nicht relevant sind, bei der Berechnung des durch operationelle Risiken bedingten jährlichen Verlustes gemäß Art. 320 Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.107. | Bewilligung für die Berechnung der Eigenmittelanforderungen für das CVA-Risiko für ein Portfolio von Geschäften mit einer oder mehreren Gegenparteien nach dem Standardansatz gemäß Art. 383 Abs. 1 in Verbindung mit Art. 382a Abs. 5 Buchstabe b der Verordnung (EU) Nr. 575/2013 | 4 000 |
+
+| I.A.108. | Bewilligung für die Verwendung alternativer Begriffsbestimmungen für Delta- und Vega-Risikosensitivitäten bei der Berechnung der Eigenmittelanforderungen für eine Handelsbuchposition gemäß Art. 383b Abs. 2 dritter Unterabsatz der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.109. | Bewilligung für die Verwendung einer internen Beurteilung zur Zuweisung eines Risikogewichts zu einer bestimmten Gegenpartei ohne externe Ratings gemäß Art. 383p Abs. 1 zweiter Unterabsatz der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.110. | Bewilligung für die Verwendung bestimmter Risikogewichte auf eine bestimmte Gegenpartei ohne externe Ratings gemäß Art. 383s Abs. 1 zweiter Unterabsatz der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
+| I.A.111. | Bewilligung für die Verwendung des Basisansatzes auf eine bestimmte Gegenpartei ohne externe Ratings gemäß Art. 384 Abs. 2 zweiter Unterabsatz der Verordnung (EU) Nr. 575/2013 | 2 000 |
+
 ### Bausparkassengesetz
 
 | Tarifpost | Gegenstand | Euro |
