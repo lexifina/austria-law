@@ -12,7 +12,7 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Personalkategorie | – wissenschaftliches/künstlerisches Personal – Professorinnen und Professoren – Äquivalente – Dozentinnen und Dozenten – Assoziierte Professorinnen und Professoren (KV) – wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) – darunter Universitätsassistentinnen und Universitätsassistenten auf Laufbahnstellen (§ 13b Abs. 3 UG) – darunter über FE-Projekte drittfinanzierte Mitarbeiterinnen und Mitarbeiter – darunter Ärztinnen und Ärzte in Facharztausbildung – Allgemeines Personal – darunter über FE-Projekte drittfinanziertes allgemeines Personal – darunter Ärztinnen und Ärzte mit ausschließlichen Aufgaben in öffentlichen Krankenanstalten – darunter Krankenpflege im Rahmen einer öffentlichen Krankenanstalt und Tierpflege in medizinischen Einrichtungen |
+| Personalkategorie | – wissenschaftliches/künstlerisches Personal – Professorinnen und Professoren – Äquivalente – Dozentinnen und Dozenten – Assoziierte Professorinnen und Professoren (KV) – Assistenzprofessorinnen und Assistenzprofessoren (KV) / Karrierepfad gemäß § 99 Abs. 5 und 6 UG – wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) – darunter Universitätsassistentinnen und Universitätsassistenten auf Laufbahnstellen (§ 13b Abs. 3 UG) – darunter über FE-Projekte drittfinanzierte Mitarbeiterinnen und Mitarbeiter – darunter Ärztinnen und Ärzte in Facharztausbildung – Allgemeines Personal – darunter über FE-Projekte drittfinanziertes allgemeines Personal – darunter Ärztinnen und Ärzte mit ausschließlichen Aufgaben in öffentlichen Krankenanstalten – darunter Krankenpflege im Rahmen einer öffentlichen Krankenanstalt und Tierpflege in medizinischen Einrichtungen |
 
 | Zählkategorie | – Köpfe – Vollzeitäquivalente/Jahresvollzeitäquivalente |
 
@@ -46,11 +46,11 @@
 
 | Lohngefälle zwischen Frauen und Männern/ Gender Pay Gap | Unterschiede in den Gehältern zwischen Frauen und Männern auf Basis aller im Kalenderjahr von der Universität geleisteten Lohn- bzw. Gehaltszahlungen an sämtliche Personen der ausgewählten Verwendungen; die Normierung der Gehaltszahlungen erfolgt auf Grundlage der Bildung von Jahresvollzeit-äquivalenten, die Darstellung der Unterschiede erfolgt in der Form „Frauenlöhne entsprechen ...% der Männerlöhne“ |
 
-| Ausgewählte Verwendungen | sämtliche Personen in den Verwendungen 11, 12, 14, 28, 81 bis 83 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV; falls im Kalenderjahr einer dieser Verwendungskategorien bei einem oder beiden Geschlechtern weniger als 6 Personen (Kopfzahl) zuordenbar sind, ist aus Gründen des Datenschutzes für die jeweilige Verwendungskategorie anstatt des Lohngefälles die Ausprägung „n.a.“ anzuführen |
+| Ausgewählte Verwendungen | sämtliche Personen in den Verwendungen 11, 12, 14, 28, 81 bis 83 und 85 bis 88 gemäß Z 3.6 der Anlage 9 UHSBV; falls im Kalenderjahr einer dieser Verwendungskategorien bei einem oder beiden Geschlechtern weniger als 6 Personen (Kopfzahl) zuordenbar sind, ist aus Gründen des Datenschutzes für die jeweilige Verwendungskategorie anstatt des Lohngefälles die Ausprägung „n.a.“ anzuführen |
 
 | Geschlecht | – Frauen – Männer |
 
-| Personalkategorie | – Universitätsprofessorin oder Universitätsprofessor (§ 98 UG, beamtet oder vertragsbedienstet) – Universitätsprofessorin oder Universitätsprofessor (§ 98 UG, KV) – Universitätsprofessorin oder Universitätsprofessor, bis fünf Jahre befristet (§ 99 Abs. 1 UG) – Universitätsprofessorin oder Universitätsprofessor, bis sechs Jahre befristet und unbefristet (§ 99 Abs. 3 UG) – Universitätsprofessorin oder Universitätsprofessor (§ 99 Abs. 4 UG, via Universitätsdozentin oder Universitätsdozent bzw. via Assoziierte Professorin oder Assoziiertem Professor) – Assoziierte/r Professor/in (§ 99 Abs. 6 UG/§ 27 KV) – Personengruppe der Universitätsprofessor/inn/en – Universitätsdozentin oder Universitätsdozent – Assoziierte Professorin oder Assoziierter Professor (KV) – Assistenzprofessorin oder Assistenzprofessor (KV) – Universitätsassistentin oder Universitätsassistent auf Laufbahnstellen (§ 13b Abs. 3 UG) – kollektivvertragliche Professorin oder kollektivvertraglicher Professor (§ 98, § 99 Abs. 1, § 99 Abs. 3, § 99 Abs. 4 UG) |
+| Personalkategorie | – Universitätsprofessorin oder Universitätsprofessor (§ 98 UG, beamtet oder vertragsbedienstet) – Universitätsprofessorin oder Universitätsprofessor (§ 98 UG, KV) – Universitätsprofessorin oder Universitätsprofessor, bis fünf Jahre befristet (§ 99 Abs. 1 UG) – Universitätsprofessorin oder Universitätsprofessor, bis sechs Jahre befristet und unbefristet (§ 99 Abs. 3 UG) – Universitätsprofessorin oder Universitätsprofessor (§ 99 Abs. 4 UG, via Universitätsdozentin oder Universitätsdozent bzw. via Assoziierte Professorin oder Assoziiertem Professor) – Assoziierte/r Professor/in (§ 99 Abs. 6 UG/§ 27 KV) – Personengruppe der Universitätsprofessor/inn/en – Universitätsdozentin oder Universitätsdozent – Assoziierte Professorin oder Assoziierter Professor (KV) – Assistenzprofessorin oder Assistenzprofessor (KV) / Karrierepfad gemäß § 99 Abs. 5 und 6 UG – Assistenzprofessorin oder Assistenzprofessor (KV) – Universitätsassistentin oder Universitätsassistent auf Laufbahnstellen (§ 13b Abs. 3 UG) – kollektivvertragliche Professorin oder kollektivvertraglicher Professor (§ 98, § 99 Abs. 1, § 99 Abs. 3, § 99 Abs. 4 UG) |
 
 | Zählkategorie | – Kopfzahlen – Lohngefälle |
 
@@ -64,9 +64,9 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img1is.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img2is.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img1is.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img2is.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img3is.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img4is.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img5is.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40255063/hauptdokument.img6is.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img3is.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img4is.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img5is.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img6is.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -98,7 +98,7 @@
 
 | Projekte der Entwicklung und Erschließung der Künste | Arbeiten gemäß § 26 Abs. 1 und § 27 Abs. 1 Z 2 und 3 UG im Bereich Entwicklung und Erschließung der Künste, an denen einzelne bzw. mehrere Personen mitarbeiten und bei denen auf die Ausstattung der Universität zurückgegriffen wird |
 
-| Auftrag-/ FördergeberOrganisation | – EU – andere internationale Organisationen – Bund (Ministerien) – Christian Doppler Forschungsgesellschaft (CDG) – Länder (inkl. deren Stiftungen und Einrichtungen) – Gemeinden und Gemeindeverbände (ohne Wien) – Fonds zur Förderung der wissenschaftlichen Forschung (FWF) – Österreichische Forschungsförderungsgesellschaft mbH (FFG) – Österreichische Akademie der Wissenschaften (ÖAW) – Jubiläumsfonds der Oesterreichischen Nationalbank (ÖNB) – sonstige öffentlich-rechtliche Einrichtungen (Körperschaften, Stiftungen, Fonds etc.) – Unternehmen – Private (Stiftungen, Vereine etc.) – sonstige |
+| Auftrag-/ FördergeberOrganisation | – EU – andere internationale Organisationen – Bund (Ministerien) – Christian Doppler Forschungsgesellschaft (CDG) – Länder (inkl. deren Stiftungen und Einrichtungen) – Gemeinden und Gemeindeverbände (ohne Wien) – Fonds zur Förderung der wissenschaftlichen Forschung (FWF) – Ludwig Boltzmann Gesellschaft – Österreichische Vereinigung zur Förderung der wissenschaftlichen Forschung (LBG) – Österreichische Forschungsförderungsgesellschaft mbH (FFG) – Österreichische Akademie der Wissenschaften (ÖAW) – Jubiläumsfonds der Oesterreichischen Nationalbank (OeNB) – sonstige öffentlich-rechtliche Einrichtungen (Körperschaften, Stiftungen, Fonds etc.) – Unternehmen – Private (Stiftungen, Vereine etc.) – sonstige |
 
 | Sitz der Auftrag-/ FördergeberOrganisation | – national – EU – Drittstaaten |
 
@@ -108,7 +108,7 @@
 
 | Investitionen | Erst- und Ersatzinvestitionen |
 
-| Forschungs-infrastrukturen/ Infrastrukturen im Bereich der Entwicklung und Erschließung der Künste mit einem Anschaffungswert von EURO 100.000 inkl. USt und darüber | – Großgeräte/Großanlagen [(zB NMR Geräte, HPC)] – Core Facilities [(zB Biobanken, Genomics)] – Elektronische Datenbanken – Räumliche Forschungsinfrastruktur [(zB Reinräume)] – Sonstige Forschungsinfrastruktur |
+| Forschungs-infrastrukturen/ Infrastrukturen im Bereich der Entwicklung und Erschließung der Künste mit einem Anschaffungswert von EURO 100.000 inkl. USt und darüber | – Großgeräte/Großanlagen [(zB NMR Geräte, HPC)] – Core Facilities [(zB Biobanken, Genomics)] – Elektronische Datenbanken / Sammlungen – Räumliche Forschungsinfrastruktur [(zB Reinräume)] – Sonstige Forschungsinfrastruktur |
 
 | 2.A.1 | Professorinnen/Professoren und Äquivalente [pro Universität, pro Curriculum mit gesonderter Darstellung der Unterrichtsfächer derLehramtsstudien] (nach Personalkategorie) |
 
@@ -116,11 +116,11 @@
 
 | Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß UHSBV. |
 
-| Professorinnen/ Professoren und Äquivalente | Verwendungen 11, 12, 14, 81, 82 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
+| Professorinnen/ Professoren und Äquivalente | Verwendungen 11, 12, 14, 81, 82 und 85 bis 88 gemäß Z 3.6 der Anlage 9 UHSBV |
 
-| Zuordnung der Professorinnen/ Professoren und Äquivalente nach ISCED-F-2013-Studienfeldern (3. Ebene) | Die Jahresvollzeitäquivalente und Vollzeitäquivalente der Professor/innen und Äquivalente entsprechend der Kennzahl 1.A.1 (Professor/inn/en, Dozent/inn/en und Assoziierte Professor/inn/en) sind vollständig den gemäß § 51 Abs. 2 Z 14g UG definierten ISCED-F-2013-Studienfeldern (3. Ebene) zuzuordnen; das ISCED-Studienfeld 0114 „Ausbildung von Lehrkräften mit Fachspezialisierung“ ist nicht als eigenes Studienfeld darzustellen; vielmehr werden die diesem Studienfeld zugehörigen Studien gemäß § 3 Abs. 2 UniFinV anhand der Unterrichtsfächer/Spezialisierungen und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den entsprechenden Studienfeldern zugeordnet; darüber hinaus werden die aus dieser Zuordnung resultierenden Studien kumuliert als gesonderte Teilmenge der Gesamtsumme aller Studienfelder dargestellt. Im klinischen Bereich sind Abschläge für die Krankenversorgung in Höhe von 70 vH auf Grundlage von § 29 Abs. 5 UG zu berücksichtigen. |
+| Zuordnung der Professorinnen/ Professoren und Äquivalente nach ISCED-F-2013-Studienfeldern (3. Ebene) | Die Jahresvollzeitäquivalente und Vollzeitäquivalente der Professor/innen und Äquivalente entsprechend der Kennzahl 1.A.1 (Professor/inn/en, Dozent/inn/en, Assoziierte Professor/inn/en sowie Assistenzprofessor/inn/en (KV) / Karrierepfad gemäß § 99 Abs. 5 und 6 UG) sind vollständig den gemäß § 51 Abs. 2 Z 14g UG definierten ISCED-F-2013-Studienfeldern (3. Ebene) zuzuordnen; das ISCED-Studienfeld 0114 „Ausbildung von Lehrkräften mit Fachspezialisierung“ ist nicht als eigenes Studienfeld darzustellen; vielmehr werden die diesem Studienfeld zugehörigen Studien gemäß § 3 Abs. 2 UniFinV anhand der Unterrichtsfächer/Spezialisierungen und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den entsprechenden Studienfeldern zugeordnet; darüber hinaus werden die aus dieser Zuordnung resultierenden Studien kumuliert als gesonderte Teilmenge der Gesamtsumme aller Studienfelder dargestellt. Im klinischen Bereich sind Abschläge für die Krankenversorgung in Höhe von 70 vH auf Grundlage von § 29 Abs. 5 UG zu berücksichtigen. |
 
-| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur UHSBV) – Dozentinnen und Dozenten (Verwendung 14) – Assoziierte Professorinnen und Professoren (Verwendung 82) |
+| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 3.6 der Anlage 9 zur UHSBV) – Dozentinnen und Dozenten (Verwendung 14) – Assoziierte Professorinnen und Professoren (Verwendung 82) – Assistenzprofessorinnen und Assistenzprofessoren (KV) / Karrierepfad gemäß § 99 Abs. 5 und 6 UG (Verwendung 88) |
 
 | Zählkategorie | – Vollzeitäquivalente – Jahresvollzeitäquivalente |
 
@@ -154,7 +154,7 @@
 
 | Bewerberinnen und Bewerber | Personen, die sich für ein Aufnahme- oder Eignungsverfahren zu einem ordentlichen Studium verbindlich anmelden |
 
-| Aufnahme– oder Eignungsverfahren | – § 63 Abs. 1 Z 4 UG: Überprüfung künstlerische Eignung – § 63 Abs. 1 Z 5 UG: Überprüfung sportliche Eignung – § 63a Abs. 8 UG: Aufnahmeverfahren in fremdsprachigen Master- und Doktoratsstudien – § 71b UG: Zulassung zu besonders stark nachgefragten Bachelor- und Diplomstudien – § 71c UG: Ergänzende Bestimmungen für die Zulassung zu den vom deutschen Numerus Clausus betroffenen Studien – § 71d UG: Zulassung zu an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien |
+| Aufnahme– oder Eignungsverfahren | – § 63 Abs. 1 Z 4 UG: Überprüfung künstlerische Eignung – § 63 Abs. 1 Z 5 UG: Überprüfung sportliche Eignung – § 71b UG: Zulassung zu besonders stark nachgefragten Bachelor- und Diplomstudien – § 71c UG: Ergänzende Bestimmungen für die Zulassung zu den vom deutschen Numerus Clausus betroffenen Studien – § 71d UG: Zulassung zu an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -286,7 +286,7 @@
 
 | wissenschaftliche/ künstlerische Veröffentlichungen | unter Nennung der Universität publizierte Erstauflagen von Fach- oder Lehrbüchern (ausgenommen Eigenverlag), nicht im Eigenverlag publizierte Fachzeitschriften oder Sammelwerke (ausgenommen Konferenz-Publikationen) und sonstige wissenschaftliche/künstlerische Veröffentlichungen (unabhängig vom Medium/darunter auch nicht-textliche wie zB Filme) |
 
-| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
+| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 88 gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Typus von Publikationen | – Erstauflagen von wissenschaftlichen Fach- oder Lehrbüchern – erstveröffentlichte Beiträge in SCI, SSCI und AHCI-Fachzeitschriften – erstveröffentlichte Beiträge in sonstigen wissenschaftlichen Fachzeitschriften – erstveröffentlichte Beiträge in Sammelwerken – sonstige wissenschaftliche Veröffentlichungen – künstlerische Ton-, Bild-, Datenträger – Beiträge zu künstlerischen Ton-, Bild-, Datenträgern – Kunstkataloge und andere künstlerische Druckwerke – Beiträge zu Kunstkatalogen und anderen künstlerischen Druckwerken |
 
@@ -304,7 +304,7 @@
 
 | Veranstaltung zur Vermittlung/ Verbreitung von Fachwissen an ein nicht-wissenschaftliches Publikum (science to public/ art to public) | Leistungsschauen, Informationsveranstaltungen etc, deren Ziel die Vermittlung bzw. Verbreitung von Fachwissen an ein nicht-wissenschaftliches/nicht-künstlerisches Publikum ist (science to public/ art to public) |
 
-| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
+| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 88 gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -474,7 +474,7 @@
 
 | Zeitvolumen | tatsächlich erhobene oder berechnete Lehr- und Forschungskapazität |
 
-| wissenschaftliches Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23, 26 bis 28 und 81 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV, die in ärztlicher und zahnärztlicher Verwendung stehen |
+| wissenschaftliches Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23, 26 bis 28 und 81 bis 88 gemäß Z 3.6 der Anlage 9 UHSBV, die in ärztlicher und zahnärztlicher Verwendung stehen |
 
 | Lehre und Forschung | Lehre und Forschung im Sinne des UG einschließlich der dafür erforderlichen universitären Verwaltungstätigkeit |
 
