@@ -104,19 +104,19 @@ Auf Dauer- und Spezialkulturflächen ist die Mindestbodenbedeckung erfüllt durc
 
 ### GLÖZ 7:
 
-- 1. Anbaudiversifizierung:
+Ab dem Antragsjahr 2025 können Landwirte für die Erfüllung dieses Standards zwischen Anbaudiversifizierung und Fruchtwechsel wählen.
 
-Bei Landwirten, die über mehr als 10 ha Ackerfläche verfügen, darf die Hauptkultur maximal 75% der gesamten Ackerfläche des Betriebs einnehmen.
+Anbaudiversifizierung:
 
-- 2. Fruchtwechsel:
+- 1. Landwirte, die über 10 und maximal 30 ha Ackerfläche verfügen, haben mindestens zwei verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen darf.
 
-Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben
+- 2. Landwirte, die über 30 ha Ackerfläche verfügen, haben mindestens drei verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% und die beiden größten Kulturen zusammen nicht mehr als 95% der gesamten Ackerfläche des Betriebs einnehmen dürfen.
 
-  - a) auf einem Ackerflächenanteil von mindestens 30% einen jährlichen Wechsel der Hauptkultur sowie
+Fruchtwechsel:
 
-  - b) auf allen Ackerflächen spätestens nach drei Jahren einen Wechsel der Hauptkultur
+- 1. Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben auf einem Ackerflächenanteil von mindestens 30% einen jährlichen Wechsel der Hauptkultur sowie auf allen Ackerflächen spätestens nach drei Jahren einen Wechsel der Hauptkultur sicherzustellen und
 
-sicherzustellen.
+- 2. die Hauptkultur darf nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen.
 
 Davon ausgenommen sind folgende Kulturen: Brachefläche, Ackerflächen, die für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden, Saatmais, mehrjährige Kulturen, mehrjährige Leguminosen sowie Flächen mit Gräsersaatgutvermehrung.
 
@@ -129,14 +129,6 @@ Von diesem Standard ausgenommen sind Landwirte,
 - 3. die gemäß der Verordnung (EU) 2018/848 wirtschaftende Betriebe sind.
 
 Für Zwecke des GLÖZ 7 ist „Kultur“ eine Pflanze, die einer botanischen Art angehört, wobei Winterung und Sommerung als eine Kultur gelten.
-
-Für das Antragsjahr 2023 ist das Erfordernis des jährlichen Wechsels der Hauptkultur auf mindestens 30% der Ackerfläche nicht einzuhalten.
-
-Ab dem Antragsjahr 2025 können Landwirte für die Erfüllung dieses Standards zwischen Anbaudiversifizierung und Fruchtwechsel wählen, wobei bei der Anbaudiversifizierung abweichend von Z 1 folgende Mindestanforderungen einzuhalten sind:
-
-- 1. Landwirte, die über 10 und maximal 30 ha Ackerfläche verfügen, haben mindestens 2 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen darf.
-
-- 2. Landwirte, die über 30 ha Ackerfläche verfügen, haben mindestens 3 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% und die beiden größten Kulturen zusammen nicht mehr als 95% der gesamten Ackerfläche des Betriebs einnehmen dürfen.
 
 ### GLÖZ 8:
 
