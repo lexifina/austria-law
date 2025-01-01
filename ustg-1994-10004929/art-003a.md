@@ -8,7 +8,7 @@ Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgli
 
 (4) Als Beförderung innerhalb des Gemeinschaftsgebiets im Sinne des Abs. 3 gilt die Beförderung oder der Teil der Beförderung zwischen dem Abgangsort und dem Ankunftsort des Beförderungsmittels im Gemeinschaftsgebiet ohne Zwischenaufenthalt außerhalb des Gemeinschaftsgebiets. Abgangsort im Sinne des ersten Satzes ist der erste Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende in das Beförderungsmittel einsteigen können. Ankunftsort im Sinne des ersten Satzes ist der letzte Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende das Beförderungsmittel verlassen können. Hin- und Rückfahrt gelten als gesonderte Beförderungen.
 
-  - (5) 1. § 3a Abs. 13 ist nicht anzuwenden, wenn
+  - (5) 1. § 3a Abs. 13 lit. a ist nicht anzuwenden, wenn
 
     - a) der Unternehmer sein Unternehmen in einem Mitgliedstaat betreibt und außerhalb dieses Mitgliedstaates keine Betriebstätte hat,
 
