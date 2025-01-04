@@ -2,7 +2,7 @@
 
 Bezeichnung, Adresse und Rechtsträger der
 
-Ausbildungseinrichtung sowie DVR-Nummer
+Ausbildungseinrichtung
 
 ### ZEUGNIS
 
