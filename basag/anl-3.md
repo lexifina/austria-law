@@ -12,7 +12,9 @@ Im Zusammenhang mit der Bewertung der Abwicklungsfähigkeit einer Gruppe wird be
 
 - 3. inwieweit Regelungen bestehen, mit denen sichergestellt wird, dass Personal, Infrastrukturen, Finanzierung, Liquidität und Kapital im erforderlichen Maß vorhanden sind, um die Kerngeschäftsbereiche und kritischen Operationen zu stützen und aufrechtzuerhalten;
 
-- 4. inwieweit die vom Institut geschlossenen Dienstleistungsvereinbarungen im Fall einer Abwicklung des Instituts in vollem Umfang durchsetzbar sind;
+- 4. inwieweit die vom Institut geschlossenen Dienstleistungsvereinbarungen, einschließlich vertraglichen Vereinbarungen über die Nutzung von IKT-Dienstleistungen, solide und im Fall einer Abwicklung des Instituts in vollem Umfang durchsetzbar sind;
+
+- 4a. die digitale operationale Resilienz derjenigen Netzwerk- und Informationssysteme, die die kritischen Funktionen und Kerngeschäftsbereiche des Instituts unterstützen, wobei Berichte über schwerwiegende IKT-bezogene Vorfälle und die Ergebnisse der entsprechend der Verordnung (EU) 2022/2554 durchgeführten Tests der digitalen operationalen Resilienz zu berücksichtigen sind;
 
 - 5. inwieweit die Unternehmensverfassung des Instituts angemessen ist, um die internen Strategien des Instituts in Bezug auf getroffene Dienstgütevereinbarungen umzusetzen und deren Einhaltung sicherzustellen;
 

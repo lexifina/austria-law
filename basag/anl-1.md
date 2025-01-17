@@ -34,7 +34,7 @@ Der Sanierungsplan hat insbesondere zu enthalten:
 
 - 15. eine Aufstellung der Regelungen und Maßnahmen, die zur Aufrechterhaltung des Zugangs zu den Finanzmarktinfrastrukturen erforderlich sind;
 
-- 16. eine Aufstellung der Regelungen und Maßnahmen, die zur Fortführung des Geschäftsbetriebes des Instituts, einschließlich Infrastrukturen und IT-Diensten, erforderlich sind;
+- 16. eine Aufstellung der Regelungen und Maßnahmen, die zur Fortführung des Geschäftsbetriebs des Instituts, einschließlich der gemäß der Verordnung (EU) 2022/2554 eingerichteten und verwalteten Netzwerk- und Informationssysteme, erforderlich sind;
 
 - 17. eine Aufstellung der vorbereitenden Maßnahmen zur Erleichterung der Veräußerung von Vermögenswerten oder Geschäftsbereichen innerhalb eines für die Wiederherstellung der finanziellen Solidität angemessenen Zeitrahmens;
 

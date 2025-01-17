@@ -30,7 +30,9 @@ Für die Erstellung und Fortschreibung von Abwicklungsplänen kann die Abwicklun
 
 - 13. eine detaillierte Aufstellung und Beschreibung der wichtigsten vom betreffenden Institut – unter anderem für das Risikomanagement und für die Berichterstattung in den Bereichen Rechnungslegung, Finanzen und Regulierung – genutzten Management-Informationssysteme, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts;
 
-- 14. Angaben zu den Eigentümern der in Z 13 genannten Systeme, zu entsprechenden Dienstgütevereinbarungen und zu Software, Systemen oder Lizenzen, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts;
+- 14. Angaben zu den Eigentümern der in Z 13 genannten Systeme, zu entsprechenden Dienstgütevereinbarungen und zu Software, Systemen oder Lizenzen, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts, sowie Angaben zu kritischen IKT-Drittdienstleistern im Sinne des Art. 3 Nr. 23 der Verordnung (EU) 2022/2554;
+
+- 14a. Ergebnisse der von Instituten im Einklang mit der Verordnung (EU) 2022/2554 durchgeführten Tests der digitalen operationalen Resilienz;
 
 - 15. eine Aufstellung und Zuordnung der verschiedenen juristischen Personen und ihrer Verbindungen und Abhängigkeiten untereinander, beispielsweise:
 
