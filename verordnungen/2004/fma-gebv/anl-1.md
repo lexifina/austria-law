@@ -990,7 +990,7 @@
 
 | III.O.20. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch eine OGAW-Verwaltungsgesellschaft oder einen Verwalter alternativer Investmentfonds (AIFM) gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 5 der Verordnung (EU) 2023/1114 | 2 000 |
 
-| III.O.21. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch einen Marktbetreiber gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 6 der Verordnung (EU) 2023/1114 | 2 000“ |
+| III.O.21. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch einen Marktbetreiber gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 6 der Verordnung (EU) 2023/1114 | 2 000 |
 
 ## 4. Abschnitt
 
@@ -1027,6 +1027,20 @@
 | V.B.2. | Unterrichtung über den Eingang der Anzeigeunterlagen zur Dienstleistungserbringung bei der zuständigen Behörde des Aufnahmemitgliedstaates gemäß Art. 15 Abs. 3 der Verordnung (EU) 2019/1238 | 250 |
 
 | V.B.3. | Unterrichtung über den Eingang der Anzeigeunterlagen zu Unterkonten bei der zuständigen Behörde des Aufnahmemitgliedstaates gemäß Art. 21 Abs. 5 der Verordnung (EU) 2019/1238 | 200 |
+
+### DORA (Digital Operational Resilience Act) – Verordnung (EU) 2022/2554
+
+| Tarifpost | Gegenstand | Euro |
+
+| V.C.1. | Ausstellung einer Bescheinigung gemäß Art. 26 Abs. 7 der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, |
+
+| a) | wenn die Bescheinigung einem Kreditinstitut gemäß § 2 Z 1 des DORA-Vollzugsgesetzes (DORA-VG), BGBl. I Nr. 112/2024, ausgestellt wird | 30 000 |
+
+| b) | wenn die Bescheinigung einem Versicherungsunternehmen gemäß § 2 Z 12 DORA-VG ausgestellt wird | 25 000 |
+
+| c) | wenn die Bescheinigung einer Marktinfrastruktur gemäß § 2 Z 6 (Zentralverwahrer), 7 (zentrale Gegenparteien) oder 8 (Handelsplätze) DORA-VG ausgestellt wird | 20 000 |
+
+| d) | wenn die Bescheinigung einem nicht in lit. a bis c genannten Rechtsträger gemäß § 2 DORA-VG ausgestellt wird | 18 000 |
 
 ## 3. Teil
 
