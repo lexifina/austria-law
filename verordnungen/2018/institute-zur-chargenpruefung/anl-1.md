@@ -1,6 +1,6 @@
 ### Anlage 1
 
-## Institute zur Chargenprüfung von Arzneispezialitäten zur Anwendung am Menschen
+## Institute zur Chargenprüfung von Arzneispezialitäten
 
 Belgien:
 
