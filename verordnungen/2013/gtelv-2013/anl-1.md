@@ -1,4 +1,4 @@
-### Anlage 1: Rollen
+### Anlage: Rollen
 
 ### Teil 1: Rollen für Personen
 
@@ -8,7 +8,13 @@
 
 - 3. Fachärztin/Facharzt, unter Beifügung der gemäß ÄAO 2006 zutreffenden Berufsbezeichnung (Sonderfach sowie als Zusatzbezeichnung das Additivfach/die Additivfächer in runden Klammern)
 
+- 3a. Fachärztin/Facharzt, unter Beifügung der gemäß Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, zutreffenden Berufsbezeichnung (Sonderfach in runden Klammern)
+
 - 4. Fachärztin/Facharzt für Zahn-, Mund- und Kieferheilkunde
+
+- 4a. Turnusärztin/Turnusarzt
+
+- 4b. Ärztin/Arzt mit partiellem Berufszugang
 
 - 5. Zahnärztin/Zahnarzt
 
@@ -38,15 +44,19 @@
 
 - 18. Orthoptistin/Orthoptist
 
-- 19. Diplomierte Gesundheits- und Krankenschwester/Diplomierter Gesundheits- und Krankenpfleger
+- 19. Diplomierte Gesundheits- und Krankenpflegerin/Diplomierter Gesundheits- und Krankenpfleger
 
-- 20. Diplomierte Kinderkrankenschwester/Diplomierter Kinderkrankenpfleger
-
-- 21. Diplomierte psychiatrische Gesundheits- und Krankenschwester/Diplomierter psychiatrischer Gesundheits- und Krankenpfleger
+(Anm.: Z 20 und 21 aufgehoben durch Art. 1 Z 33a, BGBl. II Nr. 11/2025)
 
 - 22. Heilmasseurin/Heilmasseur
 
 - 23. Diplomierte Kardiotechnikerin/Diplomierter Kardiotechniker
+
+- 24. Pflegeassistenz
+
+- 25. Pflegefachassistenz
+
+- 26. Operationstechnische Assistenz
 
 ### Teil 2: Rollen für Organisationen
 
@@ -100,6 +110,8 @@
 
 - 25. ELGA-Ombudsstelle
 
+- 25a. eHealth-Servicestelle
+
 - 26. Widerspruchstelle
 
 - 27. Patientenvertretung
@@ -113,3 +125,19 @@
 - 31. Verrechnungsservice
 
 - 32. IKT-Gesundheitsservice
+
+- 33. Primärversorgungseinheit
+
+- 34. Medizinproduktehersteller
+
+- 35. Gesundheitsberatung 1450
+
+- 36. Ärztlicher Bereitschaftsdienst
+
+- 36a. Ärztebereitstellungsdienst gemäß § 45 Abs. 3 Ärztegesetz 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998
+
+- 37. Telemedizinischer Dienst
+
+- 38. National Contact Point (NCP)
+
+- 39. Schulgesundheitspflege
