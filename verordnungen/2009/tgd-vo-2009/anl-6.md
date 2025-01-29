@@ -12,7 +12,7 @@ Für die Durchführung der Kontrollen gelten folgende, allgemeine Bestimmungen:
 
 ## I. Interne Kontrolle
 
-- 1. Die interne Kontrolle hat sich auf die Einhaltung der Arbeitsanweisungen betreffend TGD-Tierärzte und TGD-Tierhalter sowie auf die Einhaltung der Vorschriften gemäß § 7 Abs. 1 TAKG und der Vorschriften dieser Verordnung zu beziehen.
+- 1. Die interne Kontrolle hat sich auf die Einhaltung der Arbeitsanweisungen betreffend TGD-Tierärzte und TGD-Tierhalter sowie auf die Einhaltung der Vorschriften gemäß § 64 Abs. 1 TAMG und der Vorschriften dieser Verordnung zu beziehen.
 
 Insbesondere ist von der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes zu kontrollieren: die Einhaltung der Betriebserhebungsfrequenz, wobei die Betriebserhebungsdeckblätter gemäß Anhang 3 Z 3 durch den TGD-Betreuungstierarzt in elektronischer Form oder in Papierform (von beiden Parteien unterschrieben) an den TGD zu übermitteln sind; der TGD hat sodann die Deckblätter zu überprüfen; dabei ist eine hundertprozentige Kontrolle anzustreben.
 
@@ -24,13 +24,13 @@ Insbesondere ist von der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes
 
 ## II. Externe Kontrolle
 
-- 1. Die Kontrollen dienen der Feststellung, ob der jeweilige Tiergesundheitsdienst sowie dessen Teilnehmer ihre Tätigkeiten gemäß den Vorgaben der gegenständlichen Verordnung sowie des Tierarzneimittelkontrollgesetzes ausüben.
+- 1. Die Kontrollen dienen der Feststellung, ob der jeweilige Tiergesundheitsdienst sowie dessen Teilnehmer ihre Tätigkeiten gemäß den Vorgaben der gegenständlichen Verordnung sowie des Tierarzneimittelgesetzes ausüben.
 
-- 2. Die externe Kontrolle der Tiergesundheitsdienste muss in allen Ländern nach einheitlichen Prinzipien durch eine nach dem Akkreditierungsgesetz (AkkG), BGBl. Nr. 468/1992, in der jeweils geltenden Fassung, akkreditierte Stelle erfolgen. Bei diesen Kontrollen ist auf eine einheitliche Durchführung zu achten.
+- 2. Die externe Kontrolle der Tiergesundheitsdienste muss in allen Ländern nach einheitlichen Prinzipien durch eine nach dem Akkreditierungsgesetz 2012 (AkkG 2012), BGBl. I Nr. 28/2012, akkreditierte Stelle erfolgen. Bei diesen Kontrollen ist auf eine einheitliche Durchführung zu achten.
 
 - 3. Die Festlegung der Anzahl und die Auswahl der zu kontrollierenden Betriebe und Tierärzte hat risikobasiert nach statistischen Grundsätzen zu erfolgen. Zu diesem Zweck können die Stammdaten der Teilnehmer an jene Stellen übermittelt werden, die mit der Stichprobenerstellung vom Bundesministerium für Gesundheit beauftragt werden.
 
-- 4. Die externe Kontrolle der Geschäftsstellen, der Teilnehmer der Tiergesundheitsdienste erfolgt im Auftrag und auf Kosten des Bundesministeriums für Gesundheit, jährlich durch eine nach dem Akkreditierungsgesetz, in der jeweils geltenden Fassung, akkreditierten Stelle, wobei auch die Geschäftsstelle eines Tiergesundheitsdienstes mit der Vergabe und Organisation dieser Kontrolle beauftragt werden kann.
+- 4. Die externe Kontrolle der Geschäftsstellen, der Teilnehmer der Tiergesundheitsdienste erfolgt im Auftrag und auf Kosten des Bundesministeriums für Gesundheit, jährlich durch eine nach dem Akkreditierungsgesetz 2012, akkreditierten Stelle, wobei auch die Geschäftsstelle eines Tiergesundheitsdienstes mit der Vergabe und Organisation dieser Kontrolle beauftragt werden kann.
 
 - 5. Die externe Kontrolle der Tiergesundheitsdienste ist auf Grund von Vorgaben, die nach Anhörung des Beirates vom Bundesminister für Gesundheit in den Amtlichen Veterinärnachrichten veröffentlicht werden, durchzuführen.
 
@@ -164,7 +164,7 @@ Die Verantwortung für die interne Kontrolle im TGD trägt die jeweilige Geschä
 
 Für die Durchführung der behördlichen Kontrollen gilt Folgendes:
 
-Die amtlichen Kontrollen der TGD-Tierhalter und TGD-Arzneimittelanwender und TGD-Betreuungstierärzte oder die in seinem Auftrag oder in seiner Vertretung tätigen TGD-Tierärzte sind auf Grund der §§ 9 und 10 TAKG vom Landeshauptmann, in den Fällen des § 6 Abs. 7 TAKG von der Bezirksverwaltungsbehörde durchzuführen.
+Die amtlichen Kontrollen der TGD-Tierhalter und TGD-Arzneimittelanwender und TGD-Betreuungstierärzte oder die in seinem Auftrag oder in seiner Vertretung tätigen TGD-Tierärzte sind auf Grund der §§ 78 und 79 TAMG vom Landeshauptmann, in den Fällen des § 76 Abs. 2 TAMG von der Bezirksverwaltungsbehörde durchzuführen.
 
 ## Artikel 6
 

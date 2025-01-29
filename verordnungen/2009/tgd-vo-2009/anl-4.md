@@ -6,13 +6,13 @@
 
 ## 1. Ausbildung für den TGD-Arzneimittelanwender
 
-- 1.1. TGD-Arzneimittelanwender haben folgende verpflichtende Ausbildungsinhalte im Mindestausmaß von acht Einheiten zu je mindestens 50 Minuten noch vor ihrer Einbindung in die Verabreichung von Tierarzneimitteln (einschließlich Impfstoffe) im zugehörigen TGD-Betrieb nachweislich zu absolvieren. Wird am Betrieb auch die Herstellung von Fütterungsarzneimitten beabsichtigt, ist zusätzlich zur oben genannten Ausbildung noch vor Herstellung der Fütterungsarzneimittel für diesen Bereich ein Mischkurs im Mindestausmaß von drei Einheiten zu je mindestens 50 Minuten zu absolvieren.
+- 1.1. TGD-Arzneimittelanwender haben folgende verpflichtende Ausbildungsinhalte im Mindestausmaß von acht Einheiten zu je mindestens 50 Minuten noch vor ihrer Einbindung in die Verabreichung von Tierarzneimitteln (einschließlich Impfstoffe) im zugehörigen TGD-Betrieb nachweislich zu absolvieren. Wird am Betrieb auch die Herstellung von Arzneifuttermitteln beabsichtigt, ist zusätzlich zur oben genannten Ausbildung noch vor Herstellung der Arzneifuttermittel für diesen Bereich ein Mischkurs im Mindestausmaß von drei Einheiten zu je mindestens 50 Minuten zu absolvieren.
 
   - A. Verpflichtende Ausbildungsinhalte im Rahmen der Ausbildung des TGD-Arzneimittelanwenders:
 
     - a) Gesetzliche Rahmenbedingungen:
 
-Tierarzneimittelkontrollgesetz und nach diesem Gesetz erlassenen Verordnungen (Tierarzneimittelliste und Tiergesundheitsdienste), gesetzliche Strafbestimmungen, tierseuchenrechtliche Bestimmungen, Tierschutzbestimmungen, spezielle Rechte und Pflichten der Tierhalter einschließlich Empfehlungen des Beirates „Tiergesundheitsdienst Österreich“, die in den „Amtlichen Veterinärnachrichten“ veröffentlicht werden.
+Tierarzneimittelgesetz und nach diesem Gesetz erlassenen Verordnungen (Tierarzneimittelliste und Tiergesundheitsdienste), gesetzliche Strafbestimmungen, tierseuchenrechtliche Bestimmungen, Tierschutzbestimmungen, spezielle Rechte und Pflichten der Tierhalter einschließlich Empfehlungen des Beirates „Tiergesundheitsdienst Österreich“, die in den „Amtlichen Veterinärnachrichten“ veröffentlicht werden.
 
     - b) Arzneimittelanwendung, -lagerung und -rückgabe:
 
@@ -26,7 +26,7 @@ Grundbegriffe und Grundlagen der Epidemiologie, Reinigungs- und Desinfektionsma�
 
 Wechselwirkung Organismus-Arzneimittel, Wechselwirkung von Arzneimitteln und Futtermitteln, Ausscheidung von Arzneimitteln, Abbau und zeitlicher Konzentrationsverlauf, Rückstandsproblematik.
 
-  - B. Zusätzliche verpflichtende Ausbildungsinhalte für die Herstellung von Fütterungsarzneimittel in dafür zugelassenen TGD-Betrieben für TGD-Arzneimittelanwender:
+  - B. Zusätzliche verpflichtende Ausbildungsinhalte für die Herstellung von Arzneifuttermittel in dafür zugelassenen TGD-Betrieben für TGD-Arzneimittelanwender:
 
 Technik und Ausstattung von Mischanlagen, Mischtechnik, Anwendersicherheit bei der Herstellung von Fütterungsarzneimitteln, Hygiene und Dokumentation (Aufzeichnungen).
 

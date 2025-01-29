@@ -124,7 +124,7 @@ Der Geflügelgesundheitsdienst hat insbesondere folgende Aufgaben:
 
 - c) Übermittlung jener Daten an den Landeshauptmann, welche die Kontrolle der ordnungsgemäßen Einhaltung der Vorschriften dieser Verordnung betreffen, entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise.
 
-- d) Vorgabe von Korrekturmaßnahmen und erforderlichenfalls Sanktionsmaßnahmen bei Verstößen durch TGD-Tierhalter oder TGD-Tierärzte gemäß Anhang 6 Art. 6 entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise sowie gemäß den Vorschriften nach dem TAKG.
+- d) Vorgabe von Korrekturmaßnahmen und erforderlichenfalls Sanktionsmaßnahmen bei Verstößen durch TGD-Tierhalter oder TGD-Tierärzte gemäß Anhang 6 Art. 6 entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise sowie gemäß den Vorschriften nach dem TAMG.
 
 - e) Den Ausschüssen obliegt die Beratung der TGD-Tierhalter und Behörden hinsichtlich Geflügelgesundheitsprogramme.
 

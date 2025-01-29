@@ -194,7 +194,7 @@ Hinsichtlich der zu dokumentierenden Betriebsbesuche gelten nachfolgende Bestimm
 
 Für Betriebe gilt:
 
-  - a) Als Grundlage für die Einstufung ist im Rinderbestand der GVE-Schlüssel (AMA-Tierliste/Datenbank), im Schweinebestand die Anzahl der gehaltenen Zuchtsauen/Mastschweine sowie im Schaf-/Ziegenbestand die Anzahl der gehaltenen über ein Jahr alten Schafe und Ziegen (Daten des VIS-Veterinärinformationssystem gemäß Tierkennzeichnungs- und Registrierungsverordnung 2009) – mit Stichtag 1. April des abgelaufenen Jahres heranzuziehen.
+  - a) Als Grundlage für die Einstufung ist im Rinderbestand der GVE-Schlüssel (AMA-Tierliste/Datenbank), im Schweinebestand die Anzahl der gehaltenen Zuchtsauen/Mastschweine sowie im Schaf-/Ziegenbestand die Anzahl der gehaltenen über ein Jahr alten Schafe und Ziegen (Daten des Veterinärregisters gemäß § 20 des Kontroll- und Digitalisierungs-Durchführungsgesetzes – KoDIG, BGBl. I Nr. 171/2023) – mit Stichtag 1. April des abgelaufenen Jahres heranzuziehen.
 
   - b) Die Festlegung der Anzahl der zu betreuenden Tiere erfolgt zwischen TGD-Tierhalter und TGD-Betreuungstierarzt. Diese Festlegung kann auch von der Geschäftsstelle vorgenommen werden, wenn die technischen Voraussetzungen gegeben sind. In diesem Fall ist die festgestellte Anzahl der zu betreuenden Tiere mit dem TGD-Betreuungstierarzt und dem TGD-Tierhalter abzugleichen.
 
