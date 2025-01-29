@@ -4,7 +4,7 @@
 
 Durchführung des Simultantests:
 
-Es sind nur Tuberkuline, die aufgrund des Arzneimittelgesetzes (BGBl. Nr. 185/1983) zugelassen worden sind, zu verwenden.
+Es sind nur Tuberkuline, die aufgrund des Arzneimittelgesetzes, BGBl. Nr. 185/1983, oder des Tierarzneimittelgesetzes, BGBl. I Nr. 186/2023, zugelassen worden sind, zu verwenden.
 
 Tuberkulinproben werden durchgeführt durch Einspritzen von Tuberkulin in die Haut. Die Injektionsstellen liegen seitlich am Hals im Übergang zwischen dem ersten und mittleren Halsdrittel. 0,1 ml des Tuberkulins sind zu injizieren in einer Dosierung von mindestens 2000 I.E. für Rindertuberkulin, bzw. 2000 I.E. für Geflügeltuberkulin. Es wird gleichzeitig Rinder- und Geflügeltuberkulin injiziert, wobei die Injektionsstelle für Geflügeltuberkulin auf der anderen (gegenüberliegenden) Halsseite liegt. Bei Jungtieren wird das Tuberkulin beidseitig an identischen Stellen im Zentrum des mittleren Halsdrittels eingespritzt.
 
