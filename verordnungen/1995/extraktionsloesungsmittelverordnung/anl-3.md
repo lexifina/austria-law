@@ -8,6 +8,8 @@
 
 | Hexan * | 1 mg/kg |
 
+| 2-Methyloxolan | 1 mg/kg |
+
 | Cyclohexan | 1 mg/kg |
 
 | Methylacetat | 1 mg/kg |

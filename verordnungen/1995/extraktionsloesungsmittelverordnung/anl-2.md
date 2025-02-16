@@ -10,6 +10,12 @@
 
 | Herstellung von entfetteten Getreidekeimen | 5 mg/kg in entfetteten Getreidekeimen |
 
+| 2-Methyloxolan | Herstellung oder Fraktionierung von Fetten und Ölen und Herstellung von Kakaobutter | 1 mg/kg im Fett oder Öl oder in der Kakaobutter |
+
+| Herstellung von entfetteten Proteinerzeugnissen und entfettetem Mehl | 10 mg/kg im Lebensmittel, das die entfetteten Proteinerzeugnisse und das entfettete Mehl enthält 30 mg/kg in entfetteten Sojaerzeugnissen, wie sie an den Endverbraucher verkauft werden |
+
+| Herstellung von entfetteten Getreidekeimen | 5 mg/kg in entfetteten Getreidekeimen |
+
 | Methylacetat | Extraktion von Inhaltsstoffen wie Koffein und Bitterstoffe aus Kaffee und Tee | 20 mg/kg im Kaffee oder Tee |
 
 | Herstellung von Zucker aus Melasse | 1 mg/kg im Zucker |
