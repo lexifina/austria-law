@@ -6,25 +6,27 @@
 
 | Tötungsmethoden |
 
-| Tiere – Bemerkungen/Methoden | Fische | Amphibien | Reptilien | Vögel | Nagetiere | Kaninchen | Hunde, Katzen, Frettchen und Füchse | Große Säugetiere | Nicht-menschliche Primaten |
+| Tiere – Bemerkungen/Methoden | Fische | Amphibien | Reptilien | Vögel | Nagetiere | Kaninchen | Hunde, Katzen, Frettchen und Füchse | Große Säugetiere | Nicht-menschliche Primaten | Kopffüßer |
 
-| Überdosis eines Betäubungsmittels | (1) | (1) | (1) | (1) | (1) | (1) | (1) | (1) | (1) |
+| Überdosis eines Betäubungsmittels | (1) | (1) | (1) | (1) | (1) | (1) | (1) | (1) | (1) | zulässig |
 
-| Bolzenschuss | nicht zulässig | nicht zulässig | (2) | nicht zulässig | nicht zulässig | zulässig | nicht zulässig | zulässig | nicht zulässig |
+| Bolzenschuss | nicht zulässig | nicht zulässig | (2) | nicht zulässig | nicht zulässig | zulässig | nicht zulässig | zulässig | nicht zulässig | nicht zulässig |
 
-| Kohlendioxidexposition | nicht zulässig | nicht zulässig | nicht zulässig | zulässig | (3) | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig |
+| Kohlendioxidexposition | nicht zulässig | nicht zulässig | nicht zulässig | zulässig | (3) | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig |
 
-| Zervikale Dislokation | nicht zulässig | nicht zulässig | nicht zulässig | (4) | (5) | (6) | nicht zulässig | nicht zulässig | nicht zulässig |
+| Zervikale Dislokation | nicht zulässig | nicht zulässig | nicht zulässig | (4) | (5) | (6) | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig |
 
-| Gehirnerschütterung /Stumpfer Schlag auf den Kopf | zulässig | zulässig | zulässig | (7) | (8) | (9) | (10) | nicht zulässig | nicht zulässig |
+| Gehirnerschütterung /Stumpfer Schlag auf den Kopf | zulässig | zulässig | zulässig | (7) | (8) | (9) | (10) | nicht zulässig | nicht zulässig | nicht zulässig |
 
-| Dekapitation | nicht zulässig | nicht zulässig | nicht zulässig | (11) | (12) | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig |
+| Dekapitation | nicht zulässig | nicht zulässig | nicht zulässig | (11) | (12) | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig |
 
-| Elektrische Betäubung | (13) | (13) | nicht zulässig | (13) | nicht zulässig | (13) | (13) | (13) | nicht zulässig |
+| Elektrische Betäubung | (13) | (13) | nicht zulässig | (13) | nicht zulässig | (13) | (13) | (13) | nicht zulässig | nicht zulässig |
 
-| Inhalation von Inertgasen (Ar, N2) | nicht zulässig | nicht zulässig | nicht zulässig | zulässig | zulässig | nicht zulässig | nicht zulässig | (14) | nicht zulässig |
+| Inhalation von Inertgasen (Ar, N2) | nicht zulässig | nicht zulässig | nicht zulässig | zulässig | nicht zulässig | nicht zulässig | nicht zulässig | (14) | nicht zulässig | nicht zulässig |
 
-| Pistolen- oder Gewehrschuss mit angemessenen Waffen und Munition | nicht zulässig | nicht zulässig | (15) | nicht zulässig | nicht zulässig | nicht zulässig | (16) | (15) | nicht zulässig |
+| Pistolen- oder Gewehrschuss mit angemessenen Waffen und Munition | nicht zulässig | nicht zulässig | (15) | nicht zulässig | nicht zulässig | nicht zulässig | (16) | (15) | nicht zulässig | nicht zulässig |
+
+| Hypothermischer Schock | (17) | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig | nicht zulässig |
 
 Anmerkungen:
 
@@ -60,6 +62,8 @@ Anmerkungen:
 
 - (16) Darf nur unter Feldbedingungen von einem erfahrenen Schützen angewendet werden, wenn andere Methoden nicht möglich sind.
 
+- (17) Darf nur bei Zebrafischen (Danio rerio) ≥ 16 Tage nach der Befruchtung und bei einer Körperlänge von höchstens 5 cm angewendet werden. Die Temperatur des hypothermischen Schocks beträgt ≤ 4 °C, und der Temperaturunterschied zur Haltungstemperatur beträgt ≥ 20 °C. Die Fische dürfen nicht direkt mit Eis in Berührung kommen. Die Mindestexpositionsdauer beträgt 5 Minuten.
+
 2. Verfahren zum Abschluss der Tötung von Tieren
 
 Die Tötung von Tieren unter Anwendung der unter Z 1 genannten Verfahren ist unmittelbar abzuschließen durch:
@@ -73,3 +77,5 @@ Die Tötung von Tieren unter Anwendung der unter Z 1 genannten Verfahren ist unm
 - 4. Entbluten oder
 
 - 5. Feststellung des Eintretens der Totenstarre.
+
+Die Methoden zur Bestätigung des Todes müssen sich für die zu tötende Art eignen.
