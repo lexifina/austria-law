@@ -66,15 +66,19 @@
 
 - 5. Versicherungsdienstleistungen
 
-  - 5.1 Frachtversicherungen (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.1 Lebensversicherung (verdiente Prämien, abgegrenzte Leistungen)
 
-  - 5.2 Sonstige Direktversicherungen (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.2 Frachtversicherungen (verdiente Prämien, abgegrenzte Leistungen)
 
-  - 5.3 Versicherungsnebenleistungen
+  - 5.3 Sonstige Direktversicherungen (verdiente Prämien, abgegrenzte Leistungen)
 
-  - 5.4 Pensionskassen (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.4 Rückversicherung
 
-  - 5.5 Standardisierte Garantien (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.5 Versicherungsnebenleistungen
+
+  - 5.6 Pensionskassen (verdiente Prämien, abgegrenzte Leistungen)
+
+  - 5.7 Standardisierte Garantien (verdiente Prämien, abgegrenzte Leistungen)
 
 - 6. Explizit verrechnete und andere Finanzdienstleistungen
 
