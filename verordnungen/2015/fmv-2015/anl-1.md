@@ -14,25 +14,15 @@ UID-Nummer:
 
 Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
 
-### 1.1 Ansprechpartner bei der Verwaltungsgesellschaft
+### 2. Elektronische Zustellung an Verwaltungsgesellschaft
 
-E-Mail:
+E-Mail des/der Empfangsberechtigten:
 
-### 2 Rechnungsempfänger
-
-Firma:
-
-Vor-/Nachname oder Abteilung:
-
-E-Mail:
-
-Rechnungsadresse (PLZ, Ort, Straße, Land):
-
-Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
+CC E-Mail für Rechnungskopien:
 
 ### 3 Steuerlicher Vertreter
 
-Name (Firma):
+Name/Firma:
 
 ### 3.1 Ansprechpartner steuerlicher Vertreter
 
@@ -42,6 +32,6 @@ Telefon:
 
 E-Mail:
 
-### 3.2 E-Mail-Adresse des steuerlichen Vertreters zur Veröffentlichung im Falle von Rückfragen durch Anteilsinhaber
+### 3.2 E-Mail-Adresse des steuerlichen Vertreters zur Weiterleitung im Falle von Rückfragen an diesen (z. B. durch Anteilsinhaber)
 
 E-Mail:

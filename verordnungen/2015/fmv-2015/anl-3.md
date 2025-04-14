@@ -108,7 +108,7 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 19 | Quellensteuer wurde ausschließlich als Aufwand abgezogen – eine Anrechnung ist nicht zulässig. | X(4) Ja / Nein | Pflichtfeld |
 
-| 20 | Anzahl Anteile zum Zuflusszeitpunkt (§ 186 Abs. 2 Z 1 lit. b InvFG 2011 od. § 40 Abs. 1 Z 2 ImmoInvFG); es ist zulässig die Anzahl der Anteile zu einem Zeitpunkt, der bis zu drei Wochen vor dem Zuflusszeitpunkt liegt, anzugeben. | Numerisch, 4 Nachkommastellen | Pflichtfeld |
+| 20 | Anzahl Anteile zum Zuflusszeitpunkt (§ 186 Abs. 2 Z 1 lit. b InvFG 2011 od. § 40 Abs. 1 Z 2 ImmoInvFG); es ist zulässig die Anzahl der Anteile zu einem Zeitpunkt, der bis zu 10 Bankarbeitstage vor dem Zuflusszeitpunkt liegt, anzugeben. | Numerisch, 4 Nachkommastellen | Pflichtfeld |
 
 | 21 | LEI (Legal Entity Identifier) des Fonds | X(20) | Optional |
 

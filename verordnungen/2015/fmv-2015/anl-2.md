@@ -4,17 +4,11 @@ Die Mitteilung ist unter Verwendung eines von der Meldestelle vorzugebenden Form
 
 ### I. Stammdaten bzw. Information über Datum der Auflösung / Abwicklung
 
-- 1. LEI (Legal Entity Identifier) und Firma der registrierten Verwaltungsgesellschaft
+- 1. LEI (Legal Entity Identifier) der registrierten Verwaltungsgesellschaft
 
-- 2. Genaue Fondsbezeichnung
+- 2. International Securities Identification Number (ISIN) und Bezeichnung
 
-- 3. LEI (Legal Entity Identifier) des Fonds, sofern vorhanden
-
-- 4. Offizielle Anteilsgattungsbezeichnung
-
-- 5. International Securities Identification Number (ISIN)
-
-- 6. Angabe, ob
+- 3. Angabe, ob
 
   - a) ein Investmentfonds gemäß InvFG 2011, der nach dem InvFG 2011 aufgelegt ist oder vertrieben wird oder zu vertreiben wäre,
 
@@ -26,23 +20,23 @@ Die Mitteilung ist unter Verwendung eines von der Meldestelle vorzugebenden Form
 
 vorliegt
 
-- 7. Währung der Anteilsgattung (ISO Währungs Code)
+- 4. Währung der Anteilsgattung (ISO Währungs Code)
 
-- 8. Art der Gewinnverwendung (ausschüttend oder nicht ausschüttend)
+- 5. Art der Gewinnverwendung (ausschüttend oder nicht ausschüttend)
 
-- 9. Beginn des ersten Geschäftsjahres
+- 6. Beginn des ersten Geschäftsjahres
 
-- 10. Ende des Fondsgeschäftsjahres
+- 7. Ende des Fondsgeschäftsjahres
 
-- 11. Status des Fonds
+- 8. Status des Fonds
 
   - a) A – aktiv
 
   - b) B – beendet oder fusioniert mit Stichtagsdatum
 
-- 12. Angabe, ob der Fonds der KESt gemäß § 98 Abs. 1 Z 5 lit. b EStG 1988 unterliegt
+- 9. Angabe, ob der Fonds der KESt gemäß § 98 Abs. 1 Z 5 lit. b EStG 1988 unterliegt
 
-- 13. Name des steuerlichen Vertreters
+- 10. Steuerlicher Vertreter
 
 ### II. Absichtserklärung gem. § 5 Abs. 3
 
