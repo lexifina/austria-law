@@ -68,7 +68,7 @@ ____________________
 
   - 3.1.5 das Unternehmen darf weder seinen Sitz noch eine Niederlassung in einem Staat haben, der in der EU-Liste der nicht kooperativen Länder und Gebiete für Steuerzwecke genannt ist, und an dem Sitz oder der Niederlassung in diesem Staat im ersten nach dem 31. Dezember 2018 beginnenden Wirtschaftsjahr überwiegend Passiveinkünfte im Sinne des § 10a Abs. 2 KStG 1988 erzielen. Es gilt die Fassung der EU-Liste der nicht kooperativen Länder und Gebiete für Steuerzwecke, die zum jeweiligen Abschlussstichtag des für die Beurteilung des Überwiegens der Passiveinkünfte im Sinne des § 10a Abs. 2 KStG 1988 heranzuziehenden Wirtschaftsjahres in Geltung steht;
 
-  - 3.1.6 über den Antragsteller oder dessen geschäftsführende Organe in Ausübung ihrer Organfunktion darf in den letzten fünf Jahren vor der Antragstellung keine rechtskräftige Finanzstrafe oder entsprechende Verbandsgeldbuße aufgrund von Vorsatz verhängt worden sein; ein Verlustersatz darf jedoch dennoch gewährt werden, sofern es sich um eine Finanzordnungswidrigkeit oder eine den Betrag von EUR 10.000 nicht übersteigende Finanzstrafe oder Verbandsgeldbuße handelt;
+  - 3.1.6
 
   - 3.1.7 zum Zeitpunkt der Antragstellung darf kein Insolvenzverfahren anhängig sein. Dies gilt nicht für Unternehmen, für die ein Sanierungsverfahren gemäß der §§ 166 ff des Bundesgesetzes über das Insolvenzverfahren (Insolvenzordnung – IO), RGBl. Nr. 337/1914, eröffnet wurde.
 
@@ -270,7 +270,7 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 
 - 7.5 Eine vom Antrag abweichende Entscheidung der COFAG ist unter Beilegung der von der Finanzverwaltung übermittelten Risikoanalyse gegenüber dem Antragsteller zu begründen.
 
-- 7.6 Der Verlustersatz wird auf Grundlage einer privatrechtlichen Vereinbarung gewährt. Auf die Gewährung eines Verlustersatzes besteht kein Rechtsanspruch.
+- 7.6 Der Verlustersatz wird auf Grundlage einer privatrechtlichen Vereinbarung gewährt.
 
 ### 8 Prüfung und Rückzahlung des Verlustersatzes
 
