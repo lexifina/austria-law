@@ -4,7 +4,7 @@
 
 ## A. Flugbeschränkungsgebiete
 
-(1) Als Flugbeschränkungsgebiete im Sinne des § 4 Abs. 1 Z 2 LFG werden die im Folgenden beschriebenen Lufträume festgelegt.
+(1) Als Flugbeschränkungsgebiete im Sinne des § 4 Abs. 1 Z 2 LFG werden die im Folgenden beschriebenen Lufträume festgelegt. Diese werden nach unten durch die Erdoberfläche, seitlich durch lotrechte Flächen, deren Schnittlinien mit der Erdoberfläche wie folgend verlaufen, und nach oben durch Horizontalflächen in den folgend bezeichneten Höhen über dem mittleren Meeresspiegel begrenzt.
 
 (2) Flugbeschränkungsgebiete sind auf Luftfahrzeuge, selbständig im Fluge verwendbares Luftfahrtgerät und unbemannte Luftfahrzeuge, ausgenommen jene mit einer höchstzulässigen Startmasse von weniger als 250 g bis zu einer maximalen Flughöhe von 30 Meter über Grund, anzuwenden.
 
@@ -136,7 +136,7 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
 - b) mit österreichischen Luftfahrzeugen, die zu militärischen Zwecken eingesetzt sind, oder
 
-- c) zum Zwecke des Abfluges und der Landung auf dem Flugfeld St. Gallen-Altenrhein, bei Einhaltung der allgemein aufgetragenen und in luftfahrtüblicher Weise verlautbarten oder im Einzelfall aufgetragenen An- und Abflugverfahren, jedoch nicht für Platzrunden zu Schulungszwecken oder
+- c) zum Zwecke des Abfluges und der Landung auf dem Flugfeld St. Gallen-Altenrhein, bei Einhaltung der allgemein aufgetragenen und in luftfahrtüblicher Weise verlautbarten oder im Einzelfall aufgetragenen An- und Abflugverfahren, unbeschadet sonstiger Befugnisse nach zwischenstaatlicher Vereinbarungen, jedoch nicht für Platzrunden zu Schulungszwecken oder
 
 - d) mit Bewilligung der Austro Control GmbH (Abs. 2).
 
