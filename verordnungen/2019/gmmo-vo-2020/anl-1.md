@@ -16,7 +16,7 @@
 
   - f) den Verwendungszweck (Mehrfachnennung möglich): Heizen – Warmwasseraufbereitung – Kochen – Prozessgas;
 
-  - g) gewünschter minimaler und maximal zulässiger Druck am gewünschten Entnahmepunkt in bar;
+  - g) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar, wobei der Netzbetreiber den minimal und maximal zulässigen Druck am technisch geeigneten Netzanschlusspunkt bestimmt;
 
   - h) Versorger des zu transportierenden Erdgases;
 
@@ -38,7 +38,7 @@
 
   - e) die Art der Einspeisung: Biogas – Erdgasproduktion – Speicher – Wasserstoff – synthetisches Gas;
 
-  - f) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar;
+  - f) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar, wobei der Netzbetreiber den minimal und maximal zulässigen Druck am technisch geeigneten Netzanschlusspunkt bestimmt;
 
   - g) Zählpunktbezeichnung des Einspeisepunktes (für Neukunden gilt: Der Verteilernetzbetreiber hat vor der Weiterleitung des entsprechenden Netzzugangsantrages eine Zählpunktbezeichnung zu vergeben);
 
@@ -108,7 +108,7 @@ Die vertraglich vereinbarte Entnahmeleistung kann in Ausnahmefällen – insbeso
 
   - c) wenn die Anschlussleitung auf fremden Grundstücken hergestellt werden soll, Name und Kontaktdaten des Grundstückseigentümers;
 
-  - d) gewünschter minimaler und maximal zulässiger Druck am gewünschten Entnahmepunkt in bar;
+  - d) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar, wobei der Netzbetreiber den minimal und maximal zulässigen Druck am technisch geeigneten Netzanschlusspunkt bestimmt;
 
   - e) Anschlussleistung in kWh/h.
 
