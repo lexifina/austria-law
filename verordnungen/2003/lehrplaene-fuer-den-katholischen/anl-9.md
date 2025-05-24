@@ -1,6 +1,6 @@
 ### Anlage 9
 
-## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN SONDERFORMEN DER BERUFSBILDENDEN MITTLEREN SCHULEN
+## LEHRPLAN FÜR DEN Katholischen Religionsunterricht aN EINJÄHRIGEN BERUFSBILDENDEN MITTLEREN SCHULEN
 
 ## Präambel
 
@@ -56,7 +56,7 @@ Der Lehrplan ist ein Rahmenlehrplan. Dieser ermöglicht den Religionslehrerinnen
 
 Der Lehrplan weist im Lehrstoff grundlegende Themenfelder, Kompetenzen und dazugehörende Themen auf. Die Kompetenzen sind für die Auswahl und Behandlung der Themen verbindlich. Themenauswahl, Themenanzahl bzw. Intensität der Behandlung hängen von der Anzahl der Wochenstunden, der Schulart und der konkreten Klasse ab.
 
-Auf Grund von aktuellen Ereignissen, schulspezifischen Gegebenheiten, Projekten und Ähnlichem kann von der Klassenzuordnung der Kompetenzen und Themen abgewichen werden. Interessen von Lehrerinnen und Lehrern, Schülerinnen und Schülern sowie regionale Anliegen können durch Ergänzen von Themen berücksichtigt werden.
+Interessen von Lehrerinnen und Lehrern, Schülerinnen und Schülern sowie regionale Anliegen können durch Ergänzen von Themen berücksichtigt werden.
 
 Neben den gewohnten Formen des Unterrichts kann fächerverbindend, fächerübergreifend und projektorientiert gearbeitet werden. Schulorganisatorische Maßnahmen wie Blockunterricht oder Ähnliches können dies unterstützen. Methodenvielfalt ist anzustreben.
 
@@ -154,110 +154,68 @@ Schülerinnen und Schüler begegnen unterschiedlichen Lebens- und Glaubensformen
 
 ### Kompetenzen und Themen
 
-Unter Bedachtnahme auf die jeweilige Schulart/Schulform, auf das Alter der Schülerinnen und Schüler sowie auf die zur Verfügung stehende Wochenstundenanzahl ist aus den anschließenden Kompetenzen eine Auswahl zu treffen.
-
-1. Klasse bzw. 1. und 2. Semester (Sonderformen BMS):
-
 Die Schülerinnen und Schüler …
 
-… können Erscheinungsformen von Religiosität wahrnehmen, reflektieren und kritisch beurteilen.
+… können den Menschen als wertvoll und von Gott angenommen beschreiben und deuten.
 
-- – Grundbegriffe von Religion und Religiosität
+- – Würde des Menschen als Geschöpf und Ebenbild Gottes
 
-- – Weltreligionen
+- – Grundbedürfnisse
 
-- – Weltanschauungen und religiöse Sondergemeinschaften
+- – Persönlichkeitsentwicklung
 
-- – Esoterik, okkulte Phänomene
+- – Sinnsuche – Sinn erleben
 
-… können die eigenen Kirchenerfahrungen reflektieren und sich mit der Stellung der Kirche in der Gesellschaft auseinander setzen.
+- – Gottes Ja zu jedem Menschen
 
-- – Entstehung und Struktur der Kirche
-
-- – Ämter und Aufgaben, Mitarbeit in der Kirche
-
-- – Sakrament der Weihe
-
-- – Finanzierung der Kirche
-
-… können Grundfragen des Menschen benennen und mit der in Jesus Christus grundgelegten Hoffnungsgeschichte in Verbindung bringen.
-
-- – Sinnfrage, Streben nach Glück
-
-- – Suizid
-
-- – Grenzerfahrungen, Leid und Theodizee
-
-- – Tod, Jenseitshoffnungen, christlicher Auferstehungsglaube
-
-2. Klasse bzw. 2. und 3. Semester (Sonderformen BMS):
-
-Die Schülerinnen und Schüler …
-
-… können den Wert und die Würde des menschlichen Lebens erkennen und daraus Handlungsimpulse für die Lebensgestaltung entwickeln.
-
-- – Christliches Menschenbild, biblische Grundlagen
-
-- – Süchte und Abhängigkeiten
-
-- – Ethische Fragen der Fortpflanzungsbiologie und Gentechnik
-
-- – Abtreibung
-
-- – Sterbebegleitung, Hospizarbeit, Euthanasie
-
-… können die Bedeutung eines Engagements für Frieden und Gerechtigkeit aufzeigen.
-
-- – Menschenrechte
-
-- – Christliche Soziallehre
-
-- – Weltweite Gerechtigkeit
-
-- – Krieg und Frieden: Ursachen der Gewalt, Gewaltvermeidung, Konfliktlösungsmodelle
-
-… können den Menschen als Geschöpf und Mitgestalter der Schöpfung beschreiben und verstehen.
-
-- – Schöpfung und Schöpfungsauftrag
-
-- – Nachhaltigkeit und Bewahrung der Schöpfung
-
-- – Umwelt und Technik
-
-- – Manipulation
-
-3. Klasse bzw. 3. und 4. Semester (Sonderformen BMS):
-
-Die Schülerinnen und Schüler …
-
-… können Symbole in Hinblick auf die Heilsbotschaft deuten und in der Kunst religiöse Dimensionen wahrnehmen.
-
-- – Baustile und Kunst im Wandel der Zeit
-
-- – Ikonographie
-
-- – Feste und Feiern
-
-- – Zeichenhandlungen, Sakramente
+- – Menschwerdung Gottes in Jesus Christus
 
 … können ihr Leben in sozialen Bezügen beschreiben und Perspektiven im Sinne der lebensfördernden Botschaft Jesu Christi entwickeln.
 
-- – Persönlichkeitsbildung, Entwicklungsstufen
+- – Klasse/Schule/Freundinnen und Freunde
 
-- – Partnerschaft, Ehe, Familie
+- – Familie
 
-- – Religiöse Erziehung, Gewissensbildung
+- – Partnerschaft
 
-- – Freizeitkultur
+- – Jugendkulturen
 
-… können sich als Mitgestalterinnen und Mitgestalter ihrer Berufswelt beschreiben und verstehen sowie Handlungsoptionen für Gerechtigkeit und Nachhaltigkeit in der Wirtschaft entwickeln.
+- – Begegnung mit anderen Kulturen im Alltag
 
-- – Beruf und Berufung, Theologie der Arbeit
+- – Konfliktkultur
 
-- – Berufserfahrungen der Schülerinnen und Schüler
+… können sich mit dem christlichen Glauben auseinandersetzen und darlegen, inwiefern in ihm Halt gefunden werden kann.
 
-- – Angst um den Arbeitsplatz, Arbeitslosigkeit, Mobbing
+- – Befreiende und erlösende Botschaft Jesu Christi
 
-- – Engagement und Solidarität
+- – Rhythmus des Lebens/Kirchenjahr/Sakramente
 
-- – Umgang mit Macht, Führungsqualitäten, Kommunikationsmodelle
+- – Persönlicher Glaube – Glaubensgeschichten in der Bibel – Glaube der Kirche
+
+- – Kirchliche und soziale Aktivitäten
+
+- – Begegnung mit anderen Religionen und Konfessionen im Alltag
+
+… können sich als Mitgestalterinnen und Mitgestalter ihrer Zukunft beschreiben und verstehen.
+
+- – Gesellschaft/Politik/Wirtschaft/Kultur
+
+- – Verschiedene Lebensentwürfe
+
+- – Träume und Visionen
+
+- – Leben: Zukunft über den Tod hinaus, christlicher Auferstehungsglaube
+
+- – Beruf/Arbeit
+
+- – Umwelt/Nachhaltigkeit
+
+… können Erscheinungsformen von Religiosität wahrnehmen, reflektieren und kritisch beurteilen.
+
+- – Erscheinungsformen von Religiosität in Werbung, Film, Musik, Sport, Computerspielen, Internet ...
+
+- – Religiöse Sondergemeinschaften
+
+- – Okkulte Phänomene und Praktiken
+
+- – Sehnsucht nach Heil

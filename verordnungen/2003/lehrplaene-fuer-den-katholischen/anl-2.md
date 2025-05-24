@@ -1,817 +1,491 @@
 ### Anlage 2
 
-## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN BERUFSBILDENDEN HÖHEREN SCHULEN (AUSGENOMMEN BILDUNGSANSTALTEN UND SONDERFORMEN)
+## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN VOLKSSCHULEN
 
-## Präambel
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
 
-Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2003 entspricht. Die Themenbereiche sind vom zweiten bis zum fünften Jahrgang auf Semester aufgeteilt.
+Der katholische Religionsunterricht leistet einen wichtigen Beitrag zur reflexiven Grundbildung, indem er einen religiösen Weltzugang erschließt, der Orientierung in fundamentalen menschlichen Lebensfragen bietet. Er kann reflektierte Lebensbewältigung und gesellschaftliche Mitgestaltung unterstützen sowie zu einer eigenen verantworteten Position in Bezug auf Religion befähigen. Angesichts globaler Herausforderungen und einer durch digitale Medien geprägten Welt bietet der Religionsunterricht Raum für die gesellschaftlichen Fragen und Erfahrungen der Schülerinnen und Schüler.
 
-Dem Charakter des Lehrplans als Rahmenlehrplan entspricht, dass die Formulierung von inhaltsbezogenen Teilkompetenzen bzw. die damit verbundene thematische Schwerpunktsetzung (vgl. die im Lehrplan genannten Einzelthemen) Aufgabe der Lehrerinnen und Lehrer ist.
+Auf Basis der Auseinandersetzung mit Bibel und kirchlicher Tradition als einem sinnstiftenden Deutungshorizont für die persönliche Lebens- und Glaubensgestaltung fördert der Religionsunterricht den Erwerb religiöser und religiös-ethischer Fachkompetenzen sowie sozialer und personaler Kompetenzen. Er unterstützt die Entwicklung von Resilienz, ermutigt zu solidarischem, gewaltlosem und nachhaltigem Handeln und zur Bewältigung von Zukunftsaufgaben.
 
-### 1. Bildungs- und Lehraufgabe
+Der Religionsunterricht sensibilisiert für religiös deutbare Phänomene, schult das religiöse Sprach- und Symbolverständnis und erschließt Zugänge zu Kunst und Kultur. Er öffnet Räume für religiöse Erfahrungen, trägt zur Gestaltung des Schullebens bei und regt die Reflexion hinsichtlich einer Beteiligung am kirchlichen Leben an.
 
-### 1.1 Katholischer Religionsunterricht im Rahmen der schulischen Bildung
+Der Religionsunterricht bietet in seiner Konfessionalität einen Zugang zur katholischen Tradition und ermöglicht die Begegnung mit religiöser und weltanschaulicher Pluralität. In einem pluralen und religiös heterogenen Kontext initiiert er Begegnungsmöglichkeiten und befähigt die Schülerinnen und Schüler die Perspektive des je Anderen wahrzunehmen, unterschiedliche Auffassungen und Einstellungen kritisch zu reflektieren und respektvoll über Weltanschauungen und Religionen zu kommunizieren.
 
-Im Religionsunterricht verwirklicht die Schule in besonderer Weise ihren Auftrag zur Mitwirkung an der religiösen Bildung (§ 2 SchOG) in Form eines eigenen Unterrichtsgegenstandes. Dieser versteht sich als Dienst an den Schülerinnen und Schülern und an der Schule.
+Durch diese Konzeption leistet der Religionsunterricht einen Beitrag zur Realisierung der fachlehrplanübergreifenden Themen, vor allem der sprachlichen Bildung, der politischen Bildung, der Umweltbildung und der Medienbildung.
 
-Der Religionsunterricht ist konfessionell geprägt und gewinnt aus seiner Orientierung an der biblischen Offenbarung und der kirchlichen Tradition seinen Standpunkt.
+### Didaktische Grundsätze (1. bis 4. Klasse):
 
-Er nimmt das unterschiedliche Ausmaß kirchlicher Sozialisation bzw. religiöser Erfahrungen der Schülerinnen und Schüler durch Differenzierung und Individualisierung ernst und will alle Schülerinnen und Schüler ansprechen, wie unterschiedlich ihre religiösen Einstellungen auch sein mögen.
+In der Mitte des Religionsunterrichts stehen die Schülerinnen und Schüler, ihr Leben, ihr Glaube.
 
-Im Sinne ganzheitlicher Bildung hat der Religionsunterricht kognitive, affektive und handlungsorientierte Ziele, die, entsprechend dem christlichen Menschenbild, davon ausgehen, dass der Mensch auf Transzendenz ausgerichtet ist. So erhalten die zu behandelnden Grundfragen nach Herkunft, Zukunft und Sinn eine religiöse Dimension.
+Für den katholischen Religionsunterricht sind das Prinzip der Korrelation, das die wechselseitige Erschließung von Glauben und Leben meint, und das Prinzip des „Ganzen im Fragment“, das sich der Elementarisierung und dem exemplarischen Lernen verpflichtet weiß, zentral.
 
-### 1.2 Inhalt und Anliegen des Religionsunterrichts
+Die didaktisch reflektierte Setzung von Schwerpunkten ist besonders bei einstündig geführten Klassen und im schulstufenübergreifenden Unterricht notwendig.
 
-In der Mitte des Religionsunterrichts stehen die Schülerinnen und Schüler, ihr Leben und ihr Glaube. Daher sind Inhalt des Religionsunterrichts sowohl das menschliche Leben als auch der christliche Glaube, wie er sich im Laufe der Geschichte entfaltet hat und in den christlichen Gemeinden gelebt wird. Lebens, Glaubens- und Welterfahrungen der Schülerinnen und Schüler, Lehrerinnen und Lehrer werden dabei aus der Perspektive des christlichen Glaubens reflektiert und gedeutet. Dieser Glaube hat in Jesus Christus seine Mitte.
+Bezugnehmend auf das Kompetenzmodell sind folgende religionsdidaktische Grundsätze hervorzuheben:
 
-Zugleich werden junge Menschen ermutigt, ihre persönlichen Glaubensentscheidungen zu treffen und dementsprechend ihr Leben und ihren Glauben zu gestalten. Damit leistet der Religionsunterricht einen wesentlichen Beitrag zur Sinnfindung, zu religiöser Sachkompetenz und zur Werteerziehung. So trägt er auch zur Gestaltung des Schullebens bei.
+Fokus: Religiöse Sprache und Symbole
 
-### 1.3 Bedeutung des Religionsunterrichts für die Gesellschaft
+Die Alphabetisierung in religiöser Sprache umfasst das Erkennen und Verstehen religiöser Sprachformen und das Erschließen vielfältiger Symbole in ihrer Mehrdimensionalität. Eine individuelle und kreative Ausdrucksfähigkeit wird gefördert.
 
-Der Religionsunterricht zielt darauf ab, dass die Schülerinnen und Schüler besser mit sich selbst und mit der eigenen Religion und Konfession vertraut werden. Die Auseinandersetzung mit der eigenen Herkunft und der Zugehörigkeit zur katholischen Glaubensgemeinschaft soll einen Beitrag zur Bildung von Identität leisten, die eine unvoreingenommene und angstfreie Öffnung gegenüber dem Anderen erleichtert.
+Fokus: Philosophieren und Theologisieren
 
-Das erfordert eine ausführliche Beschäftigung mit anderen Kulturen, Religionen, Weltanschauungen und Trends, die heute vielfach konkurrierend unsere pluralistische Welt prägen. Es geht sowohl um eine Befähigung zu Toleranz gegenüber Menschen mit unterschiedlichen Überzeugungen als auch gegebenenfalls um die Kompetenz zu sachlich begründetem Einspruch.
+Der Religionsunterricht fördert die Fragekompetenz, initiiert Suchbewegungen im religiös-existenziellen Kontext und schult die Argumentationsfähigkeit. Er verpflichtet nicht auf einen Glauben, vielmehr fördert er die Entscheidungsfähigkeit der Schülerinnen und Schüler in religiösen und ethischen Belangen.
 
-Die Thematisierung der gesellschaftlichen Bedeutung von christlichem Glauben soll zum Einsatz für Gerechtigkeit, Frieden und Bewahrung der Schöpfung ermutigen und befähigen. Damit verbunden ist die Einladung an die Schülerinnen und Schüler, sich in Kirche und Gesellschaft, sowie in ihrer Berufs- und Arbeitswelt zu engagieren.
+Fokus: Actio und Contemplatio
 
-### 1.4 Stellung des Religionsunterrichts in der BHS
+Performatives Lernen zielt ab auf das reflektierende Erleben religiöser Vollzüge und ethischen Handelns. Die Erfahrungsbezogenheit des Religionsunterrichts wird in Gebet, Stille und Meditation sowie in gemeinsamen Feiern, Aktionen und Projekten erlebbar.
 
-Der Religionsunterricht ist Teil des Bildungs- und Erziehungsauftrages der betreffenden Schulart. Religiöse Bildung ist unverzichtbarer Bestandteil der Allgemeinbildung sowie der beruflichen Bildung.
+Fokus: Beziehung und Resonanz
 
-Im Kontext des integrativen Ansatzes beider Aspekte, wie er das berufsbildende höhere Schulwesen kennzeichnet, versteht sich der Religionsunterricht mit seinen Beiträgen zu Sach-, Selbst- und Sozialkompetenz als wesentlich vernetzender und vertiefender Teil im Bildungsgang der Schülerinnen und Schüler. Damit bietet sich der Religionsunterricht für eine Zusammenarbeit mit anderen Unterrichtsgegenständen an, zB bei Projekten und Projektarbeiten.
+Im Beziehungsgeschehen zwischen Gott, Mensch und Welt angelegt, umfasst schulische religiöse Bildung eine biografische und narrative Komponente und vollzieht sich besonders im Lernen voneinander, miteinander und übereinander.
 
-Im Bereich der Allgemeinbildung ist es wichtig, unsere Kultur mit ihren jüdisch-christlichen Wurzeln zu verstehen. Religiöse Erfahrungen in Vergangenheit und Gegenwart sollen für die Deutung heutiger Suchbewegungen fruchtbar werden. Dazu soll die Sprache der Religion, welche die Tiefendimension menschlicher Existenz erhellt, eingeübt werden.
+### Zentrale fachliche Konzepte (1. bis 4. Klasse):
 
-Im Bereich der Berufsbildung erfahren die vielfältigen Schlüsselqualifikationen eine religiös-ethische Verankerung bzw. Vertiefung. Es werden individuelle berufsbezogene Werthaltungen gefördert und Aspekte des Gemeinwohls und des menschlichen Maßes systematisch eingebracht. So werden Selbstverständlichkeiten in Wirtschaft und Technik auf ihre Ambivalenzen hin reflektiert.
+Folgende Leitideen, strukturiert in Begriffspaaren, kennzeichnen die zentralen fachlichen Konzepte des katholischen Religionsunterrichts.
 
-### 2. Didaktische Grundsätze
+Lebensrealitäten und Transzendenz
 
-Der Lehrplan ist ein Rahmenlehrplan. Dieser ermöglicht den Religionslehrerinnen und Religionslehrern, Veränderungen und Neues in Kultur, Gesellschaft, Wirtschaft und Religion zu berücksichtigen sowie die einzelnen Lehrplaninhalte den schulspezifischen Zielsetzungen gemäß zu gewichten.
+Christlicher Glaube versteht den Menschen in seiner Biografie und in seinen Lebensbezügen als transzendentes Wesen und erschließt Wege der Sinnfindung durch Transzendenzbezug.
 
-Seine THEMENBEREICHE (unter dem Jahrgang fett gedruckt) sind verbindliche Unterrichtsinhalte. Die Einzelthemen (unter den Themenbereichen) sind in Hinblick auf die zugeordneten KOMPETENZEN (siehe Punkt 3.) zu verstehen. Aus den EINZELTHEMEN kann ausgewählt werden. Dabei ist darauf zu achten, dass der Themenbereich so repräsentativ und elementar wie möglich dargestellt wird.
+Gottesliebe und Menschenliebe
 
-Auf Grund von aktuellen Ereignissen, schulspezifischen Gegebenheiten, Projekten uä. kann von der Jahrgangs- bzw. Semesterzuordnung abgewichen werden.
+Das jüdisch-christliche Gottes- und Menschenbild steht für eine lebensbejahende Grundhaltung zu sich selbst, den Mitmenschen und der Welt. Das Beziehungsgeschehen zwischen Gott und Mensch und der Menschen untereinander ist getragen von der bedingungslosen Liebe Gottes. Unabhängig von Fähigkeiten und erbrachten Leistungen ist der Mensch in seiner Würde unantastbar.
 
-### 2.1 Allgemeindidaktische Prinzipien
+Jesus der Christus
 
-Diese umfassen ua. die Berücksichtigung bzw. Förderung
+Das Christentum orientiert sich am Reden und Handeln Jesu, das die vergebende und heilende Zuwendung Gottes zu den Menschen zeigt. In seiner den Tod überwindenden Auferstehung kann in der Brüchigkeit des Lebens Versöhnung und Erlösung erfahrbar werden.
 
-- – der Selbsttätigkeit
+Freiheit und Offenbarung
 
-- – der geschichtlichen Dimension der Themen
+Quellen der Offenbarung sind die Bibel und die kirchliche Tradition in ihrer Vielfalt. Auf der darin grundgelegten Freiheit des Menschen basiert die Achtung der Religionsfreiheit jeder Schülerin und jedes Schülers.
 
-- – des Gender-Aspekts
+Zusage und Verantwortung
 
-- – der Sensibilität für künstlerische und ästhetische Ausdrucksformen
+Ausgehend vom Verdankt-Sein allen Lebens wissen sich Christinnen und Christen beauftragt und befähigt Verantwortung in der Welt zu übernehmen. Dabei leiten sie Hoffnungsperspektiven, die auf biblischen Zusagen aufbauen.
 
-- – des Erfahrungsbezugs
+### Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
 
-- – der Wahrnehmungs- und Urteilsfähigkeit
+Das Kompetenzmodell für den katholischen Religionsunterricht beinhaltet schulstufenübergreifend drei inhaltsbezogene Kompetenzbereiche und fünf handlungsorientierte Kompetenzdimensionen.
 
-- – der Berufsbezogenheit
+Kompetenzbereiche sind inhaltlich geprägte nähere Umschreibungen von Sachgebieten, in denen religiöse Kompetenzen erworben werden. Sie werden durch je zwei Leitkompetenzen konkretisiert.
 
-### 2.2 Religionsdidaktische Prinzipien
+### Kompetenzbereich Menschen und ihre Lebensorientierungen
 
-Diese umfassen insbesondere die Berücksichtigung bzw. Förderung
+- – Leitkompetenz 1: Beziehung verantwortungsvoll gestalten können – zu sich selbst, zu anderen, zur Schöpfung
 
-- – der Korrelationsdidaktik
+- – Leitkompetenz 2: Sich mit den großen Fragen der Menschen auseinandersetzen können
 
-- – des Verstehens der Bilder- und Symbolsprache
+### Kompetenzbereich Gelehrte und gelebte Bezugsreligion
 
-- – der Ökumene
+- – Leitkompetenz 3: Grundlagen und Leitmotive des christlichen Glaubens kennen und für das eigene Leben deuten können
 
-- – des interreligiösen Dialogs
+- – Leitkompetenz 4: Kirchliche Grundvollzüge kennen und religiös-spirituelle Ausdrucksformen gestalten können
 
-- – der Spiritualität
+### Kompetenzbereich Religiöse und weltanschauliche Vielfalt in Gesellschaft und Kultur
 
-- – der religiösen Entwicklung
+- – Leitkompetenz 5: Medien, Kunst und Kultur im Kontext religiöser Weltwahrnehmung interpretieren, beurteilen und gestalten können
 
-- – des Lernens an Hand von Lebens- und Glaubensgeschichten
+- – Leitkompetenz 6: Unterschiedlichen Lebensweisen und Glaubensformen reflexiv begegnen können
 
-- – des biblischen Lernens
+Kompetenzdimensionen beschreiben die Handlungsmodi der Aneignung der Kompetenzen und finden sich in den Kompetenzbeschreibungen wieder.
 
-- – des Lernens durch religiöse Übungen
+- – Wahrnehmen und beschreiben religiös bedeutsamer Phänomene (Perzeption)
 
-### 3. Kompetenzen
+- – Verstehen und deuten religiös bedeutsamer Sprache und Glaubenszeugnisse (Kognition)
 
-Die Schülerinnen und Schüler
+- – Gestalten und handeln in religiösen und ethischen Fragen (Performanz)
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+- – Kommunizieren und (be)urteilen von Überzeugungen mit religiösen Argumenten und im Dialog (Interaktion)
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+- – Teilhaben und entscheiden - begründete (Nicht-)Teilhabe an religiöser und gesellschaftlicher Praxis (Partizipation)
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+### Primarstufe
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
+Der Lehrplan für katholische Religion umfasst drei Kompetenzbereiche. Jeder dieser Bereiche wird jahrgangsübergreifend durch je zwei Leitkompetenzen konkretisiert. Diesen sind schulstufenspezifische Kompetenzbeschreibungen zugeordnet, die angeben, welche Kompetenzen von allen Schülerinnen und Schülern erworben werden sollen. In jedem Schuljahr sind alle im Kompetenzmodell genannten Kompetenzdimensionen (Perzeption, Kognition, Performanz, Interaktion, Partizipation) zu berücksichtigen.
 
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
+Inhaltlich konkretisiert werden die Kompetenzbeschreibungen durch Anwendungsbereiche. Diese benennen repräsentative Beispiele für Themenfelder, anhand derer Kompetenzen erworben werden. Wo solche benannt sind, sind sie verbindlich zu behandeln. Weitere Anwendungsbereiche können frei gewählt werden. Wo keine Anwendungsbereiche benannt sind, ist es Aufgabe der Lehrerinnen und Lehrer Anwendungsbereiche zu definieren.
 
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
+### Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):
 
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
+1. Klasse:
 
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
+### Kompetenzbereich Menschen und ihre Lebensorientierungen
 
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
+Leitkompetenz 1: Beziehung verantwortungsvoll gestalten können - zu sich selbst, zu anderen, zur Schöpfung
 
-### 4. Themenbereiche und an Kompetenzen orientierte Einzelthemen
-
-I. Jahrgang
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – können sich in ihrer Einmaligkeit als von Gott geliebt8 wahrnehmen und sich und ihre Lebenswelt beschreiben.
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+  - – können verschiedene Ausdrucks- und Kommunikationsformen wahrnehmen und anwenden.10
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+Leitkompetenz 2: Sich mit den großen Fragen der Menschen auseinandersetzen können
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
-
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
-
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
-
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-RINGEN UM IDENTITÄT
-
-Was mir Halt gibt Kompetenz 2, Kompetenz 6
-
-Lebensbedeutsame Werte Kompetenz 1, Kompetenz 2
-
-Veränderungen an Leib und Psyche Kompetenz 2
-
-Woher komme ich? Wer bin ich? Wohin gehe ich? Kompetenz 1, Kompetenz 2
-
-### ALLTAGS-, GRUND- UND GRENZERFAHRUNGEN
-
-Erfolgs-, Gemeinschafts-, Friedens- und Zufriedenheitserfahrungen, ... Kompetenz 1
-
-Lieben und geliebt werden Kompetenz 3
-
-Trennungs-, Verlusterfahrungen, ... Kompetenz 1
-
-Umgang mit Leid und Tod Kompetenz 1
-
-### MITEINANDER LEBEN – VERANTWORTUNG ÜBERNEHMEN
-
-Leben in sozialen Bezügen Kompetenz 3
-
-Erfahrungen in der Herkunftsfamilie Kompetenz 3
-
-Verantwortung für mich und die Mitmenschen Kompetenz 2, Kompetenz 4
-
-Koinonia – Gemeinschaft leben Kompetenz 8
-
-Gewalterfahrungen, Konflikte und Konfliktbewältigung Kompetenz 3
-
-### PHÄNOMEN RELIGION
-
-Das Leben stellt Fragen Kompetenz 9
-
-Glaube Kompetenz 9
-
-Erscheinungsformen des Religiösen (Heilige Zeichen, Orte, Zeiten, ...) Kompetenz 9
-
-Okkulte Phänomene und Praktiken Kompetenz 9
-
-Natur als religiöses Phänomen Kompetenz 6, Kompetenz 9
-
-### GOTT – GOTTESBILDER – GOTTSUCHE
-
-Monotheismus Kompetenz 7, Kompetenz 9
-
-Vielfalt der biblischen Gottesbilder Kompetenz 7
-
-Das Befreiende der Gottesbeziehung Kompetenz 2
-
-Glaubenszeugnisse, Glaubensvorbilder, Glaubensgeschichten Kompetenz 2, Kompetenz 7
-
-Gott und das Leid Kompetenz 2
-
-### LEBEN FEIERN – ALLTAG UNTERBRECHEN
-
-Festkultur innerhalb und/oder außerhalb der Kirche Kompetenz 8, Kompetenz 9
-
-Freizeit gestalten Kompetenz 2
-
-Sonntag – Tag des Herrn, Tag des Menschen Kompetenz 8
-
-Kirchenjahr – Liturgie der zentralen Feste Kompetenz 2, Kompetenz 8
-
-Wallfahrten Kompetenz 8
-
-### VIELFALT CHRISTLICHER SPIRITUALITÄT
-
-Gebet Kompetenz 8
-
-Hl. Schrift: Erfahrungen und Zugänge Kompetenz 7, Kompetenz 8
-
-Musik und weitere künstlerische Ausdrucksformen Kompetenz 8
-
-Christusdarstellungen Kompetenz 7, Kompetenz 8
-
-Stille Kompetenz 8
-
-Meditation Kompetenz 8
-
-### WELT UND SCHÖPFUNG
-
-Staunen über den Kosmos – Furcht und Ehrfurcht Kompetenz 6
-
-Der Mensch als Geschöpf und Mitschöpfer Kompetenz 6
-
-Die Verletzlichkeit der Schöpfung Kompetenz 6
-
-Tiere als Mitgeschöpfe Kompetenz 6
-
-Genussfähigkeit und Suchtverhalten Kompetenz 6
-
-### LEBEN NACH DEM TOD
-
-Jenseitsvorstellungen Kompetenz 1, Kompetenz 9
-
-Himmel, Hölle und ihre Bilder Kompetenz 1
-
-II. Jahrgang
-
-3. Semester
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – können ihre Fragen und Gedanken über Gott und die Welt zum Ausdruck bringen11 und sich mit biblischen Gottesvorstellungen auseinandersetzen.
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+Anwendungsbereiche
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+  - – Welt- und Gottesbilder der Schülerinnen und Schüler5
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
+  - – Selbstoffenbarung Gottes: Jahwe
 
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
+### Kompetenzbereich Gelehrte und gelebte Bezugsreligion
 
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
+Leitkompetenz 3: Grundlagen und Leitmotive des christlichen Glaubens kennen und für das eigene Leben deuten können
 
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-### LEBENSSITUATION JUGENDLICHER
-
-Trends, Szenen, Jugendkulturen Kompetenz 2
-
-Verwirklichung eigener Vorstellungen – Möglichkeiten und Grenzen Kompetenz 2, Kompetenz 6
-
-Zwischen Konformismus und Nonkonformismus Kompetenz 2, Kompetenz 3
-
-### FREIHEIT – BINDUNG – ABHÄNGIGKEIT
-
-Freiheit zum Ja und Nein Kompetenz 2
-
-Freiheit von anderen und durch andere Kompetenz 3
-
-Meine Freiheit, die anderer und die gemeinsame Freiheit Kompetenz 3
-
-Missachtung, Missbrauch und Verlust der Freiheit Kompetenz 2, Kompetenz 3
-
-### ZUGÄNGE DES MENSCHEN ZU GOTT
-
-Offenbarung und Wirken Gottes in der Geschichte Kompetenz 7
-
-Das Volk Israel als Empfänger des Ersten Testaments Kompetenz 7, Kompetenz 9
-
-Das Judentum als erste abrahamitische Religion Kompetenz 7, Kompetenz 9
-
-### BIBLISCHE BOTSCHAFT – JESUS CHRISTUS
-
-Basiswissen Bibel: Evangelien Kompetenz 7
-
-Jesus der Christus Kompetenz 7, Kompetenz 8
-
-Grundzüge biblischer Ethik (alt- und neutestamentliche Spezifika) Kompetenz 4, Kompetenz 7
-
-Von Jesus zur zweiten abrahamitischen Religion Kompetenz 7, Kompetenz 8
-
-### WELT- UND LEBENSDEUTUNGEN IN DEN RELIGIÖSEN SONDERGEMEINSCHAFTEN
-
-Anspruch, Menschenbild, Strukturen, Gefahren Kompetenz 9
-
-4. Semester
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – können über Begegnungen von Menschen mit Jesus erzählen.
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+Leitkompetenz 4: Kirchliche Grundvollzüge kennen und religiös-spirituelle Ausdrucksformen gestalten können
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
-
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
-
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
-
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
-
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-### SYMBOLE UND RITUALE
-
-Symbole der Lebenssituation Jugendlicher Kompetenz 2
-
-Christliche Symbole in unserer Lebenswelt Kompetenz 8
-
-Verwendung religiöser Symbole in einer säkularisierten Welt (Sport, Werbung, Medien, Technik, Wirtschaft, ...) Kompetenz 8
-
-Rituale und ihre Funktionen Kompetenz 8
-
-Initiationsriten, Sakramente der Initiation: Taufe, Firmung, Eucharistie Kompetenz 2
-
-### GELINGENDES LEBEN
-
-Glückserfahrungen, Glücksvorstellungen Kompetenz 2
-
-Be- und Entschleunigung, Leistungsdruck Kompetenz 2
-
-Leben mit Behinderungen Kompetenz 1, Kompetenz 2, Kompetenz 3, Kompetenz 6
-
-Sinnfrage – Sinnverlust – Sinnlosigkeit (Krisen, Suizid) Kompetenz 1
-
-Vorbild Jesu Kompetenz 7
-
-### LEBEN IN ENTSCHEIDUNGEN
-
-Werte und Normen vor dem Hintergrund der Freiheit Kompetenz 4
-
-Klärung der Begriffe: gut und böse, Ethik und Moral, Gewissen und Verantwortung Kompetenz 3
-
-### VIELFALT VON BEZIEHUNGEN
-
-Wesen, Wert, Chancen, Gefahren, Entwicklungen von Beziehungen Kompetenz 3
-
-Peer group, Freundschaft, Partnerschaft Kompetenz 2
-
-Auf dem Weg zur Intimität (Geschlechtlichkeit) Kompetenz 6
-
-III. Jahrgang
-
-5. Semester
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – kennen zentrale Feste im Kirchenjahr und können deren Inhalte gestalterisch zum Ausdruck bringen.
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+Anwendungsbereiche
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+  - – Advent- und Weihnachtszeit – die Kindheitsgeschichte nach Lukas
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
-
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
-
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
-
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-### MENSCHENWÜRDE – MENSCHENRECHTE – MENSCHENPFLICHTEN
-
-Historische Entwicklung Kompetenz 4
-
-Biblische Bezüge Kompetenz 4
-
-Gedanken-, Gewissens- und Religionsfreiheit Kompetenz 4, Kompetenz 9
-
-Universalitätsanspruch Kompetenz 4
-
-Weltethos Kompetenz 4, Kompetenz 9
-
-Menschenrechtsverletzungen – Einsatz für die Menschenrechte Kompetenz 4
-
-### ANFANG UND ENDE MENSCHLICHEN LEBENS
-
-Verantwortung für das ungeborene Leben Kompetenz 4, Kompetenz 6
-
-Humangenetik Kompetenz 6
-
-Einstellung zu Krankheit, Alter, Tod Kompetenz 1
-
-Menschenwürdiges Sterben Kompetenz 1
-
-### BASISWISSEN BIBEL
-
-Orientierung in der biblischen Bibliothek Kompetenz 7
-
-Eckdaten biblischer Geschichte Kompetenz 7
-
-Literarische Gattungen Kompetenz 7
-
-Neutestamentliche Briefliteratur Kompetenz 7
-
-### ANGESPROCHEN VON GOTTES LIEBE
-
-Zuspruchs-Erfahrungen in der Bibel, in der Geschichte und im eigenen Leben Kompetenz 3
-
-Gottes- und Nächstenliebe als Antwort Kompetenz 3, Kompetenz 4
-
-Dekalog Kompetenz 3, Kompetenz 4
-
-Bergpredigt Kompetenz 3, Kompetenz 4, Kompetenz 7
-
-Die Abba-Beziehung Jesu Kompetenz 2, Kompetenz 7
-
-### AKTUELLE FRAGEN ANGEWANDTER ETHIK
-
-Sehen – Urteilen – Handeln Kompetenz 4
-
-Ethische Argumentationsweisen (deontologisch, teleologisch, utilitaristisch, ...) Kompetenz 4
-
-Biotechnik, Medien, Datenschutz, ... Kompetenz 6
-
-6. Semester:
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – kennen die Symbole und Zeichenhandlungen der Taufe und können das Fest beschreiben.
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+### Kompetenzbereich Religiöse und weltanschauliche Vielfalt in Gesellschaft und Kultur
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+Leitkompetenz 5: Medien, Kunst und Kultur im Kontext religiöser Weltwahrnehmung interpretieren, beurteilen und gestalten können
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
-
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
-
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
-
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-### UMGANG MIT (KIRCHEN-)GESCHICHTE
-
-Meilensteine der Kirchengeschichte Kompetenz 8
-
-Gegenwart braucht Vergangenheit und Zukunft Kompetenz 8
-
-Zwischen Sünde und Heiligkeit Kompetenz 8
-
-Kirche hat Geschichte – Kirche macht Geschichte Kompetenz 8
-
-### GNADENERFAHRUNGEN IN EINER „GNADENLOSEN“ WELT
-
-Sich beschenken lassen können Kompetenz 6
-
-Verzeihung Kompetenz 1
-
-Versöhnung Kompetenz 3
-
-Sakrament der Krankensalbung Kompetenz 1, Kompetenz 2
-
-Auferstehung im Leben Kompetenz 1
-
-Feste Kompetenz 6
-
-### ZUGÄNGE DES MENSCHEN ZU GOTT
-
-Islam als dritte abrahamitische Religion Kompetenz 9
-
-### TECHNIK UND MACHBARKEIT
-
-Prägung des Bewusstseins und der Gesellschaft durch Technik Kompetenz 5
-
-Souveränität und Abhängigkeit Kompetenz 5
-
-Problemfelder: Informationstechnologie, Gentechnik, ... Kompetenz 5
-
-IV. Jahrgang
-
-7. Semester:
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – können Spuren des Christlichen in der Umgebung wahrnehmen und religiöse Motive deuten.
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+Anwendungsbereiche
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+  - – Heilige Räume, heilige Zeiten, heilige Menschen
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
+Leitkompetenz 6: Unterschiedlichen Lebensweisen und Glaubensformen reflexiv begegnen können
 
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
-
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
-
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-### WIRTSCHAFT IM DIENST DES LEBENS
-
-Lebensökonomie versus Geldökonomie – Mensch als Mittel und/oder Zweck der Wirtschaft Kompetenz 9
-
-Wirtschaftsmodelle, Globalisierung und (alternative) Wirtschaftsformen Kompetenz 9
-
-Konsum/Konsumismus Kompetenz 9
-
-Rolle des Geldes (Tauschmittel, Fetisch, Mammon, ...) Kompetenz 9
-
-Kirche als Wirtschaftsfaktor und/oder Kommerzialisierung von Religion Kompetenz 5
-
-### GRUNDPRINZIPIEN DER SOZIALETHIK
-
-Unterschied zwischen Individual- und Sozialethik Kompetenz 5
-
-Personprinzip versus Kapitalismus Kompetenz 5
-
-Solidaritäts- und Gemeinwohlprinzip versus Liberalismus Kompetenz 5
-
-Subsidiaritätsprinzip versus Zentralismus Kompetenz 5
-
-### SOZIALE GERECHTIGKEIT
-
-Gerechtigkeitsaspekte (ausgleichend, zuteilend, Tausch-, Beteiligungs-, Verfahrensgerechtigkeit) Kompetenz 5
-
-Institutionen und Gruppierungen im Einsatz für Gerechtigkeit Kompetenz 5
-
-Armuts- und Reichtumsvermehrung Kompetenz 5
-
-Katholische Soziallehre Kompetenz 5, Kompetenz 8
-
-Option für die Armen Kompetenz 5
-
-### KULTUR ALS SCHÖPFERISCHE LEBENSÄUSSERUNG
-
-Kunst und Religion Kompetenz 8
-
-Lebensförderliche und lebenshinderliche Weltgestaltung Kompetenz 6
-
-Kulturprägende Wirkungen des Christusereignisses Kompetenz 8
-
-Jesus in verschiedenen Kunstgattungen Kompetenz 8
-
-### PROPHETISCHES REDEN – PROPHETISCHE ZEICHEN – PROPHETISCHES HANDELN
-
-Zivilcourage in Wirtschaft, Politik, Gesellschaft und Kirche Kompetenz 7
-
-Basiswissen Bibel: Prophetenbücher Kompetenz 7
-
-Aktualität biblischer Sozialkritik, kirchliche Selbstanwendung Kompetenz 7
-
-Religiös motivierter Widerstand Kompetenz 7
-
-8. Semester
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – können erkennen, dass Gemeinschaft in Verschiedenheit gelebt wird und können zu einem guten Miteinander beitragen.5
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+2. Klasse:
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+### Kompetenzbereich Menschen und ihre Lebensorientierungen
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
+Leitkompetenz 1: Beziehung verantwortungsvoll gestalten können - zu sich selbst, zu anderen, zur Schöpfung
 
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
-
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
-
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-### SHALOM GOTTES
-
-Impulse für den Frieden – Beiträge der Religionen Kompetenz 3, Kompetenz 9
-
-Konstruktive und destruktive Formen der Aggression Kompetenz 3
-
-Der/die/das Fremde Kompetenz 3
-
-Gewalt und Krieg Kompetenz 3
-
-Friede und Friedenserziehung Kompetenz 3
-
-### ALS MANN UND FRAU GESCHAFFEN
-
-Frau sein, Mann sein Kompetenz 2, Kompetenz 6
-
-Zueinander, Miteinander, Gegeneinander (Frauenfeindlichkeit, Marginalisierung, Diskriminierung) Kompetenz 6, Kompetenz 8
-
-Sexualität, Vielfalt sexueller Orientierungen Kompetenz 2, Kompetenz 6
-
-Ehe und Familie (pro und contra, einst und heute, Sakrament, Eherecht, verantwortete Elternschaft) Kompetenz 2, Kompetenz 3
-
-### ERFAHRUNGEN UND UMGANG MIT SCHEITERN, SCHULD UND DEM BÖSEN
-
-Erfahrungen des Scheiterns, des Schuldigwerdens, der Sünde Kompetenz 1
-
-Formen und Fehlformen des Umgangs mit Scheitern und Schuld Kompetenz 1
-
-Das Phänomen des Bösen Kompetenz 2, Kompetenz 9
-
-Verheißene Erlösung im Glauben, Sakrament der Versöhnung Kompetenz 1, Kompetenz 2
-
-### LEBENSFORMEN UND GOTTSUCHE
-
-Glaubenszeugnisse, Glaubensvorbilder, Glaubensgeschichten Kompetenz 2
-
-Reich Gottes (Barmherzigkeit, Vergebung und Versöhnung als Zeichen des Gottesreiches) Kompetenz 2, Kompetenz 4
-
-Radikale Lebens- und Gottsuche Kompetenz 2
-
-Geschäft mit existenziellen Sehnsüchten Kompetenz 8
-
-V. Jahrgang
-
-9. Semester
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – können Leben und Feiern in Gemeinschaft als Kraftquelle entdecken und mitgestalten.3, 5
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+Leitkompetenz 2: Sich mit den großen Fragen der Menschen auseinandersetzen können
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
-
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
-
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
-
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
-
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
-
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
-
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
-
-### Lehrstoff
-
-### ENTWICKLUNG UND ENTFALTUNG DER PERSÖNLICHKEIT
-
-Selbstannahme, Selbstverwirklichung und Beziehungsfähigkeit Kompetenz 2, Kompetenz 3
-
-Herz – Über-Ich – Gewissen: Normen, Bildung, Konflikte Kompetenz 4
-
-Stufen des religiösen Urteils Kompetenz 4
-
-Religiöse Erziehung – Kindertaufe Kompetenz 2, Kompetenz 3
-
-Werden und Wandel des persönlichen Gottesbildes Kompetenz 2
-
-Das Befreiende der Gottesbeziehung Kompetenz 1, Kompetenz 2
-
-### WELT- UND LEBENSDEUTUNGEN
-
-Biblische Schöpfungstexte und außerbiblische Ursprungsmythen Kompetenz 6, Kompetenz 9
-
-Adamah – adam, als Frau und Mann Ebenbild Gottes Kompetenz 6
-
-Naturwissenschaft und Schöpfungsglaube Kompetenz 6
-
-Weltanschauungen und Ideologien Kompetenz 9
-
-Ethische Systeme und Entwürfe Kompetenz 4, Kompetenz 9
-
-### RELIGION – RELIGIONEN
-
-Hinduismus, Buddhismus, Konfuzianismus, Daoismus, ... Kompetenz 9
-
-Religionen im Dialog Kompetenz 9
-
-Erscheinungsformen des Atheismus Kompetenz 9
-
-Religionskritik Kompetenz 9
-
-### RELIGION – STAAT – GESELLSCHAFT
-
-Politische Dimensionen von Religion Kompetenz 5, Kompetenz 9
-
-Verhältnis von Religion und Staat in verschiedenen Religionen Kompetenz 9
-
-Christentum und Politik – Grundsätzliche Modelle Kompetenz 5, Kompetenz 9
-
-Privatisierung von Religion versus prophetische Religion Kompetenz 5, Kompetenz 9
-
-### KIRCHE
-
-Erfahrungen mit Kirche Kompetenz 5, Kompetenz 8
-
-Vielfalt an Kirchenbildern Kompetenz 5, Kompetenz 8
-
-Christliche Kirchen – Ökumene Kompetenz 8
-
-Weltkirche und Pluralismus Kompetenz 8
-
-Ecclesia semper reformanda – Heiliger Geist als Lebensprinzip Kompetenz 2, Kompetenz 8
-
-Martyria, Diakonia, Leiturgia – bekennen, dienen, feiern Kompetenz 8
-
-10. Semester
-
-### Kompetenzen (Bildungs- und Lehraufgabe)
+Kompetenzbeschreibung
 
 Die Schülerinnen und Schüler
 
-- – können in Alltags-, Grund- und Grenzerfahrungen Dimensionen der Sinnfrage wahrnehmen und beschreiben sowie aus der Perspektive der erlösenden Verheißung im Christentum verstehen und deuten (Kompetenz 1)
+  - – können Vielfalt und Widersprüchlichkeit des Lebens wahrnehmen und zum Ausdruck bringen.7
 
-- – können sich selbst differenziert wahrnehmen, ihre Fragen nach Gott zur Sprache bringen und dabei Sakramente als Zeichen der Nähe Gottes verstehen und deuten (Kompetenz 2)
+### Kompetenzbereich Gelehrte und gelebte Bezugsreligion
 
-- – können ihr Leben in sozialen Bezügen unter dem Anspruch der Selbst-, Nächsten- und Gottesliebe reflektieren und bewerten (Kompetenz 3)
+Leitkompetenz 3: Grundlagen und Leitmotive des christlichen Glaubens kennen und für das eigene Leben deuten können
 
-- – sind zu ethisch begründetem Urteilen, Argumentieren und Handeln aus christlichem Verständnis fähig (Kompetenz 4)
+Kompetenzbeschreibung
 
-- – können das Humanum als Maß für Wirtschaft, Arbeitswelt und den Einsatz von Technik erkennen und diese Bereiche aus der Kraft eines prophetischen Christentums mitgestalten (Kompetenz 5)
+Die Schülerinnen und Schüler
 
-- – können den Kosmos als von Gott anvertraut sehen, sich selbst als Geschöpf Gottes verstehen und zu einem nachhaltigen Umgang mit der Schöpfung beitragen (Kompetenz 6)
+  - – kennen biblische Erzählungen von Gottes Verheißungen und können sie für das eigene Leben deuten.
 
-- – können sich mit Gott, der in Jesus Christus Mensch geworden ist, auf Basis der biblischen Offenbarung auseinander setzen (Kompetenz 7)
+Anwendungsbereiche
 
-- – können die Wirkungsgeschichte des Christusereignisses in Kirche und Welt sowie seine vielfältige kulturprägende Kraft beschreiben und deuten und unterschiedliche Formen von Spiritualität verstehen und gestalten (Kompetenz 8)
+  - – Ruf und Segen Gottes – Abraham, Sara, Hagar
 
-- – können die wichtigsten Welt- und Lebensdeutungen der Religionen und Weltanschauungen beschreiben und mit zentralen Deutungen des Christentums respektvoll und kritisch in Beziehung setzen (Kompetenz 9)
+Kompetenzbeschreibung
 
-### Lehrstoff
+Die Schülerinnen und Schüler
 
-### FRAU – MACHT – KIRCHE
+  - – kennen biblische Erzählungen von Jesu Mahlgemeinschaften und können diese mit eigenen Erfahrungen in Verbindung bringen.
 
-Biblische Texte und ihre Rezeptionsgeschichte Kompetenz 7
+Anwendungsbereiche
 
-Feminismus, feministische Theologie Kompetenz 8
+  - – Sakrament: Eucharistie
 
-Kirchliche Ämter für Männer und Frauen, Weihesakrament Kompetenz 2, Kompetenz 8
+Leitkompetenz 4: Kirchliche Grundvollzüge kennen und religiös-spirituelle Ausdrucksformen gestalten können
 
-Maria und Formen der Marienverehrung Kompetenz 7, Kompetenz 8
+Kompetenzbeschreibung
 
-### ARBEIT UND BERUF
+Die Schülerinnen und Schüler
 
-Sinn menschlicher Arbeit Kompetenz 1, Kompetenz 5, Kompetenz 6
+  - – kennen zentrale Feste im Kirchenjahr und können deren Inhalte gestalterisch zum Ausdruck bringen.
 
-Beruf und Berufung Kompetenz 5
+Anwendungsbereiche
 
-Arbeitslosigkeit Kompetenz 1, Kompetenz 5
+  - – Umkehr und Versöhnung
 
-Berufsethik Kompetenz 5
+  - – Neubeginn in der Fastenzeit und Osterzeit
 
-### GOTTES GEGENWART IM LEBEN
+Kompetenzbeschreibung
 
-Verständnisebenen der Wirklichkeit (Mythos, Wahrheit, Symbole, Realität – Virtualität) Kompetenz 2
+Die Schülerinnen und Schüler
 
-Wirkungsgeschichte der Bibel Kompetenz 7
+  - – können sich mit unterschiedlichen Gebetsformen auseinandersetzen und eigene zum Ausdruck bringen.10
 
-Sakramente Kompetenz 2
+Anwendungsbereiche
 
-Theodizee Kompetenz 1, Kompetenz 9
+  - – Das Vater Unser
 
-Tod und Auferstehung Kompetenz 1
+### Kompetenzbereich Religiöse und weltanschauliche Vielfalt in Gesellschaft und Kultur
 
-Persönliches Gebet, Meditation und Psalmen Kompetenz 1, Kompetenz 6, Kompetenz 7, Kompetenz 8
+Leitkompetenz 5: Medien, Kunst und Kultur im Kontext religiöser Weltwahrnehmung interpretieren, beurteilen und gestalten können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können Bild- und Symbolsprache wahrnehmen und ihre Bedeutung für Menschen reflektieren.6
+
+Anwendungsbereiche
+
+  - – Religiöse Sprachkompetenz: Symbole und Rituale10
+
+Leitkompetenz 6: Unterschiedlichen Lebensweisen und Glaubensformen reflexiv begegnen können
+
+### Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können die kulturelle, soziale und religiöse Vielfalt im Lebensumfeld wahrnehmen und über eigene Erfahrungen erzählen.5
+
+3. Klasse:
+
+### Kompetenzbereich Menschen und ihre Lebensorientierungen
+
+Leitkompetenz 1: Beziehung verantwortungsvoll gestalten können - zu sich selbst, zu anderen, zur Schöpfung
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können eigene Bedürfnisse und Bedürfnisse der Mitmenschen erkennen und reflektieren.2, 9
+
+Anwendungsbereiche
+
+  - – Das Liebesgebot Jesu (Mk 12,28-34)
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können Kränkungen, Ungerechtigkeiten und Schuld wahrnehmen und von Möglichkeiten der Versöhnung erzählen.7, 3
+
+Anwendungsbereiche
+
+  - – Versöhnung anhand biblischer Beispiele
+
+Leitkompetenz 2: Sich mit den großen Fragen der Menschen auseinandersetzen können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können sich über die existenziellen Fragen nach dem Woher, Wozu, Wohin des Lebens austauschen.1
+
+### Kompetenzbereich Gelehrte und gelebte Bezugsreligion
+
+Leitkompetenz 3: Grundlagen und Leitmotive des christlichen Glaubens kennen und für das eigene Leben deuten können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – kennen biblische Erzählungen von Gottes Rettung und können sie für das eigene Leben deuten.
+
+Anwendungsbereiche
+
+  - – Die Josefserzählung (Gen 37-50 in Auswahl)
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können Jesu Wirken auf dem Hintergrund der damaligen Lebenssituation beschreiben.
+
+Anwendungsbereiche
+
+  - – Biblisch-hermeneutische Kompetenz: Heilungs- und Wundererzählungen10
+
+Leitkompetenz 4: Kirchliche Grundvollzüge kennen und religiös-spirituelle Ausdrucksformen gestalten können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – kennen den biblischen Hintergrund von zentralen Festen im Kirchenjahr und können ihre Bedeutung erschließen.
+
+Anwendungsbereiche
+
+  - – Karwoche – Osterfest
+
+Die Schülerinnen und Schüler
+
+  - – kennen und gestalten Gebete aus Bibel, Tradition und Liturgie.10
+
+### Kompetenzbereich Religiöse und weltanschauliche Vielfalt in Gesellschaft und Kultur
+
+Leitkompetenz 5: Medien, Kunst und Kultur im Kontext religiöser Weltwahrnehmung interpretieren, beurteilen und gestalten können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können anhand von Beispielen die Wirkung von Sprache erforschen und bewerten.10
+
+Anwendungsbereiche
+
+  - – Biblisch-hermeneutische Kompetenz und religiöse Sprachkompetenz: Sprache in Medien6, Bibel und Liturgie10
+
+Leitkompetenz 6: Unterschiedlichen Lebensweisen und Glaubensformen reflexiv begegnen können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können Elemente jüdischen Lebens und Glaubens beschreiben.5
+
+  - – können zu Gerechtigkeit und Ungerechtigkeit in der Welt Stellung beziehen und Handlungsmöglichkeiten im Sinne Jesu benennen.7, 13
+
+Anwendungsbereiche
+
+  - – Die Werke der Barmherzigkeit (Mt 25,31-40)
+
+4. Klasse:
+
+### Kompetenzbereich Menschen und ihre Lebensorientierungen
+
+Leitkompetenz 1: Beziehung verantwortungsvoll gestalten können - zu sich selbst, zu anderen, zur Schöpfung
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können sich mit gemeinschaftsfördernden Werten auseinandersetzen und ihre Bedeutung in unterschiedlichen Lebenssituationen reflektieren.7
+
+Anwendungsbereiche
+
+  - – Die Goldene Regel (Mt 7,12)5
+
+  - – Der Dekalog (Ex 20,2-17)7
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können die Welt als Gottes Schöpfung deuten und kennen Möglichkeiten für verantwortungsbewusstes Handeln.11
+
+Leitkompetenz 2: Sich mit den großen Fragen der Menschen auseinandersetzen können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können Leidsituationen benennen und Hoffnungsgeschichten erzählen.13
+
+Anwendungsbereiche
+
+  - – Die Exoduserzählung in Auswahl
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können Bedeutsames und Heiliges in ihrem Leben entdecken und darüber erzählen.
+
+### Kompetenzbereich Gelehrte und gelebte Bezugsreligion
+
+Leitkompetenz 3: Grundlagen und Leitmotive des christlichen Glaubens kennen und für das eigene Leben deuten können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – kennen biblische Schöpfungstexte und können sie mit naturwissenschaftlichen Aussagen in Beziehung setzen.10
+
+  - – können Würdetitel Jesu verstehen und sich mit seiner Botschaft vom Reich Gottes auseinandersetzen.
+
+Anwendungsbereiche
+
+  - – Biblisch-hermeneutische Kompetenz: Gleichnisse, Seligpreisungen (Mt 5,1-12)10
+
+Leitkompetenz 4: Kirchliche Grundvollzüge kennen und religiös-spirituelle Ausdrucksformen gestalten können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – kennen den biblischen Hintergrund von zentralen Festen im Kirchenjahr und können ihre Bedeutung erschließen.
+
+Anwendungsbereiche
+
+  - – Das Pfingstfest – das Wirken des Heiligen Geistes
+
+### Kompetenzbereich Religiöse und weltanschauliche Vielfalt in Gesellschaft und Kultur
+
+Leitkompetenz 5: Medien, Kunst und Kultur im Kontext religiöser Weltwahrnehmung interpretieren, beurteilen und gestalten können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können sich mit der Sprache der Kunst als Ausdruck für das Heilige auseinandersetzen.
+
+Anwendungsbereiche
+
+  - – Religiöse Motive in Geschichte und Gegenwart6
+
+Leitkompetenz 6 Unterschiedlichen Lebensweisen und Glaubensformen reflexiv begegnen können
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – können Elemente muslimischen Lebens und Glaubens beschreiben und die monotheistischen Religionen zueinander in Beziehung setzen.5
+
+Anwendungsbereiche
+
+  - – Haltungen für ein gelingendes interreligiöses Miteinander7, 5
+
+Kompetenzbeschreibung
+
+Die Schülerinnen und Schüler
+
+  - – kennen Ausdrucksformen des Glaubens in den Konfessionen und Religionen und können diese beschreiben.5
+
+| 1Bildungs-,Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
