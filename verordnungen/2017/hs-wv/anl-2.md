@@ -1,6 +1,6 @@
-### Anlage 2 Mindestgliederung Gebarungserfolgsrechnung bei doppelter Buchhaltung
+### Anlage 2 Mindestgliederung Gebarungserfolgsrechnung
 
-| GEBARUNGSERFOLGSRECHNUNG DOPPELTE BUCHHALTUNG | Berichtsjahr | Vorjahr |
+| GEBARUNGSERFOLGSRECHNUNG | Berichtsjahr | Vorjahr |
 
 | I. Erträge im Zusammenhang mit der unmittelbaren Vertretungstätigkeit |
 
@@ -28,7 +28,7 @@
 
 | d. Sonstige Sozialaufwendungen |
 
-| 2. Aufwandsentschädigungen |
+| 2. Funktionsgebühren |
 
 | 3. Werkverträge und Honorare |
 

@@ -1,35 +1,71 @@
-### Anlage 4 Mindestgliederung Quartalsbericht
+### Anlage 4 Mindestgliederung Jahresvoranschlag-Ist-Vergleich
 
-| Bezeichnung des Wirtschaftsbetriebes: |
+| Jahresvoranschlag-Ist-Vergleich Gebarungserfolgsrechnung Studienjahr (Jahr) | PLAN lt. JVA | IST lt. Jahresabschluss | Differenz absolut | Differenz in % | Randziffer wenn Abweichung Budgetansatz 75.000 Euro, Differenz 5.000 Euro und 5% -- aussagekräftige verbale Erläuterung der Ursache(n) für die Abweichung(en) erforderlich) |
 
-| Bericht Quartal … des Wirtschaftsjahres … |
+| I. Erträge im Zusammenhang mit der unmittelbaren Vertretungstätigkeit |
 
-| Bestand Quartalsende | Bestand Quartalsende Vorquartal |
+| 1. Studierendenbeiträge |
 
-| Finanzanlagen |
+| 2. Beiträge gem. §§ 7 Abs. 2, 14 Abs. 3 oder 25 Abs. 3 HSG 2014 |
 
-| Forderungen |
+| 3. Erträge aus Stiftungen, Spenden und Zuwendungen |
 
-| Kassa, Guthaben bei Banken |
+| 4. Erträge aus Inseraten und Werbung |
 
-| Verbindlichkeiten bei Kreditinstituten |
+| 5. Sonstige Erträge |
 
-| Verbindlichkeiten LL |
+| SUMME I |
 
-| . | Ist Quartalsende kum | Budget kum. | Abweichung |
+| II. Aufwendungen im Zusammenhang mit der unmittelbaren Vertretungstätigkeit |
 
-| Umsatzerlöse |
+| 1. Personalaufwand |
 
-| Sonstige Erlöse |
+| a. Gehälter |
 
-| Bestandsveränderungen |
+| b. Aufwendungen für Abfertigungen und Leistungen an betriebliche MV-Kassen |
 
-| Materialaufwand |
+| c. Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge |
 
-| Personalaufwand |
+| d. Sonstige Sozial-aufwendungen |
 
-| Sonstige Aufwendungen |
+| 2. Funktionsgebühren |
 
-| Betriebsergebnis |
+| 3. Werkverträge und Honorare |
 
-| Finanzergebnis |
+| 4. Sachaufwendungen |
+
+| 5. Abschreibungen |
+
+| SUMME II |
+
+| III. Ergebnis der unmittelbaren Vertretungstätigkeit (= I. abzüglich II.) |
+
+| IV. Erträge aus Veranstaltungen |
+
+| V. Aufwendungen aus Veranstaltungen |
+
+| VI. Ergebnis aus Veranstaltungen (IV. abzüglich V.) |
+
+| VII. Erträge aus wirtschaftlichen Aktivitäten/Wirtschaftsbetrieben/ Beteiligungen |
+
+| VIII. Aufwendungen aus wirtschaftlichen Aktivitäten/Wirtschaftsbetrieben/ Beteiligungen |
+
+| IX. Ergebnis aus wirtschaftlichen Aktivitäten/Wirtschaftsbetrieben/ Beteiligungen (VII. abzüglich VIII.) |
+
+| X. Finanzerträge |
+
+| XI. Finanzaufwendungen |
+
+| XII. Finanzergebnis (X. abzüglich XI.) |
+
+| XIII. Steuern und Abgaben |
+
+| XIV. Ergebnis der laufenden Gebarung (Summe aus III., VI., IX., XII. abzüglich XIII.) |
+
+| XV. abzüglich Zuweisung zu Rücklagen |
+
+| XVI. zuzüglich Auflösung von Rücklagen |
+
+| XVII. Gebarungsüberschuss/-fehlbetrag |
+
+Aussagekräftige verbale Erläuterung der Ursache für die Abweichung der jeweiligen Randziffer in der obigen Tabelle:
