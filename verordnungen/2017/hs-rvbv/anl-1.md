@@ -1,3 +1,3 @@
-### Anlage 1
+### Anlage
 
 (Anm.: Anlage 1 ist als PDF dokumentiert)
