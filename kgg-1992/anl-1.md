@@ -10,37 +10,37 @@ TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
 | Höhe der Gebühr |
 
-| (1) Anbringen betreffend Dokumentenbeschaffungen, Einholung von Beglaubigungsvermerken, Nachlassangelegenheiten oder Ausforschung.....................................................................24 Euro |
+| (1) Anbringen betreffend Dokumentenbeschaffungen, Namensänderungen, Einholung von Beglaubigungsvermerken, Nachlassangelegenheiten oder Ausforschung.....................................................................36 Euro |
 
-| (2) Zustellung oder Weiterleitung einer Schrift an eine Privatperson 18 Euro |
+| (2) Zustellung oder Weiterleitung einer Schrift an eine Privatperson 27 Euro |
 
-| (3) Für jede Beilage (Abs. 1 und 2) 6 Euro |
+| (3) Für jede Beilage (Abs. 1 und 2) 9 Euro |
 
 (4) Werden mit einem Anbringen mehrere Ansuchen gestellt, so ist für jedes Ansuchen die Gebühr zu entrichten.
 
 (5) Gebührenfrei ist die Entgegennahme von Abschriften oder sonstigen Vervielfältigungen einer Eingabe oder Beilage sowie die Zustellung oder Weiterleitung für Zwecke der Verleihung der österreichischen Staatsbürgerschaft.
 
-(6) Einbringung einer Beschwerde an ein Verwaltungsgericht in konsularischen Angelegenheiten österreichischer Vertretungsbehörden im Ausland ………………………………………. 200 Euro
+(6) Einbringung einer Beschwerde an ein Verwaltungsgericht in konsularischen Angelegenheiten österreichischer Vertretungsbehörden im Ausland ……………………………………….260 Euro
 
 TARIFPOST 1a Aufenthaltstitel
 
-  - (1) Anbringen zur Erlangung eines Aufenthaltstitels 120 Euro
+  - (1) Anbringen zur Erlangung eines Aufenthaltstitels 156 Euro
 
-  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für Kinder unter sechs Jahren 75 Euro
+  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für Kinder unter sechs Jahren 97 Euro
 
   - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs. 1 und 2 entrichtete Gebühr als Gebühr gemäß § 14 Tarifpost 6 Abs. 3 lit. a Gebührengesetz 1957, BGBl. Nr. 267, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009.
 
-  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) 20 Euro
+  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) 30 Euro
 
 (5) Sind weitere erkennungsdienstliche (ua. Beauftragung von DNA-Analysen) oder sonstige Maßnahmen (ua. Beauftragung von Dokumentenüberprüfungen) zur Identitätsfeststellung erforderlich, so sind die Auslagen gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
 
 TARIFPOST 2 Protokolle (Niederschriften)
 
-(1) Aufnahme eines Protokolls (einer Niederschrift), wenn für die dadurch veranlaßte Amtshandlung keine besondere Konsulargebühr festgesetzt ist,
+(1) Aufnahme eines Protokolls (einer Niederschrift), wenn für die dadurch veranlasste Amtshandlung keine besondere Konsulargebühr festgesetzt ist,
 
-| 1. für den ersten Bogen ................................................................................................. | 42 Euro |
+| 1. für den ersten Bogen ................................................................................................. | 62 Euro |
 
-| 2. für jeden weiteren Bogen .......................................................................................... | 24 Euro |
+| 2. für jeden weiteren Bogen .......................................................................................... | 36 Euro |
 
 (2) Gebührenfrei sind Quittungen und Verpflichtungserklärungen betreffend Unterstützungs- bzw. Heimsendungsdarlehen.
 
@@ -70,15 +70,15 @@ TARIFPOST 5 Ausstellung von Bestätigungen und Bescheinigungen
 
 (1) In Staatsbürgerschaftsangelegenheiten
 
-- 1. Staatsbürgerschaftsnachweis 48 Euro
+- 1. Staatsbürgerschaftsnachweis 71 Euro
 
-- 2. sonstige Bestätigungen 42 Euro
+- 2. sonstige Bestätigungen 62 Euro
 
-(2) Personenstandsurkunden und Registerauszüge …………………………………................42 Euro
+(2) Personenstandsurkunden und Registerauszüge …………………………………................62 Euro
 
-(3) Ehefähigkeitszeugnis und Bestätigung der Fähigkeit eine Partnerschaft zu begründen……………………………………………………………………………………..……172 Euro
+(3) Ehefähigkeitszeugnis und Bestätigung der Fähigkeit eine Partnerschaft zu begründen……………………………………………………………………………………..……193 Euro
 
-(4) In anderen Angelegenheiten………………………………………………..………………42 Euro
+(4) In anderen Angelegenheiten………………………………………………..………………62 Euro
 
 (5) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten sowie Bescheinigungen, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden.
 
@@ -86,39 +86,37 @@ TARIFPOST 5 Ausstellung von Bestätigungen und Bescheinigungen
 
 TARIFPOST 6 Reisedokumente
 
-| (1) Ausstellung eines Reisepasses, Fremdenpasses, Konventionsreisepasses mit Datenträger oder Reisepasses ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass) | 76 Euro |
+| (1) Ausstellung eines Reisepasses, Fremdenpasses, Konventionsreisepasses mit Datenträger oder Reisepasses ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass) | 112 Euro |
 
-| (2) Ausstellung eines Reisepasses gemäß § 8 Abs. 5 Passgesetz oder eines Reisepasses gemäß § 4a Passgesetz 1992 (Notpass) für Kinder unter 12 Jahren | 30 Euro |
+| (2) Ausstellung eines Reisepasses gemäß § 8 Abs. 5 Passgesetz oder eines Reisepasses gemäß § 4a Passgesetz 1992 (Notpass) für Kinder unter 12 Jahren | 44 Euro |
 
-| (3) Auf Antrag erfolgte Änderungen in einem Reisepass, Fremdenpass, Konventionsreisepass ohne Rücksicht auf die Anzahl der Änderungen | 29 Euro |
+| (3) Auf Antrag erfolgte Änderungen in einem Reisepass, Fremdenpass, Konventionsreisepass ohne Rücksicht auf die Anzahl der Änderungen | 42 Euro |
 
-| (4) Ausstellung eines Rückkehrausweises für Staatsangehörige eines Mitgliedstaates der Europäischen Union | 29 Euro |
+| (4) 1. Ausstellung eines Rückkehrausweises für Staatsangehörige eines Mitgliedstaates der Europäischen Union | 112 Euro |
 
-| (5) Ausstellung eines Personalausweises gemäß § 19 Abs. 2 Passgesetz 1992 | 62 Euro |
+| 2. Ausstellung eines Rückkehrausweises für Kinder unter 12 Jahren, die Staatsangehörige eines Mitgliedstaates der Europäischen Union sind | 44 Euro |
 
-| (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat …………………………………………………………………………… | 27 Euro |
+| (5) Ausstellung eines Personalausweises gemäß § 19 Abs. 2 Passgesetz 1992 | 91 Euro |
 
-| (7) Zusätzlich zu der in Abs. 1 genannten Konsulargebühr sind vom Antragsteller gemäß § 1 Abs. 2 und 5 folgende Auslagen zu ersetzen: 1. Auslagen, die im Zusammenhang mit der Ausstellung von Reisepässen durch die Befassung von zur Abnahme biometrischer Merkmale ermächtigten Honorarkonsulaten oder ausländischen Behörden erwachsen, und 2. Auslagen, die im Zusammenhang mit der Ausstellung von Personalausweisen, die im Wege von hiezu ermächtigten Honorarkonsulaten beantragt werden, durch die Einschaltung dieser Honorarkonsulate erwachsen. |
+| (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat | 39 Euro |
 
-| (8) Ausstellung eines Expresspasses …………………………………………..………… | 100 Euro |
+| (7) Zusätzlich zu der in Abs. 1, 3, 4 und 5 genannten Konsulargebühr sind vom Antragsteller gemäß § 1 Abs. 2 und 5 Auslagen, die den Honorarkonsulaten durch die Abnahme von biometrischen Daten entstehen, zu ersetzen. |
 
-| (9) Ausstellung eines Expresspasses bis zur Vollendung des zwölften Lebensjahres …… | 45 Euro |
+| (8) Ausstellung eines Ein-Tages-Expresspasses | 326 Euro |
 
-| (10) Ausstellung eines Ein-Tages-Expresspasses ………………………………………… | 220 Euro |
-
-| (11) Ausstellung eines Ein-Tages-Expresspasses bis zur Vollendung des zwölften Lebensjahres | 165 Euro |
+| (9) Ausstellung eines Ein-Tages-Expresspasses bis zur Vollendung des zwölften Lebensjahres | 245 Euro |
 
 TARIFPOST 7 Visa und besondere Bewilligungen
 
 (1) Einbringung eines Antrages auf Erteilung eines Einreisetitels
 
-- 1. als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Personen über sechs Jahren mit Ausnahme von Anträgen gemäß Z 3 150 Euro
+- 1. als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Personen über sechs Jahren mit Ausnahme von Anträgen gemäß Z 3 195 Euro
 
-- 2. als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Kinder unter sechs Jahren mit Ausnahme von Anträgen gemäß Z 4 75 Euro
+- 2. als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Kinder unter sechs Jahren mit Ausnahme von Anträgen gemäß Z 4 97 Euro
 
-- 3. für Familienangehörige gemäß § 35 Abs. 5 Asylgesetz 2005 über sechs Jahren eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde, und die zwecks Stellung eines Antrages auf internationalen Schutz gemäß § 34 Abs. 1 iVm § 2 Abs. 1 Z 13 Asylgesetz 2005 einen Einreisetitel beantragen 200 Euro
+- 3. für Familienangehörige gemäß § 35 Abs. 5 Asylgesetz 2005 über sechs Jahren eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde, und die zwecks Stellung eines Antrages auf internationalen Schutz gemäß § 34 Abs. 1 iVm § 2 Abs. 1 Z 13 Asylgesetz 2005 einen Einreisetitel beantragen 260 Euro
 
-- 4. für Kinder unter sechs Jahren eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde, und die zwecks Stellung eines Antrags auf internationalen Schutz gemäß § 34 Abs. 1 in Verbindung mit § 2 Abs. 1 Z 13 Asylgesetz 2005 einen Einreisetitel beantragen 100 Euro
+- 4. für Kinder unter sechs Jahren eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde, und die zwecks Stellung eines Antrags auf internationalen Schutz gemäß § 34 Abs. 1 in Verbindung mit § 2 Abs. 1 Z 13 Asylgesetz 2005 einen Einreisetitel beantragen 130 Euro
 
 (2) Gebührenfrei ist der Antrag auf und die Erteilung eines Visum D für:
 
@@ -148,53 +146,53 @@ TARIFPOST 7 Visa und besondere Bewilligungen
 
 - 9. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
 
-(4) Einbringung eines Antrages auf Erteilung einer besonderen Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Einreiseverbotes oder Aufenthaltsverbots gemäß § 27a Fremdenpolizeigesetz 2005 (Wiedereinreisebewilligung) …………………………..………... 160 Euro
+(4) Einbringung eines Antrages auf Erteilung einer besonderen Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Einreiseverbotes oder Aufenthaltsverbots gemäß § 27a Fremdenpolizeigesetz 2005 (Wiedereinreisebewilligung) …………………………..………...208 Euro
 
 (Anm.: Tarifpost 8 aufgehoben durch Art. 10 Z 14, BGBl. I Nr. 30/2018)
 
 TARIFPOST 9 Leichenpässe
 
-| (1) Ausfertigung eines Leichenpasses ................................................................................. | 96 Euro |
+| (1) Ausfertigung eines Leichenpasses ................................................................................. | 124 Euro |
 
 (2) Gebührenfrei ist die Ausfertigung eines Leichenpasses für die Überführung der sterblichen Überreste von Kriegsopfern, Opfern des Kampfes um ein freies, demokratisches Österreich oder von Opfern der politischen oder rassischen Verfolgung oder von in Ausübung des Dienstes oder einer öffentlichen Funktion im Ausland verstorbenen Österreichern.
 
 TARIFPOST 10 Vernehmungen im Rechts- und Amtshilfeverfahren
 
-| für jede begonnene Stunde der Amtshandlung ................................................................ | 72 Euro |
+| für jede begonnene Stunde der Amtshandlung ................................................................ | 107 Euro |
 
 TARIFPOST 11 Verwahrnisse
 
-| (1) Übernahme eines Verwahrstückes und Ausstellung einer Empfangsbestätigung ......... | 48 Euro |
+| (1) Übernahme eines Verwahrstückes und Ausstellung einer Empfangsbestätigung ......... | 71 Euro |
 
 (2) Verwahrung und Ausfolgung
 
-| 1. wenn die Verwahrung nicht länger als sechs Monate gedauert hat ...................................... | 36 Euro |
+| 1. wenn die Verwahrung nicht länger als sechs Monate gedauert hat ...................................... | 53 Euro |
 
-| 2. wenn die Verwahrung länger als sechs, aber nicht länger als zwölf Monate gedauert hat ... | 84 Euro |
+| 2. wenn die Verwahrung länger als sechs, aber nicht länger als zwölf Monate gedauert hat ... | 124 Euro |
 
-| 3. für jedes weitere angefangene Jahr ....................................................................................... | 120 Euro |
+| 3. für jedes weitere angefangene Jahr ....................................................................................... | 178 Euro |
 
 (3) Mehrere zu einem Paket verpackte Gegenstände gelten als ein Verwahrstück.
 
 TARIFPOST 12 Amtshandlungen, die außerhalb des Amtes vorgenommen werden
 
-| (1) | 1. für jede begonnene Stunde der Amtshandlung einschließlich des Hin- und Rückweges ........................................................................................................................ | 72 Euro |
+| (1) | 1. für jede begonnene Stunde der Amtshandlung einschließlich des Hin- und Rückweges ........................................................................................................................ | 107 Euro |
 
-| 2. wenn die Abwesenheit vom Amt länger als sechs Stunden dauert, für jede weitere begonnene Stunde .............................................................................................................. | 48 Euro |
+| 2. wenn die Abwesenheit vom Amt länger als sechs Stunden dauert, für jede weitere begonnene Stunde .............................................................................................................. | 71 Euro |
 
 (2) Die Gebühren nach Abs. 1 sind auch dann zu entrichten, wenn die Amtshandlung nach einer anderen Tarifbestimmung einer Gebühr unterliegt.
 
 TARIFPOST 13 Auszahlung von Geldbeträgen auf Grund von Depoterrichtungen (ausgenommen Haftunterstützung)
 
-| je Depoterrichtung bis 120 Euro ...................................................................................... | 6 Euro |
+| je Depoterrichtung bis 120 Euro ...................................................................................... | 9 Euro |
 
-| je Depoterrichtung von mehr als 120 Euro und bis 600 Euro ......................................... | 12 Euro |
+| je Depoterrichtung von mehr als 120 Euro und bis 600 Euro ......................................... | 18 Euro |
 
-| je Depoterrichtung über 600 Euro .................................................................................... | 24 Euro |
+| je Depoterrichtung über 600 Euro .................................................................................... | 35 Euro |
 
 TARIFPOST 14 Weiterleitung von Rechtshilfeersuchen in bürgerlichen Rechtssachen
 
-| Weiterleitung eines Rechtshilfeersuchens in bürgerlichen Rechtssachen, sofern nicht Tarifpost 1 Absatz 2 oder Tarifpost 10 zur Anwendung zu kommen hat ................................... | 72 Euro |
+| Weiterleitung eines Rechtshilfeersuchens in bürgerlichen Rechtssachen, sofern nicht Tarifpost 1 Absatz 2 oder Tarifpost 10 zur Anwendung zu kommen hat ................................... | 107 Euro |
 
 TARIFPOST 15 Amtshandlungen, deren Vornahme außerhalb der regulären Dienstzeiten einer Vertretungsbehörde erforderlich wird
 
