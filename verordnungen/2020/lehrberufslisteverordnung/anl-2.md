@@ -162,7 +162,7 @@
 
 | Pharmazeutisch-kaufmännische Assistenz | Einzelhandel |
 
-| Reisebüroassistent/Reisebüroassistentin | Bürokaufmann/Bürokauffrau |
+| Reisebürokaufmann/ Reisebürokauffrau | Bürokaufmann/Bürokauffrau |
 
 | Speditionskaufmann/Speditionskauffrau | Bürokaufmann/Bürokauffrau |
 
