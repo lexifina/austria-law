@@ -2,7 +2,7 @@
 
 ## Anlagen zur Herstellung folgender Produkte aus Sektoren, für die eine Förderung im Rahmen der Transformation der Industrie gewährt werden kann
 
-| Nr. | NACE-Code | Beschreibung |
+| Nr. | NACECode | Beschreibung |
 
 | 1. | 0710 | Eisenerzbergbau |
 
@@ -26,9 +26,9 @@
 
 | 11. | 1330 | Veredlung von Textilien und Bekleidung |
 
-| 12. | 1395 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) |
+| 12. | 1395 | Herstellung von Vliesstoff und nicht konfektionierten Erzeugnissen daraus |
 
-| 13. | 1411 | Herstellung von Lederbekleidung |
+| 13. | 1424 | Herstellung von Lederbekleidung und Pelzwaren |
 
 | 14. | 1621 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten |
 
@@ -60,7 +60,7 @@
 
 | 28. | 2314 | Herstellung von Glasfasern und Waren daraus |
 
-| 29. | 2319 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
+| 29. | 2315 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
 
 | 30. | 2320 | Herstellung von feuerfesten keramischen Werkstoffen und Waren |
 
