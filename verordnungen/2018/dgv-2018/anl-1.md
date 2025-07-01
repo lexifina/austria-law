@@ -2,71 +2,31 @@
 
 | Verwendung | Dienstgrad |
 
-| Kommandant eines multinationalen Einsatzverbandes | Oberst |
+| Kommandant eines multinationalen Einsatzverbandes | Oberst Brigadier Generalmajor Generalleutnant |
 
-| Brigadier |
+| Chef des Stabes in einem Hauptquartier eines multinationalen Einsatzverbandes | Oberstleutnant Oberst Brigadier |
 
-| Generalmajor |
+| Abteilungsleiter in einem Hauptquartier eines multinationalen Einsatzverbandes | Major Oberstleutnant Oberst |
 
-| Generalleutnant |
+| Offizier im Stab eines multinationalen Verbandes über Brigade-Ebene | Major Oberstleutnant Oberst Brigadier |
 
-| Chef des Stabes in einem Hauptquartier eines multinationalen Einsatzverbandes | Oberstleutnant |
+| Offizier im Stab eines multinationalen Verbandes auf Brigade-Ebene | Hauptmann Major Oberstleutnant Oberst |
 
-| Oberst |
+| Kommandant eines Nationalen Unterstützungselementes (National Support Element) | Hauptmann Major Oberstleutnant |
 
-| Brigadier |
+| Kommandant einer nachrichtendienstlichen Abwehrzelle oder einer nachrichtendienstlichen Aufklärungszelle | Oberstleutnant |
 
-| Abteilungsleiter in einem Hauptquartier eines multinationalen Einsatzverbandes | Major |
+| Verbindungsoffizier | Major Oberstleutnant Oberst |
 
-| Oberstleutnant |
+| Bataillonskommandant oder Gleichgestellte | Oberstleutnant Oberst |
 
-| Oberst |
+| stellvertretender Bataillonskommandant oder Gleichgestellte | Major Oberstleutnant |
 
-| Offizier im Stab eines multinationalen Verbandes über Brigade-Ebene | Major |
+| Offizier in einem Bataillonsstab | Oberleutnant Hauptmann Major |
 
-| Oberstleutnant |
+| Nachrichtenoffizier in einer nachrichtendienstlichen Abwehrzelle oder einer nachrichtendienstlichen Aufklärungszelle | Hauptmann |
 
-| Oberst |
-
-| Brigadier |
-
-| Offizier im Stab eines multinationalen Verbandes auf Brigade-Ebene | Hauptmann |
-
-| Major |
-
-| Oberstleutnant |
-
-| Oberst |
-
-| Kommandant eines Nationalen Unterstützungselementes (National Support Element) | Hauptmann |
-
-| Major |
-
-| Oberstleutnant |
-
-| Verbindungsoffizier | Major |
-
-| Oberstleutnant |
-
-| Oberst |
-
-| Bataillonskommandant oder Gleichgestellte | Oberstleutnant |
-
-| Oberst |
-
-| stellvertretender Bataillonskommandant oder Gleichgestellte | Major |
-
-| Oberstleutnant |
-
-| Offizier in einem Bataillonsstab | Oberleutnant |
-
-| Hauptmann |
-
-| Major |
-
-| ärztlicher Leiter einer Mission | Oberstleutnantarzt |
-
-| Oberstarzt |
+| ärztlicher Leiter einer Mission | Oberstleutnantarzt Oberstarzt |
 
 | Kommandant/Leiter eines Feldspitals | Oberstarzt |
 
@@ -74,21 +34,11 @@
 
 | leitender Oberarzt einer Fachabteilung eines Feldspitals | Oberstleutnantarzt |
 
-| Facharzt in einem Feldspital | Majorarzt |
+| Facharzt in einem Feldspital | Majorarzt Oberstleutnantarzt |
 
-| Oberstleutnantarzt |
+| Bataillonsarzt | Majorarzt Oberstleutnantarzt Oberstarzt |
 
-| Bataillonsarzt | Majorarzt |
-
-| Oberstleutnantarzt |
-
-| Oberstarzt |
-
-| sonstige ärztliche Verwendung | Hauptmannarzt |
-
-| Majorarzt |
-
-| Oberstleutnantarzt |
+| sonstige ärztliche Verwendung | Hauptmannarzt Majorarzt Oberstleutnantarzt |
 
 | Militärtierarzt | Majorveterinär |
 
@@ -98,11 +48,7 @@
 
 | sonstige psychologische Verwendung | Hauptmann |
 
-| Rechtsberater | Major |
-
-| Oberstleutnant |
-
-| Oberst |
+| Rechtsberater | Major Oberstleutnant Oberst |
 
 | Dolmetscher mit Diplom | Major |
 
@@ -110,98 +56,36 @@
 
 | Seelsorger | Militäroberkurat |
 
-| Kompaniekommandant oder Gleichgestellte | Hauptmann |
+| Kompaniekommandant oder Gleichgestellte | Hauptmann Major Oberstleutnant |
 
-| Major |
+| stellvertretender Kompaniekommandant oder Gleichgestellte | Oberleutnant Hauptmann Major |
 
-| Oberstleutnant |
+| Zugskommandant | Vizeleutnant Leutnant Oberleutnant |
 
-| stellvertretender Kompaniekommandant oder Gleichgestellte | Oberleutnant |
+| Militärbeobachter | Hauptmann Major Oberstleutnant Oberst |
 
-| Hauptmann |
+| Chemiewaffeninspektor und vergleichbare Spezialfunktionen | Hauptmann Major Oberstleutnant Oberst |
 
-| Major |
-
-| Zugskommandant | Vizeleutnant |
-
-| Leutnant |
-
-| Oberleutnant |
-
-| Militärbeobachter | Hauptmann |
-
-| Major |
-
-| Oberstleutnant |
-
-| Oberst |
-
-| Chemiewaffeninspektor und vergleichbare Spezialfunktionen | Hauptmann |
-
-| Major |
-
-| Oberstleutnant |
-
-| Oberst |
-
-| Vorgesetzter der entsandten Einheit, sofern dieser nicht in einer anderen in der Anlage genannten Verwendung steht | Hauptmann |
-
-| Major |
-
-| Oberstleutnant |
-
-| Oberst |
+| Vorgesetzter der entsandten Einheit, sofern dieser nicht in einer anderen in der Anlage genannten Verwendung steht | Hauptmann Major Oberstleutnant Oberst |
 
 | Militärmeteorologe im nationalen Kontingent | Major |
 
-| Leiter einer Wetterberatungsstation/-zelle | Hauptmann |
+| Leiter einer Wetterberatungsstation/-zelle | Hauptmann Major |
 
-| Major |
+| Wetterberater | Oberleutnant Hauptmann |
 
-| Wetterberater | Oberleutnant |
+| Wetterbeobachter | Stabswachtmeister Oberstabswachtmeister Offiziersstellvertreter Vizeleutnant |
 
-| Hauptmann |
+| Unteroffizier in einem Hauptquartier einer Friedensstreitmacht | Stabswachtmeister Oberstabswachtmeister Offiziersstellvertreter Vizeleutnant |
 
-| Wetterbeobachter | Stabswachtmeister |
+| Unteroffizier in einem Bataillonsstab | Stabswachtmeister Oberstabswachtmeister Offiziersstellvertreter Vizeleutnant |
 
-| Oberstabswachtmeister |
+| Nachrichtenunteroffizier in einer nachrichtendienstlichen Abwehrzelle oder einer nachrichtendienstlichen Aufklärungszelle | Vizeleutnant |
 
-| Offiziersstellvertreter |
+| Dienstführender Unteroffizier, Kommandant Kommandogruppe, Zugtruppkommandant, Stützpunktkommandant, stellvertretender Zugskommandant | Offiziersstellvertreter Vizeleutnant |
 
-| Vizeleutnant |
-
-| Unteroffizier in einem Hauptquartier einer Friedensstreitmacht | Stabswachtmeister |
-
-| Oberstabswachtmeister |
-
-| Offiziersstellvertreter |
-
-| Vizeleutnant |
-
-| Unteroffizier in einem Bataillonsstab | Stabswachtmeister |
-
-| Oberstabswachtmeister |
-
-| Offiziersstellvertreter |
-
-| Vizeleutnant |
-
-| Dienstführender Unteroffizier, Kommandant Kommandogruppe, Zugtruppkommandant, Stützpunktkommandant, stellvertretender Zugskommandant | Offiziersstellvertreter |
-
-| Vizeleutnant |
-
-| Fachunteroffizier | Stabswachtmeister |
-
-| Oberstabswachtmeister |
-
-| Offiziersstellvertreter |
-
-| Vizeleutnant |
+| Fachunteroffizier | Stabswachtmeister Oberstabswachtmeister Offiziersstellvertreter Vizeleutnant |
 
 | Leiter eines Suchhundeteams | Vizeleutnant |
 
-| Gruppenkommandant | Wachtmeister |
-
-| Oberwachtmeister |
-
-| Stabswachtmeister |
+| Gruppenkommandant | Wachtmeister Oberwachtmeister Stabswachtmeister |
