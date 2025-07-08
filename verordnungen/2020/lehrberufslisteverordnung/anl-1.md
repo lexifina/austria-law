@@ -1876,7 +1876,7 @@
 
 | Glasmacherei | 1. | voll |
 
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 
 | Hohlglasveredler – Gravur Hohlglasveredlerin – Gravur | 1. | voll |
 
@@ -1894,7 +1894,7 @@
 
 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
 
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 
 | Hohlglasveredler – Glasmalerei Hohlglasveredlerin – Glasmalerei | 1. | voll |
 
@@ -1902,7 +1902,7 @@
 
 | Hohlglasveredler – Kugeln Hohlglasveredler – Kugeln | 1. | voll |
 
-| Glasverfahrenstechnik (Ausbildungsversuch) | 3,5 | Glasbautechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 3,5 | Glasbautechnik | 1. | voll |
 
 | Glasmacherei | 1. | voll |
 
@@ -3058,7 +3058,7 @@
 
 | Fertigungsmesstechnik | 1. | voll |
 
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 
 | Labortechnik | 1. | voll |
 
@@ -3226,7 +3226,7 @@
 
 | Fernwärmetechnik | 1. | voll |
 
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 
 | Gleisbautechnik | 1. | voll |
 
@@ -3302,9 +3302,9 @@
 
 | Fertigungsmesstechnik | 1. | voll |
 
-| Glasverfahrenstechnik | 1. | voll |
-
 | Gießereitechnik | 1. | voll |
+
+| Glas-Verfahrenstechnik | 1. | voll |
 
 | Gleisbautechnik | 1. | voll |
 
@@ -3710,7 +3710,7 @@
 
 | Fertigungsmesstechnik | 1. | voll |
 
-| Glasverfahrenstechnik | 1. 2. | voll voll |
+| Glas-Verfahrenstechnik | 1. 2. | voll voll |
 
 | Holztechnik | 1. | voll |
 
@@ -4534,7 +4534,7 @@
 
 | Verpackungstechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
 
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 
 | Kartonagewarenerzeuger/ Kartonagewarenerzeugerin | 1. 2. 3. | voll voll voll |
 
