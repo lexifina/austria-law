@@ -12,9 +12,9 @@
 
 | Unfallanalyse und Maßnahmen zur Sanierung von Unfall- und Gefahrenstellen | 3 |
 
-| Nichtmotorisierter Verkehr (Fußgänger- und Radverkehr) | 2 |
+| Ungeschützte Verkehrsteilnehmer – Nichtmotorisierter Verkehr (Fußgänger- und Radverkehr) inkl. Infrastruktur | 2 |
 
-| Motorisierter Zweiradverkehr | 2 |
+| Ungeschützte Verkehrsteilnehmer – Motorisierter Zweiradverkehr inkl. Infrastruktur | 2 |
 
 | Großfahrzeugverkehr | 2 |
 
@@ -28,7 +28,7 @@
 
 | Verkehrssteuerung mit Verkehrslichtsignalanlagen | 2 |
 
-| Erstellung eines Auditberichtes | 2 |
+| Erstellung eines Prüfberichtes (Straßenverkehrssicherheitsaudit und Straßenverkehrssicherheitsüberprüfung) | 2 |
 
 | Vertiefungseinheiten | 3 |
 
