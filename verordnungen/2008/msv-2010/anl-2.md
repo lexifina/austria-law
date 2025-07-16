@@ -18,9 +18,9 @@ Die EG-Konformitätserklärung muss folgende Angaben enthalten:
 
 - 4. einen Satz, in dem ausdrücklich erklärt wird, dass die Maschine allen einschlägigen Bestimmungen der Maschinen-Richtlinie 2006/42/EG (allenfalls zusätzlich: dieser Verordnung referenziert mit „MSV 2010“) entspricht, und gegebenenfalls einen ähnlichen Satz, in dem die Übereinstimmung mit anderen Richtlinien und/oder einschlägigen Bestimmungen, denen die Maschine entspricht, erklärt wird. Anzugeben sind die Referenzen laut Veröffentlichung im Amtsblatt der Europäischen Union;
 
-- 5. gegebenenfalls Name, Anschrift und Kennnummer der Benannten Stelle, die das in Anhang IX (Anhang IX der Maschinen-Richtlinie) genannte EG-Baumusterprüfverfahren durchgeführt hat, sowie die Nummer der EG-Baumusterprüfbescheinigung;
+- 5. gegebenenfalls Name, Anschrift und Kennnummer der notifizierten Stelle, die das in Anhang IX (Anhang IX der Maschinen-Richtlinie) genannte EG-Baumusterprüfverfahren durchgeführt hat, sowie die Nummer der EG-Baumusterprüfbescheinigung;
 
-- 6. gegebenenfalls Name, Anschrift und Kennnummer der Benannten Stelle, die das in Anhang X (Anhang X der Maschinen-Richtlinie) genannte umfassende Qualitätssicherungssystem genehmigt hat;
+- 6. gegebenenfalls Name, Anschrift und Kennnummer der notifizierten Stelle, die das in Anhang X (Anhang X der Maschinen-Richtlinie) genannte umfassende Qualitätssicherungssystem genehmigt hat;
 
 - 7. gegebenenfalls die Fundstellen der angewandten harmonisierten Normen nach § 7 Abs. 2 (Artikel 7 Absatz 2 der Maschinen-Richtlinie);
 
