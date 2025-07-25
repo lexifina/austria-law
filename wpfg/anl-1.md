@@ -12,7 +12,7 @@
 
 - 5. Die Vergütungspolitik umfasst Maßnahmen zur Vermeidung von Interessenkonflikten, fördert ein verantwortungsvolles unternehmerisches Handeln, schärft das Risikobewusstsein und fördert ein umsichtiges Risikoverhalten.
 
-- 6. Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan der Wertpapierfirma genehmigt die allgemeinen Grundsätze der Vergütungspolitik, überprüft diese regelmäßig und ist für die Überwachung ihrer Umsetzung verantwortlich. Bei Wertpapierfirmen, bei denen gemäß § 23 ein Vergütungsausschuss eingerichtet ist, können diese Aufgaben vom Vergütungsausschuss wahrgenommen werden.
+- 6. Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan der Wertpapierfirma genehmigt die Vergütungspolitik, überprüft diese regelmäßig und ist für die Überwachung ihrer Umsetzung verantwortlich. Bei Wertpapierfirmen, bei denen gemäß § 23 ein Vergütungsausschuss eingerichtet ist, können diese Aufgaben vom Vergütungsausschuss wahrgenommen werden.
 
 - 7. Die Umsetzung der Vergütungspolitik wird im Rahmen einer zentralen und unabhängigen internen Überprüfung mindestens einmal jährlich geprüft.
 
@@ -40,13 +40,13 @@
 
 - 13. Bei erfolgsabhängiger Vergütung liegt dieser insgesamt eine Bewertung sowohl der Leistung des betreffenden Mitarbeiters und seiner Abteilung als auch des Gesamtergebnisses der Wertpapierfirma zugrunde, und bei der Bewertung der individuellen Leistung werden finanzielle wie auch nichtfinanzielle Kriterien berücksichtigt:
 
-  - a) Zur Gewährleistung, dass die Beurteilung auf die längerfristige Leistung abstellt und die tatsächliche Auszahlung erfolgsabhängiger Vergütungskomponenten über einen Zeitraum verteilt ist, der dem zugrundeliegenden Geschäftszyklus des Unternehmens Rechnung trägt, hat die Leistungsbeurteilung in einem mehrjährigen Rahmen zu erfolgen.
+  - a) Zur Gewährleistung, dass die Beurteilung auf die längerfristige Leistung abstellt und die tatsächliche Auszahlung erfolgsabhängiger Vergütungskomponenten über einen Zeitraum verteilt ist, der dem zugrundeliegenden Geschäftszyklus des Unternehmens und seinen Geschäftsrisiken Rechnung trägt, hat die Leistungsbeurteilung in einem mehrjährigen Rahmen zu erfolgen.
 
   - b) Die gesamte variable Vergütung schränkt die Fähigkeit der Wertpapierfirma zur Verbesserung ihrer Eigenmittelausstattung nicht ein.
 
   - c) Eine garantierte variable Vergütung steht nicht in Einklang mit solidem Risikomanagement oder dem Prinzip leistungsorientierter Vergütung und darf nicht Bestandteil künftiger Vergütungssysteme sein; ausnahmsweise kann eine garantierte variable Vergütung im Zusammenhang mit der Einstellung neuer Mitarbeiter gewährt werden, wenn sie auf das erste Jahr der Beschäftigung beschränkt ist und die Wertpapierfirma über eine solide und ausreichende Eigenmittelausstattung verfügt.
 
-- 14. Zahlungen im Zusammenhang mit der vorzeitigen Beendigung eines Vertrages spiegeln den langfristigen Erfolg wider und sind so gestaltet, dass sie Misserfolg nicht belohnen.
+- 14. Zahlungen im Zusammenhang mit der vorzeitigen Beendigung eines Arbeitsvertrags tragen der Leistung des Mitarbeiters im Zeitverlauf Rechnung und dürfen mangelnde Leistung oder Fehlverhalten nicht belohnen.
 
 - 15. Vergütungspakete im Zusammenhang mit Ausgleichs- oder Abfindungszahlungen aus Verträgen in früheren Beschäftigungsverhältnissen müssen mit den langfristigen Interessen der Wertpapierfirma in Einklang stehen.
 
@@ -64,7 +64,7 @@
 
   - d) unbaren Zahlungsinstrumenten, die die Instrumente der verwalteten Portfolios widerspiegeln.
 
-Die genannten Instrumente sind für angemessene Zeit einzubehalten, um die Anreize der Person nach den längerfristigen Interessen der Wertpapierfirma, ihrer Gläubiger und Kunden auszurichten.
+Die genannten Instrumente sind für angemessene Zeit einzubehalten, um die Anreize der Person nach den längerfristigen Interessen der Wertpapierfirma, ihrer Gläubiger und Kunden auszurichten. Die FMA kann Art und Ausgestaltung dieser Instrumente einschränken oder die Nutzung bestimmter Instrumente für die variable Vergütung untersagen.
 
 - 19. Abweichend von Z 18 kann die FMA einer Wertpapierfirma, die keine der in Z 18 genannten Instrumente begibt, bescheidmäßig bewilligen, dass die Wertpapierfirma alternative Regelungen in ihrer Vergütungspolitik festlegt und anwendet, wenn dadurch die Ziele erfüllt werden, die durch die grundsätzliche Vorgabe der in Z 18 genannten Instrumente für mindestens 50 vH der variablen Vergütung verfolgt werden.
 
