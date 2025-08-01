@@ -274,4 +274,4 @@ Anm. 2: Z 20 der Novelle BGBl. II Nr. 293/2023 lautet: „20. In der Beilage 4 w
 
 | Ersatzleistungsentgelt für die Ersatzausstellung bzw. Änderungsausstellung | € 10 |
 
-| Aufzahlungsentgelt | € 250“ |
+| Aufzahlungsentgelt | € 300 |
