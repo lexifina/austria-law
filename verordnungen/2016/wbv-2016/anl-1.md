@@ -64,9 +64,9 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img1is.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img2is.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40271464/hauptdokument.img1is.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40271464/hauptdokument.img2is.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img3is.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img4is.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img5is.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40271463/hauptdokument.img6is.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40271464/hauptdokument.img3is.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40271464/hauptdokument.img4is.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40271464/hauptdokument.img5is.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40271464/hauptdokument.img6is.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -382,7 +382,7 @@
 
 | Aufwendungen in Euro | Personalaufwand gemäß § 2 Z 6 lit. a, c, d, e und f Univ. Rech-nungsabschlussVO, BGBl. II Nr. 292/2003, in der jeweils geltenden Fassung [a) Löhne Gehälter, c) Aufwendungen für Abfertigungen, d) Aufwendungen für Altersversorgung, e) Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge, f) Sonstige Sozialaufwendungen] ohne Berücksichtigung der Rückstellungen, gegliedert wie folgt: – Personalaufwand für Beamtinnen und Beamte in Euro – Personalaufwand für das übrige Bundespersonal gemäß § 12 Abs. 3 UG in Euro |
 
-| Bundespersonal gemäß § 12 Abs. 3 UG | Bundespersonal, das am 31. Dezember 2003 an der Universiät tätig war, soweit es in diesem Zeitraum in einem Arbeitsverhältnis zur Universität oder in einem Bundesdienstverhältnis, in einem besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche/künstlerische Mitarbeiterin oder als wissenschaftlicher/künstlerischer Mitarbeiter, gegebenenfalls in Ausbildung (§ 132 UG), steht und unverändert weiterhin an der Universität tätig ist |
+| Bundespersonal gemäß § 12 Abs. 3 UG | Bundespersonal, das am 31. Dezember 2003 an der Universität tätig war, soweit es in diesem Zeitraum in einem Arbeitsverhältnis zur Universität oder in einem Bundesdienstverhältnis, in einem besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche/künstlerische Mitarbeiterin oder als wissenschaftlicher/künstlerischer Mitarbeiter, gegebenenfalls in Ausbildung (§ 132 UG), steht und unverändert weiterhin an der Universität tätig ist |
 
 | 1.2 | Erlöse aus Verwertungs-Spin-Offs sowie Lizenz-, Options- und Verkaufsverträgen in Euro [pro Universität] (nach Art der Erlöse) |
 
