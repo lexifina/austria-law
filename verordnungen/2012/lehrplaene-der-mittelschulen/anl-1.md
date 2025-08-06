@@ -664,8 +664,6 @@ In den differenzierten Pflichtgegenständen Deutsch, Mathematik und Lebende Frem
 
 Ein differenziertes Angebot an Aufgaben, die beiden Leistungsniveaus entsprechen, ist grundsätzlich vorzusehen, um die Durchlässigkeit im Schulwesen sicherzustellen. Die Lehrerinnen und Lehrer haben ihre Beurteilung in Bezug auf den Leistungsstand der Schülerinnen und Schüler regelmäßig durch genaue Beobachtung zu aktualisieren, die Differenzierungsmaßnahmen darauf abzustimmen und bei Bedarf eine Neuzuordnung zu einem der beiden Leistungsniveaus vorzunehmen. Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden. Der Wechsel zwischen den Leistungsniveaus „Standard“ und „Standard AHS“ kann während des Unterrichtsjahres, basierend auf der Beurteilung der unterrichtenden Lehrerin oder des unterrichtenden Lehrers, unverzüglich erfolgen (§ 31b Abs. 4 und 5 des Schulunterrichtsgesetzes). Pädagogische Maßnahmen sollen möglichst viele Schülerinnen und Schüler zum Bildungsziel des Leistungsniveaus „Standard AHS“ führen.
 
-Der Bund finanziert sechs zusätzliche Lehrpersonenwochenstunden je Mittelschulklasse, die zweckgewidmet für Individualisierungsmaßnahmen in den differenzierten Pflichtgegenständen (Deutsch, Mathematik und Lebende Fremdsprache) sowie bei Bedarf in den Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches im Sinne der Lehr- und Lerninhalte der Mittelschule zur Verfügung stehen.
-
 ### 5. Schularbeiten
 
 In jenen Unterrichtsgegenständen, für welche im achten Teil des Lehrplans Schularbeiten vorgesehen sind und keine näheren Festlegungen über Zahl und Dauer getroffen werden, beträgt der Zeitrahmen für deren Durchführung pro Schuljahr insgesamt je vier bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten vier bis sechs. Davon abweichend stehen in der Lebenden Fremdsprache für drei bis vier Schularbeiten drei bis vier Unterrichtseinheiten zur Verfügung.
@@ -2926,17 +2924,17 @@ Die Schülerinnen und Schüler können natürliche Zahlen sowie nichtnegative De
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung in einfachen Fällen (zB 0,6
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img1is.png
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img2is.png
 
     ; 1,25
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img3is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img4is.png
 
     ;
 
@@ -2952,15 +2950,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit natürlichen Zahlen
 
   - – Runden von Zahlen, Abschätzen von Rechenergebnissen, Ermitteln von Schranken (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img5is.png
 
     ist größer als
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img6is.png
 
     und kleiner als
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img7is.png
 
     );
 
@@ -3114,13 +3112,13 @@ Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen so
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung auch bei Zahlen mit einfacher periodischer Dezimaldarstellung (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img8is.png
 
     ;
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung und Prozentdarstellung (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img9is.png
 
     );
 
@@ -3138,15 +3136,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Deuten des Multiplizierens mit Bruchzahlen, zB als Teilen und nachfolgendes Vervielfachen bzw. als Vervielfachen und nachfolgendes Teilen, oder als Ermitteln eines relativen Anteils („Von-Deutung“ der Multiplikation: zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img10is.png
 
     von
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img11is.png
 
     von
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img12is.png
 
     );
 
@@ -3158,15 +3156,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken, allenfalls im Zusammenhang mit Variablen (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img13is.png
 
     wird doppelt so groß, wenn
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img14is.png
 
     gleich bleibt und
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img15is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img15is.png
 
     halbiert wird);
 
@@ -3176,19 +3174,19 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Deuten und Darstellen von Additionen und Subtraktionen der Form
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img16is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img16is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img17is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img17is.png
 
     mit
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img18is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img18is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img19is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img19is.png
 
     als Bewegungen auf der Zahlengeraden; Verwenden dieser Deutung, um entsprechende Rechenaufgaben zu lösen.
 
@@ -3198,11 +3196,11 @@ Die Schülerinnen und Schüler können mit Proportionalitäten und Prozenten arb
 
   - – Rechnen mit Prozenten in vielfältigen Situationen; Verwenden additiver und multiplikativer Berechnungen und Begründen der entsprechenden Zusammenhänge (zB Erhöhung um 20 %:
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img20is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img20is.png
 
     , oder Verringerung um 10 %:
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img21is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img21is.png
 
     );
 
@@ -3342,33 +3340,33 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
 
   - – kontextbezogenes Deuten von Termen und Formeln (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img22is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img22is.png
 
     deuten als Weg = Geschwindigkeit
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img23is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img23is.png
 
     Zeit, oder als Flächeninhalt eines Rechtecks = Länge
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img24is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img24is.png
 
     Breite);
 
   - – Beschreiben, wie sich die Änderung von Größen auf eine andere Größe in einer Formel auswirkt (zB Wie ändert sich A in
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img25is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img25is.png
 
     , wenn c verdoppelt und h verdreifacht wird? Wie ändert sich
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img26is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img26is.png
 
     in s = v ⋅ t, wenn
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img27is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img27is.png
 
     verdreifacht wird und
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img28is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img28is.png
 
     konstant bleibt?);
 
@@ -3378,33 +3376,33 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
 
   - – Beschreiben von Proportionalitäten mit Gleichungen und mithilfe von Verhältnissen (zB Beschreiben des direkt proportionalen Zusammenhangs zwischen einem Preis
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img29is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img29is.png
 
     und einer Warenmenge
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img30is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img30is.png
 
     durch
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img31is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img31is.png
 
     bzw.
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img32is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img32is.png
 
     bzw.
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img33is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img33is.png
 
     );
 
   - – Umformen von Proportionen, insbesondere durch Anwenden von
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img34is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img34is.png
 
     (für
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img35is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img35is.png
 
     ).
 
@@ -3416,27 +3414,27 @@ Die Schülerinnen und Schüler können Terme umformen, auch unter Anwendung der 
 
   - – Umformen von Termen zB durch Ausmultiplizieren, Zusammenfassen, Herausheben, Kürzen (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img36is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img36is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img37is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img37is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img38is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img38is.png
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img39is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img39is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img40is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img40is.png
 
     );
 
   - – Herleiten, grafisches Veranschaulichen und Anwenden der drei binomischen Formeln; allenfalls Herleiten weiterer Rechenregeln (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img41is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img41is.png
 
     …).
 
@@ -3452,7 +3450,7 @@ Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichu
 
   - – Umformen einfacher Formeln (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img42is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img42is.png
 
     ), insbesondere auch bei Flächeninhaltsformeln von Dreiecken und besonderen Vierecken.
 
@@ -3464,11 +3462,11 @@ Die Schülerinnen und Schüler können Wachstums- und Abnahmeprozesse modelliere
 
   - – vertiefendes Bearbeiten von Aufgaben zur Prozentrechnung in ein- und mehrstufigen Situationen, insbesondere unter Verwendung von Änderungsfaktoren (zB Erhöhen von
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img43is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img43is.png
 
     um 20 % und Verringern des neuen Wertes um 5 % ergibt
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img44is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img44is.png
 
     );
 
@@ -3492,15 +3490,15 @@ Die Schülerinnen und Schüler können Figuren zentrisch vergrößern bzw. verkl
 
   - – zentrisches Vergrößern bzw. Verkleinern von Figuren mit einem positiven Faktor
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img45is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img45is.png
 
     ; Erkennen, dass einander entsprechende Winkel gleich groß sind, dass alle neuen Strecken
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img46is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img46is.png
 
     -mal so lang wie die ursprünglichen Strecken sind und dass der neue Flächeninhalt
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img47is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img47is.png
 
     -mal so groß wie der ursprüngliche Flächeninhalt ist;
 
@@ -3578,7 +3576,7 @@ Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und n
 
   - – Wissen und allenfalls Begründen, dass es Zahlen gibt, die nicht rational sind, zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img48is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img48is.png
 
     ;
 
@@ -3588,25 +3586,25 @@ Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und n
 
   - – Kennen und Anwenden der Regeln
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img49is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img49is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img50is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img50is.png
 
     ; Begründen, dass im Allgemeinen
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img51is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img51is.png
 
     ist;
 
   - – Durchführen von Rechenoperationen mit reellen Zahlen; Kennen der Problematik des Rechnens mit Näherungswerten (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img52is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img52is.png
 
     , aber
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img53is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img53is.png
 
     ).
 
@@ -3630,11 +3628,11 @@ Die Schülerinnen und Schüler können unterschiedliche Darstellungsformen funkt
 
   - – Kennen verschiedener Darstellungsformen einfacher reeller Funktionen: verbale Beschreibung, Funktionsterm bzw. Funktionsgleichung (zB
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img54is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img54is.png
 
     ,
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img55is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img55is.png
 
     ), Wertetabelle, Funktionsgraph; Wechseln der Darstellungsform in einfachen Fällen;
 
@@ -3644,31 +3642,31 @@ Die Schülerinnen und Schüler können mit linearen Funktionen arbeiten.
 
   - – Kennen der Eigenschaften einer linearen Funktion
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img56is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img56is.png
 
     mit
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img57is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img57is.png
 
     ;
 
   - – Wechseln zwischen Funktionsgleichung und Funktionsgraph, auch mithilfe von Steigungsdreiecken unter Verwendung der Parameter
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img58is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img58is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img59is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img59is.png
 
     ;
 
   - – Deuten der Parameter
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img60is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img60is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img61is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img61is.png
 
     , auch in Sachsituationen;
 
@@ -3702,11 +3700,11 @@ Die Schülerinnen und Schüler können Umfang und Flächeninhalt von Kreisen und
 
   - – Wissen, dass bei jedem Kreis das Verhältnis von Umfang zu Durchmesser die gleiche Zahl
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img62is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img62is.png
 
     ergibt; experimentelles Ermitteln von Näherungswerten für
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img63is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img63is.png
 
     ;
 
@@ -4688,7 +4686,7 @@ Anwendungsbereiche
 
   - – Je-desto-Zusammenhang zwischen der Änderung einer Geschwindigkeit und einer Einwirkung von außen (qualitativer Zugang zur newtonschen Bewegungsgleichung in der Form
 
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img64is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img64is.png
 
     ;
 
