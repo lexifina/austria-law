@@ -4,7 +4,7 @@
 
 Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e haben im Datenverbund der Universitäten und Hochschulen folgende studierenden-, studien- und studienbeitragsbezogene Daten zu verarbeiten:
 
-- 1. Universitäten und Pädagogische Hochschulen bzw. Fachhochschulen und Fachhochschul-Studiengänge, die an einem gemeinsam eingerichteten Studium beteiligt sind oder bei denen die Vollintegration in den Datenverbund der Universitäten und Hochschulen abgeschlossen und die technischen Voraussetzungen gegeben sind:
+- 1. Universitäten, Pädagogische Hochschulen und Fachhochschulen, die an einem gemeinsam eingerichteten Studium beteiligt sind oder bei denen die Vollintegration in den Datenverbund der Universitäten und Hochschulen abgeschlossen und die technischen Voraussetzungen gegeben sind:
 
   - 1.1. Einordnungsdaten:
 
@@ -18,7 +18,7 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
 
     - a) Matrikelnummer und allfällige weitere bildungseinrichtungsspezifische Personenkennzeichen und
 
-    - b) Sozialversicherungsnummer (§ 24 Abs. 4)/ Ersatzkennzeichen, bPK-BF/ Ersatzkennzeichen und bPK-AS in verschlüsselter Form,
+    - b) bPKBF / Ersatzkennzeichen und bPKAS in verschlüsselter Form sowie allenfalls die für die Erfüllung gesetzlicher Verpflichtungen erforderlichen bPK anderer Bereiche in verschlüsselter Form gemäß § 9 EGovG,
 
     - c) Namen (Vor- und Familiennamen),
 
@@ -30,9 +30,11 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
 
     - g) Geschlecht,
 
-    - h) Anschrift am Heimatort und Zustelladresse und
+    - h) Anschrift am Heimatort und Zustelladresse;
 
-    - i) E-Mail-Adresse;
+    - i) EMail-Adresse und
+
+    - j) Lichtbild;
 
   - 1.3. Studienbeitragsdaten:
 
@@ -68,15 +70,15 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
 
     - a) Kennzeichnung des Studiums,
 
-    - b) Semesterzahl Fach-1,
+    - b) Semesterzahl Fach1,
 
-    - c) Semesterzahl Fach-2,
+    - c) Semesterzahl Fach2,
 
     - d) Semesterstunden abgelegter Prüfungen,
 
     - e) Semesterstunden positiv beurteilter Prüfungen,
 
-    - f) erlangte ECTS-Anrechnungspunkte und
+    - f) erlangte ECTSAnrechnungspunkte und
 
     - g) Art und Datum von erfolgreich abgelegten Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums oder eines Studienganges gemäß § 35 Z 1 HG, BGBl. I Nr. 30/2006 idF BGBl. I Nr. 73/2011, abschließen;
 
@@ -102,9 +104,9 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
 
     - a) Matrikelnummer und allfällige weitere bildungseinrichtungsspezifische Personenkennzeichen,
 
-    - b) Sozialversicherungsnummer (§ 24 Abs. 4)/ Ersatzkennzeichen, bPK-BF/ Ersatzkennzeichen,
+    - b) bPKBF / Ersatzkennzeichen,
 
-    - c) bPK-AS in verschlüsselter Form,
+    - c) bPKAS in verschlüsselter Form,
 
     - d) Namen (Vor- und Familiennamen),
 
@@ -118,7 +120,7 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
 
     - i) Anschrift am Heimatort und Zustelladresse und
 
-    - j) E-Mail-Adresse;
+    - j) EMail-Adresse;
 
 - 3. Privathochschulen und Privatuniversitäten, die an einem gemeinsam eingerichteten Studium beteiligt sind:
 
@@ -130,7 +132,7 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
 
     - c) Beträge und Valutadatum der allfälligen Nachforderung,
 
-    - d) Bezahlungsstatus und Ist-Betrag,
+    - d) Bezahlungsstatus und IstBetrag,
 
     - e) letztes Buchungsdatum und
 
@@ -160,6 +162,6 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
 
     - c) Semesterstunden positiv beurteilter Prüfungen,
 
-    - d) erlangte ECTS-Anrechnungspunkte und
+    - d) erlangte ECTSAnrechnungspunkte und
 
     - e) Art und Datum von erfolgreich abgelegten Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums abschließen.

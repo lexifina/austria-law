@@ -2,7 +2,7 @@
 
 ### Verarbeitung von Daten der Gesamtevidenzen der Studierenden:
 
-Die Universitäten, Pädagogischen Hochschulen, Fachhochschulen und Fachhochschul-Studiengänge haben laufend aus dem Datenverbund der Universitäten und Hochschulen folgende studierenden-, studien-, studienbeitrags- und studienerfolgsbezogene Daten an die zuständige Bundesministerin oder den zuständigen Bundesminister für die Gesamtevidenzen der Studierenden zu übermitteln:
+Die Universitäten, Pädagogischen Hochschulen und Fachhochschulen haben laufend aus dem Datenverbund der Universitäten und Hochschulen folgende studierenden-, studien-, studienbeitrags- und studienerfolgsbezogene Daten an die jeweils zuständige Bundesministerin oder den jeweils zuständigen Bundesminister für die Gesamtevidenzen der Studierenden zu übermitteln:
 
 - 1.1. Einordnungsdaten:
 
@@ -16,7 +16,7 @@ Die Universitäten, Pädagogischen Hochschulen, Fachhochschulen und Fachhochschu
 
   - a) Matrikelnummer und allfällige weitere bildungseinrichtungsspezifische Personenkennzeichen,
 
-  - b) bPK-BF/Ersatzkennzeichen,
+  - b) bPKBF /Ersatzkennzeichen,
 
   - c) Geburtsdatum,
 
@@ -50,15 +50,15 @@ Die Universitäten, Pädagogischen Hochschulen, Fachhochschulen und Fachhochschu
 
   - a) Kennzeichnung des Studiums,
 
-  - b) Semesterzahl Fach-1,
+  - b) Semesterzahl Fach1,
 
-  - c) Semesterzahl Fach-2,
+  - c) Semesterzahl Fach2,
 
   - d) Semesterstunden abgelegter Prüfungen,
 
   - e) Semesterstunden positiv beurteilter Prüfungen,
 
-  - f) erlangte ECTS-Anrechnungspunkte und
+  - f) erlangte ECTSAnrechnungspunkte und
 
   - g) Art und Datum von erfolgreich abgelegten Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums oder eines Studienganges gemäß § 35 Z 1 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006 idF BGBl. I Nr. 73/2011, abschließen;
 
