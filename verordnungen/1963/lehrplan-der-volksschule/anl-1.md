@@ -904,6 +904,8 @@ Weitere schulautonome Gestaltungen der Stundentafel sind nicht möglich.
 
 | Lebende Fremdsprache | (1)–2 | (1)–2 | (1)–2 | (1)–2 |
 
+| Österreichische Gebärdensprache | 1-2 | 1-2 | 1-2 | 1-2 |
+
 | Interessens- und Begabungsförderung | (1)–2 | (1)–2 | (1)–2 | (1)–2 |
 
 | Erstsprachenunterricht | 2–6 | 2–6 | 2–6 | 2–6 |
@@ -924,13 +926,15 @@ Weitere schulautonome Gestaltungen der Stundentafel sind nicht möglich.
 
 | Lebende Fremdsprache | – | – | 1 | 1 |
 
+| Österreichische Gebärdensprache | – | – | – | 1 |
+
 | Interessen- und Begabungsförderung | 2 | 2 | 2 | 2 |
 
 | Erstsprachenunterricht | 2–6 | 2–6 | 2–6 | 2–6 |
 
 1 Im Sinne einer flexiblen Organisation können die unverbindlichen Übungen bei schulautonomen Lehrplanbestimmungen geblockt oder im gleichen Wochenstundenausmaß während des ganzen Unterrichtsjahres geführt werden. „(1)“ bedeutet, dass eine unverbindliche Übung auch mit weniger als einer ganzen Wochenstunde geführt werden kann.
 
-### c) Stundentafeln der Deutschförderklassen
+### c) Stundentafeln der Deutschförderklassen einschließlich der Orientierungsklasse
 
 1. Stundentafel der Vorschulstufe
 
@@ -969,6 +973,20 @@ _______________________________
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der 1. bis 4. Schulstufe.
+
+3. Stundentafel für den Orientierungsunterricht in der Deutschförderklasse (Orientierungsklasse)1
+
+| Verbindliche Übung (Vorschulstufe) bzw. Pflichtgegenstand (1. bis 4. Schulstufe) | Wochenstunden pro Semester |
+
+| Orientierungsunterricht | x2 |
+
+| Gesamtwochenstundenzahl | x3 |
+
+1 Diese Stundentafel findet nur Anwendung, wenn eine Orientierungsklasse gesondert geführt wird; andernfalls gelten die Lehrplanbestimmungen für Deutschförderklassen (einschließlich der Stundentafeln), wobei an die Stelle von „Deutsch in der Deutschförderklasse“ „Orientierungsunterricht“ tritt.
+
+2 Die Anzahl der Wochenstunden des Orientierungsunterrichts entspricht der Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der Vorschulstufe (Abschnitt a) bzw. jener der jeweiligen Schulstufe gemäß der Stundentafel der 1. bis 4. Schulstufe (Abschnitt b).
 
 ## SIEBENTER TEIL
 
@@ -5874,6 +5892,10 @@ Die Inhalte entsprechen dem Pflichtgegenstand, mit Schwerpunktsetzungen gemäß 
 
 Die unverbindliche Übung ermöglicht entweder eine Schwerpunktsetzung der verbindlichen Übung bzw. des Pflichtgegenstands Lebende Fremdsprache oder die Einführung einer weiteren lebenden Fremdsprache. Dabei findet der Lehrplan für die verbindliche Übung bzw. den Pflichtgegenstand Lebende Fremdsprache sinngemäß Anwendung.
 
+## ÖSTERREICHISCHE GEBÄRDENSPRACHE
+
+Die unverbindliche Übung ermöglicht Schülerinnen und Schülern, die Gebärdensprache zu erlernen. Die die Österreichische Gebärdensprache betreffenden Inhalte in Anlage 5 (Lehrplanzusatz Förderbereich Hören und Kommunikation) der Verordnung über die Lehrpläne der Sonderschulen, BGBl. II Nr. 280/2024, finden Anwendung.
+
 ## INTERESSENS- UND BEGABUNGSFÖRDERUNG
 
 ### Bildungs- und Lehraufgabe:
@@ -6282,6 +6304,10 @@ Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befä
 
 Für die weiteren verbindlichen Übungen ist der jeweilige Lehrstoff des Sechsten Teils anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
+### ORIENTIERUNGSUNTERRICHT IN DER DEUTSCHFÖRDERKLASSE (ORIENTIERUNGSKLASSE)
+
+Wie Abschnitt B (Grundschule), Unterabschnitt Orientierungsunterricht in der Deutschförderklasse (Orientierungsklasse).
+
 ## B. GRUNDSCHULE
 
 ## DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
@@ -6617,3 +6643,115 @@ Für die übrigen Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 ## Freigegenstände und unverbindliche Übungen
 
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie im neunten Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### ORIENTIERUNGSUNTERRICHT IN DER DEUTSCHFÖRDERKLASSE (ORIENTIERUNGSKLASSE)
+
+### Bildungs- und Lehraufgabe:
+
+Der Orientierungsunterricht bereitet zugewanderte, quereinsteigende Kinder und Jugendliche im schulpflichtigen Alter ohne institutionelle (vor-)schulische Erfahrung auf den Einstieg in das Schulsystem vor. Sie schafft einen geeigneten Lernraum für Ankommen, Orientierung und soziale sowie sprachliche Lernprozesse im Kontext Schule. In einer wertschätzenden und respektvollen Lernatmosphäre bietet der Orientierungsunterricht erste Gelegenheit, sich mit schulischen Gegebenheiten, Regeln des Miteinanders, Abläufen im Schulalltag vertraut zu machen sowie zielgerichtet Basiskompetenzen und Vorläuferfertigkeiten für den Alphabetisierungsprozess (präliterale Bildung) aufzubauen und Gelerntes zu erproben. Eine besondere Rolle haben dabei die Lehrpersonen des Erstsprachenunterrichts, um die Einbeziehung der Erstsprachkompetenzen der Kinder für die Gestaltung von Lernprozessen zu gewährleisten. Der Lehrplan beschreibt anzustrebende Basiskompetenzen, die als Grundlage für den weiteren Aufbau von Zielkompetenzen laut Lehrplan Deutsch in der Deutschförderklasse zu sehen sind. Er bildet dabei einen Rahmen, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, um Lernende ausgehend von den individuellen Lernausgangslagen zu fördern.
+
+### Didaktische Grundsätze:
+
+Im Orientierungsunterricht achtet die Lehrperson als Wissensvermittlerin bzw. Wissensvermittler, Sprachlernberaterin bzw. Sprachlernberater und Brückenbauerin bzw. Brückenbauer darauf, an die Sprach-, Bildungs- und Lernerfahrung der Schülerinnen und Schüler im Unterricht anzuknüpfen und spezifische Lerngelegenheiten für deren Weiterentwicklung zu schaffen. Dabei werden relevante Lernvoraussetzungen für den Schriftspracherwerb (Umgang mit Bildern, Symbolen und Zeichen, Interesse an Schrift, Buchstabenkenntnisse, Erproben von Schreibutensilien und Schreibhandlungen) gezielt gefördert. Der Unterricht fokussiert auf die Entwicklung der mündlichen Kompetenzen (Wortschatz, Hören, Hörverstehen, Sprechen) und der phonologischen Bewusstheit (zB Laute oder Reime erkennen) als Grundlage für den Schriftspracherwerb. Die Lehrperson setzt dazu methodische Verfahren zur Schulung des Hörverstehens, die ohne Schrift auskommen, ein. Sie fördert die phonologische Bewusstheit der Schülerinnen und Schüler gezielt, indem sie eine Vielfalt von Übungstypen zur akustischen Gliederung in Laute und in Betonungsmuster einsetzt. Sie achtet auf grundlegende grob- und feinmotorische Fähigkeiten und fördert sie bei Bedarf.
+
+Ausgehend von einem Basiswissen über die Erstsprachen der Schülerinnen und Schüler wird der Bezug zu der/den jeweiligen Erst- bzw. Familiensprache/n hergestellt. Ihr gesamtes sprachliches Repertoire wird für den Erwerb der neuen Sprache Deutsch genutzt. Sprachliche und kulturelle Gemeinsamkeiten und Unterschiede sind positiv besetzt und werden als Lernanlass gesehen.
+
+Die Lehrperson nutzt das gesamte Unterrichtsgeschehen als Gestaltungsmöglichkeit für sprachförderliche Lernsituationen, indem sie ästhetisch-kreative und motorische Lernwege einbindet und sie verbal und nonverbal versprachlicht. Je nach Voraussetzung führt sie die Lernenden an die Nutzung digitaler Tools für das Lernen der Zielsprache heran.
+
+Häufige Wiederholungen, feste Abläufe und Rituale tragen dazu bei, Vertrauen aufzubauen und Sicherheit zu geben und dabei Regeln (Pünktlichkeit, Ordnung, Verhalten im Unterricht etc.) im Schulalltag kennenzulernen und einzuhalten. Die Lehrperson gibt den Schülerinnen und Schülern ausreichend Zeit und schafft Lerngelegenheiten, Gemeinschaft kennenzulernen und mitzugestalten sowie Zugehörigkeit aufzubauen. Relevante Werte für das Zusammenleben in einer demokratischen Gesellschaft, zB Respekt, Gleichwertigkeit, Toleranz, Partizipation, Gemeinschaft, Verantwortung und Selbstbestimmung, werden altersgerecht vermittelt und von den Schülerinnen und Schülern im Schulalltag implizit und explizit erfahren, erlebt und erlernt. Dabei kommt der Heranführung an die österreichischen Grundwerte, Traditionen und Kultur (einschließlich der Alltagskultur) und der Auswahl der Unterrichtsbeispiele (Bilder, Bildgeschichten aus dem österreichischen Alltag bzw. mit österreichischen Traditionen) durch die Lehrpersonen eine besondere Rolle zu.
+
+Lernorte außerhalb des Klassenzimmers bieten besonders wirkungsvolle Impulse in der Phase des Ankommens und der Orientierung.
+
+Alle beteiligten Lehrpersonen fungieren als Handlungs- und Sprachvorbilder. Die Teamarbeit mit Unterstützung der Schulleitung ist dabei von großer Bedeutung. Gute Kooperationen und Absprachen mit den Eltern bzw. Erziehungsberechtigten der Lernenden sowie weiteren Betreuungspersonen sind Voraussetzung für eine gelingende Begleitung im Orientierungsunterricht.
+
+### Kompetenzbeschreibungen:
+
+Die folgenden Kompetenzbeschreibungen benennen Zielkompetenzen, die Schülerinnen und Schüler im Rahmen des Orientierungsunterrichts schrittweise entwickeln, ausgehend von ihrem individuellen Sprach- und Lernstand.
+
+### VORLÄUFERFERTIGKEITEN FÜR SPRACHE UND SCHRIFT
+
+### Phonologische Bewusstheit und Schrift (Präliterale Kompetenz)
+
+Die Schülerinnen und Schüler können
+
+- – ansatzweise stimmliche (Lautstärke, Betonung, Pause, Sprechtempo) und körpersprachliche (Mimik, Gestik) Mittel der Kommunikation in der Unterrichtssprache Deutsch anwenden;
+
+- – Laute erkennen und nachahmen;
+
+- – Laute und Buchstaben als kleinste bedeutungsunterscheidende Elemente (Haus/Maus, Hase/Hose) erkennen;
+
+- – die Bedeutung von Symbolen (Piktogramme und einfache Wortbilder, Formelemente wie Kreis, Quadrat, Dreieck, Strich) in Alltag und Schule erkennen und deuten;
+
+- – erste Buchstaben und Zahlen wiedererkennen und nachbilden;
+
+- – erste grafomotorische und feinmotorische Tätigkeiten im Umgang mit Schulmaterialien (zB Schere, Kleber, Spitzer, Pinsel, Stifte mit unterschiedlicher Stärke) ausführen;
+
+- – sich auf Schreibflächen (Blatt, Heft, Buch) orientieren.
+
+### Mündliche Sprachhandlungskompetenz
+
+Hörverstehen und Hör-/Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache alltags- und unterrichtstypische Sprachhandlungen (Fragen, Arbeitsanweisungen, Aufforderungen) verstehen.
+
+Sprechen/Mündliches Sprachhandeln
+
+Die Schülerinnen und Schüler können
+
+- – auf Sprachhandlungen anderer reagieren und selbst sprachliche Kontakte in vertrauten Situationen herstellen;
+
+- – in kurzen, zielorientierten Alltagsgesprächen erlernte Wendungen und Ausdrücke (Chunks) anwenden;
+
+- – im Fall von Nichtverstehen Strategien wie zB Nachfragen, Bitten um sprachliche Hilfe oder Klärung anwenden und auch ihre Erstsprache oder weitere Sprachen als Brückensprache(n) nutzen.
+
+### Linguistische Kompetenzen (Wortschatz/Chunks, Strukturen, Aussprache)
+
+Die Schülerinnen und Schüler können
+
+- – in Alltagssituationen und im Unterricht einige wenige wichtige memorierte Wendungen (Chunks) einsetzen;
+
+- – Fragen und Antworten formulieren;
+
+- – aktiv nach Bezeichnungen und Bedeutungen fragen;
+
+- – die meisten Laute und Lautgruppen annähernd korrekt nachsprechen;
+
+- – unterschiedliche Sprechabsichten wie Aussage, Frage oder Aufforderung durch den richtigen Einsatz der Prosodie deutlich machen.
+
+### GESELLSCHAFT UND KULTUR
+
+### Werteverständnis und interkulturelle Kompetenz
+
+Die Schülerinnen und Schüler können
+
+- – kulturelle und sprachliche Gemeinsamkeiten und Unterschiede wahrnehmen;
+
+- – Diversität, religiöse Pluralität und Religionsfreiheit als gesellschaftliche und schulische Normalität wahrnehmen;
+
+- – mit unterschiedlichen Lebensentwürfen respektvoll umgehen;
+
+- – eine wertschätzende Grundhaltung einnehmen (als Grundlage für Zivilcourage und eine konstruktive Konfliktkultur ohne kulturelle Zuschreibungen);
+
+- – die Grundlagen eines demokratischen Systems auf Basis der Klassengemeinschaft erkennen;
+
+- – die Gleichstellung und Gleichberechtigung der Geschlechter als demokratischen Grundwert begreifen;
+
+- – mit religiöser Pluralität umgehen und Religionsfreiheit als Menschenrecht begreifen.
+
+### Selbstkompetenz und soziale Kompetenz
+
+Die Schülerinnen und Schüler können
+
+- – sich im Schulleben räumlich und zeitlich orientieren (Schulhaus, Klassenzimmer, Umgebung);
+
+- – Verantwortung für eigene Unterrichtsmaterialien und das Lernen übernehmen;
+
+- – basale Gesprächsregeln beachten (zB anderen aufmerksam zuhören, andere aussprechen lassen, Blickkontakt aufnehmen bzw. erwidern, Redebedarf anzeigen, je nach Situation leise oder laut sprechen);
+
+- – sich in unterschiedlichen Arbeitsformen (Einzel-, Team-, und Gruppenarbeit) am Unterricht beteiligen und dabei Spiel- und Gruppenregeln einhalten;
+
+- – Kontakt zu ihren Bezugspersonen aufnehmen und Bedürfnisse ausdrücken;
+
+- – soziale Rollen wahrnehmen und Regeln des Miteinanders im Schulkontext einhalten.
