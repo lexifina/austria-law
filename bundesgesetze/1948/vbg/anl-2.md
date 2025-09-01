@@ -2,31 +2,15 @@
 
 (1) Das Lehramtsstudium im Bereich der Allgemeinbildung hat einen Arbeitsaufwand von zumindest 300 ECTS-Anrechnungspunkte zu umfassen. Davon abweichend hat das Lehramtsstudium im Bereich der Berufsbildung in den dafür festgelegten Einsatzbereichen zumindest 240 ECTS-Anrechnungspunkte zu umfassen.
 
-(2) Im Rahmen des Lehramtsstudiums nach Abs. 1 hat die Entwicklung professionsorientierter Kompetenzen wie allgemeine pädagogische Kompetenzen, fachliche und didaktische Kompetenzen, Diversitäts- und Genderkompetenzen, soziale Kompetenzen und Professionsverständnis zu erfolgen. Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse in den in Abs. 3 bis 5 angeführten Studienbereichen zu erwerben.
+(2) Im Rahmen des Lehramtsstudiums nach Abs. 1 hat die Entwicklung professionsorientierter Kompetenzen wie allgemeine pädagogische und bildungswissenschaftliche Kompetenzen, fachliche und didaktische Kompetenzen, Diversitäts- und Genderkompetenzen, soziale Kompetenzen und Professionsverständnis zu erfolgen. Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse in den in Abs. 3 bis 5 angeführten Studienbereichen zu erwerben.
 
-(3) Für den Einsatz an Volksschulen ein Bachelor- und Masterstudium zur Erlangung eines Lehramtes im Bereich der Primarstufe im Gesamtausmaß von zumindest 300 ECTS-Anrechnungspunkten:
+(3) Für den Einsatz an Volksschulen sind im Rahmen des Bachelor- und Masterstudiums für das Lehramt im Bereich der Primarstufe die in Z 1 der Anlage zu § 30a Abs. 1 Z 4 des Hochschul-Qualitätssicherungsgesetzes – HS-QSG, BGBl. I Nr. 74/2011, dargestellten Inhalte zu erbringen. Auf Lehramtsstudien, die aufgrund der Rechtslage gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, abgeschlossen wurden, ist Abs. 3 der Anlage 2 zu § 38 in der bis zum 31. August 2025 geltenden Fassung weiterhin anzuwenden.
 
-- 1. allgemeine bildungswissenschaftliche Grundlagen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten,
+(4) Für den Einsatz in allgemeinbildenden Unterrichtsgegenständen an allen Schulen der Sekundarstufe sind im Rahmen des Bachelor- und Masterstudiums für das Lehramt im Bereich der Sekundarstufe (Allgemeinbildung) die in Z 2 der Anlage zu § 30a Abs. 1 Z 4 HS-QSG dargestellten Inhalte zu erbringen. Auf Lehramtsstudien, die aufgrund der Rechtslage gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, abgeschlossen wurden, ist Abs. 4 der Anlage 2 zu § 38 in der bis zum 31. August 2025 geltenden Fassung weiterhin anzuwenden.
 
-- 2. Elementar- und Primarstufenpädagogik und – didaktik mit Schwerpunkt im jeweiligen Altersbereich (Elementar- oder Primarstufe) im Ausmaß von 120 bis 130 ECTS-Anrechnungspunkten, wobei der Anteil der Fachdidaktik zumindest 20 % zu umfassen hat,
+(4a) Bei einem Wechsel der Hochschule oder der Universität während eines Studiums können die in Abs. 3 oder Abs. 4 jeweils in Verbindung mit der Anlage zu § 30a Abs. 1 Z 4 HS-QSG festgelegten ECTS-Anrechnungspunkte um bis zu 10 ECTS-Anrechnungspunkte unterschritten werden. Das Gesamtausmaß der für die Absolvierung des Lehramtsstudiums vorgesehenen ECTS-Anrechnungspunkte ändert sich dadurch nicht.
 
-- 3. Schwerpunkt (z. B. in einem fachlichen Bildungsbereich oder einem pädagogischen Schwerpunkt) im Ausmaß von 60 bis 80 ECTS-Anrechnungspunkten sowie
-
-- 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
-
-(4) Für den Einsatz in allgemeinbildenden Unterrichtsgegenständen an allen Schulen der Sekundarsstufe ein Bachelor- und Masterstudium zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung) im Gesamtausmaß von zumindest 330 ECTS-Anrechnungspunkten:
-
-- 1. allgemeine bildungswissenschaftliche Grundlagen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten,
-
-- 2. pro Unterrichtsgegenstand im Ausmaß von 95 bis 115 ECTS-Anrechnungspunkten für unterrichtsgegenstandsbezogene Fachwissenschaften und Fachdidaktik bzw. für mehr als zwei sich gegenseitig inhaltlich überschneidende Unterrichtsgegenstände (kohärentes Fächerbündel) im Ausmaß von 190 bis 230 ECTS-Anrechnungspunkten, wobei der Anteil der Fachdidaktik vom Gesamtausmaß der unterrichtsgegenstandsbezogenen Fachwissenschaften und Fachdidaktik zumindest 20 % zu umfassen hat, oder
-
-- 3. statt des zweiten Unterrichtsgegenstandes eine pädagogische Spezialisierung im Umfang von 95 bis 115 ECTS-Anrechnungspunkte sowie
-
-- 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
-
-(4a) Bei einem Wechsel der Hochschule oder der Universität während eines Studiums können die in Abs. 3 Z 1 bis 4 oder Abs. 4 Z 1 bis 4 festgelegten ECTS-Anrechnungspunkte um bis zu 10 ECTS-Anrechnungspunkte unterschritten werden. Das Gesamtausmaß der für die Absolvierung des Lehramtsstudiums vorgesehenen ECTS-Anrechnungspunkte ändert sich dadurch nicht.
-
-(5) Im Rahmen der allgemeinen bildungswissenschaftlichen Grundlagen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind nachweislich angemessene Kenntnisse über jedenfalls folgende Wissensgebiete zu erwerben:
+(5) Im Rahmen der allgemeinen bildungswissenschaftlichen Grundlagen sind nachweislich angemessene Kenntnisse über jedenfalls folgende Wissensgebiete zu erwerben:
 
 - 1. Erziehungs- und bildungswissenschaftliche Grundlagen,
 
