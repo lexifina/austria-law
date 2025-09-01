@@ -6,9 +6,7 @@
 
 ## ALLGEMEINES BILDUNGSZIEL
 
-Wie Anlage A.
-
-Darüber hinaus führt das Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertieftem Verständnis der wesentlichen geistigen Grundlagen der Bewegungserziehung und der Phänomene des Sports.
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der sportlichen Ausbildung.
 
 ## ZWEITER TEIL
 
@@ -20,7 +18,7 @@ Wie Anlage A.
 
 ## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Wie Anlage A.
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der sportlichen Ausbildung.
 
 ## VIERTER TEIL
 
@@ -38,13 +36,77 @@ Wie Anlage A.
 
 ## STUNDENTAFELN
 
-### a) PFLICHTGEGENSTÄNDE
+### (Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+
+## a) PFLICHTGEGENSTÄNDE
+
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrver-pflichtungsgruppe2) |
+
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
+
+| Deutsch | mindestens 124) | (I) |
+
+| Erste lebende Fremdsprache | mindestens 114) | (I) |
+
+| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+
+| Geschichte und Politische Bildung | mindestens 6 | III |
+
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
+
+| Mathematik | mindestens 124) | (II) |
+
+| Biologie und Umweltbildung | mindestens 6 | III |
+
+| Chemie | mindestens 4 | (III) |
+
+| Physik | mindestens 5 | (III) |
+
+| Psychologie und Philosophie | mindestens 4 | III |
+
+| Informatik | mindestens 2 | II |
+
+| Musik | mindestens 2 | (IVa) |
+
+| Kunst und Gestaltung | mindestens 2 | (IVa) |
+
+| alternativ Musik oder Kunst und Gestaltung | mindestens 1 | (IVa) |
+
+| Bewegung und Sport | mindestens 20 | (IVa) |
+
+| Sportkunde | mindestens 6 | III5) |
+
+| Summe der Pflichtgegenstände – Kernbereich | 117 |
+
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
+
+| Schulautonom6) | 3-15 |
+
+| Summe autonomer Bereich | höchstens 19 |
+
+| Gesamtwochenstundenzahl | 130-136 |
+
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafeln (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen nicht im Lehrplan vorgesehene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren, sowie nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
+
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+4 Mindestens zwei Wochenstunden pro Klasse.
+
+5 In der 7. und 8. Klasse jedoch II.
+
+6 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
+
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrver-pflichtungs-gruppe |
 
-| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Ober-stufe |
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion/Ethik 1) | 2 | 2 | 2 | 2 | 8 | (III)/III |
+| Religion/Ethik1) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
 
@@ -54,7 +116,7 @@ Wie Anlage A.
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
-| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
+| Geographie und wirtschaftliche Bildung | 1 | 2 | 2 | 2 | 7 | (III) |
 
 | Mathematik | 4 | 3 | 3 | 3 | 13 | (II) |
 
@@ -68,43 +130,35 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik 2) | /Dokumente/Bundesnormen/NOR40250532/hauptdokument.img1is.jpg | 2 3) | 2 3) | – | – | 4 | (IVa) |
+| Musik | 2 | /Dokumente/Bundesnormen/NOR40264310/hauptdokument.img1is.jpg | 12) | – | – | 2 | /Dokumente/Bundesnormen/NOR40264310/hauptdokument.img2is.jpg | +1 | (IVa) |
 
-| Kunst und Gestaltung 2 |
+| Kunst und Gestaltung | 2 | 2 |
 
-| Bewegung und Sport | 7 | 7 | 7 | 5 | 26 | (IVa) |
+| Bewegung und Sport3) | 7 | 7 | 6 | 4 | 24 | (IVa) |
 
-| Sportkunde 2) | 1 | 1 | 2 | 2 | 6 | III |
+| Sportkunde3) | 1 | 1 | 2 | 2 | 6 | III4) |
 
-| Summe der Pflichtgegenstände | 34 | 30 | 33 | 33 | 130 |
-
-| /Dokumente/Bundesnormen/NOR40250532/hauptdokument.img2is.jpg |
+| Summe der Pflichtgegenstände | 35 | 31 | 32 | 32 | 130 |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
 
-____________________
-
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-2 Typenbildende Pflichtgegenstände.
+2 Alternative Pflichtgegenstände.
 
-3 Alternative Pflichtgegenstände.
+3 Typenbildende Pflichtgegenstände.
 
-Im Übrigen wie Anlage B für das Oberstufenrealgymnasium.
+4 In der 7. und 8. Klasse jedoch II.
 
 bb) Wahlpflichtgegenstände
 
 Wie Anlage A, mit folgender Abweichung:
 
-Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Kunst und Gestaltung ist einzufügen:
+Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Kunst und Gestaltung ist folgende Zeile einzufügen:
 
-| Sportkunde | – | (2) | (2) | (2) | 4/2 6) | III |
-
-Freigegenstände, unverbindliche Übungen, Förderunterricht:
-
-Wie Anlage A.
+| Sportkunde | (2) | (2) | (2) | 4/26) | III |
 
 ### b) FREIGEGENSTÄNDE
 
@@ -118,7 +172,7 @@ Wie Anlage A.
 
 Wie Anlage A.
 
-### e) DEUTSCHFÖRDERKLASSE
+### e) DEUTSCHFÖRDERKLASSEN
 
 | Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 
@@ -130,8 +184,6 @@ Wie Anlage A.
 
 | Gesamtwochenstundenzahl | x3) |
 
-_____________________
-
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
 
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
@@ -140,7 +192,7 @@ _____________________
 
 Freigegenstände und unverbindliche Übungen:
 
-Wie Anlage B für das Oberstufenrealgymnasium.
+Wie Anlage A.
 
 ## SIEBENTER TEIL
 
@@ -152,11 +204,11 @@ Wie Anlage A.
 
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
-## A) PFLICHTGEGENSTÄNDE
+### A) PFLICHTGEGENSTÄNDE
 
 ## a) Pflichtgegenstände
 
-Wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalmusik und Gesang, mit folgenden Abweichungen:
+Wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung, mit folgenden Abweichungen:
 
 ### PHYSIK
 
@@ -178,22 +230,26 @@ Wie Anlage A/sp.
 
 Wie Anlage A/sp.
 
-## b) Wahlpflichtgegenstände
+### b) Wahlpflichtgegenstände
 
-Wie Anlage B.
+Wie Anlage A/sp.
 
-## B) FREIGEGENSTÄNDE
+### B) FREIGEGENSTÄNDE
 
-Wie Anlage B.
+Wie Anlage A.
 
-## C) UNVERBINDLICHE ÜBUNGEN
+### C) UNVERBINDLICHE ÜBUNGEN
 
-Wie Anlage B.
+Wie Anlage A.
 
-## D) FÖRDERUNTERRICHT
+### D) FÖRDERUNTERRICHT
 
-Wie Anlage B.
+Wie Anlage A.
 
-## E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+### E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
-Wie Anlage B.
+Wie Anlage A, mit folgender Abweichung:
+
+### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

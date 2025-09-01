@@ -6,9 +6,7 @@
 
 ## ALLGEMEINES BILDUNGSZIEL
 
-Wie Anlage A.
-
-Darüber hinaus führt das Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertiefendem Verständnis der wesentlichen geistigen Grundlagen der Bewegungserziehung und der Phänomene des Sports.
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der sportlichen Ausbildung
 
 ## ZWEITER TEIL
 
@@ -20,13 +18,405 @@ Wie Anlage A.
 
 ## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Wie Anlage A.
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der sportlichen Ausbildung
 
 ## VIERTER TEIL
 
 ## ÜBERGREIFENDE THEMEN
 
-Wie Anlage A.
+Mit der Verankerung der übergreifenden Themen in den Fachlehrplänen werden die fächerübergreifende Kompetenzentwicklung sowie das vernetzte Lernen der Schülerinnen und Schüler über die fachspezifischen Grenzen hinaus unterstützt und mit gesellschaftlich relevanten aktuellen Themen verbunden. Die Auswahl der nachfolgend dargestellten dreizehn übergreifenden Themen erfolgte aufgrund ihrer Aktualität und der zu erwartenden Bedeutsamkeit für die künftige Lebenswelt von Schülerinnen und Schülern. Kompetenzen in gesellschaftlich relevanten Themen können wirksam entwickelt werden, wenn im Unterricht ein fächerverbindendes und fachliche Grenzen überschreitendes Vorgehen forciert wird. Erst dadurch können Zusammenhänge und Wechselwirkungen gesellschaftlicher Phänomene für die Schülerinnen und Schüler begreifbar werden.
+
+Bildung für eine nachhaltige Entwicklung muss als allgemeines Anliegen und Leitidee an der ganzen Schule gesehen werden. Für das als Standard geforderte integrative Denken der ökologischen, ökonomischen und sozialen Dimension sind sowohl fachspezifische als auch cross-curriculare Bezüge von großer Bedeutung. Bildung für nachhaltige Entwicklung, Politische Bildung mit ihren globalen Perspektiven, Global Citizenship Education, Friedenserziehung und Menschenrechtsbildung sowie weitere ausgeführte übergreifende Themen sind Bildungskonzepte, die einander ergänzend und unterstützend nachhaltige Entwicklung in all ihren Dimensionen pädagogisch aufbereiten. Im Lernprozess sollen Wissen, Kompetenzen und Fähigkeiten, Werte und Einstellungen erarbeitet werden, die junge Menschen befähigen, bei der Bewältigung der gesellschaftlichen, ökonomischen und ökologischen Herausforderungen auf lokaler bis hin zur globalen Ebene eine aktive Rolle einzunehmen.
+
+Folgende übergreifende Themen unterstützen maßgeblich und gleichermaßen den Erwerb wesentlicher Kompetenzen der Schülerinnen und Schüler und stellen sicher, dass diese in der heutigen und zukünftigen Lebens- und Arbeitswelt bestehen können: Bildungs-, Berufs- und Lebensorientierung, Entrepreneurship Education, Gesundheitsförderung, Informatische Bildung, Interkulturelle Bildung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Sprachliche Bildung und Lesen, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätsbildung, Wirtschafts-, Finanz- und Verbraucher/innenbildung.
+
+In den Fachlehrplänen werden an verschiedenen Stellen Bezüge zu den übergreifenden Themen hergestellt. Die didaktischen Grundsätze der jeweiligen Fachlehrpläne listen jene übergreifenden Themen auf, die sich besonders eignen, im Unterricht aufgegriffen zu werden und sich vor allem in den Kompetenzbeschreibungen oder Anwendungsbereichen wiederfinden. Die Gestaltung der Fachlehrpläne bietet zudem die Möglichkeit, jedes der übergreifenden Themen schulautonom in der Umsetzung der jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche an geeigneter Stelle im Unterricht aufzugreifen. Alle Bezüge zu übergreifenden Themen in den Fachlehrplänen werden durch Hochzahlen (1 bis 13) hervorgehoben, die auf das jeweilige übergreifende Thema hinweisen. Von einem Verweis in Fachlehrplänen wurde dort abgesehen, wo sich das Fachgebiet mit dem Kompetenzerwerb im selben Thema beschäftigt. So erfolgt zB im Fachlehrplan „Deutsch“ kein Verweis auf das übergreifende Thema „Sprachliche Bildung und Lesen“.
+
+| 1. Bildungs-, Berufs- und Lebensorientierung | 2. Entrepreneurship Education | 3. Gesundheitsförderung | 4. Informatische Bildung | 5. Interkulturelle Bildung | 6. Medienbildung | 7. Politische Bildung | 8. Reflexive Geschlechterpädagogik und Gleichstellung | 9. Sexualpädagogik | 10. Sprachliche Bildung und Lesen | 11. Umweltbildung für nachhaltige Entwicklung | 12. Verkehrs- und Mobilitätsbildung | 13. Wirtschafts-, Finanz- und Verbraucher/innenbildung |
+
+| Pflichtgegenstände |
+
+| Religion1 |
+
+| Sprachen |
+
+| Deutsch | x | x | x | x | x | x | x | x | x | x | x |
+
+| Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler | x | x |
+
+| Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs | x | x |
+
+| Lebende Fremdsprache | x | x | x | x | x | x | x |
+
+| Latein | x | x | x | x | x | x | x |
+
+| Mathematik und Naturwissenschaften |
+
+| Mathematik | x | x | x | x | x | x | x | x | x | x |
+
+| Geometrisches Zeichnen | x | x | x |
+
+| Digitale Grundbildung | x | x | x | x | x | x | x | x | x |
+
+| Chemie (2-stündig bzw. 4-stündig) | x | x | x | x | x | x | x | x | x | x |
+
+| Physik | x | x | x | x | x | x | x | x |
+
+| Biologie und Umweltbildung | x | x | x | x | x | x | x |
+
+| Wirtschaft und Gesellschaft |
+
+| Geschichte und Politische Bildung | x | x | x | x | x | x | x | x |
+
+| Geographie und wirtschaftliche Bildung | x | x | x | x | x | x | x | x | x | x | x |
+
+| Musik, Kunst und Kreativität |
+
+| Musik | x | x | x | x | x | x | x | x | x |
+
+| Kunst und Gestaltung | x | x | x | x | x | x | x | x | x | x | x | x |
+
+| Technik und Design | x | x | x | x | x | x | x | x | x |
+
+| Gesundheit und Bewegung |
+
+| Bewegung und Sport | x | x | x | x | x | x | x | x |
+
+| Verbindliche Übungen |
+
+| Bildungs- und Berufsorientierung | x | x | x | x | x | x | x | x |
+
+| Erstsprachenunterricht | x |
+
+_______________________
+
+1 Keine Angaben bezüglich der Übergreifenden Themen, da die Lehrpläne der Kirchen und Religionsgesellschaften inhaltlich voneinander abweichen.
+
+Die Vorbereitung und Durchführung von Unterricht zu den übergreifenden Themen erfordert eine zielgerichtete Abstimmung der Lehrerinnen und Lehrer einer Klasse, einer Schule und (im Idealfall) eine vorausschauende Planung in Bezug auf sinnvolle Schwerpunktsetzungen in den vier Schulstufen. Die nachfolgende, alphabetisch geordnete, Darstellung der übergreifenden Themen folgt einer einheitlichen Struktur: Zunächst wird die gesellschaftliche Bedeutung des übergreifenden Themas erläutert. Anschließend werden die Kompetenzziele genannt, die bis zum Ende der Sekundarstufe I von den Schülerinnen und Schülern erreicht werden sollen. Im dritten Schritt werden jene Unterrichtsgegenstände angeführt, in deren Fachlehrplänen auf die jeweiligen übergreifenden Themen verwiesen wird.
+
+In der Oberstufe gelten die Ausführungen zu den übergreifenden Themen als Orientierung für den fächerübergreifenden bzw. fachliche Grenzen überschreitenden Unterricht. In den Fachlehrplänen der Oberstufe werden keine verbindlichen oder optionalen Bezüge zu den übergreifenden Themen hergestellt. Die folgenden allgemeinen Ausführungen (Bedeutung des jeweiligen übergreifenden Themas) haben für den Unterricht in der Oberstufe insofern Relevanz, als sie den bisher schon geltenden „Unterrichtsprinzipien“ nachfolgen und in enger inhaltlicher Abstimmung mit den Ausführungen der Grundsatzerlässe stehen, die sowohl für Unter- als auch Oberstufe gelten. Die nachfolgend angeführten Kompetenzziele in den einzelnen übergreifenden Themen gelten explizit nur für die Unterstufe.
+
+### 1. Bildungs-, Berufs- und Lebensorientierung
+
+- 1.1 Bedeutung des übergreifenden Themas
+
+Die Schule unterstützt Schülerinnen und Schüler dabei, ihren individuellen Bildungs- und in weiterer Folge Berufsweg unter Berücksichtigung ihrer Stärken und mit der nötigen Eigenverantwortung zu beschreiten und bestärkt sie in ihrem gewählten Weg. Ziel ist es, dass Schülerinnen und Schüler ihre Interessen, Begabungen und Talente erkennen sowie wichtige Lebenskompetenzen (wie Entscheidungs- und Reflexionsfähigkeit) erwerben. Dieses Kompetenzlernen soll über die gesamte Schullaufbahn hinweg und speziell vor schulischen Übergängen oder Abschlüssen erfolgen.
+
+Eine der zentralen Herausforderungen ist, Schülerinnen und Schüler dabei zu unterstützen, aus den zahlreichen zur Verfügung stehenden Möglichkeiten diejenigen auszuwählen, die ihnen aufgrund ihrer Leistungsfähigkeit, ihrer Persönlichkeit und ihrer Lebenssituation die bestmöglichen Chancen bieten und diese möglichst auch praktisch ausprobieren zu können. Lehrerinnen und Lehrer tragen als wichtige Bezugspersonen in hohem Maße dazu bei, dass sich Schülerinnen und Schüler zu eigenverantwortlichen Menschen entwickeln können – unabhängig von Herkunft, Geschlecht, Sprache, Religionszugehörigkeit oder etwaiger Behinderung. Dabei sind Bezüge zu Themen wie zB Arbeitsabläufe, Tätigkeitsbereiche, Arbeitsbedingungen, untypische sowie nicht traditionelle Frauen- und Männerberufe, die Wichtigkeit von überfachlichen Kompetenzen (Selbst- und Sozialkompetenz; Stärken, Interessen und Talente; Erwartungen und Ziele im Hinblick auf das Leben), ehrenamtliches Engagement, aber auch der Zusammenhang von Bildung und Beruf, Lieblingsbeschäftigungen und „Traumberufe“, die sinnstiftende Funktion von Arbeit, Work-Life-Balance, Arbeitsteilung in der Familie, bezahlte und unbezahlte Arbeit und die Notwendigkeit vielfältige (außer)schulische Erfahrungen zu sammeln, herzustellen.
+
+- 1.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – bei sich selbst Stärken und Interessen erkennen, die für eine selbstgesteuerte, reflektierte Berufslaufbahn- und Lebensgestaltung wichtig sind und diesbezüglich Feedback einholen;
+
+- – in Ansätzen Stärken und Interessen bei anderen erkennen und diesbezüglich anderen Feedback geben;
+
+- – gesellschaftliche und wirtschaftliche Rahmenbedingungen und Trends der Ausbildungs- und Berufswelt in Bezug auf die Bedeutung für sich selbst reflektieren;
+
+- – Unterstützung in Fragen der Bildungs- und Berufslaufbahn einholen und wichtige Informationen bei Entscheidungsprozessen einbeziehen;
+
+- – reflektierte Bildungs- und Berufsentscheidungen treffen und deren Auswirkungen auf die eigene Lebensgestaltung einschätzen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Chemie, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Musik, Physik, Technik und Design
+
+### 2. Entrepreneurship Education
+
+- 2.1 Bedeutung des übergreifenden Themas
+
+Entrepreneurship ist im Europäischen Referenzrahmen für das lebenslange Lernen als Schlüsselkompetenz definiert (Brüssel KOM(05)548). Entrepreneurship Education umfasst – nach der ganzheitlichen Definition des TRIO-Modells (Aff/Lindner 2005) – drei Bereiche: Entwicklung innovativer Ideen und deren strukturierte Umsetzung, Persönlichkeitsentwicklung und die Befähigung dazu, eigeninitiativ zu sein, an sich zu glauben, empathisch und teamfähig zu agieren sowie sich selbst und anderen Mut zu machen, Verantwortung für sich, andere und die Umwelt zu übernehmen.
+
+Mit der Befähigung in den genannten drei Bereichen sollen Schülerinnen und Schüler spielerisch lernen, (unternehmerische und gesellschaftliche) Ideen zu entwickeln und umzusetzen (mit Design Thinking, Lernen mit kleinen und größeren Herausforderungen, Perma.teach, Projekte wie eine Marktwoche oder eine Changemaker-Woche), Werte zu schaffen, die Wertschöpfungskette zu analysieren, sich als Teil von Wirtschaft und Gesellschaft zu begreifen und ihre Rolle im Wirtschaftskreislauf – als Arbeitnehmerinnen und Arbeitnehmer, Unternehmerinnen und Unternehmer, Verbraucherinnen und Verbraucher, aktive Staatsbürgerinnen und Staatsbürger – zu erkennen. Sie erkennen und entwickeln dabei persönliche Stärken, Engagement, Selbstmotivation, empathische Kommunikation, Teamfähigkeit und bewussten Umgang mit Risiken.
+
+- 2.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Ideen mit einem positiven Wert für Dritte und Gesellschaft entwickeln und umsetzen;
+
+- – Risiken erkennen und lernen damit vorausschauend umzugehen;
+
+- – Verantwortung für Projekte übernehmen und diese im Team arbeitsteilig nach vereinbarten Regeln zu Ende führen, auch wenn Probleme auftauchen;
+
+- – aus Fehlern in der Verfolgung von Projekt- und Lernzielen die richtigen Schlüsse ziehen, um ihre Ziele zuversichtlich und konsequent weiterzuverfolgen;
+
+- – Ursachen einer Problemlage in Projekt- und Lernsituationen erkennen sowie kreativ nachhaltige Ideen zur Problemlösung entwickeln;
+
+- – empathisch kommunizieren, wertschätzendes Feedback geben und Argumente für die eigene Meinung in eine Debatte einbringen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Chemie, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Physik, Technik und Design
+
+### 3. Gesundheitsförderung
+
+- 3.1 Bedeutung des übergreifenden Themas
+
+Schulische Gesundheitsförderung zielt auf einen Prozess ab, Schülerinnen und Schülern ein höheres Ausmaß an Wissen und Selbstbestimmung über ihre Gesundheit zu ermöglichen (Gesundheitskompetenz) und sie damit zur selbstbewussten Stärkung ihrer Gesundheit zu befähigen. Gesundheit steht für ein positives Konzept, das in gleicher Weise die physische, psychische und soziale Gesundheit umfasst (vgl. Ottawa Charta, WHO 1986).
+
+Diese Kompetenzen können nur erworben werden, wenn Schule als ein sicherer und gesundheitsfördernder Ort wahrgenommen wird, was zB durch ein lernförderliches und angstfreies Klassen- und Schulklima, durch ein Stärken des sozialen Miteinanders, durch Maßnahmen zum Schutz vor (sexualisierter) Gewalt, Mobbing und Diskriminierung, durch eine rauchfreie und ansprechende Schulumgebung (Raumklima, Licht, Lärmschutz, etc.), durch Förderung von Bewegung und Sport, durch Veranstaltungen wie zB „ein Tag der psychischen Gesundheit“, Workshops sowie durch das Angebot eines gesunden und nachhaltigen Essens in der Schule erreicht werden kann. Diese Maßnahmen beeinflussen das individuelle Gesundheitsverhalten und den individuellen Bildungserfolg und haben damit auch einen direkten Einfluss auf die Gesundheit von Schülerinnen und Schülern sowie Lehrerinnen und Lehrer.
+
+- 3.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – die Zusammenhänge zwischen Gesundheitsverhalten, Ernährung, Wohlbefinden und Leistungsfähigkeit beschreiben;
+
+- – Schutz- und Risikofaktoren für Gesundheit erklären und sich altersgemäß vorbeugend verhalten;
+
+- – Belastungssituationen erkennen und sich für das eigene Wohlbefinden (Mental Health/Psychische Gesundheit) aktiv einsetzen;
+
+- – altersgemäße Maßnahmen zur konstruktiven Bearbeitung von Belastungssituationen und Konflikten setzen und in kritischen Situationen sowie bei Diskriminierung Hilfe in Anspruch nehmen;
+
+- – altersgemäße Erste-Hilfe-Maßnahmen anwenden und Gesundheitsversorgungsangebote nennen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Kunst und Gestaltung
+
+### 4. Informatische Bildung
+
+- 4.1 Bedeutung des übergreifenden Themas
+
+Die Digitalisierung beeinflusst und verändert das private und berufliche Leben. Geräte der Informations- und Kommunikationstechnologie halten Einzug in den Alltag der Gesellschaft und verändern das Kommunikationsverhalten und die Wahrnehmung von Realitäten.
+
+Funktionsweise und Auswirkungen der Informations- und Kommunikationstechnologien beruhen auf Prinzipien, Konzepten und Methoden, die zu erklären, zu hinterfragen und deren gesellschaftliche Auswirkungen sowohl kritisch als auch im Lichte ihrer Chancen zu reflektieren sind. Im Bewusstsein über Folgen und Auswirkungen des Einsatzes bestimmter Technologien sollen Schülerinnen und Schüler eine sinnvolle Nutzung von Informations- und Kommunikationstechnologien in der Schule und im Alltag vornehmen können.
+
+Die Vermittlung der Informatischen Bildung soll dabei unter Verwendung der Alltagsprache, aber auch durch die Verwendung der formalisierten Fachsprache erfolgen. Die kurzen Halbwertszeiten technischer Entwicklung bedingen, dass nicht das Bedienen aktueller Hard- und Software Informatische Bildung ausmacht, sondern das Verstehen der Prinzipien und der grundsätzlichen Technologien. Dadurch können auch künftige technische Entwicklungen besser beurteilt und Vorkenntnisse und Fähigkeiten selbstständig weiterentwickelt werden.
+
+- 4.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Daten, Informationen und digitale Inhalte sowohl im passenden Format als auch in einer sinnvollen Struktur speichern;
+
+- – mit einer Tabellenkalkulation einfache Berechnungen altersgemäßer Aufgabenstellungen (wie Textgleichungen) durchführen;
+
+- – Informationen automatisiert verarbeiten, übermitteln, auswerten und darstellen;
+
+- – eindeutige Handlungsanleitungen (Algorithmen) nachvollziehen, diese ausführen und eigene Algorithmen formulieren;
+
+- – die Auswirkungen der zunehmenden Digitalisierung auf das eigene Leben und die Gesellschaft beschreiben und in Bezug auf Chancen und Risiken kritisch bewerten.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Geographie und wirtschaftliche Bildung, Geometrisches Zeichnen, Kunst und Gestaltung, Latein, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Physik, Technik und Design
+
+### 5. Interkulturelle Bildung
+
+- 5.1 Bedeutung des übergreifenden Themas
+
+Interkulturelle Bildung befähigt Schülerinnen und Schüler mit Vielfalt in einer diversen Gesellschaft umzugehen. Sie ermöglicht die Auseinandersetzung mit und die Teilhabe an aktuellen gesellschaftlichen und kulturellen Entwicklungen. Die Einhaltung der Menschenrechte, welche in den unterschiedlichen Menschenrechtskonventionen (zB Frauenrechts-Konvention, Kinderrechts-Konvention, Konvention über die Rechte von Menschen mit Behinderung) festgeschrieben sind, sowie demokratischer Prinzipien ist dabei zentraler Bezugspunkt.
+
+Interkulturelle Bildung schafft eine Voraussetzung für ein von Zusammenhalt, Toleranz und Solidarität getragenes Schulklima und trägt zu einer wertschätzenden und respektvollen Lernatmosphäre bei. Darüber hinaus ist sie für die Persönlichkeitsentwicklung essenziell und baut interkulturelle Handlungskompetenzen der Schülerinnen und Schüler auf. Interkulturelle Bildung ist den Menschenrechten sowie den Prinzipien der Menschenwürde und der Gleichheit aller Menschen verpflichtet und fördert das Verständnis von und den Umgang mit Vielfalt, macht Potenziale sicht- und nutzbar und leistet einen Beitrag zur Dialogkompetenz innerhalb der Klassen- und Schulgemeinschaft. Sie setzt an den Vorerfahrungen und Sichtweisen von Schülerinnen und Schülern an und nützt biographische, linguistische und weitere geeignete Ansätze, um die Vielfalt von Kulturen, Biographien und Lebensentwürfen zu bearbeiten.
+
+- 5.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – vielfältige Lebensentwürfe und Biographien als gesellschaftliche und schulische Normalität wahrnehmen und respektvoll damit umgehen;
+
+- – die eigene Biographie als Grundlage des Erlebens, Denkens und Handelns einbringen;
+
+- – eine kritische und wertschätzende Grundhaltung einnehmen – als Grundlage für Zivilcourage und konstruktive Konfliktkultur ohne kulturelle Zuschreibungen;
+
+- – Stereotype, (Fremd-)Zuschreibungen und Klischees identifizieren sowie ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen erkennen, hinterfragen und dagegen auftreten;
+
+- – Entwicklungen in der migrationsgeprägten und individualisierten Gesellschaft aus unterschiedlichen Blickwinkeln betrachten, sich daraus eine Meinung bilden und eigene Standpunkte vertreten.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Erstsprachenunterricht, Geographie und wirtschaftliche Bildung, Kunst und Gestaltung, Latein, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Musik
+
+### 6. Medienbildung
+
+- 6.1 Bedeutung des übergreifenden Themas
+
+Analoge und digitale Medien dienen der Verbreitung von Informationen, unterstützen Kommunikations- und Verständigungsprozesse und erweitern die Ausdrucksmöglichkeiten des Menschen. Zugleich werden durch Medien auch Werte, Orientierungen und Weltanschauungen vermittelt. Digitale Medien ermöglichen schnelle, orts- und zeitunabhängige Kommunikation. Das bietet Chancen zur Entwicklung von Weltoffenheit und zur Weiterentwicklung der Demokratie, birgt aber auch die Gefahr der Manipulation. Medienbildung soll dazu beitragen, diese Chancen und Risiken in Relation setzen zu können. Medienbildung reflektiert die verschiedenen Interessen, die die Auswahl und den Inhalt von Informationen und die Form der Vermittlung bestimmen, und trägt damit wesentlich zur Urteilsbildung der Schülerinnen und Schüler bei.
+
+Medienbildung ermutigt Schülerinnen und Schüler zu einem kritischen und kreativen Umgang mit Medientechnologien und zur Gestaltung von eigenen Medieninhalten. Indem die Wirkungsmöglichkeiten der einzelnen Medienarten erkannt und genutzt werden, erweitern Schülerinnen und Schüler ihre Selbstwirksamkeit und können verstärkt an der Gesellschaft und ihrer Weiterentwicklung teilhaben.
+
+- 6.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – eigene Medienbeiträge planen, Kreativität in der Umsetzung und Gestaltung zeigen und sich als selbstwirksam erleben;
+
+- – Medienangebote kritisch und bewusst auswählen sowie entnommene Informationen kreativ und interaktiv nutzen, präsentieren und sich darüber austauschen;
+
+- – Glaubwürdigkeit und Wertvorstellungen von Medien einschätzen sowie Werbung und Fake News erkennen;
+
+- – Medieninhalte kritisch hinterfragen und die damit verbundenen Interessen erkennen;
+
+- – mithilfe von Medien und aktuellen Technologien weltoffen und zielgerichtet mit Personen kooperieren und interagieren.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Geographie und wirtschaftliche Bildung, Geometrisches Zeichnen, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Mathematik, Musik, Technik und Design
+
+### 7. Politische Bildung
+
+- 7.1 Bedeutung des übergreifenden Themas
+
+Politische Bildung trägt maßgeblich zu einer partizipativen und inklusiven Gestaltung der Gesellschaft sowie zur Verwirklichung und Weiterentwicklung von Demokratie und Menschenrechten bei. Politische Bildung stützt sich insbesondere auf Empfehlungen und Richtlinien der Kinderechtskonvention und den Referenzrahmen für Demokratiekompetenz des Europarats, die den hohen Stellenwert der Politischen Bildung und das Recht junger Menschen darauf betonen.
+
+Ein grundlegendes Ziel der Politischen Bildung besteht darin, „die Lernenden nicht nur mit Wissen, Verständnis und Kompetenzen auszustatten, sondern sie auch dazu zu befähigen, im Dienste der Menschenrechte, der Demokratie und der Rechtsstaatlichkeit in der Gesellschaft aktiv werden zu wollen“ (Europarats-Charta zur Politischen Bildung und Menschenrechtsbildung 2010: 4). Politische Bildung stellt kontroverse Themen in der Gesellschaft auch als kontrovers im Unterricht dar, vermeidet jede Form der Indoktrination und hat die politisch selbstbestimmte Bürgerin und den politisch selbstbestimmten Bürger als Ziel vor Augen.
+
+Politische Bildung orientiert sich an den Lebensbezügen, Interessen und Vorerfahrungen der Schülerinnen und Schüler, greift aktuelle politische Fragestellungen (zB Klimagerechtigkeit, Nachhaltiges Leben und Wirtschaften, Umweltschutz, Migration) auf und setzt sich mit den vielen Facetten politischer Kommunikation im Rahmen des Unterrichts (zB Debattierclub, Rollen- und Planspiele, Kinder- und Jugendparlament) auseinander. Sie vermittelt ein Verständnis für lokale und globale Zusammenhänge und Probleme der Menschheit und legt dar, dass eine faire Verteilung und Nutzung von Ressourcen, eine gerechte Friedens- und Sicherheitsordnung und die Einhaltung von Menschenrechten Voraussetzungen für ein friedliches Zusammenleben auf dieser Welt sind.
+
+- 7.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – verschiedene politische Ideen und Konzepte wie zB Macht, Autorität und Gerechtigkeit sowie Prinzipien der österreichischen Verfassung verstehen und bewerten;
+
+- – wesentliche politische Fragestellungen wie zB Gerechtigkeit, Toleranz, Rechtsstaatlichkeit, Gewaltenteilung und demokratische Willensbildung aufgreifen, deren globale Aspekte erkennen und ihre Bedeutung verstehen;
+
+- – Überzeugungen von politisch Andersdenkenden kritisch reflektieren und sich mit kontroversen Ansichten auseinandersetzen;
+
+- – unterschiedliche gesellschaftliche Strukturen, Machtverhältnisse, Interessen und Wertvorstellungen beschreiben sowie im Hinblick auf eigene Auffassungen bewerten;
+
+- – verantwortlich an Meinungsbildungs- und Entscheidungsprozessen im eigenen Lebens- und Erfahrungsbereich teilnehmen, demokratische Lösungen finden und sich damit selbst als aktiv Handelnde in der Gestaltung von Demokratie vertreten und erleben (zB im Klassenverband, in der Schülerinnen- und Schüler- oder Jugendvertretung).
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Mathematik, Musik
+
+### 8. Reflexive Geschlechterpädagogik und Gleichstellung
+
+- 8.1 Bedeutung des übergreifenden Themas
+
+Die Gleichstellung der Geschlechter ist als universelles Menschenrecht in mehreren internationalen Übereinkommen verankert, sowohl als eigenes Ziel als auch als Querschnittsthema (zB UN-Agenda 2030 /Nachhaltigkeitsziele: Ziele für nachhaltige Entwicklung (Sustainable Development Goals, SDGs) 4 Inklusive Bildung und SDG 5 Geschlechtergleichstellung; Istanbul-Konvention des Europarates zum Abbau von geschlechterbezogener Gewalt; UN-Frauenrechtskonvention). Geschlechtergleichstellung wurde damit als wichtiger Hebel für die Weiterentwicklung von Gesellschaften in Richtung Nachhaltigkeit, Demokratie und Gewaltfreiheit identifiziert. Durch die Verankerung in der österreichischen Bundesverfassung ist die Förderung der Gleichstellung auch als staatliche Aufgabe definiert. Bildung kommt dabei eine zentrale Rolle zu.
+
+Im Schulbereich schafft eine reflexive Geschlechterpädagogik unter dem Aspekt der Geschlechtergleichstellung geeignete Lernräume, in denen sich alle Jugendlichen unter professioneller Begleitung mit Geschlechterthemen unter verschiedenen Blickwinkeln auseinandersetzen können. Dies kann sowohl auf Fachebene erfolgen als auch auf persönlicher Ebene (zB Auseinandersetzung mit Sexismus und Identitätsfragen). Derartige Lernprozesse erzeugen Wissen und Bewusstsein für Bedingungsfaktoren von Geschlechterungleichheiten und deren Veränderbarkeit, wodurch auch die Bereitschaft gestärkt werden kann, sich im Alltag für mehr Gleichstellung einzusetzen. Durch die Auseinandersetzung mit Rollenklischees können geschlechterstereotype Zuschreibungen erkannt und überwunden werden, sowie eigene Lebens- und Berufsperspektiven erweitert werden.
+
+Eine geschlechterreflexive Methodik und Didaktik soll Jugendliche dabei unterstützen, ihre Potentiale und Interessen (zB im MINT-, Kreativ- oder CARE-Bereich) unabhängig von geschlechterspezifischen Rollenzuschreibungen zu entwickeln bzw. zu entfalten und dadurch reflektierte Entscheidungen für die eigene Berufs- und Lebensplanung zu treffen (zB gleichberechtigte Aufteilung von bezahlter und unbezahlter Arbeit in der Partnerschaft, gleichberechtigte Elternschaft, Stärkung des Interesses von Schülerinnen und Schülern an bislang geschlechtsuntypischen Berufen/Studien).
+
+- 8.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Begriffe wie „Geschlechterstereotypen“, „Diskriminierung“, „Chancengleichheit“ und „Sexismus“ anhand von Beispielen auch aus der eigenen Lebens- und Erfahrungswelt erklären (zB Fähigkeitszuschreibungen, Verhaltensnormen, Einkommensunterschiede, sexuelle Gewalt, Geschlechtervielfalt) sowie eigene Positionen zu diesen Themen entwickeln;
+
+- – die Begriffe „Frauenbewegung“ und „Gleichstellungspolitik“ mit einfachen Worten erklären und einen Zusammenhang herstellen zu bestimmten Errungenschaften in der Gleichstellungspolitik (zB Wahlrecht, Zugang zu gleicher Bildung, Gesetze gegen sexuelle Gewalt);
+
+- – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln und diese konsequent weiterverfolgen, ohne sich dabei von Geschlechterstereotypen entmutigen zu lassen;
+
+- – vorurteilsfrei miteinander kommunizieren und in von Sexismus und Diskriminierung geprägten Situationen Zivilcourage zeigen;
+
+- – argumentieren, mit welchen Zielsetzungen in den österreichischen Gesetzen der Grundsatz der Gleichberechtigung verankert ist.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Mathematik, Physik, Technik und Design
+
+### 9. Sexualpädagogik
+
+- 9.1 Bedeutung des übergreifenden Themas
+
+Eine ganzheitliche Sexualpädagogik orientiert sich inhaltlich an den „Standards zur Sexualaufklärung“ der WHO (WHO 2011). Sexualpädagogik umfasst den Erwerb von evidenzbasiertem Wissen und von Kompetenzen, die zu einem positiven Zugang zur Sexualität, einer positiven Grundhaltung sich selbst gegenüber sowie eigenem Wohlbefinden führen. Der positive Körperbezug ist sowohl Voraussetzung für einen wertschätzenden und schützenden Umgang mit dem eigenen Körper, aber auch für den positiven Kontakt mit anderen Menschen. Sexualinformationen sollen daher nach individuellen, sozialen, medizinischen und ethischen Gesichtspunkten bewertet werden.
+
+Große Bedeutung haben Informationen über Sexualität in digitalen Medien, die kritisch zu reflektieren sind, um etwaige Mythen identifizieren zu können. Es ist darauf zu achten, dass das Pluralitätsgebot und Indoktrinationsverbot eingehalten werden und die Auseinandersetzung mit anderen Haltungen respektvoll geführt wird. Das sind wichtige Voraussetzungen für die Entwicklung einer respektvollen Haltung bei Schülerinnen und Schülern.
+
+- 9.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – selbstbestimmt und verantwortungsvoll mit dem eigenen Körper umgehen und nutzen ihr Wissen über Fruchtbarkeit, Zyklus und die Wirkungsweise von Verhütungsmitteln, um eigene Einstellungen und Werthaltungen zu Körper und Sexualität kritisch zu reflektieren;
+
+- – die Vielfalt von Menschen in Hinblick auf sexuelle Orientierung, Körper inklusive Geschlechtsmerkmalen und Geschlechtsidentitäten respektieren und stereotype Erwartungshaltungen und Normen kritisch reflektieren;
+
+- – mit Gefühlen (wie Verliebtheit, Enttäuschung, Wut, Angst und Unsicherheit) umgehen, darüber sprechen und Selbstsicherheit in Bezug auf die eigenen Wünsche und Grenzen aufbauen;
+
+- – diskriminierendes und übergriffiges Verhalten ansprechen und Hilfe in Anspruch nehmen;
+
+- – ihre sexuellen und reproduktiven Rechte sowie die gesetzlichen Bestimmungen in Österreich erklären.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Biologie und Umweltbildung, Deutsch, Geschichte und Politische Bildung, Kunst und Gestaltung, Musik
+
+### 10. Sprachliche Bildung und Lesen
+
+- 10.1 Bedeutung des übergreifenden Themas
+
+Sprachliche Bildung und Lesefertigkeiten nehmen im Bildungsprozess eine Schlüsselfunktion ein, da sie wesentliche Voraussetzungen für erfolgreiches fachliches Lernen in allen Unterrichtsgegenständen darstellen: Je besser sie entwickelt sind, desto leichter können Schülerinnen und Schüler dem Unterricht folgen, aus Texten zielgerichtet Informationen entnehmen, sich eigenständig Wissen aneignen und dieses mit anderen teilen. Neben Hören und Schreiben sind damit Sprechen und Lesefertigkeiten zentral für die selbstständige Erschließung von Wissens- und Erfahrungswelten. Die angeführten Kompetenzen dieses übergreifenden Themas tragen damit besonders zu einer Steigerung der Chancen- und Bildungsgerechtigkeit sowie zur individuellen Identitätsbildung bei.
+
+Eine sprachbewusste Haltung der Lehrerinnen und Lehrer sowie ein Unterricht, der sprachsensible Lernangebote setzt, sind Voraussetzungen, um Schülerinnen und Schülern in ihrer Sprach- und Leseentwicklung gut begleiten und unterstützen zu können. Ziel der Leseförderung ist, dass alle Schülerinnen und Schüler die Kulturtechnik Lesen als Zugang zur Welt der Schrift und zu anderen interpretierbaren Zeichensysteme (wie zB Grafiken, Bilder, Symbole, Filme, Hörtexte etc.) einsetzen können.
+
+Durch das Einbeziehen der Erst-, Zweit- und Herkunftssprachen in den Unterricht kann das Sprachenrepertoire der Schülerinnen und Schüler erweitert sowie die Sensibilisierung und die Bewusstseinsbildung für sprachliche Vielfalt gefördert werden. Eine besondere Bedeutung kommt dabei den Minderheitensprachen der in Österreich ansässigen Volksgruppen zu.
+
+- 10.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Lesestrategien zur Erschließung eines Textes erfolgreich anwenden, Informationen zielgerichtet entnehmen und entsprechend der jeweiligen Zielsetzung von Aufgabenstellungen verarbeiten;
+
+- – ihre Meinung kundtun und miteinander angemessen kommunizieren – auch in Diskussionen;
+
+- – Sachverhalte, Vorgänge, Phänomene, Prozesse und Argumente unter Anwendung von fachspezifischem Wortschatz erklären, begründen und beurteilen;
+
+- – die eigenen sprachlichen Fertigkeiten in der Unterrichtssprache Deutsch, in der Fremdsprache und ggf. in der Erstsprache einschätzen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geometrisches Zeichnen, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Mathematik, Musik, Physik, Technik und Design
+
+### 11. Umweltbildung für nachhaltige Entwicklung
+
+- 11.1 Bedeutung des übergreifenden Themas
+
+Die Verschwendung natürlicher Ressourcen, der Verlust der Biodiversität und die Folgen des Klimawandels gefährden die Lebensgrundlagen der gegenwärtigen und der künftigen Generationen und verlangen verantwortungsbewusstes Handeln. Umweltbildung will Kompetenzen und Haltungen zur demokratischen Gestaltung einer zukunftsfähigen Gesellschaft fördern, in der Ressourcenschonung und Verteilungsgerechtigkeit wichtige Anliegen sind. Ziel ist es, Schülerinnen und Schüler zu befähigen, im Spannungsfeld von individuellen und gesellschaftlichen sowie ökologischen und ökonomischen Interessen verantwortungsvoll urteilen und handeln zu können.
+
+Der Unterricht soll für die Anliegen und Erfordernisse des Natur-, Tier- und Umweltschutzes und für die Gestaltung eines umweltbewussten Alltags sensibilisieren. Geeignete Methoden sind vor allem Naturbegegnung, Projektunterricht, forschendes und entdeckendes Lernen und die Durchführung von Rollen-, Plan- sowie Simulationsspielen. Neben dem Verständnis für Ökosysteme sind verstärkt Fragestellungen einzubeziehen, die sich an den Interessen der Schülerinnen und Schüler und dem aktuellen Tages- und Weltgeschehen orientieren. Als Kernthemen werden ua. Artenvielfalt und -schutz; Klimawandel und -schutz; Lebensräume und deren Vernetzung und Schutz von Boden, Wasser, Luft, Wäldern und Meeren; nachhaltige und sozial gerechte Ressourcen- und Energienutzung; Vermeidung von Lebensmittelabfällen, Abfall und Emissionen; Recycling; Ernährung und verantwortungsvoller Konsum gesehen.
+
+- 11.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – das Zusammenwirken von ökologischen, ökonomischen und sozialen Faktoren bei Umweltproblemen verstehen und mögliche Lösungsvorschläge ableiten;
+
+- – die Bedeutung des Einsatzes ressourcen- und umweltschonender sowie sozial verantwortlicher Verfahren, Produkte und Dienstleistungen in Beruf und Wirtschaft erkennen und sich mit gegensätzlichen Interessen und deren Auswirkungen auseinandersetzen;
+
+- – sich als Teil der Natur und Gesellschaft erfahren und Bereitschaft zeigen, an der Erhaltung der Biodiversität (Arten, Boden, Landschaft) und an der nachhaltigen Entwicklung der Lebensgrundlagen mitzuwirken;
+
+- – die eigenen Lebensgewohnheiten auf Prinzipien der Nachhaltigkeit überprüfen und daraus Konsequenzen für das eigene verantwortliche Handeln ableiten;
+
+- – Visionen für eine umweltverträgliche und nachhaltige Zukunft entwickeln und Handlungen, die einen nachhaltigen Beitrag dazu darstellen, planen und umsetzen.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Mathematik, Musik, Physik, Technik und Design
+
+### 12. Verkehrs- und Mobilitätsbildung
+
+- 12.1 Bedeutung des übergreifenden Themas
+
+Verkehrs- und Mobilitätsbildung ermöglicht Schülerinnen und Schülern, sich selbstständig und nachhaltig im Verkehr fortzubewegen, seinen Auswirkungen auf die Gesundheit und die Umwelt sowie mit der Entwicklung einer zukunftsfähigen klimafreundlichen Mobilität auseinanderzusetzen. Schülerinnen und Schüler lernen beim Zufußgehen, beim Radfahren oder beim Mitfahren sicher, gesund, eigenständig sowie sozial- und umweltverträglich mobil zu sein. Einsichten und Erkenntnisse über gesetzliche Vorschriften und Regeln sollen ein gutes soziales Miteinander und die eigene Sicherheit bei der Teilnahme am Verkehr gewährleisten.
+
+Die schulische Verkehrs- und Mobilitätsbildung hat darüber hinaus die Aufgabe, das komplexe, vernetzte System Verkehr aus unterschiedlichen Blickwinkeln hinsichtlich des Raum- und Ressourcenverbrauchs, des Klimaschutzes, der Verkehrssicherheit, der ökologischen und gesellschaftlichen Auswirkungen zu beleuchten und zu hinterfragen und für die Erfordernisse einer umweltverträglichen Mobilität zu sensibilisieren. An Verkehrssicherheits- und Mobilitätstagen können entsprechende Unterrichtsanlässe hergestellt werden.
+
+- 12.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – Verkehrsvorschriften erklären und einhalten;
+
+- – Kriterien für ein unfallfreies Miteinander im Verkehr beschreiben und bei der Teilnahme am Verkehr vorausschauend und verkehrsgerecht, aufmerksam, rücksichts- und verantwortungsvoll handeln;
+
+- – die Risikofaktoren Ablenkung, überhöhte Geschwindigkeit, Alkohol, Drogen, gruppendynamische Prozesse und Selbstüberschätzung reflektieren und Konsequenzen für das eigene Verhalten ziehen;
+
+- – Auswirkungen der Mobilität auf die Umwelt beschreiben, das eigene Mobilitätsverhalten reflektieren und eine umweltbewusste Werthaltung einnehmen;
+
+- – Kriterien für ein zukunftsfähiges, nachhaltiges Verkehrssystem benennen und für das eigene Umfeld reflektieren.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Chemie, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Physik, Technik und Design
+
+### 13. Wirtschafts-, Finanz- und Verbraucher/innenbildung
+
+- 13.1 Bedeutung des übergreifenden Themas
+
+Die Produktion von Gütern, die Bereitstellung von Dienstleistungen, der Handel und der Konsum sowie deren Auswirkung auf Betriebe, Preisbildung, Märkte (zB Arbeits-, Handels- und Finanzmärkte), Marktplätze und Börsen, Inflation, Gewinne und Wertschöpfung sind beispielhafte (globale) wirtschaftliche Aspekte, die auch die Lebensrealität der Schülerinnen und Schüler beeinflussen und gesellschaftliche sowie ökologische Fragestellungen aufwerfen. Im Rahmen der Wirtschafts-, Finanz und Verbraucher/innenbildung sollen junge Menschen befähigt werden, an wirtschaftlichen Prozessen kompetent, verantwortungsbewusst und mündig mitzuwirken, sich zu orientieren und sich eine begründete Meinung zu bilden.
+
+Die erworbenen Kompetenzen sollen Schülerinnen und Schüler dabei unterstützen, in den Handlungsbereichen privater Haushalt (zB bezahlte und unbezahlte Arbeit, Einkommen, Konsum, Geld, Sparen, Veranlagung, Verbraucherrechte und -pflichten, Werbung), Arbeitswelt und Interessensvertretungen (zB Arbeitnehmer/in, Unternehmer/in) sowie Gesellschaft (zB Staat und Gemeinwesen, Steuern und Ausgaben der öffentlichen Hand, Selbstbestimmung und Mitbestimmung, Wohlstand und nachhaltige Entwicklung) eigenbestimmt und altersadäquat agieren zu können.
+
+- 13.2 Kompetenzziele am Ende der Sekundarstufe I
+
+Die Schülerinnen und Schüler können
+
+- – verantwortungsvoll mit Geld umgehen (zB beim Sparen und Veranlagen, beim Konsum, Übersicht über Einnahmen/Ausgaben bewahren, Risiko von Verschuldung abwägen), Bankmodalitäten recherchieren, vergleichen und bewerten, die Funktion von Geld einschätzen;
+
+- – sich über Geschäftsfähigkeit und das Wesen von Verträgen informieren;
+
+- – ökonomische Phänomene und Zusammenhänge (Einkommens- bzw. Vermögensunterschiede, Wohlstand, Verteilungsgerechtigkeit, alternative Konsumformen, Sozialversicherung) beschreiben und analysieren;
+
+- – ihre Rechte und Pflichten als Verbraucherinnen und Verbraucher in konkreten Lebenssituationen beschreiben und nutzen, zur Funktion von Werbung sowie zum Datenschutz recherchieren und sich im Bedarfsfall an die zuständige Verbraucherschutzinstitution wenden;
+
+- – die Aufgabe von Wirtschaft und Staat sowie den Sinn für die Einzelne, den Einzelnen und die Gesellschaft in Zusammenhang mit dem Wirtschaftskreislauf beschreiben sowie ihren Lebensstil und ihr ökologisches, politisches, soziales, wirtschaftliches Handeln anhand von nachhaltigen, umweltfreundlichen und sozial verträglichen Kriterien reflektieren und ausrichten;
+
+- – das Wesen von selbstständiger und unselbstständiger Erwerbstätigkeit sowie bezahlter und unbezahlter Arbeit beschreiben und voneinander unterscheiden sowie gesellschaftliche und ökonomische Aufgaben von Unternehmen anhand von Beispielen illustrieren.
+
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Chemie, Deutsch, Digitale Grundbildung, Geographie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Physik, Technik und Design
 
 ## FÜNFTER TEIL
 
@@ -38,13 +428,15 @@ Wie Anlage A.
 
 ## STUNDENTAFELN
 
-## 1. Unterstufe
+### (Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+
+### 1. Unterstufe
 
 ### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände | Summe Unterstufe1) | Lehrverpflichtungsgruppe2) |
+| Pflichtgegenstände | Summe Unterstufe1) | Lehrverpflichtungs-gruppe2) |
 
 | Religion | 2 – 2 – 2 – 2 | (III) |
 
@@ -52,13 +444,13 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Deutsch | mind. 15 | (I) |
 
-| Erste lebende Fremdsprache | mind. 12 | (I) |
+| Lebende Fremdsprache | mind. 12 | (I) |
 
 | Mathematik und Naturwissenschaften |
 
 | Mathematik | mind. 13 | (II) |
 
-| Geometrisches Zeichnen | mind. 2 | (III) |
+| Geometrisches Zeichnen3) | mind. 2 | (III) |
 
 | Digitale Grundbildung | mind. 4 | III |
 
@@ -84,31 +476,31 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Gesundheit und Bewegung |
 
-| Bewegung und Sport | 29 | (IVa) |
+| Bewegung und Sport | mind. 25 | (IVa) |
 
 | Verbindliche Übungen |
 
-| Bildungs- und Berufsorientierung | mind. 03) | III4) |
+| Bildungs- und Berufsorientierung | mind. 14) | III5) |
 
-| Sonstige verbindliche Übungen | -5) |
+| Sonstige verbindliche Übungen | -6) |
 
-| Schulautonome Vertiefung6) |
+| Schulautonome Vertiefung7) |
 
 | Gesamtwochenstundenzahl | 126-133 |
 
-___________________
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
 
-1 Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe“ der Stundentafel gemäß Z 1 nur um insgesamt acht Stunden vermehrt um die für „Bildungs- Berufsorientierung“ vorgesehenen Stundenanzahl abweichen; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen nicht im Lehrplan vorgesehene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren, sowie nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrs- und Mobilitätsbildung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
 
-2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, hat sich die Einstufung grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrs- und Mobilitätsbildung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+3 Die Verbindung der Pflichtgegenstände Mathematik und Geometrisches Zeichnen ist zulässig, wobei als Summe der Wochenstunden 15 nicht unterschritten werden darf. Sofern Geometrisches Zeichnen im Unterricht von Mathematik integriert wird, sind die Kompetenzbeschreibungen und Anwendungsbereiche zu Geometrisches Zeichnen zu vermitteln.
 
-3 Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+4 Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-4 Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+5 Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-5 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
 
-6 Zur Vertiefung von Kompetenzen im Bereich der allgemeinbildenden Pflichtgegenstände oder zur Ausgestaltung eines typenbildenden, die jeweilige Form ergänzenden, Schwerpunkts durch die Einrichtung von schulautonomen schwerpunktspezifischen Unterrichtsgegenständen.
+7 Zur Vertiefung von Kompetenzen im Bereich der allgemeinbildenden Pflichtgegenstände oder zur Ausgestaltung eines typenbildenden, die jeweilige Form ergänzenden, Schwerpunkts durch die Einrichtung von schulautonomen schwerpunktspezifischen Unterrichtsgegenständen.
 
 Freigegenstände, unverbindliche Übungen:
 
@@ -118,7 +510,7 @@ Förderunterricht:
 
 Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in allen Gegenständen nach Maßgabe der Notwendigkeit zur Kompensierung von Versäumnissen aus intensiver Wettkampf- und Trainingsarbeit möglich.
 
-### 2. Soweit keine schulautonome Lehrplanbestimmungen:
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 Pflichtgegenstände und verbindliche Übungen:
 
@@ -132,25 +524,25 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
 
-| Erste Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) |
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) |
 
 | Mathematik und Naturwissenschaften |
 
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
 
-| Geometrisches Zeichnen | - | - | - | 2 | 2 | III |
+| Geometrisches Zeichnen | – | – | – | 2 | 2 | III |
 
 | Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 
-| Chemie | - | - | - | 2 | 2 | (III) |
+| Chemie | – | – | – | 2 | 2 | (III) |
 
-| Physik | - | 1 | 2 | 2 | 5 | (III) |
+| Physik | – | 1 | 2 | 2 | 5 | (III) |
 
-| Biologie und Umweltbildung | 2 | 2 | 1 | 2 | 7 | III |
+| Biologie und Umweltbildung | 2 | 2 | 2 | 1 | 7 | III |
 
 | Wirtschaft und Gesellschaft |
 
-| Geschichte und Politische Bildung | - | 2 | 2 | 2 | 6 | (III) |
+| Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 | (III) |
 
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
@@ -160,19 +552,17 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Kunst und Gestaltung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technik und Design | 2 | 2 | - | 2 | - | IV |
+| Technik und Design | 2 | 2 | – | – | 4 | IV |
 
 | Gesundheit und Bewegung |
 
-| Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
+| Bewegung und Sport | 7 | 7 | 8 | 7 | 29 | (IVa) |
 
-| Verbindliche Übungen |
+| Verbindliche Übung |
 
-| Bildungs- und Berufsorientierung | x 1) | x 1) | x | III2) |
+| Bildungs- und Berufsorientierung | x1) | x1) | x | III2) |
 
-| Gesamtwochenstundenzahl | 32 | 34 | 31 | 36 | 133 |
-
-___________
+| Gesamtwochenstundenzahl | 32 | 34 | 33 | 34 | 133 |
 
 1 In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
@@ -200,9 +590,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Gesamtwochenstundenanzahl | x3) |
 
-_________________
-
-1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafel der Unterstufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Realgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
@@ -210,11 +598,73 @@ _________________
 
 Freigegenstände und unverbindliche Übungen:
 
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A für das Realgymnasium.
 
-## 2. Oberstufe
+### 2. Oberstufe
 
 ## a) PFLICHTGEGENSTÄNDE
+
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrverpflichtungs-gruppe2) |
+
+| Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
+
+| Deutsch | mindestens 114) | (I) |
+
+| Erste lebende Fremdsprache | mindestens 114) | (I) |
+
+| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+
+| Geschichte und Politische Bildung | mindestens 6 | III |
+
+| Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
+
+| Mathematik | mindestens 124) | (II) |
+
+| Biologie und Umweltbildung | mindestens 6 | III |
+
+| Chemie | mindestens 4 | (III) |
+
+| Physik | mindestens 6 | (III) |
+
+| Psychologie und Philosophie | mindestens 4 | III |
+
+| Informatik | mindestens 2 | II |
+
+| Musik | mindestens 2 | (IVa) |
+
+| Kunst und Gestaltung | mindestens 2 | (IVa) |
+
+| alternativ Musik oder Kunst und Gestaltung | mindestens 1 | (IVa) |
+
+| Bewegung und Sport | mindestens 20 | (IVa) |
+
+| Sportkunde | mindestens 6 | III5) |
+
+| Summe der Pflichtgegenstände – Kernbereich | 117 |
+
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
+
+| schulautonom6) | 3-15 |
+
+| Summe autonomer Bereich | höchstens 19 |
+
+| Gesamtwochenstundenzahl | 130-136 |
+
+1 In höchstens zwei Pflichtgegenständen (ausgenommen die Pflichtgegenstände Religion und Ethik) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafeln (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen nicht im Lehrplan vorgesehene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren, sowie nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil der Lehrverpflichtungsgruppe.
+
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
+4 Mindestens zwei Wochenstunden pro Klasse.
+
+5 In der 7. und 8. Klasse jedoch II.
+
+6 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
+
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflich-tungsgruppe |
 
@@ -232,61 +682,59 @@ Wie Lehrplan des Realgymnasiums, Anlage A.
 
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
-| Mathematik | 3 | 3 | 3 | 3 | 12 | (II) |
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
 
 | Biologie und Umweltbildung | 2 | 2 | – | 2 | 6 | III |
 
 | Chemie | – | – | 2 | 2 | 4 | (III) |
 
-| Physik | – | 2 | 2 | 2 | 6 | (III) |
+| Physik | – | 2 | 3 | 2 | 7 | (III) |
 
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | 2 | /Dokumente/Bundesnormen/NOR40250524/hauptdokument.img1is.jpg | 1 | – | – | 2 | /Dokumente/Bundesnormen/NOR40250524/hauptdokument.img2is.jpg | +1 | (IVa) |
+| Musik | 2 | /Dokumente/Bundesnormen/NOR40264300/hauptdokument.img1is.jpg | 12) | – | – | 2 | /Dokumente/Bundesnormen/NOR40264300/hauptdokument.img2is.jpg | +1 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 2 |
 
-| Bewegung und Sport 2) | 7 | 7 | 7 | 5 | 26 | (IVa) |
+| Bewegung und Sport3) | 7 | 7 | 6 | 4 | 24 | (IVa) |
 
-| Sportkunde2) | 1 | 1 | 2 | 2 | 6 | III3) |
+| Sportkunde3) | 1 | 1 | 2 | 2 | 6 | III4) |
 
-| Summe der Pflichtgegenstände | 33 | 30 | 33 | 33 | 129 |
-
-| /Dokumente/Bundesnormen/NOR40250524/hauptdokument.img3is.png |
+| Summe der Pflichtgegenstände | 34 | 31 | 33 | 32 | 130 |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
-| Gesamtwochenstundenzahl aa) + bb) | 135 |
-
-_________________
+| Gesamtwochenstundenzahl aa) + bb) | 136 |
 
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-2 Typenbildende Pflichtgegenstände.
+2 Alternative Pflichtgegenstände.
 
-3 In der 7. und 8. Klasse jedoch II.
+3 Typenbildende Pflichtgegenstände.
+
+4 In der 7. und 8. Klasse jedoch II.
 
 bb) Wahlpflichtgegenstände
 
 Wie Anlage A, mit folgender Abweichung:
 
-Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Kunst und Gestaltung ist einzufügen:
+Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Kunst und Gestaltung ist folgende Zeile einzufügen:
 
-| Sportkunde | – | (2) | (2) | (2) | 4/2 6) | III |
+| Sportkunde | (2) | (2) | (2) | 4/26) | III |
 
 ## b) FREIGEGENSTÄNDE
 
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A.
 
 ## c) UNVERBINDLICHE ÜBUNGEN
 
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A.
 
 ## d) FÖRDERUNTERRICHT
 
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A.
 
 ## e) DEUTSCHFÖRDERKLASSEN
 
@@ -300,9 +748,7 @@ Wie Lehrplan des Realgymnasiums, Anlage A.
 
 | Gesamtwochenstundenzahl | x3) |
 
-____________________
-
-1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
 
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
@@ -310,13 +756,13 @@ ____________________
 
 Freigegenstände und unverbindliche Übungen:
 
-Wie Lehrplan der Oberstufe des Realgymnasiums, Anlage A.
+Wie Anlage A.
 
 ## SIEBENTER TEIL
 
 ## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-Siehe Anlage A.
+Wie Anlage A.
 
 ## ACHTER TEIL
 
@@ -326,81 +772,69 @@ Siehe Anlage A.
 
 ## a) Pflichtgegenstände
 
-Wie Lehrplan des Realgymnasiums, Anlage A, mit folgenden Abweichungen:
-
-### MATHEMATIK
-
-Wie Lehrplan des Realgymnasiums, Anlage A.
-
-### CHEMIE
-
-Wie Lehrplan des Realgymnasiums, Anlage A.
-
-### TECHNIK UND DESIGN
-
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A für das Realgymnasium, mit folgenden Abweichungen:
 
 ### BEWEGUNG UND SPORT
 
 ### Unterstufe
 
-### Bildungs- und Lehraufgabe (1. bis 4. Klasse)
+### Bildungs- und Lehraufgabe (1. bis 4. Klasse):
 
 Der Bewegungs- und Sportunterricht hat die Aufgabe, dass Schülerinnen und Schüler umfassende bewegungs- und sportbezogene Handlungskompetenzen (Fach-, Methoden-, Sozial- und Selbstkompetenz), ein individuelles Bewegungs- und Sportverständnis sowie eine grundlegende Bewegungsbereitschaft für ein achtsames, verantwortliches und selbstbestimmtes sportliches Handeln erwerben.1
 
 Der Unterricht ist von folgende Absichten geprägt:
 
-  - – Erweiterung von Bewegungserfahrungen auf der Basis einer breiten koordinativen und konditionellen Grundlagenschulung um ein umfassendes Körperkonzept und Körperbewusstsein zu entwickeln.
+- – Erweiterung von Bewegungserfahrungen auf der Basis einer breiten koordinativen und konditionellen Grundlagenschulung um ein umfassendes Körperkonzept und Körperbewusstsein zu entwickeln.
 
-  - – Erlernen von grundlegenden Bewegungsformen und Sportarten mit dem Ziel der Aneignung von Fertigkeiten und Wissen – unter Berücksichtigung von Aspekten wie Sicherheit, Gesundheit und selbstverantwortlichem Handeln.
+- – Erlernen von grundlegenden Bewegungsformen und Sportarten mit dem Ziel der Aneignung von Fertigkeiten und Wissen – unter Berücksichtigung von Aspekten wie Sicherheit, Gesundheit und selbstverantwortlichem Handeln.
 
-  - – Übernahme von vorgegebenen und Entwicklung von persönlichen Zielvorstellungen sowie Ausbildung entsprechender Handlungsbereitschaft.2
+- – Übernahme von vorgegebenen und Entwicklung von persönlichen Zielvorstellungen sowie Ausbildung entsprechender Handlungsbereitschaft.2
 
-  - – reflexive Auseinandersetzung mit bewegungs- und sportbezogenen Lernanlässen.
+- – reflexive Auseinandersetzung mit bewegungs- und sportbezogenen Lernanlässen.
 
-  - – Entwicklung und Reflexion von Leistungsbereitschaft, Leistungsrealisierung und wettkampforientiertem Sporttreiben.
+- – Entwicklung und Reflexion von Leistungsbereitschaft, Leistungsrealisierung und wettkampforientiertem Sporttreiben.
 
-  - – Motivation und Freude an Bewegung, Spiel und Sport erfahren.
+- – Motivation und Freude an Bewegung, Spiel und Sport erfahren.
 
-  - – Bereitschaften und Fähigkeiten entwickeln (auch über die Schulzeit hinaus) Spiel, Sport und Bewegung für sich und andere anzuregen, zu organisieren und zu leiten.
+- – Bereitschaften und Fähigkeiten entwickeln (auch über die Schulzeit hinaus) Spiel, Sport und Bewegung für sich und andere anzuregen, zu organisieren und zu leiten.
 
-  - – Kooperation mit und Hinführen zu außerschulischen Sporteinrichtungen (Sportvereine, Sportverbände, ...) zur Vertiefung des Sportartenkönnens sowie Kennenlernen von Funktionen (zB Übungsleiter und Übungsleiterin, Trainer und Trainerin, Funktionär und Funktionärin) als zukünftige Arbeitsmöglichkeiten im Sportvereins- bzw. verbandswesen.
+- – Kooperation mit und Hinführen zu außerschulischen Sporteinrichtungen (Sportvereine, Sportverbände, ...) zur Vertiefung des Sportartenkönnens sowie Kennenlernen von Funktionen (zB Übungsleiter und Übungsleiterin, Trainer und Trainerin, Funktionär und Funktionärin) als zukünftige Arbeitsmöglichkeiten im Sportvereins- bzw. verbandswesen.
 
-  - – Hinterfragen der gesellschaftlichen Bedingungen von Bewegung und Sport in ihrer Genese (ua. kulturhistorischer Ursprung bestimmter Sportarten und damit verbundene implizite Wirkungen)8, ihrem Geltungsanspruch (ua. Bedeutung von Gesundheit, Instrumentalisierungsdebatte) und der Bedeutung für die Gesellschaft sowie Diskussion von ethischen Implikationen (ua. Verletzungsrisiko, ökologischer Impact von Sport).7
+- – Hinterfragen der gesellschaftlichen Bedingungen von Bewegung und Sport in ihrer Genese (ua. kulturhistorischer Ursprung bestimmter Sportarten und damit verbundene implizite Wirkungen)8, ihrem Geltungsanspruch (ua. Bedeutung von Gesundheit, Instrumentalisierungsdebatte) und der Bedeutung für die Gesellschaft sowie Diskussion von ethischen Implikationen (ua. Verletzungsrisiko, ökologischer Impact von Sport).7
 
 Auf der Basis dieser Zielvorstellungen sollen Schülerinnen und Schüler die Bedeutung von Bewegung und Sport vor dem Hintergrund ihrer Lebensentwürfe (Bewegung und Sporttreiben für sich, im sozialen Umfeld, im Verein und in der Familie) prüfen und weiterentwickeln.
 
-### Didaktische Grundsätze (1. bis 4. Klasse)
+### Didaktische Grundsätze (1. bis 4. Klasse):
 
 In den Kompetenzbereichen des Jahrgangs für Schulen unter besonderer Berücksichtigung der sportlichen Ausbildung werden jeweils jene Kompetenzziele beschrieben, deren Entwicklung bis zu einer bestimmten Klasse abgeschlossen sein soll. Für die Kompetenzentwicklung der Schülerinnen und Schüler und die Sicherung des Lernerfolges sind daher nachfolgende Hinweise für die Lern- und Aufgabenkultur bedeutsam:
 
-  - – Setzen von lernwirksamen Entwicklungsreizen auf physischer, psychischer, sozialer und kognitiver Ebene
+- – Setzen von lernwirksamen Entwicklungsreizen auf physischer, psychischer, sozialer und kognitiver Ebene
 
-  - – systematisches Erlernen, Üben, Variieren und Verbessern sowohl im Rahmen von offenen (ua. erfahrungsorientierten, kooperativen, spielerischen und projektorientierten) Lernangeboten und -formen mit selbstständigen Erarbeitungsphasen als auch in geschlossenen, instruktiven Vermittlungsformen (ua. Übungsreihen)
+- – systematisches Erlernen, Üben, Variieren und Verbessern sowohl im Rahmen von offenen (ua. erfahrungsorientierten, kooperativen, spielerischen und projektorientierten) Lernangeboten und -formen mit selbstständigen Erarbeitungsphasen als auch in geschlossenen, instruktiven Vermittlungsformen (ua. Übungsreihen)
 
-  - – Einbeziehung und Nutzung relevanter Lernunterlagen sowie von persönlichen Aufzeichnungen der Schülerinnen und Schüler (Sammelmappe)
+- – Einbeziehung und Nutzung relevanter Lernunterlagen sowie von persönlichen Aufzeichnungen der Schülerinnen und Schüler (Sammelmappe)
 
-  - – Einbeziehung der Schülerinnen und Schüler in die an Lernzielen sowie am Bildungsgehalt orientierte Unterrichtsgestaltung2 (ua. Planung, Gestaltung und Reflexion des Unterrichts, auch in Fragen der Trainingsgestaltung)
+- – Einbeziehung der Schülerinnen und Schüler in die an Lernzielen sowie am Bildungsgehalt orientierte Unterrichtsgestaltung2 (ua. Planung, Gestaltung und Reflexion des Unterrichts, auch in Fragen der Trainingsgestaltung)
 
-  - – Abstimmung der Sozialformen auf das jeweilige Kompetenzziel
+- – Abstimmung der Sozialformen auf das jeweilige Kompetenzziel
 
-  - – Vermittlung kognitiver Grundlagen zur Leistungsverbesserung10
+- – Vermittlung kognitiver Grundlagen zur Leistungsverbesserung10
 
-  - – Analyse der Strukturen von erworbenen Fertigkeiten, um diese in unterschiedlichen Bewegungskontexten nutzen zu können (Transfer)
+- – Analyse der Strukturen von erworbenen Fertigkeiten, um diese in unterschiedlichen Bewegungskontexten nutzen zu können (Transfer)
 
-  - – Einsatz unterschiedlicher Aufgabenformate zum Erwerb von Kompetenzen und zur Erhebung des Kompetenzstands sowie zur Leistungsfeststellung
+- – Einsatz unterschiedlicher Aufgabenformate zum Erwerb von Kompetenzen und zur Erhebung des Kompetenzstands sowie zur Leistungsfeststellung
 
-  - – Einsatz gezielter Aufgabenstellungen, um Bewegen und Sport außerhalb des Sportunterrichts anzuregen (Hausaufgaben)1
+- – Einsatz gezielter Aufgabenstellungen, um Bewegen und Sport außerhalb des Sportunterrichts anzuregen (Hausaufgaben)1
 
 Schulorganisatorische Hinweise:
 
-  - – Im Rahmen von Schulveranstaltungen soll ein vertiefender Kompetenzerwerb gezielt und inhaltsbezogen erfolgen.
+- – Im Rahmen von Schulveranstaltungen soll ein vertiefender Kompetenzerwerb gezielt und inhaltsbezogen erfolgen.
 
-  - – Zur Unterstützung und Erweiterung des Kompetenzerwerbs sind Erfahrungen aus der Teilnahme an Sportfesten und Schulwettkämpfen hinsichtlich ihrer Möglichkeiten umzusetzen.
+- – Zur Unterstützung und Erweiterung des Kompetenzerwerbs sind Erfahrungen aus der Teilnahme an Sportfesten und Schulwettkämpfen hinsichtlich ihrer Möglichkeiten umzusetzen.
 
-  - – Eine Abstimmung im Fachteam zur weiteren Konkretisierung/Umsetzung des Lehrplans über alle Klassen ist vorzunehmen, entsprechende Konzepte sind auszuarbeiten.
+- – Eine Abstimmung im Fachteam zur weiteren Konkretisierung/Umsetzung des Lehrplans über alle Klassen ist vorzunehmen, entsprechende Konzepte sind auszuarbeiten.
 
-  - – Impulse zur Nutzung weiterer Bewegungsangebote im Sinne einer bewegungsorientierten Schulkultur sind in der Schule einzubringen.
+- – Impulse zur Nutzung weiterer Bewegungsangebote im Sinne einer bewegungsorientierten Schulkultur sind in der Schule einzubringen.
 
 Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Interkulturelle Bildung5, Politische Bildung7, Reflexive Geschlechterpädagogik und Gleichstellung9, Sprachliche Bildung und Lesen10, Umweltbildung für nachhaltige Entwicklung11, Verkehrs- und Mobilitätsbildung12
 
@@ -416,17 +850,17 @@ Sport und Sinn
 
 Bewegen und Sporttreiben sind sinnoffene Phänomene, die durch die Sporttreibenden individuell, aber auch in sozialen Gruppen mit Sinn gefüllt werden.1 Die Sinnperspektiven haben auch eine bedeutsame motivationale Funktion:
 
-  - – Leisten und Leistung in Sach-, Selbst- und Sozialbezug erfahren, verstehen und reflektieren
+- – Leisten und Leistung in Sach-, Selbst- und Sozialbezug erfahren, verstehen und reflektieren
 
-  - – sich selbst und etwas wahrnehmen, gestalten und darstellen
+- – sich selbst und etwas wahrnehmen, gestalten und darstellen
 
-  - – sich selbst und etwas erleben und wagen
+- – sich selbst und etwas erleben und wagen
 
-  - – um etwas (Ziele), mit etwas (Materialien) und als etwas (Funktionen, Rollen, Positionen) spielen
+- – um etwas (Ziele), mit etwas (Materialien) und als etwas (Funktionen, Rollen, Positionen) spielen
 
-  - – Bewegungsbeziehungen im Sport erleben und reflektieren: miteinander (kooperieren), gegeneinander (konkurrieren), füreinander (helfen, unterstützen) und nebeneinander
+- – Bewegungsbeziehungen im Sport erleben und reflektieren: miteinander (kooperieren), gegeneinander (konkurrieren), füreinander (helfen, unterstützen) und nebeneinander
 
-  - – gesundheitliche Wirkungen erfahren
+- – gesundheitliche Wirkungen erfahren
 
 Mensch und Gesellschaft
 
@@ -446,13 +880,13 @@ SOZIALKOMPETENZ: bezieht sich auf das Wissen und die Bereitschaft, das eigene Ha
 
 SELBSTKOMPETENZ: inkludiert das Wissen und die Bereitschaft, sich mit persönlichen Erlebnissen und Erfahrungen in unterschiedlichen Bewegungsbereichen auseinander-zu-setzen, deren Bedeutung für sich selbst zu erschließen und in ein entwicklungsförderliches Selbstkonzept einzubinden (Gesamtbild der eigenen Persönlichkeit).2
 
-### Kompetenzbeschreibungen, Lehrstoff (1. – 4. Klasse)
+### Kompetenzbeschreibungen, Lehrstoff (1. bis 4. Klasse):
 
-### 1. – 4. klassenübergreifende Fachkompetenz:
+### 1. bis 4. klassenübergreifende Fachkompetenz:
 
 Die Schülerinnen und Schüler können
 
-  - – ihre individuellen koordinativen und konditionellen Fähigkeiten und Fertigkeiten in unterschiedlichen Situationen altersadäquat zeigen.
+- – ihre individuellen koordinativen und konditionellen Fähigkeiten und Fertigkeiten in unterschiedlichen Situationen altersadäquat zeigen.
 
 1. Klasse:
 
@@ -460,99 +894,99 @@ Die Schülerinnen und Schüler können
 
 Die Schülerinnen und Schülern können
 
-  - – im Rahmen kleiner Bewegungs- und Sportspiele grundlegende Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik und Anwenden von Regeln demonstrieren und Wissen dazu wiedergeben.
+- – im Rahmen kleiner Bewegungs- und Sportspiele grundlegende Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik und Anwenden von Regeln demonstrieren und Wissen dazu wiedergeben.
 
-  - – grundlegende Bewegungsfertigkeiten in den Bereichen Laufen, Springen, Werfen/Stoßen ausführen und Technikmerkmale beschreiben.
+- – grundlegende Bewegungsfertigkeiten in den Bereichen Laufen, Springen, Werfen/Stoßen ausführen und Technikmerkmale beschreiben.
 
-  - – grundlegende rhythmische und kreative Bewegungen in den Bereichen Gymnastik, Tanz und Bewegungskünste ausführen.8
+- – grundlegende rhythmische und kreative Bewegungen in den Bereichen Gymnastik, Tanz und Bewegungskünste ausführen.8
 
-  - – grundlegende Gewandtheit in Zweikämpfen/Selbstverteidigung umsetzen.
+- – grundlegende Gewandtheit in Zweikämpfen/Selbstverteidigung umsetzen.
 
-  - – turnerische Grundfertigkeiten in vielfältigen Bewegungssituationen ausführen und beschreiben.
+- – turnerische Grundfertigkeiten in vielfältigen Bewegungssituationen ausführen und beschreiben.
 
 Anwendungsbereiche
 
 kleine Bewegungs- und Sportspiele
 
-  - – Spielobjekte auch in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik).
+- – Spielobjekte auch in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik).
 
-  - – Bewegungen von Mitspielerinnen und Mitspieler erkennen und darauf situationsgerecht reagieren (Taktik).
+- – Bewegungen von Mitspielerinnen und Mitspieler erkennen und darauf situationsgerecht reagieren (Taktik).
 
 Laufen, Springen, Werfen/Stoßen
 
-  - – Grobformen leichtathletischer Disziplinen ausführen sowie grundlegende Bewegungsmerkmale beschreiben.
+- – Grobformen leichtathletischer Disziplinen ausführen sowie grundlegende Bewegungsmerkmale beschreiben.
 
-  - – aus verschiedenen Positionen starten und kurze Strecken sprinten sowie das Alter in Minuten gleichmäßig laufen.
+- – aus verschiedenen Positionen starten und kurze Strecken sprinten sowie das Alter in Minuten gleichmäßig laufen.
 
-  - – den Anlauf in weite/hohe Sprünge mit linkem und rechtem Bein umsetzen.
+- – den Anlauf in weite/hohe Sprünge mit linkem und rechtem Bein umsetzen.
 
-  - – Gegenstände mit Dreischritt Anlauftechnik weit werfen.
+- – Gegenstände mit Dreischritt Anlauftechnik weit werfen.
 
 Gymnastik, Tanz und Bewegungskünste
 
-  - – Rhythmen erkennen und in Bewegung umsetzen sowie vorgegebene Bewegungen rhythmisch nachmachen.
+- – Rhythmen erkennen und in Bewegung umsetzen sowie vorgegebene Bewegungen rhythmisch nachmachen.
 
-  - – sich durch einfache Tanzformen und Bewegungskünste ausdrücken.
+- – sich durch einfache Tanzformen und Bewegungskünste ausdrücken.
 
-  - – Gymnastik ohne und mit Handgerät ausführen.
+- – Gymnastik ohne und mit Handgerät ausführen.
 
-  - – einfache Bewegungskünste ohne und mit verschiedenen Materialien und Geräten ausführen.
+- – einfache Bewegungskünste ohne und mit verschiedenen Materialien und Geräten ausführen.
 
 Zweikämpfe/Selbstverteidigung
 
-  - – Körperkräfte und deren Wirkung (Macht und Gewalt) erkennen.
+- – Körperkräfte und deren Wirkung (Macht und Gewalt) erkennen.
 
-  - – Grenzen erkennen und setzen; Stopp Signale setzen und beachten.12
+- – Grenzen erkennen und setzen; Stopp Signale setzen und beachten.12
 
-  - – sicher fallen und abrollen. (Fallschule)
+- – sicher fallen und abrollen. (Fallschule)
 
 turnerische Grundfertigkeiten
 
-  - – vielfältige Bewegungsformen am Boden, an Geräten und Gerätekombinationen: stützen, hangeln, klettern, schaukeln, schwingen, rollen, drehen, auf stabilen und labilen Unterlagen und Geräten balancieren.
+- – vielfältige Bewegungsformen am Boden, an Geräten und Gerätekombinationen: stützen, hangeln, klettern, schaukeln, schwingen, rollen, drehen, auf stabilen und labilen Unterlagen und Geräten balancieren.
 
-  - – beidbeinig von einem Sprunggerät abspringen und sicher landen.
+- – beidbeinig von einem Sprunggerät abspringen und sicher landen.
 
-  - – normierte Turnelemente auf grundlegendem Niveau ausführen. (zB Turn10)
+- – normierte Turnelemente auf grundlegendem Niveau ausführen. (zB Turn10)
 
 ### Kompetenzbereich Methodenkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – wesentliche Kriterien und Rahmenbedingungen für das sportliche Üben und Trainieren benennen.
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Üben und Trainieren benennen.
 
 Anwendungsbereiche
 
-  - – wesentliche Bewegungsmerkmale ausgewählter sportlicher Bewegungen beschreiben (Bewegungslernen).10
+- – wesentliche Bewegungsmerkmale ausgewählter sportlicher Bewegungen beschreiben (Bewegungslernen).10
 
-  - – Turngeräte sicher nutzen sowie Gefahrenquellen und Sicherheitsmaßnahmen nennen (Sicherheit).
+- – Turngeräte sicher nutzen sowie Gefahrenquellen und Sicherheitsmaßnahmen nennen (Sicherheit).
 
-  - – die Bedeutung von Hygiene und zweckmäßiger Ausrüstung für die sportliche Tätigkeit erklären (Gesundheit).
+- – die Bedeutung von Hygiene und zweckmäßiger Ausrüstung für die sportliche Tätigkeit erklären (Gesundheit).
 
 ### Kompetenzbereich Sozialkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – in Kleingruppen situationsadäquat und zielorientiert kommunizieren und kooperieren.
+- – in Kleingruppen situationsadäquat und zielorientiert kommunizieren und kooperieren.
 
 Anwendungsbereiche
 
-  - – Gruppenregeln verstehen, kommunizieren, vereinbaren und überprüfen.
+- – Gruppenregeln verstehen, kommunizieren, vereinbaren und überprüfen.
 
-  - – persönliches Verhalten in (Klein-) Gruppen auf allgemeiner Ebene wahrnehmen und beschreiben.
+- – persönliches Verhalten in (Klein-) Gruppen auf allgemeiner Ebene wahrnehmen und beschreiben.
 
-  - – grundlegende Aspekte von Kommunikationsprozessen in Gruppen nennen (ua.: Wie wird miteinander gesprochen? Wie wird zugehört? Auf wen wird reagiert?).5
+- – grundlegende Aspekte von Kommunikationsprozessen in Gruppen nennen (ua.: Wie wird miteinander gesprochen? Wie wird zugehört? Auf wen wird reagiert?).5
 
-  - – eigene Rolle bei Gemeinschaftsaufgaben wahrnehmen (zB Geräteaufbau).
+- – eigene Rolle bei Gemeinschaftsaufgaben wahrnehmen (zB Geräteaufbau).
 
 ### Kompetenzbereich Selbstkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – den Körper und die eigene körperliche Leistungsfähigkeit wahrnehmen.
+- – den Körper und die eigene körperliche Leistungsfähigkeit wahrnehmen.
 
 Anwendungsbereiche
 
-  - – körperliche Abläufe wie Anstrengung – Ermüdung – Erholung und konditionelle Fähigkeiten (Kraft, Ausdauer, Beweglichkeit, …) wahrnehmen und das Körpererleben in einfacher Weise versprachlichen.
+- – körperliche Abläufe wie Anstrengung – Ermüdung – Erholung und konditionelle Fähigkeiten (Kraft, Ausdauer, Beweglichkeit, …) wahrnehmen und das Körpererleben in einfacher Weise versprachlichen.
 
 2. Klasse:
 
@@ -560,103 +994,103 @@ Anwendungsbereiche
 
 Die Schülerinnen und Schüler können
 
-  - – grundlegende Spielfähigkeiten und Spielfertigkeiten in Spielsituationen und vereinfachten Sport- und Rückschlagspielen in den Bereichen Technik, Taktik und in der Regelkunde im Spiel demonstrieren.
+- – grundlegende Spielfähigkeiten und Spielfertigkeiten in Spielsituationen und vereinfachten Sport- und Rückschlagspielen in den Bereichen Technik, Taktik und in der Regelkunde im Spiel demonstrieren.
 
-  - – ihr technisches Fertigkeitsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf zeigen.
+- – ihr technisches Fertigkeitsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf zeigen.
 
-  - – einfache Grundelemente gestalterischer Bewegungsformen in Gymnastik, Tanz, Bewegungskünsten ausführen.
+- – einfache Grundelemente gestalterischer Bewegungsformen in Gymnastik, Tanz, Bewegungskünsten ausführen.
 
-  - – einfache Techniken in Kampfformen/Selbstverteidigung anwenden.
+- – einfache Techniken in Kampfformen/Selbstverteidigung anwenden.
 
-  - – turnerische Grundfertigkeiten an verschiedenen Geräten und am Boden in vielfältigen Bewegungssituationen demonstrieren und in ihren Grundlagen beschreiben.
+- – turnerische Grundfertigkeiten an verschiedenen Geräten und am Boden in vielfältigen Bewegungssituationen demonstrieren und in ihren Grundlagen beschreiben.
 
-  - – einfache sportartspezifische Techniken mit einem gleitenden Sportgerät sicher anwenden sowie Bewegungsmerkmale beschreiben und sicherheitsrelevante Bestimmungen (zB Pistenregeln) wiedergeben. (Diese Kompetenz kann auf Beschluss des SGA auch in eine andere Klasse der Sekundarstufe I verlegt werden)
+- – einfache sportartspezifische Techniken mit einem gleitenden Sportgerät sicher anwenden sowie Bewegungsmerkmale beschreiben und sicherheitsrelevante Bestimmungen (zB Pistenregeln) wiedergeben. (Diese Kompetenz kann auf Beschluss des SGA auch in eine andere Klasse der Sekundarstufe I verlegt werden)
 
-  - – sicher in zwei Schwimmlagen in der Grundtechnik schwimmen, tauchen und ins Wasser springen sowie Bewegungsmerkmale beschreiben und Baderegeln wiedergeben. (Diese Kompetenz kann auf Beschluss des SGA auch in eine andere Klasse der Sekundarstufe I verlegt werden)
+- – sicher in zwei Schwimmlagen in der Grundtechnik schwimmen, tauchen und ins Wasser springen sowie Bewegungsmerkmale beschreiben und Baderegeln wiedergeben. (Diese Kompetenz kann auf Beschluss des SGA auch in eine andere Klasse der Sekundarstufe I verlegt werden)
 
 Anwendungsbereich
 
 vereinfachte Sport- und Rückschlagspiele
 
-  - – Spielobjekte, auch unter Wettkampfbedingungen, in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik).
+- – Spielobjekte, auch unter Wettkampfbedingungen, in Bewegung annehmen, zuspielen, führen und ein Ziel treffen (Technik).
 
-  - – Spielpositionen einnehmen, Zuspielmöglichkeiten erkennen (Taktik).
+- – Spielpositionen einnehmen, Zuspielmöglichkeiten erkennen (Taktik).
 
 Lauf, Sprung und Wurf
 
-  - – vielfältige Spiel-, Trainings- und Wettkampfformen durchführen.
+- – vielfältige Spiel-, Trainings- und Wettkampfformen durchführen.
 
-  - – variantenreiche leichtathletische Techniken auch mit alternativen Übungsgeräten erproben.
+- – variantenreiche leichtathletische Techniken auch mit alternativen Übungsgeräten erproben.
 
 Gymnastik, Tanz, Bewegungskünste
 
-  - – gymnastische Elemente mit Geräten ausführen.
+- – gymnastische Elemente mit Geräten ausführen.
 
-  - – einfache Tanzelemente variieren und kombinieren, erfinden und gestalten.
+- – einfache Tanzelemente variieren und kombinieren, erfinden und gestalten.
 
 Kampfformen/Selbstverteidigung
 
-  - – einfache Elemente der Selbstverteidigung sowie nonverbale und verbale Signale erkennen und deren Wirkung reflektieren.
+- – einfache Elemente der Selbstverteidigung sowie nonverbale und verbale Signale erkennen und deren Wirkung reflektieren.
 
 turnerische Grundfertigkeiten
 
-  - – die Technik beim Turnen am Boden und an Geräten vorzeigen.
+- – die Technik beim Turnen am Boden und an Geräten vorzeigen.
 
-  - – normierte Turnelemente mit dem Fokus auf Technik, Haltung und Dynamik ausführen und verbinden.
+- – normierte Turnelemente mit dem Fokus auf Technik, Haltung und Dynamik ausführen und verbinden.
 
-  - – Sprungbewegungen ausführen und sicher landen.
+- – Sprungbewegungen ausführen und sicher landen.
 
 Schwimmen
 
-  - – Verhalten des Körpers im und unter Wasser wahrnehmen
+- – Verhalten des Körpers im und unter Wasser wahrnehmen.
 
-  - – Schwimmabzeichen (zB Fahrtenschwimmer/Allroundschwimmer) erwerben
+- – Schwimmabzeichen (zB Fahrtenschwimmer/Allroundschwimmer) erwerben.
 
-  - – Wettkämpfe mit richtiger Technik bestreiten
+- – Wettkämpfe mit richtiger Technik bestreiten.
 
 ### Kompetenzbereich Methodenkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln erklären.10
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln erklären.10
 
 Anwendungsbereiche
 
-  - – Wissen über Bewegungsmerkmale anwenden, um Mitschülerinnen und Mitschüler in Lernprozessen zu unterstützen (Bewegungslernen).
+- – Wissen über Bewegungsmerkmale anwenden, um Mitschülerinnen und Mitschüler in Lernprozessen zu unterstützen (Bewegungslernen).
 
-  - – Gefahren und Gefahrensituationen erkennen, begründen sowie Sicherheitsmaßnahmen verstehen (Sicherheit).
+- – Gefahren und Gefahrensituationen erkennen, begründen sowie Sicherheitsmaßnahmen verstehen (Sicherheit).
 
-  - – funktionelle und gesundheitsförderliche Bewegungsmuster vorzeigen und erklären, (Alltags-) Bewegungen funktionell und anatomisch richtig ausführen (Gesundheit).
+- – funktionelle und gesundheitsförderliche Bewegungsmuster vorzeigen und erklären, (Alltags-) Bewegungen funktionell und anatomisch richtig ausführen (Gesundheit).
 
-  - – Grundsätze der Hygiene und Körperpflege beachten (Gesundheit).
+- – Grundsätze der Hygiene und Körperpflege beachten (Gesundheit).
 
-  - – einfache organisatorische Aufgaben übernehmen (Organisation).
+- – einfache organisatorische Aufgaben übernehmen (Organisation).
 
 ### Kompetenzbereich Sozialkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – faires und nicht faires Verhalten differenzieren und sich selbst fair verhalten.5, 7
+- – faires und nicht faires Verhalten differenzieren und sich selbst fair verhalten.5, 7
 
 Anwendungsbereiche
 
-  - – an Verhaltensvereinbarungen mitwirken, diese überprüfen und Abweichungen lernwirksam benennen.
+- – an Verhaltensvereinbarungen mitwirken, diese überprüfen und Abweichungen lernwirksam benennen.
 
-  - – Gruppenziele in kleinen Gruppen definieren.2
+- – Gruppenziele in kleinen Gruppen definieren.2
 
-  - – eigene Regelverstöße erkennen und Konsequenzen akzeptieren.
+- – eigene Regelverstöße erkennen und Konsequenzen akzeptieren.
 
 ### Kompetenzbereich Selbstkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – die eigene sportliche Leistungsfähigkeit in Bezug auf sportliche Anforderungen wahrnehmen und im Hinblick auf weitere sportliche Entwicklungen realistisch einschätzen.
+- – die eigene sportliche Leistungsfähigkeit in Bezug auf sportliche Anforderungen wahrnehmen und im Hinblick auf weitere sportliche Entwicklungen realistisch einschätzen.
 
 Anwendungsbereiche
 
-  - – geeignete individuelle Ziele setzen sowie Kriterien zur Zielerreichung festlegen.2
+- – geeignete individuelle Ziele setzen sowie Kriterien zur Zielerreichung festlegen.2
 
-  - – die Anteile von Anstrengung, eigenen Fähigkeiten sowie äußeren Einflüssen (ua. erlebte Sicherheit in der Klassengemeinschaft) an der Zielerreichung erkennen und für Motivation und Lernen nutzen.
+- – die Anteile von Anstrengung, eigenen Fähigkeiten sowie äußeren Einflüssen (ua. erlebte Sicherheit in der Klassengemeinschaft) an der Zielerreichung erkennen und für Motivation und Lernen nutzen.
 
 3. Klasse:
 
@@ -664,69 +1098,69 @@ Anwendungsbereiche
 
 Die Schülerinnen und Schüler können
 
-  - – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik in Sport- und Rückschlagspielen demonstrieren und regelkonform anwenden.
+- – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik in Sport- und Rückschlagspielen demonstrieren und regelkonform anwenden.
 
-  - – ihr individuell gesetztes technisches Fertigkeits- und Leistungsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf erreichen und einfache Prinzipien des Übens und Trainierens nennen.
+- – ihr individuell gesetztes technisches Fertigkeits- und Leistungsniveau in den leichtathletischen Disziplinen Lauf, Sprung und Wurf erreichen und einfache Prinzipien des Übens und Trainierens nennen.
 
-  - – einfache Bewegungsfolgen in Gymnastik/Akrobatik/Tanz und Bewegungskünsten verbinden und präsentieren.
+- – einfache Bewegungsfolgen in Gymnastik/Akrobatik/Tanz und Bewegungskünsten verbinden und präsentieren.
 
-  - – in kleinen Kämpfen/bei der Selbstverteidigung einfache technische und taktische Elemente einsetzen sowie vereinbarte Regeln einhalten.
+- – in kleinen Kämpfen/bei der Selbstverteidigung einfache technische und taktische Elemente einsetzen sowie vereinbarte Regeln einhalten.
 
-  - – am Boden und an Geräten (zB Barren, Reck, Kasten, Schwebebalken, Trampolin, Ringe) Übungsverbindungen mit richtiger Technik ausführen, sensorisches Feedback nutzen und anhand von Bewegungsmerkmalen andern Rückmeldung geben.
+- – am Boden und an Geräten (zB Barren, Reck, Kasten, Schwebebalken, Trampolin, Ringe) Übungsverbindungen mit richtiger Technik ausführen, sensorisches Feedback nutzen und anhand von Bewegungsmerkmalen andern Rückmeldung geben.
 
-  - – einfache sportartspezifische Techniken mit einem rollenden Sportgerät sicher anwenden und auf Sicherheit und Gefahren achten.12 (Diese Kompetenz kann auf Beschluss des SGA auch in eine andere Klasse der Sekundarstufe I verlegt werden.)
+- – einfache sportartspezifische Techniken mit einem rollenden Sportgerät sicher anwenden und auf Sicherheit und Gefahren achten.12 (Diese Kompetenz kann auf Beschluss des SGA auch in eine andere Klasse der Sekundarstufe I verlegt werden.)
 
 Anwendungsbereiche
 
 Sport- und Rückschlagspiele
 
-  - – in Rückschlagspielen das Spielobjekt im Spiel halten (annehmen, zuspielen, führen und ein Ziel treffen) (Technik).
+- – in Rückschlagspielen das Spielobjekt im Spiel halten (annehmen, zuspielen, führen und ein Ziel treffen) (Technik).
 
-  - – sportspielspezifische Technikelemente mit unterschiedlichen Bällen und Übungsgeräten durchführen.
+- – sportspielspezifische Technikelemente mit unterschiedlichen Bällen und Übungsgeräten durchführen.
 
-  - – individual- und gruppentaktische Grundlagen (freilaufen, anbieten, formieren, …) im Spiel kennen, anwenden und reflektieren (Taktik).
+- – individual- und gruppentaktische Grundlagen (freilaufen, anbieten, formieren, …) im Spiel kennen, anwenden und reflektieren (Taktik).
 
 Boden- und Gerätturnen
 
-  - – gebundene Formen (zB Turn10) und offene Formen (zB Parkour/Freerunning) des Turnens zeigen.
+- – gebundene Formen (zB Turn10) und offene Formen (zB Parkour/Freerunning) des Turnens zeigen.
 
 ### Kompetenzbereich Methodenkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – wesentliche Kriterien und Rahmenbedingungen im sportlichen Handeln berücksichtigen und nutzen.
+- – wesentliche Kriterien und Rahmenbedingungen im sportlichen Handeln berücksichtigen und nutzen.
 
 Anwendungsbereiche
 
-  - – wesentliche Merkmale der eigenen Bewegungsausführung und der Bewegung anderer wahrnehmen, beschreiben und die Information für Lernprozesse nutzen (Bewegungslernen).10
+- – wesentliche Merkmale der eigenen Bewegungsausführung und der Bewegung anderer wahrnehmen, beschreiben und die Information für Lernprozesse nutzen (Bewegungslernen).10
 
-  - – bei Bewegungsausführungen sichern und Hilfestellungen anwenden, die Lernen von Bewegungen unterstützen (Sicherheit und Lernen).
+- – bei Bewegungsausführungen sichern und Hilfestellungen anwenden, die Lernen von Bewegungen unterstützen (Sicherheit und Lernen).
 
-  - – Auswirkungen von sportlicher Belastung und Erholung auf den Körper beschreiben (Gesundheit).
+- – Auswirkungen von sportlicher Belastung und Erholung auf den Körper beschreiben (Gesundheit).
 
-  - – organisatorische Aufgaben verstehen und übernehmen (Organisation).2
+- – organisatorische Aufgaben verstehen und übernehmen (Organisation).2
 
 ### Kompetenzbereich Sozialkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – eigene Meinungen und Interessen einbringen sowie die von anderen wahrnehmen und sich damit auseinandersetzen.5, 8
+- – eigene Meinungen und Interessen einbringen sowie die von anderen wahrnehmen und sich damit auseinandersetzen.5, 8
 
 Anwendungsbereiche
 
-  - – Positionen in Sportspielen (Gruppen- und Teamtaktik) und Funktionen in Gruppen (Schiedsrichter/in, Trainer/in, Kapitän/in, ...) wahrnehmen und reflektieren.
+- – Positionen in Sportspielen (Gruppen- und Teamtaktik) und Funktionen in Gruppen (Schiedsrichter/in, Trainer/in, Kapitän/in, ...) wahrnehmen und reflektieren.
 
-  - – Rollen in Gruppen erkennen, Schülerinnen und Schülern sowie Gruppen in sozial passender Weise Feedback geben und ein solches selbst annehmen.
+- – Rollen in Gruppen erkennen, Schülerinnen und Schülern sowie Gruppen in sozial passender Weise Feedback geben und ein solches selbst annehmen.
 
 ### Kompetenzbereich Selbstkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – eigene Emotionen wahrnehmen und regulieren.
+- – eigene Emotionen wahrnehmen und regulieren.
 
 Anwendungsbereiche
 
-  - – Emotionen anderer Schülerinnen und Schüler im sportlichen Handeln einschätzen können und sich dazu in Beziehung setzen.
+- – Emotionen anderer Schülerinnen und Schüler im sportlichen Handeln einschätzen können und sich dazu in Beziehung setzen.
 
 4. Klasse:
 
@@ -734,75 +1168,75 @@ Anwendungsbereiche
 
 Die Schülerinnen und Schüler können
 
-  - – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik unter Wettkampf-/Leistungsbedingungen in Sport- und Rückschlagspielen unter Einhaltung der Regeln demonstrieren.
+- – erweiterte Spielfähigkeiten und Spielfertigkeiten in den Bereichen Technik, Taktik unter Wettkampf-/Leistungsbedingungen in Sport- und Rückschlagspielen unter Einhaltung der Regeln demonstrieren.
 
-  - – im Rahmen der Teilnahme an einem leichtathletischen Mehrkampf die individuell optimale Leistung erbringen sowie Merkmale leichtathletischer Fertigkeiten kennen, beobachten und anderen rückmelden.
+- – im Rahmen der Teilnahme an einem leichtathletischen Mehrkampf die individuell optimale Leistung erbringen sowie Merkmale leichtathletischer Fertigkeiten kennen, beobachten und anderen rückmelden.
 
-  - – komplexe Bewegungsfolgen in Gymnastik/Akrobatik/Tanz/Bewegungskünsten verbinden und präsentieren.
+- – komplexe Bewegungsfolgen in Gymnastik/Akrobatik/Tanz/Bewegungskünsten verbinden und präsentieren.
 
-  - – einfache Abwehr- und Befreiungstechniken und -taktiken in kleinen Kämpfen/Selbstverteidigung/Kampfsport regelgerecht und fair anwenden.
+- – einfache Abwehr- und Befreiungstechniken und -taktiken in kleinen Kämpfen/Selbstverteidigung/Kampfsport regelgerecht und fair anwenden.
 
-  - – Übungsverbindungen am Boden und an Geräten aus dem Turn10 auf technisch korrektem Niveau in gebundenen und offenen Formen ausführen sowie anhand von Prinzipien der Bewegungslehre beschreiben und reflektieren.
+- – Übungsverbindungen am Boden und an Geräten aus dem Turn10 auf technisch korrektem Niveau in gebundenen und offenen Formen ausführen sowie anhand von Prinzipien der Bewegungslehre beschreiben und reflektieren.
 
 Anwendungsbereiche
 
 Sport- und Rückschlagspiele
 
-  - – wettkampfnahes Technik- und Taktiktraining durchführen; an Wettkämpfen teilnehmen
+- – wettkampfnahes Technik- und Taktiktraining durchführen; an Wettkämpfen teilnehmen
 
-  - – Selbständig Spiele durchführen; Spiele leiten.
+- – Selbständig Spiele durchführen; Spiele leiten.
 
 Gymnastik/Akrobatik/Tanz/Bewegungskünste
 
-  - – Einzel- und Gruppenchoreografie, Vorführungen; tänzerische, gymnastische und akrobatische Bewegungsformen zeigen.
+- – Einzel- und Gruppenchoreografie, Vorführungen; tänzerische, gymnastische und akrobatische Bewegungsformen zeigen.
 
 Boden- und Gerätturnen
 
-  - – an Wettkämpfen teilnehmen und Übungen formvoll präsentieren.
+- – an Wettkämpfen teilnehmen und Übungen formvoll präsentieren.
 
-  - – gegenseitig sichern und Hilfestellung leisten.
+- – gegenseitig sichern und Hilfestellung leisten.
 
 ### Kompetenzbereich Methodenkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln bewerten.
+- – wesentliche Kriterien und Rahmenbedingungen für das sportliche Handeln bewerten.
 
 Anwendungsbereiche
 
-  - – die Qualität von Bewegungsausführungen nach vorgegebenen Kriterien beobachten, bewerten sowie Methoden zur Verbesserung kennen und anwenden (Bewegungslernen).
+- – die Qualität von Bewegungsausführungen nach vorgegebenen Kriterien beobachten, bewerten sowie Methoden zur Verbesserung kennen und anwenden (Bewegungslernen).
 
-  - – angemessene Sicherheitsmaßnahmen vorausschauend treffen und sachgerecht umsetzen (Sicherheit).
+- – angemessene Sicherheitsmaßnahmen vorausschauend treffen und sachgerecht umsetzen (Sicherheit).
 
-  - – geeignete Übungen zur Dehnung, Kräftigung und Mobilisation auswählen und korrekt ausführen (Gesundheit).
+- – geeignete Übungen zur Dehnung, Kräftigung und Mobilisation auswählen und korrekt ausführen (Gesundheit).
 
-  - – Bei Wettkampforganisation und -durchführung wesentliche Aufgaben übernehmen (Organisation).2
+- – Bei Wettkampforganisation und -durchführung wesentliche Aufgaben übernehmen (Organisation).2
 
 ### Kompetenzbereich Sozialkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – gruppendynamische Prozesse in der Grundstruktur erkennen, beschreiben und bewusst mitgestalten sowie Machtverhältnisse reflektieren.5, 7
+- – gruppendynamische Prozesse in der Grundstruktur erkennen, beschreiben und bewusst mitgestalten sowie Machtverhältnisse reflektieren.5, 7
 
 Anwendungsbereiche
 
-  - – eigene Interessen bei Entscheidungsprozessen beschreiben.
+- – eigene Interessen bei Entscheidungsprozessen beschreiben.
 
-  - – in Aufgabenstellungen die unterschiedlichen Kompetenzen der Gruppenmitglieder benennen und nutzen.
+- – in Aufgabenstellungen die unterschiedlichen Kompetenzen der Gruppenmitglieder benennen und nutzen.
 
 ### Kompetenzbereich Selbstkompetenz
 
 Die Schülerinnen und Schüler können
 
-  - – körperlicher Aktivität und Sport einen persönlichen Sinn geben.
+- – körperlicher Aktivität und Sport einen persönlichen Sinn geben.
 
 Anwendungsbereiche
 
-  - – eigene Bewegungsvorlieben erkennen.
+- – eigene Bewegungsvorlieben erkennen.
 
-  - – Anstrengungsbereitschaft und Anstrengungsrealisierung reflektieren.
+- – Anstrengungsbereitschaft und Anstrengungsrealisierung reflektieren.
 
-  - – Bewegung- und Sportmöglichkeiten außerhalb der Schule erkunden und im Hinblick auf individuelle Interessen überprüfen.12
+- – Bewegung- und Sportmöglichkeiten außerhalb der Schule erkunden und im Hinblick auf individuelle Interessen überprüfen.12
 
 | 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
 
@@ -818,7 +1252,7 @@ Anwendungsbereiche
 
 Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
-## SPORTKUNDE
+### SPORTKUNDE
 
 ### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
@@ -924,8 +1358,6 @@ Der Unterricht in Sportkunde ist daher so zu planen und zu gestalten, dass den S
 
 Die drei Kategorien sind nicht trennscharf, geben jedoch den Lehrpersonen sowie den Schülerinnen und Schülern eine Orientierung, welche Ergebnisqualität am Ende des Lernprozesses in einem Kompetenzbereich jeweils erwartet wird. Das Anforderungsniveau A2 beinhaltet das Anforderungsniveau A1 und das Niveau A3 enthält die Anforderungsniveaus A1 und A2.
 
-### Bildungs- und Lehraufgabe:
-
 5. Klasse (1. und 2. Semester):
 
 ### Bildungs- und Lehraufgabe:
@@ -978,7 +1410,7 @@ Sport in verschiedenen Epochen und Kulturen (zB Antike, Mittelalter, Neuzeit); h
 
 3. Semester – Kompetenzmodul 3:
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
@@ -992,7 +1424,7 @@ Die Schülerinnen und Schüler können im
 
 - – Formen der Darstellung des Sports in den Medien kritisch vergleichen. (A3)
 
-Lehrstoff:
+### Lehrstoff:
 
 Bereich Optimierung sportlicher Leistung:
 
@@ -1006,7 +1438,7 @@ Analyse des Sports in den Medien (zB Auswirkungen des Mediensports auf Rezipient
 
 4. Semester – Kompetenzmodul 4:
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
@@ -1024,7 +1456,7 @@ Die Schülerinnen und Schüler können im
 
 - – Ideen für Sportveranstaltungen finden, medial aufbereiten und umsetzen. (A2)
 
-Lehrstoff:
+### Lehrstoff:
 
 Bereich Bewegung und sportliche Techniken:
 
@@ -1038,13 +1470,13 @@ Grundlagen- und Anschlusstraining (zB Entwicklungsstand und -verläufe, sensitiv
 
 Bereich Gesellschaftliche Dimensionen des Sports:
 
-Formen und Typen von Sportveranstaltungen; Planung, Vorbereitung und Durchführung von sportbezogenen Events; Medien (zB Flyer, Werbeplakat, Homepage);
+Formen und Typen von Sportveranstaltungen; Planung, Vorbereitung und Durchführung von sportbezogenen Events; Medien (zB Flyer, Werbeplakat, Homepage).
 
 7. Klasse:
 
 5. Semester – Kompetenzmodul 5:
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
@@ -1146,11 +1578,11 @@ Sport in verschiedenen Gesellschaftssystemen (zB Demokratie, Diktatur); Entwickl
 
 Im 5. und 6. Semester zwei bis drei Schularbeiten, mindestens eine davon pro Semester und mindestens eine davon zweistündig.
 
-8.Klasse – Kompetenzmodul 7:
+8. Klasse – Kompetenzmodul 7:
 
 7. Semester:
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
@@ -1210,7 +1642,7 @@ Im 7. und 8. Semester zwei bis drei Schularbeiten, mindestens eine davon pro Sem
 
 8. Semester:
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
@@ -1238,7 +1670,9 @@ Im 7. und 8. Semester zwei bis drei Schularbeiten, mindestens eine davon pro Sem
 
 ### b) Wahlpflichtgegenstände
 
-## SPORTKUNDE
+Wie Anlage A, mit folgender Abweichung:
+
+### SPORTKUNDE
 
 ### Bildungs- und Lehraufgabe (für alle Klassen):
 
@@ -1252,22 +1686,26 @@ Lehrstoff:
 
 Es sind vorzugsweise solche Themen gemeinsam mit den Schülerinnen und Schülern festzulegen, die im Pflichtgegenstand nur in geringem Umfang oder nicht behandelt wurden. Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus im Sinne der Erweiterung sowohl auf die Themenvielfalt als auch auf Umfang und Schwierigkeitsgrad der berücksichtigten Bereiche zu achten. Wissenschaftliche Arbeitsweisen sind verstärkt anzuwenden.
 
-### B) FREIGEGENSTÄNDE
+### B) VERBINDLICHE ÜBUNGEN
 
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A.
 
-### C) UNVERBINDLICHE ÜBUNGEN
+### C) FREIGEGENSTÄNDE
 
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A.
 
-### D) FÖRDERUNTERRICHT
+### D) UNVERBINDLICHE ÜBUNGEN
 
-Wie Lehrplan des Realgymnasiums, Anlage A.
+Wie Anlage A.
 
-### E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+### E) FÖRDERUNTERRICHT
+
+Wie Anlage A.
+
+### F) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
 Wie Anlage A, mit folgender Abweichung:
 
-## Weitere Pflichtgegenstände, Wahlpflichtgegenstände und verbindliche Übungen
+### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
 
-Für die weiteren Pflichtgegenstände, Wahlpflichtgegenstände und verbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in diesem Abschnitt anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
