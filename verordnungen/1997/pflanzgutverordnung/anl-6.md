@@ -4,7 +4,7 @@
 
 ## Abschnitt I: Liste der RNQPs, auf deren Vorhandensein eine visuelle Kontrolle und im Zweifelsfall eine Beprobung und Untersuchung gemäß Anhang 2 Buchstaben G und H, Anhang 3 Buchstabe B, Anhang 4 Buchstabe B und Anhang 5 Buchstabe D durchgeführt werden müssen
 
-| Gattung oder Art | RNQPS |
+| Gattung oder Art | RNQPs |
 
 | Castanea sativa Mill. | Pilze und Oomyzeten |
 
@@ -56,7 +56,7 @@
 
 | Phytoptus avellanae Nalepa [ERPHAV] |
 
-| Cydonia oblonga Mill. and Pyrus L. | Bakterien |
+| Cydonia oblonga Mill. und Pyrus L. | Bakterien |
 
 | Agrobacterium tumefaciens (Smith Townsend) Conn [AGRBTU] |
 
@@ -128,10 +128,6 @@
 
 | Pratylenchus vulnus Allen Jensen [PRATVU] |
 
-| Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen |
-
-| Fig mosaic agent [FGM000] |
-
 | Fragaria L. | Bakterien |
 
 | Candidatus Phlomobacter fragariae Zreik, Bové Garnier [PHMBFR] |
@@ -186,7 +182,7 @@
 
 | Chondrostereum purpureum Pouzar [STERPU] |
 
-| Neonectria ditissima (Tulasne C. Tulasne) Samuels Rossman [NECTGA]Phytophthora cactorum (Lebert Cohn) J.Schröter [PHYTCC] |
+| Neonectria ditissima (Tulasne C. Tulasne) Samuels Rossman [NECTGA] Phytophthora cactorum (Lebert Cohn) J.Schröter [PHYTCC] |
 
 | Insekten und Milben |
 
@@ -324,21 +320,41 @@
 
 | Cecidophyopsis ribis Westwood [ERPHRI] Dasineura tetensi Rübsaamen [DASYTE] Pseudaulacaspis pentagona Targioni-Tozzetti [PSEAPE] Quadraspidiotus perniciosus Comstock [QUADPE] Tetranychus urticae Koch [TETRUR] |
 
-| Nematoden Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer [APLORI] Ditylenchus dipsaci (Kuehn) Filipjev [DITYDI] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Aucuba mosaic agent und blackcurrant yellows agent in Kombination |
+| Nematoden |
+
+| Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer [APLORI] Ditylenchus dipsaci (Kuehn) Filipjev [DITYDI] |
+
+| Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen |
+
+| Aucuba mosaic agent und blackcurrant yellows agent in Kombination |
 
 | Rubus L. | Bakterien |
 
-| Agrobacterium spp. Conn [1AGRBG] Rhodococcus fascians Tilford [CORBFA] Pilze und Oomyzeten Peronospora rubi Rabenhorst [PERORU] Insekten und Milben Resseliella theobaldi Barnes [THOMTE] |
+| Agrobacterium spp. Conn [1AGRBG] Rhodococcus fascians Tilford [CORBFA] |
+
+| Pilze und Oomyzeten |
+
+| Peronospora rubi Rabenhorst [PERORU] |
+
+| Insekten und Milben |
+
+| Resseliella theobaldi Barnes [THOMTE] |
 
 | Vaccinium L. | Bakterien |
 
-| Agrobacterium tumefaciens (Smith Townsend) Conn [AGRBTU] Pilze und Oomyzeten Diaporthe vaccinii Shear [DIAPVA] Exobasidium vaccinii (Fuckel) Woronin [EXOBVA] Godronia cassandrae (anamorph Topospora myrtilli) Peck [GODRCA] |
+| Agrobacterium tumefaciens (Smith Townsend) Conn [AGRBTU] |
+
+| Pilze und Oomyzeten |
+
+| Diaporthe vaccinii Shear [DIAPVA] Exobasidium vaccinii (Fuckel) Woronin [EXOBVA] Godronia cassandrae (anamorph Topospora myrtilli) Peck [GODRCA] Pucciniastrum minimum Sydow P. Sydow [THEKMI] |
 
 ## Abschnitt II: Liste der RNQPs, auf deren Vorhandensein eine visuelle Kontrolle und gegebenenfalls eine Beprobung und Untersuchung gemäß Anhang 2 Buchstaben G und H, Anhang 3 Buchstabe B, Anhang 4 Buchstabe B, Anhang 5 Buchstabe D und Anhang 6 Abschnitt IV durchgeführt werden müssen
 
 | Gattung oder Art | RNQPs |
 
-| Castanea sativa Mill. | Pilze und Oomyceten Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld [PHYTRA] |
+| Castanea sativa Mill. | Pilze und Oomyceten |
+
+| Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld [PHYTRA] |
 
 | Citrus L., Fortunella Swingle und Poncirus Raf. | Bakterien |
 
@@ -362,33 +378,33 @@
 
 | Fragaria L. | Bakterien |
 
-| Xanthomonas fragariae Kennedy King [XANTFR] Pilze und Oomyzeten Colletotrichum acutatum Simmonds [COLLAC] Phytophthora cactorum (Lebert Cohn) J.Schröter [PHYTCC] Phytophthora fragariae C.J. Hickman [PHYTFR] Nematoden Aphelenchoides besseyi Christie [APLOBE] Aphelenchoides blastophthorus Franklin [APLOBL] Aphelenchoides fragariae (Ritzema Bos) Christie [APLOFR] Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer [APLORI] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Arabis mosaic virus [ARMV00] Raspberry ringspot virus [RPRSV0] Strawberry crinkle virus [SCRV00] Strawberry latent ringspot virus [SLRSV0] Strawberry mild yellow edge virus [SMYEV0] Strawberry mottle virus [SMOV00] Strawberry vein banding virus [SVBV00] Tomato black ring virus [TBRV00] |
+| Xanthomonas fragariae Kennedy King [XANTFR] Pilze und Oomyzeten Colletotrichum acutatum Simmonds [COLLAC] Phytophthora cactorum (Lebert Cohn) J. Schröter [PHYTCC] Phytophthora fragariae C.J. Hickman [PHYTFR] Nematoden Aphelenchoides besseyi Christie [APLOBE] Aphelenchoides blastophthorus Franklin [APLOBL] Aphelenchoides fragariae (Ritzema Bos) Christie [APLOFR] Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer [APLORI] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Arabis mosaic virus [ARMV00] Raspberry ringspot virus [RPRSV0] Strawberry crinkle virus [SCRV00] Strawberry latent ringspot virus [SLRSV0] Strawberry mild yellow edge virus [SMYEV0] Strawberry mottle virus [SMOV00] Strawberry vein banding virus [SVBV00] Tomato black ring virus [TBRV00] |
 
-| Juglans regia L | Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen |
+| Juglans regia L. | Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen |
 
 | Cherry leaf roll virus [CLRV00] |
 
-| Malus Mill. | Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple dimple fruit viroid [ADFVD0] Apple flat limb agent [AFL000] Apple mosaic virus [APMV00] Apple rubbery wood agent [ARW000] Apple scar skin viroid [ASSVD0] Apple star crack agent [APHW00] Apple stem grooving virus [ASGV00] Apple stem-pitting virus [ASPV00] Candidatus Phytoplasma mali Seemüller Schneider [PHYPMA] Fruit disorders: chat fruit [APCF00], green crinkle [APGC00], bumpy fruit of Ben Davis, rough skin [APRSK0], star crack, russet ring [APLP00], russet wart |
+| Malus Mill. | Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple dimple fruit viroid [ADFVD0] Apple flat limb agent [AFL000] Apple mosaic virus [APMV00] Apple rubbery wood agent [ARW000] Apple scar skin viroid [ASSVD0] Apple star crack agent [APHW00] Apple stem grooving virus [ASGV00] Apple stem-pitting virus [ASPV00] Candidatus Phytoplasma mali Seemüller Schneider [PHYPMA] Fruit disorders: chat fruit [APCF00], green crinkle [APGC00], bumpy fruit of Ben Davis, rough skin [APRSK0], star crack, russet ring [APLP00], russet wart Tomato ringspot virus [ToRSV0] |
 
 | Olea europaea L. | Pilze und Oomyzeten Verticillium dahliae Kleb [VERTDA] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Arabis mosaic virus [ARMV00] Cherry leaf roll virus [CLRV00] Strawberry latent ringspot virus [SLRSV0] |
 
-| Prunus dulcis (Miller) Webb | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] |
+| Prunus dulcis (Miller) Webb | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] Tomato ringspot virus [ToRSV0] |
 
-| Prunus armeniaca L. | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Apricot latent virus [ALV000] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] |
+| Prunus armeniaca L. | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Apricot latent virus [ALV000] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] Tomato ringspot virus [ToRSV0] |
 
-| Prunus avium L. Prunus cerasus L. | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Arabis mosaic virus [ARMV00] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Cherry green ring mottle virus [CGRMV0] Cherry leaf roll virus [CLRV00] Cherry mottle leaf virus [CMLV00] Cherry necrotic rusty mottle virus [CRNRM0] Little cherry virus 1 und 2 [LCHV10], [LCHV20] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] Raspberry ringspot virus [RPRSV0] Strawberry latent ringspot virus [SLRSV0] Tomato black ring virus [TBRV00] |
+| Prunus avium L. und Prunus cerasus L. | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Arabis mosaic virus [ARMV00] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Cherry green ring mottle virus [CGRMV0] Cherry leaf roll virus [CLRV00] Cherry mottle leaf virus [CMLV00] Cherry necrotic rusty mottle virus [CRNRM0] Little cherry virus 1 und 2 [LCHV10], [LCHV20] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] Raspberry ringspot virus [RPRSV0] Strawberry latent ringspot virus [SLRSV0] Tomato black ring virus [TBRV00] Tomato ringspot virus [ToRSV0] |
 
-| Prunus domestica L., Prunus salicina Lindley und andere Arten von Prunus L., die als Prunus L. Hybriden anfällig sind für Plum pox virus | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Myrobalan latent ringspot virus [MLRSV0] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] |
+| Prunus domestica L., Prunus salicina Lindley und andere Arten von Prunus L., die als Prunus L.-Hybriden anfällig sind für Plum pox virus | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Myrobalan latent ringspot virus [MLRSV0] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] Tomato ringspot virus [ToRSV0] |
 
-| Prunus persica (L.) Batsch | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Apricot latent virus [ALV000] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Peach latent mosaic viroid [PLMVD0] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] Strawberry latent ringspot virus [SLRSV0] |
+| Prunus persica (L.) Batsch | Bakterien Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. [XANTPR] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple mosaic virus [APMV00] Apricot latent virus [ALV000] Candidatus Phytoplasma prunorum Seemüller Schneider [PHYPPR] Peach latent mosaic viroid [PLMVD0] Plum pox virus [PPV000] Prune dwarf virus [PDV000] Prunus necrotic ringspot virus [PNRSV0] Tomato ringspot virus [ToRSV0] |
 
 | Pyrus L. | Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple chlorotic leaf spot virus [ACLSV0] Apple rubbery wood agent [ARW000] Apple stem grooving virus [ASGV00] Apple stem-pitting virus [ASPV00] Candidatus Phytoplasma pyri Seemüller Schneider [PHYPPY] Pear bark necrosis agent [PRBN00] Pear bark split agent [PRBS00] Pear blister canker viroid [PBCVD0] Pear rough bark agent [PRRB00] Quince yellow blotch agent [ARW000] |
 
 | Ribes L. | Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Arabis mosaic virus [ARMV00] Blackcurrant reversion virus [BRAV00] Cucumber mosaic virus [CMV000] Gooseberry vein banding associated virus [GOVB00] Raspberry ringspot virus [RPRSV0] Strawberry latent ringspot virus [SLRSV0] |
 
-| Rubus L. | Pilze und Oomyzeten Phytophthora spp. de Bary [1PHYTG] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple mosaic virus [APMV00] Arabis mosaic virus [ARMV00] Black raspberry necrosis virus [BRNV00] Candidatus Phytoplasma rubi Malembic-Maher et al. [PHYPRU] Cucumber mosaic virus [CMV000] Raspberry bushy dwarf virus [RBDV00] Raspberry leaf mottle virus [RLMV00] Raspberry ringspot virus [RPRSV0] Raspberry vein chlorosis virus [RVCV00] Raspberry yellow spot [RYS000] Rubus yellow net virus [RYNV00] Strawberry latent ringspot virus [SLRSV0] Tomato black ring virus [TBRV00] |
+| Rubus L. | Pilze und Oomyzeten Phytophthora spp. de Bary [1PHYTG] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Apple mosaic virus [APMV00] Arabis mosaic virus [ARMV00] Black raspberry necrosis virus [BRNV00] Candidatus Phytoplasma rubi Malembic-Maher et al. [PHYPRU] Cucumber mosaic virus [CMV000] Raspberry bushy dwarf virus [RBDV00] Raspberry leaf mottle virus [RLMV00] Raspberry ringspot virus [RPRSV0] Raspberry vein chlorosis virus [RVCV00] Raspberry yellow spot [RYS000] Rubus yellow net virus [RYNV00] Strawberry latent ringspot virus [SLRSV0] Tomato black ring virus [TBRV00] Tomato ringspot virus [ToRSV0] |
 
-| Vaccinium L. | Pilze und Oomyceten Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld [PHYTRA] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Blueberry mosaic associated ophiovirus [BLMAV0] Blueberry red ringspot virus [BRRV00] Blueberry scorch virus [BLSCV0] Blueberry shock virus [BLSHV0] Blueberry shoestring virus [BSSV00] Candidatus Phytoplasma asteris Lee et al. [PHYPAS] Candidatus Phytoplasma pruni [PHYPPN] Candidatus Phytoplasma solani Quaglino et al. [PHYPSO] Cranberry false blossom phytoplasma [PHYPFB] |
+| Vaccinium L. | Pilze und Oomyceten Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld [PHYTRA] Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen Blueberry mosaic associated ophiovirus [BLMAV0] Blueberry red ringspot virus [BRRV00] Blueberry scorch virus [BLSCV0] Blueberry shock virus [BLSHV0] Blueberry shoestring virus [BSSV00] Candidatus Phytoplasma asteris Lee et al. [PHYPAS] Candidatus Phytoplasma pruni [PHYPPN] Candidatus Phytoplasma solani Quaglino et al. [PHYPSO] Cranberry false blossom phytoplasma [PHYPFB] Tobacco ringspot virus [TRSV0] Tomato ringspot virus [ToRSV0] |
 
 ## Abschnitt III: Liste der RNQPs, deren Vorhandensein im Boden in Anhang 2 Buchstabe I, Anhang 3 Buchstabe C sowie Anhang 4 Buchstabe C geregelt ist
 
@@ -434,7 +450,7 @@ Außerdem muss das Material je nach Gattung oder Art und Kategorie folgenden Anf
 
 ### 1. Castanea sativa Mill.
 
-### (a) Alle Kategorien
+### a) Alle Kategorien
 
 ### Visuelle Kontrolle
 
@@ -444,7 +460,7 @@ Visuelle Kontrollen werden einmal jährlich durchgeführt.
 
 Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
 
-- b) Vorstufenmaterial
+### b) Vorstufenmaterial
 
 Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
@@ -462,9 +478,9 @@ Wurde gemäß dem Durchführungsbeschluss (EU) 2017/925 der Kommission ausnahmsw
 
   - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial festgestellt.
 
-- c) Basismaterial
+### c) Basismaterial
 
-Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
 - i) Cryphonectria parasitica (Murrill) Barr
 
@@ -478,7 +494,7 @@ Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
   - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial festgestellt.
 
-- d) Zertifiziertes und CAC-Material
+### d) Zertifiziertes und CAC-Material
 
 Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
@@ -496,29 +512,29 @@ Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
   - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien zertifiziertes und CAC-Material festgestellt, oder
 
-    - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien zertifiziertes und CAC-Material auf der Vermehrungsfläche mit Symptomen von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld und alle Pflanzen im Umkreis von 2 m um das symptomatische Vermehrungsmaterial und die symptomatischen Pflanzen von Obstarten werden entfernt und vernichtet, einschließlich anhaftender Erde, und
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien zertifiziertes und CAC-Material auf der Vermehrungsfläche mit Symptomen von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld und alle Pflanzen im Umkreis von 2 m um das symptomatische Vermehrungsmaterial und die symptomatischen Pflanzen von Obstarten werden entfernt und vernichtet, einschließlich anhaftender Erde, und
 
-    - – für alle Pflanzen im Umkreis von 10 m um symptomatisches Vermehrungsmaterial und symptomatische Pflanzen von Obstarten sowie für den verbleibenden Bestand an Vermehrungsmaterial und Pflanzen von Obstarten der betroffenen Partie gilt:
+  - – für alle Pflanzen im Umkreis von 10 m um symptomatisches Vermehrungsmaterial und symptomatische Pflanzen von Obstarten sowie für den verbleibenden Bestand an Vermehrungsmaterial und Pflanzen von Obstarten der betroffenen Partie gilt:
 
-      - – Innerhalb von drei Monaten nach dem Nachweis symptomatischen Vermehrungsmaterials und symptomatischer Pflanzen von Obstarten werden keine Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld auf diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus festgestellt, und während dieser Dreimonatsfrist werden keine Behandlungen zur Unterdrückung der Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld durchgeführt, und
+  - – Innerhalb von drei Monaten nach dem Nachweis symptomatischen Vermehrungsmaterials und symptomatischer Pflanzen von Obstarten werden keine Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld auf diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus festgestellt, und während dieser Dreimonatsfrist werden keine Behandlungen zur Unterdrückung der Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld durchgeführt, und
 
-      - – nach dieser Dreimonatsfrist gilt:
+  - – nach dieser Dreimonatsfrist gilt:
 
-        - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
+  - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
 
-        - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wird getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden, und
+  - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wird getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden, und
 
-    - – für sämtliches weiteres Vermehrungsmaterial und alle anderen Pflanzen von Obstarten auf der Vermehrungsfläche gilt:
+  - – für sämtliches weiteres Vermehrungsmaterial und alle anderen Pflanzen von Obstarten auf der Vermehrungsfläche gilt:
 
-      - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
+  - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
 
-      - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden.
+  - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden.
 
 ### 2. Citrus L., Fortunella Swingle und Poncirus Raf.
 
 ### a) Vorstufenmaterial
 
-Visuelle Kontrolle
+### Visuelle Kontrolle
 
 Visuelle Kontrollen werden zweimal jährlich durchgeführt.
 
@@ -558,17 +574,17 @@ Wenn die Untersuchung auf Citrus tristeza virus (EU-Isolate) positiv ausfällt, 
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-- i) Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Citrus tristeza virus (EU-Isolate), Spiroplasma citri Saglio et al. und Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley; oder
+- i) Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Citrus tristeza virus (EU-Isolate), Spiroplasma citri Saglio et al. und Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley; oder
 
-- ii) an Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material, die in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; das Material wurde vor dem Inverkehrbringen stichprobenartig beprobt und im Hinblick auf Citrus tristeza virus (EU-Isolate) untersucht; oder
+- ii) an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material, die in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; das Material wurde vor dem Inverkehrbringen stichprobenartig beprobt und im Hinblick auf Citrus tristeza virus (EU-Isolate) untersucht; oder
 
-- iii) an Vermehrungsmaterial und Obstpflanzen der Kategorie zertifiziertes Material, die nicht in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt, und ein repräsentativer Anteil des Materials wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht; oder
+- iii) an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material, die nicht in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt, und ein repräsentativer Anteil des Materials wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht; oder
 
-- iv) bei Vermehrungsmaterial und Obstpflanzen der Kategorie zertifiziertes Material, die nicht in insektensicheren Einrichtungen gezogen wurden:
+- iv) bei Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material, die nicht in insektensicheren Einrichtungen gezogen wurden:
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome von Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, oder Spiroplasma citri Saglio et al. festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; und
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome von Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, oder Spiroplasma citri Saglio et al. festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; und
 
-- – ein repräsentativer Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht, und nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode positiv getestet. Das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen wurden entfernt und unverzüglich vernichtet. Vermehrungsmaterial und Obstpflanzen in unmittelbarer Nähe wurden stichprobenartig beprobt und untersucht, und alle positiv getesteten Pflanzen wurden entfernt und unverzüglich vernichtet.
+  - – ein repräsentativer Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht, und nicht mehr als 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode positiv getestet. Das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten wurden entfernt und unverzüglich vernichtet. Vermehrungsmaterial und Pflanzen von Obstarten in unmittelbarer Nähe wurden stichprobenartig beprobt und untersucht, und alle positiv getesteten Pflanzen wurden entfernt und unverzüglich vernichtet.
 
 ### e) CAC-Material
 
@@ -586,17 +602,17 @@ Wenn die identifizierte Materialquelle nicht in insektensicheren Einrichtungen g
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-- i) Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Citrus tristeza virus (EU-Isolate), Spiroplasma citri Saglio et al. und Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley; oder
+- i) Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Citrus tristeza virus (EU-Isolate), Spiroplasma citri Saglio et al. und Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley; oder
 
-- ii) an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material, die in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; das Material wurde vor dem Inverkehrbringen stichprobenartig im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht; oder
+- ii) an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material, die in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; das Material wurde vor dem Inverkehrbringen stichprobenartig im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht; oder
 
-- iii) an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material, die nicht in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode auf der Vermehrungsfläche keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; ein repräsentativer Anteil des Materials wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht; oder
+- iii) an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material, die nicht in insektensicheren Einrichtungen gehalten wurden, wurden während der letzten abgeschlossenen Vegetationsperiode auf der Vermehrungsfläche keine Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; ein repräsentativer Anteil des Materials wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht; oder
 
-- iv) bei Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material, die nicht in insektensicheren Einrichtungen gezogen wurden:
+- iv) bei Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material, die nicht in insektensicheren Einrichtungen gezogen wurden:
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; und
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche Symptome von Spiroplasma citri Saglio et al. oder Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp Verkley, festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; und
 
-- – ein repräsentativer Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht, und nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode positiv getestet. Das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen wurden entfernt und unverzüglich vernichtet. Vermehrungsmaterial und Obstpflanzen in unmittelbarer Nähe wurden stichprobenartig beprobt und untersucht, und alle positiv getesteten Pflanzen wurden entfernt und unverzüglich vernichtet.
+  - – ein repräsentativer Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material wurde vor dem Inverkehrbringen im Hinblick auf Citrus tristeza virus (EU-Isolate) beprobt und untersucht, und nicht mehr als 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode positiv getestet. Das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten wurden entfernt und unverzüglich vernichtet. Vermehrungsmaterial und Pflanzen von Obstarten in unmittelbarer Nähe wurden stichprobenartig beprobt und untersucht, und alle positiv getesteten Pflanzen wurden entfernt und unverzüglich vernichtet.
 
 ### 3. Corylus avellana L.
 
@@ -622,29 +638,29 @@ Während der letzten abgeschlossenen Vegetationsperiode wurden visuelle Kontroll
 
 ### Beprobung und Untersuchung
 
-Jede Mutterpflanze für Vorstufenmaterial wird 15 Jahre nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial und anschließend in 15-Jahres-Intervallen im Hinblick auf das Vorhandensein der in Abschnitt II (Anm. 1) aufgeführten RNQPs außer virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I (Anm. 1) aufgeführten RNQPs bestehen.
+Jede Mutterpflanze für Vorstufenmaterial wird 15 Jahre nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial und anschließend in 15-Jahres-Intervallen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
 
 ### c) Basismaterial
 
 ### Beprobung und Untersuchung
 
-Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II (Anm. 1) aufgeführten RNQPs außer virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I (Anm. 1) aufgeführten RNQPs bestehen.
+Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
 
 ### d) Zertifiziertes Material
 
 ### Beprobung und Untersuchung
 
-Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II (Anm. 1) aufgeführten RNQPs außer virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I (Anm. 1) aufgeführten RNQPs bestehen.
+Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
 
-Zertifizierte Obstpflanzen werden beprobt und untersucht, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs bestehen.
+Zertifizierte Pflanzen von Obstarten werden beprobt und untersucht, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs bestehen.
 
 ### e) Basismaterial und zertifiziertes Material
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-- i) Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
+- i) Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
-- ii) Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+- ii) Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
 
 ### f) CAC-Material
 
@@ -654,13 +670,9 @@ Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des V
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-- i) Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
+- i) Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
-- ii) Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
-
-(__________________
-
-Anm. 1: Z 23 der Novelle BGBl. II Nr. 177/2023 lautet: „In Anhang 6 Abschnitt IV wird in … Z 3 lit. b, c und d, … jeweils das Wort „Anhang“ durch das Wort „Abschnitt“ ersetzt.“ Offensichtlich gemeint ist Z 4 lit. b, c und d.)
+- ii) Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
 
 ### 5. Ficus carica L.
 
@@ -682,7 +694,7 @@ Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des V
 
 Visuelle Kontrollen werden zweimal jährlich während der Vegetationsperiode durchgeführt. Das Laub von Fragaria L. wird visuell auf das Vorhandensein von Phytophthora fragariae C.J. Hickman kontrolliert.
 
-Bei Vermehrungsmaterial und Obstpflanzen, die durch Mikrovermehrung erzeugt werden und die weniger als drei Monate lang gehalten werden, ist in diesem Zeitraum nur eine visuelle Kontrolle erforderlich.
+Bei Vermehrungsmaterial und Pflanzen von Obstarten, die durch Mikrovermehrung erzeugt werden und die weniger als drei Monate lang gehalten werden, ist in diesem Zeitraum nur eine visuelle Kontrolle erforderlich.
 
 ### b) Vorstufenmaterial
 
@@ -698,37 +710,41 @@ Eine repräsentative Probe der Wurzeln wird beprobt und untersucht, wenn Symptom
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-- i) Phytophthora fragariae C.J. Hickman
+- i) –Phytophthora fragariae C.J. Hickman
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Phytophthora fragariae C.J. Hickman; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Phytophthora fragariae C.J. Hickman; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Phytophthora fragariae C.J. Hickman an Blättern von Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt; befallenes Vermehrungsmaterial und befallene Obstpflanzen und Pflanzen in einem Umkreis von mindestens 5 Metern wurden markiert, von der Ernte und vom Inverkehrbringen ausgeschlossen und vernichtet, nachdem das nicht befallene Vermehrungsmaterial und die nicht befallenen Obstpflanzen und Pflanzen geerntet worden waren;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Phytophthora fragariae C.J. Hickman an Blättern von Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt; befallenes Vermehrungsmaterial und befallene Pflanzen von Obstarten und Pflanzen in einem Umkreis von mindestens 5 Metern wurden markiert, von der Ernte und vom Inverkehrbringen ausgeschlossen und vernichtet, nachdem das nicht befallene Vermehrungsmaterial und die nicht befallenen Pflanzen von Obstarten und Pflanzen geerntet worden waren;
 
-- – Xanthomonas fragariae Kennedy King
+  - – Xanthomonas fragariae Kennedy King
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas fragariae Kennedy King; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas fragariae Kennedy King; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas fragariae Kennedy King an Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas fragariae Kennedy King an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
-- ii) – Phytophthora fragariae C.J. Hickman
+- ii) –Phytophthora fragariae C.J. Hickman
 
-- – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen nicht angebaut werden, von mindestens 10 Jahren zwischen der Feststellung von Phytophthora fragariae C.J. Hickman und der nächsten Anpflanzung wird eingehalten; oder
+  - – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten nicht angebaut werden, von mindestens 10 Jahren zwischen der Feststellung von Phytophthora fragariae C.J. Hickman und der nächsten Anpflanzung wird eingehalten; oder
 
-- – die Entwicklung der Krankheit am Bestand und im Boden auf der Vermehrungsfläche wird protokolliert;
+  - – die Entwicklung der Krankheit am Bestand und im Boden auf der Vermehrungsfläche wird protokolliert;
 
-- – Xanthomonas fragariae Kennedy King
+  - – Xanthomonas fragariae Kennedy King
 
-- – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen nicht angebaut werden, von mindestens 1 Jahr zwischen der Feststellung von Xanthomonas fragariae Kennedy King und der nächsten Anpflanzung wird eingehalten;
+  - – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten nicht angebaut werden, von mindestens 1 Jahr zwischen der Feststellung von Xanthomonas fragariae Kennedy King und der nächsten Anpflanzung wird eingehalten;
 
 - iii) Anforderungen im Hinblick auf RNQPs außer Xanthomonas fragariae Kennedy King und Phytophthora fragariae C.J. Hickman und außer Viren:
 
-- – Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
+  - – Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
 
-- – 0,05 % bei Aphelenchoides besseyi;
+  - – 0,05 % bei:
 
-- – 0,1 % bei Strawberry multiplier disease phytoplasma;
+Aphelenchoides besseyi;
 
-- – 0,2 % bei:
+  - – 0,1 % bei:
+
+Strawberry multiplier disease phytoplasma;
+
+  - – 0,2 % bei:
 
 Candidatus Phytoplasma asteris Lee et al.;
 
@@ -742,21 +758,21 @@ Verticillium dahliae Kleb;
 
 - – 0,5 % bei:
 
-- _ Chaetosiphon fragaefolii Cockerell;
+Chaetosiphon fragaefolii Cockerell;
 
-- _ Ditylenchus dipsaci (Kuehn) Filipjev;
+Ditylenchus dipsaci (Kuehn) Filipjev;
 
-- _ Meloidogyne hapla Chitwood;
+Meloidogyne hapla Chitwood;
 
-- _ Podosphaera aphanis (Wallroth) Braun Takamatsu;
+Podosphaera aphanis (Wallroth) Braun Takamatsu;
 
-- – 1 % bei Pratylenchus vulnus Allen Jensen; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet; und
+  - – 1 % bei Pratylenchus vulnus Allen Jensen; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet; und
 
-- – bei einem positiven Testergebnis für Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen entfernt und unverzüglich vernichtet;
+  - – bei einem positiven Testergebnis für Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten entfernt und unverzüglich vernichtet;
 
 - iv) Anforderungen im Hinblick auf alle Viren:
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 1 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche Symptome aller in den Abschnitten I und II aufgeführten Viren festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 1 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche Symptome aller in den Abschnitten I und II aufgeführten Viren festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### d) Zertifiziertes Material
 
@@ -768,77 +784,79 @@ Eine repräsentative Probe der Wurzeln wird beprobt und untersucht, wenn Symptom
 
 - i) – Phytophthora fragariae C.J. Hickman
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Phytophthora fragariae C.J. Hickman; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Phytophthora fragariae C.J. Hickman; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Phytophthora fragariae C.J. Hickman an den Blättern von Vermehrungsmaterial und Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; befallenes Vermehrungsmaterial und befallene Obstpflanzen und Pflanzen in einem Umkreis von mindestens 5 Metern wurden markiert, von der Ernte und vom Inverkehrbringen ausgeschlossen und vernichtet, nachdem nicht befallene Pflanzen geerntet worden waren;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Phytophthora fragariae C.J. Hickman an den Blättern von Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; befallenes Vermehrungsmaterial und befallene Pflanzen von Obstarten und Pflanzen in einem Umkreis von mindestens 5 Metern wurden markiert, von der Ernte und vom Inverkehrbringen ausgeschlossen und vernichtet, nachdem nicht befallene Pflanzen geerntet worden waren;
 
-- – Xanthomonas fragariae Kennedy King
+  - – Xanthomonas fragariae Kennedy King
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas fragariae Kennedy King; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas fragariae Kennedy King; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome von Xanthomonas fragariae Kennedy King festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome von Xanthomonas fragariae Kennedy King festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
-- ii) – Phytophthora fragariae C.J. Hickman
+- ii) –Phytophthora fragariae C.J. Hickman
 
-- – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen nicht angebaut werden, von mindestens 10 Jahren zwischen der Feststellung von Phytophthora fragariae C.J. Hickman und der nächsten Anpflanzung wird eingehalten; oder
+  - – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten nicht angebaut werden, von mindestens 10 Jahren zwischen der Feststellung von Phytophthora fragariae C.J. Hickman und der nächsten Anpflanzung wird eingehalten; oder
 
-- – die Entwicklung der Krankheit am Bestand und im Boden auf der Vermehrungsfläche wird protokolliert;
+  - – die Entwicklung der Krankheit am Bestand und im Boden auf der Vermehrungsfläche wird protokolliert;
 
-- – Xanthomonas fragariae Kennedy King
+  - – Xanthomonas fragariae Kennedy King
 
-- – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen nicht angebaut werden, von mindestens 1 Jahr zwischen der Feststellung von Xanthomonas fragariae Kennedy King und der nächsten Anpflanzung wird eingehalten;
+  - – eine Ruhephase, in der das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten nicht angebaut werden, von mindestens 1 Jahr zwischen der Feststellung von Xanthomonas fragariae Kennedy King und der nächsten Anpflanzung wird eingehalten;
 
 - iii) Anforderungen im Hinblick auf RNQPs außer Xanthomonas fragariae Kennedy King und Phytophthora fragariae C.J. Hickman und außer Viren:
 
-- – Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
+  - – Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
 
-- – 0,1 % bei Phytonemus pallidus Banks;
+  - – 0,1 % bei:
 
-- – 0,5 % bei:
+Phytonemus pallidus Banks;
 
-- _ Aphelenchoides besseyi Christie;
+  - – 0,5 % bei:
 
-- _ Strawberry multiplier disease phytoplasma;
+Aphelenchoides besseyi Christie;
 
-- – 1 % bei:
+Strawberry multiplier disease phytoplasma;
 
-- _ Aphelenchoides fragariae (Ritzema Bos) Christie;
+  - – 1 % bei:
 
-- _ Candidatus Phlomobacter fragariae Zreik, Bové Garnier;
+Aphelenchoides fragariae (Ritzema Bos) Christie;
 
-- _ Candidatus Phytoplasma asteris Lee et al.;
+Candidatus Phlomobacter fragariae Zreik, Bové Garnier;
 
-- _ Candidatus Phytoplasma fragariae Valiunas, Staniulis Davis;
+Candidatus Phytoplasma asteris Lee et al.;
 
-- _ Candidatus Phytoplasma pruni;
+Candidatus Phytoplasma fragariae Valiunas, Staniulis Davis;
 
-- _ Candidatus Phytoplasma solani Quaglino et al.;
+Candidatus Phytoplasma pruni;
 
-- _ Chaetosiphon fragaefolii Cockerell;
+Candidatus Phytoplasma solani Quaglino et al.;
 
-- _ Clover phyllody phytoplasma;
+Chaetosiphon fragaefolii Cockerell;
 
-- _ Ditylenchus dipsaci (Kuehn) Filipjev;
+Clover phyllody phytoplasma;
 
-- – Meloidogyne hapla Chitwood Chitwood;
+Ditylenchus dipsaci (Kuehn) Filipjev;
 
-- _ Podosphaera aphanis (Wallroth) Braun Takamatsu;
+Meloidogyne hapla Chitwood Chitwood;
 
-- _ Pratylenchus vulnus Allen Jensen;
+Podosphaera aphanis (Wallroth) Braun Takamatsu;
 
-- _ Rhizoctonia fragariae Hussain W.E.McKeen;
+Pratylenchus vulnus Allen Jensen;
 
-- – 2 % bei:
+Rhizoctonia fragariae Hussain W.E. McKeen;
 
-- _ Verticillium albo-atrum Reinke Berthold;
+  - – 2 % bei:
 
-- _ Verticillium dahliae Kleb; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet; und
+Verticillium albo-atrum Reinke Berthold;
 
-- – bei einem positiven Testergebnis für Vermehrungsmaterial und Obstpflanzen der Kategorie zertifiziertes Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen entfernt und unverzüglich vernichtet;
+Verticillium dahliae Kleb; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet; und
+
+  - – bei einem positiven Testergebnis für Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten entfernt und unverzüglich vernichtet;
 
 - iv) Anforderungen im Hinblick auf alle Viren
 
-- _ Während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome aller in den Abschnitten I und II aufgeführten Viren festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie alle Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+Während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome aller in den Abschnitten I und II aufgeführten Viren festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie alle Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### e) CAC-Material
 
@@ -850,21 +868,21 @@ Eine repräsentative Probe der Wurzeln wird beprobt und untersucht, wenn Symptom
 
 - i) – Phytophthora fragariae C.J. Hickman
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Phytophthora fragariae C.J. Hickman; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Phytophthora fragariae C.J. Hickman; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Phytophthora fragariae C.J. Hickman an den Blättern von Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; befallenes Vermehrungsmaterial und befallene Obstpflanzen und Pflanzen in einem Umkreis von mindestens 5 Metern wurden markiert, von der Ernte und vom Inverkehrbringen ausgeschlossen und vernichtet, nachdem der nicht befallene Bestand an Vermehrungsmaterial und Obstpflanzen geerntet worden war;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Phytophthora fragariae C.J. Hickman an den Blättern von Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; befallenes Vermehrungsmaterial und befallene Pflanzen von Obstarten und Pflanzen in einem Umkreis von mindestens 5 Metern wurden markiert, von der Ernte und vom Inverkehrbringen ausgeschlossen und vernichtet, nachdem der nicht befallene Bestand an Vermehrungsmaterial und Pflanzen von Obstarten geerntet worden war;
 
-- – Xanthomonas fragariae Kennedy King
+  - – Xanthomonas fragariae Kennedy King
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas fragariae Kennedy King; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas fragariae Kennedy King; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas fragariae Kennedy King an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas fragariae Kennedy King an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 5 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche Symptome von Xanthomonas fragariae Kennedy King festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 5 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche Symptome von Xanthomonas fragariae Kennedy King festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 - ii) Anforderungen im Hinblick auf Viren:
 
-- Bei einem positiven Testergebnis für Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen entfernt und unverzüglich vernichtet.
+Bei einem positiven Testergebnis für Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten entfernt und unverzüglich vernichtet.
 
 ### 7. Juglans regia L.
 
@@ -884,7 +902,7 @@ Jede blühende Mutterpflanze für Vorstufenmaterial wird 1 Jahr nach ihrer Anerk
 
 ### Beprobung und Untersuchung
 
-Von den Mutterpflanzen für Basismaterial wird jedes Jahr ein repräsentativer Anteil aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in den Abschnitten I (Anm. 2) und II aufgeführten RNQPs beprobt und untersucht.
+Von den Mutterpflanzen für Basismaterial wird jedes Jahr ein repräsentativer Anteil aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in den Abschnitten I und II aufgeführten RNQPs beprobt und untersucht.
 
 ### d) Zertifiziertes Material
 
@@ -899,10 +917,6 @@ Zertifizierte Pflanzen von Obstarten werden beprobt und untersucht, wenn Zweifel
 ### Beprobung und Untersuchung
 
 Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs bestehen.
-
-(___________________
-
-Anm. 2: Z 24 der Novelle BGBl. II Nr. 177/2023 lautet: „In Anhang 6 Abschnitt IV wird in … Z 7 lit. b, d und e, … jeweils das Wort „Anhängen“ durch das Wort „Abschnitten“ ersetzt.“ Offensichtlich gemeint ist Z 7 lit. c, d und e.)
 
 ### 8. Malus Mill.
 
@@ -920,53 +934,69 @@ Jede Mutterpflanze für Vorstufenmaterial wird 15 Jahre nach ihrer Anerkennung a
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-Wenn ausnahmsweise gestattet wurde, nach Maßgabe des Durchführungsbeschlusses (EU) 2017/925 Vorstufenmaterial auf dem Feld unter nicht insektensicheren Bedingungen zu erzeugen, gelten folgende Anforderungen in Bezug auf Candidatus Phytoplasma mali Seemüller Schneider und Erwinia amylovora (Burrill) Winslow et al.:
+Wurde gemäß dem Durchführungsbeschluss (EU) 2017/925 der Kommission ausnahmsweise gestattet, Vorstufenmaterial auf dem Feld unter nicht insektensicheren Bedingungen zu erzeugen, gelten in Bezug auf Candidatus Phytoplasma mali Seemüller Schneider, Erwinia amylovora (Burrill) Winslow et al.und Tomato ringspot virus folgende Anforderungen:
 
 - i) Candidatus Phytoplasma mali Seemüller Schneider
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma mali Seemüller Schneider; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma mali Seemüller Schneider; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma mali Seemüller Schneider an Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma mali Seemüller Schneider an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
 - ii) Erwinia amylovora (Burrill) Winslow et al.
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
 
-- c) Basismaterial
+- iii) Tomato ringspot virus (ToRSV)
 
-Beprobung und Untersuchung
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von ToRSV; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von ToRSV an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet.
+
+### c) Basismaterial
+
+### Beprobung und Untersuchung
 
 Von Mutterpflanzen für Basismaterial, die in insektensicheren Einrichtungen gehalten wurden, wird alle 15 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma mali Seemüller Schneider beprobt und untersucht.
 
-Von Mutterpflanzen für Basismaterial, die nicht in insektensicheren Einrichtungen gehalten wurden, wird alle 3 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma mali Seemüller Schneider beprobt und untersucht; ein repräsentativer Anteil der Mutterpflanzen für Basismaterial wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma mali Seemüller Schneider und virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
+Von Mutterpflanzen für Basismaterial, die nicht in insektensicheren Einrichtungen gehalten wurden, wird alle 3 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma mali Seemüller Schneider beprobt und untersucht; ein repräsentativer Anteil der Mutterpflanzen für Basismaterial wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma mali Seemüller Schneider und außer Tomato ringspot virus, den virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
+
+Mutterpflanzen für Basismaterial werden alle 20 Jahre im Hinblick auf das Vorhandensein von Tomato ringspot virus beprobt und untersucht.
 
 Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
 - i) Candidatus Phytoplasma mali Seemüller Schneider
 
-  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma mali Seemüller Schneider, oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma mali Seemüller Schneider; oder
 
   - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma mali Seemüller Schneider an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufweisen, werden entfernt und unverzüglich vernichtet;
 
 - ii) Erwinia amylovora (Burrill) Winslow et al.
 
-  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al., oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
   - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und, soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufweisen, werden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
 
-- d) Zertifiziertes Material
+- iii) Tomato ringspot virus (ToRSV)
 
-Beprobung und Untersuchung
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von ToRSV; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von ToRSV an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet.
+
+### d) Zertifiziertes Material
+
+### Beprobung und Untersuchung
 
 Von Mutterpflanzen für zertifiziertes Material, die in insektensicheren Einrichtungen gehalten wurden, wird alle 15 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma mali Seemüller Schneider beprobt und untersucht.
 
-Von Mutterpflanzen für zertifiziertes Material, die nicht in insektensicheren Einrichtungen gehalten wurden, wird alle 5 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma mali Seemüller Schneider beprobt und untersucht; ein repräsentativer Anteil der zertifizierten Mutterpflanzen wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma mali Seemüller Schneider und virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
+Von Mutterpflanzen für zertifiziertes Material, die nicht in insektensicheren Einrichtungen gehalten wurden, wird alle 5 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma mali Seemüller Schneider beprobt und untersucht; ein repräsentativer Anteil von Mutterpflanzen für zertifiziertes Material wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma mali Seemüller Schneider und außer Tomato ringspot virus, den virusähnlichen Krankheiten und Viroiden beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
 
-Zertifizierte Pflanzen von Obstarten werden beprobt und untersucht, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs bestehen.
+Mutterpflanzen für zertifiziertes Material werden alle 20 Jahre im Hinblick auf das Vorhandensein von Tomato ringspot virus beprobt und untersucht.
 
-Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+Pflanzen von Obstarten für zertifiziertes Material werden beprobt und untersucht, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs bestehen.
+
+### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
 - i) Candidatus Phytoplasma mali Seemüller Schneider
 
@@ -980,11 +1010,15 @@ Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
   - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al., oder
 
-  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und, soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufweisen, werden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und, soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufweisen, werden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet;
 
-(Anm.: lit. e aufgehoben durch Z 16, BGBl. II Nr. 177/2023)
+- iii) Tomato ringspot virus (ToRSV)
 
-### f) CAC-Material
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von ToRSV; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von ToRSV an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet.
+
+### e) CAC-Material
 
 ### Beprobung und Untersuchung
 
@@ -994,17 +1028,25 @@ Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des V
 
 - i) Candidatus Phytoplasma mali Seemüller Schneider
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma mali Seemüller Schneider;
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma mali Seemüller Schneider;
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma mali Seemüller Schneider an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma mali Seemüller Schneider an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Candidatus Phytoplasma mali Seemüller Schneider an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Obstpflanzen in den Partien, in denen Vermehrungsmaterial und Obstpflanzen mit Symptomen gefunden worden waren, wurde untersucht und als frei von Candidatus Phytoplasma mali Seemüller Schneider befunden;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Candidatus Phytoplasma mali Seemüller Schneider an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet, und eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Pflanzen von Obstarten in den Partien, in denen Vermehrungsmaterial und Pflanzen von Obstarten mit Symptomen gefunden worden waren, wurde untersucht und als frei von Candidatus Phytoplasma mali Seemüller Schneider befunden.
 
 - ii) Erwinia amylovora (Burrill) Winslow et al.
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+
+- iii) Tomato ringspot virus (ToRSV)
+
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von ToRSV; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von ToRSV an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von ToRSV an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und die Pflanzen, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet.
 
 ### 9. Olea europaea L.
 
@@ -1060,51 +1102,61 @@ Visuelle Kontrollen werden zweimal jährlich im Hinblick auf Candidatus Phytopla
 
 ### Beprobung und Untersuchung
 
-Vermehrungsmaterial und Obstpflanzen für Vorstufenmaterial von Prunus armeniaca L., Prunus avium L., Prunus cerasus L., Prunus domestica L. und Prunus dulcis (Miller) Webb stammen von Mutterpflanzen, die in der vorangegangenen Vegetationsperiode untersucht und als frei von Plum pox virus befunden wurden.
+Vermehrungsmaterial und Pflanzen von Obstarten für Vorstufenmaterial von Prunus armeniaca L., Prunus avium L., Prunus cerasus L., Prunus domestica L. und Prunus dulcis (Miller) Webb stammen von Mutterpflanzen, die in der vorangegangenen Vegetationsperiode untersucht und als frei von Plum pox virus befunden wurden.
 
 Unterlagen für Vorstufenmaterial von Prunus cerasifera Ehrh. und Prunus domestica L. stammen von Mutterpflanzen, die in der vorangegangenen Vegetationsperiode untersucht und als frei von Plum pox virus befunden wurden. Unterlagen für Vorstufenmaterial von Prunus cerasifera Ehrh. und Prunus domestica L. stammen von Mutterpflanzen, die in den vorangegangenen fünf Vegetationsperioden untersucht und als frei von Candidatus Phytoplasma prunorum Seemüller Schneider befunden wurden.
 
-Jede blühende Mutterpflanze für Vorstufenmaterial wird ein Jahr nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial sowie anschließend in 1-Jahres-Intervallen im Hinblick auf Prune dwarf virus und Prunus necrotic ringspot virus beprobt und untersucht. Bei Prunus persica wird jede blühende Mutterpflanze für Vorstufenmaterial ein Jahr nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial beprobt und im Hinblick auf Peach latent mosaic viroid untersucht. Jeder Baum, der gezielt zur Bestäubung gepflanzt wird, und gegebenenfalls die wichtigsten Bestäuberbäume in der Umgebung werden im Hinblick auf Prune dwarf virus und Prunus necrotic ringspot virus beprobt und untersucht.
+Jede blühende Mutterpflanze für Vorstufenmaterial wird ein Jahr nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial sowie anschließend in 1-Jahres-Intervallen im Hinblick auf Prune dwarf virus und Prunus necrotic ringspot virus beprobt und untersucht. Bei Prunus persica wird jede blühende Mutterpflanze für Vorstufenmaterial ein Jahr nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial beprobt und im Hinblick auf Peach latent mosaic viroid untersucht.
 
-Jede Mutterpflanze für Vorstufenmaterial wird 5 Jahre nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial sowie anschließend in 5-Jahres-Intervallen beprobt und im Hinblick auf Candidatus Phytoplasma prunorum Seemüller Schneider und Plum pox virus untersucht. Jede Mutterpflanze für Vorstufenmaterial wird 10 Jahre nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial und danach in 10-Jahres-Intervallen beprobt und im Hinblick auf die in Abschnitt II aufgeführten, für die Art relevanten RNQPs außer Prune dwarf virus, Plum pox virus und Prunus necrotic ringspot virus untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen. Wenn Zweifel hinsichtlich des Vorhandenseins von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. bestehen, wird ein repräsentativer Anteil der Mutterpflanzen für Vorstufenmaterial beprobt und untersucht.
+Jeder Baum, der gezielt zur Bestäubung gepflanzt wird, und gegebenenfalls die wichtigsten Bestäuberbäume in der Umgebung werden im Hinblick auf Prune dwarf virus und Prunus necrotic ringspot virus beprobt und untersucht.
+
+Jede Mutterpflanze für Vorstufenmaterial wird 5 Jahre nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial sowie anschließend in 5-Jahres-Intervallen beprobt und im Hinblick auf Candidatus Phytoplasma prunorum Seemüller Schneider und Plum pox virus untersucht.
+
+Jede Mutterpflanze für Vorstufenmaterial wird 10 Jahre nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial und danach in 10-Jahres-Intervallen beprobt und im Hinblick auf die in Abschnitt II aufgeführten, für die Art relevanten RNQPs außer Prune dwarf virus, Plum pox virus und Prunus necrotic ringspot virus untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen. Wenn Zweifel hinsichtlich des Vorhandenseins von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. bestehen, wird ein repräsentativer Anteil der Mutterpflanzen für Vorstufenmaterial beprobt und untersucht.
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-Wenn ausnahmsweise gestattet wurde, nach Maßgabe des Durchführungsbeschlusses (EU) 2017/925 Vorstufenmaterial auf dem Feld unter nicht insektensicheren Bedingungen zu erzeugen, gelten folgende Anforderungen in Bezug auf Candidatus Phytoplasma prunorum Seemüller Schneider, Plum pox virus, Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. und Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie:
+Wurde gemäß dem Durchführungsbeschlusses (EU) 2017/925 der Kommission ausnahmsweise gestattet, Vorstufenmaterial auf dem Feld unter nicht insektensicheren Bedingungen zu erzeugen, gelten in Bezug auf Candidatus Phytoplasma prunorum Seemüller Schneider, Plum pox virus, Xanthomonas arboricola pv. pruni (Smith) Vauterin et al., Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie und Tomato ringspot virus folgende Anforderungen:
 
 - i) Candidatus Phytoplasma prunorum Seemüller Schneider
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma prunorum Seemüller Schneider; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma prunorum Seemüller Schneider; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche werden von anderen Wirtspflanzen isoliert gehalten. Der Isolierungsabstand der Vermehrungsfläche hängt von den regionalen Gegebenheiten, von der Art des Vermehrungsmaterials, dem Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider in dem betreffenden Gebiet und den maßgeblichen Risiken ab, welche die zuständigen Behörden aufgrund ihrer Kontrollen festgestellt haben;
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche werden von anderen Wirtspflanzen isoliert gehalten. Der Isolierungsabstand der Vermehrungsfläche hängt von den regionalen Gegebenheiten, von der Art des Vermehrungsmaterials, dem Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider in dem betreffenden Gebiet und den maßgeblichen Risiken ab, welche die zuständigen Behörden aufgrund ihrer Kontrollen festgestellt haben;
 
 - ii) Plum pox virus
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Plum pox virus; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Plum pox virus; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Plum pox virus an Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Plum pox virus an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche werden von anderen Wirtspflanzen isoliert gehalten. Der Isolierungsabstand der Vermehrungsfläche hängt von den regionalen Gegebenheiten, von der Art des Vermehrungsmaterials, vom Vorhandensein von Plum pox virus in dem betreffenden Gebiet und den maßgeblichen Risiken ab, welche die zuständigen Behörden aufgrund ihrer Kontrollen festgestellt haben;
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche werden von anderen Wirtspflanzen isoliert gehalten. Der Isolierungsabstand der Vermehrungsfläche hängt von den regionalen Gegebenheiten, von der Art des Vermehrungsmaterials, vom Vorhandensein von Plum pox virus in dem betreffenden Gebiet und den maßgeblichen Risiken ab, welche die zuständigen Behörden aufgrund ihrer Kontrollen festgestellt haben;
 
 - iii) Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Pseudomonas syringae pv.persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie an Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
-- iv) Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.
+- iv) Tomato ringspot virus (ToRSV)
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von ToRSV; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von ToRSV an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+
+- v) Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.
+
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### b) Basismaterial, zertifiziertes Material und CAC-Material
 
 ### Visuelle Kontrolle
 
-Visuelle Kontrollen werden einmal jährlich durchgeführt.
+Eine visuelle Kontrolle wird einmal jährlich durchgeführt.
 
 ### c) Basismaterial
 
@@ -1118,93 +1170,113 @@ Von Mutterpflanzen für Basismaterial wird alle 3 Jahre ein repräsentativer Ant
 
 Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial, soweit sie nicht für die Erzeugung von Unterlagen bestimmt sind, wird jedes Jahr beprobt und auf das Vorhandensein Plum pox virus untersucht, sodass alle Pflanzen in einem 10-Jahres-Intervall untersucht werden.
 
-Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial, die für die Erzeugung von Unterlagen bestimmt sind, wird jedes Jahr beprobt und im Hinblick auf das Vorhandensein von Plum pox virus untersucht und als frei von diesem RNQP befunden. Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial von Prunus domestica L., die für die Erzeugung von Unterlagen bestimmt sind, wurde in den vorangegangenen 5 Vegetationsperioden beprobt und im Hinblick auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht und als frei von diesem RNQP befunden.
+Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial, die für die Erzeugung von Unterlagen bestimmt sind, wird jedes Jahr beprobt und im Hinblick auf das Vorhandensein von Plum pox virus untersucht und als frei von diesem RNQP befunden.
 
-Wenn Zweifel hinsichtlich des Vorhandenseins von Spiroplasma citri Saglio et al. bestehen, wird ein repräsentativer Anteil der Mutterpflanzen für Basismaterial beprobt und untersucht. Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial wird alle 10 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus, Prunus necrotic ringspot virus and Plum pox virus beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
+Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial von Prunus domestica L., die für die Erzeugung von Unterlagen bestimmt sind, wurde in den vorangegangenen 5 Vegetationsperioden beprobt und im Hinblick auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht und als frei von diesem RNQP befunden.
+
+Wenn Zweifel hinsichtlich des Vorhandenseins von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. bestehen, wird ein repräsentativer Anteil der Mutterpflanzen für Basismaterial beprobt und untersucht.
+
+Von den Mutterpflanzen für Basismaterial wird alle 20 Jahre ein repräsentativer Anteil aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein von Tomato ringspot virus beprobt und untersucht.
+
+Ein repräsentativer Anteil der Mutterpflanzen für Basismaterial wird alle 10 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus, Prunus necrotic ringspot virus, Plum pox virus und Tomato ringspot virus beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
 
 Blühende Mutterpflanzen
 
-- _ Ein repräsentativer Anteil blühender Mutterpflanzen für Basismaterial wird jedes Jahr beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen auf Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
+  - – Ein repräsentativer Anteil blühender Mutterpflanzen für Basismaterial wird jedes Jahr beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen auf Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
 
-- _ Bei Prunus persica (L.) Batsch wird einmal im Jahr ein repräsentativer Anteil blühender Mutterpflanzen für Basismaterial beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen auf Peach latent mosaic viroid untersucht. Ein repräsentativer Anteil der gezielt zur Bestäubung angepflanzten Bäume und gegebenenfalls die wichtigsten Bestäuberbäume in der Umgebung werden aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen beprobt und auf Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
+  - – Bei Prunus persica (L.) Batsch wird einmal im Jahr ein repräsentativer Anteil blühender Mutterpflanzen für Basismaterial beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen auf Peach latent mosaic viroid untersucht.
+
+  - – Ein repräsentativer Anteil der gezielt zur Bestäubung angepflanzten Bäume und gegebenenfalls die wichtigsten Bestäuberbäume in der Umgebung werden aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen beprobt und auf Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
 
 Nichtblühende Mutterpflanzen
 
-- _ Ein repräsentativer Anteil nichtblühender Mutterpflanzen für Basismaterial, die nicht in insektensicheren Einrichtungen gehalten wurden, wird aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen alle 3 Jahre beprobt und im Hinblick auf das Vorhandensein von Prune dwarf virus, Prunus necrotic ringspot virus und Candidatus Phytoplasma prunorum Seemüller Schneider untersucht.
+  - – Ein repräsentativer Anteil nichtblühender Mutterpflanzen für Basismaterial, die nicht in insektensicheren Einrichtungen gehalten wurden, wird aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen alle 3 Jahre im Hinblick auf das Vorhandensein von Prune dwarf virus, Prunus necrotic ringspot virus und Candidatus Phytoplasma prunorum Seemüller Schneider beprobt und untersucht.
 
 ### d) Zertifiziertes Material
 
-### Beprobung und Untersuchung
+Beprobung und Untersuchung
 
-i) Mutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden
+- i) Mutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden
 
-- _ Von Mutterpflanzen für Basismaterial wird alle 5 Jahre ein repräsentativer Anteil beprobt und im Hinblick auf das Vorhandensein von Prune dwarf virus, Prunus necrotic ringspot virus und Plum pox virus untersucht, sodass alle Pflanzen in einem 15-Jahres-Intervall untersucht werden. Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 15 Jahre beprobt und auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht.
+Von Mutterpflanzen für zertifiziertes Material wird alle 5 Jahre ein repräsentativer Anteil beprobt und im Hinblick auf das Vorhandensein von Prune dwarf virus, Prunus necrotic ringspot virus und Plum pox virus untersucht, sodass alle Pflanzen in einem 15-Jahres-Intervall untersucht werden. Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 15 Jahre beprobt und auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht.
 
-ii) Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden
+- ii) Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden
 
-- _ Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 3 Jahre beprobt und auf Plum pox virus untersucht, sodass alle Pflanzen in einem 15-Jahres-Intervall untersucht werden.
+Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 3 Jahre beprobt und auf Plum pox virus untersucht, sodass alle Pflanzen in einem 15-Jahres-Intervall untersucht werden.
 
-- _ Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material, die für die Erzeugung von Unterlagen bestimmt sind, wird jedes Jahr beprobt und auf das Vorhandensein von Plum pox virus untersucht und als frei von diesem RNQP befunden. Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material von Prunus cerasifera Ehrh. und Prunus domestica L., die für die Erzeugung von Unterlagen bestimmt sind, wurde in den vorangegangenen 5 Vegetationsperioden beprobt und auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht und als frei von diesem RNQP befunden.
+Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material, die für die Erzeugung von Unterlagen bestimmt sind, wird jedes Jahr beprobt und auf das Vorhandensein von Plum pox virus untersucht und als frei von diesem RNQP befunden. Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material von Prunus cerasifera Ehrh. und Prunus domestica L., die für die Erzeugung von Unterlagen bestimmt sind, wurde in den vorangegangenen 5 Vegetationsperioden beprobt und auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht und als frei von diesem RNQP befunden.
 
-- _ Wenn Zweifel hinsichtlich des Vorhandenseins von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. bestehen, wird ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material beprobt und untersucht. Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 15 Jahre aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus, Prunus necrotic ringspot virus und Plum pox virus beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
+Wenn Zweifel hinsichtlich des Vorhandenseins von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. bestehen, wird ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material beprobt und untersucht.
+
+Von den Mutterpflanzen für zertifiziertes Material wird alle 20 Jahre ein repräsentativer Anteil aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein von Tomato ringspot virus beprobt und untersucht.
+
+Ein repräsentativer Anteil der Mutterpflanzen für zertifiziertes Material wird alle 15 Jahre beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs außer Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus, Prunus necrotic ringspot virus, Plum pox virus und Tomato ringspot virus untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
 
 Blühende Mutterpflanzen
 
-- Ein repräsentativer Anteil blühender Mutterpflanzen für zertifiziertes Material wird jedes Jahr beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen auf Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus und Prunus necrotic ringspot virus untersucht. Bei Prunus persica (L.) Batsch wird einmal im Jahr ein repräsentativer Anteil blühender Mutterpflanzen für zertifiziertes Material aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen beprobt und auf Peach latent mosaic viroid untersucht. Ein repräsentativer Anteil der gezielt zur Bestäubung angepflanzten Bäume und gegebenenfalls die wichtigsten Bestäuberbäume in der Umgebung werden aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen beprobt und auf Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
+  - Ein repräsentativer Anteil blühender Mutterpflanzen für zertifiziertes Material wird jedes Jahr beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen auf Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus und Prunus necrotic ringspot virus untersucht. Bei Prunus persica (L.) Batsch wird einmal im Jahr ein repräsentativer Anteil blühender Mutterpflanzen für zertifiziertes Material aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen beprobt und auf Peach latent mosaic viroid untersucht.
+
+  - Ein repräsentativer Anteil der gezielt zur Bestäubung angepflanzten Bäume und gegebenenfalls die wichtigsten Bestäuberbäume in der Umgebung werden aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen beprobt und auf Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
 
 Nichtblühende Mutterpflanzen
 
-- _ Ein repräsentativer Anteil nichtblühender Mutterpflanzen für zertifiziertes Material wird aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen alle 3 Jahre beprobt und auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
+  - Ein repräsentativer Anteil nichtblühender Mutterpflanzen für zertifiziertes Material, die nicht in insektensicheren Einrichtungen gehalten wurden, wird alle 3 Jahre beprobt und aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider, Prune dwarf virus und Prunus necrotic ringspot virus untersucht.
 
 ### e) Basismaterial und zertifiziertes Material
 
-### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
 - i) Candidatus Phytoplasma prunorum Seemüller Schneider
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma prunorum Seemüller Schneider; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma prunorum Seemüller Schneider; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an nicht mehr als 1 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Obstpflanzen in den Partien, in denen Vermehrungsmaterial und Obstpflanzen mit Symptomen gefunden worden waren, wurde untersucht und als frei von Candidatus Phytoplasma prunorum Seemüller Schneider befunden;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an höchstens 1 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Pflanzen von Obstarten in den Partien, in denen Pflanzen mit Symptomen gefunden worden waren, wurde untersucht und als frei von Candidatus Phytoplasma prunorum Seemüller Schneider befunden;
 
 - ii) Plum pox virus
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Plum pox virus; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Plum pox virus; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Plum pox virus an Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Plum pox virus an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Plum pox virus an nicht mehr als 1 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Obstpflanzen in den Partien, in denen Vermehrungsmaterial und Obstpflanzen mit Symptomen gefunden worden waren, wurde untersucht und als frei von Plum pox virus befunden;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Plum pox virus an höchstens 1 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Pflanzen von Obstarten in den Partien, in denen Vermehrungsmaterial und Pflanzen von Obstarten mit Symptomen gefunden worden waren, wurde untersucht und als frei von Plum pox virus befunden;
 
 - iii) Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie an Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie wurden während der letzten abgeschlossenen Vegetationsperiode an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
-- iv) Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.
+- iv) Tomato ringspot virus (ToRSV)
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von ToRSV; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von ToRSV an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2% des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+- v) Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.
+
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an höchstens 2% des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### f) CAC-Material
 
-### Beprobung und Untersuchung
+Beprobung und Untersuchung
 
-Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material stammen von einer identifizierten Materialquelle, von der während der letzten drei Vegetationsperioden ein repräsentativer Anteil beprobt und als frei von Plum pox virus befunden wurde.
+Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material stammen von einer identifizierten Materialquelle, von der während der letzten drei Vegetationsperioden ein repräsentativer Anteil beprobt und als frei von Plum pox virus befunden wurde.
 
 Unterlagen für CAC-Material von Prunus cerasifera Ehrh. und Prunus domestica L. stammen von einer identifizierten Materialquelle, von der während der letzten 5 Jahre ein repräsentativer Anteil beprobt und als frei von Candidatus Phytoplasma prunorum Seemüller Schneider und Plum pox virus befunden wurde.
 
-Wenn Zweifel hinsichtlich des Vorhandenseins von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. bestehen, wird ein repräsentativer Anteil von Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material beprobt und untersucht.
+Wenn Zweifel hinsichtlich des Vorhandenseins von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. bestehen, wird ein repräsentativer Anteil von Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material beprobt und untersucht.
 
-Ein repräsentativer Anteil der Obstpflanzen der Kategorie CAC-Material, die bei visueller Kontrolle keine Symptome von Plum pox virus aufweisen, wird aufgrund einer Bewertung des Befallsrisikos dieser Obstpflanzen im Hinblick auf diesen RNQP und bei in unmittelbarer Nähe vorhandenen Pflanzen mit Symptomen beprobt und untersucht.
+Ein repräsentativer Anteil der Pflanzen von Obstarten der Kategorie CAC-Material, die bei visueller Kontrolle keine Symptome von Plum pox virus aufweisen, wird aufgrund einer Bewertung des Befallsrisikos dieser Pflanzen von Obstarten im Hinblick auf diesen RNQP und bei in unmittelbarer Nähe vorhandenen Pflanzen mit Symptomen beprobt und untersucht.
 
-Wenn bei visueller Kontrolle auf der Vermehrungsfläche Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material gefunden werden, die Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider aufweisen, wird ein repräsentativer Anteil des symptomfreien CAC-Vermehrungsmaterials und der symptomfreien Obstpflanzen der Kategorie CAC-Material in den Partien, in denen Vermehrungsmaterial und Obstpflanzen mit Symptomen gefunden wurden, beprobt und auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht.
+Wenn bei visueller Kontrolle auf der Vermehrungsfläche Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material gefunden werden, die Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider aufweisen, wird ein repräsentativer Anteil des symptomfreien CAC-Vermehrungsmaterials und der symptomfreien Pflanzen von Obstarten der Kategorie CAC-Material in den Partien, in denen Vermehrungsmaterial und Pflanzen von Obstarten mit Symptomen gefunden wurden, beprobt und auf das Vorhandensein von Candidatus Phytoplasma prunorum Seemüller Schneider untersucht.
 
 Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs außer Candidatus Phytoplasma prunorum Seemüller Schneider und Plum pox virus bestehen.
 
@@ -1212,37 +1284,43 @@ Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des V
 
 - i) Candidatus Phytoplasma prunorum Seemüller Schneider
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma prunorum Seemüller Schneider; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Candidatus Phytoplasma prunorum Seemüller Schneider; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an nicht mehr als 1 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Obstpflanzen in den Partien, in denen Vermehrungsmaterial und Obstpflanzen mit Symptomen gefunden worden waren, wurde untersucht und als frei von Candidatus Phytoplasma prunorum Seemüller Schneider befunden; oder
-
-- – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie und Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Candidatus Phytoplasma prunorum Seemüller Schneider an höchstens 1 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Pflanzen von Obstarten in den Partien, in denen Vermehrungsmaterial und Pflanzen von Obstarten mit Symptomen gefunden worden waren, wurde untersucht und als frei von Candidatus Phytoplasma prunorum Seemüller Schneider befunden.
 
 - ii) Plum pox virus
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Plum pox virus; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Plum pox virus; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Plum pox virus an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Plum pox virus an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Plum pox virus an nicht mehr als 1 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Obstpflanzen in den Partien, in denen Vermehrungsmaterial und Obstpflanzen mit Symptomen gefunden worden waren, wurde untersucht und als frei von Plum pox virus befunden;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Plum pox virus an nicht mehr als 1 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; eine repräsentative Probe des symptomfreien Vermehrungsmaterials und der symptomfreien Pflanzen von Obstarten in den Partien, in denen Vermehrungsmaterial und Pflanzen von Obstarten mit Symptomen gefunden worden waren, wurde untersucht und als frei von Plum pox virus befunden;
 
 - iii) Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti Gardan) Young, Dye Wilkie an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti Gardan) Young, Dye Wilkie an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti . Gardan) Young, Dye Wilkie an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
-- iv) Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.
+- iv) Tomato ringspot virus (ToRSV)
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von ToRSV; oder
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von ToRSV auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet;
 
-- – während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 2 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die diese Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von ToRSV an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und diese Pflanzen, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet;
+
+- v) Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.
+
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al.; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die diese Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### 12. Pyrus L.
 
@@ -1260,23 +1338,23 @@ Jede Mutterpflanze für Vorstufenmaterial wird 15 Jahre nach ihrer Anerkennung a
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-Wenn ausnahmsweise gestattet wurde, nach Maßgabe des Durchführungsbeschlusses (EU) 2017/92 Vorstufenmaterial auf dem Feld unter nicht insektensicheren Bedingungen zu erzeugen, gelten folgende Anforderungen in Bezug auf Candidatus Phytoplasma pyri Seemüller Schneider und Erwinia amylovora (Burrill) Winslow et al.:
+Wurde gemäß dem Durchführungsbeschluss (EU) 2017/92 ausnahmsweise gestattet, Vorstufenmaterial auf dem Feld unter nicht insektensicheren Bedingungen zu erzeugen, gelten folgende Anforderungen in Bezug auf Candidatus Phytoplasma pyri Seemüller Schneider und Erwinia amylovora (Burrill) Winslow et al.:
 
 - i) Candidatus Phytoplasma pyri Seemüller Schneider
 
-  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die von der zuständigen Behörde nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Maßnahmen als frei von Candidatus Phytoplasma pyri Seemüller Schneider befunden wurden, oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die von der zuständigen Behörde nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Maßnahmen als frei von Candidatus Phytoplasma pyri Seemüller Schneider befunden wurden; oder
 
   - – während der letzten drei Vegetationsperioden wurden keine Symptome von Candidatus Phytoplasma pyri Seemüller Schneider an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufweisen, werden entfernt und unverzüglich vernichtet;
 
 - ii) Erwinia amylovora (Burrill) Winslow et al.
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Vorstufenmaterial auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie jegliche Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
 
 ### c) Basismaterial
 
-### Beprobung und Untersuchung
+Beprobung und Untersuchung
 
 Von Mutterpflanzen für Basismaterial, die in insektensicheren Einrichtungen gehalten wurden, wird alle 15 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma pyri Seemüller Schneider beprobt und untersucht.
 
@@ -1284,7 +1362,7 @@ Von Mutterpflanzen für Basismaterial, die nicht in insektensicheren Einrichtung
 
 ### d) Zertifiziertes Material
 
-### Beprobung und Untersuchung
+Beprobung und Untersuchung
 
 Von Mutterpflanzen für zertifiziertes Material, die in insektensicheren Einrichtungen gehalten wurden, wird alle 15 Jahre ein repräsentativer Anteil im Hinblick auf das Vorhandensein von Candidatus Phytoplasma pyri Seemüller Schneider beprobt und untersucht.
 
@@ -1294,7 +1372,7 @@ Zertifizierte Pflanzen von Obstarten werden beprobt und untersucht, wenn Zweifel
 
 ### e) Basismaterial und zertifiziertes Material
 
-### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
 - i) Candidatus Phytoplasma pyri Seemüller Schneider
 
@@ -1304,11 +1382,11 @@ Zertifizierte Pflanzen von Obstarten werden beprobt und untersucht, wenn Zweifel
 
   - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche und alle Pflanzen in unmittelbarer Nähe, die bei visuellen Kontrollen während der letzten drei Vegetationsperioden Symptome von Candidatus Phytoplasma pyri Seemüller Schneider gezeigt haben, werden entfernt und unverzüglich vernichtet;
 
-- ii) Erwinia amylovora (Burrill) Winslow et al.
+  - ii) Erwinia amylovora (Burrill) Winslow et al.
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie alle Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorien Basismaterial und zertifiziertes Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie alle Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
 
 ### f) CAC-Material
 
@@ -1316,7 +1394,7 @@ Zertifizierte Pflanzen von Obstarten werden beprobt und untersucht, wenn Zweifel
 
 Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs bestehen.
 
-### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
 - i) Candidatus Phytoplasma pyri Seemüller Schneider
 
@@ -1328,9 +1406,9 @@ Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des V
 
 - ii) Erwinia amylovora (Burrill) Winslow et al.
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Erwinia amylovora (Burrill) Winslow et al.; oder
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie alle Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche wurden während der letzten abgeschlossenen Vegetationsperiode kontrolliert, und soweit sie Symptome von Erwinia amylovora (Burrill) Winslow et al. aufwiesen, wurden sie ebenso wie alle Wirtspflanzen in der Umgebung unverzüglich entfernt und vernichtet.
 
 ### 13. Ribes L.
 
@@ -1356,15 +1434,15 @@ Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des V
 
 ### c) Basismaterial
 
-### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome von Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer aufwies, beträgt nicht mehr als 0,05 %; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet.
+Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome von Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer aufwies, beträgt nicht mehr als 0,05 %; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet.
 
 ### d) Zertifiziertes Material
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome von Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer aufwies, beträgt nicht mehr als 0,5 %; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet.
+Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome von Aphelenchoides ritzemabosi (Schwartz) Steiner Buhrer aufwies, beträgt nicht mehr als 0,5 %; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet.
 
 ### 14. Rubus L.
 
@@ -1374,69 +1452,83 @@ Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifizi
 
 Visuelle Kontrollen werden zweimal jährlich durchgeführt.
 
-### Beprobung und Untersuchung
+Beprobung und Untersuchung
 
 Jede Mutterpflanze für Vorstufenmaterial wird 2 Jahre nach ihrer Anerkennung als Mutterpflanze für Vorstufenmaterial sowie anschließend in 2-Jahres-Intervallen im Hinblick auf das Vorhandensein der in Abschnitt II aufgeführten RNQPs beprobt und untersucht und ebenso, wenn Zweifel hinsichtlich des Vorhandenseins der in Abschnitt I aufgeführten RNQPs bestehen.
+
+### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial werden in Gebieten erzeugt, die bekanntermaßen frei von den in Abschnitt II für Rubus L. aufgeführten Viren sind; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome der in Abschnitt II für Rubus L. aufgeführten RNQPs an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Vorstufenmaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### b) Basismaterial
 
 ### Visuelle Kontrolle
 
-Wenn Vermehrungsmaterial und Obstpflanzen auf dem Feld oder in Töpfen angezogen werden, werden zweimal jährlich visuelle Kontrollen durchgeführt.
+Wenn Vermehrungsmaterial und Pflanzen von Obstarten auf dem Feld oder in Töpfen angezogen werden, werden zweimal jährlich visuelle Kontrollen durchgeführt.
 
-Bei Vermehrungsmaterial und Obstpflanzen, die durch Mikrovermehrung erzeugt und weniger als drei Monate lang gehalten werden, ist in diesem Zeitraum nur eine visuelle Kontrolle erforderlich.
+Bei Vermehrungsmaterial und Pflanzen von Obstarten, die durch Mikrovermehrung erzeugt und weniger als drei Monate lang gehalten werden, ist in diesem Zeitraum nur eine visuelle Kontrolle erforderlich.
 
-### Beprobung und Untersuchung
+Beprobung und Untersuchung
 
-Beprobung und Untersuchung werden durchgeführt, wenn bei der visuellen Kontrolle unklare Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus festgestellt wurden. Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus bestehen.
+Beprobung und Untersuchung werden durchgeführt, wenn bei der visuellen Kontrolle unklare Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus festgestellt wurden. Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus bestehen.
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-i) Bei einem positiven Testergebnis für Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen entfernt und unverzüglich vernichtet.
+- i) Bei einem positiven Testergebnis für Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus oder Tomato ringspot virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten entfernt und unverzüglich vernichtet.
 
-ii) Anforderungen im Hinblick auf RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus:
+- ii) Anforderungen im Hinblick auf RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus:
 
-- _ Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
+Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, beträgt höchstens:
 
 - – 0,1 % bei:
 
-- _ Agrobacterium spp. Conn.;
+Agrobacterium spp. Conn.; und
 
-- _ Rhodococcus fascians Tilford; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet; und
+Rhodococcus fascians Tilford; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet.
 
-iii) Anforderungen im Hinblick auf alle Viren:
+- iii) Anforderungen im Hinblick auf alle Viren:
 
-- _ Während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 0,25 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche Symptome aller in den Abschnitten I und II aufgeführten Viren festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei von den in Abschnitt II für Rubus L. aufgeführten Viren sind; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome der in Abschnitt II aufgeführten Viren an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome aller in den Abschnitten I und II aufgeführten Viren an höchstens 0,25 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### c) Zertifiziertes Material
 
 ### Visuelle Kontrolle
 
-Visuelle Kontrollen werden einmal jährlich durchgeführt.
+### Visuelle Kontrollen werden einmal jährlich durchgeführt.
 
 ### Beprobung und Untersuchung
 
-Beprobung und Untersuchung werden durchgeführt, wenn bei der visuellen Kontrolle unklare Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus festgestellt wurden. Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus bestehen.
+Beprobung und Untersuchung werden durchgeführt, wenn bei der visuellen Kontrolle unklare Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus festgestellt wurden. Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus bestehen.
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-i) Bei einem positiven Testergebnis für Vermehrungsmaterial und Obstpflanzen der Kategorie zertifiziertes Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen entfernt und unverzüglich vernichtet;
+- i) Bei einem positiven Testergebnis für Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus oder Tomato ringspot virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten entfernt und unverzüglich vernichtet.
 
-ii) Anforderungen im Hinblick auf RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus:
+  - ii) Anforderungen im Hinblick auf RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus:
 
-- _ Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
+  - – Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome folgender RNQPs aufwies, beträgt höchstens:
 
-- – 0,5 % bei Resseliella theobaldi Barnes;
+    - – 0,5 % bei Resseliella theobaldi Barnes;
 
-- – 1 % bei:
+    - – 0,1 % bei:
 
-- _ Agrobacteriumspp. Conn.;
+Agrobacterium spp. Conn.; und
 
-Rhodococcus fascians Tilford; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet;
+Rhodococcus fascians Tilford; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet;
 
-iii) Anforderungen in Bezug auf alle Viren:
+- iii) Anforderungen in Bezug auf alle Viren:
 
-- _ Während der letzten abgeschlossenen Vegetationsperiode wurden an nicht mehr als 0,5 % des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche Symptome aller in den Abschnitten I und II aufgeführten Viren festgestellt; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei von den in Abschnitt II für Rubus L. aufgeführten Viren sind; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome der in Abschnitt II aufgeführten Viren an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome aller in den Abschnitten I und II aufgeführten Viren an höchstens 0,5 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche festgestellt; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### d) CAC-Material
 
@@ -1444,13 +1536,19 @@ iii) Anforderungen in Bezug auf alle Viren:
 
 Visuelle Kontrollen werden einmal jährlich durchgeführt.
 
-### Beprobung und Untersuchung
+Beprobung und Untersuchung
 
-Beprobung und Untersuchung werden durchgeführt, wenn bei der visuellen Kontrolle unklare Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus festgestellt wurden. Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus bestehen.
+Beprobung und Untersuchung werden durchgeführt, wenn bei der visuellen Kontrolle unklare Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus festgestellt wurden. Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs außer Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus und Tomato ringspot virus bestehen.
 
-### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-Bei einem positiven Testergebnis für Vermehrungsmaterial und Obstpflanzen der Kategorie CAC-Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato black ring virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Obstpflanzen entfernt und unverzüglich vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei von den in Abschnitten I und II für Rubus L. aufgeführten RNQPs sind; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome der in den Abschnitten I und II für Rubus L. aufgeführten RNQPs an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt; und
+
+  - – im Fall von Symptomen von ToRSV wurden diese während der letzten abgeschlossenen Vegetationsperiode an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und diese Pflanzen, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet; und
+
+  - – bei einem positiven Testergebnis für Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus, Tomato black ring virus oder Tomato ringspot virus aufweisen, werden das betreffende Vermehrungsmaterial und die betreffenden Pflanzen von Obstarten unverzüglich entfernt und vernichtet.
 
 ### 15. Vaccinium L.
 
@@ -1474,31 +1572,37 @@ Visuelle Kontrollen werden zweimal jährlich durchgeführt.
 
 Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des Vorhandenseins der in den Abschnitten I und II aufgeführten RNQPs bestehen.
 
-### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
 - i) Agrobacterium tumefaciens (Smith Townsend) Conn
 
-- – während der gesamten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Agrobacterium tumefaciens (Smith Townsend) Conn festgestellt;
+  - – Während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Agrobacterium tumefaciens (Smith Townsend) Conn festgestellt;
 
 - ii) Diaporthe vaccinii Shear
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Diaporthe vaccinii Shear; oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Diaporthe vaccinii Shear; oder
 
-- – während der gesamten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Diaporthe vaccinii Shear festgestellt;
+  - – während der gesamten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Diaporthe vaccinii Shear festgestellt;
 
-- iii) Exobasidium vaccinii (Fuckel) Woronin und Godronia cassandrae (anamorph Topospora myrtilli) Peck
+- iii) Exobasidium vaccinii (Fuckel) Woronin und Godronia cassandrae (Anamorph Topospora myrtilli) Peck
 
-- – Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome der folgenden RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
+  - – Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie Basismaterial auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome der folgenden RNQPs aufwies, beträgt höchstens:
 
-- – 0,1 % bei Godronia cassandrae (anamorph Topospora myrtilli) Peck;
+  - – 0,1 % bei Godronia cassandrae (Anamorph Topospora myrtilli) Peck;
 
-- – 0,5 % bei Exobasidium vaccinii (Fuckel) Woronin; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet.
+  - – 0,5 % bei Exobasidium vaccinii (Fuckel) Woronin; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet;
 
 - iv) Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld
 
   - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die von der zuständigen Behörde nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Maßnahmen als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden wurden, oder
 
   - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial festgestellt.
+
+- v) Tobacco ringspot virus (TRSV) und Tomato ringspot virus (ToRSV)
+
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von TRSV und ToRSV; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von TRSV und ToRSV auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
 ### c) Zertifiziertes und CAC-Material
 
@@ -1514,84 +1618,88 @@ Beprobung und Untersuchung werden durchgeführt, wenn Zweifel hinsichtlich des V
 
 ### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-- i) Diaporthe vaccinii Shear
+- i) Agrobacterium tumefaciens (Smith Townsend) Conn, Exobasidium vaccinii (Fuckel) Woronin und Godronia cassandrae (Anamorph Topospora myrtilli) Peck
 
-- – Vermehrungsmaterial und Obstpflanzen der Kategorie Basismaterial werden in Gebieten erzeugt, die bekanntermaßen frei sind von Diaporthe vaccinii Shear; oder
+  - – Der Anteil des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome der folgenden RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
 
-- – während der gesamten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Diaporthe vaccinii Shear festgestellt;
+  - – 0,5 % bei:
 
-- ii) Agrobacterium tumefaciens (Smith Townsend) Conn, Exobasidium vaccinii (Fuckel) Woronin und Godronia cassandrae (anamorph Topospora myrtilli) Peck
+Agrobacterium tumefaciens (Smith Townsend) Conn;
 
-- – Der Anteil des Vermehrungsmaterials und der Obstpflanzen der Kategorie zertifiziertes Material auf der Vermehrungsfläche, der während der letzten abgeschlossenen Vegetationsperiode Symptome der folgenden RNQPs aufwies, darf die angegebenen Werte nicht überschreiten:
+Godronia cassandrae (Anamorph Topospora myrtilli) Peck;
 
-- – 0,5 % bei:
+  - – 1 % bei:
 
-- _ Agrobacterium tumefaciens (Smith Townsend) Conn;
+Exobasidium vaccinii (Fuckel) Woronin; dieses Vermehrungsmaterial und diese Pflanzen von Obstarten sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet;
 
-- _ Godronia cassandrae (anamorphe Topospora myrtilli) Peck;
+- ii) Diaporthe vaccinii Shear
 
-- – 1 % bei Exobasidium vaccinii (Fuckel) Woronin; dieses Vermehrungsmaterial und diese Obstpflanzen sowie jegliche Wirtspflanzen in der Nähe wurden entfernt und vernichtet.
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von Diaporthe vaccinii Shear; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Diaporthe vaccinii Shear festgestellt;
 
 - iii) Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld
 
-  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die von der zuständigen Behörde nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Maßnahmen als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden wurden, oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die von der zuständigen Behörde nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Maßnahmen als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden wurden; oder
 
-  - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material festgestellt,
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material festgestellt; oder
 
-oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche mit Symptomen von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld und alle Pflanzen im Umkreis von 2 m um das symptomatische Vermehrungsmaterial und die symptomatischen Pflanzen von Obstarten werden entfernt und vernichtet, einschließlich anhaftender Erde; und
 
-  - –
+  - – für alle Pflanzen im Umkreis von 10 m um symptomatisches Vermehrungsmaterial und symptomatische Pflanzen von Obstarten sowie für den verbleibenden Bestand an Vermehrungsmaterial und Pflanzen von Obstarten der betroffenen Partie gilt:
 
-    - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material auf der Vermehrungsfläche mit Symptomen von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld und alle Pflanzen im Umkreis von 2 m um das symptomatische Vermehrungsmaterial und die symptomatischen Pflanzen von Obstarten werden entfernt und vernichtet, einschließlich anhaftender Erde,
+  - – Innerhalb von drei Monaten nach dem Nachweis symptomatischen Vermehrungsmaterials und symptomatischer Pflanzen von Obstarten werden keine Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld auf diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus festgestellt, und während dieser Dreimonatsfrist werden keine Behandlungen zur Unterdrückung der Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld durchgeführt; und
 
-und
+  - – nach dieser Dreimonatsfrist gilt:
 
-    - – für alle Pflanzen im Umkreis von 10 m um symptomatisches Vermehrungsmaterial und symptomatische Pflanzen von Obstarten sowie für den verbleibenden Bestand an Vermehrungsmaterial und Pflanzen von Obstarten der betroffenen Partie gilt:
+  - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt; oder
 
-      - – Innerhalb von drei Monaten nach dem Nachweis symptomatischen Vermehrungsmaterials und symptomatischer Pflanzen von Obstarten werden keine Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld auf diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus festgestellt, und während dieser Dreimonatsfrist werden keine Behandlungen zur Unterdrückung der Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld durchgeführt, und
+  - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden; und
 
-      - – nach dieser Dreimonatsfrist gilt:
+  - – für sämtliches weiteres Vermehrungsmaterial und alle anderen Pflanzen von Obstarten auf der Vermehrungsfläche gilt:
 
-        - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
+  - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt; oder
 
-        - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden,
+  - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden.
 
-und
+- iv) Tobacco ringspot virus (TRSV) und Tomato ringspot virus (ToRSV)
 
-  - –
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie zertifiziertes Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von TRSV und ToRSV; oder
 
-    - – für sämtliches weiteres Vermehrungsmaterial und alle anderen Pflanzen von Obstarten auf der Vermehrungsfläche gilt:
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von TRSV und ToRSV auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet.
 
-      - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
+### e) CAC-Material
 
-      - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden.
+### Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
 
-- e) CAC-Material
+- i) Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld
 
-Anforderungen an die Vermehrungsfläche, den Vermehrungsbetrieb oder das Gebiet
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die von der zuständigen Behörde nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Maßnahmen als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden wurden; oder
 
-- – Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material festgestellt; oder
 
-  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die von der zuständigen Behörde nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Maßnahmen als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden wurden, oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche mit Symptomen von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld und alle Pflanzen im Umkreis von 2 m um das symptomatische Vermehrungsmaterial und die symptomatischen Pflanzen von Obstarten werden entfernt und vernichtet, einschließlich anhaftender Erde; und
 
-  - – während der letzten abgeschlossenen Vegetationsperiode wurden auf der Vermehrungsfläche keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld an Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material festgestellt,
+  - – für alle Pflanzen im Umkreis von 10 m um symptomatisches Vermehrungsmaterial und symptomatische Pflanzen von Obstarten sowie für den verbleibenden Bestand an Vermehrungsmaterial und Pflanzen von Obstarten der betroffenen Partie gilt:
 
-oder
+  - – Innerhalb von drei Monaten nach dem Nachweis symptomatischen Vermehrungsmaterials und symptomatischer Pflanzen von Obstarten werden keine Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld auf diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus festgestellt, und während dieser Dreimonatsfrist werden keine Behandlungen zur Unterdrückung der Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld durchgeführt; und
 
-    - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche mit Symptomen von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld und alle Pflanzen im Umkreis von 2 m um das symptomatische Vermehrungsmaterial und die symptomatischen Pflanzen von Obstarten werden entfernt und vernichtet, einschließlich anhaftender Erde, und
+  - – nach dieser Dreimonatsfrist gilt:
 
-    - – für alle Pflanzen im Umkreis von 10 m um symptomatisches Vermehrungsmaterial und symptomatische Pflanzen von Obstarten sowie für den verbleibenden Bestand an Vermehrungsmaterial und Pflanzen von Obstarten der betroffenen Partie gilt:
+  - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt; oder
 
-      - – Innerhalb von drei Monaten nach dem Nachweis symptomatischen Vermehrungsmaterials und symptomatischer Pflanzen von Obstarten werden keine Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld auf diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus festgestellt, und während dieser Dreimonatsfrist werden keine Behandlungen zur Unterdrückung der Symptome eines Befalls mit Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld durchgeführt, und nach dieser Dreimonatsfrist gilt:
+  - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden; und
 
-        - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
+  - – für sämtliches weiteres Vermehrungsmaterial und alle anderen Pflanzen von Obstarten auf der Vermehrungsfläche gilt:
 
-        - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden,
+  - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt; oder
 
-und
+  - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden.
 
-      - – für sämtliches weiteres Vermehrungsmaterial und alle anderen Pflanzen von Obstarten auf der Vermehrungsfläche gilt:
+- ii) Tobacco ringspot virus (TRSV) und Tomato ringspot virus (ToRSV)
 
-        - – Auf der Vermehrungsfläche werden an diesem Vermehrungsmaterial und diesen Pflanzen von Obstarten keine Symptome von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld festgestellt, oder
+  - – Vermehrungsmaterial und Pflanzen von Obstarten der Kategorie CAC-Material werden in Gebieten erzeugt, die bekanntermaßen frei sind von TRSV und ToRSV; oder
 
-        - – eine repräsentative Probe dieses zu verbringenden Vermehrungsmaterials und dieser zu verbringenden Pflanzen von Obstarten wurde getestet und als frei von Phytophthora ramorum (EU-Isolate) Werres, De Cock Man in ’t Veld befunden.
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von TRSV und ToRSV auf der Vermehrungsfläche festgestellt, und jegliche Pflanzen in unmittelbarer Nähe, die Symptome aufwiesen, wurden entfernt und unverzüglich vernichtet; oder
+
+  - – während der letzten abgeschlossenen Vegetationsperiode wurden Symptome von TRSV und ToRSV an höchstens 2 % des Vermehrungsmaterials und der Pflanzen von Obstarten der Kategorie CAC-Material auf der Vermehrungsfläche festgestellt, und diese Pflanzen, die Symptome aufwiesen, wurden unverzüglich entfernt und vernichtet.

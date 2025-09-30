@@ -2,7 +2,7 @@
 
 ### Maximal zulässige Anzahl der Generationen auf dem Feld unter nicht insektensicheren Bedingungen und maximal zulässige Lebensdauer von Mutterpflanzen für Basismaterial gemäß Artikel 19 Absatz 1, aufgeschlüsselt nach Gattungen oder Arten
 
-### Castanea sativa Mill.
+## Castanea sativa Mill.
 
 ### Basis
 
@@ -12,7 +12,7 @@ Handelt es sich bei einer Mutterpflanze für Basismaterial im Sinne von Anhang 3
 
 Bildet eine Unterlage einen Teil einer Mutterpflanze für Basismaterial, so ist diese Unterlage Basismaterial der ersten Generation.
 
-### Citrus L., Fortunella Swingle und Poncirus Raf.
+## Citrus L., Fortunella Swingle und Poncirus Raf.
 
 ### Basis
 
@@ -22,13 +22,13 @@ Handelt es sich bei einer Mutterpflanze für Basismaterial im Sinne von Anhang 3
 
 Bildet eine Unterlage einen Teil einer Mutterpflanze für Basismaterial, so ist diese Unterlage Basismaterial der ersten Generation.
 
-### Corylus avellana L.
+## Corylus avellana L.
 
 ### Basis
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal zwei Generationen multipliziert werden.
 
-### Cydonia oblonga Mill., Malus Mill., Pyrus L.
+## Cydonia oblonga Mill., Malus Mill. und Pyrus L.
 
 ### Basis
 
@@ -38,31 +38,31 @@ Handelt es sich bei einer Mutterpflanze für Basismaterial im Sinne von Anhang 3
 
 Bilden die Unterlagen einen Teil der Mutterpflanzen für Basismaterial, so sind diese Unterlagen Basismaterial der ersten Generation.
 
-### Ficus carica L.
+## Ficus carica L.
 
 ### Basis
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal 2 Generationen multipliziert werden.
 
-### Fragaria L.
+## Fragaria L.
 
 ### Basis
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal 5 Generationen multipliziert werden.
 
-### Juglans regia L.
+## Juglans regia L.
 
 ### Basis
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal 2 Generationen multipliziert werden.
 
-### Olea europaea L.
+## Olea europaea L.
 
 ### Basis
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal eine Generation multipliziert werden.
 
-### Prunus armeniaca L., Prunus domestica L., Prunus dulcis (Mill.) D. A. Webb, Prunus persica (L.) Batsch und Prunus salicina Lindl.
+## Prunus armeniaca L., Prunus domestica L., Prunus dulcis (Mill.) D. A. Webb, Prunus persica (L.) Batsch und Prunus salicina Lindl.
 
 ### Basis
 
@@ -72,7 +72,7 @@ Handelt es sich bei einer Mutterpflanze für Basismaterial im Sinne von Anhang 3
 
 Bilden die Unterlagen einen Teil der Mutterpflanzen für Basismaterial, so sind diese Unterlagen Basismaterial der ersten Generation.
 
-### Prunus avium und P. cerasus
+## Prunus avium und P. cerasus
 
 ### Basis
 
@@ -82,19 +82,19 @@ Handelt es sich bei einer Mutterpflanze für Basismaterial im Sinne von Anhang 3
 
 Bilden die Unterlagen einen Teil der Mutterpflanzen für Basismaterial, so sind diese Unterlagen Basismaterial der ersten Generation.
 
-### Ribes L.
+## Ribes L.
 
 ### Basis
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal 3 Generationen multipliziert werden. Mutterpflanzen dürfen maximal 6 Jahre lang als Mutterpflanzen gehalten werden.
 
-### Rubus L.
+## Rubus L.
 
 ### Basis
 
 Eine Mutterpflanze für Basismaterial im Sinne von Anhang 3 Abschnitt A Absatz 2 Buchstabe a darf über maximal 2 Generationen multipliziert werden. Die Mutterpflanzen der einzelnen Generationen dürfen maximal 4 Jahre lang als Mutterpflanzen gehalten werden.
 
-### Vaccinium L.
+## Vaccinium L.
 
 ### Basis
 
