@@ -1,6 +1,6 @@
 ### Anlage E
 
-## Ermittlung der Toxizitätsäquivalente von Dioxinen und Furanen
+## Ermittlung der Toxizitätsäquivalente von Polychlorierten Dibenzo-p-dioxinen und -furanen
 
 In die Ermittlung der Dioxin- und Furan-Toxizitätsäquivalente (TE) sind die nachstehend genannten Einzelverbindungen mit ihren Toxizitätsäquivalent – Faktoren (TEF) einzubeziehen. Das Toxizitätsäquivalent einer Einzelverbindung ergibt sich durch Multiplikation der Massenkonzentration der Einzelverbindung mit ihrem TEF.
 

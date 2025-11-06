@@ -72,13 +72,13 @@
 
 | Phenolindex ber. als Phenol | 0,3 mg/L | 0,3 mg/L |
 
-| Dioxine und Furane q) ber. als Toxizitätsäquivalente TE | 0,3 ng/L | 0,3 ng/L |
+| Polychlorierte Dibenzo-p-dioxine und -furane q) ber. als Toxizitätsäquivalente TE | 0,3 ng/L | 0,3 ng/L |
 
 - a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-- b) In Abhängigkeit vom Chlorid- und Sulfatgehalt des Abwassers darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+- b) In Abhängigkeit von der Summe des Chlorid- und Sulfatgehaltes des Abwassers darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
 
-| Chlorid- und Sulfatgehalt des Abwassers in Gramm pro Liter | Fischeitoxizität GF,Ei gemäß Anlage A Abschnitt II der MVW |
+| Summe des Chlorid- und Sulfatgehaltes des Abwassers in Gramm pro Liter | Fischeitoxizität GF,Ei gemäß Anlage A Abschnitt II der MVW |
 
 | größer als | nicht größer als |
 
@@ -126,4 +126,4 @@
 
 - p) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.
 
-- q) Summe der Toxizitätsäquivalente aller Dioxine und Furane gemäß Anlage E. Die Vorschreibung dieses Parameters ist nur bei Abwasser gemäß § 1 Abs. 3 Z 1 und 2 erforderlich.
+- q) Summe der Toxizitätsäquivalente aller Polychlorierter Dibenzo-p-dioxine und -furane gemäß Anlage E. Die Vorschreibung dieses Parameters ist nur bei Abwasser aus der Verbrennung von Abfällen in Abfall(mit)verbrennungsanlagen erforderlich.

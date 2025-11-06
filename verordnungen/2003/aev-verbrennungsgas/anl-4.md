@@ -1,45 +1,25 @@
 ### Anlage D
 
-## Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 2 für Anlagen zur Verbrennung von Abfall ausgenommen gemischter Siedlungsabfall
+## Anwendungsbereich der Regelungen betreffend Abfall(mit)verbrennungsanlagen gemäß § 1 Abs. 3
 
-| I a) | II b) |
+Abwassereinleitungen aus der Wäsche von Verbrennungsgas mit folgenden Tätigkeiten gemäß Anhang I der Richtlinie 2010/75/EU:
 
-| Antimon ber. als Sb | 60 mg/t | 8 mg/kg |
+5.2 Beseitigung oder Verwertung von Abfällen in Abfallverbrennungsanlagen:
 
-| Arsen ber. als As | 30 mg/t | 4 mg/kg |
+- a) für nicht gefährliche Abfälle mit einer Kapazität von über 3 t pro Stunde;
 
-| Blei ber. als Pb | 30 mg/t | 4 mg/kg |
+- b) für gefährliche Abfälle mit einer Kapazität von über 10 t pro Tag.
 
-| Cadmium ber. als Cd | 15 mg/t | 2 mg/kg |
+5.2 Beseitigung oder Verwertung von Abfällen in Abfallmitverbrennungsanlagen:
 
-| Chrom – Gesamt ber.als Cr | 150 mg/t | 20 mg/kg |
+- a) für nicht gefährliche Abfälle mit einer Kapazität von über 3 t pro Stunde;
 
-| Cobalt ber. als Co | 150 mg/t | 20 mg/kg |
+- b) für gefährliche Abfälle mit einer Kapazität von über 10 t pro Tag;
 
-| Kupfer ber. als Cu | 150 mg/t | 20 mg/kg |
+deren Hauptzweck nicht die Produktion stofflicher Erzeugnisse ist und bei denen mindestens eine der folgenden Bedingungen erfüllt ist:
 
-| Mangan ber. als Mn | 300 mg/t | 40 mg/kg |
+- – es werden nur andere als folgende Abfälle verbrannt: pflanzliche Abfälle aus der Land- und Forstwirtschaft; pflanzliche Abfälle aus der Nahrungsmittelindustrie, falls die erzeugte Wärme genutzt wird; faserige pflanzliche Abfälle aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden und die erzeugte Wärme genutzt wird; Korkabfälle; Holzabfälle mit Ausnahme von Holzabfällen, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können, und zu denen insbesondere solche Holzabfälle aus Bau- und Abbruchabfällen gehören (Artikel 3 Nummer 31 Buchstabe b der Richtlinie 2010/75/EU).
 
-| Nickel ber. als Ni | 150 mg/t | 20 mg/kg |
+- – mehr als 40 % der freigesetzten Wärme wird mit gefährlichen Abfällen erzeugt;
 
-| Quecksilber ber. als Hg | 3 mg/t | 0,4 mg/kg |
-
-| Thallium ber. als Tl | 30 mg/t | 4 mg/kg |
-
-| Vanadium ber. als V | 150 mg/t | 20 mg/kg |
-
-| Zink ber.als Zn | 300 mg/t | 40 mg/kg |
-
-| Zinn ber. als Sn | 150 mg/t | 20 mg/kg |
-
-| Sulfid ber. als S | 60 mg/t | 8 mg/kg |
-
-| Extrahierbare. organisch gebundene Halogene EOX ber. als Cl c) | 30 mg/t | 4 mg/kg |
-
-| Dioxine und Furane ber. als Toxizitätsäquivalente TE | 90 ng/t | 12 ng/kg |
-
-- a) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Verbrennungskapazität für Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von nicht größer als 0,75 Masseprozent. Der mittlere Chloridgehalt des Abfalls wird bestimmt als Quotient aus dem Gesamtchloridausstoß über Abwasser, Verbrennungsgas und feste Rückstände einer Verbrennungsanlage gemäß § 1 Abs. 3 Z 2 innerhalb jener sieben Tage, die dem Probenahmetag vorausgegangen sind, und der in diesem Zeitraum von sieben Tagen verbrannten Menge an Abfall.
-
-- b) Die Emissionsbegrenzung bezieht sich auf die mit dem Abwasser bei maximaler Verbrennungskapazität aus dem Wäscher von Verbrennungsgas abzuziehende Chloridmenge in Kilogramm. Sie gilt für die Verbrennung von Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von größer als 0,75 Masseprozent.
-
-- c) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.
+- – es werden gemischte Siedlungsabfälle verbrannt.
