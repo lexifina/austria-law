@@ -158,9 +158,9 @@
 
 - a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit vom Chlorid- und/oder Sulfatgehalt die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit von der Summe des Chlorid- und Sulfatgehaltes die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
 
-| Chlorid- und Sulfatgehalt des Abwassers (in Gramm pro Liter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW) |
+| Summe des Chlorid- und Sulfatgehaltes des Abwassers (in Gramm pro Liter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW) |
 
 | größer als | nicht größer als |
 
