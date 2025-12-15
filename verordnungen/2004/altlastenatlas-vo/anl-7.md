@@ -4,7 +4,7 @@
 
 | ALTLAST T1: Deponie Lavant |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Lienz Lavant Lavant (85017) 763/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Lienz Lavant Lavant (85017) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T1 gbWpfveuU-KYL6MMJS9s8TwqKw9rEcj8lm_pWtFe-pY= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -16,21 +16,19 @@
 
 | ALTLAST T2: Deponie Jochberg Wald |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Kitzbühel Jochberg Jochberg (82105) 1553, 1554 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kitzbühel Jochberg Jochberg (82105) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T2 HTSQkZGcKzh-paWqVZ7vN3vNZNiKHHCAWsVxwTgc4pU= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 19.2.1991 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 29.12.1999 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .424 wurde gestrichen. |
-
 | ALTLAST T3: Ahrental |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Innsbruck Innsbruck Vill (81134) 612/1, 614/2, 625, 626, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643/1, 644, 694/1, 694/3, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706/1, 706/2, 706/3, 707, 754/1, 754/5, 754/6, 756 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck Innsbruck Vill (81134) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T3 MU7YBxZdtanAlBliP9SE7_YZQ4NBk69apom2_Z_LHuY= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -40,25 +38,21 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 614/1, 616, 618/1, 618/2, 623/1, 624 und 757 wurden gestrichen. |
-
 | ALTLAST T4: Aral-Flyggen/St. Bartlmä |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Innsbruck Innsbruck Wilten (81136) 616/11 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck Innsbruck Wilten (81136) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T4 MT2cxya4EirDhwHT-U1ceDEvbyRbNYYeNkINeRokfEY= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 7.10.1991 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 11.12.1997 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 616/1, 616/2, 616/10 und 628/1 wurden gestrichen. |
-
 | ALTLAST T5: Dachpappenfabrik Rum |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Arzl (81103) .387, .388, 758/8, 856, 857/2, 858/2, 2351 Rum Rum (81014) 651/1, 660/1 |
+| Bezirk: Gemeinden: Katastralgemeinden: Link: Hash-Wert: | Innsbruck Innsbruck, Rum Arzl (81103), Rum (81014) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T5 R4qgirxTcb7ehPXgF3zjLiEaSoJkGHPXKcAEG4x-DZI= |
 
 | Art der Altlast: | Altstandort |
 
@@ -70,25 +64,19 @@
 
 | ALTLAST T6: PAM/Troppacher |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Hötting (81111) 1706 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck Innsbruck Hötting (81111) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T6 yVG54T1UfjsxoCzxmDfN8WZUTuR_pxZYI8Ug-wzJAJc= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 31.8.1992 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 9.8.2000 |
 
 | ALTLAST T7: Rotteballendeponie Pill |
 
-| Bezirk: | Schwaz |
-
-| Gemeinde: | Pill |
-
-| Katastralgemeinde: | Pill (87006) |
-
-| Grundstücksnummern*): Gemeinde: Katastralgemeinde: Grundstücksnummern*): | 1612, 1614, 1616, 1617, 1618, 1621, 1623 Weer Weer (87012) 1644, 1645, 1647, 1648, 1649, 1650, 1651, 1652, 1654/1, 1655, 1657, 1658, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1670/1 |
+| Bezirk: Gemeinden: Katastralgemeinden: Link: Hash-Wert: | Schwaz Pill, Weer Pill (87006), Weer (87012) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T7 gRK9ayheQWLb9Ppug-q0e3hTJFuyjrUNpLLzaz8ejss= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -100,7 +88,7 @@
 
 | ALTLAST T8: Mülldeponie Elferbauer |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kufstein Langkampfen Langkampfen (83009) 252, 253, 257, 262/1, 2802 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kufstein Langkampfen Langkampfen (83009) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T8 f30WjqGzChD-_d8X_lNTzFki8oWd-0M3Uk0BNuf17u8= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -112,7 +100,7 @@
 
 | ALTLAST T9: Rekord Reinigung |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Pradl (81125) 1841/3, 1845/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck Innsbruck Pradl (81125) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T9 EG2bg7oYfk3PKwLKxl0sRYK6g9PqqBDMXn4HNv7exfI= |
 
 | Art der Altlast: | Altstandort |
 
@@ -120,11 +108,11 @@
 
 | Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+| Datum der Prioritätenklassifizierung: | 15.7.2016 |
 
 | ALTLAST T10: Deponie Pflach |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Reutte Pflach Pflach (86030) 60, 61/3, 62/3, 981/1, 990/1, 990/6 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Reutte Pflach Pflach (86030) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T10 jZRWKg3PhPVA0bmtGhjRXIXBi-NnwjtTLa4SJOTMR-8= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -136,7 +124,7 @@
 
 | ALTLAST T11: Mülldeponie Rossau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Amras (81102) 553/1, 622, 623/3, 623/7, 624/1, 624/3, 628/11, 2885/2, 2889/2, 2998/2, 3002 Innsbruck Land Ampass Ampaß (81002) 1242/2, 1247, 1248, 1249, 1250/1, 1250/2, 1251, 1252/1, 1252/2, 1252/3, 1256, 1258/1, 1258/2, 1259/1, 1259/4, 1323, 1331/1, 1331/2, 1331/3, 1331/4, 1331/5, 1331/6, 1331/7, 1331/8, 1331/9, 1331/10, 1344/1, 1344/2, 1345, 1346/1, 1346/2, 1346/3, 1346/4, 1346/5, 1346/6, 1346/7, 1346/8, 1346/9, 1347/2 |
+| Bezirke: Gemeinden: Katastralgemeinden: Link: Hash-Wert: | Innsbruck, Innsbruck Land Innsbruck, Ampass Amras (81102), Ampaß (81002) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T11 ppE333Fxl_igWwG2swKnma1SkWMCxB5pHbk9jrJ7b5M= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -148,7 +136,7 @@
 
 | ALTLAST T12: Deponie Jungbrunntobel |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) 2524/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T12 Jje7TGmhhtdeEJ5uKnYUQflqDlGIs_Nk4oow0WOFTrU= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -156,11 +144,11 @@
 
 | Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.01.2012 |
+| Datum der Prioritätenklassifizierung: | 1.1.2012 |
 
 | ALTLAST T13: Deponie Kleinsöll-Unterholzen |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kufstein Breitenbach am Inn Breitenbach (83104) 1228, 5871 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kufstein Breitenbach am Inn Breitenbach (83104) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T13 oLcAeKimIvD3ozXcUkk8aIN7ZtnDCRzzyKpZ0ZnrT6E= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -170,7 +158,9 @@
 
 | Datum der Prioritätenklassifizierung: | 1.3.2008 |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Land Leutasch Leutasch (81118) 2880/1, 2880/152 |
+| ALTLAST T14: Deponie Ochsentanne |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck Land Leutasch Leutasch (81118) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T14 wiQ80bBQRPzdj_6u9TfAHFkB47JP5-x6UQiMIULpjkU= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -182,7 +172,7 @@
 
 | ALTLAST T15: Deponie Erpfendorf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kitzbühel Kirchdorf in Tirol Kirchdorf (82106) 1142/2, 1142/3, 1143/6, 1143/7, 1144/1, 1144/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kitzbühel Kirchdorf in Tirol Kirchdorf (82106) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T15 xxnYNtsLIt1YTF7ZYKajpSTbmOFZYAfzrwc7rB3WHEY= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -194,7 +184,7 @@
 
 | ALTLAST T16: Deponie Seebach |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Lienz Nußdorf-Debant Unternußdorf (85041) 456/1, 456/2, 456/3, 456/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Lienz Nußdorf-Debant Unternußdorf (85041) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T16 ZQWCughQjhQp9WkVjrbR-nsgyPPNXEubGavBI9Fh8Hw= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -206,17 +196,7 @@
 
 | ALTLAST T17: Pochergraben Schwaz |
 
-| Bezirk: | Schwaz |
-
-| Gemeinde: | Schwaz, Buch in Tirol |
-
-| Katastralgemeinde: | Schwaz (87007) |
-
-| Grundstücksnummern*): | 1030/1, 1030/3, 1030/5, 1031, 1033/8, 1033/9, 1043, 1044, 1047, 1048, 1053, 1055/1, 1055/2, 1055/3, 1055/5, 1055/6, 1055/7, 1055/8, 1055/9, 1055/10, 1055/11, 1055/12, 1055/13, 1062/1, 1062/7, 1066/1, 1066/2, 1067/1, 1067/2, 1067/3, 1067/4, 1067/5, 1067/6, 1078, 1119, 1120, 1122/1, 1122/2, 1125, 2373/1, 2380, 2381, 2382 |
-
-| Kastastralgemeinde: | Buch (87002) |
-
-| Grundstücksnummern: | 2, 7/2, 7/4, 14/1, 14/2, 15, 16/1, 16/2, 17, 21/1, 21/2, 71, 72, 79/1, 80/2, 81/2, 82/3, 83/1, 83/2, 1207, 1208/1, 1208/2, 1299, 1305 |
+| Bezirk: Gemeinde: Katastralgemeinden: Link: Hash-Wert: | Schwaz Schwaz, Buch in Tirol Schwaz (87007), Buch (87002) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T17 5BEKBnefnTvi69w7fWH5o0eaKAzIgAoV80pWm79UN_8= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -226,11 +206,9 @@
 
 | Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
-| *) Mit der Verordnung BGBl. II Nr. 199/2016 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1119, 1125 und 2373/1 wurden ergänzt und die Grundstücknummer 373/1 wurde gestrichen. |
-
 | ALTLAST T18: Edelmetallscheideanstalt Absam |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Innsbruck-Land Absam Absam (81001) 2028/220 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck-Land Absam Absam (81001) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T18 yMYZiSGsrLG3hB1sbgpdNkreyPn-X-SaJ6wokV9LE78= |
 
 | Art der Altlast: | Altstandort |
 

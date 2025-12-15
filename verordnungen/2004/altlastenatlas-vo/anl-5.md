@@ -4,7 +4,7 @@
 
 | ALTLAST S1: Deponie Anif |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Salzburg-Umgebung Anif Anif (56502) 1037/188, 1037/189, 1057/3, 1068, 1069/1, 1069/3, 1069/6, 1069/7, 1069/8, 1069/9, 1069/11, 1080, 1081, 1110/1, 1110/2, 1111/1, 1111/2, 1111/3, 1111/4, 1111/6, 1113/4, 1116/3, 1188 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg-Umgebung Anif Anif (56502) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S1 wwbfkH2UUks9bLZfwcETDF9PhJ35JVuy-NQQcCOjwlY= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -14,35 +14,33 @@
 
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/5 und 1115 wurden gestrichen. |
-
 | ALTLAST S2: Raab Karcher/Bhf. Saalfelden |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 726 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S2 BdX8dzgxI5PXQtMWQBV26jk_W8MCEYRwnMrGArBCfZc= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 12.3.1990 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 28.6.1995 |
 
 | ALTLAST S3: Deponie Saalfelden |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 1047/5, 1047/10, 1050/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S3 1Grp2Jr-A5LSV9qtE4LiUhc93r60ZCbETiATE2RYZ9Y= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 1.3.1990 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
 | ALTLAST S4: Reststoffdeponie Siggerwiesen |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Bergheim Voggenberg (56543) 1646/6 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg-Umgebung Bergheim Voggenberg (56543) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S4 Pxho9v-BdsUM2udstG9Hdt644k8Sg5G4pjxTY8zmJs0= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -54,35 +52,31 @@
 
 | ALTLAST S5: Deponie St. Veit-Grafenhof |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | St. Johann im Pongau Sankt Veit im Pongau Schwarzach II (55129) 1112/6 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | St. Johann im Pongau Sankt Veit im Pongau Schwarzach II (55129) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S5 RgNgg4LDmJEpSKnUTON_7Nb3-UQiKjsrFagEmmCxolE= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 6.3.1990 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 28.8.2002 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/1, 1111/3, 1112/4 und 1112/5 wurden gestrichen. |
-
 | ALTLAST S6: Renova |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 698/2, 698/3, 698/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S6 DihEDPIEJfZhHbKpxBovvY94LHgCzNOnvckJPwh4lgQ= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 18.6.1991 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 27.10.1999 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 698/3 und 698/4 wurden ergänzt. |
-
 | ALTLAST S7: Arsenikhalde Rotgülden |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tamsweg Muhr Hintermuhr (58005) 386/1, 386/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Tamsweg Muhr Hintermuhr (58005) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S7 txvgzt608EoQ6hprXEwydIwqHBtjSh8PKPOJ16u2WD0= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -94,21 +88,19 @@
 
 | ALTLAST S8: Esse Mitterberghütten |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | St. Johann im Pongau Bischofshofen Haidberg (55505) 142/1, 142/2, 142/4, 143/1, 143/3, .383 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | St. Johann im Pongau Bischofshofen Haidberg (55505) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S8 LYmeJ2QdLhrd_qNrHpQGKHguSHmRrBX8RR_2GOaziQI= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 23.2.1995 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 3.7.2001 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 142/4 und .383 wurden ergänzt. |
-
 | ALTLAST S9: Hauptbahnhof Salzburg – Remise I |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Salzburg (56537) 1089/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Salzburg (56537) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S9 GtTP8GLuDcu8GLrIa93kk_cezuiZ1JAV5HCy8BHM9j0= |
 
 | Art der Altlast: | Altstandort |
 
@@ -120,21 +112,19 @@
 
 | ALTLAST S10: Hausmülldeponie Urstein |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 439/66, 439/68, 439/69, 439/70, 439/73, 439/74, 439/75, 439/76, 439/77, 439/82, 439/83, 439/84, 439/85, 1136/1, 1136/3, 1136/5, 1136/7 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hallein Puch bei Hallein Thurnberg (56225) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S10 m_62XRGV0z2zwsW6RepC6Cp8tz7XOy6NJg0Wpe-3oj0= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 15.1.1997 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1136 wurde gestrichen, die Grundstücksnummern 439/66, 439/68, 439/69, 439/70, 439/73, 439/74, 439/75, 439/76, 439/77, 439/82, 439/83, 439/84, 439/85, 1136/1, 1136/3, 1136/5 und 1136/7 wurden ergänzt. |
-
 | ALTLAST S11: Deponie Herrenau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Salzburg Salzburg Liefering II (56528) 252/2, 252/13, 259/11, 259/24, 2549/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Liefering II (56528) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S11 LMCtzMXRr7GW2sKDHLajA5PSniFUZTxTBRWnqRczenA= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -144,39 +134,33 @@
 
 | Datum der Prioritätenklassifizierung: | 28.6.1999 |
 
-| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 252/11, 252/12 und 259/26 wurden gestrichen, die Grundstücksnummer 252/13 wurde ergänzt. |
-
 | ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 439/22, 439/32, 439/35, 439/40, 439/41, 439/44, 439/50, 439/58, 439/88, 439/95, 439/97, 439/98, 439/99, 439/104 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hallein Puch bei Hallein Thurnberg (56225) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S12 6Opj2aSjYrkckNv2AVgv3FxjEOZsZUCCBy6uON9v55Q= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 26.11.2001 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 439/32, 439/35, 439/88, 439/95, 439/97, 439/98, 439/99, 439/104 wurden ergänzt, die Grundstücksnummer 1126/10 wurde gestrichen. |
-
 | ALTLAST S13: Gaswerk Roseggerstraße |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Salzburg Salzburg Salzburg (56537) 3352/4, 3352/5, 3352/7, 3352/8, 3352/9, 3352/10, 3352/11, 3352/12, 3352/13, 3352/14, 3352/15, 3352/16, 3352/17, 3352/18, 3352/19, 3533, 3959 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Salzburg (56537) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S13 uceFit0XQi5HOgW3-jqXM1T4IQhqwM5J-XWUBD5ofc8= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 27.1.2003 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2008 |
 
-| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 3352/7, 3352/8, 3352/9, 3352/10, 3352/11, 3352/12, 3352/13, 3352/14, 3352/15, 3352/16, 3352/17, 3352/18, 3352/19, 3533 und 3959 wurden ergänzt. |
-
 | ALTLAST S14: Salzachsee-Nord |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 2560/1, 2560/2, 2562/2, 2564/2, 2626 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Liefering II (56528) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S14 2h42BJc3RqU6q0GQZDNFzhHXLEEU4sRsTGDpat9d37o= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -188,25 +172,19 @@
 
 | ALTLAST S15: Schießplatz Glanegg |
 
-| Bezirk: | Salzburg-Umgebung |
-
-| Gemeinde: | Grödig |
-
-| Katastralgemeinde: | Glanegg (56512) |
-
-| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 457/1, 459/1, 462/1, 463/2, 470/3, 492/1, 492/2 Grödig (56515) 436/2 |
+| Bezirk: Gemeinde: Katastralgemeinden: Link: Hash-Wert: | Salzburg-Umgebung Grödig Glanegg (56512), Grödig (56515) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S15 MjIu8RC-XMwDkFuUY-h7wGwlUfK56ap16FQLcoiSu1s= |
 
 | Art der Altlast: | Altstandort |
 
-| Datum der Altlastausweisung: | 15.07.2016 |
+| Datum der Altlastausweisung: | 15.7.2016 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
-| Datum der Prioritätenklassifizierung: | 01.09.2019 |
+| Datum der Prioritätenklassifizierung: | 1.9.2019 |
 
 | ALTLAST S16: Metallwarenfabrik Wallpach |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Golling Obergäu (56216) 64/12, 66/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hallein Golling Obergäu (56216) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S16 Z8XfJ-TH3SrDPaIEgGYxreMknl_0iKjuDS9foDcJbF8= |
 
 | Art der Altlast: | Altstandort |
 
@@ -218,13 +196,7 @@
 
 | ALTLAST S17: Chemische Reinigung Mirabell-Counde |
 
-| Bezirk: | Salzburg |
-
-| Gemeinde: | Salzburg |
-
-| Katastralgemeinde: | Liefering II (56528) |
-
-| Grundstücksnummern: | 173/2, 173/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Liefering II (56528) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S17 rpt9ZGm1d9Oq1ycKPms2xvC6pab1WMI4nFCiOI1BYVk= |
 
 | Art der Altlast: | Altstandort |
 
@@ -236,49 +208,31 @@
 
 | ALTLAST S18: Mineralölkontamination Köchlgrube |
 
-| Bezirk: | Salzburg-Umgebung |
-
-| Gemeinde: | Wals-Siezenheim |
-
-| Katastralgemeinde: | Siezenheim I (56542) |
-
-| Grundstücksnummern: | 987/1, 987/3, 987/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg-Umgebung Wals-Siezenheim Siezenheim I (56542) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S18 xIiPcsMS0Q_wVQplvS1yzfJcScJP3RinWNgVCpXn0ZA= |
 
 | Art der Altlast: | Altablagerung |
 
-| Datum der Altlastausweisung: | 01.09.2019 |
+| Datum der Altlastausweisung: | 1.9.2019 |
 
 | Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 01.09.2019 |
+| Datum der Prioritätenklassifizierung: | 1.9.2019 |
 
 | ALTLAST S19: Chemische Reinigung Fürstauer |
 
-| Bezirk: | Zell am See |
-
-| Gemeinde: | Saalfelden am Steinernen Meer |
-
-| Katastralgemeinde: | Saalfelden (57122) |
-
-| Grundstücksnummern: | .93, 519/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Zell am See Saalfelden am Steinernen Meer Saalfelden (57122) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S19 I5C7Q8XtLCfADVfL7pXExJDTFV92-aCiRC9yh94LEm4= |
 
 | Art der Altlast: | Altstandort |
 
-| Datum der Altlastausweisung: | 15.07.2020 |
+| Datum der Altlastausweisung: | 15.7.2020 |
 
 | Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 15.07.2020 |
+| Datum der Prioritätenklassifizierung: | 15.7.2020 |
 
 | ALTLAST S20: Chemische Reinigung Eder |
 
-| Bezirk: | Salzburg-Umgebung |
-
-| Gemeinde: | Mattsee |
-
-| Katastralgemeinde: | Mattsee (56529) |
-
-| Grundstücksnummern: | 816, 2130/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg-Umgebung Mattsee Mattsee (56529) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S20 ljuId08UdAaOU4TBb0o-8WBNtA8emEO6ENIyx8_aS_E= |
 
 | Art der Altlast: | Altstandort |
 
@@ -290,13 +244,7 @@
 
 | ALTLAST S21: CKW-Kontamination Schattauergasse Altenmarkt |
 
-| Bezirk: | Sankt Johann im Pongau |
-
-| Gemeinde: | Altenmarkt im Pongau |
-
-| Katastralgemeinde: | Altenmarkt (55301) |
-
-| Grundstücksnummern: | 576/1, 582 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Sankt Johann im Pongau Altenmarkt im Pongau Altenmarkt (55301) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S21 lJ5X-sRqqt-EWq_0OnRQPQyMC8LbFWvUz79cXOkICzk= |
 
 | Art der Altlast: | Altlast |
 
@@ -308,13 +256,7 @@
 
 | ALTLAST S22: Chemische Reinigung Wührer |
 
-| Bezirk: | Sankt Johann im Pongau |
-
-| Gemeinde: | Radstadt |
-
-| Katastralgemeinde: | Radstadt (55317) |
-
-| Grundstücksnummern: | 16 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Sankt Johann im Pongau Radstadt Radstadt (55317) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S22 0WdEUdrshFuCx7iQeuDqSCbWOZ3vYh8GaIvE6nKnH70= |
 
 | Art der Altlast: | Altlast |
 
@@ -326,7 +268,7 @@
 
 | ALTLAST S23: Flughafen Salzburg – Feuerlöschübungsgelände |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Maxglan (56531) 1173/21, 1173/70, 1173/71, 1173/75, 1173/96, 1183/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Maxglan (56531) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S23 CYVn4wQU6BdnEJWiGVBe1kFXcSXv3RqPHvP2BQHCcB8= |
 
 | Art der Altlast: | Altstandort |
 

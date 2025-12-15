@@ -4,19 +4,19 @@
 
 | ALTLAST V1: Chemische Fabrik Eberle |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bregenz Hard Hard (91110) 2130, 2134, 2509, 2586/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Bregenz Hard Hard (91110) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V1 dnQPkTDA1LifkApXKtn34PF6MdY6QRWasSWE3kJcQm8= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 10.9.1990 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 24.2.1997 |
 
 | ALTLAST V2: Lech Bodenalpe |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bludenz Lech Lech (90011) 478/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Bludenz Lech Lech (90011) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V2 KnH_YA4Er2l4oMWm13h7EgqLB8vk9_43GCCcIt1w5qw= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -28,7 +28,7 @@
 
 | ALTLAST V3: Mineralölkontamination Riedgasse Dornbirn |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Dornbirn Dornbirn (92001) .533, .534, .535, .536, .541, .542, .543, .544, .545, .547, .550/1, .550/2, .551, .628/1, .628/2, .628/3, .629/1, 640, 643, 649, .2526, .3404, 6651, 6654, 6659, 6660/1, 6684, 6756/1, 6756/3, 6760, 6761, 6762, 6765, 6770/2, 6772, 19693/1, 19698/1, 19698/2, 19699, 19700/2, 19700/9, 19883, 20294 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Dornbirn Dornbirn Dornbirn (92001) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V3 KQmqQFfh52pWb3dJAj1cDFkyg_Fsi_z5UntH3BcQtG8= |
 
 | Art der Altlast: | Altstandort |
 
@@ -40,7 +40,7 @@
 
 | ALTLAST V4: Malonsbach |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Feldkirch Röthis Röthis (92119) 485/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Feldkirch Röthis Röthis (92119) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V4 iMUqV2Itg6TnWB98-jFYr8-iUgBoJbzq_bdy2Ono7xQ= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -52,7 +52,7 @@
 
 | ALTLAST V5: Fußacher Werft |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bregenz Fußach Fussach (91108) 307/65, 344/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Bregenz Fußach Fussach (91108) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V5 y-nDQni4xpMwhcDudfien9vkG-tH2dJ-QO1e9XMl0_0= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -64,7 +64,7 @@
 
 | ALTLAST V6: Galvanikschlammdeponie Collini |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Hohenems Hohenems (92004) 7897 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Dornbirn Hohenems Hohenems (92004) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V6 fSHpv-mbfW0RDarvIhVeP_wDN-6EdvupjkLcAz2lJDs= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -76,7 +76,7 @@
 
 | ALTLAST V7: Bäckerei Kopf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Dornbirn Dornbirn (92001) 8568/5, 8569/4, 8570/2, 8571/3, 8571/4, .1143/1, .1143/2, .2305 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Dornbirn Dornbirn Dornbirn (92001) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V7 ZWLTrdWyPKvlnRShHjdLuwc8oTaqVkjcDf0t81LtRcg= |
 
 | Art der Altlast: | Altlast |
 
@@ -86,9 +86,9 @@
 
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
-| ALTLAST V8 : Verzinkerei Zimmermann |
+| ALTLAST V8: Verzinkerei Zimmermann |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Dornbirn Dornbirn (92001) 8832/5, 8866, .1954, .3762 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Dornbirn Dornbirn Dornbirn (92001) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/V8 CgSew_VqQEqZT4s5y5SECVoEoM9QPHiE4hrwldoBzJ8= |
 
 | Art der Altlast: | Altstandort |
 

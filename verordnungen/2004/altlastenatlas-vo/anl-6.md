@@ -4,25 +4,19 @@
 
 | ALTLAST ST1: Teerfabrik Lederer-Mellitzer |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leibnitz Stocking Sukdull (66428) .37/1, 812/4, 812/11 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leibnitz Stocking Sukdull (66428) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST1 VLcoupZ8CpczI1LVp8INC5yuYqoA0HzkXJeloHx7njA= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 25.7.1990 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 1.5.2013 |
 
 | ALTLAST ST2: Glasfabrik Gösting |
 
-| Bezirk: | Graz |
-
-| Gemeinde: | Graz |
-
-| Katastralgemeinde: | Algersdorf (63107) |
-
-| Grundstücksnummern*): | 388/1, 388/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Graz Algersdorf (63107) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST2 tUKySZ81mg0s_ZVw_rWIhB3OXAk56sasv67IdtQMdrM= |
 
 | Art der Altlast: | Altstandort |
 
@@ -32,11 +26,9 @@
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
-| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 388/1, 388/2 wurden ergänzt, die Grundstücksnummer 388 wurde gestrichen. |
-
 | ALTLAST ST3: Schlackenhalde Judenburg |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Judenburg Judenburg Waltersdorf (65035) 178/2, 178/3, 178/4, 178/10, 178/11, 178/12, 264 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Judenburg Judenburg Waltersdorf (65035) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST3 FWx6FSIiaNJnV4ictxQfzB1DMInhXydWLUnauPj8hvU= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -46,11 +38,9 @@
 
 | Datum der Prioritätenklassifizierung: | 29.12.1999 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 178/1 und .264 wurden gestrichen, die Grundstücksnummern 178/10, 178/11, 178/12 und 264 wurden ergänzt. |
-
 | ALTLAST ST4: Rigips-Deponie Eselsbach |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Liezen Bad Aussee Straßen (67010) .663, 1420/3, 1423/1, 1423/2, 1424/1, 1424/9, 1424/10, 1432/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Liezen Bad Aussee Straßen (67010) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST4 Cm0TnsDdUmhb2NrHCwywkII8v96TWLY0FUBBABuM9Yg= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -60,11 +50,9 @@
 
 | Datum der Prioritätenklassifizierung: | 26.9.1996 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1420/1 und 1576/4 wurden gestrichen, die Grundstücksnummern .663 und 1420/3 wurden ergänzt. |
-
 | ALTLAST ST5: Rösslergrube |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leibnitz Lang Jöss (66127) 780, 783 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leibnitz Lang Jöss (66127) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST5 TFi2JTTOlrrtgylwgkq7ylwp-a6l1tqqjw1PGuWJ_R0= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -76,13 +64,7 @@
 
 | ALTLAST ST6: Deponie Steirische Montanwerke AG |
 
-| Bezirk: | Graz-Umgebung |
-
-| Gemeinde: | Deutschfeistritz |
-
-| Katastralgemeinde: | Prenning (63021) |
-
-| Grundstücksnummern*): | 555/1, 555/2, 557/1, 558/2, 567, 568, 570/1, 570/2, 570/3, 574/1, 574/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz-Umgebung Deutschfeistritz Prenning (63021) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST6 t4OcFJvLFfmtqVPBdg9f-9SFJ_TrNeEmO7H_0v4pLgY= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -92,57 +74,45 @@
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-| *) Mit der Verordnung BGBl. II Nr. 25/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 559, 560 und 566 wurden gestrichen. |
-
 | ALTLAST ST7: Gärtnerei Thianich |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Zettling Zettling (63294) 51/5 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz-Umgebung Zettling Zettling (63294) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST7 bGIDcvedJ0ssmfhOViLibl-tj_yV4paGQnwGDrFEeMo= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 26.8.1992 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
 | ALTLAST ST8: Bildröhrenwerk Lebring |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leibnitz Lebring-Sankt Margarethen Lebring (66418) 187/1, 187/2, 191/1, 191/3, 191/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leibnitz Lebring-Sankt Margarethen Lebring (66418) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST8 7wPzLLQ0jv3pRLggvqPdJ6yIJtjmMWYi7Uy85CFJroI= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 4.11.1992 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 1.4.1996 |
 
-| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 187/1, 187/2, 191/3, 191/4 wurden ergänzt, die Grundstücksnummer 187 wurde gestrichen. |
-
 | ALTLAST ST9: AGIP/St. Michael |
 
-| Bezirk: | Leoben |
-
-| Gemeinde: | Sankt Michael in Obersteiermark |
-
-| Katastralgemeinde: | Liesingthal (60331) |
-
-| Grundstücksnummern: | 333/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leoben Sankt Michael in Obersteiermark Liesingthal (60331) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST9 SXYmh10ixzXpNNBsy6ztP1mVLHz2siN33S9A0odAQU0= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 30.11.1992 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 20.11.1997 |
 
 | ALTLAST ST10: Halde Donawitz |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leoben Leoben Waasen (60365) 275/1, 330, 333, 366/3, 368/1, 368/3, 373, 388, 396, 399, 402, 403, 420/1, 422/2 |
-
-| Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Donawitz (60303) 592, 593, 622, 635/1, 808 Judendorf (60315) 302/4, 304, 316, 371, 674 |
+| Bezirk: Gemeinde: Katastralgemeinden: Link: Hash-Wert: | Leoben Leoben Waasen (60365), Donawitz (60303), Judendorf (60315) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST10 ECke3kiU5M0uyxFq46sVge3u8k5E7jaVBWhhcdHqVKU= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -154,31 +124,19 @@
 
 | ALTLAST ST11: Deponie Alois-Gerstl-Weg |
 
-| Bezirk: | Feldbach |
-
-| Gemeinde: | Feldbach |
-
-| Katastralgemeinde: | Feldbach (62111) |
-
-| Grundstücksnummern: | 111/1, 111/2, 111/4, 111/5, 111/7, 111/9, .831, .832, .833, .834, .835, .836, .837, .838, .839, .840 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Südoststeiermark Feldbach Feldbach (62111) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST11 PObTe-RLVZup9cpUHZrSIApu3eQn5oB-C_55rJcE4KQ= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 1.4.1993 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
 
 | ALTLAST ST12: Putzerei Pammer |
 
-| Bezirk: | Feldbach |
-
-| Gemeinde: | Fehring |
-
-| Katastralgemeinde: | Fehring (62004) |
-
-| Grundstücksnummern: | 976 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Südoststeiermark Fehring Fehring (62004) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST12 pzQKT7qPvj4HJvzV3EN6EdRHob10YJT-GeqaD9QaqZc= |
 
 | Art der Altlast: | Altstandort |
 
@@ -190,13 +148,7 @@
 
 | ALTLAST ST13: Putzerei Andrea |
 
-| Bezirk: | Feldbach |
-
-| Gemeinde: | Fehring |
-
-| Katastralgemeinde: | Fehring (62004) |
-
-| Grundstücksnummern: | 1023 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Südoststeiermark Fehring Fehring (62004) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST13 YL46y-q2LIlVEcph1Bcp-mw3-Wuymh77HPlNXCASd9g= |
 
 | Art der Altlast: | Altstandort |
 
@@ -208,13 +160,7 @@
 
 | ALTLAST ST14: Chemische Reinigung Rath |
 
-| Bezirk: | Deutschlandsberg |
-
-| Gemeinde: | Eibiswald |
-
-| Katastralgemeinde: | Eibiswald (61112) |
-
-| Grundstücksnummern: | .70, 923/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Eibiswald Eibiswald (61112) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST14 MDmPKZ1HfKKNgzBI2VsHX7yeXWDvQXe-p1FZXmlCyTs= |
 
 | Art der Altlast: | Altstandort |
 
@@ -226,19 +172,19 @@
 
 | ALTLAST ST15: Alte Gemeindedeponie Frohnleiten |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Frohnleiten Laas (63013) 11/1, 11/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz-Umgebung Frohnleiten Laas (63013) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST15 RA92sA_8Km4ntt2ISgvXm3du9VOpVGCD3cNKm3bOkzs= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 6.12.1994 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
-| Datum der Prioritätenklassifizierung: | 1.01.2012 |
+| Datum der Prioritätenklassifizierung: | 1.1.2012 |
 
 | ALTLAST ST16: Schwellenimprägnierung Stainach |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liezen Stainach Stainach (67315) 306/1, 306/2, 307/2, 320, 638/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Liezen Stainach Stainach (67315) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST16 uTxuJZExm_ezcz86s8uUSTJ62ni6dEqbgg3bCFGmr2Q= |
 
 | Art der Altlast: | Altstandort |
 
@@ -250,7 +196,7 @@
 
 | ALTLAST ST17: Frachtenbahnhof Mürzzuschlag |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mürzzuschlag Mürzzuschlag Mürzzuschlag (60517) 504/1, 653/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Mürzzuschlag Mürzzuschlag Mürzzuschlag (60517) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST17 6V7Iiu6-ZVeu4knWhiXmAMGkazxlbUSKKbSGdSi6zFg= |
 
 | Art der Altlast: | Altstandort |
 
@@ -262,7 +208,7 @@
 
 | ALTLAST ST18: Putzerei Scherf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Frohnleiten Frohnleiten (63004) .46 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz-Umgebung Frohnleiten Frohnleiten (63004) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST18 z_14ZwEVGbpJsutPPHcbqfnpd4dDpguzgAAUToCHFbA= |
 
 | Art der Altlast: | Altstandort |
 
@@ -270,17 +216,11 @@
 
 | Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 1.01.2012 |
+| Datum der Prioritätenklassifizierung: | 1.1.2012 |
 
 | ALTLAST ST19: Gerbereideponie Schmidt |
 
-| Bezirk: | Weiz |
-
-| Gemeinde: | Weiz |
-
-| Katastralgemeinde: | Weiz (68266) |
-
-| Grundstücksnummern: | 740/1, 740/2, 785/1, 1367 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Weiz Weiz Weiz (68266) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST19 vCqdiHUKNUnIT6jj1cHEdx9NMRB7ZaYIXJti0rNLkhk= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -292,19 +232,19 @@
 
 | ALTLAST ST20: Gaswerk Rudersdorf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Graz Graz Rudersdorf (63118) .350 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Graz Rudersdorf (63118) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST20 W-uNeCTkQfgNyRiT6LmtF7_7lg4op-2hC3ZgahK1TGA= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 11.3.1999 |
 
-| Prioritätenklasse: | saniert |
+| Prioritätenklasse: | dekontaminiert |
 
-| Datum der Prioritätenklassifizierung: | 15.09.2024 |
+| Datum der Prioritätenklassifizierung: | 15.9.2024 |
 
 | ALTLAST ST21: Putzerei Hlatky |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Judenburg Judenburg Judenburg (65013) .58/1, .949 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Judenburg Judenburg Judenburg (65013) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST21 8UL4RfDzDphWWBpu6enE8MN8RyBEIPW8lNJqhTdxOeE= |
 
 | Art der Altlast: | Altstandort |
 
@@ -312,17 +252,11 @@
 
 | Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 1.01.2012 |
+| Datum der Prioritätenklassifizierung: | 1.1.2012 |
 
 | ALTLAST ST22: Ventrex |
 
-| Bezirk: | Graz |
-
-| Gemeinde: | Graz |
-
-| Katastralgemeinde: | Jakomini (63106) |
-
-| Grundstücksnummern: | 2236/4, 2241/2, 2241/17, 2241/23 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Graz Jakomini (63106) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST22 Xhxx06V0CuvWXp10w2qvQ97dZ5yxXWPzFiUqylizyxY= |
 
 | Art der Altlast: | Altstandort |
 
@@ -334,7 +268,7 @@
 
 | ALTLAST ST23: Alpenteer |
 
-| Bezirk Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Gries (63105) 1737/2, 1904/1, 1904/5, 1905/1, 1905/3, 1905/4, 1905/5, 1906/1, 1906/4 |
+| Bezirk Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Graz Gries (63105) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST23 ptXFPW8h_uzPjBR6gLJkUc-UJOsGkND8VgqnK_vQ6Fo= |
 
 | Art der Altlast: | Altstandort |
 
@@ -342,17 +276,11 @@
 
 | Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+| Datum der Prioritätenklassifizierung: | 15.7.2016 |
 
 | ALTLAST ST24: Tankstelle Lorenzoni |
 
-| Bezirk: | Feldbach |
-
-| Gemeinde: | Fehring |
-
-| Katastralgemeinde: | Fehring (62004) |
-
-| Grundstücksnummern: | 1165/5 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Südoststeiermark Fehring Fehring (62004) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST24 U3QywkngeWDPAJTy1Wef9j35GOsU6lA6lS-xNYBZu3w= |
 
 | Art der Altlast: | Altstandort |
 
@@ -364,7 +292,7 @@
 
 | ALTLAST ST25: Putzerei Plachy |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Geidorf (63103) 2453, 2456 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Graz Geidorf (63103) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST25 x8UsYGbiVMgXv0TwKYQOgtUtAoTTMx1qd6xILBKPa_o= |
 
 | Art der Altlast: | Altstandort |
 
@@ -376,7 +304,7 @@
 
 | ALTLAST ST26: Deponie Schotthof Brucknerstraße |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Jakomini (63106) 2423/2, 2425/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Graz Jakomini (63106) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST26 JnuE4coAtlxwbGLVnMLEPr_OgEp2hTatC7-2pDuQTho= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -388,7 +316,7 @@
 
 | ALTLAST ST27: Schlackenhalde Münichthal |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leoben Eisenerz Münichthal (60105) 173/4, 173/12 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leoben Eisenerz Münichthal (60105) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST27 8hjjXRglRXC-dvWQ-TEmqmzWjpG1TJFsb5ONsvxeeu8= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -400,7 +328,7 @@
 
 | ALTLAST ST28: Gaswerk Jakomini |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz (60101) Jakomini (63106) 653/1, 2774 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Graz (60101) Jakomini (63106) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST28 Kp46qj1tQYVKwl83zVizIKf254_qFtEnOdOozGCkRkA= |
 
 | Art der Altlast: | Altstandort |
 
@@ -412,7 +340,7 @@
 
 | ALTLAST ST29: Deponie Schwarzl |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Umgebung Unterpremstätten Unterpremstätten (63288) 237, 238, 239, 241, 244/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz Umgebung Unterpremstätten Unterpremstätten (63288) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST29 fTMiqR1pW2m9h7ij5lvIUL_-sE01saCxCnyvCW0piZ8= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -424,7 +352,7 @@
 
 | ALTLAST ST30: Lederfabrik Schmidt |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leibnitz Leibnitz Leibnitz (66138) 138 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leibnitz Leibnitz Leibnitz (66138) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST30 0dWmCwYpU5K9KUPg3jzHYdM3u5JZh1ORM7Q513gpsjU= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -436,7 +364,7 @@
 
 | ALTLAST ST31: Holzimprägnierwerk Rütgers St. Marein |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck-Mürzzuschlag Sankt Marein im Mürztal Sankt Marein im Mürztal (60053) .122, .194, .195, .196, .197, .198, .199, .202, .204, .206, 249, 251, 252, 253/2, 253/5, 306 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Bruck-Mürzzuschlag Sankt Marein im Mürztal Sankt Marein im Mürztal (60053) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST31 i_ojA1BiXybjvl6U48feoja-Ov98rWE5IAaMVdJgizY= |
 
 | Art der Altlast: | Altstandort |
 
@@ -448,31 +376,19 @@
 
 | ALTLAST ST32: Halde Schrems |
 
-| Bezirk: | Graz-Umgebung |
-
-| Gemeinde: | Frohnleiten |
-
-| Katastralgemeinde: | Schrems (63026) |
-
-| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 39/2, 39/4, 42/2, 42/3, 42/4, 42/5, 42/6, 42/7, 42/10, 43/2, 43/3, 43/4, 45/2, 61/1, 61/2, 66, 68, 70/1, 70/2, 70/3, 72, 73/1, 73/2, 74/1, 74/2, 77/2, 83/2, 83/3, 89/1, 89/2, 89/3, 89/4, 89/5, 89/6, 89/7, 89/8, 89/9, 89/10, 90, 93, 99/2, 99/4, 102, 103, 104/2, 107/1, 107/2, 108, 109/1, 109/3, 110/1, 110/2, 110/4, 110/11, 111, 112/2, 113/2, 113/4, 117/2, 117/3, 117/4, 495/1, 495/2, 496/1, 497/1, 497/2, 498, 499/1, 499/2, 500/1, 500/3, 500/4, 504/2, 505, 510/1, 513/2, 513/4, .11, .12/1, .13, .21, .23, .25, .26, .27/1, .33, .40, .44, .73/1, .73/2, .73/3, .74/2, .125, .126, .128, .135, .136 Gschwendt (63008) 88/5, 88/9, 100/1, 100/2, .18/1, .18/2 |
+| Bezirk: Gemeinde: Katastralgemeinden: Link: Hash-Wert: | Graz-Umgebung Frohnleiten Schrems (63026), Gschwendt (63008) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST32 0dPzsP_6LLJNWSiML3i0B5j9XrgehcGe3OXVHJsx-9s= |
 
 | Art der Altlast: | Altablagerung |
 
-| Datum der Altlastausweisung: | 01.09.2019 |
+| Datum der Altlastausweisung: | 1.9.2019 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 01.09.2019 |
+| Datum der Prioritätenklassifizierung: | 15.12.2025 |
 
 | ALTLAST ST33: Teerteiche Trieben |
 
-| Bezirk: | Liezen |
-
-| Gemeinde: | Trieben |
-
-| Katastralgemeinde: | Trieben (67517) |
-
-| Grundstücksnummern: | 937 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Liezen Trieben Trieben (67517) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST33 F7I-QH7SOU3G4wzEXxHmVhOfphS68BItqOXbleb-6fA= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -484,7 +400,7 @@
 
 | ALTLAST ST34: Schlackenhalde Blei-Silber-Hütte Deutschfeistritz |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Deutschfeistritz Deutschfeistritz (63002) .92/3, .92/5, .274, 741/6, 743/6, 743/8, 756/2, 757/1, 757/2, 794/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Graz-Umgebung Deutschfeistritz Deutschfeistritz (63002) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST34 IZ5LEnTMsYe84qVTFF6j9YahmUeLk64-cPbcBJ62a2Y= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -496,7 +412,7 @@
 
 | ALTLAST ST35: Halde Pyrit- und Kupferkiesbergbau Walchen |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liezen Öblarn Sonnberg (67212) 1127/1, 1248/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Liezen Öblarn Sonnberg (67212) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST35 xftwvcVrU3AGkZ15WlOqp08B7eSc5yWQU3MCbRrw_uE= |
 
 | Art der Altlast: | Altablagerung |
 
@@ -505,3 +421,39 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.1.2024 |
+
+| ALTLAST ST36: Teergrube Mürzzuschlag |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Bruck-Mürzzuschlag Mürzzuschlag Mürzzuschlag (60517) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST36 NmiLxFM0uItm3atNafgo0KWeyAuaK7wZh3Gi4rD2qTE= |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.12.2025 |
+
+| Prioritätenklasse: | - |
+
+| Datum der Prioritätenklassifizierung: | - |
+
+| ALTLAST ST37: Feuerwehrschule Lebring |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leibnitz Lebring-Sankt Margarethen Lebring (66418) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST37 Q8ZmJInhoNXh6CxxsQsBYu1eUE9ovuLOqDMZP84EYFU= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.12.2025 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 15.12.2025 |
+
+| ALTLAST ST38: Binder Magnete |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Eibiswald (60345) Eibiswald (61112) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST38 ukIyXzvOwWHgp0Gl_3fpzcAmIEwTV_gmowqOsJQSftU= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.12.2025 |
+
+| Prioritätenklasse: | - |
+
+| Datum der Prioritätenklassifizierung: | - |
