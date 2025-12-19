@@ -48,9 +48,11 @@ Der FFG sind im Rahmen der an sie gerichteten Gutachtensanforderung jedenfalls f
 
     - 3.1.5. Gewichtung des einzelnen Forschungsschwerpunktes/Forschungsprojekts im Rahmen der gesamten bemessungsgrundlagenrelevanten Forschungstätigkeit (in % der gesamten bemessungsgrundlagenrelevanten Aufwendungen)
 
-    - 3.1.6. Gegebenenfalls: Mitteilung, dass für dasselbe Forschungsprojekt ein Projektgutachten angefordert wurde oder bereits vorliegt oder dass eine aufrechte Forschungsbestätigung gemäß § 118a BAO vorliegt.
+    - 3.1.6 Gegebenenfalls: Bekanntgabe der Anzahl der Forschungsprojekte, die einem Forschungsschwerpunkt zugeordnet wurden.
 
-    - 3.1.7. Für die Anforderung eines Projektgutachtens: Voraussichtlicher Beginn und voraussichtliches Ende des Forschungsprojektes
+    - 3.1.7. Gegebenenfalls: Mitteilung, dass für dasselbe Forschungsprojekt ein Projektgutachten angefordert wurde oder bereits vorliegt oder dass eine aufrechte Forschungsbestätigung gemäß § 118a BAO vorliegt.
+
+    - 3.1.8. Für die Anforderung eines Projektgutachtens: Voraussichtlicher Beginn und voraussichtliches Ende des Forschungsprojektes
 
 - 3.2. Informationen zu nicht zugeordneten Investitionen und sonstigen Aufwendungen/Ausgaben
 

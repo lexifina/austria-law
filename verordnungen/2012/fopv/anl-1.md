@@ -34,6 +34,8 @@ Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tät
 
 - 7. Marktforschung: Marktforschung fällt grundsätzlich nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1). Werden grundlegend neue Methoden zur Gewinnung von Informationen systematisch erprobt oder neue Stichproben-, Erhebungs- oder Auswertungsverfahren entwickelt und getestet, sind diese Tätigkeiten der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen.
 
+- 7a. Marktnahe Forschung und experimentelle Entwicklung (FuE): Werden Produkte oder Materialien nach Vornahme der FuE-Aktivitäten, für die sie verwendet werden, ohne vorherige Eigennutzung kommerziell verwertet, sind nur solche Aufwendungen als FuE-Aufwendungen iSd § 1 Abs. 2 zu berücksichtigen, die allein durch die FuE und nicht auch durch die Vermarktung veranlasst sind.
+
 - 8. Nachbetreuung und Fehlerbehebung (“trouble shooting”): Nachbetreuung und “trouble shooting” (Störungssuche, Fehlerbehebung) sind ab dem Stadium der Versuchsproduktion der Vertriebstätigkeit zuzuordnen und können daher generell nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1) fallen.
 
 - 9. Patentarbeiten: Administrative und juristische Arbeiten, die im Zusammenhang mit Patenten stehen, fallen nur dann unter Forschung und experimentelle Entwicklung (Teil A, Z 1), wenn sie in unmittelbarem Zusammenhang mit konkreten Forschungs- und Entwicklungsprojekten (Teil A, Z 1) stehen.
@@ -50,33 +52,33 @@ Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tät
 
 Insbesondere sind folgende Software-Entwicklungen der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen:
 
-    - - die Entwicklung neuer Lehrsätze oder Algorithmen auf dem Gebiet der theoretischen Computerwissenschaften,
+    - – die Entwicklung neuer Lehrsätze oder Algorithmen auf dem Gebiet der theoretischen Computerwissenschaften,
 
-    - - die Entwicklung von Betriebssystemen, Programmiersprachen, Datenverwaltungssystemen, Kommunikationssoftware, Zugangstechniken und Werkzeugen zur Software-Entwicklung (software development tools, embedded systems, ergonomische interfaces),
+    - – die Entwicklung von Betriebssystemen, Programmiersprachen, Datenverwaltungssystemen, Kommunikationssoftware, Zugangstechniken und Werkzeugen zur Software-Entwicklung (software development tools, embedded systems, ergonomische interfaces),
 
-    - - die Entwicklung von Internet-Technologien,
+    - – die Entwicklung von Internet-Technologien,
 
-    - - Forschung zu Methoden der Entwicklung, der Anwendung, des Schutzes und der Speicherung (Aufbewahrung) von Software,
+    - – Forschung zu Methoden der Entwicklung, der Anwendung, des Schutzes und der Speicherung (Aufbewahrung) von Software,
 
-    - - Software-Entwicklungen, die allgemeine Fortschritte auf dem Gebiet der Erfassung, Übertragung, Speicherung, Abrufbarkeit, Verarbeitung, Integration und Darstellung sowie des Schutzes von Daten bewirken,
+    - – Software-Entwicklungen, die allgemeine Fortschritte auf dem Gebiet der Erfassung, Übertragung, Speicherung, Abrufbarkeit, Verarbeitung, Integration und Darstellung sowie des Schutzes von Daten bewirken,
 
-    - - experimentelle Entwicklung, die darauf ausgerichtet ist, technologische Wissenslücken bei der Erarbeitung von Softwareprogrammen oder -systemen zu schließen,
+    - – experimentelle Entwicklung, die darauf ausgerichtet ist, technologische Wissenslücken bei der Erarbeitung von Softwareprogrammen oder -systemen zu schließen,
 
-    - - Forschung und experimentelle Entwicklung (Teil A, Z 1) zu Software-Tools oder Software-Technologien in spezialisierten Einsatzbereichen (Bildbearbeitung, Präsentation geographischer und anderer Daten, Zeichenerkennung, künstliche Intelligenz, Visualisierung, Integration von Telemetrie- und Sensorikdaten, Aggregation oder Disaggregation zur Weiterverarbeitung, Simulation und andere Gebiete).
+    - – Forschung und experimentelle Entwicklung (Teil A, Z 1) zu Software-Tools oder Software-Technologien in spezialisierten Einsatzbereichen (Bildbearbeitung, Präsentation geographischer und anderer Daten, Zeichenerkennung, künstliche Intelligenz, Visualisierung, Integration von Telemetrie- und Sensorikdaten, Aggregation oder Disaggregation zur Weiterverarbeitung, Simulation und andere Gebiete).
 
 Insbesondere sind folgende Software-Entwicklungen nicht der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen:
 
-    - - Standardisierte Anwendersoftware und Informationssysteme, die bekannte Methoden und bereits existierende Softwaretools verwenden,
+    - – Standardisierte Anwendersoftware und Informationssysteme, die bekannte Methoden und bereits existierende Softwaretools verwenden,
 
-    - - der Support von bereits existierenden Systemen,
+    - – der Support von bereits existierenden Systemen,
 
-    - - die Anpassung von existierender Software ohne wesentliche Veränderung der Struktur oder des Ablaufes,
+    - – die Anpassung von existierender Software ohne wesentliche Veränderung der Struktur oder des Ablaufes,
 
-    - - die Konvertierung und/oder Übersetzung von Computersprachen,
+    - – die Konvertierung und/oder Übersetzung von Computersprachen,
 
-    - - das Bereinigen von Programmfehlern,
+    - – das Bereinigen von Programmfehlern,
 
-    - - die Vorbereitung von Nutzerhandbüchern und Dokumentationen.
+    - – die Vorbereitung von Nutzerhandbüchern und Dokumentationen.
 
 - 15. Versuchsproduktion (Probefertigung, Probebetrieb): Die Versuchsproduktion ist die Startphase der Serienproduktion und kann Produkt- und Verfahrensmodifikationen, Umschulungen des Personals auf neue Techniken und deren Einweisung in den Betrieb neuer Maschinen einschließen. Das Endprodukt dieses Vorganges muss wirtschaftlich verwertbar sein. Versuchsproduktion ist nicht der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen.
 
