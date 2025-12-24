@@ -100,7 +100,7 @@ TARIFPOST 6 Reisedokumente
 
 | (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat | 39 Euro |
 
-| (7) Zusätzlich zu der in Abs. 1, 3, 4 und 5 genannten Konsulargebühr sind vom Antragsteller gemäß § 1 Abs. 2 und 5 Auslagen, die den Honorarkonsulaten durch die Abnahme von biometrischen Daten entstehen, zu ersetzen. |
+| (7) Zusätzlich zu der in Abs. 1, 3, 4, 5 und 8 genannten Konsulargebühr sind vom Antragsteller gemäß § 1 Abs. 2 und 5 Auslagen, die den Honorarkonsulaten durch die Abnahme von biometrischen Daten entstehen, zu ersetzen. |
 
 | (8) Ausstellung eines Ein-Tages-Expresspasses | 326 Euro |
 
