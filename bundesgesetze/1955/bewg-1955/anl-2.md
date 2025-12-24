@@ -6,7 +6,7 @@
 
 I. Primärindex:
 
-- 1. Für das landwirtschaftliche Vermögen, das Weinbauvermögen, das gärtnerische Vermögen und das übrige land- und forstwirtschaftliche Vermögen der Nettobetriebsüberschuss, der den Ertrag aus landwirtschaftlich genutztem Grund und Boden, Kapital und nicht entlohnter Arbeit vor Berücksichtigung erhaltener und bezahlter Zinsen, Pachten und sonstiger Zuwendungen gemäß § 35 misst, dargestellt pro Hektar landwirtschaftlicher Fläche.
+- 1. Für das landwirtschaftliche Vermögen, das Weinbauvermögen, das gärtnerische Vermögen und das übrige land- und forstwirtschaftliche Vermögen der Nettobetriebsüberschuss, der den Ertrag aus landwirtschaftlich genutztem Grund und Boden, Kapital und nicht entlohnter Arbeit vor Berücksichtigung erhaltener und bezahlter Zinsen und Pachten misst, dargestellt pro Hektar landwirtschaftlicher Fläche.
 
 - 2. Für das forstwirtschaftliche Vermögen der Ertrag, dargestellt pro Hektar forstwirtschaftlicher Fläche aus
 
