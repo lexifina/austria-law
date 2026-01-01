@@ -24,15 +24,19 @@ TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
 TARIFPOST 1a Aufenthaltstitel
 
-  - (1) Anbringen zur Erlangung eines Aufenthaltstitels 156 Euro
+- (1) Antrag auf Aufstellung einer Karte über einen
 
-  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für Kinder unter sechs Jahren 97 Euro
+- 1. befristeten Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 bis 12 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005) 218 Euro
 
-  - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs. 1 und 2 entrichtete Gebühr als Gebühr gemäß § 14 Tarifpost 6 Abs. 3 lit. a Gebührengesetz 1957, BGBl. Nr. 267, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009.
+- 2. unbefristeten Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) 275 Euro
 
-  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) 30 Euro
+- 3. Aufenthaltstitel „Artikel 50 EUV“ für Personen, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet haben 39 Euro
 
-(5) Sind weitere erkennungsdienstliche (ua. Beauftragung von DNA-Analysen) oder sonstige Maßnahmen (ua. Beauftragung von Dokumentenüberprüfungen) zur Identitätsfeststellung erforderlich, so sind die Auslagen gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
+- 4. Aufenthaltstitel „Artikel 50 EUV“ für Personen, die bei Antragstellung das 16. Lebensjahr vollendet haben 91 Euro
+
+(2) Wird der Antrag auf Ausstellung einer Karte über einen Aufenthaltstitel an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs. 1 entrichtete Gebühr als Gebühr gemäß § 14 Tarifpost 8 Abs. 2 Gebührengesetz 1957.
+
+(3) Die Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 NAG), ist gebührenfrei. Sind weitere erkennungsdienstliche (ua. Beauftragung von DNA-Analysen) oder sonstige Maßnahmen (ua. Beauftragung von Dokumentenüberprüfungen) zur Identitätsfeststellung erforderlich, so sind die Auslagen gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
 
 TARIFPOST 2 Protokolle (Niederschriften)
 
