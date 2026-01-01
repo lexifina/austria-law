@@ -12,17 +12,17 @@ Als Wesentlichkeitskriterien zu Wirkungsdimensionen werden festgelegt:
 
 | Angebot und gesamtwirtschaftliche Rahmenbedingungen | 40 Mio. € Wertschöpfung oder 1 000 Jahresbeschäftigungsverhältnisse in zumindest einem der fünf untersuchten Jahre |
 
-| Unternehmen | Finanzielle Auswirkungen auf Unternehmen | Mindestens 10 000 betroffene Unternehmen oder 2,5 Mio. € Gesamtbe- bzw. entlastung pro Jahr |
+| Unternehmen | Finanzielle Auswirkungen auf Unternehmen | Mindestens 10 000 betroffene Unternehmen oder 2,5 Mio. € Gesamtbe- bzw. -entlastung pro Jahr |
 
 | Auswirkungen auf die Phasen des Unternehmenszyklus | Mindestens 500 betroffene Unternehmen |
 
-| Umwelt | Luft oder Klima | – Veränderung der gesamtösterreichischen Emissionen der Feinstaubfraktion PM10 um mehr als 3,5 Tonnen pro Jahr oder von Stickstoffoxiden um mehr als 14 Tonnen pro Jahr oder – Änderung der Treibhausgasemissionen um 10 000 Tonnen CO2-Äquivalent pro Jahr |
+| Umwelt | Luft | – Zu- oder Abnahme der gesamtösterreichischen Emissionen der Feinstaubfraktion PM10 um mehr als 3,5 Tonnen in zumindest einem der nächsten fünf Jahre oder von Stickstoffoxiden um mehr als 14 Tonnen in zumindest einem der nächsten fünf Jahre |
 
 | Wasser | – Auswirkungen auf den ökologischen oder chemischen Zustand von Seen und Fließgewässern oder – Auswirkungen auf Menge und Qualität des Grundwassers |
 
-| Ökosysteme, Tiere, Pflanzen oder Boden | – Eingriffe in den Lebensraum im Hinblick auf die Verringerung des Hochwasserschutzes oder des Schutzes vor Muren und Lawinen, Veränderungen hinsichtlich der Produktion von schadstofffreien Lebensmitteln oder Eingriffe in Naturschutzgebiete oder – Zerschneidung eines großflächig zusammenhängenden Waldgebietes oder einer regionstypischen Landschaft oder – Zunahme der versiegelten Flächen um 25 ha pro Jahr |
+| Ökosysteme, Tiere, Pflanzen oder Boden | – Eingriffe in den Lebensraum im Hinblick auf die Verringerung des Hochwasserschutzes oder des Schutzes vor Muren und Lawinen, Veränderungen hinsichtlich der Produktion von schadstofffreien Lebensmitteln oder Eingriffe in Naturschutzgebiete oder – Zerschneidung eines großflächig zusammenhängenden Waldgebietes oder einer regionstypischen Landschaft oder – Versiegelung von mehr als 15 ha Fläche in Summe der nächsten fünf Jahre ab Realisierung des Vorhabens |
 
-| Energie oder Abfall | – Änderung des Energieverbrauchs um mehr als 100 TJ pro Jahr oder – Änderung des Ausmaßes an gefährlichen Abfällen von mehr als 1 000 Tonnen pro Jahr oder des Ausmaßes an nicht gefährlichen Abfällen, die einer Beseitigung (Deponierung) zuzuführen sind, von mehr als 10 000 Tonnen pro Jahr. |
+| Energie oder Abfall | – Änderung des Energieverbrauchs um mehr als 100 TJ in zumindest einem der nächsten fünf Jahre oder – Änderung des Ausmaßes an gefährlichen Abfällen von mehr als 1 000 Tonnen in zumindest einem der nächsten fünf Jahre oder des Ausmaßes an nicht gefährlichen Abfällen, die einer Beseitigung (Deponierung) zuzuführen sind, von mehr als 10 000 Tonnen in zumindest einem der nächsten fünf Jahre. |
 
 | Verwaltungskosten für | Verwaltungskosten für Unternehmen | Mehr als 100 000 € an Verwaltungskosten für alle Betroffenen pro Jahr |
 
@@ -61,3 +61,7 @@ Als Wesentlichkeitskriterien zu Wirkungsdimensionen werden festgelegt:
 | Entscheidungsprozesse und gremien | Jedenfalls bei der Neueinrichtung von Gremien oder Institutionen, oder wenn einer der folgenden Bereiche betroffen ist: – Gremien der Strategiebildung und strategischen Planung – Gremien, die für die Vergabe von Geldmitteln zuständig sind – Kontroll- und Leitungsgremien von Organisationen und Unternehmen (Aufsichtsräte, Vorstände, Kuratorien usw.), – Entscheidungspositionen und –gremien an Universitäten |
 
 | Körperliche und seelische Gesundheit | Mindestens 1 000 Betroffene |
+
+| Klima | Anpassungsfähigkeit | – Auswirkungen in den nächsten fünf Jahren auf die Erfüllung der übergeordneten Ziele von mindestens drei Aktivitätsfeldern in der aktuellen Österreichischen Strategie zur Anpassung an den Klimawandel, oder – Bei mehr als 2 000 Personen ändert sich das Risiko bezüglich der Folgen des Klimawandels in zumindest einem der nächsten fünf Jahre. |
+
+| Treibhausgase | Zu- oder Abnahme der Treibhausgasemissionen oder Kohlenstoffspeicherung in Österreich ab Realisierung des Vorhabens von mehr als – 8 500 Tonnen Kohlenstoffdioxid-Äquivalent in zumindest einem der nächsten fünf Jahre, oder – 35 000 Tonnen Kohlenstoffdioxid-Äquivalent in Summe der nächsten fünf Jahre. |
