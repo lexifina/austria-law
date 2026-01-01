@@ -1,16 +1,14 @@
 ### Anlage 2 zu § 3
 
-### Vertiefende Abschätzung der Auswirkungen auf die Umwelt
+## Vertiefende Abschätzung der Auswirkungen auf die Umwelt
 
 Die vertiefende Abschätzung umfasst die Beantwortung der folgenden Fragen:
 
-### 1. Luft oder Klima
+### 1. Luft
 
 1.1. Ändern sich die Emissionen für die Luftschadstoffe Staub oder Stickstoffoxide?
 
 1.2. Welches Gebiet ist von diesen Emissionen betroffen?
-
-1.3. Um welche Größenordnung ändern sich die Treibhausgasemissionen?
 
 ### 2. Wasser
 

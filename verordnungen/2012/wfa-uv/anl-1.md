@@ -1,12 +1,12 @@
 ### Anlage 1 zu § 2
 
-### Vereinfachte Abschätzung der Auswirkungen auf die Umwelt
+## Vereinfachte Abschätzung der Auswirkungen auf die Umwelt
 
 Die vereinfachte Abschätzung umfasst die Beantwortung der folgenden Fragen:
 
 | Wirkungsdimension Umwelt | Fragen |
 
-| Luft oder Klima | Hat das Vorhaben Auswirkungen auf die Emissionen von Staub, Stickstoffoxiden oder Treibhausgasen? |
+| Luft | Hat das Vorhaben Auswirkungen auf die Emissionen von Staub oder Stickstoffoxiden? |
 
 | Wasser | Hat das Vorhaben Auswirkungen auf Seen, Fließgewässer oder das Grundwasser? |
 
