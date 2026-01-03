@@ -136,7 +136,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 
 70-19 – Tierwohl – Schweinehaltung
 
-70-20 – Erosionsschutz Obst, Wein und Hopfen
+70-20 – Erosionsschutz Wein, Obst und Hopfen
 
 71-01 – Zahlungen für aus naturbedingten oder anderen spezifischen Gründen benachteiligte Gebiete
 
