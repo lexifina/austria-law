@@ -36,7 +36,9 @@ Innerhalb einer Datei sind die einzelnen Satzarten folgendermaßen sortiert zu �
 
 | 5. Satzarten B01–B06 |
 
-| 6. Satzart S11 |
+| 6. Satzart A01 |
+
+| 7. Satzart S11 |
 
 ### 1.3. Spezielle Regelungen für den extramuralen Bereich sowie für die Pseudonyme des stationären und spitalsambulanten Bereichs
 

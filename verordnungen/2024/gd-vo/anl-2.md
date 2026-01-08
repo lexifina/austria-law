@@ -82,6 +82,8 @@
 
 | Satzart B06 | Zuschussstruktur (ZS) |
 
+| Satzart A01 | Antiinfektiva-Abrufe |
+
 | Satzart S11 | Prüf- und Summensatz |
 
 Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, also Datenfelder, die in ihrer Kombination einen Datensatz eindeutig identifizieren, sind dabei grau hinterlegt dargestellt. Alle Satzarten bzw. Datenfelder sind verpflichtend zu befüllen, sofern über Fußnoten keine anderen Festlegungen getroffen werden.
@@ -709,6 +711,8 @@ Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, a
 | Berufssitz/Dienstort – Gemeindecode | 5 | numerisch |
 
 | Organisationsform | 1 | alphanumerisch |
+
+| Pseudonym Leistungserbringer/Leistungserbringerin | 88 | Alphanumerisch |
 
 | Leistungserbringer-ID | 64 | alphanumerisch |
 
@@ -1478,6 +1482,38 @@ Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, a
 
 | 1) | Für den extramuralen ambulanten Bereich sowie für nicht-landesgesundheitsfondsfinanzierte Krankenanstalten ist diese Satzart nicht zu melden. |
 
+### Satzart A01 – Antiinfektiva-Abrufe 1)
+
+| Feld | Maximale Länge | Datenformat |
+
+| Satzartenkennzeichen | 3 | alphanumerisch |
+
+| Jahr | 4 | numerisch |
+
+| Monat | 2 | numerisch |
+
+| Krankenanstaltennummer | 6 | alphanumerisch |
+
+| Bettenführende bzw. nicht-bettenführende Hauptkostenstelle – Funktionscode | 8 | numerisch | 2) |
+
+| Bezugsland | 2 | alphanumerisch |
+
+| Pharmazentralnummer | 15 | alphanumerisch |
+
+| Handelsname | 100 | alphanumerisch |
+
+| Abgerufene Packungen | 10 | numerisch |
+
+| Menge je Packungseinheit | 10 | numerisch |
+
+| Packungseinheit | 10 | alphanumerisch |
+
+| ATC-Code | 10 | alphanumerisch |
+
+- 1) Diese Satzart ist ab dem Berichtsjahr 2025 zu melden. Für nicht-landesgesundheitsfondsfinanzierte Krankenanstalten sowie für den extramuralen ambulanten Bereich ist diese Satzart nicht zu melden.
+
+- 2) Informationen zu nicht-bettenführenden Hauptkostenstellen sind nur zu melden, sofern diese Informationen systematisch erfasst werden.
+
 ### Satzart S11 – Prüf- und Summensatz 1)
 
 | Feld | Maximale Länge | Datenformat |
@@ -1561,6 +1597,8 @@ Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, a
 | Anzahl übermittelte Sätze Satzart B05 | 10 | numerisch |
 
 | Anzahl übermittelte Sätze Satzart B06 | 10 | numerisch |
+
+| Anzahl übermittelte Sätze Satzart A01 | 10 | Numerisch |
 
 | Leerfeld | 10 | numerisch |
 
