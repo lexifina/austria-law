@@ -2,25 +2,25 @@
 
 ## PRÜFUNGSORDNUNG FÜR SPARKASSEN
 
-§ 1. (1) Die Prüfungsstelle hat die ihr übertragenen Prüfungen (§ 24 Abs. 4 Sparkassengesetz – SpG) unter Beachtung der Bestimmungen der Prüfungsordnung durchzuführen. Sie kann sich hiebei auf Antrag des Mitglieds des Prüfungsverbandes gemäß § 24 Abs. 1 SpG der Mitwirkung eines Wirtschaftsprüfers bedienen.
+§ 1. (1) Die Prüfungsstelle hat die ihr übertragenen Prüfungen (§ 24 Abs. 4 Sparkassengesetz – SpG) unter Beachtung der Bestimmungen der Prüfungsordnung durchzuführen. Sie kann sich hierbei auf Antrag des Mitglieds des Prüfungsverbandes gemäß § 24 Abs. 1 SpG der Mitwirkung eines Abschlussprüfers oder einer Prüfungsgesellschaft gemäß Abschlussprüfer-Aufsichtsgesetz (APAG), BGBl. I Nr. 83/2016, bedienen.
 
-(2) Die Prüfungsstelle hat durch geeignete organisatorische Maßnahmen für eine ordnungsgemäße Durchführung der Abschlussprüfungen Sorge zu tragen.
+(2) Die Prüfungsstelle hat durch geeignete organisatorische Maßnahmen für eine ordnungsgemäße Durchführung der Prüfungen Sorge zu tragen. Zu diesem Zweck hat die Prüfungsstelle nach Anhörung der Abschlussprüferaufsichtsbehörde (APAB) mit Zustimmung des Bundesministers für Finanzen Regelungen zur internen Organisation und zum internen Qualitätsmanagement gemäß internationalen Standards und europarechtlichen Vorgaben zu erlassen. Die Regelungen sind im Internet auf der Website des Prüfungsverbands zu veröffentlichen.
 
-(2a) Die bloße Zugehörigkeit von Mitgliedern zum Prüfungsverband bewirkt keine Befangenheit oder Ausgeschlossenheit des beauftragten Prüfers des Prüfungsverbandes bei der Durchführung der Prüfung. Die Befangenheit oder Ausgeschlossenheit eines Organmitgliedes oder Mitarbeiters des Prüfungsverbandes kann für sich allein nicht den Schluss begründen, dass auch eine andere Person, die bei der Prüfungsstelle angestellt ist, befangen oder ausgeschlossen wäre, es sei denn, dass der Mitarbeiter oder das Organmitglied auf das Ergebnis der Prüfung Einfluss nehmen kann.
+(2a) Die bloße Mitgliedschaft im Prüfungsverband bewirkt keine Befangenheit oder Ausgeschlossenheit bei der Durchführung der Prüfung. Die Befangenheit oder Ausgeschlossenheit eines Organmitglieds oder Arbeitnehmers des Prüfungsverbands kann für sich allein nicht den Schluss begründen, dass auch eine andere Person, die beim Prüfungsverband tätig ist, befangen oder ausgeschlossen wäre, es sei denn, dass dieses Organmitglied oder dieser Arbeitnehmer auf das Ergebnis der Prüfung Einfluss nehmen kann. Der Prüfungsverband hat Vorkehrungen zu treffen, um sicherzustellen, dass die Personen, die möglicherweise in der Lage wären, Einfluss auf Prüfungen zu nehmen, die Grundsätze der Unabhängigkeit gemäß der Richtlinie 2006/43/EG einhalten.
 
 (3) Die Prüfungsstelle hat die ihr satzungsmäßig übertragenen Verwaltungsaufgaben des Prüfungsverbands zu erfüllen.
 
 (4) Die Prüfungsstelle ist in allen Prüfungsangelegenheiten von der Hauptversammlung und vom Aufsichtsrat des Prüfungsverbands unabhängig; sie ist nur dem Bundesminister für Finanzen verantwortlich.
 
-§ 2. (1) Der Vorstand ist für die ordnungs- und fristgemäße Durchführung der Prüfungen und für die Erstattung der Prüfungsberichte verantwortlich. Er ist der Vorgesetzte aller Arbeitnehmer der Prüfungsstelle.
+§ 2. (1) Der Vorstand ist für die ordnungsgemäße Durchführung der Prüfungen und für die Erstattung der Prüfungsberichte verantwortlich. Er ist der Vorgesetzte aller Arbeitnehmer der Prüfungsstelle.
 
-(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Zumindest zwei Mitglieder des Vorstands müssen gemäß § 7 des Wirtschaftstreuhandberufsgesetzes (WTBG), BGBl. I Nr. 58/1999, zum Wirtschaftsprüfer bestellt sein; diese Befugnis darf nicht gemäß § 97 WTBG ruhen oder gemäß § 99 Abs. 1 bis 4 WTBG vorläufig untersagt sein. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und 3 Sparkassengesetz anzuwenden.
+(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Zumindest zwei Mitglieder des Vorstands müssen gemäß § 5 des Wirtschaftstreuhandberufsgesetzes 2017 (WTBG 2017), BGBl. I Nr. 137/2017, zum Wirtschaftsprüfer öffentlich bestellt oder gemäß § 17a Genossenschaftsrevisionsgesetz 1997 (GenRevG 1997), BGBl. I Nr. 127/1997, zum Revisor zugelassen sein; diese Befugnis darf nicht gemäß § 85 WTBG 2017 ruhen oder gemäß § 106 oder § 127 WTBG 2017 vorläufig untersagt sein. Zumindest zwei Mitglieder des Vorstands müssen über eine praktische Ausbildung im Bereich der Nachhaltigkeitsberichterstattung gemäß § 45a WTBG 2017 oder § 17d GenRevG 1997 verfügen; dies gilt jedenfalls als erfüllt für Vorstandsmitglieder, deren öffentliche Bestellung zum Wirtschaftsprüfer oder Zulassung zum Revisor vor dem 1. Jänner 2024 erfolgte oder die zu diesem Zeitpunkt das Zulassungsverfahren gemäß WTBG 2017 oder GenRevG 1997 begonnen haben, sofern sie dieses bis zum 1. Jänner 2026 abschließen. Auf die Vorstandsmitglieder ist § 15 SpG, auf die beauftragten Prüfer § 15 Abs. 1 und 3 SpG anzuwenden.
 
-(2a) Als Ausschließungsgründe für den Vorstand sind die Bestimmungen des § 62 BWG, ausgenommen Z 1, 4, 6a und 7, sinngemäß anzuwenden.
+(Anm.: Abs. 2a aufgehoben durch Art. 20 Z 16, BGBl. I Nr. 6/2026)
 
-§ 3. (1) Die Prüfungsstelle hat den beauftragten Prüfer tunlichst vor Beginn der Prüfung zu benennen und ihn dem betroffenen Mitglied des Prüfungsverbandes schriftlich mitzuteilen.
+§ 3. (1) Die Prüfungsstelle hat ein für die Prüfung verantwortliches Mitglied des Vorstands und einen beauftragten Prüfer vor Beginn der Prüfung zu benennen und dem betroffenen Mitglied des Prüfungsverbands schriftlich mitzuteilen. Die Regelungen zur internen Organisation und zum internen Qualitätsmanagement gemäß § 1 Abs. 2 sind anzuwenden. Für das verantwortliche Mitglied des Vorstands gelten die Ausschließungsgründe gemäß § 62 BWG, ausgenommen Z 6a, und für den beauftragten Prüfer gelten die Ausschließungsgründe gemäß § 62 BWG, ausgenommen Z 1.
 
-(2) Das Mitglied des Prüfungsverbandes hat die beauftragten Prüfer in jeder Weise zu unterstützen. Die Prüfer sind berechtigt, bei jeder Prüfung in die Bücher und Schriften des Mitglieds Einsicht zu nehmen und alle erforderlichen Aufklärungen und Nachweise zu verlangen.
+(2) Das Mitglied des Prüfungsverbandes hat die Prüfer in jeder Weise zu unterstützen. Die Prüfer sind berechtigt, bei jeder Prüfung in die Bücher und Schriften des Mitglieds Einsicht zu nehmen und alle erforderlichen Aufklärungen und Nachweise zu verlangen.
 
 § 4. (1) Die Prüfung des Jahresabschlusses umfasst die gesamte Geschäftsführung des Mitglieds, insbesondere den Geschäftsverlauf, die Vermögenslage, die Zahlungsbereitschaft, die Risikolage, die Rentabilität und Wirtschaftlichkeit sowie die Organisation des Mitglieds.
 
@@ -46,9 +46,13 @@
 
 (4) Der Bestätigungsvermerk ist in der von der Prüfungsstelle verwendeten Fassung in alle Veröffentlichungen und Vervielfältigungen des Jahresabschlusses und des Lageberichts aufzunehmen.
 
+(5) Für den Zusicherungsvermerk gemäß § 274a UGB gelten Abs. 1 bis 4 sinngemäß.
+
 § 10. (1) Die Prüfungsstelle hat jeden Bericht über eine Prüfung gemäß § 24 Abs. 3 SpG unverzüglich den Vorsitzenden des Sparkassenrats und des Vorstands, dem Staatskommissär des geprüften Mitglieds sowie der FMA in je einer Ausfertigung zu übermitteln.
 
 (2) Die Prüfungsstelle kann die Berichte gemäß § 24 Abs. 3 SpG nach Maßgabe der technischen Möglichkeiten an den in Abs. 1 bezeichneten Personenkreis in elektronischer Form übermitteln. Sie gelten in diesem Fall mit der ordnungsgemäßen elektronischen Übermittlung als vorgelegt. Dieser Absatz gilt sinngemäß für deren Übermittlung an die zuständigen Organe einer Privatstiftung gemäß § 27a SpG.
+
+(3) Bei elektronischer Zeichnung des Prüfungsberichts mit qualifizierter Unterschrift ist dieser mit dem Datum, an dem die Prüfung abgeschlossen wurde, zu versehen. Die elektronische Unterzeichnung und Übermittlung haben binnen angemessener Frist, längstens drei Wochen, ab diesem Datum zu erfolgen.
 
 § 11. (1) Der Vorsitzende des Vorstands hat nach dem Einlangen des Prüfungsberichts unverzüglich den Vorstand einzuberufen und diesem den Prüfungsbericht vollständig bekanntzugeben. Der Vorstand hat umgehend die Behebung der festgestellten Fehler und Mängel zu veranlassen und hierüber dem Vorsitzenden des Sparkassenrats eine ausführliche schriftliche Stellungnahme vorzulegen.
 
