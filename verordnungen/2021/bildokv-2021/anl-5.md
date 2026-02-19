@@ -22,9 +22,9 @@
 
 2.2 Personaldatensätze (§ 14 Abs. 1 Z 1 lit. a und b BilDokG 2020)
 
-2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch eine geeignete Datensatzkennung zu gewährleisten.
+2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch das vbPK-BF sowie durch das vbPK-AS zu gewährleisten.
 
-2.2.2 Ein Personaldatensatz hat zusätzlich zu der erforderlichen Datensatzkennung folgenden Inhalt:
+2.2.2 Ein Personaldatensatz hat zusätzlich zu den vbPK-BF und vbPK-AS folgenden Inhalt:
 
 | Merkmal | Inhalt |
 
@@ -74,7 +74,7 @@
 
 | 14 | Kombination von Gebietskörperschaften |
 
-3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
+3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
 
 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich, „X“ für divers, „O“ für offen, „I“ für inter und „K“, wenn von jeglicher Geschlechtsangabe abgesehen wurde.
 
@@ -148,7 +148,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 | 11 | Bund |
 
-3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
+3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
 
 3.5 Die Einnahmen und Ausgaben in der Bildungseinrichtungserhaltung sind bezogen auf die einzelne Bildungseinrichtung entsprechend der Systematik der Haushaltsverrechnung des Bundes (zweckgebundene und ordentliche Gebarung) darzustellen.
 
@@ -170,9 +170,9 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 2.2 Personaldatensätze (§ 18 Abs. 4 Z 1 lit. a BilDokG 2020)
 
-2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch eine geeignete Datensatzkennung zu gewährleisten.
+2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch das vbPK-BF sowie durch das vbPK-AS zu gewährleisten.
 
-2.2.2 Ein Personaldatensatz hat zusätzlich zu der erforderlichen Datensatzkennung folgenden Inhalt:
+2.2.2 Ein Personaldatensatz hat zusätzlich zu den vbPK-BF und vbPK-AS folgenden Inhalt:
 
 | Merkmal | Inhalt |
 
@@ -264,7 +264,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 | 91 | Sonstige Schulerhalter |
 
-3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
+3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
 
 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich, „X“ für divers, „O“ für offen, „I“ für inter und „K“, wenn von jeglicher Geschlechtsangabe abgesehen wurde
 
@@ -372,7 +372,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 | 91 | Sonstige Schulerhalter |
 
-3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
+3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
 
 3.5 Die Einnahmen und Ausgaben in der Bildungseinrichtungserhaltung sind bezogen auf die einzelne Bildungseinrichtung nach Maßgabe der jeweiligen Rechnungsabschlüsse darzustellen und haben folgende Merkmale aufzuweisen:
 

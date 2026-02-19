@@ -4,7 +4,7 @@
 
 ## Teil I
 
-### Daten der Schulen für die Gesamtevidenz der Schülerinnen und Schüler
+### Daten der Schulen für die Gesamtevidenz
 
 1. Definitionen, Verweise, Begriffsbestimmungen:
 
@@ -34,7 +34,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | Attribut | Wert |
 
-| skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei) |
+| skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei) |
 
 4. Das Element schueler ist ein Kind-Element von „schule“, muss mindestens einmal vorhanden sein und weist folgende Attribute auf:
 
@@ -52,25 +52,25 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | geschlecht | mit dem Geschlecht der Schülerin oder des Schülers („m“ für männlich, „w“ für weiblich, „x“ für divers, „o“ für offen, „i“ für inter und „k“, wenn von jeglicher Geschlechtsangabe abgesehen wurde) |
 
-| staat | mit der Staatsangehörigkeit der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes) |
+| staat | mit der Staatsangehörigkeit der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes) |
 
-| erstsprache1 | mit der (ersten) Angabe zu der Sprache bzw. den Sprachen der Schülerin oder des Schülers, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprache(n)“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache1 | mit der (ersten) Angabe zu der Sprache bzw. den Sprachen der Schülerin oder des Schülers, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprache(n)“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| erstsprache2 | mit der (gegebenenfalls) zweiten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache2 | mit der (gegebenenfalls) zweiten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| erstsprache3 | mit der (gegebenenfalls) dritten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache3 | mit der (gegebenenfalls) dritten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache1 | mit der (ersten) Angabe über die im Alltag regelmäßig gebrauchte(n) Sprache(n) der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache1 | mit der (ersten) Angabe über die im Alltag regelmäßig gebrauchte(n) Sprache(n) der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache2 | mit der (gegebenenfalls) zweiten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache2 | mit der (gegebenenfalls) zweiten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache3 | mit der (gegebenenfalls) dritten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache3 | mit der (gegebenenfalls) dritten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
 | spf | mit der Angabe, ob ein sonderpädagogischer Förderbedarf bescheidmäßig festgestellt ist („f“) bzw. bei noch laufenden Verfahren („v“), sonst „n“ |
 
 | integr-berufsausb | mit der Angabe, ob eine Inanspruchnahme einer Ausbildung gem. § 8b Abs. 1 oder 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, vorliegt, sonst „n“. Angabe „v“ für die „verlängerte Lehre“ und „t“ für die „Teilqualifikation“ |
 
-| plz | mit der Postleitzahl der Heimatadresse der Schülerin oder des Schülers, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes |
+| plz | mit der Postleitzahl der Heimatadresse der Schülerin oder des Schülers, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes |
 
 | ort | mit der Bezeichnung des Ortes der Heimatadresse der Schülerin oder des Schülers |
 
@@ -86,7 +86,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | beginn | mit dem Datum des Beginns der laufenden bzw. – wenn beendet – letzten Ausbildung |
 
-| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei) |
 
 | stand | mit der Information über den gegenwärtigen Stand dieser Ausbildung mit folgenden Ausprägungen: |
 
@@ -214,7 +214,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | sonst „g“ für ganzjährige Ausbildungsorganisation |
 
-| klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe |
+| klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe |
 
 | organisation | mit der Information über die Art der Unterrichtsorganisation in dieser Klasse, in folgender Ausprägung: |
 
@@ -234,9 +234,9 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „v“ | für verkürztes Unterrichtsjahr mit späterem Beginn |
 
-| schulstufe | mit der von der Schülerin oder vom Schüler besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+| schulstufe | mit der von der Schülerin oder vom Schüler besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert) |
 
-| sfkz | mit der Schulformkennzahl für die besuchte Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei |
+| sfkz | mit der Schulformkennzahl für die besuchte Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei |
 
 | status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
 
@@ -258,7 +258,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „t“ | für teilweise fremd- bzw. zweisprachigen Unterricht |
 
-| bilingualsprache | mit der Angabe der Sprache gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Fremdsprachenverzeichnis |
+| bilingualsprache | mit der Angabe der Sprache gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Fremdsprachenverzeichnis |
 
 | deutschfoerderung | mit der Information, ob und in welcher Form die Schülerin oder der Schüler Deutschförderung erhält, in folgenden Ausprägungen: |
 
@@ -296,11 +296,11 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „k“ | keine Betreuung, nur möglich, wenn „betreuung“ = „0“ |
 
-7. Das Element erstsprachenunterricht ist ein Kind-Element von „ausbildungsdetails“, muss für jede Erstsprache, in der die Schülerin oder der Schüler im laufenden Schuljahr bzw. Semester in Form des „muttersprachlichen Unterrichts“ unterrichtet wird, einmal vorhanden sein und weist folgende Attribute auf:
+7. Das Element erstsprachenunterricht ist ein Kind-Element von „ausbildungsdetails“, muss für jede Erstsprache, in der die Schülerin oder der Schüler im laufenden Schuljahr bzw. Semester in Form des „Erstsprachenunterrichts“ unterrichtet wird, einmal vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
-| fach | mit der Angabe des Faches (Gegenstands) gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Sprachenverzeichnis |
+| fach | mit der Angabe des Faches (Gegenstands) gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Sprachenverzeichnis |
 
 | gegenstandsart | mit der Angabe der Art des Gegenstands, in folgender Differenzierung: |
 
@@ -330,7 +330,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | sonst „g“ für ganzjährige Ausbildungsorganisation |
 
-| klasse | mit der (schulüblichen) Bezeichnung der zuletzt besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. -semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe |
+| klasse | mit der (schulüblichen) Bezeichnung der zuletzt besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. -semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe |
 
 | organisation | mit der Information über die Art der Unterrichtsorganisation in dieser Klasse, in folgender Ausprägung: |
 
@@ -350,9 +350,9 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „v“ | für verkürztes Unterrichtsjahr mit späterem Beginn |
 
-| schulstufe | Mit der von der Schülerin oder vom Schüler in diesem Ausbildungsdurchgang besuchten Schulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+| schulstufe | Mit der von der Schülerin oder vom Schüler in diesem Ausbildungsdurchgang besuchten Schulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert) |
 
-| sfkz | mit der Schulformkennzahl für diese Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei |
+| sfkz | mit der Schulformkennzahl für diese Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei |
 
 | status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
 
@@ -438,7 +438,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | Attribut | Wert |
 
-| fach | mit der Angabe des Faches (Gegenstands) gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Fremdsprachenverzeichnis |
+| fach | mit der Angabe des Faches (Gegenstands) gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Fremdsprachenverzeichnis |
 
 | sprachennr | für die Angabe bei lebenden Fremdsprachen, ob es sich dabei um die 1., 2., 3., 4. (oder weitere) lebende Fremdsprache handelt („1“, „2“, „3“, „4“) |
 
@@ -456,11 +456,11 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „v“ | für verbindliche Übung |
 
-10. Das Element erstsprachenunterricht_erfolg ist ein Kind-Element von „schulerfolg“, muss für jede Erstsprache, in der die Schülerin oder der Schüler im abgelaufenen Schuljahr bzw. Semester in Form des „muttersprachlichen Unterrichts“ unterrichtet wurde, einmal vorhanden sein und weist folgende Attribute auf:
+10. Das Element erstsprachenunterricht_erfolg ist ein Kind-Element von „schulerfolg“, muss für jede Erstsprache, in der die Schülerin oder der Schüler im abgelaufenen Schuljahr bzw. Semester in Form des „Erstsprachenunterrichts“ unterrichtet wurde, einmal vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
-| fach | mit der Angabe des Faches (Gegenstands) gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Sprachenverzeichnis |
+| fach | mit der Angabe des Faches (Gegenstands) gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Sprachenverzeichnis |
 
 | gegenstandsart | mit der Angabe der Art des Gegenstands, in folgender Differenzierung: |
 
@@ -580,9 +580,9 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | termin | mit dem Datum des Prüfungszeugnisses |
 
-| schulstufe | mit der Angabe der Schulstufe, über die die Externistenprüfung abgelegt wurde (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+| schulstufe | mit der Angabe der Schulstufe, über die die Externistenprüfung abgelegt wurde (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert) |
 
-| sfkz | mit der Schulformkennzahl für die Ausbildung (Lehrplan), über die die Externistenprüfung abgelegt wurde (gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+| sfkz | mit der Schulformkennzahl für die Ausbildung (Lehrplan), über die die Externistenprüfung abgelegt wurde (gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei) |
 
 | art | mit der Angabe zur Art der Externistenprüfung, die abgelegt wurde, in folgenden Ausprägungen: |
 
@@ -656,7 +656,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 ## Teil II
 
-### Daten der Bildungsdirektorinnen oder der Bildungsdirektoren für die Gesamtevidenz der Schülerinnen und Schüler
+### Daten der Bildungsdirektorinnen oder der Bildungsdirektoren für die Gesamtevidenz
 
 1. Definitionen, Verweise, Begriffsbestimmungen:
 
@@ -684,7 +684,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | Attribut | Wert |
 
-| skz | mit der Kennzahl der Schulbehörde, für die diese Meldung erfolgt (gemäß dem von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnis der Schulbehörden) |
+| skz | mit der Kennzahl der Schulbehörde, für die diese Meldung erfolgt (gemäß dem von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten Verzeichnis der Schulbehörden) |
 
 4. Das Element schulpflichtige ist ein Kind-Element von „schulbehoerde“, muss für jede Schulpflichtige oder jeden Schulpflichtigen, die bzw. der die Schulpflicht gemäß § 11, § 13, § 15 oder § 23 SchPflG erfüllt, einmal vorhanden sein und weist folgende Attribute auf:
 
@@ -702,25 +702,25 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | geschlecht | mit dem Geschlecht der oder des Schulpflichtigen („m“ für männlich, „w“ für weiblich, „x“ für divers, „o“ für offen, „i“ für inter und „k“, wenn von jeglicher Geschlechtsangabe abgesehen wurde) |
 
-| staat | mit der Staatsangehörigkeit der oder des Schulpflichtigen (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes) |
+| staat | mit der Staatsangehörigkeit der oder des Schulpflichtigen (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes) |
 
-| erstsprache1 | mit der (ersten) Angabe zu der Sprache bzw. den Sprachen der Schülerin oder des Schülers, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprache(n)“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache1 | mit der (ersten) Angabe zu der Sprache bzw. den Sprachen der Schülerin oder des Schülers, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprache(n)“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| erstsprache2 | mit der (gegebenenfalls) zweiten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache2 | mit der (gegebenenfalls) zweiten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| erstsprache3 | mit der (gegebenenfalls) dritten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache3 | mit der (gegebenenfalls) dritten Angabe zu den Sprachen der Schülerin oder des Schülers, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“) (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache1 | mit der (ersten) Angabe über die im Alltag regelmäßig gebrauchte(n) Sprache(n) der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache1 | mit der (ersten) Angabe über die im Alltag regelmäßig gebrauchte(n) Sprache(n) der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache2 | mit der (gegebenenfalls) zweiten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache2 | mit der (gegebenenfalls) zweiten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache3 | mit der (gegebenenfalls) dritten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache3 | mit der (gegebenenfalls) dritten Angabe über die im Alltag regelmäßig gebrauchten Sprachen der Schülerin oder des Schülers (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
 | spf | mit der Angabe, ob ein sonderpädagogischer Förderbedarf bescheidmäßig festgestellt ist („f“) bzw. bei noch laufenden Verfahren („v“), sonst „n“ |
 
 | integr-berufsausb | mit der Angabe, ob eine Inanspruchnahme einer Ausbildung gem. § 8b Abs. 1 oder 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, vorliegt, sonst „n“. Angabe „v“ für die „verlängerte Lehre“ und „t“ für die „Teilqualifikation“ |
 
-| plz | mit der Postleitzahl der Heimatadresse der oder des Schulpflichtigen, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes |
+| plz | mit der Postleitzahl der Heimatadresse der oder des Schulpflichtigen, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes |
 
 | ort | mit der Bezeichnung des Ortes der Heimatadresse der oder des Schulpflichtigen |
 
@@ -736,7 +736,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | beginn | mit dem Datum des Beginns der laufenden bzw. – wenn beendet – letzten Ausbildung |
 
-| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei) |
 
 | stand | mit der Information über den gegenwärtigen Stand dieser Ausbildung mit folgenden Ausprägungen: |
 
@@ -786,11 +786,11 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | schuljahr | mit der Angabe des laufenden Schuljahres |
 
-| klasse | wenn vorhanden, mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit ist hier „1ext“ einzugeben. |
+| klasse | wenn vorhanden, mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit ist hier „1ext“ einzugeben. |
 
-| schulstufe | mit der von der oder dem Schulpflichtigen besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+| schulstufe | mit der von der oder dem Schulpflichtigen besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert) |
 
-| sfkz | mit der Schulformkennzahl für die besuchte Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei |
+| sfkz | mit der Schulformkennzahl für die besuchte Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei |
 
 | status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
 
@@ -824,11 +824,11 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | schuljahr | mit der Angabe des abgelaufenen Schuljahres, auf das sich diese Schulerfolgsmeldung bezieht |
 
-| klasse | wenn vorhanden, mit der (schulüblichen) Bezeichnung der zuletzt besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. -semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit ist hier „1ext“ einzugeben. |
+| klasse | wenn vorhanden, mit der (schulüblichen) Bezeichnung der zuletzt besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. -semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit ist hier „1ext“ einzugeben. |
 
-| schulstufe | Mit der von der oder dem Schulpflichtigen in diesem Ausbildungsdurchgang besuchten Schulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+| schulstufe | Mit der von der oder dem Schulpflichtigen in diesem Ausbildungsdurchgang besuchten Schulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert) |
 
-| sfkz | mit der Schulformkennzahl für diese Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei |
+| sfkz | mit der Schulformkennzahl für diese Ausbildung (Lehrplan) gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei |
 
 | status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
 
@@ -858,7 +858,43 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „q“ | für den Fall, dass die Befreiung vom Besuch der Berufsschule ohne Verpflichtung zur Ablegung von Prüfungen erfolgte (§ 23 SchPflG) |
 
-8. Das Element schulpflichtverletzung ist ein Kind-Element von „schulerfolg“, muss für jede Schülerin oder für jeden Schüler, die oder der im abgelaufenen Schuljahr die allgemeine Schulpflicht noch nicht erfüllt bzw. für die oder den Berufsschulpflicht bestanden hatte, einmal vorhanden sein und weist folgende Attribute auf:
+8. Das Element leistungsbeurteilung ist ein Kind-Element von „schulerfolg“, muss pro Person für die Pflichtgegenstände Deutsch, (Angewandte) Mathematik, Englisch, Französisch, Italienisch, Spanisch im abgelaufenen Schuljahr einmal vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| fach | mit der Angabe des Faches (Gegenstands), in folgender Differenzierung: |
+
+| „d“ | für den Pflichtgegenstand Deutsch |
+
+| „e“ | für den Pflichtgegenstand Englisch |
+
+| „f“ | für den Pflichtgegenstand Französisch |
+
+| „s“ | für den Pflichtgegenstand Spanisch |
+
+| „i“ | für den Pflichtgegenstand Italienisch |
+
+| „m“ | für den Pflichtgegenstand (Angewandte) Mathematik |
+
+| beurteilung | mit der Angabe der Beurteilungsstufen gemäß § 14 Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974 (nach allfälligen Wiederholungsprüfungen), mit der Angabe „nicht beurteilt“ bei vorgetäuschten Leistungen gemäß § 18 Abs. 4 SchUG, mit der Angabe „keine Beurteilung“, wenn ein verpflichtender Antritt nicht erfolgt bzw. ein Antritt nicht vorgesehen ist, in folgender Differenzierung: |
+
+| „1“ | Sehr gut |
+
+| „2“ | Gut |
+
+| „3“ | Befriedigend |
+
+| „4“ | Genügend |
+
+| „5“ | Nicht genügend |
+
+| „n“ | Nicht beurteilt |
+
+| „k“ | Keine Beurteilung, wenn ein verpflichtender Antritt nicht erfolgt ist |
+
+| „nv“ | Keine Beurteilung, wenn ein Antritt nicht vorgesehen ist |
+
+9. Das Element schulpflichtverletzung ist ein Kind-Element von „schulerfolg“, muss für jede Schülerin oder für jeden Schüler, die oder der im abgelaufenen Schuljahr die allgemeine Schulpflicht noch nicht erfüllt bzw. für die oder den Berufsschulpflicht bestanden hatte, einmal vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
@@ -868,7 +904,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | strafanz-vorjahr | mit der Anzahl der seitens der Schule erstatteten Strafanzeigen wegen Schulpflichtverletzung im abgelaufenen Schuljahr (bei keiner Erstattung ist hier „0“ anzugeben) |
 
-9. Das Element bildungsverlauf-vor-schulpflicht ist ein Kind-Element von „schulpflichtige“, muss mindestens einmal pro Schülerin oder Schüler der Primarstufe vorhanden sein und weist folgende Attribute auf:
+10. Das Element bildungsverlauf-vor-schulpflicht ist ein Kind-Element von „schulpflichtige“, muss mindestens einmal pro Schülerin oder Schüler der Primarstufe vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
@@ -888,7 +924,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „9“ | Keine Information über den Besuch einer elementarpädagogischen Bildungseinrichtung vorhanden |
 
-10. Das Element elementarbildungsdetails ist ein Kind-Element von „bildungsverlauf-vor-schulpflicht“, muss einmal pro besuchtem Kindergartenjahr in einer elementarpädagogischen Einrichtung (Eingabe „1“ bis “5 im Feld „kindergartenjahre“) vorhanden sein und weist folgende Attribute auf:
+11. Das Element elementarbildungsdetails ist ein Kind-Element von „bildungsverlauf-vor-schulpflicht“, muss einmal pro besuchtem Kindergartenjahr in einer elementarpädagogischen Einrichtung (Eingabe „1“ bis “5 im Feld „kindergartenjahre“) vorhanden sein und weist folgende Attribute auf:
 
 | Attribut | Wert |
 
@@ -909,3 +945,51 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | „k“ | keine besondere Sprachförderung in Deutsch |
 
 | „-“ | Es liegen keine Informationen über den Besuch einer besonderen Sprachförderung vor |
+
+## Teil III
+
+### Daten zur Sommerschule für die Gesamtevidenz
+
+1. Definitionen, Verweise, Begriffsbestimmungen:
+
+1.1 Definition der Schnittstellen zwischen den Datenbasen der Sommerschulen gemäß § 5 Abs. 1 Z 19 BilDokG 2020 und der Gesamtevidenz: Als Schnittstelle für die Datenübermittlung fungiert eine XML-Datei im Zeichensatzformat UTF8, Datumsfelder sind im Format JJJJ-MM-TT abzuspeichern. Die Datei beginnt mit der Zeichenfolge ?xml version=„1.0“ encoding=„UTF-8“?.
+
+Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines der von der Bundesanstalt „Statistik Österreich“ vorgegebenen Formate zu verwenden.
+
+1.2 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchOG“ = Schulorganisationsgesetz, BGBl. Nr. 242/1962, „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „SchPflG“ = Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
+
+2. Das Wurzel-Element bildungsdokumentation muss genau einmal pro Datenübermittlung vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| xmlns | mit dem Wert „bildungsdokumentation_sommerschule“ |
+
+| meldedatum | mit dem Datum dieser Meldung |
+
+| meldeart | mit „n“ für eine Neumeldung zu diesem Meldedurchgang (standard, überschreibt alle allfälligen bisherigen Meldungen dieser Schulkennzahl zu diesem Meldedurchgang) |
+
+| mit „e“ für die Ergänzung zusätzlicher Informationen dieser Schulkennzahl |
+
+| absender | mit der Schulkennzahl des Absenders |
+
+3. Das Element sommerschule ist ein Kind-Element von „bildungsdokumentation“, muss einmal pro Datenmeldung vorhanden sein und weist folgendes Attribut auf:
+
+| Attribut | Wert |
+
+| skz | mit der Kennzahl der Sommerschule, für die diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei) |
+
+4. Das Element schueler ist ein Kind-Element von „sommerschule“, muss für jede Schülerin oder jeden Schüler an der Sommerschule einmal vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| vbPKBF | mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Bildung und Forschung der oder des Schulpflichtigen gemäß § 9 E-GovG (wenn verfügbar) |
+
+| vbPKAS | mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik der Schülerin oder des Schülers gemäß § 9 E-GovG (wenn verfügbar) |
+
+| ersatz | mit der Ersatzkennung für die Schülerin oder den Schüler, wenn die bereichsspezifischen Personenkennzeichen nicht verfügbar sind |
+
+5. Das Element teilnahme ist ein Kind-Element von „schueler“, muss pro Schülerin oder Schüler und Datenmeldung einmal vorhanden sein und weist folgende Attribute auf:
+
+| Attribut | Wert |
+
+| teilnahmeart | Art der Teilnahme an der Sommerschule mit folgenden Ausprägungen: „t“ für die Teilnahme, „b“ für Buddy-Schülerin oder -Schüler |

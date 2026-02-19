@@ -4,15 +4,15 @@
 
 ### Daten hinsichtlich Bildungs- und Erwerbskarrieren
 
-1. Definition der Datenübermittlung von Seiten der Bundesanstalt „Statistik Österreich“ an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung:
+1. Definition der Datenübermittlung von Seiten der Bundesanstalt „Statistik Österreich“ an die Bundesministerin oder den Bundesminister für Bildung:
 
-1. 1. Die Daten werden in zwei Abfragebereichen (Wechsel oder Abbruch einer Ausbildung und Abschluss einer Ausbildung) in dem Datenbanksystem der Bundesanstalt „Statistik Österreich“ (STATcube) dermaßen zur Verfügung gestellt, dass die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung aggregierte Auswertungen vornehmen kann, wobei eine Re-Identifikation von Einzelpersonen auszuschließen ist.
+1.1 Die Daten werden in zwei Abfragebereichen (Wechsel oder Abbruch einer Ausbildung und Abschluss einer Ausbildung) in dem Datenbanksystem der Bundesanstalt „Statistik Österreich“ (STATcube) dermaßen zur Verfügung gestellt, dass die Bundesministerin oder der Bundesminister für Bildung aggregierte Auswertungen vornehmen kann, wobei eine Re-Identifikation von Einzelpersonen auszuschließen ist. Zusätzlich stellt die Bundesanstalt „Statistik Österreich“ der Bundesministerin oder dem Bundesminister für Bildung Indikatoren zu Bildungs- und Erwerbskarrieren auf Ebene der einzelnen Schulstandorte sowie Vergleichswerte auf übergeordneter Ebene zur Verfügung.
 
-1.2. Als Ausgangsereignis wird jeweils ein Verlassen einer Ausbildung definiert. Es gibt drei Ausgangsereignisse: Abschluss einer Ausbildung, Abbruch einer formalen Ausbildung und Wechsel einer Ausbildung.
+1.2 Als Ausgangsereignis wird jeweils ein Verlassen einer Ausbildung definiert. Es gibt drei Ausgangsereignisse: Abschluss einer Ausbildung, Abbruch einer formalen Ausbildung und Wechsel einer Ausbildung.
 
-1.3. Für jede Person ist pro Schuljahr maximal eine laufende Ausbildung bzw. ein Abschluss zugelassen. Weist eine Person, aus welchem Grund auch immer, mehrere Ausbildungen oder Abschlüsse in einem Schuljahr auf, wird auf die höchste Ausbildung oder den höchsten Abschluss, bzw. im Falle von Gleichwertigkeit auf die zeitlich letzte pro Schuljahr reduziert.
+1.3 Für jede Person ist pro Schuljahr maximal eine laufende Ausbildung bzw. ein Abschluss zugelassen. Weist eine Person, aus welchem Grund auch immer, mehrere Ausbildungen oder Abschlüsse in einem Schuljahr auf, wird auf die höchste Ausbildung oder den höchsten Abschluss, bzw. im Falle von Gleichwertigkeit auf die zeitlich letzte pro Schuljahr reduziert.
 
-1.4. Fehlende Werte sind jeweils unter der Angabe „unbekannt“ auszuweisen.
+1.4 Fehlende Werte sind jeweils unter der Angabe „unbekannt“ auszuweisen.
 
 2. Folgende Attribute und Werte sind, insofern zutreffend, für jedes Ausgangsereignis zu melden
 
@@ -22,9 +22,21 @@
 
 | alter | mit der Angabe des Alters zum Zeitpunkt des Ausgangsereignisses. Ist dieses nicht feststellbar (zB bei Wechsel oder Abbruch) so ist jeweils der 15. April heranzuziehen, beginnend mit dem Alter von 6 Jahren und als Aggregat für Personen ab dem Alter von 30 Jahren. |
 
-| erstsprache | mit der Angabe zu der Sprache bzw. den Sprachen, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte, in folgenden Ausprägungen: „d“ für Deutsch, „n“ für eine andere Sprache als Deutsch |
+| erstsprache | mit der oder den Erstsprache(n) der Schülerinnen und Schüler in folgenden Ausprägungen gemäß Anlage 1 Z 4 Merkmale erstsprache1 bis erstsprache3. |
 
-| alltagssprache | mit der Angabe der im Alltag regelmäßig gebrauchte(n) Sprache(n), in folgenden Ausprägungen: „d“ für Deutsch, „n“ für eine andere Sprache als Deutsch |
+| „1“ | Angabe ausschließlich Deutsch |
+
+| „2“ | Angabe Deutsch sowie eine oder mehrere andere Sprache(n) |
+
+| „3“ | Angabe kein Deutsch |
+
+| alltagssprache | mit der oder den im Alltag gebrauchten Sprache(n) der Schülerinnen und Schüler in folgenden Ausprägungen gemäß Anlage 1 Z 4 Merkmale alltagssprache1 bis alltagssprache3. |
+
+| „1“ | Angabe ausschließlich Deutsch |
+
+| „2“ | Angabe Deutsch sowie eine oder mehrere andere Sprache(n) |
+
+| „3“ | Angabe kein Deutsch |
 
 | bl | mit der Bezeichnung für das Bundesland der Ausbildungsstätte, in folgenden Ausprägungen: |
 
@@ -46,7 +58,7 @@
 
 | Wien |
 
-| br | mit der Angabe der Bildungsregion nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Bildungsregionen |
+| br | mit der Angabe der Bildungsregion nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Bildungsregionen |
 
 | urb | mit der Angabe des Urbanisierungsgrads des Schulstandorts in folgenden Ausprägungen „dicht besiedelt“, „mittel besiedelt“ und „dünn besiedelt“ |
 
@@ -66,17 +78,17 @@
 
 | s050000 | Polytechnische Schule |
 
-| s060000 | Neue Mittelschule – Schulversuch |
+| s060000 | Mittelschule – Schulversuch |
 
-| s070000 | Unterstufe an einer allgemein bildenden höhere Schule |
+| s070000 | Unterstufe an einer allgemeinbildenden höheren Schule |
 
-| s080000 | Neue Mittelschule an einer allgemein bildenden höhere Schule |
+| s080000 | Mittelschule an einer allgemeinbildenden höheren Schule |
 
-| s090100 | Oberstufe an einer allgemein bildenden höhere Schule |
+| s090100 | Oberstufe an einer allgemeinbildenden höheren Schule |
 
 | s090200 | Oberstufenrealgymnasium |
 
-| s090300 | Allgemein bildenden höhere Schule für Berufstätige |
+| s090300 | Allgemeinbildende höhere Schule für Berufstätige |
 
 | s090400 | Aufbau- und Aufbaurealgymnasium |
 
@@ -90,7 +102,7 @@
 
 | s110004 | Berufsschule im Bereich Naturwissenschaften, Mathematik und Statistik |
 
-| s110005 | Berufsschulen im Bereich Informatik und Kommunikationstechnologie |
+| s110005 | Berufsschule im Bereich Informatik und Kommunikationstechnologie |
 
 | s110006 | Berufsschule im Bereich Ingenieurwesen, verarbeitendes Gewerbe und Baugewerbe |
 
@@ -124,6 +136,8 @@
 
 | s120502 | 1-2-jährige land- und forstwirtschaftliche mittlere Schule |
 
+| s120601 | Mittlere Schule für pädagogische Assistenzberufe |
+
 | s130001 | Sonstige technische und gewerbliche (Statut)Schule |
 
 | s130002 | Sonstige kaufmännische (Statut)Schule |
@@ -132,13 +146,15 @@
 
 | s130004 | Sonstige sozialberufliche (Statut)Schule |
 
+| s130005 | Sonstige berufsbildende (Statut)Schulen (pädagogische Assistenzberufe) |
+
 | s140101 | Technische und gewerbliche höhere Schule – Normalform |
 
 | s140102 | Technische und gewerbliche höhere Schule für Berufstätige |
 
-| s140103 | Technische und gewerbliche höhere Schule – Kollegs |
+| s140103 | Technische und gewerbliche höhere Schule – Kolleg |
 
-| s140104 | Technische und gewerbliche höhere Schule – Aufbaulehrgänge |
+| s140104 | Technische und gewerbliche höhere Schule – Aufbaulehrgang |
 
 | s140105 | Technische und gewerbliche höhere Schule – sonstige Lehrgänge |
 
@@ -146,25 +162,27 @@
 
 | s140202 | Kaufmännische höhere Schule für Berufstätige |
 
-| s140203 | Kaufmännische höhere Schule – Kollegs |
+| s140203 | Kaufmännische höhere Schule – Kolleg |
 
-| s140204 | Kaufmännische höhere Schule – Aufbaulehrgänge |
+| s140204 | Kaufmännische höhere Schule – Aufbaulehrgang |
 
 | s140205 | Kaufmännische höhere Schule – sonstige Lehrgänge |
 
 | s140301 | Wirtschaftsberufliche höhere Schule – Normalform |
 
-| s140303 | Wirtschaftsberufliche höhere Schule – Kollegs |
+| s140303 | Wirtschaftsberufliche höhere Schule – Kolleg |
 
-| s140304 | Wirtschaftsberufliche höhere Schule – Aufbaulehrgänge |
+| s140304 | Wirtschaftsberufliche höhere Schule – Aufbaulehrgang |
 
 | s140305 | Wirtschaftsberufliche höhere Schule – sonstige Lehrgänge |
 
-| s140401 | Land- und forstwirtschaftliche. höhere Schule – Normalform |
+| s140401 | Land- und forstwirtschaftliche höhere Schule – Normalform |
 
-| s140404 | Land- und forstwirtschaftliche höhere Schule – Aufbaulehrgänge |
+| s140404 | Land- und forstwirtschaftliche höhere Schule – Aufbaulehrgang |
 
 | s140405 | Land- und forstwirtschaftliche höhere Schule – sonstige Lehrgänge |
+
+| s140501 | Sozialberufliche höhere Schule – Normalform |
 
 | s150000 | Akademie für Sozialarbeit |
 
@@ -172,13 +190,13 @@
 
 | s170101 | Bildungsanstalt für Elementarpädagogik – Normalform |
 
+| s170103 | Bildungsanstalt für Elementarpädagogik – Kolleg |
+
+| s170104 | Bildungsanstalt für Elementarpädagogik – Aufbaulehrgang |
+
 | s170201 | Bildungsanstalt für Sozialpädagogik – Normalform |
 
-| s170103 | Bildungsanstalt für Elementarpädagogik – Kollegs |
-
-| s170203 | Bildungsanstalt für Sozialpädagogik – Kollegs |
-
-| s170104 | Bildungsanstalt für Elementarpädagogik – Aufbaulehrgänge |
+| s170203 | Bildungsanstalt für Sozialpädagogik – Kolleg |
 
 | s170305 | Lehrerbildende höhere Schule – sonstige Lehrgänge |
 
@@ -194,7 +212,7 @@
 
 | s220000 | Berufsreifeprüfung |
 
-| s230100 | Vorbereitungslehrgänge |
+| s230100 | Vorbereitungslehrgang |
 
 | s230200 | Übergangsstufen |
 
@@ -216,7 +234,7 @@
 
 | l301000 | Lehrabschluss im Bereich Dienstleistungen |
 
-| l309900 | Lehrabschluss, wobei das Berufsfeld nicht angegeben is |
+| l309900 | Lehrabschluss, wobei das Berufsfeld nicht angegeben ist |
 
 | l310200 | Meisterabschluss im Bereich Geisteswissenschaften und Künste |
 
@@ -304,27 +322,27 @@
 
 | h509900 | Pädagogische Hochschule, wobei die Studienrichtung nicht angegeben ist |
 
-| p500100 | Privatuniversität, Studienrichtungen im Bereich Pädagogik |
+| p500100 | Privathochschule, Studienrichtungen im Bereich Pädagogik |
 
-| p500200 | Privatuniversität, Studienrichtungen in den Bereichen Geisteswissenschaften und Künste |
+| p500200 | Privathochschule, Studienrichtungen in den Bereichen Geisteswissenschaften und Künste |
 
-| p500300 | Privatuniversität, Studienrichtungen in den Bereichen Sozialwissenschaften, Journalismus und Informationswesen |
+| p500300 | Privathochschule, Studienrichtungen in den Bereichen Sozialwissenschaften, Journalismus und Informationswesen |
 
-| p500400 | Privatuniversität, Studienrichtungen in den Bereichen Wirtschaft, Verwaltung und Recht |
+| p500400 | Privathochschule, Studienrichtungen in den Bereichen Wirtschaft, Verwaltung und Recht |
 
-| p500500 | Privatuniversität, Studienrichtungen in den Bereichen Naturwissenschaften, Mathematik und Statistik |
+| p500500 | Privathochschule, Studienrichtungen in den Bereichen Naturwissenschaften, Mathematik und Statistik |
 
-| p500600 | Privatuniversität, Studienrichtungen in den Bereichen Informatik und Kommunikationstechnologie |
+| p500600 | Privathochschule, Studienrichtungen in den Bereichen Informatik und Kommunikationstechnologie |
 
-| p500700 | Privatuniversität, Studienrichtungen in den Bereichen Ingenieurwesen, verarbeitendes Gewerbe und Baugewerbe |
+| p500700 | Privathochschule, Studienrichtungen in den Bereichen Ingenieurwesen, verarbeitendes Gewerbe und Baugewerbe |
 
-| p500800 | Privatuniversität, Studienrichtungen in den Bereichen Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin |
+| p500800 | Privathochschule, Studienrichtungen in den Bereichen Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin |
 
-| p500900 | Privatuniversität, Studienrichtungen in den Bereichen Gesundheit und Sozialwesen |
+| p500900 | Privathochschule, Studienrichtungen in den Bereichen Gesundheit und Sozialwesen |
 
-| p501000 | Privatuniversität, Studienrichtungen in den Bereichen Dienstleistungen |
+| p501000 | Privathochschule, Studienrichtungen in den Bereichen Dienstleistungen |
 
-| p509900 | Privatuniversität, wobei die Studienrichtung nicht angegeben ist |
+| p509900 | Privathochschule, wobei die Studienrichtung nicht angegeben ist |
 
 | r900000 | Studienberechtigungsprüfung |
 
@@ -460,7 +478,7 @@
 
 | K64 | Erbringung von Finanzdienstleistungen |
 
-| K65 | Versicherungen, Rückversicherungen und Pensionskassen (ohne Sozial-versicherung) |
+| K65 | Versicherungen, Rückversicherungen und Pensionskassen (ohne Sozialversicherung) |
 
 | K66 | Mit Finanz- und Versicherungsdienstleistungen verbundene Tätigkeiten |
 
@@ -468,7 +486,7 @@
 
 | M69 | Rechts- und Steuerberatung, Wirtschaftsprüfung |
 
-| M70 | Verwaltung und Führung von Unternehmen und Betrieben; Unternehmens-beratung |
+| M70 | Verwaltung und Führung von Unternehmen und Betrieben; Unternehmensberatung |
 
 | M71 | Architektur- und Ingenieurbüros; technische, physikalische und chemische Untersuchung |
 
@@ -520,7 +538,7 @@
 
 | U99 | Exterritoriale Organisationen und Körperschaften |
 
-| ausmass | mit der Angabe des Ausmaßes der Erwerbstätigkeit, falls zutreffend. Angabe jeweils ein, zwei und drei Jahre nach dem Auftreten des Ausgangsereignisses sowie für die erste Erwerbstätigkeit unabhängig vom Auftreten des Ausgangsereignisses, in den Ausprägungen „Vollzeit“ und Teilzeit“ |
+| ausmass | mit der Angabe des Ausmaßes der Erwerbstätigkeit, falls zutreffend. Angabe jeweils ein, zwei und drei Jahre nach dem Auftreten des Ausgangsereignisses sowie für die erste Erwerbstätigkeit unabhängig vom Auftreten des Ausgangsereignisses, in den Ausprägungen „Vollzeit“, „Teilzeit“, „unbekannt“ und „nicht anwendbar“ |
 
 | bl | mit der Bezeichnung für das Bundesland der Arbeitsstätte, in dem einer Erwerbstätigkeit nachgegangen wird, falls zutreffend, in folgenden Ausprägungen: |
 
@@ -558,8 +576,6 @@
 
 | € 1 600 bis unter € 1 800 |
 
-| € 1 800 bis unter € 2 400 |
-
 | € 1 800 bis unter € 2 000 |
 
 | € 2 000 bis unter € 2 200 |
@@ -570,11 +586,17 @@
 
 | € 2 700 bis unter € 3 000 |
 
-| € 3 000 und mehr |
+| € 3 000 bis unter € 3 500 |
+
+| € 3 500 bis unter € 4 000 |
+
+| € 4 000 bis unter € 5 000 |
+
+| € 5 000 und mehr |
 
 | dauer_bis | mit der kategorisierten Angabe der Dauer in Tagen vom Ausgangsereignis bis zur ersten Erwerbstätigkeit, jeweils unbereinigt und bereinigt um Zeiten des Grundwehr- oder Zivildienstes, in folgenden Ausprägungen: |
 
-| Beginn vor dem Wechsel/Abbruch |
+| Beginn vor dem Wechsel, Abbruch oder Abschluss |
 
 | 0 bis 28 Tage |
 
@@ -624,7 +646,7 @@
 
 | 691 bis 712 Tage |
 
-| Mehr als 712 Tage |
+| mehr als 712 Tage |
 
 | dauer_erws | mit der kategorisierten Angabe der Dauer der ersten Erwerbstätigkeit, in folgenden Ausprägungen: |
 
@@ -678,7 +700,7 @@
 
 | 731 bis 910 Tage |
 
-| 911 bis 1090 Tage |
+| 911 bis 1 090 Tage |
 
 | 1 091 bis 1 270 Tage |
 
@@ -692,4 +714,12 @@
 
 | folgeausb_abbruch | mit der Angabe, ob die Folgeausbildung nach einem Abschluss abgebrochen wurde mit den Ausprägungen „kein Abbruch“ und „Abbruch“ |
 
-| folgeausb_wechsel | mit der Angabe der Anzahl an Wechsel der Folgeausbildung mit den Ausprägungen „0“ für keinen Wechsel und „1“, „2“, „3“, „4“, „5“ und „6“ für die Anzahl erfolgter Wechsel |
+| folgeausb_wechsel | mit der Angabe der numerischen Anzahl an Wechsel der Folgeausbildung oder mit der Ausprägung „0“, wenn kein Wechsel erfolgte |
+
+| next_absl | Auf den Abschluss, Wechsel oder Abbruch folgender Abschluss. |
+
+| next_absl_3J | Auf den Abschluss, Wechsel oder Abbruch folgender Abschluss in einem Betrachtungszeitraum von 3 Schuljahren. |
+
+| next_absl_7J | Auf den Abschluss, Wechsel oder Abbruch folgender Abschluss in einem Betrachtungszeitraum von 7 Schuljahren. |
+
+| next_absl_10J | Auf den Abschluss, Wechsel oder Abbruch folgender Abschluss in einem Betrachtungszeitraum von 10 Schuljahren. |

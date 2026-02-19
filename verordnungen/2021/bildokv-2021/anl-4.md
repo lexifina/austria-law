@@ -8,9 +8,9 @@
 
 1. Definitionen, Verweise, Begriffsbestimmungen:
 
-1.1 Definition der Schnittstellen zwischen den Evidenzen gemäß § 5 BilDokG 2020 (lokalen Schulverwaltungsprogrammen) und der Datenbasis der abschließenden Prüfungen der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung: Als Schnittstelle für die Datenübermittlung fungiert eine XML-Datei im Zeichensatzformat UTF8, Datumsfelder sind im Format JJJJ-MM-TT abzuspeichern. Die Datei beginnt mit der Zeichenfolge ?xml version=„1.0“ encoding=„UTF-8“?.
+1.1 Definition der Schnittstellen zwischen den Evidenzen gemäß § 5 BilDokG 2020 (lokalen Schulverwaltungsprogrammen) und der Datenbasis der abschließenden Prüfungen der Bundesministerin oder des Bundesministers für Bildung: Als Schnittstelle für die Datenübermittlung fungiert eine XML-Datei im Zeichensatzformat UTF8, Datumsfelder sind im Format JJJJ-MM-TT abzuspeichern. Die Datei beginnt mit der Zeichenfolge ?xml version=„1.0“ encoding=„UTF-8“?.
 
-Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung vorgegebenen Formate zu verwenden.
+Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines der von der Bundesministerin oder dem Bundesminister für Bildung vorgegebenen Formate zu verwenden.
 
 1.2 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchOG“ = Schulorganisationsgesetz, BGBl. Nr. 242/1962, „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „BRPG“ = Berufsreifeprüfungsgesetz, BGBl. I Nr. 68/1997, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
 
@@ -42,7 +42,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | Attribut | Wert |
 
-| skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt bzw. mit der Erwachsenenbildungsinstitutskennzahl des Erwachsenenbildungsinstituts, für das diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei und dem Verzeichnis der Erwachsenenbildungsinstitute) |
+| skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt bzw. mit der Erwachsenenbildungsinstitutskennzahl des Erwachsenenbildungsinstituts, für das diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei und dem Verzeichnis der Erwachsenenbildungsinstitute) |
 
 4. Das Element leermeldung ist ein Kind-Element von „bildungseinrichtung“, muss im Falle einer Leermeldung gemäß § 12 Abs. 2 einmal pro Datenmeldung vorhanden sein und weist folgendes Attribut auf:
 
@@ -78,7 +78,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | Attribut | Wert |
 
-| schulform | mit der Schulformkennzahl der Ausbildung, in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+| schulform | mit der Schulformkennzahl der Ausbildung, in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei) |
 
 | extern | mit der Angabe, ob es sich bei der Prüfungskandidatin oder dem Prüfungskandidaten um eine Externistin oder einen Externisten „e“ oder keine Externistin oder keinen Externisten „s“ handelt. |
 
@@ -96,7 +96,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | schuljahr | mit der Angabe des Schuljahres der Abschlussklasse bzw. des Abschlussjahrganges. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier 1000/01 als Proxy einzugeben |
 
-| klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier „1ext“ einzugeben. |
+| klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier „1ext“ einzugeben. |
 
 7. Das Element klausur ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine standardisierte Klausurarbeit abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
 
@@ -104,7 +104,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | pruefungstag | „JJJJ-MM-TT“ | mit der Angabe des Datums der Prüfung des Prüfungsgebiets, für die Meldung in der Erhebungsphase 2 ist im Fall des Antritts zu einer Kompensationsprüfung der Tag der schriftlichen Klausur einzutragen. |
 
-| pruefungsgebiet | mit der Angabe des Prüfungsgebiets gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Prüfungsgebietsliste |
+| pruefungsgebiet | mit der Angabe des Prüfungsgebiets gemäß der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Prüfungsgebietsliste |
 
 | antritt | Mit der Angabe des Antritts im gegenständlichen Prüfungsgebiet |
 
@@ -126,11 +126,13 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „4“ | Genügend |
 
-| „5s“ | Nicht genügend mit Erreichen des Schwellenwerts |
-
-| „5n“ | Nicht genügend ohne Erreichen des Schwellenwerts |
-
 | „n“ | nicht beurteilt |
+
+| schwellenwert | mit der Angabe, ob bei einer Beurteilung mit „Nicht genügend“ der Schwellenwert erreicht wurde in folgender Differenzierung: |
+
+| „0“ | keine Erreichung des Schwellenwerts |
+
+| „1“ | Erreichung des Schwellenwerts |
 
 | komp_beurteilung | mit der Angabe der Beurteilungsstufe bzw. Information bezüglich Kompensationsprüfung, in folgender Differenzierung: |
 
@@ -240,7 +242,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | Attribut | Wert |
 
-| skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt bzw. mit der Erwachsenenbildungsinstitutskennzahl des Erwachsenenbildungsinstituts, für das diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei und dem Verzeichnis der Erwachsenenbildungsinstitute) |
+| skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt bzw. mit der Erwachsenenbildungsinstitutskennzahl des Erwachsenenbildungsinstituts, für das diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten österreichischen Schulendatei und dem Verzeichnis der Erwachsenenbildungsinstitute) |
 
 4. Das Element leermeldung ist ein Kind-Element von „bildungseinrichtung“, muss im Falle einer Leermeldung gemäß § 13 Abs. 2 einmal pro Datenmeldung vorhanden sein und weist folgendes Attribut auf:
 
@@ -276,21 +278,21 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „k“ | für den Fall, dass von jeglicher Geschlechtsangabe abgesehen wurde |
 
-| staat | mit der Staatsangehörigkeit (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes) |
+| staat | mit der Staatsangehörigkeit (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes) |
 
-| erstsprache1 | mit der (ersten) Angabe zu der Sprache bzw. den Sprachen, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprache(n)“), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache1 | mit der (ersten) Angabe zu der Sprache bzw. den Sprachen, in der bzw. denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprache(n)“), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| erstsprache2 | mit der (gegebenenfalls) zweiten Angabe zu den Sprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache2 | mit der (gegebenenfalls) zweiten Angabe zu den Sprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| erstsprache3 | mit der (gegebenenfalls) dritten Angabe zu den Sprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| erstsprache3 | mit der (gegebenenfalls) dritten Angabe zu den Sprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahrs erfolgte („Erstsprachen“), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache1 | mit der (ersten) Angabe über die im Alltag regelmäßig gebrauchte(n) Sprache(n), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache1 | mit der (ersten) Angabe über die im Alltag regelmäßig gebrauchte(n) Sprache(n), (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache2 | mit der (gegebenenfalls) zweiten Angabe über die im Alltag regelmäßig gebrauchten Sprachen (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache2 | mit der (gegebenenfalls) zweiten Angabe über die im Alltag regelmäßig gebrauchten Sprachen (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| alltagsprache3 | mit der (gegebenenfalls) dritten Angabe über die im Alltag regelmäßig gebrauchten Sprachen (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
+| alltagsprache3 | mit der (gegebenenfalls) dritten Angabe über die im Alltag regelmäßig gebrauchten Sprachen (nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Sprachencodes) |
 
-| plz | mit der Postleitzahl der Heimatadresse, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes |
+| plz | mit der Postleitzahl der Heimatadresse, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes |
 
 | ort | mit der Bezeichnung des Ortes der Heimatadresse |
 
@@ -302,7 +304,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | Attribut | Wert |
 
-| schulform | mit der Schulformkennzahl der Ausbildung, in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+| schulform | mit der Schulformkennzahl der Ausbildung, in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei) |
 
 | extern | mit der Angabe, ob es sich bei der Prüfungskandidatin oder dem Prüfungskandidaten um eine Externistin oder einen Externisten „e“ oder keine Externistin oder keinen Externisten „s“ handelt. |
 
@@ -324,7 +326,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | schuljahr | mit der Angabe des Schuljahres der Abschlussklasse bzw. des Abschlussjahrganges |
 
-| klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. |
+| klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. |
 
 | bilingual | mit der Information, ob fremdsprachiger bzw. zweisprachiger Unterricht (Lebende Fremdsprache als Unterrichtssprache) besucht wurde (§ 16 Abs. 3 SchUG), in folgenden Ausprägungen: |
 
@@ -334,7 +336,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „t“ | für teilweise fremd- bzw. zweisprachigen Unterricht |
 
-| bilingualsprache | mit der Angabe der Unterrichtssprache, wenn der Wert des Attributs „bilingual“ gleich „d“ oder „t“ ist gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Fremdsprachenverzeichnis; ansonsten bleibt dieses Attribut leer. |
+| bilingualsprache | mit der Angabe der Unterrichtssprache, wenn der Wert des Attributs „bilingual“ gleich „d“ oder „t“ ist gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Fremdsprachenverzeichnis; ansonsten bleibt dieses Attribut leer. |
 
 8. Das Element klausur ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abzulegen hat, einmal vorhanden sein und weist folgende Attribute auf:
 
@@ -342,15 +344,17 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | pruefungstag | „JJJJ-MM-TT“ | mit der Angabe des Datums der Prüfung des Prüfungsgebiets, ist im Fall des Antritts zu einer Kompensationsprüfung ist der Tag der schriftlichen Klausur einzutragen. |
 
-| pruefungsgebiet_e1 | mit der Ebene 1 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e1 | mit der Ebene 1 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten Liste der Prüfungsgebiete |
 
-| pruefungsgebiet_e2 | mit der Ebene 2 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e2 | mit der Ebene 2 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten Liste der Prüfungsgebiete |
 
-| pruefungsgebiet_e3 | mit der Ebene 3 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e3 | mit der Ebene 3 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten Liste der Prüfungsgebiete |
 
-| pruefungsgebiet_e4 | mit der Ebene 4 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e4 | mit der Ebene 4 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung zur Verfügung gestellten Liste der Prüfungsgebiete |
 
 | langbezeichnung | mit der Langbezeichnung, ggf. inkl. Angabe der betreffenden Fremdsprache bzw. des (schulautonomen) Prüfungsgebietes |
+
+| kurzbezeichnung | mit der Kurzbezeichnung, ggf. inkl. Angabe der betreffenden Fremdsprache bzw. des (schulautonomen) Prüfungsgebietes |
 
 | standardisiert | mit der Angabe, ob es sich um eine standardisierte Klausurarbeit handelt, mit den Ausprägungen |
 
@@ -404,11 +408,13 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | „4“ | Genügend |
 
-| „5s“ | Nicht genügend mit Erreichen des Schwellenwerts |
-
-| „5n“ | Nicht genügend ohne Erreichen des Schwellenwerts |
-
 | „n“ | nicht beurteilt |
+
+| schwellenwert | mit der Angabe, ob bei einer Beurteilung mit „Nicht genügend“ der Schwellenwert erreicht wurde in folgender Differenzierung: |
+
+| „0“ | keine Erreichung des Schwellenwerts |
+
+| „1“ | Erreichung des Schwellenwerts |
 
 | komp_beurteilung | mit der Angabe der Beurteilungsstufe bzw. Information bezüglich Kompensationsprüfung, in folgender Differenzierung: |
 
@@ -478,17 +484,19 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 
 | pruefungsart | Mit der Angabe der Prüfungsart zu der die Meldung erfolgt |
 
-| „vwa“ | vorwissenschaftliche Arbeit |
+| „aba“ | abschließende Arbeit |
 
 | „dpa“ | Diplomarbeit |
+
+| „vwa“ | vorwissenschaftliche Arbeit (auslaufend) |
 
 | „mue“ | Mündliche Prüfung |
 
 | „pra“ | Projektarbeit im Rahmen der BRP |
 
-| „vor“ | Vorprüfung |
+| „vp“ | Vorprüfung |
 
-| „zus | Zusatzprüfung |
+| „zp“ | Zusatzprüfung |
 
 | „vor“ | vorgezogene Teilprüfung |
 

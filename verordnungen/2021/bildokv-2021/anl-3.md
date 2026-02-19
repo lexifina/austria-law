@@ -1,6 +1,6 @@
 ### Anlage 3
 
-### zu § 10 und § 11
+### zu § 10a
 
 ## Teil I
 
@@ -64,7 +64,7 @@
 
 | „k“ | für den Fall, dass von jeglicher Geschlechtsangabe abgesehen wurde |
 
-| plz | mit der Postleitzahl der Heimatadresse der Schülerin oder des Schülers, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes |
+| plz | mit der Postleitzahl der Heimatadresse der Schülerin oder des Schülers, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes |
 
 | ort | mit der Bezeichnung des Ortes der Heimatadresse der Schülerin oder des Schülers |
 
@@ -76,7 +76,7 @@
 
 1.1 Definition der Schnittstellen zwischen den lokalen Schulverwaltungsprogrammen und der BRZ: Als Schnittstelle für die Datenübermittlung fungiert eine XML-Datei im Zeichensatzformat UTF-8, Datumsfelder sind im Format JJJJ-MM-TT abzuspeichern. Die Datei beginnt mit der Zeichenfolge ?xml version=“1.0” encoding=“UTF-8”?.
 
-1.2. Falls die Datenübermittlung in technischer Hinsicht nicht nach Maßgabe dieser Anlage erfolgen kann, so sind für die Datenmeldung die von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung vorgegebenen Formate zu verwenden.
+1.2. Falls die Datenübermittlung in technischer Hinsicht nicht nach Maßgabe dieser Anlage erfolgen kann, so sind für die Datenmeldung die von der Bundesministerin oder dem Bundesminister für Bildung vorgegebenen Formate zu verwenden.
 
 1.3 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchOG“ = Schulorganisationsgesetz, BGBl. Nr. 242/1962, „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „SchUG-BKV“ = Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge, BGBl. I Nr. 33/1997, SchPflG“ = Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
 
@@ -134,7 +134,7 @@
 
 | „k“ | für den Fall, dass von jeglicher Geschlechtsangabe abgesehen wurde |
 
-| plz | mit der Postleitzahl der Heimatadresse der Schülerin oder des Schülers, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Verzeichnisses der Staatencodes. |
+| plz | mit der Postleitzahl der Heimatadresse der Schülerin oder des Schülers, bei einer Auslandsadresse Eintrag des Postleitzahlen-Ersatzcodes nach Maßgabe des von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Verzeichnisses der Staatencodes. |
 
 | ort | mit der Bezeichnung des Ortes der Heimatadresse der Schülerin oder des Schülers |
 
@@ -162,7 +162,7 @@
 
 | schulpflichtjahr | mit der Angabe des Jahres der (neunjährigen) allgemeinen Schulpflicht in dem sich der Schüler im genannten Schuljahr befunden hat („0“ für einen Schulbesuch vor der Schulpflicht, „1“ bis „9“ für das jeweilige Jahr innerhalb der allgemeinen Schulpflicht und „10“ ff. für Ausbildungsjahre nach der allgemeinen Schulpflicht) |
 
-| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei) |
 
 | stand | mit der Information über den gegenwärtigen Stand dieser Ausbildung mit folgenden Ausprägungen: |
 
@@ -230,7 +230,7 @@
 
 | Attribut | Wert |
 
-| schulstufe | mit der Angabe der von der Schülerin oder dem Schüler zuletzt besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
+| schulstufe | mit der Angabe der von der Schülerin oder dem Schüler zuletzt besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei definiert) |
 
 | status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
 
@@ -270,7 +270,7 @@
 
 | schuljahr | mit der Angabe des Schuljahres auf das sich die folgende Beurteilung bezieht |
 
-| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
+| schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung zur Verfügung gestellten Schulformendatei) |
 
 | gegenstandsart | mit der Angabe zur Art des Gegenstandes, in folgender Differenzierung: |
 
