@@ -8,7 +8,7 @@
 
 In dieser Liste sind die Kategorien der Tätigkeiten im Sinne des § 1 angeführt. Zu der jeweiligen Tätigkeit gehört in jedem Fall auch die Reinigung der hierfür eingesetzten Geräte und Maschinen, soweit nicht anderes bestimmt ist.
 
-Beschichten ist jede Tätigkeit, bei der durch einfachen oder mehrfachen Auftrag eine oder mehrere Schichten eines Beschichtungsstoffes auf eine Oberfläche aufgebracht werden. Hiezu zählt nicht die Beschichtung von Trägerstoffen mit Metallen durch elektrophoretische und chemische Verfahren.
+Beschichten ist jede Tätigkeit, bei der durch einfachen oder mehrfachen Auftrag eine oder mehrere Schichten eines Beschichtungsstoffes auf eine Oberfläche aufgebracht werden. Hiezu zählt nicht die Beschichtung von Trägerstoffen mit Metallen durch elektrophoretische und chemische Verfahren. Wird im Zuge der Beschichtungstätigkeit derselbe Artikel in einer beliebigen Technik auch bedruckt, so gilt das Bedrucken als Teil der Beschichtungstätigkeit.
 
 ### Spezieller Teil
 
