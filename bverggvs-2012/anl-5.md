@@ -12,7 +12,7 @@
 
 - – für Deutschland das „Handelsregister“ und die „Handwerksrolle“;
 
-- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
+- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ – MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
 
 - – für Spanien das „Registro oficial de Empresas Clasificadas del Ministerio de Hacienda“;
 
@@ -37,8 +37,6 @@
 - – für Finnland das „Kaupparekisteri“ – „Handelsregistret“;
 
 - – für Schweden das „aktiebolags-, handels- eller föreningsregistren“;
-
-- – im Fall des Vereinigten Königreichs kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder über die von ihm abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firmenbezeichnung ausübt;
 
 - – für die Tschechische Republik das „obchodní rejstřík“;
 
@@ -106,8 +104,6 @@ _________________
 
 - – für Schweden das „aktiebolags-, handels- eller föreningsregistren“;
 
-- – im Fall des Vereinigten Königreichs kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ vorzulegen, aus der hervorgeht, dass die Lieferfirma „incorporated“ oder „registered“ ist, oder anderenfalls eine Bescheinigung über die von dem Betreffenden abgegebene eidesstattliche Erklärung, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
-
 - – für Island die „Firmaskrá“;
 
 - – für Liechtenstein das „Gewerberegister“;
@@ -169,8 +165,6 @@ _________________
 - – für Finnland das „Kaupparekisteri“ – „Handelsregistret“;
 
 - – für Schweden das „aktiebolags-, handels- eller föreningsregistren“;
-
-- – im Fall des Vereinigten Königreichs kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder über die von dem Betreffenden abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 
 - – für Island die „Firmaskrá“ und die „Hlutafélagaskrá“;
 
