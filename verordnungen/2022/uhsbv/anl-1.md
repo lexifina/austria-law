@@ -28,7 +28,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 
 | 3 | Angaben zu Niveau und Dauer der Qualifikation |
 
-| 3.1 | Niveau der Qualifikation |
+| 3.1 | Niveau (Stufe) der Qualifikation |
 
 | 3.2 | Gesetzliche Dauer des Studiums (Regelstudiendauer) in ECTS-Anrechnungspunkten und/oder Jahren (Semestern) |
 
@@ -44,7 +44,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 
 | 4.4 | Notensystem und, wenn verfügbar, ECTS-Einstufungstabelle | Einzelnoten: – „sehr gut“ (1) – „gut“ (2) – „befriedigend“ (3) – „genügend“ (4) – „nicht genügend“ (5) Positive Leistung, wo keine genaue Differenzierung erfolgt: – „mit Erfolg teilgenommen“ Negative Leistung, wo keine genaue Differenzierung erfolgt: – „ohne Erfolg teilgenommen“ |
 
-| 4.5 | Gesamtbeurteilung der Qualifikation (in der Originalsprache) | „Mit Auszeichnung/gutem Erfolg bestanden“ bzw. „Bestanden“ auf der Basis der Gesamtnote bzw. „nicht zutreffend“ |
+| 4.5 | Gesamtnote | Ziffernmäßig errechnete Gesamtnote (nach ECTS-Anrechnungspunkten gewichtet und auf zwei Kommastellen gerundet, wobei aufzurunden ist, wenn die Tausendstelstelle mindestens den Wert 5 hat) bzw. „nicht zutreffend“ |
 
 | 5 | Angaben zur Berechtigung der Qualifikation |
 
@@ -64,7 +64,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 
 | 8 | Angaben zum nationalen Hochschulsystem |
 
-| Aktuelle Informationen zum österreichischen Hochschulsystem sind auf folgenden Internetseiten abrufbar: – Bildungssystem.at [https://www.bildungssystem.at/hochschule] – Eurydice (Europäisches Bildungsinformationsnetz) [https://eacea.ec.europa.eu/national-policies/eurydice/content/higher-education-1_en] |
+| Aktuelle Informationen zum österreichischen Hochschulsystem sind auf der Internetseite von Eurydice (Europäisches Bildungsinformationsnetz) sowie auf folgender nationaler Internetseite abrufbar: Bildungssystem.at [https://www.bildungssystem.at/hochschule] |
 
 | Amtssignatur |
 
@@ -112,7 +112,7 @@ This Diploma Supplement follows the model developed by the European Commission, 
 
 | 4.4 | Grading system and, if available, grade distribution table | Single grades: – „excellent“ (1) – „good“ (2) – „satisfactory“ (3) – „sufficient“ (4) – „insufficient“ (5) Positive achievement when a strict differentiation does not take place: – „successfully completed“ Negative achievement when a strict differentiation does not take place: – „unsuccessfully completed“ |
 
-| 4.5 | Overall classification of the qualification (in original language) | „Mit Auszeichnung/gutem Erfolg bestanden“ or, respectively, „Bestanden“, based on the overall grade, or, respectively, „not applicable“ |
+| 4.5 | Overall classification of the qualification (in original language) | Numerical overall grade (Gesamtnote) (weighted according to ECTS credits and rounded to two decimal places, whereby rounding up is required if the third decimal digit is at least 5), or, respectively, „not applicable“ |
 
 | 5 | Information on the function of the qualification |
 
@@ -132,6 +132,6 @@ This Diploma Supplement follows the model developed by the European Commission, 
 
 | 8 | Information on the national higher education system |
 
-| Up-to-date information on the Austrian higher education system is available on the following websites: – Bildungssystem.at [https://www.bildungssystem.at/en/tertiary-education] – Eurydice (European education information network) [https://eacea.ec.europa.eu/national-policies/eurydice/content/higher-education-1_en] |
+| Up-to-date information on the Austrian higher education system is available on the Eurydice website (European education information network) and on the following national website: Bildungssystem.at [https://www.bildungssystem.at/en/tertiary-education] |
 
 | Amtssignatur |
