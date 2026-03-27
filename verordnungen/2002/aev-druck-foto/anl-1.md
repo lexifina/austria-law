@@ -1,4 +1,4 @@
-### Anhang A
+### Anlage A
 
 ## Emissionsbegrenzungen gemäß § 1 Abs. 1
 
@@ -6,147 +6,71 @@
 
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| A 1 Allgemeine Parameter |
+| Allgemeine Parameter |
 
-| 1. | Temperatur | 30 °C | 35 °C |
+| Temperatur | 30 °C | 35 °C |
 
-| 2. | Toxizität |
+| Toxizität |
 
-| 2.1 | Bakterientoxizität | 8 | a) |
+| Bakterientoxizität GL | 8 | a) |
 
-| GL |
+| Fischeitoxizität GF,Ei b) | 2 | a) |
 
-| 2. 2 | Fischeitoxizität GF,Ei b) | 2 | a) |
+| Abfiltrierbare Stoffe c) | 30 mg/L | 150 mg/L |
 
-| 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| pH-Wert | 6,5 – 8,5 | 6,5 – 9,5 |
 
-| Stoffe c) |
+| Anorganische Parameter |
 
-| 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| Aluminium ber. als Al | 2,0 mg/L | durch Abfiltrierbare Stoffe begrenzt |
 
-| A 2 Anorganische Parameter |
+| Blei ber. als Pb d) | 0,5 mg/L | 0,5 mg/L |
 
-| 5. | Aluminium | 2,0 mg/l | durch |
+| Cadmium ber. als Cd d) | 0,1 mg/L | 0,1 mg/L |
 
-| ber. als Al | Abfiltrierbare |
+| Chrom – Gesamt ber. als Cr | 0,5 mg/L | 0,5 mg/L |
 
-| Stoffe begrenzt |
+| Chrom(VI) ber. als Cr | 0,1 mg/L | 0,1 mg/L |
 
-| 6. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Cobalt ber. als Co e) | 1,0 mg/L | 1,0 mg/L |
 
-| ber. als Pb |
+| Kupfer ber. als Cu | 0,5 mg/L | 0,5 mg/L |
 
-| d) |
+| Nickel ber. als Ni | 0,5 mg/L | 0,5 mg/L |
 
-| 7. | Cadmium | 0,1 mg/l | 0,1 mg/l |
+| Silber ber. als Ag | 0,1 mg/L | 0,5 mg/L |
 
-| ber. als Cd |
+| Zink ber. als Zn | 2,0 mg/L | 2,0 mg/L |
 
-| d) |
+| Zinn ber. als Sn | 0,5 mg/L | 0,5 mg/L |
 
-| 8. | Chrom – Gesamt | 0,5 mg/l | 0,5 mg/l |
+| Ammonium ber. als N | 1,0 mg/L | 200 mg/L f) |
 
-| ber. als Cr |
+| Ammoniak ber. als N | 0,1 mg/L | 20 mg/L f) |
 
-| 9. | Chrom – VI | 0,1 mg/l | 0,1 mg/l |
+| Cyanid – leicht freisetzbar ber. als CN g) | 0,1 mg/L | 0,1 mg/L |
 
-| ber. als Cr |
+| Fluorid ber. als F | h) | h) |
 
-| 10. | Cobalt | 1,0 mg/l | 1,0 mg/l |
+| Nitrit ber. als N | 1,0 mg/L | 10 mg/L |
 
-| ber. als Co |
+| Phosphor – Gesamt ber. als P | 2,0 mg/L | – |
 
-| e) |
+| Sulfit ber. als SO3 | 1,0 mg/L | 50 mg/L |
 
-| 11. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Organische Parameter |
 
-| ber. als Cu |
+| Gesamter organisch gebundener Kohlenstoff (TOC) ber. als C i) | 25 mg/L | – |
 
-| 12. | Nickel | 0,5 mg/l | 0,5 mg/l |
+| Chemischer Sauerstoffbedarf (CSB) ber. als O2 i) | 75 mg/L | – |
 
-| ber. als Ni |
+| Adsorbierbare organisch gebundene Halogene (AOX) ber. als Cl | 1,0 mg/L j) | 1,0 mg/L j) |
 
-| 14. | Silber | 0,1 mg/l | 0,5 mg/l |
+| Kohlenwasserstoff-Index | 5,0 mg/L | 15 mg/L |
 
-| ber. als Ag |
+| Ausblasbare organisch gebundene Halogene (POX) ber. als Cl | 0,1 mg/L k) | 0,1 mg/L k) |
 
-| 15. | Zink | 2,0 mg/l | 2,0 mg/l |
-
-| ber. als Zn |
-
-| 16. | Zinn | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Sn |
-
-| 17. | Ammonium | 1,0 mg/l | 200 mg/l |
-
-| ber. als N | f) |
-
-| 18. | Ammoniak | 0,1 mg/l | 20 mg/l |
-
-| ber. als N | f) |
-
-| 19. | Cyanid, leicht | 0,1 mg/l | 0,1 mg/l |
-
-| freisetzbar |
-
-| ber. als CN |
-
-| g) |
-
-| 21. | Nitrit | 1,0 mg/l | 10 mg/l |
-
-| ber. als N |
-
-| 22. | Phosphor – Gesamt | 2,0 mg/l | – |
-
-| ber. als P |
-
-| 23. | Sulfit | 1,0 mg/l | 50 mg/l |
-
-| ber. als SO3 |
-
-| A 3 Organische Parameter |
-
-| 24. | Gesamter org. geb. | 25 mg/l | – |
-
-| Kohlenstoff TOC |
-
-| ber. als C |
-
-| h) |
-
-| 25. | Chemischer | 75 mg/l | – |
-
-| Sauerstoffbedarf CSB |
-
-| ber. als O2 |
-
-| h) |
-
-| 26. | Adsorbierbare org. | 1,0 mg/l | 1,0 mg/l |
-
-| geb. Halogene AOX |
-
-| ber. als Cl |
-
-| 27. | Kohlenwasserstoff-Index | 5,0 mg/l | 15 mg/l |
-
-| 28. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
-
-| geb. Halogene POX | i) | i) |
-
-| ber. als Cl |
-
-| 29. | Summe der flüchtigen | 0,1 mg/l | 0,5 mg/l |
-
-| aromat. |
-
-| Kohlenwasserstoffe |
-
-| Benzol, Toluol, Xylole |
-
-| und Ethylbenzol (BTXE) |
+| Summe der flüchtigen aromatischen Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE) | 0,1 mg/L | 0,5 mg/L |
 
 - a) Eine Abwassereinleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
 
@@ -154,14 +78,18 @@
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- d) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 3 aus dem Durchdruck erforderlich.
+- d) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 1 aus dem Durchdruck erforderlich.
 
-- e) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 3 aus dem Durchdruck und dem Flachdruck erforderlich.
+- e) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 1 aus dem Durchdruck und dem Flachdruck erforderlich.
 
-- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
+- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/L und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/L.
 
-- g) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 3 aus dem Tiefdruck erforderlich.
+- g) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 1 aus dem Tiefdruck erforderlich.
 
-- h) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
+- h) Für IE-Richtlinien-Anlagen ist eine Emissionsbegrenzung von 25 mg/L einzuhalten.
 
-- i) Die Emissionsbegrenzung für POX ist nur bei Einsatz von leichtflüchtigen halogenierten Kohlenwasserstoffen (LHKW) vorzuschreiben; sie ist im Abwasserteilstrom aus der Anwendung dieser Stoffe einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Wasserrechtsbehörde bei der wasserrechtlichen Bewilligung der Abwassereinleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden. Die Bestimmung der LHKW Einzelsubstanzen erfolgt gemäß den Methodenvorschriften der Anlage A Abschnitt II der MVW.
+- i) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
+
+- j) Für IE-Richtlinien-Anlagen ist eine Emissionsbegrenzung von 0,4 mg/L einzuhalten.
+
+- k) Die Emissionsbegrenzung für POX ist nur bei Einsatz von leichtflüchtigen halogenierten Kohlenwasserstoffen (LHKW) vorzuschreiben; sie ist im Abwasserteilstrom aus der Anwendung dieser Stoffe einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Wasserrechtsbehörde bei der wasserrechtlichen Bewilligung der Abwassereinleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden. Die Bestimmung der LHKW Einzelsubstanzen erfolgt gemäß den Methodenvorschriften der Anlage A Abschnitt II der MVW.

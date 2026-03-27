@@ -1,4 +1,4 @@
-### Anhang B
+### Anlage B
 
 ## Emissionsbegrenzungen gemäß § 1 Abs. 2
 
@@ -6,111 +6,57 @@
 
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| B 1 Allgemeine Parameter |
+| Allgemeine Parameter |
 
-| 1. | Temperatur | 30 °C | 35 °C |
+| Temperatur | 30 °C | 35 °C |
 
-| 2. | Toxizität |
+| Toxizität |
 
-| 2.1 | Bakterientoxizität | 8 | a) |
+| Bakterientoxizität GL | 8 | a) |
 
-| GL |
+| Fischeitoxizität GF,Ei b) | 2 | a) |
 
-| 2.2 | Fischeitoxizität GF,Ei b) | 2 | a) |
+| Abfiltrierbare Stoffe c) | 30 mg/L | 150 mg/L |
 
-| 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| pH-Wert | 6,5 – 8,5 | 6,5 – 9,5 |
 
-| Stoffe c) |
+| Anorganische Parameter |
 
-| 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| Aluminium ber. als Al | 2,0 mg/L | durch Abfiltrierbare Stoffe begrenzt |
 
-| B 2 Anorganische Parameter |
+| Cadmium ber. als Cd d) | 0,05 mg/L | 0,05 mg/L |
 
-| 5. | Aluminium | 2,0 mg/l | durch |
+| Chrom – Gesamt ber. als Cr | 0,5 mg/L | 0,5 mg/L |
 
-| ber. als Al | Abfiltrierbare |
+| Chrom(VI) ber. als Cr | 0,1 mg/L | 0,1 mg/L |
 
-| Stoffe begrenzt |
+| Kupfer ber. als Cu | 0,5 mg/L | 0,5 mg/L |
 
-| 7. | Cadmium | 0,05 mg/l | 0,05 mg/l |
+| Quecksilber ber. als Hg | 0,01 mg/L | 0,01 mg/L |
 
-| ber. als Cd |
+| Silber ber. als Ag | e) | e) |
 
-| d) |
+| Zinn ber. als Sn | 0,5 mg/L | 0,5 mg/L |
 
-| 8. | Chrom – Gesamt | 0,5 mg/l | 0,5 mg/l |
+| Ammonium ber. als N | 1,0 mg/L | 200 mg/L f) |
 
-| ber. als Cr |
+| Ammoniak ber. als N | 0,1 mg/L | 20 mg/L f) |
 
-| 9. | Chrom-VI | 0,1 mg/l | 0,1 mg/l |
+| Cyanid – Gesamt ber. als CN | 2,0 mg/L | 2,0 mg/L |
 
-| ber. als Cr |
+| Nitrit ber. als N | 1,0 mg/L | 10 mg/L |
 
-| 11. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Phosphor – Gesamt ber. als P | 1,0 mg/L | – |
 
-| ber. als Cu |
+| Sulfit ber. als SO3 | 1,0 mg/L | 50 mg/L |
 
-| 13. | Quecksilber | 0,01 mg/l | 0,01 mg/l |
+| Organische Parameter |
 
-| ber. als Hg |
+| Gesamter organisch gebundener Kohlenstoff (TOC) ber. als C g) | 25 mg/L | – |
 
-| 14. | Silber | e) | e) |
+| Chemischer Sauerstoffbedarf (CSB) ber. als O2 g) | 75 mg/L | – |
 
-| ber. als Ag |
-
-| 16. | Zinn | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Sn |
-
-| 17. | Ammonium | 1,0 mg/l | 200 mg/l |
-
-| ber. als N | f) |
-
-| 18. | Ammoniak | 0,1 mg/l | 20 mg/l |
-
-| ber. als N | f) |
-
-| 20. | Cyanid – Gesamt | 2,0 mg/l | 2,0 mg/l |
-
-| ber. als CN |
-
-| 21. | Nitrit | 1,0 mg/l | 10 mg/l |
-
-| ber. als N |
-
-| 22. | Phosphor – Gesamt | 1,0 mg/l | – |
-
-| ber. als P |
-
-| 23. | Sulfit | 1,0 mg/l | 50 mg/l |
-
-| ber. als SO3 |
-
-| B 3 Organische Parameter |
-
-| 24. | Gesamter org. geb. | 25 mg/l | – |
-
-| Kohlenstoff TOC |
-
-| ber. als C |
-
-| g) |
-
-| 25. | Chemischer | 75 mg/l | – |
-
-| Sauerstoffbedarf CSB |
-
-| ber. als O2 |
-
-| g) |
-
-| 26. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
-
-| geb. Halogene AOX |
-
-| ber. als Cl |
-
-| h) |
+| Adsorbierbare organisch gebundene Halogene (AOX) ber. als Cl h) | 0,5 mg/L | 0,5 mg/L |
 
 - a) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
 
@@ -118,11 +64,11 @@
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- d) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 4 aus der Herstellung von Röntgenausarbeitungen erforderlich.
+- d) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 2 aus der Herstellung von Röntgenausarbeitungen erforderlich.
 
 - e) Für Silber gelten folgende Emissionsbegrenzungen:
 
-  - 1. Bei Abwasser gemäß § 1 Abs. 4 Z 1 ist die Überwachung der Abwasserbeschaffenheit lediglich anhand des Parameters Silber zulässig. Es gelten folgende verarbeitungsspezifische Emissionsbegrenzungen:
+  - 1. Bei Abwasser gemäß § 1 Abs. 2 Z 1 ist die Überwachung der Abwasserbeschaffenheit lediglich anhand des Parameters Silber zulässig. Es gelten folgende verarbeitungsspezifische Emissionsbegrenzungen:
 
 | Verarbeitungsmenge für Film- und Fotopapier | Ag – Fracht |
 
@@ -134,11 +80,11 @@
 
 | nicht größer als 300 | 100 |
 
-Für die Zuordnung einer Anlage gemäß § 1 Abs. 4 Z 1 zu einer der obigen Größenordnungen ist die der wasserrechtlichen Bewilligung zugrunde liegende maximale Verarbeitungsmenge eines Monates für Film und Fotopapier maßgeblich.
+Für die Zuordnung einer Anlage gemäß § 1 Abs. 2 Z 1 zu einer der obigen Größenordnungen ist die der wasserrechtlichen Bewilligung zugrundeliegende maximale Verarbeitungsmenge eines Monates für Film und Fotopapier maßgeblich.
 
-  - 2. Für Abwasser aus der Behandlung von Bädern und deren Überläufen (§ 1 Abs. 4 Z 2) gilt eine Emissionsbegrenzung von 0,5 mg/l.
+  - 2. Für Abwasser aus der Behandlung von Bädern und deren Überläufen (§ 1 Abs. 2 Z 2) gilt eine Emissionsbegrenzung von 0,5 mg/L.
 
-- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
+- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/L und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/L.
 
 - g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
 
