@@ -124,7 +124,7 @@
 
 | iii) CPL und MPL | 35 |
 
-| iv) ATPL | 46 |
+| iv) ATPL | 58 |
 
 | v) LAPL | 15 |
 
@@ -152,7 +152,7 @@
 
 | g) Flugdienstberatern | 161 |
 
-| h) Fernpiloten unbemannter Luftfahrzeuge der Klasse 1 gemäß § 24f des Luftfahrtgesetzes – LFG, BGBl. Nr. 253/1957, in der jeweils geltenden Fassung sowie unbemannter Luftfahrzeuge in der offenen Kategorie (A2) im Sinne der anzuwendenden unionsrechtlichen Regelungen | 44 |
+| h) Fernpiloten unbemannter Luftfahrzeuge der Klasse 1 gemäß § 24f des Luftfahrtgesetzes (LFG), BGBl. Nr. 253/1957, in der jeweils geltenden Fassung sowie unbemannter Luftfahrzeuge im Sinne der anzuwendenden unionsrechtlichen Regelungen mit Ausnahme der Kategorien A1 und A3 | 58 |
 
 | 4. Gebühr für die Teilnahme an folgenden Amtshandlungen zur Erlangung oder Erhaltung einer Prüferberechtigung: |
 
@@ -816,7 +816,7 @@
 
 | 59c. Erteilung einer Bewilligung für den Betrieb von unbemannten Freiballonen gemäß § 17 Abs. 1 und 2 der Luftverkehrsregeln 2014 – LVR 2014, BGBl. II Nr. 297/2014, in der jeweils geltenden Fassung, zuzüglich des Aufwands gemäß TP 92 | 331 |
 
-| 59d. Online-Registrierung eines Betreibers von UAS gemäß Art. 14 der Durchführungsverordnung (EU) Nr. 2019/947 | 33 |
+| 59d. Online-Registrierung eines Betreibers von UAS gemäß Art. 14 der Durchführungsverordnung (EU) Nr. 2019/947 | 39 |
 
 | 59e. Änderung einer Bewilligung gemäß TP 59a. zuzüglich des Aufwands gemäß TP 92 | 109 |
 
