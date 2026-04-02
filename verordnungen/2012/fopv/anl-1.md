@@ -34,13 +34,21 @@ Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tät
 
 - 7. Marktforschung: Marktforschung fällt grundsätzlich nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1). Werden grundlegend neue Methoden zur Gewinnung von Informationen systematisch erprobt oder neue Stichproben-, Erhebungs- oder Auswertungsverfahren entwickelt und getestet, sind diese Tätigkeiten der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen.
 
-- 7a. Marktnahe Forschung und experimentelle Entwicklung (FuE): Werden Produkte oder Materialien nach Vornahme der FuE-Aktivitäten, für die sie verwendet werden, ohne vorherige Eigennutzung kommerziell verwertet, sind nur solche Aufwendungen als FuE-Aufwendungen iSd § 1 Abs. 2 zu berücksichtigen, die allein durch die FuE und nicht auch durch die Vermarktung veranlasst sind.
+(Anm.: Z 7a aufgehoben durch Z 2, BGBl. II Nr. 82/2026)
 
 - 8. Nachbetreuung und Fehlerbehebung (“trouble shooting”): Nachbetreuung und “trouble shooting” (Störungssuche, Fehlerbehebung) sind ab dem Stadium der Versuchsproduktion der Vertriebstätigkeit zuzuordnen und können daher generell nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1) fallen.
 
 - 9. Patentarbeiten: Administrative und juristische Arbeiten, die im Zusammenhang mit Patenten stehen, fallen nur dann unter Forschung und experimentelle Entwicklung (Teil A, Z 1), wenn sie in unmittelbarem Zusammenhang mit konkreten Forschungs- und Entwicklungsprojekten (Teil A, Z 1) stehen.
 
 - 10. Pilotanlagen (Bau und Betrieb von): Pilotanlagen sind Anlagen, deren Hauptzweck darin besteht, weitere Erfahrungen, technisches Wissen und Informationen zu erzielen, die insbesondere als Grundlage für weitere Produktbeschreibungen und -spezifikationen dienen. Pilotanlagen fallen zur Gänze unter Forschung und experimentelle Entwicklung (Teil A, Z 1), solange der Hauptzweck Forschung und experimentelle Entwicklung (Teil A, Z 1) ist. Wird nach Abschluss der experimentellen Phase eine Pilotanlage auf normalen kommerziellen Betrieb umgestellt, gilt die Aktivität nicht mehr als Forschung und experimentelle Entwicklung (Teil A, Z 1), selbst wenn die Einrichtung weiterhin als Pilotanlage bezeichnet wird.
+
+- 10a. Produktionsintegrierte Forschung und experimentelle Entwicklung (FuE): Wird FuE auf einer Anlage betrieben, die auch zu kommerziellen Zwecken eingesetzt wird, und werden im Rahmen der FuE vermarktungsfähige Produkte hergestellt bzw. erfolgt die FuE an durchlaufenden vermarktungsfähigen Produkten, gilt bei entsprechender Dokumentation Folgendes:
+
+  - a) Besteht das vorrangige Ziel dieser Produktion im FuE-Erkenntnisgewinn, ist der gesamte damit zusammenhängende Produktionsaufwand als FuE-Aufwand gemäß § 1 Abs. 2 zu berücksichtigen.
+
+  - b) Besteht das vorrangige Ziel dieser Produktion darin, vermarktungsfähige Produkte herzustellen und hat die FuE lediglich begleitenden Charakter, sind nur die durch den experimentellen Charakter zusätzlich anfallenden Aufwendungen im Sinne des § 1 Abs. 2 zu berücksichtigen.
+
+  - c) Der Bau und Betrieb von Pilotanlagen (Z 10) und die Konstruktion, Errichtung und Erprobung von Prototypen (Z 11) sind von dieser Bestimmung nicht erfasst.
 
 - 11. Prototypen (Konstruktion, Errichtung und Erprobung von): Ein Prototyp ist ein Modell, das alle technischen Eigenschaften und Ausführungen eines neuen Produkts aufweist. Die Konstruktion, Errichtung und Erprobung eines Prototyps fällt zur Gänze unter Forschung und experimentelle Entwicklung (Teil A, Z 1), jedoch nur so lange, bis der beabsichtigte Entwicklungsendstand (Produktionsreife) erreicht ist.
 

@@ -6,7 +6,7 @@
 
 | 1. Löhne und Gehälter für in Forschung und experimenteller Entwicklung Beschäftigte einschließlich Arbeitgeberbeiträge zur Sozialversicherung, Wohnbauförderungsbeiträge und sonstige Personalaufwendungen (z. B. freiwillige Sozialleistungen) sowie Vergütungen für in Forschung und experimenteller Entwicklung Beschäftigte, die außerhalb eines Dienstverhältnisses tätig werden. Für Beschäftigte, die nicht ausschließlich in Forschung und experimenteller Entwicklung tätig sind, sind nur die der Arbeitsleistung für Forschung und experimentelle Entwicklung entsprechenden Anteile an diesen Aufwendungen (Ausgaben) einzubeziehen. |
 
-| 2. Unmittelbare Aufwendungen (Ausgaben) und unmittelbare Investitionen (einschließlich der Anschaffung von Grundstücken), soweit sie nachhaltig Forschung und experimenteller Entwicklung dienen (Anhang I, Teil A, Z 1). |
+| 2 Unmittelbare Aufwendungen (Ausgaben), soweit sie Forschung und experimenteller Entwicklung dienen sowie unmittelbare Investitionen in aktivierungspflichtige Wirtschaftsgüter (einschließlich der Anschaffung von Grundstücken) nach Maßgabe des § 1 Abs. 2a (Anhang I, Teil A, Z 1). |
 
 | 3. Finanzierungsaufwendungen (-ausgaben), soweit sie der Forschung und experimentellen Entwicklung (Anhang I, Teil A, Z 1) zuzuordnen sind. |
 
