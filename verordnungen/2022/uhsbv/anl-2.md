@@ -18,7 +18,7 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 3 | Semesterkennzeichen | Jahreszahl (vierstellig) + S oder W |
 
-| 4 | Sozialversicherungsnummer bzw. bereichsspezifisches Personenkennzeichen BF |
+| 4 | Bereichsspezifisches Personenkennzeichen BF |
 
 | 5 | Ersatzkennzeichen |
 
@@ -60,7 +60,7 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 24 | E-Mail-Adresse (privat) |
 
-Zu lfd. Nr. 4 und 5 (Sozialversicherungsnummer, Ersatzkennzeichen) sowie Nr. 7 und 8 (Familienname, Vorname): Die Erfassung dieser Daten erfolgt nur befristet, die Daten werden daher sieben Monate nach Erfassung in BIS gelöscht.
+Zu lfd. Nr. 5 (Ersatzkennzeichen) sowie Nr. 7 und 8 (Familienname, Vorname): Die Erfassung dieser Daten erfolgt nur befristet, die Daten werden daher sieben Monate nach Erfassung in BIS gelöscht.
 
 Zu lfd. Nr. 15, 16 (Postleitzahl des Heimatortes, Bezeichnung des Heimatortes) sowie Nr. 19 und 20 (Postleitzahl der Zustelladresse, Ort der Zustelladresse): im Bereich der Applikation BIS ist bei österreichischen Adressen eine Eingabe gemäß Kodex Tabelle PLZ der Einrichtung Bundesanstalt „Statistik Österreich“ erforderlich; bei ausländischen Adressen sowie im Bereich des DVUH sind keine Vorgaben zu beachten (Freitext).
 
@@ -88,21 +88,21 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 
 | 8 | Beendigungsdatum des Studiums | (JJJJMMTT) |
 
-| 9 | Aufenthalt von incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 9 | Aufenthalt von (internationale Mobilität) | codiert nach BIS-SST, DVUH |
 
-| 10 | Aufenthalt bis incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 10 | Aufenthalt bis (internationale Mobilität) | codiert nach BIS-SST, DVUH |
 
-| 11 | Mobilitätsprogramm incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 11 | Mobilitätsprogramm (internationale Mobilität) | codiert nach BIS-SST, DVUH |
 
-| 12 | Aufenthaltszweck incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 12 | Aufenthaltszweck (internationale Mobilität) | codiert nach BIS-SST, DVUH |
 
-| 13 | Gastland incomings/outgoings | codiert gemäß § 13 Abs. 4 |
+| 13 | Gastland (internationale Mobilität) | codiert gemäß § 13 Abs. 4 |
 
-| 14 | Herkunftsland incomings/outgoings | codiert gemäß § 13 Abs. 4 |
+| 14 | Herkunftsland (internationale Mobilität) | codiert gemäß § 13 Abs. 4 |
 
-| 15 | erworbene ECTS-Anrechnungspunkte incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 15 | erworbene ECTS-Anrechnungspunkte (internationale Mobilität) | codiert nach BIS-SST, DVUH |
 
-| 16 | angerechnete ECTS-Anrechnungspunkte incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 16 | anerkannte ECTS-Anrechnungspunkte (internationale Mobilität) | codiert nach BIS-SST, DVUH |
 
 | 17 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
 
@@ -146,6 +146,22 @@ Die Datensätze beziehen sich auf außerordentliche Studierende von außerordent
 
 | 12 | Meldestatus | codiert nach DVUH |
 
+| 13 | Aufenthalt von (internationale Mobilität) | codiert nach BIS-SST, DVUH |
+
+| 14 | Aufenthalt bis (internationale Mobilität) | codiert nach BIS-SST, DVUH |
+
+| 15 | Mobilitätsprogramm (internationale Mobilität) | codiert nach BIS-SST, DVUH |
+
+| 16 | Aufenthaltszweck (internationale Mobilität) | codiert nach BIS-SST, DVUH |
+
+| 17 | Gastland (internationale Mobilität) | codiert gemäß § 13 Abs. 4 |
+
+| 18 | Herkunftsland (internationale Mobilität) | codiert gemäß § 13 Abs. 4 |
+
+| 19 | erworbene ECTS-Anrechnungspunkte (internationale Mobilität) | codiert nach BIS-SST, DVUH |
+
+| 20 | anerkannte ECTS-Anrechnungspunkte (internationale Mobilität) | codiert nach BIS-SST, DVUH |
+
 Zu lfd. Nr. 4 (Zugangsvoraussetzung/Schulform) und 5 (Datum der Erlangung der Zugangsvoraussetzung/Schulform): bis zum Studienjahr 2021/22 erfolgt die Eingabe gemäß BIS, ab dem Studienjahr 2022/23 gemäß DVUH.
 
 - 3. Verarbeitung durch den Datenverbund der Universitäten und Hochschulen
@@ -162,7 +178,7 @@ Die nachfolgenden Daten werden von Fachhochschulen an den Datenverbund zum Zweck
 
 | 3 | Beitragssemester | Jahreszahl (vierstellig) + S oder W |
 
-| 4 | Beitragsstatus | FHs codieren mit „X“ wenn beitragspflichtig, ÖH-Beitrag + ggf. Studienbeitrag“ |
+| 4 | Beitragsstatus | FHs codieren mit „X“ wenn beitragspflichtig, ÖH-Beitrag + „ggf. Studienbeitrag“ |
 
 | 5 | Studierendenbeitrag ÖH |
 
@@ -301,3 +317,29 @@ Die Datensätze beziehen sich auf außerordentliche Studierende von Hochschulleh
 | 15 | Studierendenstatus im gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
 
 | 16 | Beendigungsdatum des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
+
+- 4.3. Daten von Studienwerberinnen und -werbern
+
+Die Datensätze beziehen sich auf Studienwerberinnen und -werber von ordentlichen FH-Studien.
+
+| Lfd. Nr. | Feldinhalt | Anmerkungen |
+
+| 1 | vbPK-BF |
+
+| 2 | Ersatzkennzeichen | gemäß Bildungsdokumentationsgesetz 2020 |
+
+| 3 | Semesterkennzeichen | codiert nach BIS-SST |
+
+| 4 | Geburtsdatum | codiert nach BIS-SST |
+
+| 5 | Geschlecht | codiert gemäß § 13 Abs. 3 |
+
+| 6 | Staatsangehörigkeit | codiert gemäß § 13 Abs. 4 |
+
+| 7 | Studiengangskennzahl | codiert nach BIS-SST |
+
+| 8 | Organisationsform | codiert nach BIS-SST |
+
+| 9 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
+
+| 10 | Zugangsvoraussetzung Master | codiert nach BIS-SST |

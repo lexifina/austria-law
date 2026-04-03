@@ -28,7 +28,7 @@
 
 | 1 | Matrikelnummer |
 
-| 2 | Sozialversicherungsnummer bzw. bereichsspezifisches Personenkennzeichen BF bzw. Ersatzkennzeichen |
+| 2 | Bereichsspezifisches Personenkennzeichen BF bzw. Ersatzkennzeichen |
 
 | 3 | vbPK-AS |
 
@@ -69,6 +69,8 @@
 | 21 | c/o-Name |
 
 | 22 | E-Mail-Adresse |
+
+| 23 | Lichtbild |
 
 - 2.2.1 Zusätzlich für Studierende an Universitäten und Pädagogischen Hochschulen:
 
@@ -148,7 +150,7 @@
 
 | 13 | Datum der allgemeinen Universitätsreife | (JJJJMM); 3.2 |
 
-| 14 | Ausstellungsstaat der allgemeinen Universitätsreife | codiert (§12) |
+| 14 | Ausstellungsstaat der allgemeinen Universitätsreife | codiert (§ 12) |
 
 | 15 | Zulassungsstatus | 3.9 |
 
@@ -176,7 +178,7 @@
 
 - 3.1 Die Felder 1 bis 10, 13, 15, 17 bis 20 und 25 des Personendatensatzes dürfen nicht leer übergeben werden; bei einem Heimatort in Österreich darf auch Feld 14 nicht leer übergeben werden. Die Felder 1 bis 9 des Studienbeitragsdatensatzes und die Felder 1 bis 7 und 11 bis 15 des Studiendatensatzes dürfen nicht leer übergeben werden.
 
-- 3.2 Bei der Codierung der allgemeinen Universitätsreife mit „00“, „35“, „52“ und „98“ ist dieses Feld mit „000000“, bei der Codierung der allgemeinen Universitätsreife mit „99“ mit „999999“ zu besetzen. Die Angabe des Codes „00“ ist längstens bis zum Ende des jeweiligen Semesters durch eine gültige Codierung zu ersetzen.
+- 3.2 Bei der Codierung der allgemeinen Universitätsreife mit „00“, „35“, „52“, „55“ und „98“ ist dieses Feld mit „000000“, bei der Codierung der allgemeinen Universitätsreife mit „99“ mit „999999“ zu besetzen. Bei der Codierung des Ausstellungsstaats der allgemeinen Universitätsreife mit „00“, „55“, „98“ und „99“ ist dieses Feld leer zu übergeben. Die Angabe des Codes „00“ ist längstens bis zum Ende des jeweiligen Semesters durch eine gültige Codierung zu ersetzen.
 
 - 3.3 Wenn die Person erstmals an dieser Universität bzw. Pädagogischen Hochschule zu einem Studium zugelassen wurde („PN“ gemäß den Anlagen 11 und 12), so ist das Feld mit „N“ zu besetzen. Wenn die Person an dieser Universität bzw. Pädagogischen Hochschule jedoch erstmals in Österreich zu einem Studium zugelassen wurde („PE“ gemäß den Anlagen 11 und 12), so ist „E“ einzusetzen. In den übrigen Fällen bleibt das Feld leer.
 

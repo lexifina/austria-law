@@ -28,7 +28,9 @@
 
 | 12 | Fachhochschul-Studiengang bei Fachhochschulen (bei Lehrtätigkeit in Verwendung 1 gemäß Z 2.4 und bei Funktion 5 sowie 7 gemäß Z 2.5) | Studiengangskennzahl |
 
-| 13 | Ausmaß der Lehrtätigkeit in Semesterwochenstunden bei Fachhochschulen (bei Verwendung 1 gemäß Z 2.4) |
+| 13 | Hochschullehrgang bei Fachhochschulen (bei Lehrtätigkeit in Verwendung 1 gemäß Z 2.4) | Lehrgangsnummer |
+
+| 14 | Ausmaß der Lehrtätigkeit in Semesterwochenstunden bei Fachhochschulen (bei Verwendung 1 gemäß Z 2.4) |
 
 - 2. Feldinhalt:
 

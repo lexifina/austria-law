@@ -28,7 +28,7 @@ Erweiterungsstudien gemäß den §§ 38b, 38c und 38d HG werden in den Studienme
 
 - 2.4 PE – Erstzugelassene:
 
-| Definition: | sind alle Personen, die im betreffenden Semester an dieser Pädagogischen Hochschule erstmals zu einem Studium zugelassen sind und vorher nie einer Pädagogischen Hochschule, einem Fachhochschul-Studiengang, einer Fachhochschule oder einer Privatuniversität angehört haben. |
+| Definition: | sind alle Personen, die im betreffenden Semester an dieser Pädagogischen Hochschule erstmals zu einem Studium zugelassen sind und vorher nie einer Universität, einer Pädagogischen Hochschule, einem Fachhochschul-Studiengang, einer Fachhochschule oder einer Privatuniversität angehört haben. |
 
 | Kriterien: | – Die Matrikelnummer als Identifikator der Person, – die Matrikelnummer stammt aus dem für dieses Semester aktuellen Jahreskontingent dieser Pädagogischen Hochschule, – mindestens ein offenes Studium mit den Kennbuchstaben dieser Pädagogischen Hochschule in der Studienkennung, – das Zulassungsdatum ist dem betreffenden Semester zuzuordnen, – die Zulassung ist die erste dieser Person an dieser Pädagogischen Hochschule. |
 
