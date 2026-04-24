@@ -180,7 +180,7 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 
 - 7.3 Eine ablehnende Entscheidung der COFAG ist gegenüber dem Antragsteller zu begründen.
 
-- 7.4 Der Lockdown-Umsatzersatz wird auf Grundlage einer privatrechtlichen Vereinbarung (Fördervertrag zwischen der COFAG und dem Antragsteller) gewährt. Stellt ein Antragsteller, der bereits als durch die Schutzmaßnahmen gemäß der COVID-19-SchuMaV direkt betroffenes Unternehmen einen Fördervertrag mit der COFAG abgeschlossen hat, einen neuen Antrag aufgrund dieser Richtlinien, dann ersetzt ein allenfalls aufgrund dieses neuen Antrags abgeschlossener Fördervertrag mit der COFAG den bis dahin geltenden Fördervertrag. Auf die Gewährung eines Lockdown-Umsatzersatzes besteht kein Rechtsanspruch.
+- 7.4 Der Lockdown-Umsatzersatz wird auf Grundlage einer privatrechtlichen Vereinbarung (Fördervertrag zwischen der COFAG und dem Antragsteller) gewährt. Stellt ein Antragsteller, der bereits als durch die Schutzmaßnahmen gemäß der COVID-19-SchuMaV direkt betroffenes Unternehmen einen Fördervertrag mit der COFAG abgeschlossen hat, einen neuen Antrag aufgrund dieser Richtlinien, dann ersetzt ein allenfalls aufgrund dieses neuen Antrags abgeschlossener Fördervertrag mit der COFAG den bis dahin geltenden Fördervertrag.
 
 - 8 Prüfung und Rückzahlung des beantragten Lockdown-Umsatzersatzes
 
