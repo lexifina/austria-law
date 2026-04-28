@@ -1,5 +1,5 @@
 ### Anlage 9
 
-/Dokumente/Bundesnormen/NOR40142356/hauptdokument.img1is.png
+### Einwilligungserklärung gemäß § 37 Abs. 3 WaffG zur Verbringung von Waffen/Munition in der Republik Österreich
 
-/Dokumente/Bundesnormen/NOR40142356/hauptdokument.img2is.png
+(Anm.: Anlage 9 als PDF dokumentiert)

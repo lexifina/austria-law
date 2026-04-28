@@ -1,5 +1,5 @@
 ### Anlage 8
 
-/Dokumente/Bundesnormen/NOR40142355/hauptdokument.img1is.png
+### Anzeige eines Transportes gemäß § 37 Abs. 2 WaffG von Waffen/Munition aus der Republik Österreich durch zugelassene Gewerbetreibende
 
-/Dokumente/Bundesnormen/NOR40142355/hauptdokument.img2is.png
+(Anm.: Anlage 8 als PDF dokumentiert)

@@ -1,5 +1,5 @@
 ### Anlage 7
 
-/Dokumente/Bundesnormen/NOR40142354/hauptdokument.img1is.png
+### Erlaubnisschein gemäß § 37 Abs. 1 WaffG zum Verbringen von Waffen/Munition aus der Republik Österreich
 
-/Dokumente/Bundesnormen/NOR40142354/hauptdokument.img2is.png
+(Anm.: Anlage 7 als PDF dokumentiert)

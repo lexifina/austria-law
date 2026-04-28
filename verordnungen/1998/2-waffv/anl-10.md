@@ -1,3 +1,7 @@
 ### Anlage 10
 
-/Dokumente/Bundesnormen/NOR40142357/hauptdokument.img1is.png
+### Bewilligung zum Besitz von Schusswaffen gemäß § 39 WaffG
+
+### Bewilligung zum Führen von Schusswaffen gemäß § 40 WaffG
+
+(Anm.: Anlage 10 als PDF dokumentiert)
