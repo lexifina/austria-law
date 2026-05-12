@@ -4,54 +4,40 @@
 
 ## Zugelassene Desinfektionsmittel (Wirkstoffe)
 
-A. Für Wasser von Becken, mit Ausnahme von Warmsprudelbecken (Whirl Pools):
+A. Für Wasser von Becken, mit Ausnahme von Warmsprudelbecken:
 
-Chlorgas,
+- 1. Hypochlorige Säure1, gebildet
 
-Calciumhypochlorit,
+  - a) im Badewasser aus Chlorgas, Calciumhypochlorit oder Natriumhypochlorit oder
 
-Natriumhypochlorit,
+  - b) durch elektrochemische Verfahren vor Ort aus Natriumchlorid;
 
-Chlor-Chlordioxid (unter Zugabe einer wässrigen Chloritlösung, hergestellt nach dem
+- 2. Chlor-Chlordioxid (unter Zugabe einer wässrigen Chloritlösung, hergestellt nach dem P.-Berger-Verfahren) und
 
-P.-Berger-Verfahren)
+- 3. weiters zur ausschließlichen Verwendung in Wat-, Tret- und Durchschreitebecken gemäß § 25 Abs. 2 sowie in Tauchbecken gemäß § 24 Abs. 2, deren Wasser verworfen wird
 
-und weiters zur ausschließlichen Verwendung in Wat-, Tret- und Durchschreitebecken sowie in Tauchbecken gemäß § 24 Abs. 2, deren Wasser verworfen wird
+Hypochlorige Säure1, gebildet im Badewasser aus Natriumdichlorisocyanurat oder Trichlorisocyanursäure.
 
-Natriumdichlorisocyanurat und
+(Hinweis: in Tablettenform stehen üblicherweise Calciumhypochlorit, Natriumdichlorisocyanurat und Trichlorisocyanursäure zur Verfügung)
 
-Trichlorisocyanursäure.
+B. Für Wasser von Warmsprudelbecken:
 
-In Tablettenform stehen üblicherweise die Wirkstoffe Calciumhypochlorit und Trichlorisocyanursäure zur Verfügung.
+Hypochlorige Säure1, gebildet
 
-B. Für Wasser von Warmsprudelbecken (Whirl Pools):
+  - a) im Badewasser aus Chlorgas, Calciumhypochlorit oder Natriumhypochlorit oder
 
-Chlorgas,
-
-Calciumhypochlorit und
-
-Natriumhypochlorit.
+  - b) durch elektrochemische Verfahren vor Ort aus Natriumchlorid;
 
 C. Zur desinfizierenden Spülung der Filter:
 
-Chlorgas,
+- 1. Hypochlorige Säure1, gebildet
 
-Calciumhypochlorit,
+  - a) im Badewasser aus Chlorgas, Calciumhypochlorit oder Natriumhypochlorit oder
 
-Natriumhypochlorit,
+  - b) durch elektrochemische Verfahren vor Ort aus Natriumchlorid;
 
-Chlor-Chlordioxid (unter Zugabe einer wässrigen Chloritlösung, hergestellt nach dem
+D. Zur Füllwasserchlorung und Spüldesinfektion von Warmsprudelwannen:
 
-P.-Berger-Verfahren),
+Hypochlorige Säure1, gebildet im Wannenwasser aus Calciumhypochlorit, Natriumhypochlorit oder Natriumdichlorisocyanurat.
 
-Chlordioxid und
-
-Wasserstoffperoxid.
-
-D. Zur Füllwasserchlorung und Spüldesinfektion von Warmsprudelwannen (Whirlwannen):
-
-Calciumhypochlorit,
-
-Natriumhypochlorit und
-
-Natriumdichlorisocyanurat-Lösung.
+1 konform mit den biozidrechtlichen Vorschriften gemäß der Verordnung (EU) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (gelistet unter „Active Chlorine“), vgl. § 39.

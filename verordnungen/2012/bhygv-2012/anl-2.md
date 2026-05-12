@@ -22,6 +22,6 @@ Eisen-III-Sulfat und
 
 Eisen-III-Chlorid.
 
-Die Reinheit dieser Substanzen muss derart sein, dass eine Gefährdung der Gesundheit der Badegäste auszuschließen ist und die Badewasseraufbereitung nicht beeinträchtigt wird.
+Die Reinheit dieser Substanzen muss derart sein, dass eine Gefährdung der Gesundheit der Badegäste auszuschließen ist und die Wasseraufbereitung nicht beeinträchtigt wird.
 
 Kombinationspräparate dieser Flockungsmittel sind zulässig.

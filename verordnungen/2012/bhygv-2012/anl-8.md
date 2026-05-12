@@ -4,7 +4,7 @@
 
 ## Anforderungen an den Ortsbefund für wasserhygienische Gutachten gemäß § 14 Abs. 2 ff BHygG über die Beschaffenheit des Wassers von Becken
 
-### (gemäß Bäderhygieneverordnung 2012 – BHygV 2012, BGBl. II Nr. 321/2012)
+## (gemäß Bäderhygieneverordnung 2012 – BHygV 2012, BGBl. II Nr. 321/2012)
 
 | Auftraggeber: |
 
@@ -20,25 +20,19 @@
 
 | Wetterverhältnisse (bei Bädern im Freien): |
 
-| Bezeichnung des Beckens: |
+| Füllwasser: |
 
-| Besucherbelastung: |
+| Herkunft des Füllwassers und Füllwassertemperatur: |
 
-| Besucherbelastung an den zwei Vortagen: |
+| Aufbereitungsanlage(n): (Angaben, welche für die einzelnen Becken unterschiedlich sind, sind separat anzuführen) |
 
-| Art des Beckens: |
+| Aufbereitungsverfahren: (§ 14 Z 1, 2 und 3) |
 
-| Aerosolbildende Attraktionen: |
+| Anzahl Wasseraufbereitungskreisläufe: |
 
-| Betriebsführung: |
+| Anzahl Becken: |
 
-| Häufigkeit der Beckenbodenreinigung: |
-
-| Aufbereitungsanlage: |
-
-| Förderstrommesser vorhanden und Anzeigewert (m³/h): |
-
-| Flockungsmitteldosierung vorhanden und in Betrieb: |
+| Kontinuierliche Flockungsmitteldosierung vorhanden und in Betrieb: |
 
 | Dosierung für pH-Wert Einstellung vorhanden und in Betrieb: |
 
@@ -46,7 +40,7 @@
 
 | Häufigkeit der Filterspülung: |
 
-| Zugesetztes Füllwasser (Herkunft/Menge): |
+| Zugesetztes Füllwasser (Menge): |
 
 | Verwendetes Desinfektionsmittel: |
 
@@ -64,19 +58,31 @@
 
 | - pH – Wert: |
 
-| - Redoxspannung (mV): |
+| - Redoxspannung (mV) (sofern Messgerät vorhanden): |
 
 | - Freies Chlor (mg/l): |
 
-| Anzahl der Personen im Becken |
-
-| - zum Zeitpunkt der Probenahme: |
-
-| - am Tag der Probenahme bis zur Probenahme (wenn möglich Auskunft an der Kassa einholen): |
+| Badebesuch - Anzahl der Personen im Becken zum Zeitpunkt der Probenahme - Besucherzahl bis zum Zeitpunkt der Probenahme (stark/mittel/gering): |
 
 | Mängel/Bemerkungen/Auffälligkeiten: |
 
-| Probenahme: |
+| Probenahme Aufbereitung: |
+
+| Bezeichnung Wasserkreislauf; Anzahl der Filter |
+
+| Probenahmehahn vor Chlorung (Einzelprobe oder Probenahme aus Sammelleitung) |
+
+| Probenahme Becken: |
+
+| Bezeichnung des Beckens: |
+
+| Förderstrommesser: |
+
+| Anzeigewert (m3/h): |
+
+| Sollwert (m3/h): |
+
+| Aerosolbildende Attraktionen: |
 
 | Eindeutige Angabe der Entnahmestelle(n): |
 
@@ -84,16 +90,18 @@
 
 | Messergebnisse vor Ort |
 
-| - Beckenwassertemperatur: |
+| - Beckenwassertemperatur (gemessen): |
 
 | - Beckenwassertrübung: (klar/leicht trüb/stark trüb): |
 
 | - pH-Wert: |
 
-| - Gesamtchlor: |
+| - Gesamtchlor (mg/l): |
 
-| - freies Chlor: |
+| - freies Chlor (mg/l): |
 
-| - gebundenes Chlor: |
+| - gebundenes Chlor (mg/l): |
 
-| - Chlordioxid (nur beim Verfahren gem. § 14 Z 3): |
+| - Chlordioxid (mg/l) nur beim Verfahren gemäß § 14 Z 3: |
+
+| UV-Gerät: - Betriebsstunden - Schaltvorgänge - Bestrahlungsstärke (W/m2) - Letzter Lampenwechsel - Letzte Kalibrierung des Geräteradiometers |

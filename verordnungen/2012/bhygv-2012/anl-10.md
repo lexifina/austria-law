@@ -26,7 +26,7 @@
 
 | Anzahl der Badegäste die sich an den zwei Vortagen um 15 Uhr im Badewasser befunden haben (lt. Betriebstagebuch): |
 
-| Gesamtzahl der Badegäste (stark, mittel oder schwach): der zwei Vortage (lt. Betriebstagebuch) |
+| Gesamtzahl der Badegäste (stark, mittel oder gering): der zwei Vortage (lt. Betriebstagebuch) |
 
 | Art der zusätzlichen technischen Einrichtungen: |
 
@@ -48,7 +48,7 @@
 
 | - pH-Wert: |
 
-| - gelöster Sauerstoff (%-Sättigung O2): |
+| - gelöster Sauerstoff (%-Sättigung O2), außer bei Anwendung der Winkler-Methode: |
 
 | - Färbung: (anormale Änderung der Färbung): |
 

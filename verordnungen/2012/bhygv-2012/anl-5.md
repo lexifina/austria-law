@@ -2,7 +2,7 @@
 
 ## (zu § 40)
 
-## Zugelassene Mittel zur pH-Wert-Einstellung
+## Zugelassene Mittel zur Einstellung des pH-Wertes und der Säurekapazität
 
 Für Wasser von Becken:
 
@@ -16,6 +16,8 @@ Halbgebrannter Dolomit (Magno),
 
 Natriumcarbonat,
 
+Natriumhydrogencarbonat,
+
 Natriumhydrogensulfat,
 
 technisch reine Salzsäure,
@@ -26,4 +28,4 @@ Kohlenstoffdioxid und
 
 Natronlauge.
 
-Die Reinheit dieser Substanzen muss derart sein, dass eine Gefährdung der Gesundheit der Badegäste auszuschließen ist und die Badewasseraufbereitung nicht beeinträchtigt wird.
+Die Reinheit dieser Substanzen muss derart sein, dass eine Gefährdung der Gesundheit der Badegäste auszuschließen ist und die Wasseraufbereitung nicht beeinträchtigt wird.

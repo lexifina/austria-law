@@ -2,7 +2,7 @@
 
 ## (zu § 57)
 
-## Anforderungen an den Ortsbefund für wasserhygienische Gutachten gemäß § 14 Abs. 2 ff BHygG über die Beschaffenheit des Wassers von Warmsprudelwannen (Whirlwannen)
+## Anforderungen an den Ortsbefund für wasserhygienische Gutachten gemäß § 14 Abs. 2 ff BHygG über die Beschaffenheit des Wassers von Warmsprudelwannen
 
 ### (gemäß Bäderhygieneverordnung 2012 – BHygV 2012, BGBl. II Nr. 321/2012)
 
@@ -14,7 +14,7 @@
 
 | Standort und nähere Bezeichnung der Wanne: |
 
-| Beschreibung des Wannenkreislaufs (Wasser- und/oder Lufteinbringung): |
+| Beschreibung des Wannenkreislaufs bzw. der Einbauten (Düsen) zur Wasser- und/oder Lufteinbringung: |
 
 | Gemäß § 14 Abs. 1 BHygG mit der Wahrnehmung des Schutzes der Gesundheit der Badegäste, insbesondere in hygienischer Hinsicht, betraute Person: |
 
@@ -24,7 +24,7 @@
 
 ORTSBEFUND
 
-| Besucherfrequenz am Probenahmetag (sofern Angabe möglich): |
+| Besucherzahl am Probenahmetag (sofern Angabe möglich): |
 
 | Betriebsführung: |
 
@@ -35,8 +35,6 @@ ORTSBEFUND
 | Art der Desinfektion (Spüldesinfektion und/oder Füllwasserchlorung) und Beschreibung des Desinfektionsvorgangs: |
 
 | Verwendetes Desinfektionsmittel: |
-
-| Verwendete Badezusätze: |
 
 | Betriebstagebuch (geführt/lückenhaft geführt/nicht geführt): |
 
