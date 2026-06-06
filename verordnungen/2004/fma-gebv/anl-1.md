@@ -496,7 +496,7 @@
 
 | III.A.9. | Bestellung zum Börsesensal (§ 61 Abs. 2 BörseG 2018) | 1 250 |
 
-| III.A.10. | Registrierung eines MTF als KMU-Wachstumsmarkt (§ 82 Abs. 1 BörseG 2018) | 2 500 |
+| III.A.10. | Registrierung eines MTF oder eines Segments davon als KMU-Wachstumsmarkt (§ 82 Abs. 1 BörseG 2018) | 2 500 |
 
 | III.A.11. | Erteilung einer Zulassung für einen Datenbereitstellungsdienst gemäß Art. 27b Abs. 1 zweiter Unterabsatz der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84 | 10 000 |
 
@@ -774,15 +774,15 @@
 
 | III.H.4. | Billigung einer Wertpapierbeschreibung gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 4 375 |
 
-| III.H.5. | Billigung eines vereinfachten Prospektes im Sinne von Art. 14 der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
+| III.H.5. | Billigung eines EU-Folgeprospektes im Sinne von Art. 14a der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
 
-| III.H.6. | Billigung eines EU-Wachstumsprospektes im Sinne von Art. 15 der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
+| III.H.6. | Billigung eines EU-Wachstumsemissionsprospektes im Sinne von Art. 15a der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
 
 | III.H.7. | Billigung eines vereinfachten Prospektes im Sinne von § 12 Abs. 3 des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, gemäß § 12 Abs. 4 KMG 2019 in Verbindung mit Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 000 |
 
 | III.H.8. | Billigung eines Nachtrages zum Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 10 Abs. 1 zweiter Unterabsatz der Verordnung (EU) 2017/1129, eines Nachtrages zum einheitlichen Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 9 Abs. 10 der Verordnung (EU) 2017/1129, eines Nachtrages zum Prospekt gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 23 Abs. 1 zweiter Unterabsatz der Verordnung (EU) 2017/1129 oder eines Nachtrags zum vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 gemäß § 12 Abs. 4 KMG 2019 in Verbindung mit Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 940 |
 
-| III.H.9. | Billigung eines Prospektes, der von einem Emittenten nach den für ihn geltenden Rechtsvorschriften eines Staates, der nicht Staat des Europäischen Wirtschaftsraumes ist, erstellt worden ist, gemäß Art. 29 Abs. 1 in Verbindung mit Art. 28 zweiter Unterabsatz der Verordnung (EU) 2017/1129 | 10 950 |
+| III.H.9. | Hinterlegung eines Drittlandprospektes, der gemäß den nationalen Rechtsvorschriften eines Drittlands erstellt und gebilligt worden ist, gemäß Art. 29 Abs. 1 Buchstabe b der Verordnung (EU) 2017/1129 | 1 000 |
 
 | III.H.10. | Bewilligung der Nichtaufnahme bestimmter Angaben in einen Prospekt oder in Bestandteilen hiervon gemäß Art. 18 Abs. 1 der Verordnung (EU) 2017/1129 sowie in Verbindung mit § 12 Abs. 4 KMG 2019 in einen vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 je Ausnahme | 190 |
 
@@ -790,13 +790,17 @@
 
 | III.H.12. | Hinterlegung der Änderung eines einheitlichen Registrierungsformulars gemäß Art. 9 Abs. 7 der Verordnung (EU) 2017/1129 | 125 |
 
-| III.H.13. | Billigung eines speziellen Registrierungsformulars für einen vereinfachten Prospekt auf der Grundlage der vereinfachten Offenlegungsregelung für Sekundäremissionen im Sinne von Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz und Art. 14 Abs. 1 zweiter Unterabsatz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
+| III.H.13. | Billigung eines Registrierungsformulars als Einzeldokument für einen EU-Folgeprospekt im Sinne der Art. 14a in Verbindung mit Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 2 800 |
 
-| III.H.14. | Billigung eines speziellen Registrierungsformulars für einen EU-Wachstumsprospekt im Sinne von Art. 15 Abs. 1 zweiter Unterabsatz und Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
+| (Anm.: TP III.H.14 aufgehoben durch BGBl. II Nr. 130/2026) |
 
-| III.H.15. | Billigung einer Wertpapierbeschreibung für einen vereinfachten Prospekt auf der Grundlage der vereinfachten Offenlegungsregelung für Sekundäremissionen im Sinne von Art. 14 Abs. 1 und Art. 6 Abs. 3 Unterabs. 2 erster und dritter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
+| III.H.15. | Billigung einer Wertpapierbeschreibung als Einzeldokument für einen EU-Folgeprospekt im Sinne der Art. 14a in Verbindung mit Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 2 800 |
 
-| III.H.16. | Billigung einer speziellen Wertpapierbeschreibung für einen EU-Wachstumsprospekt im Sinne von Art. 15 Abs. 1 zweiter Unterabsatz und Art. 6 Abs. 3 zweiter Unterabsatz erster und dritter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
+| (Anm.: TP III.H.16 aufgehoben durch BGBl. II Nr. 130/2026) |
+
+| III.H.17. | Billigung eines Prospektes gemäß § 7 Abs. 1 KMG 2019 | 6 500 |
+
+| III.H.18. | Billigung eines Nachtrages zum Prospekt gemäß § 6 Abs. 1 in Verbindung mit § 7 Abs. 1 KMG 2019 | 940 |
 
 ### CSDR (Central Securities Depositories Regulation) – Verordnung (EU) Nr. 909/2014
 
