@@ -1,3 +1,3 @@
 ### Anlage B
 
-/Dokumente/Bundesnormen/NOR40114143/hauptdokument.img1is.png
+(Anm.: Anlage B als PDF dokumentiert)
