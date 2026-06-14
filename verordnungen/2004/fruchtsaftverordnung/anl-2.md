@@ -10,6 +10,8 @@
 
 | Schwarze Johannisbeere/Ribisel (*) | Ribes nigrum L. | 11,0 |
 
+| Kokosnuss (*) | Cocos nucifera L. | 4,5 |
+
 | Weintraube (*) | Vitis vinifera L. oder deren Hybride Vitis labrusca L. oder deren Hybride | 15,9 |
 
 | Grapefruit (*) | Citrus x paradisi Macfad. | 10,0 |

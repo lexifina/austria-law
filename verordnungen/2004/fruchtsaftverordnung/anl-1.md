@@ -48,7 +48,7 @@
 
 | Kranbeeren/Cranberries | 30 |
 
-| Quitten | 50 |
+| Quitten (Cydonia oblonga L.) | 50 |
 
 | Zitronen und Limetten | 25 |
 
