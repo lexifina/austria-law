@@ -238,7 +238,7 @@
 
 (4) Glasbecken dürfen nur dann Verwendung finden, wenn sie über ausreichend dimensionierte, seitlich angebrachte Belüftungsöffnungen verfügen und oben nicht dicht geschlossen sind.
 
-(5) Die Haltungseinrichtung muss dreidimensional strukturiert sein. Kleinnagern sind Rückzugsmöglichkeiten in Form von Häuschen, Papprollen, Rohren, Wurzeln oder zuvor heißgebrühter Korkeiche anzubieten. Nagern muss Nagematerial in Form von Holz, Ästen und dergleichen immer zur Verfügung stehen.
+(5) Die Haltungseinrichtung muss dreidimensional strukturiert sein. Kleinnagern sind Rückzugsmöglichkeiten in Form von Häuschen, Papprollen, Rohren, Wurzeln oder zuvor heißgebrühter Korkeiche anzubieten.
 
 (6) Boden und Einstreu müssen ständig in sauberem und trockenem Zustand gehalten werden. Die Einstreu muss so beschaffen sein, dass der gesamte Boden gleichmäßig rutschsicher bedeckt ist. Das verwendete Material muss saugfähig und gesundheitlich unbedenklich sein.
 
@@ -280,7 +280,7 @@
 
 (4) Den Tieren ist Einstreu aus grabefähigem Substrat in einer Mindesthöhe von 5 cm anzubieten.
 
-(5) Wird den Tieren ein Laufrad oder eine ähnliche Vorrichtung zur Verfügung gestellt, so muss diese verletzungssicher sein.
+(5) Wird den Tieren ein Laufrad oder eine ähnliche Vorrichtung zur Verfügung gestellt, so muss diese verletzungssicher und an ihre Größe angepasst sein.
 
 ### 3.5. Mindestanforderungen für die Haltung von Hausmäusen (Mus musculus):
 
@@ -348,27 +348,39 @@
 
 (4) Das Außengehege muss über eine ausreichende Anzahl gut isolierter und der Körpergröße der Tiere angepasster Schlafboxen verfügen.
 
-### 5. Mindestanforderung für die Haltung von Ratten (Rattus) und Mäusen (Mus) als Futtertiere zum Zwecke der Verfütterung in Tierheimen, Zoos sowie Tierhaltungen im Rahmen gewerblicher Tätigkeiten
+### 5. Mindestanforderungen für die kurzfristige (maximal 28 Tage) Haltung von Ratten (Rattus) und Mäusen (Mus) als Futtertiere zum Zwecke der Verfütterung
 
 ### 5.1. Allgemeine Bestimmungen:
 
-Abweichend von den Grundsätzen der Tierhaltung gemäß § 13 TSchG dürfen Ratten und Mäuse als Futtertiere unter den unten angeführten Mindestanforderungen gehalten werden, wenn zusätzlich sichergestellt ist, dass
+Ratten und Mäuse dürfen als Futtertiere unter den unten angeführten Mindestanforderungen gehalten werden, wenn zusätzlich sichergestellt ist, dass
 
 - 1. die Tiere nicht einzeln gehalten werden und
 
-- 2. eine staubfreie Einstreu verwendet wird und
+- 2. eine geeignete staubfreie Einstreu verwendet wird, welche sauber zu halten ist und in einer grabfähigen Höhe verfügbar ist und
 
 - 3. den Tieren im ausreichenden Maße Beschäftigungsmöglichkeiten, Nistmaterial und Versteckmöglichkeiten angeboten werden.
 
 ### 5.2. Käfiggrößen:
 
-Die Käfiggrößen haben folgende Maße aufzuweisen:
+Die in den nachstehenden Tabellen angeführten Größen der Käfige sind Mindestmaße. Die Anzahl der Tiere stellt die maximal zulässige Besatzdichte in diesen Käfigen dar.
 
-| Tierart | Mindestgrundfläche des Käfigs in cm2 | Mindesthöhe des Käfigs in cm | Mindestplatzbedarf pro Tier in cm2 |
+| Maus |
 
-| Maus (Mus) | 350 | 14 | 115 cm2 |
+| Anzahl Tiere mit Gewicht 20 g | Anzahl Tiere mit Gewicht 21 – 30 g | Anzahl Tiere mit Gewicht 30 g |
 
-| Ratte (Rattus) | 600 | 18 | 300 cm2 |
+| Grundfläche 360 cm², Höhe 14 cm | 5 | 4 | 3 |
+
+| Grundfläche 810 cm², Höhe 15 cm | 12 | 10 | 7 |
+
+| Grundfläche 1815 cm², Höhe 20 cm | 28 | 22 | 16 |
+
+| Ratte |
+
+| Anzahl Tiere mit Gewicht 250 g | Anzahl Tiere mit Gewicht 251 – 500 g | Anzahl Tiere mit Gewicht 500 g |
+
+| Grundfläche 810 cm², Höhe 18 cm | 3 | 2 | nicht zulässig |
+
+| Grundfläche 1815 cm², Höhe 20 cm | 9 | 4 | 3 |
 
 ### 6. Mindestanforderungen für die Haltung von Miniaturschweinen
 
@@ -1274,7 +1286,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (2) Die Gehegeeinrichtung ist mit einem Naturboden und befestigten Bodenteilen auszustatten. Badebecken sind bei der Tüpfelhyäne verpflichtend einzurichten. Ausreichend Versteck- und Rückzugsmöglichkeiten müssen vorhanden sein. Ein Wasser- oder Trockengraben als Gehegebegrenzung ist möglich. Die Gehegeumzäunung muss gegen Unterwühlen gesichert werden.
 
-(3) Die Tiere werden paar- oder gruppenweise gehalten. Geeignete Abtrennmöglichkeiten, vor allem für die Nacht, sind vorzusehen.
+(3) Die Tiere sind paar- oder gruppenweise zu halten. Geeignete Abtrennmöglichkeiten, vor allem für die Nacht, sind vorzusehen.
 
 (4) Als Nahrung ist Fleisch mit Knochen anzubieten. Dem Erdwolf als Termitenfresser ist tierisches Eiweiß in Form von Hackfleisch, Hundekuchen-Mehl, etc., pflanzlichen Produkten und Mineral- und Vitaminzusätzen in stark zerkleinerter Breiform anzubieten. Die Zugabe von Erde, Torf, Sand oder ähnlichen Ballaststoffen zu den Futtermitteln ist erforderlich.
 
@@ -1300,7 +1312,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (3) Die Gehegeeinrichtung muss einen gewachsenen Gehegeboden und Sandplätze umfassen. Eine Gliederung des Geheges in Nischen durch Sichtblenden wie Stämme, Felsen, Gebüsch müssen Rückzugsmöglichkeiten ermöglichen. Mehrere Wurf- und Schlafboxen sowie ein Badebecken für Waldhunde ist zur Verfügung zu stellen.
 
-(4) Wolf, Wildhund und Rothund werden in Rudeln, die meisten anderen Arten paarweise mit den Jungtieren gehalten.
+(4) Wolf, Wildhund und Rothund sind in Rudeln, die meisten anderen Arten paarweise mit den Jungtieren zu halten.
 
 (5) Als Futter sind Fleisch mit Knochen, frischgetötete ganze Futtertiere und für Mähnenwölfe und Waldhunde eine abwechslungsreiche Kost mit Fisch, Eiern, Obst und Gemüse anzubieten.
 

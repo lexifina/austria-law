@@ -8,7 +8,7 @@
 
 (1) Die Mindestanforderungen gelten für die Pflege erwachsener Tiere. Sie sind sinngemäß auf die Aufzucht junger Tiere anzuwenden, abweichenden Haltungsansprüchen ist jedoch Rechnung zu tragen.
 
-(2) Viele Schildkrötenarten werden sehr groß und erreichen bei guter Pflege ein hohes Alter von 25 bis 50 Jahre bei Wasserschildkröten, ein noch wesendlich höheres Alter bei Landschildkröten. Das ist bei der Anschaffung von Schildkröten zu berücksichtigen.
+(2) Viele Schildkrötenarten werden sehr groß und erreichen bei guter Pflege ein hohes Alter von 25 bis 50 Jahre bei Wasserschildkröten, ein noch wesentlich höheres Alter bei Landschildkröten. Das ist bei der Anschaffung von Schildkröten zu berücksichtigen.
 
 (3) Die Notwendigkeit eines natürlichen Lichteinfalls oder künstlicher Beleuchtung sind artgemäß zu berücksichtigen um den Tieren den Tag-Nacht-Rhythmus und die jahreszeitliche Schwankungen zwischen Kurztag und Langtag zu signalisieren. Notwendigen Ruhephasen, verbunden mit Lichtentzug und Temperaturabsenkung, im Extremfall Hibernation ist Rechnung zu tragen. Lokale Strahlungswärme ist für viele Schildkrötenarten zur Erreichung einer optimalen Körpertemperatur anzubieten.
 
@@ -362,7 +362,7 @@ Zimmerterrarium
 
 | Wasserteil: | Einrichtung: | ein Drittel des Terrariums als flacher Wasserteil; Ausstattung mit Schwimmpflanzen; Versteckplätze aus Pflanzen und Wurzeln; schattige Bereiche müssen vorhanden sein; Wärmestrahler über Landteil; UV-Strahler |
 
-| Bodengrund: | Mischung aus feines Sand, Erde und Rindenmulch; zum Eingraben geeignet |
+| Bodengrund: | Mischung aus feinem Sand, Erde und Rindenmulch; zum Eingraben geeignet |
 
 | Landteil: | Einrichtung: | Versteckplätze aus Wurzeln und Pflanzen; Sonnenplatz mit Wärmestrahler |
 
@@ -510,7 +510,7 @@ Terrarium/Mindestmaße
 
 Zimmerterrarium;
 
-| Einrichtung: | trukturierung mit Pflanzen, Steinen und Ästen; Versteckplätze; Trinkmöglichkeit; HQI- und Wärmestrahler |
+| Einrichtung: | Strukturierung mit Pflanzen, Steinen und Ästen; Versteckplätze; Trinkmöglichkeit; HQI- und Wärmestrahler |
 
 | Bodengrund: | Lehmerde, Sand, zum Eingraben geeignet, stellenweise Schotter |
 
@@ -1024,7 +1024,7 @@ Freilandterrarium
 
 | Temperatur | sollte nicht für längere Zeit unter 18 °C sinken |
 
-### 1.2.30. Geochelone solcata (Sporenschildkröte)
+### 1.2.30. Centrochelys sulcata (Spornschildkröte)
 
 Terrarium/Mindestmaße
 
@@ -2304,7 +2304,7 @@ Terrarium/Ausstattung
 
 Besondere Hinweise: Überwinterung: 3-4 Monate bei 10-15 ºC
 
-### 2.2.36. Epicrates cenchria cenchria (Rebenbogenboa)
+### 2.2.36. Epicrates cenchria cenchria (Regenbogenboa)
 
 Terrarium/Mindestmaße
 
@@ -2792,7 +2792,7 @@ Terrarium/Ausstattung
 
 Besondere Hinweise: Winter: Verkürzung der Beleuchtungsdauer um 2-4 Stunden und Absenkung der Temperatur um 3-4 ºC für 6-8 Wochen
 
-### 2.2.53. Morelia argus (Teppichpython)
+### 2.2.53. Morelia spilota (Teppichpython, Diamantpython)
 
 Terrarium/Mindestmaße
 

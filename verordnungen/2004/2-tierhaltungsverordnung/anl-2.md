@@ -542,7 +542,7 @@ für subtropische Arten: 10 m2.
 
 (3) Es ist verboten Greifvögel und Eulen schädlichem Stress durch die Nähe des Menschen oder anderer Tiere auszusetzen. Verhaltensgerechte Rückzugsmöglichkeiten sind zu gewährleisten. Greifvögel und Eulen in Schauhaltungen müssen in ausreichend großem Abstand von den Betrachtern untergebracht werden. Absperrungen vor Gehegen sind erforderlich, wenn die Maße der Volieren die Mindestanforderungen nicht um mindestens 50% überschreiten.
 
-(4) Das Verabreichen lebender Wirbeltiere zur Ernährung ist verboten. Ausnahmen zur Verabreiochung lebender Futtertiere zum Beispiel bei der Vorbereitung auf die Auswilderung sind gesondert behördlich zu genehmigen.
+(4) Das Verabreichen lebender Wirbeltiere zur Ernährung ist verboten. Ausnahmen zur Verabreichung lebender Futtertiere zum Beispiel bei der Vorbereitung auf die Auswilderung sind gesondert behördlich zu genehmigen.
 
 (5) Das Futter muss den ernährungsphysiologischen Bedarf der Vögel in ihren verschiedenen Entwicklungsstadien decken. Die Nahrung muss abwechslungsreich sein und neben dem Muskelfleisch, Knochen, Haare und Federn zur Gewöllebildung enthalten. Nach Bedarf sind Vitamine und Mineralstoffe zuzufüttern.
 
