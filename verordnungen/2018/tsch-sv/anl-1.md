@@ -107,3 +107,7 @@ Die Spalte 3 bezeichnet bei der Haltung mehrerer Tiere die Mindestfläche für d
 Die Spalte 4 bezeichnet bei der Haltung mehrerer Tiere die Mindestfläche für jedes weitere gehaltene Tier.
 
 Die Spalte 5 bezeichnet die Mindesthöhe (Wassertiefe) der Unterkunft, unabhängig von der Anzahl der darin gehaltenen Tiere.
+
+### 4. Zierfische
+
+Bei Süßwasserfischen sind Aquarien mit mindestens 54 Liter Rauminhalt (Länge 60 cm x Breite 30 cm x Höhe 30 cm) zu verwenden. Bei Meerwasserfischen sind Aquarien mit mindestens 200 Liter Rauminhalt (Länge 100 cm x Breite 50 cm x Höhe 40 cm) zu verwenden. Zur Therapie und Aufzucht von Jungfischen bis zur stabilen Futteraufnahme dürfen die Mindestmaße vorübergehend unterschritten werden. Kleinere Aquarien sind nur stabil, wenn sie in direktem Zusammenhang mit Aquarien der Mindestgröße stehen.
