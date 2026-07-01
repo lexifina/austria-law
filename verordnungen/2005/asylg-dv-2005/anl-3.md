@@ -1,7 +1,1 @@
-### Anlage C
-
-## Aufenthaltsberechtigungskarte
-
-### Vorderseite und Rückseite
-
-/Dokumente/Bundesnormen/NOR40181559/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40278848/hauptdokument.img1is.png

@@ -1,3 +1,3 @@
 ### Anlage A
 
-(Anm.: Anlage A ist als PDF dokumentiert.)
+/Dokumente/Bundesnormen/NOR40278846/hauptdokument.img1is.png
