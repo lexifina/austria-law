@@ -128,10 +128,6 @@
 
 | Kanzleiassistent/Kanzleiassistentin | Bürokaufmann/Bürokauffrau |
 
-| Karosseriebautechnik | Metalltechnik – Hauptmodul Fahrzeugbautechnik |
-
-| Karosseriebautechnik | Lackiertechnik |
-
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
 
 | Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Fußpflege (Podologie) |

@@ -80,7 +80,7 @@
 
 | Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
 
-| Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Bahnreise- und Mobilitätsservice | 1. | voll |
 
@@ -162,7 +162,7 @@
 
 | Konditorei (Zuckerbäckerei) | 1. 2. | voll halb |
 
-| Backtechnologie (Ausbildungsversuch) | 3,5 | Bäckerei | 1. 2. 3. | voll voll voll |
+| Backtechnologie | 3,5 | Bäckerei | 1. 2. 3. | voll voll voll |
 
 | Konditorei (Zuckerbäckerei) | 1. 2. | voll halb |
 
@@ -588,7 +588,9 @@
 
 | Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
 
-| Bildhauerei | 3 | Steinmetz/Steinmetzin | 1. | voll |
+| Bildhauerei | 3 | Präparation | 1. | voll |
+
+| Steinmetz/Steinmetzin | 1. | voll |
 
 | Steinmetztechnik | 1. | voll |
 
@@ -1410,7 +1412,7 @@
 
 | Labortechnik | 1. | voll |
 
-| Eventkaufmann/ Eventkauffrau (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
+| Eventkaufmann/ Eventkauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
 
@@ -1574,9 +1576,7 @@
 
 | Zimmereitechnik | 1. | voll |
 
-| Fertigungsmesstechnik (Ausbildungsversuch) | 4 | Karosseriebautechnik | 1. | voll |
-
-| Lebensmitteltechnik | 1. | voll |
+| Fertigungsmesstechnik (Ausbildungsversuch) | 4 | Lebensmitteltechnik | 1. | voll |
 
 | Metalltechnik | 1. | voll |
 
@@ -1860,7 +1860,7 @@
 
 | Abwassertechnik | 1. | voll |
 
-| Präparator/Präparatorin | 1. | voll |
+| Präparation | 1. | voll |
 
 | Gießereitechnik – Eisen- und Stahlguss – Nichteisenmetallguss | 4 | Metalltechnik | 1. | voll |
 
@@ -1872,39 +1872,17 @@
 
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 
-| Glasbautechnik | 3 bzw. 4 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
-
-| Glasmacherei | 1. | voll |
+| Glasbautechnik | 3 bzw. 4 | Glasformung und Glasveredelung | 1. | voll |
 
 | Glas-Verfahrenstechnik | 1. | voll |
 
-| Hohlglasveredler – Gravur Hohlglasveredlerin – Gravur | 1. | voll |
-
-| Hohlglasveredler – Kugeln Hohlglasveredlerin – Kugeln | 1. | voll |
-
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 3 | Glasbautechnik | 1. | voll |
-
-| Glasmacherei | 1. | voll |
-
-| Hohlglasveredler – Gravur Hohlglasveredlerin – Gravur | 1. | voll |
-
-| Hohlglasveredler – Kugeln Hohlglasveredlerin – Kugeln | 1. | voll |
-
-| Glasmacherei | 3 | Glasbautechnik | 1. | voll |
-
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
+| Glasformung und Glasveredelung | 3 | Glasbautechnik | 1. | voll |
 
 | Glas-Verfahrenstechnik | 1. | voll |
-
-| Hohlglasveredler – Glasmalerei Hohlglasveredlerin – Glasmalerei | 1. | voll |
-
-| Hohlglasveredler – Gravur Hohlglasveredler – Gravur | 1. | voll |
-
-| Hohlglasveredler – Kugeln Hohlglasveredler – Kugeln | 1. | voll |
 
 | Glas-Verfahrenstechnik | 3,5 | Glasbautechnik | 1. | voll |
 
-| Glasmacherei | 1. | voll |
+| Glasformung und Glasveredelung | 1. | voll |
 
 | Lebensmitteltechnik | 1. | voll |
 
@@ -2091,34 +2069,6 @@
 | Zimmereitechnik | 1. | voll |
 
 | Hörgeräteakustiker/ Hörgeräteakustikerin | 3 | Augenoptik | 1. | voll |
-
-| Hohlglasveredler/ Hohlglasveredlerin – Glasmalerei | 3 | Glasmacherei | 1. | voll |
-
-| Hohlglasveredler/Hohlglasveredlerin – Gravur | 1. 2. 3. | voll voll voll |
-
-| Hohlglasveredler/Hohlglasveredlerin – Kugeln | 1. 2. 3. | voll voll voll |
-
-| Kerammaler/Kerammalerin | 1. | voll |
-
-| Hohlglasveredler/ Hohlglasveredlerin – Gravur | 3 | Glasbautechnik | 1. | voll |
-
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
-
-| Glasmacherei | 1. | voll |
-
-| Hohlglasveredler/Hohlglasveredlerin – Glasmalerei | 1. 2. 3. | voll voll voll |
-
-| Hohlglasveredler/Hohlglasveredlerin – Kugeln | 1. 2. 3. | voll voll voll |
-
-| Hohlglasveredler/ Hohlglasveredlerin – Kugeln | 3 | Glasbautechnik | 1. | voll |
-
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
-
-| Glasmacherei | 1. | voll |
-
-| Hohlglasveredler/Hohlglasveredlerin – Glasmalerei | 1. 2. 3. | voll voll voll |
-
-| Hohlglasveredler/Hohlglasveredlerin – Gravur | 1. 2. 3. | voll voll voll |
 
 | Holzblasinstrumentenerzeugung | 3 | – | – |
 
@@ -2460,7 +2410,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Industriekaufmann/ Industriekauffrau (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
+| Industriekaufmann/ Industriekauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
 
@@ -2674,7 +2624,7 @@
 
 | Platten- und Fliesenleger/Platten- und Fliesenlegerin | 1. | voll |
 
-| Kerammaler/ Kerammalerin | 2 | Hohlglasveredler/Hohlglasveredlerin – Glasmalerei | 1. | voll |
+| Kerammaler/ Kerammalerin | 2 | Glasformung und Glasveredelung – Schwerpunkt Glasmalerei | 1. | voll |
 
 | Klavierbau | 3,5 | – | – |
 
@@ -2818,8 +2768,6 @@
 
 | Kälteanlagentechnik | 1. | voll |
 
-| Karosseriebautechnik | 1. | voll |
-
 | Land- und Baumaschinentechnik | 1. | voll |
 
 | 2. | voll |
@@ -2865,8 +2813,6 @@
 | Installations- und Gebäudetechnik | 1. | voll |
 
 | Kälteanlagentechnik | 1. | voll |
-
-| Karosseriebautechnik | 1. | voll |
 
 | Land- und Baumaschinentechnik | 1. 2. | voll voll |
 
@@ -3067,8 +3013,6 @@
 | Metallbearbeitung | 1. | voll |
 
 | Metalltechnik | 1. | voll |
-
-| Obst- und Gemüsekonservierer/ Obst- und Gemüsekonserviererin | 1. | voll |
 
 | Prozesstechnik | 1. | voll |
 
@@ -3312,8 +3256,6 @@
 
 | Kälteanlagentechnik | 1. | voll |
 
-| Karosseriebautechnik | 1. | voll |
-
 | Konstrukteur/Konstrukteurin |
 
 | – Installations- und Gebäudetechnik | 1. | voll |
@@ -3390,8 +3332,6 @@
 
 | Lebensmitteltechnik | 1. 2. | voll voll |
 
-| Obst- und Gemüsekonservierer Obst- und Gemüsekonserviererin | 1. | voll |
-
 | Mobilitätsservice | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
@@ -3467,10 +3407,6 @@
 | Schuhmacher/Schuhmacherin | 1. 2. | voll voll |
 
 | Schuhfertigung | 1. | voll |
-
-| Obst- und Gemüsekonservierer/ Obst- und Gemüsekonserviererin | 2 | Milchtechnologie | 1. | voll |
-
-| Lebensmitteltechnik | 1. | voll |
 
 | Ofenbau- und Verlegetechnik | 4 | Hafner/Hafnerin | 1. 2. 3. | voll voll voll |
 
@@ -3692,9 +3628,11 @@
 
 | Polsterer/Polsterin | 3 | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. 2. | voll voll |
 
-| Präparator | 3 | Gerberei | 1. | voll |
+| Präparation | 3 | Bildhauerei | 1. | voll |
 
-| Schädlingsbekämpfer | 1. | voll |
+| Gerberei | 1. | voll |
+
+| Schädingsbekämpfer/ Schädlingsbekämpferin | 1. | voll |
 
 | Prozesstechnik | Abwassertechnik | 1. | voll |
 
@@ -3876,7 +3814,7 @@
 
 | Labortechnik | 1. | voll |
 
-| Präparator | 1. | voll |
+| Präparation | 1. | voll |
 
 | Schuhfertigung | 3 | Oberteilherrichter/Oberteilherrichterin | 1. 2. | voll voll |
 
@@ -4438,9 +4376,9 @@
 
 | Tierärztliche Ordinationsassistenz | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 
-| Tierpfleger/Tierpflegerin | 1. | voll |
+| Tierpflege | 1. | voll |
 
-| Tierpfleger | 3 | Tierärztliche Ordinationsassistenz | 1. | voll |
+| Tierpflege | 3 | Tierärztliche Ordinationsassistenz | 1. | voll |
 
 | Tischlerei | 3 | Bootbauer/ Bootbauerin | 1. | voll |
 
@@ -4769,8 +4707,6 @@
 | Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. 2. | voll voll |
 
 | Wagner | 3 | Fassbinder/Fassbinderin | 1. | voll |
-
-| Karosseriebautechnik | 1. | voll |
 
 | Land- und Baumaschinentechnik | 1. | voll |
 
