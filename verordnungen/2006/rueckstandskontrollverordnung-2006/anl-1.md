@@ -1,47 +1,57 @@
 ### Anhang
 
-### GRUPPE A – Stoffe mit anaboler Wirkung und gemäß arzneimittelrechtlichen Vorschriften nicht zugelassene Stoffe
+### Gruppe A – Pharmakologisch wirksame Stoffe, die für der Lebensmittelgewinnung dienende Tiere verboten oder nicht zugelassen sind
 
-- 1. Stilbene, Stilbenderivate, ihre Salze und Ester;
+- 1. Stoffe mit hormonaler bzw. thyreostatischer Wirkung und β-Agonisten, deren Verwendung durch die Richtlinie 96/22/EG über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß- Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG, ABl. Nr. L 125 vom 23. Mai 1996 S. 3 verboten ist:
 
-- 2. Thyreostatika;
+  - a) Stilbene
 
-- 3. Steroide;
+  - b) Thyreostatika
 
-- 4. Resorcylsäure-Lactone (einschließlich Zeranol);
+  - c) Steroide
 
-- 5. Beta-Agonisten;
+  - d) Resorcylsäure-Lactone (einschließlich Zeranol)
 
-- 6. Stoffe der Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010
+  - e) β-Agonisten
 
-### GRUPPE B – Tierarzneimittel (einschließlich nicht registrierter Stoffe, die zu tiermedizinischen Zwecken verwendet werden können) und Kontaminanten
+- 2. Verbotene Stoffe, die in Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010 aufgeführt sind:
 
-- 1. Stoffe mit antibakterieller Wirkung, einschließlich Sulfonamide und Quinolone;
+  - a) Chloramphenicol
 
-- 2. sonstige Tierarzneimittel:
+  - b) Nitrofurane
 
-  - a) Anthelmintika,
+  - c) Dimetridazol, Metronidazol, Ronidazol und andere Nitroimidazole
 
-  - b) Kokzidiostatika, einschließlich Nitroimidazole,
+  - d) Sonstige Stoffe
 
-  - c) Carbamate und Pyrethroide,
+- 3. Pharmakologisch wirksame Stoffe, die nicht in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 aufgeführt sind, oder Stoffe, die nach der Verordnung (EG) Nr. 1831/2003 über Zusatzstoffe zur Verwendung in der Tierernährung, ABl. Nr. L 268 vom 18. Oktober 2003 S. 29 in der Union nicht für die Verwendung in Futtermitteln für der Lebensmittelgewinnung dienender Tiere zugelassen sind:
 
-  - d) Beruhigungsmittel,
+  - a) Farbstoffe
 
-  - e) nicht steroidale entzündungshemmende Mittel,
+  - b) Pflanzenschutzmittel gemäß Verordnung (EU) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24. November 2009 S. 1und Biozidprodukte gemäß Verordnung (EU) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten, ABl. Nr. L 167 vom 27. Juni 2012 S. 1, die in der Haltung von der Lebensmittelgewinnung dienenden Tiere verwendet werden dürfen
 
-  - f) sonstige Stoffe mit pharmakologischer Wirkung;
+  - c) Antimikrobielle Stoffe
 
-- 3. andere Stoffe und Umweltkontaminanten:
+  - d) Kokzidiostatika, Histomonostatika und andere Mittel gegen Parasiten
 
-  - a) organische Chlorverbindungen, einschließlich polychlorierte Biphenyle (PCB),
+  - e) Proteo- und Peptidhormone
 
-  - b) organische Phosphorverbindungen,
+  - f) Entzündungshemmende Mittel, Beruhigungsmittel und sonstige pharmakologisch wirksame Stoffe
 
-  - c) chemische Elemente,
+  - g) Virostatika
 
-  - d) Mykotoxine,
+### Gruppe B — Pharmakologisch wirksame Stoffe, die für der Lebensmittelgewinnung dienende Tiere zugelassen sind
 
-  - e) Farbstoffe,
+- 1. Pharmakologisch wirksame Stoffe, die in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 aufgeführt sind:
 
-  - f) sonstige Stoffe und Kontaminanten
+  - a) Antimikrobielle Stoffe
+
+  - b) Insektizide, Fungizide, Anthelmintika und andere Mittel gegen Parasiten
+
+  - c) Beruhigungsmittel
+
+  - d) Nicht steroidale entzündungshemmende Mittel, Kortikosteroide und Glukokortikoide
+
+  - e) Sonstige pharmakologisch wirksame Stoffe
+
+- 2. Nach Unionsrecht zulässige Kokzidiostatika und Histomonostatika, für die in Unionsvorschriften Höchstgehalte und Rückstandshöchstmengen festgelegt sind
