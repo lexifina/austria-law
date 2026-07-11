@@ -126,7 +126,13 @@ sämtliche Zubereitungen der unter IV.1. angeführten Suchtgifte, wenn sie nicht
 
 ### IV.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach IV.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
 
+4-Brommethcathinon, 4-BMC
+
 Buprenorphin
+
+2-Methylmethcathinon, 2-MMC
+
+N-Ethylnorpentedron, NEP
 
 Pentazocin
 
