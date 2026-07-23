@@ -130,7 +130,7 @@ Tabelle 3: Einteilung der Geräte und Verwertungsziele ab 15. August 2018:
 
 | Kühl- und Gefriergeräte | Wärmeüberträger | 85 | 80 | 2000 |
 
-| Bildschirmgeräte einschließlich Bildröhrengeräte | Bildschirme, Monitore und Geräte, die Bildschirme mit einer Oberfläche von mehr als 100 cm 2 enthalten | 80 | 70 | 1500 |
+| Bildschirmgeräte einschließlich Bildröhrengeräte | Bildschirme, Monitore und Geräte, die Bildschirme mit einer Oberfläche von mehr als 100 cm2 enthalten | 80 | 70 | 1500 |
 
 | Elektrokleingeräte* | Kleingeräte | 75 | 55 | 1500 |
 
@@ -138,8 +138,6 @@ Tabelle 3: Einteilung der Geräte und Verwertungsziele ab 15. August 2018:
 
 | Gasentladungslampen | Lampen | - | 80 | 300 |
 
-| Beleuchtungskörper – klein (LED-Lampen mit standardisierter Fassung) | 75 | 55 |
-
 | Photovoltaikmodule | Photovoltaikmodule | 85 | 80 | - |
 
-*Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner oder gleich 50 cm ist
+*Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner oder gleich 50 cm ist.
