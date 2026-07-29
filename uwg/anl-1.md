@@ -88,4 +88,6 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 
   - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten durch den Verbraucher abhängig gemacht wird.
 
+- 31a. Die wiederholte Aufforderung an einen Verbraucher, der Empfänger von Dienstleistungen ist, beim Abschluss von Finanzdienstleistungsverträgen im Fernabsatz auf einer Online-Schnittstelle eine Auswahl zu treffen, wenn eine solche Auswahl bereits getroffen wurde, insbesondere durch die Einblendung eines Pop-up-Fensters, mit der die Nutzererfahrung beeinträchtigt wird.
+
 - 32. Das Verlangen eines Betreibers einer Buchungsplattform gegenüber einem Beherbergungsunternehmen, dass dieses auf anderen Vertriebswegen inklusive seiner eigenen Website keinen günstigeren Preis oder keine anderen günstigeren Bedingungen als auf der Buchungsplattform anbieten darf.
