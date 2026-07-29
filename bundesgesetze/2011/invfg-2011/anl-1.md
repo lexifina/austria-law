@@ -40,7 +40,7 @@ I. Investmentfonds
 
 - 1.12. Modalitäten und Bedingungen für die Ausgabe und/oder den Verkauf der Anteile
 
-- 1.13. Modalitäten und Bedingungen der Rücknahme oder Auszahlung der Anteile und Voraussetzungen, unter denen diese ausgesetzt werden kann
+- 1.13. Modalitäten und Bedingungen des Rückkaufs und der Rücknahme der Anteile sowie Voraussetzungen, unter denen die Zeichnung, der Rückkauf und die Rücknahme ausgesetzt oder andere Liquiditätsmanagement-Instrumente eingesetzt werden können
 
 - 1.14. Beschreibung der Regeln für die Ermittlung und Verwendung der Erträge
 
@@ -190,7 +190,7 @@ III. Investmentgesellschaft
 
 - 1.12. Modalitäten und Bedingungen für die Ausgabe und/oder den Verkauf der Anteile
 
-- 1.13. Modalitäten und Bedingungen der Rücknahme oder Auszahlung der Anteile und Voraussetzungen, unter denen diese ausgesetzt werden kann. Im Falle von Investmentgesellschaften mit unterschiedlichen Teilfonds, Angabe der Art und Weise, wie ein Anteilinhaber von einem Teilfonds in den anderen wechseln kann, und welche Kosten damit verbunden sind
+- 1.13. Modalitäten und Bedingungen des Rückkaufs und der Rücknahme der Anteile sowie Voraussetzungen, unter denen die Zeichnung, der Rückkauf und die Rücknahme ausgesetzt oder andere Liquiditätsmanagement-Instrumente eingesetzt werden können. Im Falle von Investmentgesellschaften mit unterschiedlichen Teilfonds, Angabe der Art und Weise, wie ein Anteilinhaber von einem Teilfonds in den anderen wechseln kann, und welche Kosten damit verbunden sind
 
 - 1.14. Beschreibung der Regeln für die Ermittlung und Verwendung der Erträge
 
