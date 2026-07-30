@@ -125,3 +125,5 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 40. § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 ist erstmals anzuwenden auf Umgründungen mit einem Stichtag nach dem 30. Juni 2023.
 
 - 41. § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 ist erstmals anzuwenden auf Umgründungen, die nach dem 31. Dezember 2023 beschlossen oder vertraglich unterfertigt werden.
+
+- 42. § 9 Abs. 1 Z 3 letzter Teilstrich in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit 1. Jänner 2028 in Kraft und ist erstmalig auf Umwandlungen mit einem Stichtag nach dem 31. Dezember 2027 anzuwenden.
