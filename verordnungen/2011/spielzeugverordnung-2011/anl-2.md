@@ -74,9 +74,9 @@
 
 - 2. Spielzeug, bei dem es sich selbst um Stoffe oder Gemische handelt, muss auch
 
-  - a) der Chemikalienverordnung 1999 – ChemV, BGBl. II Nr. 81/2000, zuletzt geändert durch BGBl. II Nr. 393/2008,
+(Anm.: lit. a aufgehoben durch Z 4, BGBl. II Nr. 225/2026)
 
-  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013, und
+  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023, und
 
   - c) der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31. Dezember 2008 in der jeweils geltenden Fassung, – soweit anwendbar – in Bezug auf die Einstufung, Verpackung und Kennzeichnung bestimmter Stoffe und Gemische
 
@@ -465,6 +465,8 @@ Spielzeug muss allen einschlägigen im Rahmen von Kapitel III des Vertrags zur G
 | Stoff | Einstufung | Erlaubte Verwendung |
 
 | Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen |
+
+| Cobalt | CMR 1B | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl als Verunreinigung des im nichtrostenden Stahl enthaltenen Nickels In Spielzeugteilen, die elektrischen Strom leiten sollen In Neodym-Magneten, die in Spielzeug verwendet werden, wenn diese Magnete nicht verschluckt oder eingeatmet werden können |
 
 ### Anlage 2, Anhang B
 
