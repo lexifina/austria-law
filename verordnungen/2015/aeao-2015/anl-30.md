@@ -8,7 +8,7 @@ Das Sonderfach Strahlentherapie-Radioonkologie umfasst die Indikationsstellung, 
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 

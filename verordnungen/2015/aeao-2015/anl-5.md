@@ -8,7 +8,7 @@ Das Sonderfach Augenheilkunde und Optometrie umfasst die Vorbeugung, Erkennung, 
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 

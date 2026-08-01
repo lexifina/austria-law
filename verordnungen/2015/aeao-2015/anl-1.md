@@ -20,7 +20,7 @@ Die wesentlichen Aufgaben des Sonderfaches für Allgemeinmedizin und Familienmed
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 33 Monate Sonderfach-Grundausbildung
 

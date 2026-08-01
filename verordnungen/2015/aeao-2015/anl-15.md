@@ -12,7 +12,7 @@ Das Sonderfach Klinische Immunologie umfasst die Diagnostik, die Durchführung s
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -28,7 +28,7 @@ Das Sonderfach Klinische Immunologie und Spezifische Prophylaxe und Tropenmedizi
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 

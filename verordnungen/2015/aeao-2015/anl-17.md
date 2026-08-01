@@ -12,7 +12,7 @@ Das Sonderfach Klinische Mikrobiologie und Hygiene umfasst die Diagnostik und Be
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 
@@ -28,7 +28,7 @@ Das Sonderfach Klinische Mikrobiologie und Virologie umfasst neben der Mikrobiol
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 

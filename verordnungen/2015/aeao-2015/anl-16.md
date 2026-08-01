@@ -12,7 +12,7 @@ Das Sonderfach Klinische Pathologie und Molekularpathologie umfasst die Prävent
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 
@@ -28,7 +28,7 @@ Das Sonderfach Klinische Pathologie und Neuropathologie umfasst neben der gesamt
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 

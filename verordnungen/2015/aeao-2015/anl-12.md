@@ -12,7 +12,7 @@ Das Sonderfach Innere Medizin umfasst die Prävention, Diagnostik und Behandlung
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -28,7 +28,7 @@ Das Sonderfach Innere Medizin und Angiologie umfasst neben der gesamten Inneren 
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -44,7 +44,7 @@ Das Sonderfach Innere Medizin und Endokrinologie und Diabetologie umfasst neben 
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -60,7 +60,7 @@ Das Sonderfach Innere Medizin und Gastroenterologie und Hepatologie umfasst nebe
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -76,7 +76,7 @@ Das Sonderfach Innere Medizin und Hämatologie und internistische Onkologie umfa
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -92,7 +92,7 @@ Das Sonderfach Innere Medizin und Infektiologie umfasst neben der gesamten Inner
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -108,7 +108,7 @@ Das Sonderfach Innere Medizin und Intensivmedizin umfasst neben der gesamten Inn
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -124,7 +124,7 @@ Das Sonderfach Innere Medizin und Kardiologie umfasst neben der gesamten Inneren
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -140,7 +140,7 @@ Das Sonderfach Innere Medizin und Nephrologie umfasst neben der gesamten Inneren
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -156,7 +156,7 @@ Das Sonderfach Innere Medizin und Pneumologie umfasst neben der gesamten Inneren
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 
@@ -172,7 +172,7 @@ Das Sonderfach Innere Medizin und Rheumatologie umfasst neben der gesamten Inner
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 27 Monate Sonderfach–Grundausbildung
 

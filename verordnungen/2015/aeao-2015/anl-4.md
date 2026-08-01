@@ -8,7 +8,7 @@ Das Sonderfach Arbeitsmedizin und angewandte Physiologie umfasst die Beschäftig
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung einschließlich eines Ausbildungslehrgangs gemäß der Verordnung des Bundesministers für Gesundheit über die arbeitsmedizinische Ausbildung von Ärztinnen und Ärzten, BGBl. Nr. 489/1995, der auch geblockt veranstaltet werden kann
 

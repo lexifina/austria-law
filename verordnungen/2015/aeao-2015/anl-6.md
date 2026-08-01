@@ -12,7 +12,7 @@ Das Sonderfach Allgemeinchirurgie und Viszeralchirurgie umfasst die Vorbeugung, 
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 15 Monate Sonderfach–Grundausbildung
 
@@ -28,7 +28,7 @@ Das Sonderfach Allgemeinchirurgie und Gefäßchirurgie umfasst neben der gesamte
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 15 Monate Sonderfach–Grundausbildung
 
@@ -44,7 +44,7 @@ Das Sonderfach Herzchirurgie umfasst die Vorbeugung, Erkennung, konservative und
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 15 Monate Sonderfach–Grundausbildung
 
@@ -60,7 +60,7 @@ Das Sonderfach Kinder- und Jugendchirurgie umfasst die Vorbeugung, Erkennung, ko
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 15 Monate Sonderfach–Grundausbildung
 
@@ -76,7 +76,7 @@ Das Sonderfach Neurochirurgie umfasst die Vorbeugung, Erkennung, konservative un
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 
@@ -92,7 +92,7 @@ Das Sonderfach Plastische, Rekonstruktive und Ästhetische Chirurgie umfasst die
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 36 Monate Sonderfach–Grundausbildung
 
@@ -108,7 +108,7 @@ Das Sonderfach Thoraxchirurgie umfasst die Vorbeugung, Erkennung, konservative u
 
 ## B. Mindestdauer der Ausbildung
 
-- 1. 9 Monate Basisausbildung
+- 1. 6 Monate Basisausbildung
 
 - 2. 15 Monate Sonderfach–Grundausbildung
 
