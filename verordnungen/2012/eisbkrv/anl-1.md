@@ -36,13 +36,7 @@ wobei für die jeweilige Richtung der größere Wert maßgebend ist.
 
 - 2. Ermittlung der Sperrstrecke d und dF bei der Sicherung durch Lichtzeichen
 
-  - a) Die Sperrstrecke d für Fahrzeugverkehr beginnt
-
-    - – wenn das Straßenfahrzeug den auf der rechten Fahrbahnseite angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
-
-    - – wenn das Straßenfahrzeug jene Stelle, die mindestens 3,0 m vor der nächstgelegenen Schiene liegt, zuerst erreicht, bei der mindestens 3,0 m vor der nächstgelegenen Schiene entfernten Stelle,
-
-und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist.
+  - a) Die Sperrstrecke d für Fahrzeugverkehr beginnt an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben, und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist.
 
   - b) Die Sperrstrecke dF für Fußgängerverkehr beginnt
 
@@ -54,13 +48,7 @@ und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der 
 
 - 3. Ermittlung der Sperrstrecken d1 und dF bei der Sicherung durch Lichtzeichen mit Halbschranken oder bei der Sicherung durch Lichtzeichen mit Vollschranken mit versetztem Schließen der Schrankenbäume
 
-  - a) Der Teil d1 der Sperrstrecke d bei Fahrzeugverkehr beginnt
-
-    - – wenn das Straßenfahrzeug den vor dem Schrankenbaum (Halbschranken bzw. Zufahrtsschranken) auf der rechten Fahrbahnseite angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
-
-    - – wenn das Straßenfahrzeug den Zufahrtsschranken zuerst erreicht oder wenn keine Lichtzeichen als Anhaltegebot vorgesehen sind, vor dem Zufahrtsschranken
-
-und endet nach dem Zufahrtsschranken.
+  - a) Der Teil d1 der Sperrstrecke d bei Fahrzeugverkehr beginnt an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben, und endet nach dem Zufahrtsschranken.
 
   - b) Die Sperrstrecke dF bei Lichtzeichen mit Halbschranken beginnt bei Fußgängerverkehr auf jener Bahnseite, die durch den Schrankenbaum des Halbschrankens nicht gesperrt wird,
 
@@ -80,13 +68,7 @@ und endet nach dem Zufahrtsschranken.
 
 - 4. Ermittlung der Sperrstrecken d und dF bei der Sicherung durch Lichtzeichen mit Vollschranken
 
-  - a) Die Sperrstrecke d beginnt bei Fahrzeugverkehr
-
-    - – wenn das Straßenfahrzeug den vor dem Schrankenbaum auf der rechten Fahrbahnseite angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
-
-    - – wenn das Straßenfahrzeug den Schrankenbaum zuerst erreicht, vor dem Schrankenbaum,
-
-und endet nach dem nach der letzten Schiene angeordneten Schrankenbaum.
+  - a) Die Sperrstrecke d beginnt bei Fahrzeugverkehr an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben, und endet nach dem nach der letzten Schiene angeordneten Schrankenbaum.
 
   - b) Die Sperrstrecke dF beginnt bei Fußgängerverkehr
 
@@ -98,6 +80,6 @@ und endet nach dem nach der letzten Schiene angeordneten Schrankenbaum.
 
 - 5. Ermittlung der Sperrstrecken d und dF bei der Sicherung durch Gewährleisten des erforderlichen Sichtraumes oder durch Abgabe akustischer Signale vom Schienenfahrzeug aus
 
-  - a) Die Sperrstrecke d beginnt auf Höhe des Standortes des Andreaskreuzes, jedoch an einer mindestens 3,0 m von der nächstgelegenen Schiene entfernten Stelle, und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist. Eine Berechnung der Sperrstrecke d ist nur zulässig, wenn der Verlauf der Straße einschließlich eines Straßenstückes beiderseits der Bahn mit einer Länge von jeweils etwa 25 m (gemessen jeweils von der nächstgelegenen Schiene) sowie der Verlauf der Bahn im Bereich der Eisenbahnkreuzung geradlinig ist. Erforderlichenfalls dürfen unterschiedliche Werte, die sich aus den Verkehrsrichtungen der Straße ergeben, berücksichtigt werden.
+  - a) Die Sperrstrecke d beginnt an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist. Eine Berechnung der Sperrstrecke d ist nur zulässig, wenn der Verlauf der Straße einschließlich eines Straßenstückes beiderseits der Bahn mit einer Länge von jeweils etwa 25 m (gemessen jeweils von der nächstgelegenen Schiene) sowie der Verlauf der Bahn im Bereich der Eisenbahnkreuzung geradlinig ist. Erforderlichenfalls dürfen unterschiedliche Werte, die sich aus den Verkehrsrichtungen der Straße ergeben, berücksichtigt werden.
 
   - b) Die Sperrstrecke dF beginnt auf Höhe des Standortes des Andreaskreuzes, jedoch an einer mindestens 3,0 m von der nächstgelegenen Schiene entfernten Stelle, und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist. Eine Berechnung der Sperrstrecke dF ist nur zulässig, wenn der Verlauf der Straße oder des Weges einschließlich eines Straßen- oder Wegstückes beiderseits der Bahn mit einer Länge von jeweils etwa 3,0 m (gemessen jeweils von der nächstgelegenen Schiene) sowie der Verlauf der Bahn im Bereich der Eisenbahnkreuzung geradlinig ist. Erforderlichenfalls dürfen unterschiedliche Werte, die sich aus den Verkehrsrichtungen der Straße ergeben, berücksichtigt werden.
