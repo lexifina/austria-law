@@ -66,7 +66,7 @@ Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende schulautonome Rege
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein11) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -122,6 +122,8 @@ ________________________
 
 10 An den Oberstufenrealgymnasien für Schisport in Stams und in Saalfelden kann jeweils im Rahmen der Bildungsanstalt für Leistungssport (Statut) zusätzlich ein schulautonomer Pflichtgegenstand „Hochleistungstraining“ im Ausmaß von bis zu 75 Wochenstunden, in Stams darüber hinaus eine verbindliche Übung „Praktische Schiausbildung“ im Ausmaß von bis zu 40 Wochenstunden, geführt werden. Die Summe der Gesamtwochenstundenzahl ist jeweils entsprechend anzupassen.
 
+11 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 2. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Darstellender Geometrie oder ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie:
 
 | Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrverpflichtungsgruppe2) |
@@ -132,7 +134,7 @@ ________________________
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein10) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -190,6 +192,8 @@ _______________________________
 
 9 An Privatschulen, deren religionsgesellschaftliche Oberbehörde eine Israelitische Kultusgemeinde ist, können die schulautonomen Pflichtgegenstände „Hebräisch“ und „Jüdische Geschichte“ im Ausmaß von insgesamt 18 Wochenstunden geführt und kann die Gesamtwochenstundenzahl auf 136 erhöht werden.
 
+10 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 3. Ermächtigung für schulautonome Lehrplanbestimmungen im Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung:
 
 | Pflichtgegenstände (Kernbereich) | Summe Oberstufe1) | Lehrverpflichtungsgruppe2) |
@@ -200,7 +204,7 @@ _______________________________
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein6) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -248,6 +252,8 @@ ___________________________
 
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
 
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 4. Soweit keine schulautonomen Lehrplanbestimmungen bestehen (subsidiäre Stundentafel):
 
 ## Oberstufenrealgymnasium mit Darstellender Geometrie oder ergänzendem Unterricht in Biologie und Umweltbildung, Physik sowie Chemie
@@ -262,9 +268,9 @@ ___________________________
 
 | Erste lebende Fremdsprache | (6) | 3 | 3 | 3 | 3 | 12 (+6) | (I) |
 
-| Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
+| Zweite lebende Fremdsprache / Latein7) | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img1is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img2is.jpg | (+2) | III |
+| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img1is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img2is.jpg | (+2) | III |
 
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | 7 | (III) |
 
@@ -282,7 +288,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img3is.jpg | 26) | 26) | 3 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img4is.jpg | (+2) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img3is.jpg | 26) | 26) | 3 | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img4is.jpg | (+2) |
 
 | +4 | (IVa) |
 
@@ -292,7 +298,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | (31) | 31 | 28 | 33 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img5is.jpg |
+| /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img5is.jpg |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -312,6 +318,8 @@ __________________________
 
 6 Alternative Pflichtgegenstände.
 
+7 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ## Oberstufenrealgymnasium mit Instrumentalmusik und Gesang oder Bildnerischem Gestalten und Werkerziehung
 
 | aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
@@ -324,9 +332,9 @@ __________________________
 
 | Erste lebende Fremdsprache | (6) | 3 | 3 | 3 | 3 | 12 (+6) | (I) |
 
-| Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
+| Zweite lebende Fremdsprache / Latein7) | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img6is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img7is.jpg | (+2) | III |
+| Geschichte und Politische Bildung | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img6is.jpg | (2)2) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img7is.jpg | (+2) | III |
 
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 
@@ -342,7 +350,7 @@ __________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik3) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img8is.jpg | 26) | 26) | 4 | /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img9is.jpg | (+2) | (IVa) |
+| Musik3) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img8is.jpg | 26) | 26) | 4 | /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img9is.jpg | (+2) | (IVa) |
 
 | +4 |
 
@@ -354,7 +362,7 @@ __________________________
 
 | Summe der Pflichtgegenstände | (31) | 33 | 29 | 30 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40264305/hauptdokument.img10is.jpg |
+| /Dokumente/Bundesnormen/NOR40264306/hauptdokument.img10is.jpg |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -373,6 +381,8 @@ __________________________
 5 In der Schwerpunktform 7. und 8. Klasse jedoch (II).
 
 6 Entsprechend dem gewählten Schwerpunkt.
+
+7 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 bb) Wahlpflichtgegenstände
 
@@ -972,11 +982,11 @@ Erweitern und Kürzen von Brüchen. Durchführen der vier Grundrechenoperationen
 
 (zB
 
-/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40264306/hauptdokument.img11is.png
 
 von a =
 
-/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40264306/hauptdokument.img12is.png
 
 . a = 0,75 . a = 75% von a);
 
@@ -988,11 +998,11 @@ Kennen und Anwenden der Vereinbarungen über den Gebrauch von Klammern und über
 
 (zB 1,5 : 2 =
 
-/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40264306/hauptdokument.img13is.png
 
 =
 
-/Dokumente/Bundesnormen/NOR40264305/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40264306/hauptdokument.img14is.png
 
 ).
 

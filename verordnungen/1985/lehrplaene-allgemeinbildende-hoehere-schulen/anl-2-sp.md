@@ -50,7 +50,7 @@ Wie Anlage A.
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein7) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -100,6 +100,8 @@ Wie Anlage A.
 
 6 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
+7 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrver-pflichtungs-gruppe |
@@ -112,7 +114,7 @@ Wie Anlage A.
 
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Zweite lebende Fremdsprache/ Latein | 4 | 3 | 3 | 3 | 13 | (I) |
+| Zweite lebende Fremdsprache/ Latein5) | 4 | 3 | 3 | 3 | 13 | (I) |
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
@@ -130,7 +132,7 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | 2 | /Dokumente/Bundesnormen/NOR40264310/hauptdokument.img1is.jpg | 12) | – | – | 2 | /Dokumente/Bundesnormen/NOR40264310/hauptdokument.img2is.jpg | +1 | (IVa) |
+| Musik | 2 | /Dokumente/Bundesnormen/NOR40264311/hauptdokument.img1is.jpg | 12) | – | – | 2 | /Dokumente/Bundesnormen/NOR40264311/hauptdokument.img2is.jpg | +1 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 2 |
 
@@ -151,6 +153,8 @@ Wie Anlage A.
 3 Typenbildende Pflichtgegenstände.
 
 4 In der 7. und 8. Klasse jedoch II.
+
+5 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 bb) Wahlpflichtgegenstände
 

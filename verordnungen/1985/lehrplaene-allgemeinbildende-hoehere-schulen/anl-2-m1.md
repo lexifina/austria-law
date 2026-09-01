@@ -50,7 +50,7 @@ Wie Anlage A.
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein8) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -68,7 +68,7 @@ Wie Anlage A.
 
 | Informatik | mindestens 2 | II |
 
-| Musik | /Dokumente/Bundesnormen/NOR40264307/hauptdokument.img1is.jpg | mindestens 245) | (IVa)6) |
+| Musik | /Dokumente/Bundesnormen/NOR40264308/hauptdokument.img1is.jpg | mindestens 245) | (IVa)6) |
 
 | Alternativ Chor oder Instrumentalmusik und Gesang | IV/IV |
 
@@ -100,6 +100,8 @@ Wie Anlage A.
 
 7 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
+8 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrver-pflichtungs-gruppe |
@@ -112,7 +114,7 @@ Wie Anlage A.
 
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Zweite lebende Fremdsprache / Latein | 4 | 3 | 3 | 3 | 13 | (I) |
+| Zweite lebende Fremdsprache / Latein5) | 4 | 3 | 3 | 3 | 13 | (I) |
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
@@ -130,7 +132,7 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik2) | 3/2 | 3/2 | 4/– | 4/– | /Dokumente/Bundesnormen/NOR40264307/hauptdokument.img2is.jpg | 263) | (IVa)4) |
+| Musik2) | 3/2 | 3/2 | 4/– | 4/– | /Dokumente/Bundesnormen/NOR40264308/hauptdokument.img2is.jpg | 263) | (IVa)4) |
 
 | alternativ Chor oder Instrumentalmusik und Gesang2) | 2/– | 2/– | 2/– | 2/– | IV/IV |
 
@@ -151,6 +153,8 @@ Wie Anlage A.
 3 Die Schule hat zwischen dem Schwerpunkt „Musik“ (Stundenangaben vor dem Schrägstrich) und dem Schwerpunkt „Kunst und Gestaltung“ (Stundenangaben nach dem Schrägstich) zu wählen. In dem Fall, dass eine Schule mehrere Schwerpunkte führt, ist jeweils pro Klasse zwischen dem Schwerpunkt „Musik“ und dem Schwerpunkt „Kunst und Gestaltung“ zu wählen. Der Schwerpunkt umfasst insgesamt 26 Wochenstunden, wobei in Summe in der 5. und 6. Klasse jeweils sieben Wochenstunden und in der 7. und 8. Klasse jeweils sechs Wochenstunden aus dem Bereich dieser Pflichtgegenstände vorzusehen sind.
 
 4 In der Schwerpunktform 7. und 8. Klasse jedoch (IVb).
+
+5 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 bb) Wahlpflichtgegenstände
 

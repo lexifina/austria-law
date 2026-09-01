@@ -980,6 +980,84 @@ Darüber hinaus kann die zuständige Schulbehörde auf Antrag der Schulleitung, 
 
 Bei Einrichtung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung gemäß § 37 Abs. 1 Z 3 des Schulorganisationsgesetzes, in der Englisch zumindest teilweise als Unterrichtssprache geführt wird (bilingual geführte Klassen), ersetzt der Unterrichtsgegenstand Englisch den Unterrichtsgegenstand (Erste) Lebende Fremdsprache (siehe Anlage A/e). An Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung sind die Schülerinnen und Schüler mündlich wie auch schriftlich auf ein ausgewogenes Niveau in den Sprachen Deutsch und Englisch hinzuführen. Dies hat sich im Unterricht sowie in der Leistungsfeststellung abzubilden. Das Fachvokabular soll in beiden Sprachen beherrscht werden. In allen Unterrichtsgegenständen, mit Ausnahme von Religion und den Sprachen, sind zweisprachige Aufgabenstellungen im Zuge von Leistungsfeststellungen zulässig. Die unterschiedlichen Ausgangs-Sprachniveaus der Schülerinnen und Schüler sind anfänglich zu berücksichtigen. In jenen Unterrichtsgegenständen, die bilingual unterrichtet werden, soll die weniger dominante Sprache zunehmend in mündlichen und schriftlichen Leistungsfeststellungen abgebildet werden.
 
+### 12. Österreichische Gebärdensprache (ÖGS) als visuell-gestische Sprache
+
+Die Österreichische Gebärdensprache kann auf der Sekundarstufe II im Rahmen der Pflichtgegenstände „Griechisch/Zweite lebende Fremdsprache“ oder „Zweite lebende Fremdsprache/Latein“ als Zweite lebende Fremdsprache oder statt Latein oder Griechisch als alternativer Pflichtgegenstand geführt werden sowie als Wahlpflichtgegenstand angeboten werden. Als visuell-gestische Sprache unterscheidet sie sich in der Modalität von allen anderen an österreichischen Schulen angebotenen Sprachen, die lautsprachlich produziert und akustisch wahrgenommen werden. Daher bedarf es eines eigenen Lehrplans.
+
+Entsprechend den Vorkenntnissen der Schülerinnen und Schüler kann zwischen den Pflichtgegenständen sowie den Wahlpflichtgegenständen Österreichische Gebärdensprache I (Anfänger) und Österreichische Gebärdensprache II (Fortgeschrittene) sowie dem vertiefenden Wahlpflichtgegenstand (Österreichische Gebärdensprache) gewählt werden.
+
+Der Unterrichtsgegenstand ÖGS soll einerseits für Schülerinnen und Schüler, deren Erstsprache ÖGS ist (zB gehörlose Schülerinnen und Schüler, Children of deaf adults/ Kinder gehörloser Erwachsener – „Coda“) ein geregeltes sowie gesteuertes Sprachenlernen sicherstellen und andererseits hörenden Schülerinnen und Schülern die Möglichkeit bieten, ÖGS als Sprache (neu) zu erlernen.
+
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GeR und dementsprechend der Adaption für Gebärdensprachen im Rahmen von PROSIGN des European Centre for Modern Language. Sie umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen „Sehverstehen“, „mediales Sehverstehen“, „Kompetenz im Dialog“, „zusammenhängend gebärden“ und „medial gebärden“ sowie die Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
+
+Am Ende der zwölften Schulstufe erreichen Schülerinnen und Schüler ohne ÖGS-Vorkenntnisse:
+
+- – unter Berücksichtigung des Lehrplans des Pflichtgegenstandes Österreichische Gebärdensprache I (Anfänger; vierjährig) in allen Fertigkeitsbereichen das Niveau B1.
+
+- – unter Berücksichtigung des Lehrplans des Wahlpflichtgegenstandes Österreichische Gebärdensprache I (Anfänger; dreijährig) in allen Fertigkeitsbereichen das Niveau A2.
+
+Am Ende der zwölften Schulstufe erreichen Schülerinnen und Schüler mit ÖGS-Vorkenntnissen (Schülerinnen und Schüler, deren Erstsprache ÖGS ist sowie jene, die bereits in der Primarstufe oder Sekundarstufe I mindestens vier Jahre an gesteuertem ÖGS-Unterricht zB in Form einer unverbindlichen Übung, eines Freigegenstandes oder bilingual-bimodalen Unterrichts teilgenommen haben):
+
+- – unter Berücksichtigung des Lehrplans des Pflichtgegenstandes Österreichische Gebärdensprache II (Fortgeschrittene; vierjährig) in allen Fertigkeitsbereichen das Niveau B2 .
+
+- – unter Berücksichtigung des Lehrplans des Wahlpflichtgegenstandes Österreichische Gebärdensprache II (Fortgeschrittene; dreijährig) in den Kompetenzbereichen Mediales Sehverstehen und Mediales Gebärden das Niveau B1 und in Sehverstehen, an Gesprächen teilnehmen und zusammenhängendes Gebärden das Niveau B2.
+
+Um die Fachbegriffe im Lehrstoff für ÖGS als visuell-gestische Sprache in ihrer Bedeutung verstehen zu können, werden diese den Fachbegriffen bereits bestehender Sprachenlehrpläne für lautsprachlich produzierte und akustisch wahrnehmbare Sprachen nachfolgend gegenübergestellt.
+
+| Fachbegriffe Lehrplan ÖGS (visuell-gestisch wahrgenommen und produziert) | Fachbegriffe anderer Sprachenlehrpläne (akustisch wahrgenommenen und produziert) |
+
+| Kompetenz im Dialog | Mündliche Kompetenz |
+
+| Kompetenz im medialen Gebärden | Schriftliche Kompetenz |
+
+| Mediales Sehverstehen / gebärdensprachliche Textkompetenz | Textkompetenz |
+
+| Literarische Bildung | Literarische Bildung |
+
+| Mediale Bildung | Mediale Bildung |
+
+| Gebärdensprachliche Texte in Form von Video, Film | Texte |
+
+| Mediales Gebärden | Schreiben |
+
+| Mediales Sehverstehen | Lesen |
+
+| Gespräche / Dialoge | Gespräche |
+
+| gebärden | sprechen |
+
+| Gebärdende Person/signer | Sprecherin, Sprecher |
+
+| Sehverstehen | Hörverständnis |
+
+| Produktionshaltung | Schreibhaltung |
+
+| Produktionsprozess | Schreibprozess |
+
+| Gebärdensituationen und -anlässe | Sprechsituationen und -anlässe |
+
+| Wortschatz | Wortschatz |
+
+| Grammatik | Grammatik |
+
+| Glossen / Verschriftung | Notation / Verschriftung |
+
+| Parameternutzung | Rechtschreibung |
+
+| Sprachbetrachtung | Sprachbetrachtung |
+
+| Seherin, Seher | Leserin, Leser |
+
+| Seherin-, Seher-Erwartungen | Leserin-, Leser-Erwartungen |
+
+| Sprach- und Aufzeichnungsnormen | Sprach- und Schreibnormen |
+
+| Artikulation (phonologische Ebene von Gebärden durch gebärdensprachspezifische Parameter wie Handstellung, Ausführungsort etc.) | Aussprache |
+
+| Mediale Sehkompetenz | Lesefertigkeit |
+
+| Nachschlagwerke | Wörterbücher |
+
 ## SECHSTER TEIL
 
 ## STUNDENTAFELN
@@ -1764,7 +1842,7 @@ Wie Stundentafel der Unterstufe des Wirtschaftskundlichen Realgymnasiums.
 
 | Latein | mindestens 104) | (I) |
 
-| Griechisch/Zweite lebende Fremdsprache | mindestens 104) | (I) |
+| Griechisch/Zweite lebende Fremdsprache6) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -1812,6 +1890,8 @@ ______________________
 
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
+6 Als Zweite lebende Fremdsprache oder statt Griechisch kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrver-pflichtungs-gruppe |
@@ -1844,7 +1924,7 @@ ______________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264237/hauptdokument.img1is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40264237/hauptdokument.img2is.jpg +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264238/hauptdokument.img1is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40264238/hauptdokument.img2is.jpg +4 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 
@@ -1860,7 +1940,7 @@ ___________________________
 
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-2 Typenbildender Pflichtgegenstand.
+2 Typenbildender Pflichtgegenstand. Als Zweite lebende Fremdsprache oder statt Griechisch kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 3 Alternative Pflichtgegenstände.
 
@@ -1878,7 +1958,7 @@ ___________________________
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein10) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -1936,6 +2016,8 @@ __________________________
 
 9 An Privatschulen, deren religionsgesellschaftliche Oberbehörde eine Israelitische Kultusgemeinde ist, können die schulautonomen Pflichtgegenstände „Hebräisch“ und „Jüdische Geschichte“ im Ausmaß von insgesamt 18 Wochenstunden geführt und kann die Gesamtwochenstundenzahl auf 136 erhöht werden.
 
+10 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunde | Summe Oberstufe | Lehrver-pflichtungs-gruppe |
@@ -1968,7 +2050,7 @@ __________________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264237/hauptdokument.img3is.jpg | 26) | 26) | 3 | /Dokumente/Bundesnormen/NOR40264237/hauptdokument.img4is.jpg +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264238/hauptdokument.img3is.jpg | 26) | 26) | 3 | /Dokumente/Bundesnormen/NOR40264238/hauptdokument.img4is.jpg +4 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 
@@ -1984,7 +2066,7 @@ ________________________
 
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-2 Zweite lebende Fremdsprache/Latein mit Beginn in der 5. Klasse oder das ab der 3. Klasse (gymnasiale Unterstufe) unterrichtete Latein.
+2 Zweite lebende Fremdsprache/Latein mit Beginn in der 5. Klasse oder das ab der 3. Klasse (gymnasiale Unterstufe) unterrichtete Latein. Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 3 Typenbildende Pflichtgegenstände.
 
@@ -2006,7 +2088,7 @@ ________________________
 
 | Erste lebende Fremdsprache | mindestens 114 | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein6) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -2056,6 +2138,8 @@ ______________________
 
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrver-pflichtungs-gruppe |
@@ -2068,7 +2152,7 @@ ______________________
 
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Zweite lebende Fremdsprache/Latein | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache/Latein5) | 3 | 3 | 3 | 3 | 12 | (I) |
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | (III) |
 
@@ -2088,7 +2172,7 @@ ______________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264237/hauptdokument.img5is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40264237/hauptdokument.img6is.jpg +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264238/hauptdokument.img5is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40264238/hauptdokument.img6is.jpg +4 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 
@@ -2109,6 +2193,8 @@ __________________________
 3 Alternative Pflichtgegenstände
 
 4 Siehe den Unterabschnitt „Wahlpflichtgegenstände“
+
+5 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 ### Gymnasium, Realgymnasium und Wirtschaftskundliches Realgymnasium
 
@@ -2160,7 +2246,7 @@ _________________________
 
 1 In der 6. Klasse dürfen höchstens insgesamt 4 Wochenstunden aus Wahlpflichtgegenständen gewählt werden.
 
-2 Eine von der Schülerin oder vom Schüler nicht als Pflicht- oder Freigegenstand besuchte lebende Fremdsprache, die im Lehrplan vorgesehen ist.
+2 Eine von der Schülerin oder vom Schüler nicht als Pflicht- oder Freigegenstand besuchte lebende Fremdsprache, die im Lehrplan vorgesehen ist. Als Lebende Fremdsprache kann der Wahlpflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Wahlpflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 3 Sofern nicht Pflichtgegenstand der Schülerin oder des Schülers.
 
@@ -2170,7 +2256,7 @@ _________________________
 
 6 Ein in der 6. Klasse gewählter Wahlpflichtgegenstand ist in der 7. oder 8. Klasse fortzusetzen.
 
-7 Latein, Griechisch, lebende Fremdsprachen, sofern von der Schülerin oder vom Schüler als Pflichtgegenstand besucht.
+7 Latein, Griechisch, lebende Fremdsprachen (einschließlich Österreichische Gebärdensprache), sofern von der Schülerin oder vom Schüler als Pflichtgegenstand besucht.
 
 8 Am Wirtschaftskundlichen Realgymnasium.
 
@@ -2188,7 +2274,7 @@ Die Durchführung kann auch klassen-, schulstufen- und schulübergreifend erfolg
 
 | Freigegenstände | Summe Wochenstunden | Lehrverpflichtungsgruppe |
 
-| Lebende Fremdsprache | mindestens 11 | (I) |
+| Lebende Fremdsprache1) | mindestens 11 | (I) |
 
 | Latein | mindestens 10 | (I) |
 
@@ -2197,6 +2283,10 @@ Die Durchführung kann auch klassen-, schulstufen- und schulübergreifend erfolg
 | Darstellende Geometrie | mindestens 4 | (II) |
 
 | Erstsprachenunterricht | 2-8 | II |
+
+_________________________
+
+1 Als Lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 ## c) UNVERBINDLICHE ÜBUNGEN
 
@@ -3994,15 +4084,15 @@ Die Schülerinnen und Schüler können natürliche Zahlen sowie nichtnegative De
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung in einfachen Fällen (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img7is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img8is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img9is.png
 
     )
 
@@ -4018,15 +4108,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit natürlichen Zahlen
 
   - – Runden von Zahlen, Abschätzen von Rechenergebnissen, Ermitteln von Schranken (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img10is.png
 
     ist größer als
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img11is.png
 
     und kleiner als
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img12is.png
 
     )
 
@@ -4180,17 +4270,17 @@ Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen so
 
   - – Wechseln zwischen Bruch- und Dezimaldarstellung auch bei Zahlen mit einfacher periodischer Dezimaldarstellung (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img13is.png
 
     )
 
   - – Wechseln zwischen Bruch- bzw. Dezimaldarstellung und Prozentdarstellung (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img14is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img15is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img15is.png
 
     )
 
@@ -4208,15 +4298,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Deuten des Multiplizierens mit Bruchzahlen, zB als Teilen und nachfolgendes Vervielfachen bzw. als Vervielfachen und nachfolgendes Teilen, oder als Ermitteln eines relativen Anteils („Von-Deutung“ der Multiplikation: zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img16is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img16is.png
 
     von
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img17is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img17is.png
 
     von
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img18is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img18is.png
 
     )
 
@@ -4228,15 +4318,15 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken, allenfalls im Zusammenhang mit Variablen (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img19is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img19is.png
 
     wird doppelt so groß, wenn
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img20is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img20is.png
 
     gleich bleibt und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img21is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img21is.png
 
     halbiert wird)
 
@@ -4246,19 +4336,19 @@ Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruc
 
   - – Deuten und Darstellen von Additionen und Subtraktionen der Form
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img22is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img22is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img23is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img23is.png
 
     mit
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img24is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img24is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img25is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img25is.png
 
     als Bewegungen auf der Zahlengeraden; Verwenden dieser Deutung, um entsprechende Rechenaufgaben zu lösen
 
@@ -4268,11 +4358,11 @@ Die Schülerinnen und Schüler können mit Proportionalitäten und Prozenten arb
 
   - – Rechnen mit Prozenten in vielfältigen Situationen; Verwenden additiver und multiplikativer Berechnungen und Begründen der entsprechenden Zusammenhänge (zB Erhöhung um 20 %:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img26is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img26is.png
 
     , oder Verringerung um 10 %:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img27is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img27is.png
 
     )
 
@@ -4412,45 +4502,45 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
 
   - – kontextbezogenes Deuten von Termen und Formeln (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img28is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img28is.png
 
     deuten als Weg = Geschwindigkeit
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img29is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img29is.png
 
     Zeit, oder als Flächeninhalt eines Rechtecks = Länge
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img30is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img30is.png
 
     Breite)
 
   - – Beschreiben, wie sich die Änderung von Größen auf eine andere Größe in einer Formel auswirkt (zB Wie ändert sich A in A
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img31is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img31is.png
 
     ; wenn
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img32is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img32is.png
 
     verdoppelt und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img33is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img33is.png
 
     verdreifacht wird? Wie ändert sich
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img34is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img34is.png
 
     in
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img35is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img35is.png
 
     , wenn
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img36is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img36is.png
 
     verdreifacht wird und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img37is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img37is.png
 
     konstant bleibt?)
 
@@ -4460,33 +4550,33 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
 
   - – Beschreiben von Proportionalitäten mit Gleichungen und mit Hilfe von Verhältnissen (zB Beschreiben des direkt proportionalen Zusammenhangs zwischen einem Preis
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img38is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img38is.png
 
     und einer Warenmenge
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img39is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img39is.png
 
     durch
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img40is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img40is.png
 
     bzw.
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img41is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img41is.png
 
     bzw.
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img42is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img42is.png
 
     )
 
   - – Umformen von Proportionen, insbesondere durch Anwenden von
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img43is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img43is.png
 
     (für
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img44is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img44is.png
 
     )
 
@@ -4498,27 +4588,27 @@ Die Schülerinnen und Schüler können Terme umformen, auch unter Anwendung der 
 
   - – Umformen von Termen zB durch Ausmultiplizieren, Zusammenfassen, Herausheben, Kürzen (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img45is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img45is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img46is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img46is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img47is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img47is.png
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img48is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img48is.png
 
     ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img49is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img49is.png
 
     )
 
   - – Herleiten, grafisches Veranschaulichen und Anwenden der drei binomischen Formeln; allenfalls Herleiten weiterer Rechenregeln (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img50is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img50is.png
 
     …)
 
@@ -4534,7 +4624,7 @@ Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichu
 
   - – Umformen einfacher Formeln (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img51is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img51is.png
 
     ), insbesondere auch bei Flächeninhaltsformeln von Dreiecken und besonderen Vierecken
 
@@ -4546,11 +4636,11 @@ Die Schülerinnen und Schüler können Wachstums- und Abnahmeprozesse modelliere
 
   - – vertiefendes Bearbeiten von Aufgaben zur Prozentrechnung in ein- und mehrstufigen Situationen, insbesondere unter Verwendung von Änderungsfaktoren (zB Erhöhen von
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img52is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img52is.png
 
     um 20 % und Verringern des neuen Wertes um 5 % ergibt
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img53is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img53is.png
 
     )
 
@@ -4574,15 +4664,15 @@ Die Schülerinnen und Schüler können Figuren zentrisch vergrößern bzw. verkl
 
   - – zentrisches Vergrößern bzw. Verkleinern von Figuren mit einem positiven Faktor
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img54is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img54is.png
 
     ; Erkennen, dass einander entsprechende Winkel gleich groß sind, dass alle neuen Strecken
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img55is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img55is.png
 
     -mal so lang wie die ursprünglichen Strecken sind und dass der neue Flächeninhalt
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img56is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img56is.png
 
     -mal so groß wie der ursprüngliche Flächeninhalt ist
 
@@ -4660,7 +4750,7 @@ Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und n
 
   - – Wissen und allenfalls Begründen, dass es Zahlen gibt, die nicht rational sind, zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img57is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img57is.png
 
   - – Wissen, dass durch die Erweiterung der rationalen Zahlen zu den reellen Zahlen die Zahlengerade lückenlos ausgefüllt wird
 
@@ -4668,25 +4758,25 @@ Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und n
 
   - – Kennen und Anwenden der Regeln
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img58is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img58is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img59is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img59is.png
 
     ; Begründen, dass im Allgemeinen
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img60is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img60is.png
 
     ist
 
   - – Durchführen von Rechenoperationen mit reellen Zahlen; Kennen der Problematik des Rechnens mit Näherungswerten (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img61is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img61is.png
 
     , aber
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img62is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img62is.png
 
     )
 
@@ -4710,11 +4800,11 @@ Die Schülerinnen und Schüler können unterschiedliche Darstellungsformen funkt
 
   - – Kennen verschiedener Darstellungsformen einfacher reeller Funktionen: verbale Beschreibung, Funktionsterm bzw. Funktionsgleichung (zB
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img63is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img63is.png
 
     ,
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img64is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img64is.png
 
     ), Wertetabelle, Funktionsgraph; Wechseln der Darstellungsform in einfachen Fällen
 
@@ -4724,27 +4814,27 @@ Die Schülerinnen und Schüler können mit linearen Funktionen arbeiten.
 
   - – Kennen der Eigenschaften einer linearen Funktion
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img65is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img65is.png
 
     mit
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img66is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img66is.png
 
   - – Wechseln zwischen Funktionsgleichung und Funktionsgraph, auch mit Hilfe von Steigungsdreiecken unter Verwendung der Parameter
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img67is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img67is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img68is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img68is.png
 
   - – Deuten der Parameter
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img69is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img69is.png
 
     und
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img70is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img70is.png
 
     , auch in Sachsituationen
 
@@ -4778,11 +4868,11 @@ Die Schülerinnen und Schüler können Umfang und Flächeninhalt von Kreisen und
 
   - – Wissen, dass bei jedem Kreis das Verhältnis von Umfang zu Durchmesser die gleiche Zahl
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img71is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img71is.png
 
     ergibt; experimentelles Ermitteln von Näherungswerten für
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img72is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img72is.png
 
   - – allenfalls näherungsweises Ermitteln des Flächeninhalts von Kreisen
 
@@ -5892,7 +5982,7 @@ Anwendungsbereiche
 
   - – Je-desto-Zusammenhang zwischen der Änderung einer Geschwindigkeit und einer Einwirkung von außen (qualitativer Zugang zur newtonschen Bewegungsgleichung in der Form
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img73is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img73is.png
 
   - – Phänomenologische Behandlung von Kraftarten
 
@@ -9582,6 +9672,1042 @@ Schreiben
 
 - – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
 
+### ÖSTERREICHISCHE GEBÄRDENSPRACHE (I und II)
+
+## Österreichische Gebärdensprache I (Anfänger)
+
+Der vorliegende Lehrplan beinhaltet Vorgaben für den Pflichtgegenstand Österreichische Gebärdensprache (ÖGS) für Schülerinnen und Schüler ohne ÖGS-Vorkenntnisse.
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+### Handlungsorientierte Fremdsprachenkompetenz
+
+Ziel des Fremdsprachenunterrichts der Oberstufe ist es, die Schülerinnen und Schüler zu befähigen, in der jeweiligen Fremdsprache grundlegende kommunikative Anforderungen des gesellschaftlichen Lebens zu erfüllen und sich in den Kompetenzbereichen „Sehverstehen“, „mediales Sehverstehen“, „Gebärden“, „mediales Gebärden“ in einer breiten Palette von privaten, beruflichen und öffentlichen Situationen sprachlich und kulturell angemessen zu verhalten.
+
+Darüber hinaus kommt dem Fremdsprachenunterricht die Aufgabe zu, einen wesentlichen Beitrag zur Entwicklung dynamischer Fähigkeiten (Sachkompetenz, Sozialkompetenz, Selbstkompetenz, methodische Kompetenz u.a.) zu leisten. Sozialen Kompetenzen in multikulturellen Umgebungen ist dabei besonderes Augenmerk zu widmen.
+
+### Interkulturelle Kompetenz
+
+Durch interkulturelle Themenstellungen ist die Sensibilisierung der Schülerinnen und Schüler für die Sprachenvielfalt Europas und der Welt zu verstärken, Aufgeschlossenheit gegenüber Nachbarsprachen – bzw. gegenüber Sprachen von autochthonen Minderheiten und Arbeitsmigrantinnen und -migranten des eigenen Landes – zu fördern und insgesamt das Verständnis für andere Kulturen und Lebensweisen zu vertiefen. Die vorurteilsfreie Beleuchtung kultureller Stereotypen und Klischees, die bewusste Wahrnehmung von Gemeinsamkeiten und Verschiedenheiten sowie die kritische Auseinandersetzung mit eigenen Erfahrungen bzw. mit österreichischen Gegebenheiten sind dabei anzustreben.
+
+Wenn sich Schülerinnen und Schüler im Klassenverband befinden, denen Fremdsprachen als Muttersprachen bzw. als Zweitsprachen innerhalb der Familie dienen, sind deren besondere Kenntnisse und Fähigkeiten im Unterricht sowohl individuell zu fördern als auch in der Klassengemeinschaft zu nutzen.
+
+### Kompetenz zum lebensbegleitenden autonomen Sprachenlernen
+
+Der Fremdsprachenunterricht hat die Aufgabe, den Schülerinnen und Schülern ein breites Spektrum an Sprachlernstrategien für den weiteren selbstständigen Spracherwerb im Sinne des lebensbegleitenden autonomen Sprachenlernens zu erschließen. Möglichkeiten zur Selbstevaluation sind dabei besonders zu berücksichtigen.
+
+### Beitrag zu den Aufgabenbereichen der Schule
+
+Im Fremdsprachenunterricht ist der europäischen Dimension sowie den zunehmenden Mobilitätsanforderungen an die Bürgerinnen und Bürger der Europäischen Gemeinschaft Rechnung zu tragen; die positiven Auswirkungen von Fremdsprachenkenntnissen auf Beschäftigung und Wirtschaftsstandorte sind dabei deutlich zu machen. Im Hinblick auf eine transnational orientierte Berufs- bzw. Studierfähigkeit sind Kompetenzen im Dialog und im medialen Gebärden in ausgewogener Relation zu fördern und auf die Befähigung zur gezielten Nutzung fremdsprachlicher Informationsquellen auszurichten.
+
+### Beiträge zu den Bildungsbereichen
+
+### Sprache und Kommunikation
+
+Bei der Entwicklung der allgemeinen Sprachkompetenz als Grundlage von Denk-, Ausdrucks-, Kommunikations- und Handlungsfähigkeit kommt dem Fremdsprachenunterricht im Fächerkanon insgesamt eine tragende Rolle zu.
+
+### Mensch und Gesellschaft
+
+Durch die Auswahl geeigneter fremdsprachlicher Themenstellungen sind die Weltoffenheit der Schülerinnen und Schüler sowie ihr Verständnis für gesellschaftliche Zusammenhänge zu fördern. Konfliktfähigkeit, Problemlösungskompetenz und Friedenserziehung sind auch im Fremdsprachenunterricht als zentrale Lehr- und Lernziele zu betrachten. Zudem ist im Fremdsprachenunterricht eine Sprachregelung zu vermitteln und zu pflegen, die der Gleichberechtigung der sozialen Geschlechter entspricht.
+
+### Natur und Technik
+
+Auch im Fremdsprachenunterricht sind gelegentlich fachsprachliche gebärdensprachliche Texte zu bearbeiten, die eine kritische Auseinandersetzung mit human-, sozial-, naturwissenschaftlichen, technologischen und wirtschaftsbezogenen Entwicklungen ermöglichen.
+
+### Kreativität und Gestaltung
+
+Im Fremdsprachenunterricht der Oberstufe ist methodisch und inhaltlich die Möglichkeit zu kreativen Aktivitäten in der Fremdsprache anzubieten (zB Theater, Spiel, Simulationen, mediales Gebärden als kreative Ausdrucksform). Dabei sind die Schülerinnen und Schüler in die Reflexion über den lernpsychologischen Gewinn des Einsatzes vielfältiger Kreativtechniken einzubeziehen.
+
+### Gesundheit und Bewegung
+
+Kommunikative Anlässe über eine der Gesundheit zuträgliche Lebensführung sind auch im Fremdsprachenunterricht zu nutzen bzw. herzustellen.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+### Kommunikative Sprachkompetenz als übergeordnetes Lehr- und Lernziel
+
+Dem handlungsorientierten Ansatz gemäß stellt die kommunikative Sprachkompetenz das übergeordnete Lehr- und Lernziel des Fremdsprachenunterrichts dar. Das heißt, fremdsprachliche Teilkompetenzen sind in dem Maße zu vermitteln, wie sie für erfolgreiches dialogisches und mediales Gebärden nötig sind.
+
+### Gleiche Gewichtung der Kompetenzbereiche
+
+Die Kompetenzbereiche „Sehverstehen“, „mediales Sehverstehen“, „an Gesprächen teilnehmen“, „zusammenhängendes Gebärden“, „mediales Gebärden“ sind mit gleicher Gewichtung, regelmäßig und möglichst integrativ zu üben. Auf Praxisrelevanz sowie steigende Authentizität der Sprachmittel und Sprachsituationen ist dabei besonders zu achten.
+
+### Berücksichtigung der Lernerinnen- und Lernersprache
+
+Im Fremdsprachenunterricht ist auf allen Lernstufen zu berücksichtigen, dass sich Schülerinnen und Schüler der Zielsprache über sprachliche Zwischenschritte annähern und Fehler ein selbstverständliches und konstruktives Merkmal des Sprachenlernens darstellen. Zielsprachliche Richtigkeit ist dennoch in einem sinnvollen Maß anzustreben; Abweichungen von der Zielsprache sind dabei stets niveaubezogen und aufgabenspezifisch zu behandeln.
+
+### Zielsprache als Unterrichtssprache
+
+Als Unterrichtssprache ist die ÖGS als Zielsprache so viel wie möglich einzusetzen, die deutsche Lautsprache hingegen so wenig wie nötig. Die Techniken der Übertragung und Übersetzung in andere Unterrichtssprachen sind auf niedrigeren Lernniveaus nur als punktuelle lernstrategische Zwischenschritte, zB zur Vertiefung von Textverständnis und Grammatikvermittlung, anzuwenden. Auf einem höheren Lernniveau hingegen sind Übertragung und Translation den Schülerinnen und Schülern als Arbeitstechniken grundsätzlich vertraut zu machen.
+
+### Reflektierender Sprachenvergleich
+
+Der reflektierende Umgang mit Sprache (auch im Vergleich mit der Unterrichts- bzw. Muttersprache, mit Volksgruppen- und Nachbarsprachen bzw. mit anderen Fremdsprachen) ist im Unterricht zu fördern. Durch vergleichende Beobachtungen ist die Effizienz des Spracherwerbs zu steigern, die allgemeine Sprachlernkompetenz zu erhöhen und ein vertieftes Sprachverständnis zu ermöglichen. Beim Erlernen einer weiteren Fremdsprache ist das Zurückgreifen auf bereits vorhandene Fremdsprachenkompetenzen als besonderer lernstrategischer Vorteil bewusst zu machen und konsequent zu nutzen (Tertiärspracheneffekt).
+
+### Vielfalt von Lehrmethoden, Arbeitsformen und Lernstrategien
+
+Eine breite Streuung an schülerinnen- und schülerzentrierten, prozess- und produktorientierten Lehrmethoden, Arbeitsformen und Lernstrategien ist sowohl dem Fremdsprachenerwerb als auch der Entwicklung dynamischer Fähigkeiten (Schlüsselkompetenzen) dienlich und somit generell anzustreben. Dabei sind verschiedenste Arbeitstechniken einzusetzen (zB Stationenbetrieb, offenes Lernen, Präsentationen mithilfe von Medien bzw. anderen Hilfsmitteln, Projektarbeit, Lese- und Lerntagebücher, Portfolios, multimodales Klassenwörterbuch). Im Rahmen der Lehrmethoden und Arbeitsformen sind verschiedene Wahrnehmungs- und Verarbeitungskanäle zu nutzen und entsprechend vielfältige Angebote an Lernstrategien in den Unterricht zu integrieren. Unterschiedliche Voraussetzungen bezüglich Lerntypen, Lernstile, Lerntempo, sozialer Fertigkeiten, Stärken und Schwächen sind auch in einer differenzierten Lernberatung der Schülerinnen und Schüler durch die Lehrpersonen bestmöglich zu berücksichtigen.
+
+### Vertrautheit mit Lehrmaterialien, Nachschlagewerken und Hilfsmitteln
+
+Im Umgang mit Lehr- und Lernmaterialien, Nachschlagewerken, Grammatikübersichten, zwei- und einsprachigen Wörterbüchern in Print-, Datenträger- und Online-Version sind die Schülerinnen und Schüler zu Geläufigkeit und Eigenständigkeit hinzuführen. Die Benutzung von zwei- bzw. einsprachigen Wörterbüchern ist bereits ab dem ersten Lernjahr zu üben. Die neuen Informations- und Kommunikationstechnologien (IKT) sind auch im Fremdsprachenunterricht vielseitig zu nutzen (zB bei der Bearbeitung von Lehrinhalten, zur Schulung von Arbeitstechniken und im Rahmen von Schularbeiten oder der Führung von Portfolios). Für die Aktualität der Lehrmaterialien, Medien und Arbeitsunterlagen ist laufend zu sorgen.
+
+### Einbindung authentischer Begegnungen
+
+Im Fremdsprachenunterricht ist höchstmögliche Authentizität der zum Einsatz kommenden sprachlichen Mittel auch durch direkte persönliche Begegnungen mit Personen zu fördern, deren Muttersprache die gelehrte Fremdsprache ist (zB durch den Einsatz von Fremdsprachenassistentinnen und -assistenten im schulischen Alltag). Schulveranstaltungen wie Austauschprogramme, Intensivsprachwochen bzw. andere Formen von Besuchen und Kontakten zur Gebärdensprachgemeinschaft ermöglichen authentische Begegnungen.
+
+### Fächerübergreifende Aktivitäten
+
+Grundlegende Charakteristika von Sprache und Kommunikation sind – im Sinne eines Gesamtsprachenkonzepts – in fächerübergreifender Kooperation mit anderen (klassischen und lebenden) Fremdsprachen sowie mit dem Unterrichtsgegenstand Deutsch zu behandeln. Zum Einsatz von Fremdsprachen als Arbeitssprachen in nicht-sprachenspezifischen Fächern siehe § 16 des Schulunterrichtsgesetzes.
+
+### Sprachbezogene kommunikative Kompetenzen
+
+### Linguistische Kompetenzen
+
+Manuelle Parameter sind in dem Maße zu schulen, wie sie eine in der Zielsprache angemessene Verständigung gewährleisten. Eine Annäherung der Ausführung an die Standardausführung von Gebärden ist zwar wünschenswert, darf jedoch nicht zur Überforderung der Schülerinnen und Schüler führen. Wortschatz und Idiomatik sind situationsorientiert, im Kontext und systematisch zu erweitern. Dabei ist insgesamt zu beachten, dass das rezeptive Sprachvermögen der Schülerinnen und Schüler im Bereich von Wortschatz und Idiomatik das produktive Sprachvermögen übertrifft. Schülerinnen und Schüler sollen angeregt werden, ihren Wortschatz durch außerschulische Lektüre gebärdensprachlicher Texte und literarischer Werke auch eigenständig zu erweitern. Grammatik ist im Fremdsprachenunterricht vorrangig unter dem funktionalen Aspekt zu erarbeiten; das heißt, die Beschäftigung mit spezifischen Sprachstrukturen und Grammatikübungen hat überwiegend im Rahmen themen- und situationsbezogener kommunikativer Aktivitäten und Strategien zu erfolgen. Das kognitive Erfassen von Regeln der Gebärden- und Satzbildung ist dabei in erster Linie als Lernhilfe zu nutzen und soll besonders strukturbetonten Lernerinnen- und Lernertypen entgegenkommen. Komplexität und Vielfalt der sprachlichen Mittel zur Bewältigung kommunikativer Aufgaben sind im Laufe der Oberstufe stetig zu intensivieren. Die entsprechenden grammatischen Strukturen sind begleitend dazu in zyklischer Progression zu erarbeiten. Bei fortschreitendem Lernzuwachs auf höheren Lernstufen ist – über das Lehr- und Lernziel der erfolgreichen Kommunikation hinaus – dem Prinzip der Sprachrichtigkeit zunehmende Bedeutung beizumessen.
+
+### Pragmatische Kompetenzen
+
+Die Befähigung, fremdsprachliche Mittel zu bestimmten kommunikativen Zwecken einzusetzen, ist Kernaufgabe des Fremdsprachenunterrichts; damit ist den Sprachfunktionen eine zentrale Rolle einzuräumen (zB Absicht, Fähigkeit, Möglichkeit, Notwendigkeit, Wunsch, Vermutung, Zustimmung, Ablehnung, Begründung, Bedingung ausdrücken; Gesprächsbeginn bzw. Gesprächsende signalisieren oder Rederecht behalten bzw. abgeben). Bei der Anwendung fremdsprachlicher Mittel ist im Laufe des Lernzuwachses zunehmend auf Kohärenz, Logik, Flüssigkeit, Klarheit und Angemessenheit des Ausdrucks zu achten. Begleitend zu den sprachlichen Mitteln ist die Kenntnis grundlegender Formen der nonverbalen Kommunikation zu vermitteln (zB kulturelle Konventionen bezüglich Gestik, Mimik, Körperhaltung, Augen- und Körperkontakt, Kontaktaufnahme sowie räumlicher Abstand von Sprecherinnen und Sprechern in Interaktionssituationen).
+
+### Soziolinguistische Kompetenzen
+
+Mit fortschreitendem Lernzuwachs sind zunehmend Registerunterschiede zwischen neutralen, formellen, informellen, freundschaftlichen bzw. vertraulichen Sprachformen zu beachten, die dazu beitragen, dass sich die Schülerinnen und Schüler sprachlich sozial angemessen verhalten; den Höflichkeitskonventionen kommt dabei besondere Bedeutung zu. Nationale Sprachvarietäten sind exemplarisch in den Kompetenzbereich „Sehverstehen“ zu integrieren. Bei speziell gegebenen Interessensschwerpunkten sind auch regionale, soziale, berufsspezifische und nicht-muttersprachliche Sprachvarianten zu berücksichtigen.
+
+### Vielfältige Kommunikationssituationen
+
+Um größtmögliche fremdsprachliche Kompetenz für private, berufliche und studienbezogene Kommunikationssituationen zu erreichen, sind die fremdsprachlichen Mittel in eine möglichst breite Streuung von öffentlichen und privaten situativen Kontexten einzubetten (zB häuslicher Bereich, Familie, Restaurant, öffentliche Räume, Bildungseinrichtungen, Verkehrsmittel, Geschäfte, Behörden, Unternehmen, Einrichtungen des Gesundheitswesens, Kultur, Sport).
+
+### Vielfältige Themenbereiche und Textsorten
+
+Zur Erlangung eines möglichst umfassenden lexikalischen Repertoires sind verschiedenste Themenbereiche zu bearbeiten (zB Sprache und ihre Anwendungsmöglichkeiten; Rolle der Medien; Arbeit und Freizeit; Erziehung; Lebensplanung; Einstellungen und Werte; Zusammenleben; aktuelle soziale, wirtschaftliche und politische Entwicklungen; Prozesse der Globalisierung; kulturelle und interkulturelle Interaktion; Umwelt; aktuelle Entwicklungen in Technik und Wissenschaft; Kunst in ihren Ausdrucksformen wie Literatur, Musik und Poesie, bildende Künste). Spezielle thematische Schwerpunkte sind jeweils im Einklang mit individuellen Interessenslagen und Bedürfnissen der Schülerinnen und Schüler sowie mit aktuellen Ereignissen zu setzen. Die verschiedenen Themenbereiche sind durch möglichst vielfältige Textsorten zu erschließen (zB gebärdensprachliche Sachverhaltsdarstellungen, Analysen, Stellungnahmen, Anweisungen, Zusammenfassungen, Berichte, Beschreibungen, Kommentare, Reflexionen, Geschichten, Dialoge, Märchen, Lieder, Gedichte). Im Sinne einer humanistisch orientierten Allgemeinbildung ist bei der thematischen Auswahl gebärdensprachlicher Texte auch literarischen Werken ein entsprechender Stellenwert einzuräumen.
+
+### Länder und Kulturen
+
+Durch entsprechende Auswahl der Unterrichtsmittel ist für grundlegende Einblicke in Gesellschaft, Zivilisation, Politik, Medien, Wirtschaft, Wissenschaft, Kultur und Kunst der Gebärdensprachgemeinschaft zu sorgen. Unterschiede und Gemeinsamkeiten in der Kultur der Gehörlosen und der Kultur der Hörenden in Österreich sollen bewusst werden.
+
+### Leistungsfeststellung
+
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des dritten Teiles zu entnehmen. Die Verwendung von Nachschlagewerken bei Schularbeiten ist nach Maßgabe der Aufgabenstellungen zu gestatten.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### Kompetenzniveaus A1 – A2 des Europäischen Referenzrahmens (GeR)
+
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GeR und dementsprechend der Adaption für Gebärdensprachen im Rahmen von PROSIGN des ECML. Sie umfassen die Kann-Beschreibungen des Rasters zu den Kompetenzbereichen „Sehverstehen“, „mediales Sehverstehen“, „Kompetenz im Dialog“, „zusammenhängend gebärden“ und „medial gebärden“ sowie die Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
+
+### Zielniveau
+
+Die Schülerinnen und Schüler erreichen am Ende der 12. Schulstufe in allen Kompetenzbereichen das Niveau B1.
+
+### Teilkompetenzen und Lernsemester
+
+Die Zuordnung von Teilkompetenzen und Lernsemestern gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Teilkompetenzen sind dabei stets vorauszusetzen.
+
+Werden verschiedenen Semestern die selben Teilkompetenzen zugeordnet, so sind diese im höheren Semester durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten sowie der sprachlichen und sprachbezogenen kommunikativen Kompetenzen entsprechend zu vertiefen und zu festigen.
+
+### 5. Klasse (1. und 2. Semester):
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache erarbeitete Gebärden und Sätze verstehen, die sich auf sie selbst, ihre Familie oder auf konkrete Dinge um sie herum beziehen, vorausgesetzt es wird langsam und deutlich gebärdet.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen und kurzen gebärdensprachlichen Texten bzw. Videos einzelne vertraute Namen sowie einfache erarbeitete Gebärden und Sätze verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen:
+
+Die Schülerinnen und Schüler können
+
+- – sich auf einfache Art verständigen, wenn die Gesprächspartner/innen bereit sind, etwas langsamer zu wiederholen oder anders zu gebärden, und den Schülerinnen und Schülern helfen zu formulieren, was sie zu gebärden versuchen.
+
+- – erarbeitete Buchstaben des Fingeralphabets in einer langsamen Geschwindigkeit verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – einfache erarbeitete Wendungen und Sätze anwenden, um erarbeitete Inhalte wiederzugeben (zB um Personen oder den eigenen Wohnort zu beschreiben).
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – eine kurze, einfache Nachricht (zB Feriengrüße) gebärden und technisch angemessen festhalten.
+
+- – ein Kurzprofil ihrer selbst medial erstellen.
+
+- – wesentliche Aspekte des medialen Gebärdens und des Gebärdens im direkten Kontakt miteinander vergleichen und entsprechend berücksichtigen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ÖGS als nationale Sprache und ihre Merkmale benennen.
+
+- – Informationen über die Hörenden- und Gehörlosenkultur erfassen.
+
+- – verschiedene Hör- und Hörsehbehinderungen benennen.
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache visuelle Kommunikation (zB bekannte Wörter, einfache Aussagen und Fragen zu Themen aus dem persönlichen Umfeld) verstehen, sofern langsam und deutlich gebärdet wird.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen gebärdensprachlichen Texten bzw. Videos kurze und einfache Sätze zu vertrauten Themen verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich durch erarbeitete Gebärden auf einfache Art verständigen und ausdrücken.
+
+- – einfache Fragen stellen und beantworten, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt.
+
+- – das Fingeralphabet in einer langsamen Geschwindigkeit verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – erarbeitete Inhalte in einfachen und kurzen Sätzen beschreiben (zB Menschen, Lebensbedingungen, Alltagsroutinen, Vorlieben oder Abneigungen).
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – ein Kurzprofil zu ausgewählten Personen medial erstellen.
+
+- – beim medialen Gebärden erarbeitete Satzstrukturen und Satztypen in einfachen und kurzen Mitteilungen dem Sprachniveau entsprechend anwenden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – darauf schließen, dass ÖGS nicht international ist und jedes Land eine eigene Gebärdensprache hat.
+
+- – Höflichkeitsformen und Gesprächsregeln benennen.
+
+- – das soziale und das medizinische Modell, das Inklusionsmodell sowie die Geschichte der ÖGS beschreiben.
+
+### 4. Semester – Kompetenzmodul 4
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einzelne Sätze und die gebräuchlichsten Gebärden verstehen, wenn es um für sie wichtige Dinge geht (zB sehr einfache Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung).
+
+- – das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Ansagen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen gebärdensprachlichen Texten bzw. Videos einfache, zusammenhängende Sätze verstehen.
+
+- – in einfachen gebärdensprachlichen Alltagstexten (zB Nachrichten, Veranstaltungsankündigung) konkrete, vorhersehbare Informationen auffinden.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in einfachen, routinemäßigen Situationen verständigen, sofern es um einen einfachen, direkten Austausch von Informationen und um erarbeitete vertraute Themen und Tätigkeiten geht.
+
+- – ein sehr kurzes und einfaches Kontaktgespräch führen.
+
+- – die Grundlagen von gedolmetschter Kommunikation benennen.
+
+- – das Fingeralphabet in einer angemessenen Geschwindigkeit verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – vertraute Inhalte (zB Familie, Wohnsituation, Ausbildung, Tätigkeiten) mit verschiedenen erarbeiteten Sätzen und einfachen Mitteln beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – eine ganz einfache persönliche Nachricht medial gebärden (zB um sich für etwas zu bedanken).
+
+- – einfache Profile zu vertrauten Personen medial erstellen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – die Gehörlosengeschichte und Gehörlosenkultur erläutern.
+
+- – die regionalen Gehörloseninstitutionen und Angebote für Kinder und Familien nennen.
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache, kurze Sätze und gebräuchliche Gebärden im Zusammenhang mit Themen des Alltags verstehen.
+
+- – das Wesentliche von einfachen Mitteilungen und Anweisungen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – längeren gebärdensprachlichen Texten bzw. Videos die wichtigsten Informationen über vertraute Themen entnehmen, wenn deutlich und langsam gebärdet wird.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – einfache Fragen stellen, beantworten und auf Fragestellungen reagieren, sofern es sich um erarbeitete Themen handelt.
+
+- – einfache Mittel anwenden, um ein kurzes und einfaches Gespräch zu beginnen, kurze Zeit in Gang zu halten und zu beenden.
+
+- – unterschiedliche Dialogmuster erkennen.
+
+- – ein einfaches Kontaktgespräch führen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen zusammenhängenden Sätzen über Ereignisse, Erlebnisse oder Erfahrungen berichten.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze, einfache Notizen, Nachrichten und Mitteilungen zu vertrauten Themen medial gebärden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – sich mit der eigenen und mit anderen Kulturen auseinandersetzen, Gemeinsamkeiten und Unterschiede erkennen.
+
+- – Erfahrungen mit der Hörenden- und/oder Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben.
+
+### 6. Semester – Kompetenzmodul 6
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache Sätze und vertraute Gebärden in alltäglichen Kommunikationssituationen verstehen.
+
+- – klar gebärdete Mitteilungen und Ansagen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in längeren gebärdensprachlichen Texten bzw. Videos konkrete, vorhersehbare Informationen (zB Nachrichten, Anleitungen) auffinden.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in erweiterten, routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um bekannte Themen und Tätigkeiten geht.
+
+- – die Grundlagen von gedolmetschter Kommunikation erkennen und benennen.
+
+- – das Fingeralphabet verstehen und fließend produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen zusammenhängenden Sätzen vertraute Inhalte (zB Familie, Personen, Wohnsituation, Ausbildung, Tätigkeiten) beschreiben und über erarbeitete Themen berichten.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze und einfache gebärdensprachliche Texte zu vertrauten Themen herstellen.
+
+- – Notizen und Mitteilungen zu ausgewählten Themen medial gebärden.
+
+- – eine komplexere persönliche Nachricht medial gebärden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ausgewählte Institutionen der Gebärdensprachgemeinschaft benennen.
+
+- – Erfahrungen mit der Hörenden- und/oder Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben und reflektieren.
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – visueller Kommunikation in vertrauten Situationen folgen, wenn klare Standardsprache verwendet wird.
+
+- – einfache allgemeine Mitteilungen und Anweisungen aus dem persönlichen Interessensgebiet verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in längeren gebärdensprachlichen Texten bzw. Videos komplexere Informationen auffinden und verstehen.
+
+- – medial gebärdete persönliche Nachrichten verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – unterschiedliche Dialogmuster anwenden.
+
+- – ohne Vorbereitung an Gesprächen über vertraute alltägliche Themen teilnehmen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – einfache, kurze Beschreibungen zu vertrauten Themen geben.
+
+- – kurze Geschichten oder Handlungen aus Büchern oder Filmen beschreiben.
+
+- – ihre eigene Meinung zu vertrauten Themen formulieren.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze gebärdensprachliche Texte zu vertrauten Themen herstellen und dabei verschiedene Satztypen und Satzstrukturen richtig anwenden.
+
+- – die Grammatik der österreichischen Gebärdensprache beim medialen Gebärden weitgehend richtig anwenden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ausgewählte Institutionen der Gebärdensprachgemeinschaft benennen und beschreiben.
+
+- – Informationen über ausgewählte kulturelle und historische Aspekte und Ereignisse der Gehörlosen- und Gebärdensprachgemeinschaft erarbeiten (zB Institutionen, Gehörlosensport, Gehörlosenkunst, berühmte gehörlose Persönlichkeiten).
+
+- – technische Hilfsmittel und Nachschlagewerke für ÖGS anwenden.
+
+### 8. Semester – Kompetenzmodul 8
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – visueller Kommunikation in verschiedenen Situationen folgen und deren Hauptaussagen verstehen, wenn klare Standardsprache oder eine vertraute Sprachvarietät verwendet wird.
+
+- – Gesprächen und Mitteilungen über aktuelle Ereignisse und über Themen aus ihrem Interessengebiet die Hauptinformationen entnehmen, wenn relativ langsam und deutlich gebärdet wird.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – gebärdensprachliche Texte verstehen, wenn klare Standardsprache oder eine vertraute Sprachvarietät verwendet wird.
+
+- – private Nachrichten verstehen, in denen von Ereignissen, Gefühlen und Wünschen berichtet wird.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – die meisten alltäglichen Kommunikationssituationen bewältigen, denen man in der Gehörlosengemeinschaft begegnet.
+
+- – ohne Vorbereitung an Gesprächen über Themen teilnehmen, die ihnen vertraut sind, die sie persönlich interessieren oder die sich auf Themen des Alltags (zB Familie, Hobbys, Arbeit, Reisen, aktuelle Ereignisse) beziehen.
+
+- – mit dolmetschenden Personen umgehen und sie für ihre Bedürfnisse vorbereiten bzw. einsetzen.
+
+- – das Fingeralphabet fließend produzieren und spontan in verschiedenen Kommunikationssituationen anwenden.
+
+- – literarische gebärdensprachliche Prosatexte mit Hilfestellung erarbeiten.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen zusammenhängenden Sätzen sprechen, um Erfahrungen und Ereignisse oder ihre Träume, Hoffnungen und Ziele zu beschreiben.
+
+- – kurz ihre Meinungen und Pläne erklären und begründen.
+
+- – eine Geschichte erzählen oder die Handlung eines Buches oder Films wiedergeben und ihre Reaktionen beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – über Themen, die ihnen vertraut sind oder sie persönlich interessieren, einfache zusammenhängende Texte medial gebärden.
+
+- – persönliche Nachrichten gebärden, technisch angemessen verarbeiten und darin von Erfahrungen und Eindrücken berichten.
+
+- – die Grammatik der österreichischen Gebärdensprache beim medialen Gebärden weitgehend richtig anwenden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – die Institutionen der Gebärdensprachgemeinschaft, den Gehörlosensport, Gehörlosenkunst, berühmte gehörlose Persönlichkeiten, Nachschlagwerke für ÖGS beschreiben.
+
+- – kulturelle und historische Aspekte und Ereignisse der Gehörlosen- und Gebärdensprachgemeinschaft benennen und beschreiben (zB Institutionen, Gehörlosensport, Gehörlosenkunst, berühmte gehörlose Persönlichkeiten).
+
+- – technische Hilfsmittel und Nachschlagewerke für ÖGS anwenden und flexibel einsetzen.
+
+## Österreichische Gebärdensprache II (Fortgeschrittene)
+
+Der vorliegende Lehrplan beinhaltet Vorgaben für den Pflichtgegenstand Österreichische Gebärdensprache (ÖGS) für Schülerinnen und Schüler mit ÖGS-Vorkenntnissen. Dazu zählen Schülerinnen und Schüler, deren Erstsprache ÖGS ist (zB gehörlose Schülerinnen und Schüler, Coda) sowie jene, die bereits in der Primarstufe oder Sekundarstufe I mindestens vier Jahre an gesteuertem ÖGS-Unterricht zB in Form einer unverbindlichen Übung, eines Freigegenstandes oder bilingual-bimodalen Unterrichts teilgenommen haben.
+
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
+
+### Handlungsorientierte Fremdsprachenkompetenz
+
+Ziel des Fremdsprachenunterrichts der Oberstufe ist es, die Schülerinnen und Schüler zu befähigen, in der jeweiligen Fremdsprache grundlegende kommunikative Anforderungen des gesellschaftlichen Lebens zu erfüllen und sich in den Kompetenzbereichen „Sehverstehen“, „mediales Sehverstehen“, „Gebärden“ und „mediales Gebärden“ in einer breiten Palette von privaten, beruflichen und öffentlichen Situationen sprachlich und kulturell angemessen zu verhalten.
+
+Darüber hinaus kommt dem Fremdsprachenunterricht die Aufgabe zu, einen wesentlichen Beitrag zur Entwicklung dynamischer Fähigkeiten (Sachkompetenz, Sozialkompetenz, Selbstkompetenz, methodische Kompetenz ua.) zu leisten. Sozialen Kompetenzen in multikulturellen Umgebungen ist dabei besonderes Augenmerk zu widmen.
+
+### Interkulturelle Kompetenz
+
+Durch interkulturelle Themenstellungen ist die Sensibilisierung der Schülerinnen und Schüler für die Sprachenvielfalt Europas und der Welt zu verstärken, Aufgeschlossenheit gegenüber Nachbarsprachen – bzw. gegenüber Sprachen von autochthonen Minderheiten und Arbeitsmigrantinnen und -migranten des eigenen Landes – zu fördern und insgesamt das Verständnis für andere Kulturen und Lebensweisen zu vertiefen. Die vorurteilsfreie Beleuchtung kultureller Stereotypen und Klischees, die bewusste Wahrnehmung von Gemeinsamkeiten und Verschiedenheiten sowie die kritische Auseinandersetzung mit eigenen Erfahrungen bzw. mit österreichischen Gegebenheiten sind dabei anzustreben.
+
+Wenn sich Schülerinnen und Schüler im Klassenverband befinden, denen Fremdsprachen als Muttersprachen bzw. als Zweitsprachen innerhalb der Familie dienen, sind deren besondere Kenntnisse und Fähigkeiten im Unterricht sowohl individuell zu fördern als auch in der Klassengemeinschaft zu nutzen.
+
+### Kompetenz zum lebensbegleitenden autonomen Sprachenlernen
+
+Der Fremdsprachenunterricht hat die Aufgabe, den Schülerinnen und Schülern ein breites Spektrum an Sprachlernstrategien für den weiteren selbstständigen Spracherwerb im Sinne des lebensbegleitenden autonomen Sprachenlernens zu erschließen. Möglichkeiten zur Selbstevaluation sind dabei besonders zu berücksichtigen.
+
+### Beitrag zu den Aufgabenbereichen der Schule
+
+Im Fremdsprachenunterricht ist der europäischen Dimension sowie den zunehmenden Mobilitätsanforderungen an die Bürgerinnen und Bürger der Europäischen Gemeinschaft Rechnung zu tragen; die positiven Auswirkungen von Fremdsprachenkenntnissen auf Beschäftigung und Wirtschaftsstandorte sind dabei deutlich zu machen. Im Hinblick auf eine transnational orientierte Berufs- bzw. Studierfähigkeit sind Kompetenzen im Dialog und im medialen Gebärden in ausgewogener Relation zu fördern und auf die Befähigung zur gezielten Nutzung fremdsprachlicher Informationsquellen auszurichten.
+
+### Beiträge zu den Bildungsbereichen
+
+### Sprache und Kommunikation
+
+Bei der Entwicklung der allgemeinen Sprachkompetenz als Grundlage von Denk-, Ausdrucks-, Kommunikations- und Handlungsfähigkeit kommt dem Fremdsprachenunterricht im Fächerkanon insgesamt eine tragende Rolle zu.
+
+### Mensch und Gesellschaft
+
+Durch die Auswahl geeigneter fremdsprachlicher Themenstellungen sind die Weltoffenheit der Schülerinnen und Schüler sowie ihr Verständnis für gesellschaftliche Zusammenhänge zu fördern. Konfliktfähigkeit, Problemlösungskompetenz und Friedenserziehung sind auch im Fremdsprachenunterricht als zentrale Lehr- und Lernziele zu betrachten. Zudem ist im Fremdsprachenunterricht eine Sprachregelung zu vermitteln und zu pflegen, die der Gleichberechtigung der sozialen Geschlechter entspricht.
+
+### Natur und Technik
+
+Auch im Fremdsprachenunterricht sind gelegentlich fachsprachliche gebärdensprachliche Texte zu bearbeiten, die eine kritische Auseinandersetzung mit human-, sozial-, naturwissenschaftlichen, technologischen und wirtschaftsbezogenen Entwicklungen ermöglichen.
+
+### Kreativität und Gestaltung
+
+In Fortsetzung zur Unterstufe ist im Fremdsprachenunterricht der Oberstufe methodisch und inhaltlich die Möglichkeit zu kreativen Aktivitäten in der Fremdsprache anzubieten (zB Theater, Spiel, Simulationen, mediales Gebärden als kreative Ausdrucksform). Dabei sind die Schülerinnen und Schüler in die Reflexion über den lernpsychologischen Gewinn des Einsatzes vielfältiger Kreativtechniken einzubeziehen.
+
+### Gesundheit und Bewegung
+
+Kommunikative Anlässe über eine der Gesundheit zuträgliche Lebensführung sind auch im Fremdsprachenunterricht zu nutzen bzw. herzustellen.
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+### Kommunikative Sprachkompetenz als übergeordnetes Lehr- und Lernziel
+
+Dem handlungsorientierten Ansatz gemäß stellt die kommunikative Sprachkompetenz das übergeordnete Lehr- und Lernziel des Fremdsprachenunterrichts dar. Das heißt, fremdsprachliche Teilkompetenzen sind in dem Maße zu vermitteln, wie sie für erfolgreiches dialogisches und mediales Gebärden nötig sind.
+
+### Gleiche Gewichtung der Kompetenzbereiche
+
+Die Kompetenzbereiche „Sehverstehen“, „mediales Sehverstehen“, „an Gesprächen teilnehmen“, „zusammenhängendes Gebärden“, „mediales Gebärden“ sind mit gleicher Gewichtung, regelmäßig und möglichst integrativ zu üben. Auf Praxisrelevanz sowie steigende Authentizität der Sprachmittel und Sprachsituationen ist dabei besonders zu achten.
+
+### Berücksichtigung der Lernerinnen- und Lernersprache
+
+Im Fremdsprachenunterricht ist auf allen Lernstufen zu berücksichtigen, dass sich Schülerinnen und Schüler der Zielsprache über sprachliche Zwischenschritte annähern und Fehler ein selbstverständliches und konstruktives Merkmal des Sprachenlernens darstellen. Zielsprachliche Richtigkeit ist dennoch in einem sinnvollen Maß anzustreben; sprachliche Abweichungen von der Zielsprache sind dabei stets niveaubezogen und aufgabenspezifisch zu behandeln.
+
+### Zielsprache als Unterrichtssprache
+
+Als Unterrichtssprache ist die ÖGS als Zielsprache so viel wie möglich einzusetzen, die deutsche Lautsprache hingegen so wenig wie nötig. Die Techniken der Übertragung und Übersetzung in andere Unterrichtssprachen sind auf niedrigeren Lernniveaus nur als punktuelle lernstrategische Zwischenschritte, zB zur Vertiefung von Textverständnis und Grammatikvermittlung, anzuwenden. Auf fortgeschrittenen Lernniveaus hingegen sind Übertragung und Translation den Schülerinnen und Schülern als Arbeitstechniken grundsätzlich vertraut zu machen.
+
+### Reflektierender Sprachenvergleich
+
+Der reflektierende Umgang mit Sprache (auch im Vergleich mit der Unterrichts- bzw. Muttersprache, mit Volksgruppen- und Nachbarsprachen bzw. mit anderen Fremdsprachen) ist im Unterricht zu fördern. Durch vergleichende Beobachtungen ist die Effizienz des Spracherwerbs zu steigern, die allgemeine Sprachlernkompetenz zu erhöhen und ein vertieftes Sprachverständnis zu ermöglichen. Beim Erlernen einer zweiten, dritten oder weiteren Fremdsprache ist das Zurückgreifen auf bereits vorhandene Fremdsprachenkompetenzen als besonderer lernstrategischer Vorteil bewusst zu machen und konsequent zu nutzen (Tertiärspracheneffekt).
+
+### Vielfalt von Lehrmethoden, Arbeitsformen und Lernstrategien
+
+Eine breite Streuung an schülerzentrierten, prozess- und produktorientierten Lehrmethoden, Arbeitsformen und Lernstrategien ist sowohl dem Fremdsprachenerwerb als auch der Entwicklung dynamischer Fähigkeiten (Schlüsselkompetenzen) dienlich und somit generell anzustreben. Dabei sind verschiedenste Arbeitstechniken einzusetzen (zB Stationenbetrieb, offenes Lernen, Präsentationen mithilfe von Medien bzw. anderen Hilfsmitteln, Projektarbeit, Lese- und Lerntagebücher, Portfolios, multimodales Klassenwörterbuch). Im Rahmen der Lehrmethoden und Arbeitsformen sind verschiedene Wahrnehmungs- und Verarbeitungskanäle zu nutzen und entsprechend vielfältige Angebote an Lernstrategien in den Unterricht zu integrieren. Unterschiedliche Voraussetzungen bezüglich Lerntypen, Lernstile, Lerntempo, sozialer Fertigkeiten, Stärken und Schwächen sind in einer differenzierten Lernberatung der Schülerinnen und Schüler durch die Lehrpersonen bestmöglich zu berücksichtigen.
+
+### Vertrautheit mit Lehrmaterialien, Nachschlagewerken und Hilfsmitteln
+
+Im Umgang mit Lehr- und Lernmaterialien, Nachschlagewerken, Grammatikübersichten, zwei- und einsprachigen Wörterbüchern in Print-, Datenträger- und Online-Version sind die Schülerinnen und Schüler zu Geläufigkeit und Eigenständigkeit hinzuführen. Die Benutzung von zwei- bzw. einsprachigen Wörterbüchern ist bereits ab dem ersten Lernjahr zu üben. Die neuen Informations- und Kommunikationstechnologien (IKT) sind auch im Fremdsprachenunterricht vielseitig zu nutzen (zB bei der Bearbeitung von Lehrinhalten, zur Schulung von Arbeitstechniken und im Rahmen von Schularbeiten oder der Führung von Portfolios). Für die Aktualität der Lehrmaterialien, Medien und Arbeitsunterlagen ist laufend zu sorgen.
+
+### Einbindung authentischer Begegnungen
+
+Im Fremdsprachenunterricht ist höchstmögliche Authentizität der zum Einsatz kommenden sprachlichen Mittel auch durch direkte persönliche Begegnungen mit Personen zu fördern, deren Muttersprache die gelehrte Fremdsprache ist (zB durch den Einsatz von Fremdsprachenassistentinnen und -assistenten im schulischen Alltag). Schulveranstaltungen wie Austauschprogramme, Intensivsprachwochen bzw. andere Formen von Besuchen und Kontakten zur Gebärdensprachgemeinschaft ermöglichen authentische Begegnungen.
+
+### Fächerübergreifende Aktivitäten
+
+Grundlegende Charakteristika von Sprache und Kommunikation sind – im Sinne eines Gesamtsprachenkonzepts – in fächerübergreifender Kooperation mit anderen (klassischen und lebenden) Fremdsprachen sowie mit dem Unterrichtsgegenstand Deutsch zu behandeln. Zum Einsatz von Fremdsprachen als Arbeitssprachen in nicht-sprachenspezifischen Fächern siehe § 16 des Schulunterrichtsgesetzes.
+
+### Sprachbezogene kommunikative Kompetenzen
+
+### Linguistische Kompetenzen
+
+Manuelle Parameter sind in dem Maße zu schulen, wie sie eine in der Zielsprache angemessene Verständigung gewährleisten. Eine Annäherung der Ausführung an die Standardausführung von Gebärden ist zwar wünschenswert, darf jedoch nicht zur Überforderung der Schülerinnen und Schüler führen. Wortschatz und Idiomatik sind situationsorientiert, im Kontext und systematisch zu erweitern. Dabei ist insgesamt zu beachten, dass das rezeptive Sprachvermögen der Schülerinnen und Schüler im Bereich von Wortschatz und Idiomatik das produktive Sprachvermögen übertrifft. Schülerinnen und Schüler sollen angeregt werden ihren Wortschatz durch außerschulische Lektüre gebärdensprachlicher Texte und literarischer Werke auch eigenständig zu erweitern. Grammatik ist im Fremdsprachenunterricht vorrangig unter funktionalem Aspekt zu erarbeiten; das heißt, die Beschäftigung mit spezifischen Sprachstrukturen und Grammatikübungen hat überwiegend im Rahmen themen- und situationsbezogener kommunikativer Aktivitäten und Strategien zu erfolgen. Das kognitive Erfassen von Regeln der Gebärden- und Satzbildung ist dabei in erster Linie als Lernhilfe zu nutzen und soll besonders strukturbetonten Lerntypen entgegenkommen. Komplexität und Vielfalt der sprachlichen Mittel zur Bewältigung kommunikativer Aufgaben sind im Laufe der Oberstufe stetig zu intensivieren. Die entsprechenden grammatischen Strukturen sind begleitend dazu in zyklischer Progression zu erarbeiten. Bei fortschreitendem Lernzuwachs auf höheren Lernstufen ist – über das Lehr- und Lernziel der erfolgreichen Kommunikation hinaus – dem Prinzip der Sprachrichtigkeit zunehmende Bedeutung beizumessen.
+
+### Pragmatische Kompetenzen
+
+Die Befähigung, fremdsprachliche Mittel zu bestimmten kommunikativen Zwecken einzusetzen, ist Kernaufgabe des Fremdsprachenunterrichts; damit ist den Sprachfunktionen eine zentrale Rolle einzuräumen (zB Absicht, Fähigkeit, Möglichkeit, Notwendigkeit, Wunsch, Vermutung, Zustimmung, Ablehnung, Begründung, Bedingung ausdrücken; Gesprächsbeginn bzw. Gesprächsende signalisieren oder Rederecht behalten bzw. abgeben). Bei der Anwendung fremdsprachlicher Mittel ist im Laufe des Lernzuwachses zunehmend auf Kohärenz, Logik, Flüssigkeit, Klarheit und Angemessenheit des Ausdrucks zu achten. Begleitend zu den sprachlichen Mitteln ist die Kenntnis grundlegender Formen der non-verbalen Kommunikation zu vermitteln (zB kulturelle Konventionen bezüglich Gestik, Mimik, Körperhaltung, Augen- und Körperkontakt, Kontaktaufnahme sowie räumlicher Abstand von Sprecherinnen und Sprechern in Interaktionssituationen).
+
+### Soziolinguistische Kompetenzen
+
+Mit fortschreitendem Lernzuwachs sind zunehmend Registerunterschiede zwischen neutralen, formellen, informellen, freundschaftlichen bzw. vertraulichen Sprachformen zu beachten, die dazu beitragen, dass sich die Schülerinnen und Schüler sprachlich sozial angemessen verhalten; den Höflichkeitskonventionen kommt dabei besondere Bedeutung zu. Nationale Sprachvarietäten sind exemplarisch in den Kompetenzbereich „Sehverstehen“ zu integrieren. Bei speziell gegebenen Interessensschwerpunkten sind auch regionale, soziale, berufsspezifische und nicht-muttersprachliche Sprachvarianten zu berücksichtigen.
+
+### Vielfältige Kommunikationssituationen
+
+Um größtmögliche fremdsprachliche Kompetenz für private, berufliche und studienbezogene Kommunikationssituationen zu erreichen, sind die fremdsprachlichen Mittel in eine möglichst breite Streuung von öffentlichen und privaten situativen Kontexten einzubetten (zB häuslicher Bereich, Familie, Restaurant, öffentliche Räume, Bildungseinrichtungen, Verkehrsmittel, Geschäfte, Behörden, Unternehmen, Einrichtungen des Gesundheitswesens, Kultur, Sport).
+
+### Vielfältige Themenbereiche und Textsorten
+
+Zur Erlangung eines möglichst umfassenden lexikalischen Repertoires sind verschiedenste Themenbereiche zu bearbeiten (zB Sprache und ihre Anwendungsmöglichkeiten; Rolle der Medien; Arbeit und Freizeit; Erziehung; Lebensplanung; Einstellungen und Werte; Zusammenleben; aktuelle soziale, wirtschaftliche und politische Entwicklungen; Prozesse der Globalisierung; kulturelle und interkulturelle Interaktion; Umwelt; aktuelle Entwicklungen in Technik und Wissenschaft; Kunst in ihren Ausdrucksformen wie Literatur, Musik und Poesie, bildende Künste). Spezielle thematische Schwerpunkte sind jeweils im Einklang mit individuellen Interessenslagen und Bedürfnissen der Schülerinnen und Schüler sowie mit aktuellen Ereignissen zu setzen. Die verschiedenen Themenbereiche sind durch möglichst vielfältige Textsorten zu erschließen (zB gebärdensprachliche Sachverhaltsdarstellungen, Analysen, Stellungnahmen, Anweisungen, Zusammenfassungen, Berichte, Beschreibungen, Kommentare, Reflexionen, Geschichten, Dialoge, Märchen, Lieder, Gedichte). Im Sinne einer humanistisch orientierten Allgemeinbildung ist bei der thematischen Auswahl gebärdensprachlicher Texte auch literarischen Werken ein entsprechender Stellenwert einzuräumen.
+
+### Länder und Kulturen
+
+Durch entsprechende Auswahl der Unterrichtsmittel ist für grundlegende Einblicke in Gesellschaft, Zivilisation, Politik, Medien, Wirtschaft, Wissenschaft, Kultur und Kunst der Gebärdensprachgemeinschaft zu sorgen. Unterschiede und Gemeinsamkeiten in der Kultur der Gehörlosen und der Kultur der Hörenden in Österreich sollen bewusst werden.
+
+### Leistungsfeststellung
+
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des dritten Teiles zu entnehmen. Die Verwendung von Nachschlagewerken bei Schularbeiten ist nach Maßgabe der Aufgabenstellungen zu gestatten.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### Kompetenzniveaus A1 – A2 des Europäischen Referenzrahmens (GeR)
+
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GeR und dementsprechend der Adaption für Gebärdensprachen im Rahmen von PROSIGN des ECML. Sie umfassen die Kann-Beschreibungen des Rasters zu den Kompetenzbereichen „Sehverstehen“, „mediales Sehverstehen“, „Kompetenz im Dialog“, „zusammenhängend gebärden“ und „medial gebärden“ sowie die Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
+
+### Zielniveau
+
+Die Schülerinnen und Schüler erreichen am Ende der 12. Schulstufe in allen Kompetenzbereichen das Niveau B2.
+
+### Teilkompetenzen und Lernsemester
+
+Die Zuordnung von Teilkompetenzen und Lernsemestern gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Teilkompetenzen sind dabei stets vorauszusetzen.
+
+Werden verschiedenen Semestern die selben Teilkompetenzen zugeordnet, so sind diese im höheren Semester durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten sowie der sprachlichen und sprachbezogenen kommunikativen Kompetenzen entsprechend zu vertiefen und zu festigen.
+
+### 5. Klasse (1. und 2. Semester):
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – Sätze und gebräuchliche Gebärden verstehen, wenn es um für sie wichtige Dinge geht (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung).
+
+- – das Wesentliche von klaren, einfachen Mitteilungen und Ansagen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – kurzen gebärdensprachlichen Texten folgen, wenn klar und deutlich gebärdet wird.
+
+- – in gebärdensprachlichen Alltagstexten (zB Nachrichten, Anleitungen) konkrete, vorhersehbare Informationen auffinden.
+
+- – kurze persönliche Videonachrichten verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Themen und Tätigkeiten geht.
+
+- – ein kurzes Kontaktgespräch führen.
+
+- – die Grundlagen von gedolmetschter Kommunikation benennen.
+
+- – das Fingeralphabet verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – erarbeitete Inhalte (zB Familie, Wohnsituation, Ausbildung, Tätigkeiten) mit einfachen erarbeiteten Sätzen beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze Notizen und Mitteilungen medial gebärden.
+
+- – eine kurze persönliche Nachricht medial gebärden (zB um sich für etwas zu bedanken).
+
+- – wesentliche Aspekte des medialen Gebärdens und des Gebärdens im direkten Kontakt miteinander vergleichen und entsprechend berücksichtigen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ÖGS als nationale Sprache und ihre Merkmale benennen.
+
+- – Informationen über die Hörenden- und Gehörlosenkultur erfassen.
+
+- – verschiedene Hör- und Hörsehbehinderungen benennen.
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – das Wesentliche von längeren Mitteilungen und Anweisungen verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge geht, zB Alltag, Schule, Freizeit.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – die wichtigsten Informationen in gebärdensprachlichen Texten über vertraute Themen verstehen, wenn klar und deutlich gebärdet wird.
+
+- – aus einfachen Videosequenzen konkrete Informationen entnehmen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – ein Kontaktgespräch führen und in Gang halten.
+
+- – das Fingeralphabet verstehen und fließend produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze Geschichten mit einfachen Mitteln erzählen und über persönliche Erfahrungen berichten.
+
+- – Beschreibungen zu verschiedenen vertrauten Themen geben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – beim medialen Gebärden Satzstrukturen und Satztypen in kurzen Nachrichten, Mitteilungen und Notizen dem Sprachniveau entsprechend anwenden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – darauf schließen, dass ÖGS nicht international ist und jedes Land eine eigene Gebärdensprache hat.
+
+- – Höflichkeitsformen und Gesprächsregeln benennen.
+
+- – das soziale und das medizinische Modell, das Inklusionsmodell sowie die Geschichte der ÖGS beschreiben.
+
+### 4. Semester – Kompetenzmodul 4
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – die Hauptaussagen verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge geht, zB Alltag, Schule, Freizeit.
+
+- – Gesprächen über aktuelle Ereignisse und über Themen aus ihrem Interessengebiet die Hauptinformationen entnehmen, wenn relativ langsam und deutlich gebärdet wird.
+
+- – einfachen Monologen und Dialogen zu erarbeiteten Themen folgen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – längere, einfache gebärdensprachliche Texte verstehen, wenn klar und deutlich gebärdet wird.
+
+- – aus einfachen gebärdensprachlichen Texten konkrete Informationen entnehmen.
+
+- – längere persönliche Videonachrichten verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – die meisten alltäglichen kommunikativen Situationen bewältigen, denen man in der Gehörlosengemeinschaft begegnet.
+
+- – ohne Vorbereitung an Gesprächen über Themen teilnehmen, die ihnen vertraut sind, die sie persönlich interessieren oder die sich auf Themen des Alltags (zB Familie, Hobbys, Arbeit, Reisen, aktuelle Ereignisse) beziehen.
+
+- – mit dolmetschenden Personen umgehen und sie für ihre Bedürfnisse vorbereiten bzw. einsetzen.
+
+- – das Fingeralphabet fließend produzieren und spontan in verschiedenen Kommunikationssituationen anwenden.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen zusammenhängenden Sätzen sprechen, um Erfahrungen und Ereignisse zu beschreiben.
+
+- – kurz ihre Meinungen und Pläne erklären und begründen.
+
+- – eine Geschichte erzählen oder die Handlung eines Buches oder Films wiedergeben und ihre Reaktionen beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – komplexere Notizen und Mitteilungen medial gebärden.
+
+- – persönliche Nachrichten medial gebärden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – die Gehörlosengeschichte und Gehörlosenkultur erläutern.
+
+- – die regionalen Gehörloseninstitutionen und Angebote für Kinder und Familien nennen.
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – zu ausgewählten und vorbereiteten Themen Argumente erkennen.
+
+- – klar formulierte Anleitungen und Anweisungen verstehen.
+
+- – längeren, einfachen Monologen und Dialogen zu erarbeiteten Themen folgen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – längere, einfache medial gebärdete Nachrichten und Texte in gebräuchlicher Alltagssprache zu erarbeiteten Themen weitgehend verstehen.
+
+- – in längeren, einfachen gebärdensprachlichen Texten oder Videosequenzen nach konkreten Informationen suchen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – die meisten kommunikativen Situationen des Alltags weitgehend selbständig bewältigen.
+
+- – unterschiedliche Dialogmuster verstehen und anwenden.
+
+- – eine Reihe von Mitteln anwenden, um ein Gespräch zu beginnen, in Gang zu halten und zu beenden.
+
+- – eigene Argumente sowie die persönliche Meinung vermitteln und begründen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in zusammenhängenden Sätzen über Ereignisse, Erfahrungen und Erlebnisse berichten sowie ihre Träume, Hoffnungen und Ziele beschreiben.
+
+- – detaillierte Beschreibungen zu vertrauten Themen geben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – grundlegende Regeln der Grammatik der österreichischen Gebärdensprache beim medialen Gebärden weitgehend richtig anwenden.
+
+- – ausgewählte gebärdensprachliche Texte in einem angemessenen Umfang herstellen und beurteilen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – sich mit der eigenen und mit anderen Kulturen auseinandersetzen, Gemeinsamkeiten und Unterschiede erkennen.
+
+- – Erfahrungen mit der Hörenden- und Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben.
+
+### 6. Semester – Kompetenzmodul 6
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – dialogische und monologische Beiträge (zB Vorträge, Interviews) zu erarbeiteten Themen verstehen.
+
+- – alltäglichen Gesprächen folgen.
+
+- – einfache Argumente erkennen, wenn ihnen das Thema vertraut ist.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – verschiedene gebärdensprachliche Texte verstehen, in denen vor allem gebräuchliche Alltagssprache vorkommt.
+
+- – private mediale Nachrichten verstehen, in denen von Ereignissen, Gefühlen und Wünschen berichtet wird.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich so spontan und fließend zu alltäglichen Themen verständigen, dass ein Gespräch mit Native Signern möglich ist.
+
+- – sich in vertrauten Situationen aktiv an einer Diskussion beteiligen.
+
+- – gedolmetschter Kommunikation weitgehend folgen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – zu ausgewählten Themen aus ihren Interessengebieten eine klare und detaillierte Darstellung geben.
+
+- – einen Standpunkt zu einer aktuellen Frage erläutern.
+
+- – Vor- und Nachteile verschiedener Möglichkeiten angeben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – über Themen, die ihnen vertraut sind oder sie persönlich interessieren, zusammenhängende Texte medial gebärden.
+
+- – persönliche Nachrichten medial gebärden, technisch angemessen verarbeiten und darin von Erfahrungen und Eindrücken berichten.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ausgewählte Institutionen der Gebärdensprachgemeinschaft benennen.
+
+- – Erfahrungen mit der Hörenden- und Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben und reflektieren.
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – dialogische und monologische Beiträge (zB Vorträge, Interviews) zu alltäglichen oder vertrauten Themen verstehen.
+
+- – der Kommunikation in vielfältigen alltäglichen Situationen folgen.
+
+- – Argumente erkennen und nachvollziehen, wenn ihnen das Thema vertraut ist.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – verschiedene gebärdensprachliche Texte aus einer Reihe von Situationen aus dem alltäglichen Leben und zu aktuellen Ereignissen verstehen.
+
+- – ausgewählte Nachrichtensendungen und Reportagen zu vertrauten Themen verstehen.
+
+- – Abhandlungen mit Hilfestellung erfassen, in denen die Gebärdenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten.
+
+- – literarische gebärdensprachliche Prosatexte mit Hilfestellung erarbeiten.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in unterschiedlichen Situationen fließend verständigen.
+
+- – in Diskussionen das Wort ergreifen und aktiv an Diskussionen teilnehmen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – detailliert über Ereignisse, Erlebnisse und Erfahrungen berichten und ihre persönlichen Eindrücke wiedergeben.
+
+- – detaillierte Darstellungen zu verschiedenen ausgewählten Themen geben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in einem Text oder Bericht Informationen in logischer Reihenfolge wiedergeben.
+
+- – die Grammatik der österreichischen Gebärdensprache beim medialen Gebärden richtig anwenden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ausgewählte Institutionen der Gebärdensprachgemeinschaft benennen und beschreiben.
+
+- – Informationen über ausgewählte kulturelle und historische Aspekte und Ereignisse der Gehörlosen- und Gebärdensprachgemeinschaft erarbeiten (zB Institutionen, Gehörlosensport, Gehörlosenkunst, berühmte gehörlose Persönlichkeiten).
+
+- – technische Hilfsmittel und Nachschlagewerke für ÖGS anwenden.
+
+### 8. Semester – Kompetenzmodul 8
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – längere dialogische und monologische Beiträge (zB Vorträge, Interviews) verstehen.
+
+- – komplexer Argumentation folgen, wenn ihnen das Thema einigermaßen vertraut ist.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – verschiedene gebärdensprachliche Texte über vielfältige Themen verstehen.
+
+- – die meisten Nachrichtensendungen und aktuellen Reportagen verstehen.
+
+- – Abhandlungen verstehen, in denen die Gebärdenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten.
+
+- – literarische gebärdensprachliche Prosatexte schätzen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich so verständigen, dass ein fließendes Gespräch mit Native Signern über verschiedene Themen möglich ist.
+
+- – sich aktiv an einer Diskussion beteiligen und ihre Ansichten begründen und verteidigen.
+
+- – gedolmetschter Kommunikation folgen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – zu verschiedenen Themen eine klare und detaillierte Darstellung geben.
+
+- – einen Standpunkt zu einer aktuellen Frage erläutern und begründen.
+
+- – Vor- und Nachteile verschiedener Möglichkeiten angeben und begründen.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – über eine Vielzahl von Themen, die sie interessieren, klare und detaillierte Texte medial gebärden.
+
+- – in einem Text oder Bericht Informationen wiedergeben sowie Argumente für oder gegen einen bestimmten Standpunkt darlegen.
+
+- – Nachrichten medial gebärden und darin die persönliche Bedeutung von Ereignissen und Erfahrungen deutlich machen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – kulturelle und historische Aspekte und Ereignisse der Gehörlosen- und Gebärdensprachgemeinschaft benennen und beschreiben (zB Institutionen, Gehörlosensport, Gehörlosenkunst, berühmte gehörlose Persönlichkeiten).
+
+- – technische Hilfsmittel und Nachschlagewerke für ÖGS anwenden und flexibel einsetzen.
+
 ## LATEIN
 
 ### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
@@ -10934,17 +12060,17 @@ Funktionen
 
 - – Quadratische Funktionen der Form
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img74is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img74is.png
 
   beschreiben und untersuchen können
 
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img75is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img75is.png
 
   , f(x) =
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img76is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img76is.png
 
   , abschnittweise definierte Funktionen
 
@@ -10956,29 +12082,29 @@ Trigonometrie
 
 - – sin(
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img77is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img77is.png
 
   ), cos(
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img78is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img78is.png
 
   ) und tan(
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img79is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img79is.png
 
   ) definieren und am Einheitskreis darstellen können
 
 - – Gleichungen der Form sin(
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img80is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img80is.png
 
   ) = c und cos(
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img81is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img81is.png
 
   ) = c nach
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img82is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img82is.png
 
   lösen können
 
@@ -10988,7 +12114,7 @@ Trigonometrie
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img83is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img83is.png
 
 ²
 
@@ -11000,11 +12126,11 @@ Vektoren und analytische Geometrie in
 
 - – Geraden durch Parameterdarstellungen in
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img84is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img84is.png
 
   ² und durch Gleichungen (Normalvektordarstellungen) in
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img85is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img85is.png
 
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 
@@ -11034,45 +12160,45 @@ Reelle Funktionen
 
     - – Potenzfunktionen:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img86is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img86is.png
 
     - – Polynomfunktionen:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img87is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img87is.png
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img88is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img88is.png
 
     - – Exponentialfunktionen:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img89is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img89is.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img90is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img90is.png
 
     - – Logarithmusfunktionen:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img91is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img91is.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img92is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img92is.png
 
     - – Winkelfunktionen:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img93is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img93is.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img94is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img94is.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img95is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img95is.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img96is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img96is.png
 
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 
@@ -11086,7 +12212,7 @@ Reelle Funktionen
 
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img97is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img97is.png
 
   , wobei A und B beliebige Mengen sind)
 
@@ -11094,11 +12220,11 @@ Folgen
 
 - – Zahlenfolgen als auf
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img98is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img98is.png
 
   bzw.
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img99is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img99is.png
 
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 
@@ -11122,11 +12248,11 @@ Reihen
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img100is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img100is.png
 
 ³; Vektoren in
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img101is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img101is.png
 
 n
 
@@ -11138,7 +12264,7 @@ n
 
 - – Vektoren in
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img102is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img102is.png
 
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 
@@ -11254,7 +12380,7 @@ Grundlagen der Integralrechnung
 
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
 
-/Dokumente/Bundesnormen/NOR40264237/hauptdokument.img103is.png
+/Dokumente/Bundesnormen/NOR40264238/hauptdokument.img103is.png
 
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 
@@ -14310,6 +15436,724 @@ Schreiben
 
 - – eine sehr kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können *
 
+### ÖSTERREICHISCHE GEBÄRDENSPRACHE (I und II)
+
+## Österreichische Gebärdensprache I (Anfänger)
+
+Der vorliegende Lehrplan beinhaltet Vorgaben für den Wahlpflichtgegenstand Österreichische Gebärdensprache (ÖGS) für Schülerinnen und Schüler ohne ÖGS-Vorkenntnisse.
+
+### Bildungs- und Lehraufgabe (für alle Klassen):
+
+Das Ziel des Wahlpflicht-Unterrichts ist es, den Schülerinnen und Schülern gemäß ihren Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu ermöglichen.
+
+### Didaktische Grundsätze (für alle Klassen):
+
+Bei den im Pflichtgegenstand vorgesehenen didaktischen Grundsätzen kommt den folgenden Bereichen eine besondere Bedeutung zu:
+
+### Kommunikative Sprachkompetenz als übergeordnetes Lehr- und Lernziel
+
+Dem handlungsorientierten Ansatz gemäß stellt die kommunikative Sprachkompetenz das übergeordnete Lehr- und Lernziel des Fremdsprachenunterrichts dar. Das heißt, fremdsprachliche Teilkompetenzen sind in dem Maße zu vermitteln, wie sie für erfolgreiche mündliche und schriftliche Kommunikation nötig sind.
+
+### Gleiche Gewichtung der Kompetenzbereiche
+
+Die Kompetenzbereiche „Sehverstehen“, „mediales Sehverstehen“, „an Gesprächen teilnehmen“, „zusammenhängendes Gebärden“, „mediales Gebärden“ sind mit gleicher Gewichtung, regelmäßig und möglichst integrativ zu üben. Auf Praxisrelevanz sowie steigende Authentizität der Sprachmittel und Sprachsituationen ist dabei besonders zu achten.
+
+### Themenbereiche und Kommunikationssituationen
+
+Die Themenbereiche und Kommunikationssituationen beziehen sich auf konkrete Bereiche des alltäglichen Lebens, den persönlichen Erfahrungsbereich der Schülerinnen und Schüler sowie Gewohnheiten und Aktivitäten.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### Kompetenzniveaus A1 – A2 des Europäischen Referenzrahmens (GeR)
+
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GeR und dementsprechend der Adaption für Gebärdensprachen im Rahmen von PROSIGN des ECML. Sie umfassen die Kann-Beschreibungen des Rasters zu den Kompetenzbereichen „Sehverstehen“, „mediales Sehverstehen“, „Kompetenz im Dialog“, „zusammenhängend gebärden“ und „medial gebärden“ sowie die Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
+
+### Zielniveau
+
+Die Schülerinnen und Schüler erreichen am Ende der 12. Schulstufe in allen Kompetenzbereichen das Niveau A2.
+
+### Teilkompetenzen und Lernsemester
+
+Die Zuordnung von Teilkompetenzen und Lernsemestern gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Teilkompetenzen sind dabei stets vorauszusetzen.
+
+Werden verschiedenen Semestern die selben Teilkompetenzen zugeordnet, so sind diese im höheren Semester durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten sowie der sprachlichen und sprachbezogenen kommunikativen Kompetenzen entsprechend zu vertiefen und zu festigen.
+
+### 6. Klasse:
+
+### 3. Semester – Kompetenzmodul 3
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache erarbeitete Gebärden und Sätze verstehen, die sich auf sie selbst, ihre Familie oder auf konkrete Dinge um sie herum beziehen, vorausgesetzt es wird langsam und deutlich gebärdet.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen und kurzen gebärdensprachlichen Texten bzw. Videos einzelne vertraute Namen sowie einfache erarbeitete Gebärden und Sätze verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich auf einfache Art verständigen, wenn die Gesprächspartner/innen bereit sind, etwas sehr langsam zu wiederholen oder anders zu gebärden, und den Schülerinnen und Schülern helfen zu formulieren, was sie zu gebärden versuchen.
+
+- – erarbeitete Buchstaben des Fingeralphabets in einer langsamen Geschwindigkeit verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – einfache erarbeitete Wendungen und Sätze anwenden, um erarbeitete Inhalte wiederzugeben (zB um Personen oder den eigenen Wohnort zu beschreiben).
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – eine kurze, einfache Nachricht (zB Feriengrüße) gebärden und technisch angemessen festhalten.
+
+- – ein Kurzprofil ihrer selbst medial erstellen.
+
+- – wesentliche Aspekte des medialen Gebärdens und des Gebärdens im direkten Kontakt miteinander vergleichen und entsprechend berücksichtigen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ÖGS als nationale Sprache und ihre Merkmale benennen.
+
+- – Informationen über die Hörenden- und Gehörlosenkultur erfassen.
+
+### 4. Semester – Kompetenzmodul 4
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – erarbeitete Gebärden und Sätze verstehen, die sich auf sie selbst, ihre Familie oder auf konkrete Dinge um sie herum beziehen, vorausgesetzt es wird langsam und deutlich gebärdet.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen und kurzen gebärdensprachlichen Texten bzw. Videos einzelne erarbeitete Gebärden und Sätze verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich auf einfache Art verständigen, wenn die Gesprächspartner/innen bereit sind, etwas langsamer zu wiederholen und den Schülerinnen und Schülern helfen zu formulieren, was sie zu gebärden versuchen.
+
+- – erarbeitete Buchstaben des Fingeralphabets in einer langsamen Geschwindigkeit verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – einfache erarbeitete Wendungen und Sätze anwenden, um erarbeitete Inhalte wiederzugeben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – eine kurze, einfache Nachricht (zB Feriengrüße) gebärden und technisch angemessen festhalten.
+
+- – ein Kurzprofil ihrer selbst medial erstellen.
+
+- – wesentliche Aspekte des medialen Gebärdens und des Gebärdens im direkten Kontakt miteinander vergleichen und entsprechend berücksichtigen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ÖGS als nationale Sprache und ihre Merkmale benennen.
+
+- – Informationen über die Hörenden- und Gehörlosenkultur erfassen.
+
+- – verschiedene Hör- und Hörsehbehinderungen benennen.
+
+### 7. Klasse:
+
+### 5. Semester – Kompetenzmodul 5
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache visuelle Kommunikation (zB bekannte Wörter, einfache Aussagen und Fragen zu Themen aus dem persönlichen Umfeld) verstehen, sofern langsam und deutlich gebärdet wird.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen gebärdensprachlichen Texten bzw. Videos kurze und einfache Sätze zu vertrauten Themen verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich durch erarbeitete Gebärden auf einfache Art verständigen und ausdrücken.
+
+- – einfache Fragen stellen und beantworten, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt.
+
+- – das Fingeralphabet in einer langsamen Geschwindigkeit verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – erarbeitete Inhalte in einfachen und kurzen Sätzen beschreiben (zB Menschen, Lebensbedingungen, Alltagsroutinen, Vorlieben oder Abneigungen).
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – ein Kurzprofil zu ausgewählten Personen medial erstellen.
+
+- – beim medialen Gebärden erarbeitete Satzstrukturen und Satztypen in einfachen und kurzen Mitteilungen dem Sprachniveau entsprechend anwenden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – darauf schließen, dass ÖGS nicht international ist und jedes Land eine eigene Gebärdensprache hat.
+
+- – Höflichkeitsformen und Gesprächsregeln benennen.
+
+- – das soziale und das medizinische Modell, das Inklusionsmodell sowie die Geschichte der ÖGS beschreiben.
+
+### 6. Semester – Kompetenzmodul 6
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einzelne Sätze und die gebräuchlichsten Gebärden verstehen, wenn es um für sie wichtige Dinge geht (zB sehr einfache Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung).
+
+- – das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Ansagen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen gebärdensprachlichen Texten bzw. Videos einfache, zusammenhängende Sätze verstehen.
+
+- – in einfachen gebärdensprachlichen Alltagstexten (zB Nachrichten, Veranstaltungsankündigung) konkrete, vorhersehbare Informationen auffinden.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in einfachen, routinemäßigen Situationen verständigen, sofern es um einen einfachen, direkten Austausch von Informationen und um erarbeitete vertraute Themen und Tätigkeiten geht.
+
+- – ein sehr kurzes und einfaches Kontaktgespräch führen.
+
+- – die Grundlagen von gedolmetschter Kommunikation benennen.
+
+- – das Fingeralphabet in einer angemessenen Geschwindigkeit verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – vertraute Inhalte (zB Familie, Wohnsituation, Ausbildung, Tätigkeiten) mit verschiedenen erarbeiteten Sätzen und einfachen Mitteln beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – eine ganz einfache persönliche Nachricht medial gebärden (zB um sich für etwas zu bedanken).
+
+- – einfache Profile zu vertrauten Personen medial erstellen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – die Gehörlosengeschichte und Gehörlosenkultur erläutern.
+
+- – die regionalen Gehörloseninstitutionen und Angebote für Kinder und Familien nennen.
+
+### 8. Klasse:
+
+### 7. Semester – Kompetenzmodul 7
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache, kurze Sätze und gebräuchliche Gebärden im Zusammenhang mit Themen des Alltags verstehen.
+
+- – das Wesentliche von einfachen Mitteilungen und Anweisungen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – längeren gebärdensprachlichen Texten bzw. Videos die wichtigsten Informationen über vertraute Themen entnehmen, wenn deutlich und langsam gebärdet wird.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – einfache Fragen stellen, beantworten und auf Fragestellungen reagieren, sofern es sich um erarbeitete Themen handelt.
+
+- – einfache Mittel anwenden, um ein kurzes und einfaches Gespräch zu beginnen, kurze Zeit in Gang zu halten und zu beenden.
+
+- – unterschiedliche Dialogmuster erkennen.
+
+- – ein einfaches Kontaktgespräch führen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen zusammenhängenden Sätzen über Ereignisse, Erlebnisse oder Erfahrungen berichten.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze, einfache Notizen, Nachrichten und Mitteilungen zu vertrauten Themen medial gebärden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – sich mit der eigenen und mit anderen Kulturen auseinandersetzen, Gemeinsamkeiten und Unterschiede erkennen.
+
+- – Erfahrungen mit der Hörenden- und/oder Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben.
+
+### 8. Semester – Kompetenzmodul 8
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – einfache Sätze und vertraute Gebärden in alltäglichen Kommunikationssituationen verstehen.
+
+- – klar gebärdete Mitteilungen und Ansagen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – in längeren gebärdensprachlichen Texten bzw. Videos konkrete, vorhersehbare Informationen (zB Nachrichten, Anleitungen) auffinden.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in erweiterten, routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um bekannte Themen und Tätigkeiten geht.
+
+- – die Grundlagen von gedolmetschter Kommunikation erkennen und benennen.
+
+- – das Fingeralphabet verstehen und fließend produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+  - – in einfachen zusammenhängenden Sätzen vertraute Inhalte (zB Familie, Personen, Wohnsituation, Ausbildung, Tätigkeiten) beschreiben und über erarbeitete Themen berichten.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze und einfache gebärdensprachliche Texte zu vertrauten Themen herstellen.
+
+- – Notizen und Mitteilungen zu ausgewählten Themen medial gebärden.
+
+- – eine komplexere persönliche Nachricht medial gebärden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ausgewählte Institutionen der Gebärdensprachgemeinschaft benennen.
+
+- – Erfahrungen mit der Hörenden- und/oder Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben und reflektieren.
+
+## Österreichische Gebärdensprache II (Fortgeschrittene)
+
+Der vorliegende Lehrplan beinhaltet Vorgaben für den Wahlpflichtgegenstand Österreichische Gebärdensprache (ÖGS) für Schülerinnen und Schüler mit ÖGS-Vorkenntnissen. Dazu zählen Schülerinnen und Schüler, deren Erstsprache ÖGS ist (zB gehörlose Schülerinnen und Schüler, Coda) sowie jene, die bereits in der Primarstufe oder Sekundarstufe I mindestens vier Jahre an gesteuertem ÖGS-Unterricht zB in Form einer unverbindlichen Übung, eines Freigegenstandes oder bilingual-bimodalen Unterrichts teilgenommen haben.
+
+### Bildungs- und Lehraufgabe (für alle Klassen):
+
+Das Ziel des Wahlpflicht-Unterrichts ist es, den Schülerinnen und Schülern gemäß ihren Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu ermöglichen.
+
+### Didaktische Grundsätze (für alle Klassen):
+
+Bei den im Pflichtgegenstand vorgesehenen didaktischen Grundsätzen kommt den folgenden Bereichen eine besondere Bedeutung zu:
+
+### Kommunikative Sprachkompetenz als übergeordnetes Lehr- und Lernziel
+
+Dem handlungsorientierten Ansatz gemäß stellt die kommunikative Sprachkompetenz das übergeordnete Lehr- und Lernziel des Fremdsprachenunterrichts dar. Das heißt, fremdsprachliche Teilkompetenzen sind in dem Maße zu vermitteln, wie sie für erfolgreiche mündliche und schriftliche Kommunikation nötig sind.
+
+### Gleiche Gewichtung der Kompetenzbereiche
+
+Die Kompetenzbereiche „Sehverstehen“, „mediales Sehverstehen“, „an Gesprächen teilnehmen“, „zusammenhängendes Gebärden“, „mediales Gebärden“ sind mit gleicher Gewichtung, regelmäßig und möglichst integrativ zu üben. Auf Praxisrelevanz sowie steigende Authentizität der Sprachmittel und Sprachsituationen ist dabei besonders zu achten.
+
+### Themenbereiche und Kommunikationssituationen
+
+Die Themenbereiche und Kommunikationssituationen beziehen sich auf konkrete Bereiche des alltäglichen Lebens, den persönlichen Erfahrungsbereich der Schülerinnen und Schüler sowie Gewohnheiten und Aktivitäten.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### Kompetenzniveaus A2 – B1 des Europäischen Referenzrahmens (GeR)
+
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GeR und dementsprechend der Adaption für Gebärdensprachen im Rahmen von PROSIGN des ECML. Sie umfassen die Kann-Beschreibungen des Rasters zu den Kompetenzbereichen „Sehverstehen“, „mediales Sehverstehen“, „Kompetenz im Dialog“, „zusammenhängend gebärden“ und „medial gebärden“ sowie die Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
+
+### Zielniveau
+
+Die Schülerinnen und Schüler erreichen am Ende der 12. Schulstufe in den Kompetenzbereichen Mediales Sehverstehen und Mediales Gebärden das Niveau B1 und in Sehverstehen, an Gesprächen teilnehmen und zusammenhängendes Gebärden das Niveau B2.
+
+### Teilkompetenzen und Lernsemester
+
+Die Zuordnung von Teilkompetenzen und Lernsemestern gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Teilkompetenzen sind dabei stets vorauszusetzen.
+
+Werden verschiedenen Semestern die selben Teilkompetenzen zugeordnet, so sind diese im höheren Semester durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten sowie der sprachlichen und sprachbezogenen kommunikativen Kompetenzen entsprechend zu vertiefen und zu festigen.
+
+### 6. Klasse:
+
+### 3. Semester – Kompetenzmodul 3
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – Sätze und gebräuchliche Gebärden verstehen, wenn es um für sie wichtige Dinge geht (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung).
+
+- – das Wesentliche von klaren, einfachen Mitteilungen und Ansagen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – kurzen gebärdensprachlichen Texten folgen, wenn klar und deutlich gebärdet wird.
+
+- – in gebärdensprachlichen Alltagstexten (zB Nachrichten, Anleitungen) konkrete, vorhersehbare Informationen auffinden.
+
+- – kurze persönliche Videonachrichten verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Themen und Tätigkeiten geht.
+
+- – ein kurzes Kontaktgespräch führen.
+
+- – die Grundlagen von gedolmetschter Kommunikation benennen.
+
+- – das Fingeralphabet verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – erarbeitete Inhalte (zB Familie, Wohnsituation, Ausbildung, Tätigkeiten) mit einfachen erarbeiteten Sätzen beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze Notizen und Mitteilungen medial gebärden.
+
+- – eine kurze persönliche Nachricht medial gebärden (zB um sich für etwas zu bedanken).
+
+- – wesentliche Aspekte des medialen Gebärdens und des Gebärdens im direkten Kontakt miteinander vergleichen und entsprechend berücksichtigen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ÖGS als nationale Sprache und ihre Merkmale benennen.
+
+- – Informationen über die Hörenden- und Gehörlosenkultur erfassen.
+
+### 4. Semester – Kompetenzmodul 4
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – Sätze und gebräuchliche Gebärden verstehen, wenn es um für sie wichtige Dinge geht.
+
+- – das Wesentliche von Mitteilungen und Ansagen verstehen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – kurzen gebärdensprachlichen Texten folgen, wenn klar und deutlich gebärdet wird.
+
+- – in gebärdensprachlichen Alltagstexten konkrete, vorhersehbare Informationen auffinden.
+
+- – kurze persönliche Videonachrichten verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich in routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Themen und Tätigkeiten geht.
+
+- – ein kurzes Kontaktgespräch führen.
+
+- – die Grundlagen von gedolmetschter Kommunikation benennen.
+
+- – das Fingeralphabet verstehen und produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – erarbeitete Inhalte mit einfachen erarbeiteten Sätzen beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze Notizen und Mitteilungen medial gebärden.
+
+- – eine kurze persönliche Nachricht medial gebärden.
+
+- – einige Aspekte des medialen Gebärdens und des Gebärdens im direkten Kontakt miteinander vergleichen und entsprechend berücksichtigen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – Informationen über die Hörenden- und Gehörlosenkultur erfassen.
+
+- – verschiedene Hör- und Hörsehbehinderungen benennen.
+
+### 7. Klasse:
+
+### 5. Semester – Kompetenzmodul 5
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – das Wesentliche von längeren Mitteilungen und Anweisungen verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge geht, zB Alltag, Schule, Freizeit.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – die wichtigsten Informationen in gebärdensprachlichen Texten über vertraute Themen verstehen, wenn klar und deutlich gebärdet wird.
+
+- – aus einfachen Videosequenzen konkrete Informationen entnehmen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – ein Kontaktgespräch führen und in Gang halten.
+
+- – das Fingeralphabet verstehen und fließend produzieren.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – kurze Geschichten mit einfachen Mitteln erzählen und über persönliche Erfahrungen berichten.
+
+- – Beschreibungen zu verschiedenen vertrauten Themen geben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – beim medialen Gebärden Satzstrukturen und Satztypen in kurzen Nachrichten, Mitteilungen und Notizen dem Sprachniveau entsprechend anwenden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – darauf schließen, dass ÖGS nicht international ist und jedes Land eine eigene Gebärdensprache hat.
+
+- – Höflichkeitsformen und Gesprächsregeln benennen.
+
+- – das soziale und das medizinische Modell, das Inklusionsmodell sowie die Geschichte der ÖGS beschreiben.
+
+### 6. Semester – Kompetenzmodul 6
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – die Hauptaussagen verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge geht, zB Alltag, Schule, Freizeit.
+
+- – Gesprächen über aktuelle Ereignisse und über Themen aus ihrem Interessengebiet die Hauptinformationen entnehmen, wenn relativ langsam und deutlich gebärdet wird.
+
+- – einfachen Monologen und Dialogen zu erarbeiteten Themen folgen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – längere, einfache gebärdensprachliche Texte verstehen, wenn klar und deutlich gebärdet wird.
+
+- – aus einfachen gebärdensprachlichen Texten konkrete Informationen entnehmen.
+
+- – längere persönliche Videonachrichten verstehen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – die meisten alltäglichen kommunikativen Situationen bewältigen, denen man in der Gehörlosengemeinschaft begegnet.
+
+- – ohne Vorbereitung an Gesprächen über Themen teilnehmen, die ihnen vertraut sind, die sie persönlich interessieren oder die sich auf Themen des Alltags (zB Familie, Hobbys, Arbeit, Reisen, aktuelle Ereignisse) beziehen.
+
+- – mit dolmetschenden Personen umgehen und sie für ihre Bedürfnisse vorbereiten bzw. einsetzen.
+
+- – das Fingeralphabet fließend produzieren und spontan in verschiedenen Kommunikationssituationen anwenden.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in einfachen zusammenhängenden Sätzen sprechen, um Erfahrungen und Ereignisse zu beschreiben.
+
+- – kurz ihre Meinungen und Pläne erklären und begründen.
+
+- – eine Geschichte erzählen oder die Handlung eines Buches oder Films wiedergeben und ihre Reaktionen beschreiben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – komplexere Notizen und Mitteilungen medial gebärden.
+
+- – persönliche Nachrichten medial gebärden.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – die Gehörlosengeschichte und Gehörlosenkultur erläutern.
+
+- – die regionalen Gehörloseninstitutionen und Angebote für Kinder und Familien nennen.
+
+### 8. Klasse:
+
+### 7. Semester – Kompetenzmodul 7
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – zu ausgewählten und vorbereiteten Themen Argumente erkennen.
+
+- – klar formulierte Anleitungen und Anweisungen verstehen.
+
+- – längeren einfachen Monologen und Dialogen zu erarbeiteten Themen folgen.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – längere, einfache medial gebärdete Nachrichten und Texte in gebräuchlicher Alltagssprache zu erarbeiteten Themen weitgehend verstehen.
+
+- – in längeren, einfachen gebärdensprachlichen Texten oder Videosequenzen nach konkreten Informationen suchen.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – die meisten kommunikativen Situationen des Alltags weitgehend selbständig bewältigen.
+
+- – unterschiedliche Dialogmuster verstehen und anwenden.
+
+- – eine Reihe von Mitteln anwenden, um ein Gespräch zu beginnen, in Gang zu halten und zu beenden.
+
+- – eigene Argumente sowie die persönliche Meinung vermitteln und begründen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – in zusammenhängenden Sätzen über Ereignisse, Erfahrungen und Erlebnisse berichten sowie ihre Träume, Hoffnungen und Ziele beschreiben.
+
+- – detaillierte Beschreibungen zu vertrauten Themen geben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – grundlegende Regeln der Grammatik der österreichischen Gebärdensprache beim medialen Gebärden weitgehend richtig anwenden.
+
+- – ausgewählte gebärdensprachliche Texte in einem angemessenen Umfang herstellen und beurteilen.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – sich mit der eigenen und mit anderen Kulturen auseinandersetzen, Gemeinsamkeiten und Unterschiede erkennen.
+
+- – Erfahrungen mit der Hörenden- und Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben.
+
+### 8. Semester – Kompetenzmodul 8
+
+Kompetenzbereich Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – dialogische und monologische Beiträge (zB Vorträge, Interviews) zu erarbeiteten Themen verstehen.
+
+- – alltäglichen Gesprächen folgen.
+
+- – einfache Argumente erkennen, wenn ihnen das Thema vertraut ist.
+
+Kompetenzbereich Mediales Sehverstehen
+
+Die Schülerinnen und Schüler können
+
+- – verschiedene gebärdensprachliche Texte verstehen, in denen vor allem gebräuchliche Alltagssprache vorkommt.
+
+- – private mediale Nachrichten verstehen, in denen von Ereignissen, Gefühlen und Wünschen berichtet wird.
+
+Kompetenzbereich An Gesprächen teilnehmen
+
+Die Schülerinnen und Schüler können
+
+- – sich so spontan und fließend zu alltäglichen Themen verständigen, dass ein Gespräch mit Native Signern möglich ist.
+
+- – sich in vertrauten Situationen aktiv an einer Diskussion beteiligen.
+
+- – gedolmetschter Kommunikation weitgehend folgen.
+
+Kompetenzbereich Zusammenhängendes Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – zu ausgewählten Themen aus ihren Interessengebieten eine klare und detaillierte Darstellung geben.
+
+- – einen Standpunkt zu einer aktuellen Frage erläutern.
+
+- – Vor- und Nachteile verschiedener Möglichkeiten angeben.
+
+Kompetenzbereich Mediales Gebärden
+
+Die Schülerinnen und Schüler können
+
+- – über Themen, die ihnen vertraut sind oder sie persönlich interessieren, zusammenhängende Texte medial gebärden.
+
+- – persönliche Nachrichten medial gebärden, technisch angemessen verarbeiten und darin von Erfahrungen und Eindrücken berichten.
+
+Kompetenzbereich Kulturkompetenz
+
+Die Schülerinnen und Schüler können
+
+- – ausgewählte Institutionen der Gebärdensprachgemeinschaft benennen.
+
+- – Erfahrungen mit der Hörenden- und Gehörlosenkultur dem Sprachniveau entsprechend wiedergeben und reflektieren.
+
 ## DARSTELLENDE GEOMETRIE
 
 ### Bildungs- und Lehraufgabe (für alle Klassen):
@@ -14815,6 +16659,36 @@ Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache im betreffenden Semest
 Darüber hinaus:
 
 - – Schwerpunktsetzung im Fertigkeitsbereich „Sprechen“
+
+- – Erweiterung und Vertiefung der kommunikativen Situationen
+
+- – Erweiterung und Vertiefung in der Bearbeitung der Themenbereiche des Pflichtgegenstandes
+
+### ÖSTERREICHISCHE GEBÄRDENSPRACHE
+
+### Bildungs- und Lehraufgabe (für alle Klassen):
+
+Das Ziel des Wahlpflicht-Unterrichts Österreichische Gebärdensprache (ÖGS) ist, den Schülerinnen und Schülern gemäß ihren Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu ermöglichen.
+
+### Didaktische Grundsätze (für alle Klassen):
+
+Inhalte und Arbeitsweisen haben sich grundsätzlich am bisher erreichten Kompetenzniveau der teilnehmenden Schülerinnen und Schüler zu orientieren. Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, wobei folgenden Bereichen eine besondere Bedeutung zukommt.
+
+### Gleiche Gewichtung der Kompetenzbereiche
+
+Die Kompetenzbereiche „Sehverstehen“, „mediales Sehverstehen“, „an Gesprächen teilnehmen“, „zusammenhängendes Gebärden“, „mediales Gebärden“ sind mit gleicher Gewichtung, regelmäßig und möglichst integrativ zu üben. Auf Praxisrelevanz sowie steigende Authentizität der Sprachmittel und Sprachsituationen ist dabei besonders zu achten.
+
+### Themenbereiche
+
+Im Wahlpflichtgegenstand sollen gemäß den Interessen der Schülerinnen und Schüler inhaltliche Schwerpunktsetzungen erfolgen, wobei bei diesen sowohl beim Thema als auch beim Komplexitätsgrad, mit dem dieses bearbeitet wird, eine Erweiterung bzw. Vertiefung vorzusehen ist, die sich deutlich von der Bearbeitung im Pflichtgegenstand unterscheidet. Dafür ist eine inhaltliche Differenzierung zwischen den Themenbereichen des Pflichtgegenstandes und denen des Wahlpflichtgegenstandes vorzusehen.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+Der Lehrstoff entspricht dem Lehrplan des Pflichtgegenstandes Österreichische Gebärdensprache I oder Österreichische Gebärdensprache II im betreffenden Semester der besuchten Schulstufe mit einer inhaltlich-thematischen Schwerpunktsetzung gemäß den Interessen der Schülerinnen und Schüler.
+
+Darüber hinaus:
+
+- – Schwerpunktsetzung in den Kompetenzbereichen „zusammenhängendes Gebärden“ und „an Gesprächen teilnehmen“
 
 - – Erweiterung und Vertiefung der kommunikativen Situationen
 
@@ -16041,6 +17915,14 @@ Schreiben
 - – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
 
 - – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
+
+## Österreichische Gebärdensprache
+
+### Bildungs- und Lehraufgabe, didaktische Grundsätze und Lehrstoff (für alle Klassen):
+
+Der Lehrplan des Pflichtgegenstandes Österreichische Gebärdensprache I oder des Pflichtgegenstandes Österreichische Gebärdensprache II ist sinngemäß anzuwenden.
+
+In Mehrstufenkursen ist im Hinblick auf die verschiedenen von den Schülerinnen und Schülern mitgebrachten Voraussetzungen der Lehrstoff entsprechend zu gliedern.
 
 ## LATEIN
 
