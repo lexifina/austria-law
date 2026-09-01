@@ -26,4 +26,4 @@
 
 | 6. medizinische Personenwaagen (Waagen für Heilzwecke) | gemäß Maß- und Eichgesetz |
 
-Die Nachprüffrist bei Medizinprodukten der Z 5 und 6 bestimmt sich nach dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 137/2004 und BGBl. I Nr. 6/2007.
+Die Nachprüffrist bei Medizinprodukten der Z 5 und 6 bestimmt sich nach dem Maß- und Eichgesetz, BGBl. Nr. 152/1950.

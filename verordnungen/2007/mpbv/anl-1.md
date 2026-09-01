@@ -22,6 +22,6 @@
 
 - 2. Säuglingsinkubatoren
 
-- 3. externe aktive Komponenten aktiver Implantate
+- 3. externe aktive Komponenten aktiver implantierbarer Medizinprodukte
 
 - 4. Druckkammern
