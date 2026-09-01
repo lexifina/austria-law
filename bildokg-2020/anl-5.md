@@ -84,7 +84,7 @@ Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 7 Abs. 4 sc
 
 - 26. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am Erstsprachenunterricht;
 
-- 27. die Form der Sprachförderung in der Unterrichtssprache Deutsch;
+- 27. Ergebnis des standardisierten Testverfahrens gemäß § 4 Abs. 2a SchUG im vierten Semester der Deutschförderung gemäß § 4 Abs. 2a Z 2 und 3 SchUG sowie die Form der Sprachförderung in der Unterrichtssprache Deutsch;
 
 - 28. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
 
