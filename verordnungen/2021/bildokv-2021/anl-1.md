@@ -270,9 +270,13 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „kli“ | für Unterricht in einer integrativen Deutschförderklasse |
 
+| „kla“ | für Unterricht von Schülerinnen und Schülern der Deutschförderklasse in einer schulautonomen Deutschförderung |
+
 | „ku“ | für Unterricht in einem parallel zur Stammklasse geführten Deutschförderkurs |
 
 | „kui“ | für Unterricht in einem integrativen Deutschförderkurs |
+
+| „kua“ | für Unterricht von Schülerinnen und Schülern des Deutschförderkurses in einer schulautonomen Deutschförderung |
 
 | betreuung | mit der Angabe, ob zum Stichtag ein Angebot einer schulischen Nachmittagsbetreuung bzw. der Betreuungsteil ganztägiger Schulformen von der Schülerin oder vom Schüler genutzt wird, samt Angabe der angemeldeten Tage, in folgender Ausprägung: |
 
@@ -376,9 +380,13 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 
 | „kli“ | für Unterricht in einer integrativen Deutschförderklasse |
 
+| „kla“ | für Unterricht von Schülerinnen und Schülern der Deutschförderklasse in einer schulautonomen Deutschförderung |
+
 | „ku“ | für Unterricht in einem parallel zur Stammklasse geführten Deutschförderkurs |
 
 | „kui“ | für Unterricht in einem integrativen Deutschförderkurs |
+
+| „kua“ | für Unterricht von Schülerinnen und Schülern des Deutschförderkurses in einer schulautonomen Deutschförderung |
 
 | jahreserfolg | mit der Gesamtbeurteilung im letzten Jahreszeugnis (bzw. Semester- oder Lehrgangszeugnis) in folgender Ausprägung: |
 
