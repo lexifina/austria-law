@@ -8,7 +8,7 @@
 
 1. Gesamtdatensatz des Personalaufwandes
 
-1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), den Personaldatensätzen (2.2), dem Aufwandsdatensatz (2.3) und dem Stellen/Pensionierungsdatensatz (2.4). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
+1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), dem Personaldatensatz (2.2), dem Personalaufwandsdatensatz (2.3) und dem Stellen/Pensionierungsdatensatz (2.4). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
 
 2. Inhalt des Gesamtdatensatzes
 
@@ -20,7 +20,7 @@
 
 | Erhebungszeitraum | 3.2 |
 
-2.2 Personaldatensätze (§ 14 Abs. 1 Z 1 lit. a und b BilDokG 2020)
+2.2 Personaldatensatz (§ 14 Abs. 1 Z 1 lit. a und b BilDokG 2020)
 
 2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch das vbPK-BF sowie durch das vbPK-AS zu gewährleisten.
 
@@ -156,7 +156,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 1. Gesamtdatensatz des Personalaufwandes
 
-1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), den Personaldatensätzen (2.2) und dem Aufwandsdatensatz (2.3). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
+1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), dem Personaldatensatz (2.2), dem Personalaufwandsdatensatz (2.3) und dem Stellen/Pensionierungsdatensatz (2.4). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
 
 2. Inhalt des Gesamtdatensatzes
 
@@ -168,7 +168,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 
 | Erhebungszeitraum | 3.2 |
 
-2.2 Personaldatensätze (§ 18 Abs. 4 Z 1 lit. a BilDokG 2020)
+2.2 Personaldatensatz (§ 18 Abs. 4 Z 1 lit. a BilDokG 2020)
 
 2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch das vbPK-BF sowie durch das vbPK-AS zu gewährleisten.
 
