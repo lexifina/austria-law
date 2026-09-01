@@ -222,7 +222,7 @@ Wie Anlage A.
 
 | Latein | mindestens 12 | (I) |
 
-| Zweite lebende Fremdsprache | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache6) | mindestens 12 | (I) |
 
 | Dritte lebende Fremdsprache | mindestens 10 | (I) |
 
@@ -242,7 +242,7 @@ Wie Anlage A.
 
 | Informatik | mindestens 2 | II |
 
-| Musik Kunst und Gestaltung alternativ Musik oder Kunst und Gestaltung /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
+| Musik Kunst und Gestaltung alternativ Musik oder Kunst und Gestaltung /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
 
 | mindestens 3 | (IVa) |
 
@@ -271,6 +271,8 @@ __________________
 4 Mindestens zwei Wochenstunden pro Klasse.
 
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+
+6 Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -306,7 +308,7 @@ __________________
 
 | Informations- und Kommunikationstechnologie | 2 | - | - | - | 2 | II |
 
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img2is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img3is.jpg +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img2is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img3is.jpg +4 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 
@@ -314,7 +316,7 @@ __________________
 
 | Summe der Pflichtgegenstände | 29 | 31 | 34 | 36 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img4is.png |
+| /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img4is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -324,7 +326,7 @@ ___________________
 
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-2 Typenbildender Pflichtgegenstand.
+2 Typenbildender Pflichtgegenstand. Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 3 Alternative Pflichtgegenstände.
 

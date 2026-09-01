@@ -896,7 +896,7 @@ ________________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img1is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img2is.jpg | +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img1is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img2is.jpg | +4 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 
@@ -904,7 +904,7 @@ ________________________________
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img3is.jpg |
+| /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img3is.jpg |
 
 | bb) Wahlpflichtgegenstände3) | 6 | 6 |
 
@@ -940,7 +940,7 @@ Dem Wahlpflichtgegenstand Deutsch gemäß sublit. bb ist voranzustellen:
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 10 | (I) |
+| Zweite lebende Fremdsprache/Latein9) | mindestens 10 | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -996,6 +996,8 @@ __________________________
 
 8 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
+9 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrver-pflichtungs-gruppe |
@@ -1010,7 +1012,7 @@ __________________________
 
 | Erste Lebende Fremdsprache | 3 | 3 | 2 | 3 | 11 | (I) |
 
-| Zweite lebende Fremdsprache/Latein | 3 | 3 | 2 | 2 | 10 | (I) |
+| Zweite lebende Fremdsprache/Latein6) | 3 | 3 | 2 | 2 | 10 | (I) |
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
@@ -1030,7 +1032,7 @@ __________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img4is.jpg | 244) | 22) | 3 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img5is.jpg | +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img4is.jpg | 244) | 22) | 3 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img5is.jpg | +4 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 
@@ -1038,7 +1040,7 @@ __________________________
 
 | Summe der Pflichtgegenstände | 32 | 30 | 29 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img6is.jpg |
+| /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img6is.jpg |
 
 | bb) Wahlpflichtgegenstände5) | 6 | 6 |
 
@@ -1055,6 +1057,8 @@ _______________________
 4 Alternative Pflichtgegenstände.
 
 5 Siehe den Unterabschnitt „Wahlpflichtgegenstände“.
+
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 ### bb) Wahlpflichtgegenstände:
 

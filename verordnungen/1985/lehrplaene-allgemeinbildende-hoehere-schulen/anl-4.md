@@ -538,7 +538,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Erste lebende Fremdsprache | mindestens 26 | (I) |
 
-| Latein/Zweite lebende Fremdsprache | mindestens 16 | (I) |
+| Latein/Zweite lebende Fremdsprache6) | mindestens 16 | (I) |
 
 | Geschichte und Politische Bildung | mindestens 8 | III |
 
@@ -558,7 +558,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik | mindestens 2 | II |
 
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img1is.png | mindestens 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img1is.png | mindestens 2 | (IVa) |
 
 | Kunst und Gestaltung5 | (IVa) |
 
@@ -580,7 +580,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 | 28 | (I) |
 
-| Latein / Zweite lebende Fremdsprache | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
+| Latein / Zweite lebende Fremdsprache6) | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
 
 | Geschichte und Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
 
@@ -600,7 +600,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik | 2 | - | - | - | - | - | - | - | 2 | II |
 
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img2is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img2is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
 | Kunst und Gestaltung5 | (IVa) |
 
@@ -618,7 +618,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Erste lebende Fremdsprache | mindestens 26 | (I) |
 
-| Latein/Zweite lebende Fremdsprache | mindestens 16 | (I) |
+| Latein/Zweite lebende Fremdsprache6) | mindestens 16 | (I) |
 
 | Geschichte und Politische Bildung | mindestens 8 | III |
 
@@ -636,7 +636,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik4 | mindestens 8 | II |
 
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img3is.png | mindestens 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img3is.png | mindestens 2 | (IVa) |
 
 | Kunst und Gestaltung5 | (IVa) |
 
@@ -660,7 +660,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 | 28 | (I) |
 
-| Latein / Zweite lebende Fremdsprache | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
+| Latein / Zweite lebende Fremdsprache6) | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
 
 | Geschichte und Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
 
@@ -678,7 +678,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik4 | 2 | - | - | - | - | - | 3 | 3 | 8 | II |
 
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img4is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img4is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
 | Kunst und Gestaltung5 | (IVa) |
 
@@ -694,11 +694,13 @@ ______________________
 
 2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-3 Am Gymnasium für Berufstätige nur Latein.
+3 Am Gymnasium für Berufstätige nur Latein. Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 4 Typenbildender Pflichtgegenstand.
 
 5 Alternative Pflichtgegenstände.
+
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 ## b) FREIGEGENSTÄNDE
 
@@ -3070,15 +3072,15 @@ Funktionsbegriff, Darstellungsformen, Eigenschaften
 
 Exponentialfunktion [
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img5is.png
 
 bzw.
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img6is.png
 
 mit
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img7is.png
 
 ]
 
@@ -3094,7 +3096,7 @@ mit
 
 - – Geometrische Folgen als exponentielle Funktionen mit
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img8is.png
 
   als Definitionsbereich auffassen und anwenden
 
@@ -3102,11 +3104,11 @@ Sinusfunktion, Cosinusfunktion
 
 - – Grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge der Art f(x)=a
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img9is.png
 
   sin(b
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img10is.png
 
   x) als allgemeine Sinusfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
 
@@ -3236,9 +3238,9 @@ Integralrechnung
 
 - – Einfache Regeln des Integrierens kennen und anwenden : Potenzregel, Summenregel
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img11is.png
 
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img12is.png
 
   ; bestimmte Integrale von Polynomfunktionen ermitteln
 

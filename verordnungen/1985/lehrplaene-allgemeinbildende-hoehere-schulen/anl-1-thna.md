@@ -218,7 +218,7 @@ Wie Anlage A.
 
 | Latein | mindestens 12 | (I) |
 
-| Zweite lebende Fremdsprache | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache6) | mindestens 12 | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -238,7 +238,7 @@ Wie Anlage A.
 
 | Informatik | mindestens 4 | II |
 
-| Musik | /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
+| Musik | /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
 
 | Kunst und Gestaltung | mindestens 3 | (IVa) |
 
@@ -268,6 +268,8 @@ _________________
 
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
 
+6 Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
@@ -282,7 +284,7 @@ _________________
 
 | Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Zweite lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache3) | 3 | 3 | 3 | 3 | 12 | (I) |
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
@@ -302,7 +304,7 @@ _________________
 
 | Informatik | 2 | 2 | - | - | 4 | II |
 
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img2is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img3is.jpg +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img2is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img3is.jpg +4 | (IVa) |
 
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 
@@ -310,7 +312,7 @@ _________________
 
 | Summe der Pflichtgegenstände | 29 | 31 | 34 | 36 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img4is.png |
+| /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img4is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -321,6 +323,8 @@ _________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2 Alternative Pflichtgegenstände.
+
+3 Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 bb) Wahlpflichtgegenstände:
 

@@ -224,7 +224,7 @@ Wie Anlage A für das Realgymnasium.
 
 | Erste lebende Fremdsprache | mindestens 124) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 124) | (I) |
+| Zweite lebende Fremdsprache/Latein6) | mindestens 124) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -262,6 +262,8 @@ ___________________________
 
 5 Typenbildender Pflichtgegenstand.
 
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
@@ -274,7 +276,7 @@ ___________________________
 
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Zweite lebende Fremdsprache/ Latein | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache/ Latein3) | 3 | 3 | 3 | 3 | 12 | (I) |
 
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
@@ -305,6 +307,8 @@ ____________________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2 Typenbildender Pflichtgegenstand.
+
+3 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 ## b) FREIGEGENSTÄNDE
 

@@ -52,7 +52,7 @@ Wie Anlage A.
 
 | Latein | mindestens 104) | (I) |
 
-| Griechisch/Zweite lebende Fremdsprache | mindestens 114) | (I) |
+| Griechisch/Zweite lebende Fremdsprache6) | mindestens 114) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -100,6 +100,8 @@ _________________
 
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
 
+6 Als Zweite lebende Fremdsprache oder statt Griechisch kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
@@ -114,7 +116,7 @@ Wie Anlage A.
 
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein9) | mindestens 104) | (I) |
 
 | Geschichte und Politische Bildung | mindestens 6 | III |
 
@@ -170,6 +172,8 @@ _____________________
 
 8 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
+9 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
+
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
@@ -208,7 +212,7 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img1is.png | 3 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img2is.png | (+2) | (IVa) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img1is.png | 3 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img2is.png | (+2) | (IVa) |
 
 | 26) | 26) | +4 |
 
@@ -218,7 +222,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img3is.png |
+| /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img3is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -230,7 +234,7 @@ __________________
 
 2 Einschließlich 2 Wochenstunden Übungen.
 
-3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
+3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ. Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 4 Am Aufbaugymnasium.
 
@@ -274,7 +278,7 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img4is.png | 3 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img5is.png | (+2) | (IVa) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img4is.png | 3 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img5is.png | (+2) | (IVa) |
 
 | 27) | 27) | +4 |
 
@@ -284,7 +288,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img6is.png |
+| /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img6is.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -296,7 +300,7 @@ ___________________
 
 2 Einschließlich 2 Wochenstunden Übungen.
 
-3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
+3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ. Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 
 4 Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
 
