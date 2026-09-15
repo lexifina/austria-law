@@ -660,15 +660,15 @@
 
 | ALTLAST N54: Beizschlammdeponie Ternitz |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Neunkirchen Ternitz Dunkelstein (23303) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N54 O8XqwRUEq2NQj3baCW73i0m1SDbXpHLkV_Pzzs0p8R0= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Neunkirchen Ternitz Dunkelstein (23303) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N54 O8XqwRUEq2NQj3baCW73i0m1SDbXpHLkV_Pzzs0p8R0= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 15.9.2004 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 | ALTLAST N55: Betongrubenfelder – Grube 1 |
 
@@ -1108,15 +1108,15 @@
 
 | ALTLAST N90: Galvanik Metallwarenfabrik Kromag |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Baden Hirtenberg Hirtenberg (04312) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N90 i8UJBlW-Oa1PC_6urH0uhr446Ur5hHVmhKs6D14dzs4= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Baden Hirtenberg Hirtenberg (04312) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N90 i8UJBlW-Oa1PC_6urH0uhr446Ur5hHVmhKs6D14dzs4= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.12.2020 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 | ALTLAST N91: Metallwarenerzeugung Häusermann |
 
@@ -1240,15 +1240,15 @@
 
 | ALTLAST N101: Chemische Reinigung Irei Hollabrunn |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hollabrunn Hollabrunn Hollabrunn (09028) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N101 UXo0uwKZ7_mRbmJOi5_4D1zFO3I7r8R94Ip1Z47a9mE= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hollabrunn Hollabrunn Hollabrunn (09028) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N101 UXo0uwKZ7_mRbmJOi5_4D1zFO3I7r8R94Ip1Z47a9mE= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.9.2024 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2024 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 | ALTLAST N102: Chemische Reinigung Schöberl |
 
@@ -1273,3 +1273,63 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.12.2025 |
+
+| ALTLAST N104: Ebreichsdorfer Filzhutfabrik – Alte Produktion |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Baden Ebreichsdorf Ebreichsdorf (04102) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N104 c2rMnXo4ye3kP_AT1-_f197TxE0XbLaEwbMp5oC2PKE= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST N105: Deponie OMV Arbesthal |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Bruck an der Leitha Göttlesbrunn-Arbesthal Arbesthal (05001) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N105 FrReyWqN5X7QwND2bs_8ShF8nIcVwJcan4j4rvDq7Gk= |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST N106: Deponie Föhrenwald |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Wiener Neustadt Wiener Neustadt Wiener Neustadt (23443) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N106 6loNMn3BS1rJJgu5E7COq2S7-jHgCrWwg8ieOLH8e-s= |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST N107: VEW/Schoeller-Bleckmann – Rohrentfettungsanlage |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Neunkirchen Ternitz (31839) Dunkelstein (23303) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N107 yDMa0KNeLnORAgACS3y3iuU-zVQ0xl4YJAMCtMg5i74= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | gesichert |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST N108: Säureteersee Drösing |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Gänserndorf Drösing Drösing (06105) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N108 LKB5j4g2TZRshJthp_INfATjdAjiu1ub-BpL4n26DGI= |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |

@@ -244,15 +244,15 @@
 
 | ALTLAST O21: Wozabal Textilservice |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz Katzbach (45214) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/O21 kAcmHj-cY4jHJdQtN5b1HwKRKC-jy4XXGrJi-ZiQOaM= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz Katzbach (45214) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O21 ApTX1cGszT3Fl5v_5X1j_u09ujyMiVN9aF-eQMlFww0= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 22.11.1994 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 4.5.2001 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 | ALTLAST O22: Eucalora |
 
@@ -1086,15 +1086,15 @@
 
 | ALTLAST O92: Chemische Reinigung Jäger Klammstraße |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz (40101) Linz (45203) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/O92 orcTxfrFOZGEu6By7kCoqSsho9kmrxPvAupoo0rnIco= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz (40101) Linz (45203) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O92 orcTxfrFOZGEu6By7kCoqSsho9kmrxPvAupoo0rnIco= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.12.2025 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 | ALTLAST O93: Rekord Kleiderreinigung Museumstraße |
 
@@ -1115,6 +1115,30 @@
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 15.12.2025 |
+
+| Prioritätenklasse: | - |
+
+| Datum der Prioritätenklassifizierung: | - |
+
+| ALTLAST O95: Solvay-Werke Ebensee – Produktionsrückstände |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Gmunden Ebensee Ebensee (42003) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O95 mbCFpUEK0owbUcat2igOAGhvXqA3CJfmHmWaIUzOXDw= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST O96: Chemische Reinigung Wurm Pregarten |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Freistadt Pregarten Pregarten (41110) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O96 eI-Bj9WaUKSHXFKCEEDTLrCLomkxnQRz4z9QHqGKGOQ= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
 
 | Prioritätenklasse: | - |
 

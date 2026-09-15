@@ -136,25 +136,25 @@
 
 | ALTLAST T12: Deponie Jungbrunntobel |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T12 Jje7TGmhhtdeEJ5uKnYUQflqDlGIs_Nk4oow0WOFTrU= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/T12 _cNatXmyl4R04hMo1QWQ4R8GHO5ma9WgzGp9t1dsQY8= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 24.2.1997 |
 
-| Prioritätenklasse: | gesichert |
+| Prioritätenklasse | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.1.2012 |
 
 | ALTLAST T13: Deponie Kleinsöll-Unterholzen |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kufstein Breitenbach am Inn Breitenbach (83104) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T13 oLcAeKimIvD3ozXcUkk8aIN7ZtnDCRzzyKpZ0ZnrT6E= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kufstein Breitenbach am Inn Breitenbach (83104) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/T13 dyHoUH71GIOJjSt7Qjdad4HVCw8HUXzimjhcMFrbD68= |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 3.9.1997 |
 
-| Prioritätenklasse: | gesichert |
+| Prioritätenklasse | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.3.2008 |
 
@@ -217,3 +217,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2017 |
+
+| ALTLAST T19: Mineralölkontamination Möbelhaus Reiter |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck-Land Rum Rum (81014) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/T19 lrVDe7RikeyMo-ken9TsEPl0MJb9mxqRCB45s5fwQ3E= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |

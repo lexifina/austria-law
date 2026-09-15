@@ -270,15 +270,15 @@
 
 | ALTLAST K22: Lederfabrik Neuner |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Klagenfurt Klagenfurt Klagenfurt (72127) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/K22 QnIbmJvTGPAUz0bdX79zKXQpg8ugGeRBG2gJSU6R96U= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Klagenfurt Klagenfurt Klagenfurt (72127) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/K22 QnIbmJvTGPAUz0bdX79zKXQpg8ugGeRBG2gJSU6R96U= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 28.11.2000 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 14.4.2003 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 | ALTLAST K23: Pale |
 

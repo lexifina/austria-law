@@ -358,15 +358,15 @@
 
 | ALTLAST W30: Frachtenbahnhof Praterstern – Bereich Ölgasanstalt |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/W30 4qkI7S-iknKUHhC1897fg7MLXIpaAxeZ021YjKi0TWc= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/W30 4qkI7S-iknKUHhC1897fg7MLXIpaAxeZ021YjKi0TWc= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.7.2018 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 | ALTLAST W31: Glühstrumpf-Fabrik Auer von Welsbach |
 
@@ -415,3 +415,27 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2022 |
+
+| ALTLAST W35: Putzerei Phoebus Brünner Straße |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Floridsdorf Wien, Floridsdorf Großjedlersdorf (01607) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/W35 nQgkZXi35HLpXjlmfsAIL73Kxx_fgY2lWn77Tbp5boE= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST W36: Vereinigte Wiener Seidenfärbereien – Chemikalienlager |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Donaustadt Wien, Donaustadt Stadlau (01665) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/W36 JHG3vN_JBgCk-EEEoa-EJgN1VCv1MI4rg0AGQquR1F0= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |

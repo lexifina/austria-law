@@ -446,14 +446,26 @@
 
 | Datum der Prioritätenklassifizierung: | 15.12.2025 |
 
-| ALTLAST ST38: Binder Magnete |
+| ALTLAST ST38: Binder Magnete – Galvanik |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Eibiswald (60345) Eibiswald (61112) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST38 ukIyXzvOwWHgp0Gl_3fpzcAmIEwTV_gmowqOsJQSftU= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Eibiswald (60345) Eibiswald (61112) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/ST38 ukIyXzvOwWHgp0Gl_3fpzcAmIEwTV_gmowqOsJQSftU= |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.12.2025 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST ST39: Filterstaubablagerung Bergla |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Sankt Martin im Sulmtal Bergla (61077) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/ST39 XRX07km_AiWoPMa1acNfgj58H-AUh9GgrRxwbDHU1iU= |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |

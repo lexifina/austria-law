@@ -268,7 +268,7 @@
 
 | ALTLAST S23: Flughafen Salzburg – Feuerlöschübungsgelände |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Maxglan (56531) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S23 CYVn4wQU6BdnEJWiGVBe1kFXcSXv3RqPHvP2BQHCcB8= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Maxglan (56531) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/S23 UK1e0eednQ2pzqh0hkc47yNmdKTmBPs2mxtNxIHDla8= |
 
 | Art der Altlast: | Altstandort |
 
@@ -277,3 +277,27 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 15.12.2022 |
+
+| ALTLAST S24: Solvay Hallein – Choralkali-Elektrolyse |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hallein Hallein Oberalm II (56233) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/S24 gzYclHYs1CP932oR9wHr6plOvqDnorYy3cHH-8Kkf_c= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | gesichert |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+
+| ALTLAST S25: Gaswerk Bahnhof Salzburg – Grünanlage |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Salzburg (56537) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/S25 o-L0hyv8cviA5oFzIQRKK0BhTulMTB48tQJF8ETWlTU= |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.09.2026 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
