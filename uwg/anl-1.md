@@ -8,9 +8,17 @@
 
 - 2. Die Verwendung von Gütezeichen, Qualitätskennzeichen oder Ähnlichem ohne die erforderliche Genehmigung.
 
+- 2a. Anbringen eines Nachhaltigkeitssiegels, das nicht auf einem Zertifizierungssystem beruht oder nicht von staatlichen Stellen festgesetzt wurde.
+
 - 3. Die unrichtige Behauptung, ein Verhaltenskodex sei von einer öffentlichen oder anderen Stelle gebilligt.
 
 - 4. Die Behauptung, dass ein Unternehmen (einschließlich seiner Geschäftspraktiken) oder ein Produkt von einer öffentlichen oder privaten Stelle bestätigt, gebilligt oder genehmigt worden sei, obwohl dies nicht der Fall ist, oder das Aufstellen einer solchen Behauptung, ohne dass den Bedingungen für die Bestätigung, Billigung oder Genehmigung entsprochen wird.
+
+- 4a. Treffen einer allgemeinen Umweltaussage gegenüber Verbrauchern, wobei der Unternehmer die anerkannte hervorragende Umweltleistung, auf die sich die Aussage bezieht, nicht nachweisen kann.
+
+- 4b. Treffen einer Umweltaussage gegenüber Verbrauchern zum gesamten Produkt oder der gesamten Geschäftstätigkeit des Unternehmers, wenn sie sich nur auf einen bestimmten Aspekt des Produkts oder eine bestimmte Aktivität der Geschäftstätigkeit des Unternehmers bezieht.
+
+- 4c. Treffen einer Aussage gegenüber Verbrauchern, dass ein Produkt hinsichtlich der Treibhausgasemissionen neutrale, verringerte oder positive Auswirkungen auf die Umwelt hat, obwohl sich die Aussage auf der Kompensation von Treibhausgasemissionen begründet.
 
 - 5. Die Aufforderung zum Kauf von Produkten zu einem bestimmten Preis, ohne darüber aufzuklären, dass der Unternehmer hinreichende Gründe für die Annahme hat, dass er nicht in der Lage sein wird, dieses oder ein gleichwertiges Produkt zu dem genannten Preis für einen Zeitraum und in einer Menge zur Lieferung bereitzustellen oder durch ein anderes Unternehmen bereitstellen zu lassen, wie es in Bezug auf das Produkt, den Umfang der für das Produkt eingesetzten Werbung und den Angebotspreis angemessen wäre (Lockangebote).
 
@@ -31,6 +39,8 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 - 9. Die unrichtige Behauptung oder anderweitiges Herbeiführen des unrichtigen Eindrucks, ein Produkt könne rechtmäßig verkauft werden.
 
 - 10. Den Verbrauchern gesetzlich zugestandene Rechte werden als Besonderheit des Angebots des Unternehmens präsentiert.
+
+- 10a. Präsentation von Anforderungen, die kraft Gesetzes für alle Produkte in der betreffenden Produktkategorie auf dem Unionsmarkt gelten, gegenüber Verbrauchern als Besonderheit des Angebots des Unternehmers.
 
 - 11. Redaktionelle Inhalte werden in Medien zu Zwecken der Verkaufsförderung eingesetzt und das Unternehmen hat diese Verkaufsförderung bezahlt, ohne dass dies aus dem Inhalt oder aus für den Verbraucher klar erkennbaren Bildern und Tönen eindeutig hervorgehen würde (als Information getarnte Werbung).
 
@@ -66,6 +76,20 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 
 - 23c. Die Abgabe gefälschter Bewertungen oder Empfehlungen von Verbrauchern oder die Erteilung des Auftrags an andere juristische oder natürliche Personen, gefälschte Bewertungen oder Empfehlungen von Verbrauchern abzugeben, sowie die falsche Darstellung von Verbraucherbewertungen oder Empfehlungen in sozialen Medien zu Zwecken der Verkaufsförderung.
 
+- 23d. Zurückhaltung von Informationen gegenüber den Verbrauchern über den Umstand, dass sich eine Softwareaktualisierung negativ auf das Funktionieren von Waren mit digitalen Elementen oder die Nutzung digitaler Inhalte oder digitaler Dienstleistungen auswirken wird.
+
+- 23e. Darstellung einer Softwareaktualisierung gegenüber Verbrauchern als notwendig, wenn sie lediglich der Verbesserung der Funktionalitätsmerkmale dient.
+
+- 23f. Jedwede kommerzielle Kommunikation gegenüber Verbrauchern über eine Ware, die ein zur Begrenzung ihrer Haltbarkeit eingeführtes Merkmal enthält, obwohl dem Unternehmer Informationen über das Merkmal und seine Auswirkungen auf die Haltbarkeit der Ware zur Verfügung stehen.
+
+- 23g. Falsche Behauptung gegenüber Verbrauchern, dass eine Ware unter normalen Nutzungsbedingungen eine bestimmte Haltbarkeit hinsichtlich der Nutzungszeit oder -intensität hat.
+
+- 23h. Präsentation einer Ware gegenüber Verbrauchern als reparierbar, wenn sie es nicht ist.
+
+- 23i. Veranlassen des Verbrauchers, Betriebsstoffe einer Ware früher zu ersetzen oder aufzufüllen, als dies aus technischen Gründen notwendig ist.
+
+- 23j. Zurückhaltung von Informationen gegenüber Verbrauchern darüber, dass die Funktionalität von Waren beeinträchtigt wird, wenn Betriebsstoffe, Ersatzteile oder Zubehör verwendet werden, die nicht vom ursprünglichen Hersteller bereitgestellt werden, oder die falsche Behauptung gegenüber Verbrauchern, dass eine solche Beeinträchtigung eintreten wird.
+
 ### Aggressive Geschäftspraktiken
 
 - 24. Das Erwecken des Eindrucks, der Umworbene könne die Räumlichkeiten ohne Vertragsabschluss nicht verlassen.
@@ -78,7 +102,7 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 
 - 28. Die Einbeziehung einer direkten Aufforderung an Kinder in der Werbung, die beworbenen Produkte zu kaufen oder ihre Eltern oder andere Erwachsene zu überreden, die beworbenen Produkte für sie zu kaufen.
 
-- 29. Die Aufforderung des Verbrauchers zur sofortigen oder späteren Zahlung oder zur Rücksendung oder Verwahrung von Produkten, die der Gewerbetreibende ohne Veranlassung des Verbrauchers geliefert hat (unbestellte Waren und Dienstleistungen).
+- 29. Die Aufforderung des Verbrauchers zur sofortigen oder späteren Zahlung oder zur Rücksendung oder Verwahrung von Produkten, die der Unternehmer ohne Veranlassung des Verbrauchers geliefert hat (unbestellte Waren und Dienstleistungen).
 
 - 30. Der ausdrückliche Hinweis gegenüber dem Verbraucher, dass Arbeitsplatz oder Lebensunterhalt des Unternehmers gefährdet sind, falls der Verbraucher das Produkt oder die Dienstleistung nicht erwirbt.
 
