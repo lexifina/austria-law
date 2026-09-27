@@ -8,13 +8,13 @@
 
 - c) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr), ABl. Nr. L 178 vom 17.07.2000 S. 1;
 
-- d) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher und zur Änderung der Richtlinie 90/619/EWG und der Richtlinien 97/7/EG und 98/27/EG, ABl. Nr. L 271 vom 09.10.2002 S. 16, zuletzt geändert durch die Richtlinie (EU) 2015/2366, ABl. Nr. L 337 vom 23.12.2015 S. 35;
+(Anm.: lit. d aufgehoben durch Art. 5 Z 2, BGBl. I Nr. 59/2026)
 
 - e) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241, soweit diese Richtlinie nicht die in Z 3 lit. f angeführten Bereiche betrifft;
 
 - f) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 03.02.2009 S. 10;
 
-- g) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
+- g) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2024/825, ABl. Nr. L 2024/825 vom 06.03.2024, soweit diese Richtlinie nicht den in Z 3 lit. k angeführten Bereich betrifft;
 
 - h) Art. 13 der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Richtlinie über alternative Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18.06.2013 S. 63;
 
@@ -46,7 +46,7 @@
 
 - a) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18.03.1998 S. 27, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 
-- b) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken von Unternehmen gegenüber Verbrauchern im Binnenmarkt und zur Änderung der Richtlinie 84/450/EWG, der Richtlinien 97/7/EG, 98/27/EG und 2002/65/EG sowie der Verordnung Nr. (EG) 2006/2004 (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11.06.2005 S. 22, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
+- b) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken von Unternehmen gegenüber Verbrauchern im Binnenmarkt und zur Änderung der Richtlinie 84/450/EWG, der Richtlinien 97/7/EG, 98/27/EG und 2002/65/EG sowie der Verordnung Nr. (EG) 2006/2004 (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11.06.2005 S. 22, zuletzt geändert durch die Richtlinie (EU) 2024/825, ABl. Nr. L 2024/825 vom 06.03.2024;
 
 - c) Art. 1, 2 Buchstabe c und Art. 4 bis 8 der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. Nr. L 376 vom 27.12.2006 S. 21;
 
@@ -59,6 +59,12 @@
 - g) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
 
 - h) Verordnung (EU) 2018/302 über Maßnahmen gegen ungerechtfertigtes Geoblocking und andere Formen der Diskriminierung aufgrund der Staatsangehörigkeit, des Wohnsitzes oder des Ortes der Niederlassung des Kunden innerhalb des Binnenmarkts und zur Änderung der Verordnungen (EG) Nr. 2006/2004 und (EU) 2017/2394 sowie der Richtlinie 2009/22/EG, ABl. Nr. L 60 I vom 02.03.2018 S. 1, in der Fassung der Berichtigung ABl. Nr. L 66 vom 08.03.2018 S. 1, nur, wenn der Kunde ein Verbraucher im Sinne des Art. 2 Nummer 12 der Verordnung (EU) 2018/302 ist;
+
+(Anm.: lit. i tritt mit 20.11.2026 in Kraft
+
+lit. j tritt mit 1.10.2026 in Kraft)
+
+- k) Art. 16e der Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2024/825, ABl. Nr. L 2024/825 vom 06.03.2024;
 
 ## 4. Richtlinie gemäß § 3 Abs. 1 Z 4:
 
