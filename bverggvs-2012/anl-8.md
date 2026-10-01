@@ -1,39 +1,39 @@
 ### Anhang VIII
 
-## Muster für die Bekanntmachung von Vergabeverfahren im Unterschwellenbereich
+## Weitere Vorgaben für die Bekanntmachung und Bekanntgabe
 
-### A. Die Bekanntmachung hat jedenfalls zu enthalten (zwingende Angaben):
+### 1. Verpflichtungen zur Befüllung der Standardformulare im Ober- und Unterschwellenbereich
 
-- 1. Bezeichnung des Auftraggebers.
+  - a) Folgende Felder bzw. Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, im Ober- und Unterschwellenbereich verpflichtend auszufüllen:
 
-- 2. Kategorie (Bauleistung, Lieferung, Dienstleistung) sowie Gegenstand der Leistung mit möglichst genauer Angabe von Art und Umfang der Leistung (gegebenenfalls Teilleistung) sowie Erfüllungsort und Leistungsfrist; Umstände, die eine besondere Eignung erfordern.
+    - aa) Bei einem Vergabeverfahren zum Abschluss einer Rahmenvereinbarung: „BT-271 Rahmenvereinbarung – Höchstwert“; gegebenenfalls „BT-557 Rahmenvereinbarung – Höchstwert – Loskennung“ sowie „BT-157 Rahmenvereinbarung – Höchstwert“
 
-- 3. Hinweis auf das allfällige Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit in Österreich sowie auf die Verpflichtung gemäß § 18 Abs. 1.
+  - b) Folgende Felder bzw. Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, wie folgt zu befüllen:
 
-- 4. bei Verfahren gemäß den §§ 30 und 33 gegebenenfalls Angaben über den Verfahrensablauf und Hinweis, wo und wann nähere Informationen über die zu vergebende Leistung eingesehen oder beschafft werden können.
+    - aa) „BT-501 Organisation – Kennung“ mit der Stammzahl des Auftraggebers bzw. des Auftragnehmers bzw. der Partei der Rahmenvereinbarung, gemäß § 6 Abs. 3 E-GoVG, wobei bei Arbeits- oder Bietergemeinschaften die Stammzahl jedes an dieser beteiligten Unternehmens anzugeben ist; die Stammzahl ist bei natürlichen Personen nicht anzugeben
 
-### B. Im nicht offenen oder im Verhandlungsverfahren hat die Bekanntmachung weiters insbesondere folgende Angaben zu enthalten:
+    - bb) Sind Anträge auf Nachprüfung im Rahmen der Vergabe von Aufträgen vor Zuschlagserteilung vom Antragsteller zurückgezogen worden und gab es in diesem Zusammenhang Vereinbarungen, Übereinkünfte, Zusagen, Absprachen, Versprechungen oder dergleichen mit dem Auftraggeber (insbesondere im Hinblick auf eine Änderung oder Berichtigung der Ausschreibungsunterlagen, einen Ersatz der Pauschalgebühren, einen Kostenersatz oder sonstige Zahlungen), sind deren wesentliche Details bei der Bekanntgabe gemäß den §§ 46a oder 47a in „BT-798 Nachprüfung – Antrag zurückgezogen, Begründung“ offenzulegen und ist „BT-796 Nachprüfung – Antrag zurückgezogen“ zu befüllen. Eine Unterlassung der Bekanntgabe dieser Informationen kann nicht mit einer Vertraulichkeitsvereinbarung zwischen Antragsteller und Auftraggeber gerechtfertigt werden.
 
-- 1. Termin, bis zu dem die Teilnahmeanträge eingelangt sein müssen.
+### 2. Zusätzliche Vorgaben für Bekanntmachungen und Bekanntgaben im Unterschwellenbereich in Österreich
 
-- 2. Angaben, welche Unterlagen dem Teilnahmeantrag beizuschließen sind.
+  - a) Bei einer Bekanntmachung bzw. Bekanntgabe im Unterschwellenbereich in Österreich kann entweder das einschlägige Standardformular gemäß der Durchführungsverordnung (EU) 2019/1780 oder folgendes Standardformular verwendet werden:
 
-- 3. Stelle, bei der genauere Informationen (Bewerbungsunterlagen) über die gewünschte Leistung erhältlich sind.
+    - aa) bei einer Bekanntmachung gemäß den §§ 33 Abs. 3 und 47 das Standardformular E3 gemäß Tabelle 2 des Anhanges der Durchführungsverordnung (EU) 2019/1780;
 
-- 4. Begrenzung der Anzahl der auszuwählenden Bewerber.
+    - bb) bei einer Bekanntgabe gemäß den §§ 33 Abs. 3 und 47a das Standardformular E4 gemäß Tabelle 2 des Anhanges der Durchführungsverordnung (EU) 2019/1780.
 
-- 5. Auswahlkriterien.
+  - b) Folgende Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, verpflichtend auszufüllen:
 
-- 6. Hinweise auf automationsunterstützte Angebotslegung, für die Abgabe von elektronischen Angeboten erforderliche Angaben.
+    - aa) „BT-105 Verfahren – Art“ mit einem der folgenden Werte: nicht offenes Verfahren mit vorheriger Bekanntmachung, Verhandlungsverfahren mit vorheriger Bekanntmachung, Verhandlungsverfahren ohne vorherige Bekanntmachung, Rahmenvereinbarung, wettbewerblicher Dialog, Direktvergabe, Direktvergabe mit vorheriger Bekanntmachung
 
-### C. In der Bekanntmachung kann enthalten sein:
+    - bb) „BT-765 Rahmenvereinbarung“
 
-- 1. Termin, bis zu dem die Teilnahmeanträge eingelangt sein müssen.
+    - cc) Sofern das Vergabeverfahren nicht widerrufen wurde: „BT-161 Bekanntmachung – Wert“.
 
-- 2. Angaben, welche Unterlagen dem Teilnahmeantrag beizuschließen sind (insbesondere Nachweise gemäß den §§ 59 ff).
+### 3. Geheimhaltung bei einer Bekanntgabe in Österreich im Ober- und Unterschwellenbereich
 
-- 3. Stelle, bei der genauere Informationen (Bewerbungsunterlagen) über die gewünschte Leistung erhältlich sind.
+Bei Kerndaten, die aus den in §§ 46 Abs. 3 bzw. 47a Abs. 3 angeführten Gründen zunächst nicht veröffentlicht werden können, sind diese bei Bekanntgaben in Österreich zunächst nicht anzugeben und es sind die Kerndaten „BT-195 Keine Veröffentlichung – Kennung“, „BT-196 Keine Veröffentlichung – Begründung: Beschreibung“, „BT-197 Keine Veröffentlichung – Begründungscode“ und „BT-198 Keine Veröffentlichung – Zugriffsdatum“ auszufüllen. Mit dem im Kerndatum „BT-198 Keine Veröffentlichung – Zugriffsdatum“ angegebenen Zeitpunkt sind die betroffenen Kerndaten auszufüllen und das Standardformular ist aktualisiert bekannt zu geben.
 
-- 4. Begrenzung der Anzahl der auszuwählenden Bewerber.
+### 4. Technische Vorgaben bei Bekanntmachungen und Bekanntgaben in Österreich im Ober- und Unterschwellenbereich
 
-- 5. Zuschlagskriterien.
+Bei Bekanntmachungen und Bekanntgaben in Österreich im Ober- und Unterschwellenbereich sind nur jene Versionen des Software Development Kit zu verwenden, die auf europäischer Ebene vom Amt für Veröffentlichungen akzeptiert werden und die nach der Durchführungsverordnung (EU) 2019/1780 und nach diesem Bundesgesetz verpflichtend zu befüllenden Felder enthalten. Dabei ist die verwendete Version im Feld „OPT-002-notice“ anzugeben.

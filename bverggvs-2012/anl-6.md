@@ -1,6 +1,6 @@
 ### Anhang VI
 
-## Angaben, die im Oberschwellenbereich in Bekanntmachungen gemäß den §§ 38, 45, 46, 53 und 112 enthalten sein müssen
+## Angaben, die im Oberschwellenbereich in Bekanntmachungen gemäß den §§ 38, 42, 44 bis 46, 53 und 112 enthalten sein müssen
 
 ## ANKÜNDIGUNG DER VERÖFFENTLICHUNG EINER VORINFORMATION ÜBER EIN BESCHAFFERPROFIL
 
