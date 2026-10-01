@@ -28,7 +28,9 @@
 
 - m) Richtlinie (EU) 2019/770 über bestimmte Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.05.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 305 vom 26.11.2019 S. 62;
 
-- n) Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 20.05.2019 S. 28, in der Fassung der Berichtigung ABl. Nr. L 305 vom 26.11.2019 S. 28;
+- n) Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 20.05.2019 S. 28, in der Fassung der Berichtigung ABl. Nr. L 305 vom 26.11.2019 S. 28, zuletzt geändert durch die Richtlinie 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024;
+
+- o) Richtlinie (EU) 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024, soweit diese Richtlinie nicht die in Z 3 lit. j angeführten Bereiche betrifft;
 
 ## 2. Verordnungen gemäß § 3 Abs. 1 Z 2:
 
@@ -60,9 +62,9 @@
 
 - h) Verordnung (EU) 2018/302 über Maßnahmen gegen ungerechtfertigtes Geoblocking und andere Formen der Diskriminierung aufgrund der Staatsangehörigkeit, des Wohnsitzes oder des Ortes der Niederlassung des Kunden innerhalb des Binnenmarkts und zur Änderung der Verordnungen (EG) Nr. 2006/2004 und (EU) 2017/2394 sowie der Richtlinie 2009/22/EG, ABl. Nr. L 60 I vom 02.03.2018 S. 1, in der Fassung der Berichtigung ABl. Nr. L 66 vom 08.03.2018 S. 1, nur, wenn der Kunde ein Verbraucher im Sinne des Art. 2 Nummer 12 der Verordnung (EU) 2018/302 ist;
 
-(Anm.: lit. i tritt mit 20.11.2026 in Kraft
+(Anm.: lit. i tritt mit 20.11.2026 in Kraft)
 
-lit. j tritt mit 1.10.2026 in Kraft)
+- j) Richtlinie (EU) 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024, soweit diese Richtlinie Bestimmungen über die Verpflichtung im Umfang des Art. 1 Abs. 3 von Herstellern, Ersatzteile und Werkzeuge zu einem angemessenen Preis anzubieten (Art. 5 Abs. 4) sowie Regelungen über das Verbot für Hersteller, Reparaturen technischer oder anderer Art zu behindern (Art. 5 Abs. 6) betrifft;
 
 - k) Art. 16e der Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2024/825, ABl. Nr. L 2024/825 vom 06.03.2024;
 
