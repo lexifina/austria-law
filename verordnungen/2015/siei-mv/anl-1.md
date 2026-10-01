@@ -38,7 +38,7 @@
 
 | 4.2.2 | Strukturelle Liquiditätsquote (NSFR) |
 
-| 4.2.3 | Sonstige Liquiditätsquote |
+| (Anm.: 4.2.3 aufgehoben durch Z 2, BGBl. II Nr. 264/2026) |
 
 | 4.3 | Angewandte Indikatoren zur Qualität der Aktiva |
 
@@ -46,13 +46,13 @@
 
 | 4.4 | Angewandte Indikatoren zu Geschäftsmodell und Geschäftsleitung |
 
-| 4.4.1 | Verhältnis der risikogewichteten Aktiva (RWA) zur Summe der Aktiva |
+| 4.4.1 | Verhältnis des Gesamtrisikobetrages (TREA) zu den Gesamtaktiva |
 
-| 4.4.2 | Vermögensrendite (RoA) |
+| 4.4.2 | Gesamtkapitalrendite (RoA) |
 
 | 4.5 | Angewandte Indikatoren zum potentiellen Verlust für die Einlagensicherung |
 
-| 4.5.1 | Verhältnis der unbelasteten Aktiva zu den gedeckten Einlagen |
+| 4.5.1 | Verhältnis der gedeckten Einlagen zu den unbelasteten Vermögenswerten |
 
 | 5. | ZUSÄTZLICHE INDIKATOREN | Kategorie | Beschreibung | Gewichtung | Anmerkungen |
 
