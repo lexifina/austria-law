@@ -1,6 +1,6 @@
 ### Anhang V
 
-## In die Bekanntmachung gemäß § 31 und in die Bekanntgabe gemäß § 34 aufzunehmende Angaben
+## In die Bekanntmachung gemäß den §§ 31 und 33 sowie in die Bekanntgabe gemäß den §§ 34 und 35 aufzunehmende Angaben
 
 ## TEIL A
 
