@@ -1,5 +1,7 @@
 ### Anlage 2
 
+Entsprechend Art. 13 Abs. 1 Unterabsatz 3 der Verordnung (EU) 2021/2115 gelten die unter anderen nachfolgend angeführten GLÖZ-Standards 1, 3, 4, 5, 6 und 7 ab dem Antragsjahr 2026 für gemäß der Verordnung (EU) 2018/848 zertifizierte Landwirte in Bezug auf ihre ökologischen/biologischen Produktionseinheiten im Sinne von Art. 3 Nummer 10 der Verordnung (EU) 2018/848 und in Bezug auf ihre Produktionseinheiten in Umstellung im Sinne von Art. 3 Nummer 11 der genannten Verordnung, als erfüllt.
+
 Für die in Anhang III der Verordnung (EU) 2021/2115 genannten GLÖZ-Standards gelten folgende Mindeststandards:
 
 ### GLÖZ 1:
@@ -72,7 +74,7 @@ Auf Dauer- und Spezialkulturflächen mit einer Schlaggröße von 0,75 ha und meh
 
 - 2. Flächen, die dem Obstbau, dem Weinbau oder dem Anbau von Hopfen dienen und auf denen zur Bodengesundung zwischen Rodung und Wiederanpflanzung eine Ruheperiode im Ausmaß von mindestens einer Vegetationsperiode stattfindet, sind für die Dauer der Ruheperiode zu begrünen.
 
-- 3. Mindestens 80% der Ackerflächen und mindestens 50% der Dauer- und Spezialkulturflächen des Betriebes müssen im Zeitraum zwischen 1. November und 15. Februar eine Mindestbodenbedeckung aufweisen.
+- 3. Mindestens 80% der Ackerflächen und mindestens 50% der Dauer- und Spezialkulturflächen des Betriebes müssen im Zeitraum zwischen 15. November und 14. Februar des folgenden Jahres eine Mindestbodenbedeckung aufweisen.
 
 Von diesem Zeitraum ausgenommen sind Ackerflächen, die für bestimmte Feldgemüsearten, wie beispielsweise Kraut, Lauch, Wurzel- und Knollengemüse, verwendet werden.
 
@@ -80,7 +82,7 @@ Vom Flächen-Mindestausmaß ausgenommen sind
 
   - a) Flächen mit Erdäpfel, Ölkürbis, Zuckerrüben, Heil- und Gewürzpflanzen, Sommermohn, Öllein und Saatgutvermehrung für Gräser und Mais sowie
 
-  - b) Flächen auf schweren Böden bei schweine- und geflügelhaltenden Betrieben mit mindestens 0,3 GVE/ha Ackerfläche und bis zu 40 ha Ackerfläche sowie mit einem Anteil von mehr als 30% Mais,
+  - b) Flächen auf Böden mit einem Tonanteil höher als 15% oder mit einem Schluffanteil höher als 55%,
 
 wobei die Mindestbodenbedeckung auf 55% der Ackerfläche jedes Betriebs einzuhalten ist.
 
@@ -92,7 +94,7 @@ Auf Ackerflächen ist die Mindestbodenbedeckung erfüllt durch
 
   - c) mulchende, nicht wendende Bodenbearbeitung (zB mittels Grubber oder Scheibenegge).
 
-Erfolgt die Ernte auf diesen Flächen erst nach dem 1. November, ist eine wendende Bodenbearbeitung zur Anlage einer Winterung zulässig.
+Erfolgt die Ernte auf diesen Flächen erst nach dem 15. November, ist eine wendende Bodenbearbeitung zur Anlage einer Winterung zulässig.
 
 Auf Dauer- und Spezialkulturflächen ist die Mindestbodenbedeckung erfüllt durch
 
@@ -122,11 +124,9 @@ Davon ausgenommen sind folgende Kulturen: Brachefläche, Ackerflächen, die für
 
 Von diesem Standard ausgenommen sind Landwirte,
 
-- 1. bei denen mehr als 75% des Ackerlandes für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt wird, brachliegendes Land ist, dem Anbau von Leguminosen oder einer Kombination dieser Nutzungen dient,
+- 1. bei denen mehr als 75% des Ackerlandes für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt wird, brachliegendes Land ist, dem Anbau von Leguminosen oder einer Kombination dieser Nutzungen dient oder
 
-- 2. deren Dauergrünlandanteil an den gesamten landwirtschaftlich genutzten Flächen mehr als 75% beträgt oder
-
-- 3. die gemäß der Verordnung (EU) 2018/848 wirtschaftende Betriebe sind.
+- 2. deren Dauergrünlandanteil an den gesamten landwirtschaftlich genutzten Flächen mehr als 75% beträgt.
 
 Für Zwecke des GLÖZ 7 ist „Kultur“ eine Pflanze, die einer botanischen Art angehört, wobei Winterung und Sommerung als eine Kultur gelten.
 

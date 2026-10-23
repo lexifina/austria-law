@@ -156,8 +156,6 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 
 73-06 – Investitionen in ökologische Verbesserungen und Maßnahmen zur Minderung des Hochwasserrisikos
 
-73-07 – Investitionen in gewässerökologische Verbesserung
-
 73-08 – Investitionen in Diversifizierungsaktivitäten inklusive Be- und Verarbeitung sowie Vermarktung landwirtschaftlicher Erzeugnisse
 
 73-09 – Ländliche Verkehrsinfrastruktur
@@ -168,21 +166,15 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 
 73-12 – Investition in erneuerbare Energien
 
-73-13 – Umsetzung von Klima- und Energieprojekten auf lokaler Ebene
-
 73-14 – Klimafreundliche Mobilitätslösungen – klimaaktiv mobil
 
 73-15 – Investitionen zur Erhaltung, Wiederherstellung und Verbesserung des natürlichen Erbes
 
 73-16 – Unterstützung für Investitionen im Bereich kleine touristische Infrastruktur mit Fokus auf alpine Infrastruktur mit touristischer Relevanz
 
-73-17 – Unterstützung von Investitionen im Zuge von Unternehmensübergaben im ländlichen Raum
-
 73-18 – Investitionen zur Stabilisierung von Hangrutschungen
 
 75-01 – Förderung der Niederlassung von Junglandwirtinnen und Junglandwirten
-
-75-02 – Unterstützung der Gründung und Entwicklung von innovativen Kleinunternehmen mit Mehrwert für den ländlichen Raum
 
 77-01 – Teilnahme an Qualitätsregelungen für Lebensmittel und Zierpflanzen
 
