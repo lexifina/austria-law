@@ -4,7 +4,7 @@
 
 - 1. Kreditinstitute haben die Kapitalpufferanforderung für den Systemrisikopuffer wie folgt zu berechnen:
 
-/Dokumente/Bundesnormen/NOR40234638/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40281385/hauptdokument.img1is.png
 
 dabei ist
 
@@ -16,9 +16,9 @@ ET= Gesamtrisikobetrag eines Kreditinstituts, berechnet gemäß Art. 92 Abs. 3 d
 
 i = Index für die Teilgruppe von Risikopositionen gemäß Nr. 1;
 
-ri= für den Gesamtrisikobetrag der Teilgruppe von Risikopositionen i geltende Pufferquote; und
+ri= für die Summe der risikogewichteten Positionsbeträge der Teilgruppe von Risikopositionen i geltende Pufferquote und
 
-Ei= Risikobetrag eines Kreditinstituts für die Teilgruppe von Risikopositionen i, berechnet gemäß Art. 92 Abs. 3 der Verordnung (EU) Nr. 575/2013.
+Ei= risikogewichtete Positionsbeträge eines Kreditinstituts für die Teilgruppe von Risikopositionen i, berechnet gemäß Art. 92 Abs. 3 der Verordnung (EU) Nr. 575/2013.
 
 - 2. Eine Kapitalpufferanforderung für den Systemrisikopuffer kann für Folgendes gelten:
 

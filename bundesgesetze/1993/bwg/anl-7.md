@@ -4,7 +4,7 @@
 
 ### GRUNDSÄTZE DER VERGÜTUNGSPOLITIK UND PRAKTIKEN
 
-- 1. Die Vergütungspolitik ist mit einem soliden und wirksamen Risikomanagement vereinbar, diesem förderlich und ermutigt nicht zur Übernahme von Risiken, die über das von dem Kreditinstitut tolerierte Maß hinausgehen.
+- 1. Die Vergütungspolitik ist mit einem soliden und wirksamen Risikomanagement vereinbar, diesem – auch unter Berücksichtigung der Risikobereitschaft bezüglich ESGRisiken – förderlich und ermutigt nicht zur Übernahme von Risiken, die über das von dem Kreditinstitut tolerierte Maß hinausgehen.
 
 - 1a. Die Vergütungspolitik und -praktiken sind geschlechtsneutral.
 
@@ -14,9 +14,9 @@
 
 - 4. Im Rahmen einer zentralen und unabhängigen internen Überprüfung wird mindestens einmal jährlich festgestellt, ob die Vergütungspraxis gemäß der vom Aufsichtsrat oder von einem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan festgelegten Vergütungspolitik umgesetzt wurde.
 
-- 5. Mitarbeiter, die Kontrollfunktionen innehaben, müssen unabhängig von den von ihnen kontrollierten Geschäftsbereiche sein, über ausreichende Befugnisse verfügen und entsprechend der Erreichung der mit ihren Aufgaben verbundenen Ziele entlohnt werden, und zwar unabhängig von der Performance der von ihnen kontrollierten Geschäftsbereichen.
+- 5. Mitarbeiter in internen Kontrollfunktionen müssen unabhängig von den von ihnen kontrollierten Geschäftsbereiche sein, über ausreichende Befugnisse verfügen und entsprechend der Erreichung der mit ihren Aufgaben verbundenen Ziele entlohnt werden, und zwar unabhängig von der Performance der von ihnen kontrollierten Geschäftsbereichen.
 
-- 6. Die Vergütung des höheren Managements im Risikomanagement und in Compliance-Funktionen ist vom Vergütungsausschuss unmittelbar zu überprüfen.
+- 6. Die Vergütung der Leiter der internen Kontrollfunktionen ist unmittelbar vom Vergütungsausschuss, oder, falls ein solcher nicht eingerichtet wurde, vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes zu überprüfen.
 
 - 6a. Die Vergütungspolitik unterscheidet unter Berücksichtigung nationaler Gepflogenheiten zwischen Kriterien zur Festlegung der fixen und der variablen Vergütungskomponente. Diese Unterscheidung soll dabei insbesondere nach folgenden Kriterien erfolgen:
 
@@ -32,7 +32,7 @@
 
     - bb) Leistungen, welche über die vorgegebenen Leistungsziele hinausgehen.
 
-- 7. Bei erfolgsabhängiger Vergütung liegt dieser insgesamt eine Bewertung sowohl der Leistung des betreffenden Mitarbeiters und seiner Abteilung als auch des Gesamtergebnisses des Kreditinstitutes zugrunde, und bei der Bewertung der individuellen Leistung werden finanzielle wie auch nichtfinanzielle Kriterien berücksichtigt:
+- 7. Bei erfolgsabhängiger Vergütung liegt dieser insgesamt eine Bewertung sowohl der Leistung des betreffenden Mitarbeiters und seiner Abteilung als auch des Gesamtergebnisses des Kreditinstitutes zugrunde, und bei der Bewertung der individuellen Leistung werden finanzielle wie auch nichtfinanzielle Kriterien berücksichtigt, einschließlich des Umgangs mit Risiken gemäß § 39 Abs. 1, 2 und 7 bis 9:
 
   - a) Zur Gewährleistung, dass die Beurteilung auf die längerfristige Leistung abstellt und die tatsächliche Auszahlung erfolgsabhängiger Vergütungskomponenten über einen Zeitraum verteilt ist, der dem zugrunde liegenden Geschäftszyklus des Unternehmens Rechnung trägt, hat die Leistungsbeurteilung in einem mehrjährigen Rahmen zu erfolgen.
 
@@ -92,7 +92,7 @@ Malus- oder Rückforderungsübereinkommen können bis zur Höhe des Gesamtbetrag
 
 - 13. Die in den Z 11, Z 12 Einleitungsteil sowie Z 12 lit. b zweiter und dritter Satz angeführten Grundsätze sind nicht anzuwenden auf:
 
-  - a) Kreditinstitute, die keine großen CRRInstitute gemäß Art. 4 Abs. 1 Nr. 146 der Verordnung (EU) Nr. 575/2013 sind und deren Bilanzsumme auf Einzelbasis im Durchschnitt der letzten vier Jahre unmittelbar vor dem laufenden Geschäftsjahr
+  - a) Kreditinstitute, die keine großen CRRInstitute sind und deren Bilanzsumme auf Einzelbasis im Durchschnitt der letzten vier Jahre unmittelbar vor dem laufenden Geschäftsjahr
 
     - aa) höchstens 5 Milliarden Euro betragen hat, oder
 
