@@ -8,11 +8,11 @@ Merkmale der in Österreich ansässigen institutionellen Einheit, die im Ausland
 
 - 1.2 Standort
 
-- 1.3 Wirtschaftstätigkeit nach Klassen der ÖNACE 2008
+- 1.3 Wirtschaftstätigkeit nach Klassen der ÖNACE 2025
 
 - 1.4 Firmenbuchnummer
 
-- 1.5 Anzahl und Wirtschaftstätigkeit nach ÖNACE 2008 der im Inland kontrollierten Unternehmen
+- 1.5 Anzahl und Wirtschaftstätigkeit nach ÖNACE 2025 der im Inland kontrollierten Unternehmen
 
 - 1.6 Zahl der Beschäftigten in den im Inland kontrollierten Unternehmen
 
@@ -24,7 +24,7 @@ Merkmale der im Ausland ansässigen rechtlichen Einheiten und Niederlassungen, d
 
 - 2.2 Land, in dem die kontrollierten Unternehmen und Niederlassungen ansässig sind, gemäß der GEO-Ebene 3 der im Anhang II der Durchführungsverordnung (EU) Nr. 1470/2020 angeführten Länderliste in der geltenden Fassung
 
-- 2.3 Wirtschaftstätigkeit nach Gruppen der ÖNACE 2008
+- 2.3 Wirtschaftstätigkeit nach Gruppen der ÖNACE 2025
 
 - 2.4 Umsatzerlöse
 

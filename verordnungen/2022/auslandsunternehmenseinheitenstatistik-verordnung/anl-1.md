@@ -8,7 +8,7 @@ Merkmale der in Österreich ansässigen rechtlichen Einheiten und Niederlassunge
 
 - 1.2 Standort
 
-- 1.3 Wirtschaftstätigkeit nach Klassen der ÖNACE 2008
+- 1.3 Wirtschaftstätigkeit nach Klassen der ÖNACE 2025
 
 - 1.4 Firmenbuchnummer
 
