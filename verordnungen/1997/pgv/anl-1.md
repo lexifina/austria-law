@@ -36,6 +36,8 @@
 
 | Bromazepam | 4,0 |
 
+| Bromazolam | 4,0 |
+
 | Brotizolam | 0,5 |
 
 | Butobarbital | 60,0 |
