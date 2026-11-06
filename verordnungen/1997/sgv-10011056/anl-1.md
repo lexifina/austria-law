@@ -54,6 +54,8 @@
 
 | Brorphin | 3,0 |
 
+| Butonitazen | 3,0 |
+
 | Butyrfentanyl | 0,7 |
 
 | Carfentanil | 0,005 |
@@ -324,6 +326,8 @@
 
 | Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten | 20,0 |
 
+| Dipentylon | 10,0 |
+
 | Diphenidin | 5,0 |
 
 | Ethylon | 30,0 |
@@ -339,6 +343,8 @@
 | Fenetyllin | 25,0 |
 
 | 4-Fluoramphetamin, 4-FA | 30,0 |
+
+| 2-Fluorodeschloroketamin, 2-FDCK | 10,0 |
 
 | 4F-MDMB-BINACA | 0,5 |
 
