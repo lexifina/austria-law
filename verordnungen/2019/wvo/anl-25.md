@@ -1,6 +1,6 @@
 ### Anhang 14 zu § 11.09 Z 1
 
-### An das Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie
+### An das Bundesministerium für Innovation, Mobilität und Infrastruktur
 
 ### Schifffahrtsaufsicht ........................................
 
@@ -8,4 +8,4 @@
 
 gemäß § 11.09 der Wasserstraßen-Verkehrsordnung
 
-/Dokumente/Bundesnormen/NOR40253869/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40281897/hauptdokument.img1is.png

@@ -2,7 +2,7 @@
 
 An das
 
-Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie
+Bundesministerium für Innovation, Mobilität und Infrastruktur
 
 Abteilung IV/W2 – Schifffahrt – Technik und Nautik
 
@@ -12,7 +12,7 @@ A-1030 Wien
 
 Fax: +43 (0)1 71162-656 5999
 
-E-Mail: w2@bmk.gv.at
+E-Mail: w2@bmimi.gv.at
 
 ### Antrag auf Bewilligung einer Veranstaltung auf Wasserstraßen
 
