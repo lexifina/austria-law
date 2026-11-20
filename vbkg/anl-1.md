@@ -6,11 +6,11 @@
 
 (Anm.: lit. b mit Ablauf des 31.12.2021 außer Kraft getreten)
 
-- c) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr), ABl. Nr. L 178 vom 17.07.2000 S. 1;
+- c) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr), ABl. Nr. L 178 vom 17.07.2000 S. 1, zuletzt geändert durch die Verordnung (EU) 2022/2065, ABl. Nr. L 277 vom 27.10.2022 S. 1;
 
 (Anm.: lit. d aufgehoben durch Art. 5 Z 2, BGBl. I Nr. 59/2026)
 
-- e) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241, soweit diese Richtlinie nicht die in Z 3 lit. f angeführten Bereiche betrifft;
+- e) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Richtlinie (EU) 2023/2225, ABl. Nr. L 2023/2225 vom 30.10.2023, nach Maßgabe des Art. 47 der Richtlinie (EU) 2023/2225, soweit die Richtlinie 2008/48/EG nicht die in Z 3 lit. f angeführten Bereiche betrifft;
 
 - f) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 03.02.2009 S. 10;
 
@@ -18,7 +18,7 @@
 
 - h) Art. 13 der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Richtlinie über alternative Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18.06.2013 S. 63;
 
-- i) Art. 14 der Verordnung (EU) Nr. 524/2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Verordnung über Online-Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18.06.2013 S. 1;
+- i) Richtlinie (EU) 2023/2225, über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 2008/48/EG, ABl. Nr. L 2023/2225 vom 30.10.2023, soweit diese Richtlinie nicht die in Z 3 lit. i angeführten Bereiche betrifft;
 
 - j) Art. 10, 11, 13 bis 18, 21 bis 23, Kapitel 10 sowie die Anhänge I und II der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt geändert durch die Verordnung (EU) 2016/1011, ABl. Nr. L 171 vom 29.06.2016 S. 1;
 
@@ -56,13 +56,13 @@
 
 - e) Art. 22 bis 24 der Verordnung (EG) Nr. 1008/2008 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in der Gemeinschaft (Neufassung), ABl. Nr. L 293 vom 31.10.2008 S. 3, zuletzt geändert durch die Verordnung (EU) 2020/696, ABl. Nr. L 165 vom 27.05.2020 S. 1;
 
-- f) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft;
+- f) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Richtlinie (EU) 2023/2225, ABl. Nr. L 2023/2225 vom 30.10.2023, nach Maßgabe des Art. 47 der Richtlinie (EU) 2023/2225, soweit die Richtlinie 2008/48/EG auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft;
 
 - g) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
 
 - h) Verordnung (EU) 2018/302 über Maßnahmen gegen ungerechtfertigtes Geoblocking und andere Formen der Diskriminierung aufgrund der Staatsangehörigkeit, des Wohnsitzes oder des Ortes der Niederlassung des Kunden innerhalb des Binnenmarkts und zur Änderung der Verordnungen (EG) Nr. 2006/2004 und (EU) 2017/2394 sowie der Richtlinie 2009/22/EG, ABl. Nr. L 60 I vom 02.03.2018 S. 1, in der Fassung der Berichtigung ABl. Nr. L 66 vom 08.03.2018 S. 1, nur, wenn der Kunde ein Verbraucher im Sinne des Art. 2 Nummer 12 der Verordnung (EU) 2018/302 ist;
 
-(Anm.: lit. i tritt mit 20.11.2026 in Kraft)
+- i) Richtlinie (EU) 2023/2225 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 2008/48/EG, ABl. Nr. L 2023/2225 vom 30.10.2023, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft;
 
 - j) Richtlinie (EU) 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024, soweit diese Richtlinie Bestimmungen über die Verpflichtung im Umfang des Art. 1 Abs. 3 von Herstellern, Ersatzteile und Werkzeuge zu einem angemessenen Preis anzubieten (Art. 5 Abs. 4) sowie Regelungen über das Verbot für Hersteller, Reparaturen technischer oder anderer Art zu behindern (Art. 5 Abs. 6) betrifft;
 
