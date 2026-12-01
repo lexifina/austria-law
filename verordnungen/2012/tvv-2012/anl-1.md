@@ -242,7 +242,7 @@
 
 | bis 5 5 bis 10 10 bis 20 20 bis 30 30 bis 50 50 bis 70 70 bis 100 100 bis 150 150 Ausgewachsene (konventionelle) Eber | 2,0 2,0 2,0 2,0 2,0 3,0 3,0 4,0 5,0 7,5 | 0,20 0,25 0,35 0,50 0,70 0,80 1,00 1,35 2,50 | 0,10 0,11 0,18 0,24 0,33 0,41 0,53 0,70 0,95 1,30 |
 
-1) Schweine können unter Umständen aus Versuchs- oder veterinärmedizinischen Gründen kurzfristig in kleineren Haltungsbereichen (z.B. in einem mit Hilfe von Trennelementen unterteilten Hauptbereich) untergebracht werden, wenn beispielsweise eine individuelle Futteraufnahme erforderlich ist.
+1) Schweine können unter Umständen aus Versuchs- oder veterinärmedizinischen Gründen kurzfristig in kleineren Haltungsbereichen (z. B. in einem mit Hilfe von Trennelementen unterteilten Hauptbereich) untergebracht werden, wenn beispielsweise eine individuelle Futteraufnahme erforderlich ist.
 
 7.2. Die kürzeste Seite der Unterbringung für Einhufer sollte mindestens 1,5 mal so lang wie die Widerristhöhe des Tieres sein. Die in Gebäuden gelegenen Haltungsbereiche müssen so hoch sein, dass sich die Tiere zur vollen Größe aufbäumen können.
 
@@ -261,6 +261,8 @@
 8.1. Bei landwirtschaftlichen Forschungsprojekten, bei denen es die Zielsetzung der Versuche erforderlich macht, dass die Tiere unter vergleichbaren Bedingungen wie in der Landwirtschaft gehalten werden, sollte die Tierhaltung zumindest den Standards der 1. Tierhaltungsverordnung entsprechen.
 
 8.2. Können die Mindestabmessungen entsprechend den Vorgaben der Tabelle 22 aus wissenschaftlichen Gründen nicht eingehalten werden, so muss die Dauer der beengten Unterbringung von der Projektleiterin oder dem Projektleiter in Beratung mit der Tierärztin oder dem Tierarzt begründet werden. In diesem Fall können die Vögel in kleineren Haltungsbereichen untergebracht werden, die jedoch über geeignete Ausgestaltungselemente und über eine Mindestbodenfläche von 0,75 m2 verfügen müssen.
+
+8.2a. Bei der Haltung von in freier Wildbahn gefangenen Vögeln sind die in den Tabellen 22 bis 28c vorgesehenen Raumabmessungen einzuhalten, wenn die Vögel länger als 24 Stunden gehalten werden. Bei kürzerer Haltungsdauer sind Maßnahmen zu treffen, um die Risiken für das Wohlergehen der Tiere möglichst niedrig zu halten.
 
 | Tabelle 22 – Haushühner (Tabelle 8.1 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
 
@@ -310,7 +312,7 @@
 
 1) Die Größen der Wasserbecken gelten pro 2 m2 Haltungsbereich. Das Wasserbecken kann unter Umständen bis zu 50 % der Mindestmaße des Haltungsbereichs ausmachen.
 
-8.5. Haltungsbereiche für Tauben müssen eher lang und schmal (z.B. 2 x 1 m) als quadratisch sein, damit die Vögel kurze Flugstrecken zurücklegen können.
+8.5. Haltungsbereiche für Tauben müssen eher lang und schmal (z. B. 2 x 1 m) als quadratisch sein, damit die Vögel kurze Flugstrecken zurücklegen können.
 
 | Tabelle 27 – Tauben (Tabelle 8.6 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
 
@@ -318,13 +320,33 @@
 
 | bis 6 7 bis 12 für jeden zusätzlichen Vogel in einer Gruppe 12 | 2 3 0,15 | 200 200 | 5 5 5 | 30 30 30 |
 
-8.6. Haltungsbereiche für Zebrafinken müssen lang und schmal (z.B. 2 m x 1 m) sein, damit die Vögel kurze Flugstrecken zurücklegen können. Für Fortpflanzungsstudien sollten die Paare in kleineren Haltungsbereichen mit angemessener Ausgestaltung und einer Mindestbodenfläche von 0,5 m2 und einer Mindesthöhe von 40 cm untergebracht werden. Die Dauer der beengten Unterbringung muss von der Projektleiterin oder dem Projektleiter in Beratung mit der Tierärztin oder dem Tierarzt begründet werden.
+8.6. Haltungsbereiche für Zebrafinken müssen lang und schmal (z. B. 2 m x 1 m) sein, damit die Vögel kurze Flugstrecken zurücklegen können. Für Fortpflanzungsstudien sollten die Paare in kleineren Haltungsbereichen mit angemessener Ausgestaltung und einer Mindestbodenfläche von 0,5 m2 und einer Mindesthöhe von 40 cm untergebracht werden. Die Dauer der beengten Unterbringung muss von der Projektleiterin oder dem Projektleiter in Beratung mit der Tierärztin oder dem Tierarzt begründet werden.
 
 | Tabelle 28 – Zebrafinken (Tabelle 8.7 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
 
 | Gruppengröße | Mindestfläche der Unterbringung (m2) | Mindesthöhe (cm) | Mindestanzahl an Futterverteilern |
 
 | bis 6 7 bis 12 13 bis 20 für jeden zusätzlichen Vogel in einer Gruppe 20 | 1,0 1,5 2,0 0,05 | 100 200 200 | 2 2 3 1 für jeweils 6 Vögel |
+
+| Tabelle 28a – Stare (Tabelle 8.8 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
+
+| Gruppengröße | Mindestfläche der Unterbringung (m2) | Mindesthöhe (cm) | Mindestlänge des Futtertroges je Vogel (cm) | Mindestlänge der Sitzstange je Vogel (cm) |
+
+| bis 6 7 bis 12 13 bis 20 für jeden zusätzlichen Vogel in einer Gruppe von 21 bis 50 für jeden zusätzlichen Vogel in einer Gruppe 50 | 2,0 4,0 6,0 0,25 0,15 | 200 200 200 | 5 5 5 5 5 | 30 30 30 30 30 |
+
+| Tabelle 28b – Haussperlinge (Tabelle 8.9 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
+
+| Gruppengröße ohne visuelle Barrieren | Gruppengröße bei visuellen Barrieren | Mindestfläche der Unterbringung (m2) | Mindesthöhe (cm) |
+
+| bis 10 11 bis 20 21 bis 30 für jeden zusätzlichen Vogel in einer Gruppe 30 | bis 15 16 bis 35 36 bis 60 für jeden zusätzlichen Vogel in einer Gruppe 60 | 2,4 4,8 7,3 0,11 | 180 180 180 |
+
+| Tabelle 28c – Kohlmeise und Blaumeise (Tabelle 8.10 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
+
+| Gruppengröße | Mindestfläche der Unterbringung (m2) je Vogel | Mindesthöhe (cm) | Mindestanzahl an Futterverteilern | Mindestlänge der Sitzstange je Vogel (cm) |
+
+| 1 2 bis 10 (*) (Tiere gleichen Geschlechts) 1 Weibchen + 1 Männchen | 3 1 2 | 180 180 180 | 1 2 2 | 100 40 100 |
+
+(*) Gruppengrößen über 10 sind ohne festgelegten Zeitplan für die Überwachung in ausreichender Häufigkeit zur Erkennung und Eindämmung von Aggressionen nicht zulässig.
 
 ### 9. Amphibien
 
@@ -399,3 +421,69 @@
 1) Gemessen vom Maul bis zum Schwanz.
 
 2) Gemessen von der Oberfläche des Landbereichs bis zur Dachinnenseite des Terrariums; die Höhe der Haltungsbereiche muss der Innenausstattung angepasst sein.
+
+### 11. Fische
+
+| Tabelle 36 – Zebrafische (Tabelle 11.1 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
+
+| Wasserparameter | Mindest-/Höchstwerte |
+
+| Temperatur | 24-29 °C |
+
+| Leitfähigkeit | 150-1 700 μS/cm2 |
+
+| Gesamthärte | 40-250 mg/l CaCO3 |
+
+| pH-Wert | 6,5-8 |
+
+| Stickstoffverbindungen | NH3/NH4+ 0,1 (*) mg/l, NO2- 0,3 mg/l, NO3- 25 mg/l |
+
+| Gelöster Sauerstoff | 5 mg/l |
+
+(*) Oder unterhalb der Nachweisgrenze. 0,1 mg/l gibt den Gesamtgehalt Ammoniak an, NH3/NH4+. Das entspricht 0,002 mg/l NH3 bei 28°C und einem pH-Wert von 7,5.
+
+11.1. Während der Lichtphase müssen die Lichtstärken in Haltungssystemen für Zebrafische konstant sein, außer gegebenenfalls in kurzen Morgen-/Abenddämmerungsphasen. In der Dunkelphase muss es völlig dunkel sein.
+
+11.2. Wassermengen von weniger als 1 Liter dürfen nicht für erwachsene geschlechtsreife Zebrafische verwendet werden. Die Besatzdichte darf 10 erwachsene geschlechtsreife Zebrafische je Liter nicht überschreiten. Die Größe und Form des Beckens muss es den Fischen ermöglichen, sich natürlich zu verhalten und zu schwimmen. Eine längere Einzelunterbringung ist zu vermeiden.
+
+### 12. Kopffüßer
+
+12.1. Wasserversorgung und -qualität
+
+Die angemessene Versorgung mit Wasser in ausreichender Qualität ist jederzeit zu gewährleisten. Die Konstruktion des Beckens und der Wasserdurchfluss müssen den Bedürfnissen des Tieres entsprechen, einschließlich einer ausreichenden Sauerstoffversorgung je nach Größe, Lebensstadium und Verhaltensbedürfnissen. Wassertemperatur, Salzgehalt, pH-Wert und die Konzentrationen von Stickstoffverbindungen müssen den Bedürfnissen der Arten und Lebensformen angemessen sein. Flucht und unbeabsichtigtes Einbringen von Fremdstoffen sind erforderlichenfalls durch Abdeckungen zu verhindern.
+
+Den Kopffüßern ist ausreichend Zeit für die Eingewöhnung und die Anpassung an Änderungen der Wasserqualität zu geben.
+
+12.2. Beleuchtung
+
+Lichtstärke und Photoperioden müssen den Erfordernissen der Art entsprechen.
+
+12.3. Futter
+
+Kopffüßer müssen je nach Art, Entwicklungsstadium und Verhaltensbedürfnissen angemessen gefüttert werden.
+
+12.4. Ausgestaltung und Handhabung
+
+Kopffüßer müssen physische, kognitive und sensorische Anreize in angemessener und ausreichender Menge erhalten, damit sie ein breites Spektrum artspezifischer Verhaltensweisen entwickeln können. Bei den Unterbringungsbedingungen sind die artspezifischen sozialen Bedürfnisse (d. h. in Gruppen oder einzeln lebende Arten) zu berücksichtigen. Es sind Unterschlupfe oder Höhlen vorzusehen, wenn dies den Gewohnheiten der Art entspricht.
+
+Nach Möglichkeit sollten Kopffüßer nicht aus dem Wasser entnommen werden. Die Handhabung von Kopffüßern innerhalb und außerhalb des Wassers ist auf ein Minimum zu beschränken, und die Materialien, die direkt mit dem Tier in Berührung kommen, müssen befeuchtet werden.
+
+| Tabelle 37 – Kopffüßer (Tabelle 12.1 von Teil B des Anhanges III der Tierversuchs-Richtlinie) |
+
+| Familie | Gruppe | Körperlänge (*) (cm) | Minimale Wasseroberfläche (cm2) | Minimale Wasserober- fläche für jedes zusätzliche Tier bei Gruppenhaltung (cm2) | Minimale Wasser- tiefe (cm) |
+
+| Sepiidae | Sepien | bis 2 2 bis 6 6 bis 12 12 | 100 600 1 200 2 500 | 40 200 400 1 000 | 7 15 20 25 |
+
+| Sepiolidae | Sepiolida (**) | bis 1 1 bis 3 3 | 50 120 150 | 5 50 100 | 5 8 12 |
+
+| Loliginidae | Kalmar (***) (****) | bis 15 15 bis 25 25 | 2 000 4 500 6 000 | 400 900 1 200 | 60 90 90 |
+
+| Octopodidae | Krake (****) | bis 10 10 bis 20 20 | 2 000 2 600 4 000 | 600 700 1 200 | 40 50 50 |
+
+(*) Länge des dorsalen Mantels.
+
+(**) Gruppen von bis zu 40 Tieren.
+
+(***) Zylindrisch geformte Becken sind zu bevorzugen. Die Mindestwerte werden um 5 % erhöht, wenn nichtzylindrische Becken verwendet werden.
+
+(****) Im juvenilen oder Paralarvenstadium sind Kalmare und Kraken in zylindrischen Becken zu höchstens 20 Jungtieren je Liter unterzubringen, und für eine Einschränkung der visuellen Interaktion ist zu sorgen.
