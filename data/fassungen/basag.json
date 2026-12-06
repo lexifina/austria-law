@@ -1,0 +1,3881 @@
+{
+ "gesetzesnummer": "20009037",
+ "slug": "basag",
+ "abk": "BaSAG",
+ "kurztitel": "Sanierungs- und Abwicklungsgesetz",
+ "titel": "Bundesgesetz über die Sanierung und Abwicklung von Banken (Sanierungs- und Abwicklungsgesetz – BaSAG)",
+ "stamm": "BGBl. I Nr. 98/2014",
+ "documents": 385,
+ "provisions": [
+  {
+   "apa": "§ 0",
+   "file": "titel.md",
+   "versions": [
+    {
+     "id": "NOR40167119",
+     "from": "2015-01-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "43ab5a285d968e1ff8d3a3bbc3e750f76983148a7594f9363490ef8db8b0e491"
+    },
+    {
+     "id": "NOR40175662",
+     "from": "2015-07-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "fc8e252bdcffd273b28ab995be5e3183f1509a26ad330cc7b11b0c117d1e0b14"
+    },
+    {
+     "id": "NOR40177697",
+     "from": "2015-12-29",
+     "to": "2016-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "1f8add7564bf33bc56b0196399678bb3fd620f15e55d9e7b7c4284f3e8235f6b"
+    },
+    {
+     "id": "NOR40190076",
+     "from": "2017-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 118/2016",
+     "sha256": "993903205924048bb7fbffeb2f711289f19a0d7f6e348b913d0209f2786f961f"
+    },
+    {
+     "id": "NOR40195708",
+     "from": "2018-01-03",
+     "to": "2018-06-29",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 118/2016",
+     "sha256": "67de63c1b72d5432c53298554824732572a4c604cb26a9e9628ecd9958570bf6"
+    },
+    {
+     "id": "NOR40203211",
+     "from": "2018-06-30",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "0c36940aefcf2f7dadf80342941457c41741551d85259cba7266a404d53b3e3f"
+    },
+    {
+     "id": "NOR40234646",
+     "from": "2021-05-29",
+     "to": "2022-12-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "304a46d939801679a20bac9e80d3d8a4d0eee481923c0270bd357f219da3806d"
+    },
+    {
+     "id": "NOR40275851",
+     "from": "2022-12-31",
+     "to": "2026-02-18",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "9fa3a49919dae47652c37728c48afc87e36374d43e9cdf0526ffaae10cecd54c"
+    },
+    {
+     "id": "NOR40275852",
+     "from": "2026-02-19",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 5/2026",
+     "sha256": "68b28d6ce2c1e042d35fe7a67bb62c0cf95a6b23d2f90ad3e7883091d41e4829"
+    }
+   ]
+  },
+  {
+   "apa": "Art. 1",
+   "file": "art-001.md",
+   "versions": [
+    {
+     "id": "NOR40166948",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "11173f6e6f07b55c1190305ec17f50def21be04d5cbeca4127e91db4df386801"
+    },
+    {
+     "id": "NOR40174407",
+     "from": "2015-08-15",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 117/2015",
+     "sha256": "ba6ef196c56568b7839f65ef830eb2660d4e9cdc75cb5f2da1c02d8c976db472"
+    },
+    {
+     "id": "NOR40177891",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 159/2015",
+     "sha256": "7334592a2e1377b52e5dc7eec2e345853a82e163257b3fa4bfdae663516e64c9"
+    },
+    {
+     "id": "NOR40190081",
+     "from": "2016-12-31",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 118/2016",
+     "sha256": "1e04330cc29b43100555bf300e94978c4ed40a711f96c33fb82e5140a6889cf7"
+    },
+    {
+     "id": "NOR40195726",
+     "from": "2017-07-27",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 107/2017",
+     "sha256": "49c94ec6ea5ce486c5f14eae35bfe18cdc115ff6483d878ccde1839e6005e41e"
+    }
+   ]
+  },
+  {
+   "apa": "§ 1",
+   "file": "par-0001.md",
+   "versions": [
+    {
+     "id": "NOR40166949",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "65b87568347cad82c15f6b83d2b0182651c289b88da3887fd1a173265279310d"
+    },
+    {
+     "id": "NOR40177857",
+     "from": "2015-12-29",
+     "to": "2022-08-11",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "1fc74cd4c68a3a8fd43a07079401677c98dd47534702f8d653f2ac9090037287"
+    },
+    {
+     "id": "NOR40243232",
+     "from": "2022-08-12",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 57/2022",
+     "sha256": "2ea810abd3248efe117789c28468c3379e10ad22c68e61f2e5802132ac56332b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 2",
+   "file": "par-0002.md",
+   "versions": [
+    {
+     "id": "NOR40166950",
+     "from": "2015-01-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "13c966bca4d03dc24f2a2a9af8d939686c34fb2c169b4778e56166ecc7f65cf4"
+    },
+    {
+     "id": "NOR40175678",
+     "from": "2015-07-01",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "b48b3fbdde0291593d3a98e98ca3ab2c3dfc63d8a8b4b86eabae14eb219f7bf0"
+    },
+    {
+     "id": "NOR40175679",
+     "from": "2015-08-15",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "b366bb0560a72351db51fe6f1e609ea4446f15ec705f0653ce9fdc9fcae99b49"
+    },
+    {
+     "id": "NOR40177858",
+     "from": "2015-12-29",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "2a24c6278bbb69d77749486895049d5c4a84285708a976af2fe0f352207c8d12"
+    },
+    {
+     "id": "NOR40195709",
+     "from": "2018-01-03",
+     "to": "2018-06-29",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "17f9fa15fbc1fd45005815018ad003be6982c095c5da485dfbceb3c1bef3317b"
+    },
+    {
+     "id": "NOR40203212",
+     "from": "2018-06-30",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "4c03b2337f3502ec201de0ad5fdcdc0e542687a969c0876cd5e19bd096f5053b"
+    },
+    {
+     "id": "NOR40234654",
+     "from": "2021-05-29",
+     "to": "2022-07-07",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "bbdb9f4a07455f361d4464aba32822f2a25a1520bc8264470c86308514fae6c8"
+    },
+    {
+     "id": "NOR40239164",
+     "from": "2022-07-08",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 199/2021",
+     "sha256": "03a5ee3961def34274aef28ff7e23ddff1049bb7f9e1fa2ae16589bd58defe27"
+    },
+    {
+     "id": "NOR40250081",
+     "from": "2023-02-01",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "b65bfcdc2a66ac4a0b41e431d330390c61839cad4ebbd9d486191447a5e47056"
+    },
+    {
+     "id": "NOR40270427",
+     "from": "2025-07-24",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "c425e942af6705dae0e15b23bf616c9413f7e94777f1a32e7349146dd4a3856a"
+    }
+   ]
+  },
+  {
+   "apa": "§ 3",
+   "file": "par-0003.md",
+   "versions": [
+    {
+     "id": "NOR40166951",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "cdab518ea4e5880ac3577526ebada316f4d27db808e4249a2925d095b2f4e160"
+    },
+    {
+     "id": "NOR40177859",
+     "from": "2015-12-29",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "e008d1807f0f474fc064f0bc57d7caf006737984f2094ae72c8e59f72fe792ed"
+    },
+    {
+     "id": "NOR40234655",
+     "from": "2021-05-29",
+     "to": "2022-08-11",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "1704b055f3d8571d289936164dff25f240624d2c9ccebffbadfed73139fdf7d5"
+    },
+    {
+     "id": "NOR40243233",
+     "from": "2022-08-12",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 57/2022",
+     "sha256": "169ee440d6441fccdd1f0e6f34dc1dd508b9d9aa38aaa73ffe96cf487cc3bca2"
+    },
+    {
+     "id": "NOR40250082",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "7fdfcc83c14a840d7c08bc06b57e63703185155288f34f351ebba2405f3235e0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 3a",
+   "file": "par-0003a.md",
+   "versions": [
+    {
+     "id": "NOR40177892",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "38c0b6636597e08798346a2b21b85978366762bd5ded235a9d47236745a64e48"
+    }
+   ]
+  },
+  {
+   "apa": "§ 4",
+   "file": "par-0004.md",
+   "versions": [
+    {
+     "id": "NOR40166952",
+     "from": "2015-01-01",
+     "to": "2026-02-18",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "cc0d9a7bf87979611c82c5c1bf864bd7213ce106982a0faf266aef62f5896416"
+    },
+    {
+     "id": "NOR40275800",
+     "from": "2026-02-19",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 5/2026",
+     "sha256": "2816e39c612ef71020743cc67cb5c7547afba4a43532af2f70d7a13b165f0d3c"
+    }
+   ]
+  },
+  {
+   "apa": "§ 4a",
+   "file": "par-0004a.md",
+   "versions": [
+    {
+     "id": "NOR40190080",
+     "from": "2017-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 118/2016",
+     "sha256": "6185885caf7008208ec2880b78cf4d7eac7f7a67f49a186c07924baaa3a5a723"
+    },
+    {
+     "id": "NOR40234656",
+     "from": "2021-05-29",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "a6cccb072331708a54eee7e9f18ee799190c0fd46ec3b2f7194469d0f7641dcb"
+    },
+    {
+     "id": "NOR40250083",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "b159f1fd6e6014a2906e49e3115919dee9fa8f1cc4bebcec7766621d82fafd70"
+    }
+   ]
+  },
+  {
+   "apa": "§ 5",
+   "file": "par-0005.md",
+   "versions": [
+    {
+     "id": "NOR40166953",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "8959f2e61046b0aba2b2c6308652285604f9eb522d9ecb13cf130f6f0cea23cf"
+    }
+   ]
+  },
+  {
+   "apa": "§ 6",
+   "file": "par-0006.md",
+   "versions": [
+    {
+     "id": "NOR40166954",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "1085fd08c93c094cf4e448c4e6b874cd7b662798b10b2bbcdfd6e7406376d746"
+    }
+   ]
+  },
+  {
+   "apa": "§ 7",
+   "file": "par-0007.md",
+   "versions": [
+    {
+     "id": "NOR40166955",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "4215e1c1925597690e3d03e73d083d43beaa054156e227cee1566e7d8519e86d"
+    }
+   ]
+  },
+  {
+   "apa": "§ 8",
+   "file": "par-0008.md",
+   "versions": [
+    {
+     "id": "NOR40166956",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "6475bfe84ac5f7caf3ddfb2c60c8e68f6fc106dbd8834b6e6f0a5e8f56a282a5"
+    }
+   ]
+  },
+  {
+   "apa": "§ 9",
+   "file": "par-0009.md",
+   "versions": [
+    {
+     "id": "NOR40166957",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "7b7c5f8c36643e51269ff396ef11e8bba336ffd17f2277ced51775e11d4e92b0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 10",
+   "file": "par-0010.md",
+   "versions": [
+    {
+     "id": "NOR40166958",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "dc5e5eea881db60c746f7adea7016a6575d93d3e3134dc7146fe45974e319975"
+    }
+   ]
+  },
+  {
+   "apa": "§ 11",
+   "file": "par-0011.md",
+   "versions": [
+    {
+     "id": "NOR40166959",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "3221813b36c288433875d522de0c702a0b30da75014f00cc55e01d9c6dd4141f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 12",
+   "file": "par-0012.md",
+   "versions": [
+    {
+     "id": "NOR40166960",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "503476deaf0c9bb0bf243f4dfa0fa8586dfc3867ab1b716827ffee328187c85b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 13",
+   "file": "par-0013.md",
+   "versions": [
+    {
+     "id": "NOR40166961",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "f78e857354eefe4cc8b8549220fbf78c8ffea3c2925977bc5dd22f257a504da5"
+    },
+    {
+     "id": "NOR40177860",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "f264efb5b41910043740adef25254926c50fb64f5e89f918a26cbf66372140cf"
+    }
+   ]
+  },
+  {
+   "apa": "§ 14",
+   "file": "par-0014.md",
+   "versions": [
+    {
+     "id": "NOR40166962",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "1bd9be1935c147a1294158d443898ff7edeed95e7e26482ce62b622038be4b4e"
+    }
+   ]
+  },
+  {
+   "apa": "§ 15",
+   "file": "par-0015.md",
+   "versions": [
+    {
+     "id": "NOR40166963",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "785c89dc0f159e3db13cfb074893dc7dd783e04c49dd34c35d9e66d8c1947540"
+    }
+   ]
+  },
+  {
+   "apa": "§ 16",
+   "file": "par-0016.md",
+   "versions": [
+    {
+     "id": "NOR40166964",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "3381208c67f328089a631104c01bd4e5013dbbdd8697b23d272c60216a04af4f"
+    },
+    {
+     "id": "NOR40177861",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "28789a3063ea4c21d1cddf44072e64f0fa123ed26050852e67c7f636ce0ddf13"
+    }
+   ]
+  },
+  {
+   "apa": "§ 17",
+   "file": "par-0017.md",
+   "versions": [
+    {
+     "id": "NOR40166965",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "d3df654098b42fe04e583623977b850fc9e82c158c8b0716b2e288550a5be0ac"
+    }
+   ]
+  },
+  {
+   "apa": "§ 18",
+   "file": "par-0018.md",
+   "versions": [
+    {
+     "id": "NOR40166966",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "7b5dc9468f95901435a8b9d2fdd58254b572599748a15931cd2de2189b42e4c9"
+    }
+   ]
+  },
+  {
+   "apa": "§ 19",
+   "file": "par-0019.md",
+   "versions": [
+    {
+     "id": "NOR40166967",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a07bdfff1604b2f3b0b8dc6a1bcda45fb7387556f8ea03c7089b8657e3f6c8d7"
+    },
+    {
+     "id": "NOR40234657",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "a73c536fe809b36003eaaa38bb331d7d6f53fc3aa04f76b98b7c80a84c921d6b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 20",
+   "file": "par-0020.md",
+   "versions": [
+    {
+     "id": "NOR40166968",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "2812b77bf23c86afe8b1ffd510ee74033aa37b749d40fb30085e89be2af0219e"
+    },
+    {
+     "id": "NOR40234658",
+     "from": "2021-05-29",
+     "to": "2025-01-16",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "7946d753772ce3f1a53a42a9120bf0a629af777b034b4ea21cec434e7a1c2a3f"
+    },
+    {
+     "id": "NOR40263607",
+     "from": "2025-01-17",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "47cc9c2a285ef1643d3b31d8f4e5d2da63a6a6d0f4f52d0eb03ee3e8f7dd3335"
+    }
+   ]
+  },
+  {
+   "apa": "§ 21",
+   "file": "par-0021.md",
+   "versions": [
+    {
+     "id": "NOR40166969",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "4163c9a67c6c4284255ea13e5c406442e7aed3431dd33c5fef22745519025ed9"
+    }
+   ]
+  },
+  {
+   "apa": "§ 22",
+   "file": "par-0022.md",
+   "versions": [
+    {
+     "id": "NOR40166970",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "be5cac503c79d391d6f2b22695e0b55c72564f66fdf3b8a60e59deedab28361f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 23",
+   "file": "par-0023.md",
+   "versions": [
+    {
+     "id": "NOR40166971",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ed47ce2f7683c83ac801d4072b5c8608fc5c0b5fdd185bb94e576598c0406867"
+    },
+    {
+     "id": "NOR40234659",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "0bb057175e78759209a4c24311a1523912905bea14f4437b1f9fd86ed808f62f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 24",
+   "file": "par-0024.md",
+   "versions": [
+    {
+     "id": "NOR40166972",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "89d40a619ac80d768805d17710b8e733d3350ed89db0e0971cc4cefcc5421bbd"
+    }
+   ]
+  },
+  {
+   "apa": "§ 25",
+   "file": "par-0025.md",
+   "versions": [
+    {
+     "id": "NOR40166973",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "7d22ef93f0d846fc6482c2ff911d24ef35aa0dc9285213335268f74979c30bba"
+    },
+    {
+     "id": "NOR40234660",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "219d87adbe28caa3e249ab20cee6b1fab5cb757793780a26d5a28fa5b322ee21"
+    }
+   ]
+  },
+  {
+   "apa": "§ 26",
+   "file": "par-0026.md",
+   "versions": [
+    {
+     "id": "NOR40166974",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "e369fcb25fdc1f1c99658438cfc3a3b873c966f367dc3044e79016fa6972e838"
+    },
+    {
+     "id": "NOR40234661",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "58f63b140aac62acbcf5132c4c85bc87460ac5f623f27966be03789517a8bb37"
+    }
+   ]
+  },
+  {
+   "apa": "§ 27",
+   "file": "par-0027.md",
+   "versions": [
+    {
+     "id": "NOR40166975",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "9fe92ae3d2730cbaf2af6ed5b725910a8d48912f3f124cad51d643f23aec9829"
+    }
+   ]
+  },
+  {
+   "apa": "§ 28",
+   "file": "par-0028.md",
+   "versions": [
+    {
+     "id": "NOR40166976",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "26e97903d1d429c4552459e33532c1cb23809d5ce777ac7ec2ae0d2155eeb2d1"
+    },
+    {
+     "id": "NOR40234662",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "eee3714c5982a5d6fb40c41ca1f341ae89a6d7e5dff826fac128e7942bde8bb2"
+    }
+   ]
+  },
+  {
+   "apa": "§ 28a",
+   "file": "par-0028a.md",
+   "versions": [
+    {
+     "id": "NOR40234708",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "d07ee97e3479e126838bbb85df19af61396ae58dbc586cc0b429959965d7bd23"
+    }
+   ]
+  },
+  {
+   "apa": "§ 29",
+   "file": "par-0029.md",
+   "versions": [
+    {
+     "id": "NOR40166977",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ae2b59e890c713f3837c9948f8596c00a3ad9e6eb9a75844493e82e6d97fd88f"
+    },
+    {
+     "id": "NOR40234663",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "8abfc344fe340009782088a8ee9d9774a2135ba7ecd02f9411f9d2233f715386"
+    }
+   ]
+  },
+  {
+   "apa": "§ 30",
+   "file": "par-0030.md",
+   "versions": [
+    {
+     "id": "NOR40166978",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "f65fe9c2e8067490f9e039b232a0c0037a41358565a901658ef22fac7da2d24b"
+    },
+    {
+     "id": "NOR40234664",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "40c2ce52c321a7a6d883ec83211b5efe8844290c52c3693858551f6ab561eabc"
+    }
+   ]
+  },
+  {
+   "apa": "§ 31",
+   "file": "par-0031.md",
+   "versions": [
+    {
+     "id": "NOR40166979",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "984ec3a876df0e6aa6b0fcb0ef505a1c106e1c3eaaa96dcf46e80dad71de9918"
+    },
+    {
+     "id": "NOR40234665",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "2a753bbc606bc9e5a27c4ec92502455d117ea67dbd32ad9cf72957ad06d302a3"
+    }
+   ]
+  },
+  {
+   "apa": "§ 32",
+   "file": "par-0032.md",
+   "versions": [
+    {
+     "id": "NOR40166980",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "feffca9bbc473432ce3d87fda18af3ba8e3f2ff5c8412476e2b915c360830e07"
+    }
+   ]
+  },
+  {
+   "apa": "§ 33",
+   "file": "par-0033.md",
+   "versions": [
+    {
+     "id": "NOR40166981",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "100fa23e22b6bba768727b62446801d85b439dc7c57343a952095b8537927a96"
+    }
+   ]
+  },
+  {
+   "apa": "§ 34",
+   "file": "par-0034.md",
+   "versions": [
+    {
+     "id": "NOR40166982",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c86e3eab932a50a812ea554a4287f79b1ecc0b24de0e9683a7b36ae6a999d488"
+    }
+   ]
+  },
+  {
+   "apa": "§ 35",
+   "file": "par-0035.md",
+   "versions": [
+    {
+     "id": "NOR40166983",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "756c83cc2f6672070a383703075a0705b13b231a370db3c36b6d9d8a34a153ac"
+    }
+   ]
+  },
+  {
+   "apa": "§ 36",
+   "file": "par-0036.md",
+   "versions": [
+    {
+     "id": "NOR40166984",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a0d674ce67564f7f68c46b7d2e0ccb75a85ef19bb0cf7769552c8b34189c88cd"
+    }
+   ]
+  },
+  {
+   "apa": "§ 37",
+   "file": "par-0037.md",
+   "versions": [
+    {
+     "id": "NOR40166985",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "eaf5b7ee4650bae8194cc9432d82006c65169b5179c203f31d067eff3a41d457"
+    }
+   ]
+  },
+  {
+   "apa": "§ 38",
+   "file": "par-0038.md",
+   "versions": [
+    {
+     "id": "NOR40166986",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "87b6ba64019cfedef33a6141f8861046ac24a011a63a1bc15eac84adcb1d2044"
+    }
+   ]
+  },
+  {
+   "apa": "§ 39",
+   "file": "par-0039.md",
+   "versions": [
+    {
+     "id": "NOR40166987",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "112098df451c5994eef4dcf32a24f8720e6a0e18616aecc0bbeb66dfa851f908"
+    }
+   ]
+  },
+  {
+   "apa": "§ 40",
+   "file": "par-0040.md",
+   "versions": [
+    {
+     "id": "NOR40166988",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "5e690e6ed79f5eda084abfbdeb5ddf58bb22f655e67dcf96ceaedf8e45666ad3"
+    }
+   ]
+  },
+  {
+   "apa": "§ 41",
+   "file": "par-0041.md",
+   "versions": [
+    {
+     "id": "NOR40166989",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "4db1bbe5e61f5bbdca6f19fe3a50cf764b43a92981ab40ed5a70852d5c88e893"
+    }
+   ]
+  },
+  {
+   "apa": "§ 42",
+   "file": "par-0042.md",
+   "versions": [
+    {
+     "id": "NOR40166990",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "09ae728cedc4abb719b816f1f4a8c3b18837482d0a7a70eea4d9de02e7aad37c"
+    }
+   ]
+  },
+  {
+   "apa": "§ 43",
+   "file": "par-0043.md",
+   "versions": [
+    {
+     "id": "NOR40166991",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "6f448c707d7dbf7c96daa9c6dfde39ec6154dc2d992cad0a6394c7e30e469459"
+    }
+   ]
+  },
+  {
+   "apa": "§ 44",
+   "file": "par-0044.md",
+   "versions": [
+    {
+     "id": "NOR40166992",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a23d30559f85fe1c83a8731b15ef00c03332ef2632616c8547e1d0f5098eda3f"
+    },
+    {
+     "id": "NOR40177862",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "36e8aa87f87cbef807f479fccbc18088c2b290edaf05d9a7b872f767657937fa"
+    }
+   ]
+  },
+  {
+   "apa": "§ 45",
+   "file": "par-0045.md",
+   "versions": [
+    {
+     "id": "NOR40166993",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "7fe98748e7a15857ab87ba8d885a89569bbb3060cc189f530a8e54e60ed064e4"
+    }
+   ]
+  },
+  {
+   "apa": "§ 46",
+   "file": "par-0046.md",
+   "versions": [
+    {
+     "id": "NOR40166994",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "f8db79415daa18fffe6a3f5692bb7d6a5e776101d4f8e41fe90b1f5b4760b519"
+    },
+    {
+     "id": "NOR40177863",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "9b69b75d8e84730b646f60591bd87d6cd0b589e14cdbfd9d64f96ac86bc1b0ad"
+    }
+   ]
+  },
+  {
+   "apa": "§ 47",
+   "file": "par-0047.md",
+   "versions": [
+    {
+     "id": "NOR40166995",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "9da3d3a6118f3e7ade07c78ffcbbdc8f4f4d3e9b353e4c56dae5de74c45aecb7"
+    },
+    {
+     "id": "NOR40177864",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "a1613b91fd1a6d48f20b4bb1083f1916e585ea60a3a0d937c91c9a67ae2347a1"
+    }
+   ]
+  },
+  {
+   "apa": "§ 47a",
+   "file": "par-0047a.md",
+   "versions": [
+    {
+     "id": "NOR40234709",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "a51d2d162ababe6e4db0dcc8daa8584a7e12f042181ce6d156e37f60d0d897ea"
+    }
+   ]
+  },
+  {
+   "apa": "§ 48",
+   "file": "par-0048.md",
+   "versions": [
+    {
+     "id": "NOR40166996",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "2ad8c6c882f2410509742bb78d92cbdaae9c8ee8da913a18c4a8bbaa8fe06c0c"
+    }
+   ]
+  },
+  {
+   "apa": "§ 49",
+   "file": "par-0049.md",
+   "versions": [
+    {
+     "id": "NOR40166997",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "d7837af312e505ee2992b5118d5388267641d61f762c7bbc827eb8abac497262"
+    },
+    {
+     "id": "NOR40234666",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "2a35ae615e939ddd706d58acdd548399f43564c44166cb6f1442ec561c692cb7"
+    }
+   ]
+  },
+  {
+   "apa": "§ 50",
+   "file": "par-0050.md",
+   "versions": [
+    {
+     "id": "NOR40166998",
+     "from": "2015-01-01",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "79f8045faf555f6f03b5ddfd212bf7173f7c210f6cf6a693e33a215210c8e5b3"
+    },
+    {
+     "id": "NOR40250084",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "951205fb7b676191c5808aef278db01102a7f4de26dbc80b4b2630a107ddabf1"
+    }
+   ]
+  },
+  {
+   "apa": "§ 51",
+   "file": "par-0051.md",
+   "versions": [
+    {
+     "id": "NOR40166999",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "2bf9b0491c686aa1b2f1fb764b56c4d632d4806f2d9606d1d6354393276df000"
+    },
+    {
+     "id": "NOR40195710",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "14e5c696b08543b683b53e617f2df29e02746281d64319381ae04c1f1b0ac10b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 52",
+   "file": "par-0052.md",
+   "versions": [
+    {
+     "id": "NOR40167000",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "fde28b378217edf2ffcec9793fe2116e060b882b7378ae3f1109d06a7a3888e9"
+    },
+    {
+     "id": "NOR40234667",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "acda09214e7ada3a675d7fe7bcc5c227f26922f0af8f40552e77c5500d54e3d6"
+    }
+   ]
+  },
+  {
+   "apa": "§ 53",
+   "file": "par-0053.md",
+   "versions": [
+    {
+     "id": "NOR40167001",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c7e89be3d7890b7d849bb677efca6f9d9de5e20ef27cffc6c7692fef3093eb4b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 54",
+   "file": "par-0054.md",
+   "versions": [
+    {
+     "id": "NOR40167002",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "4e41dbe31e4a40a459eee16b15f4c6f4d331ef29db87f38f743ce1e97f064b84"
+    },
+    {
+     "id": "NOR40234668",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "6123063b2e1e4e373a0ae8a366d28504555c307486bbd04f8ab9f90944c0d8c8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 55",
+   "file": "par-0055.md",
+   "versions": [
+    {
+     "id": "NOR40167003",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "fbcb764b1dc18db101c63d4818d6aedfca020dfc238da349befd43a900b796c4"
+    },
+    {
+     "id": "NOR40234669",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "5aa9ef447e1babb75602e10a2dda821dbf99af3067945fe06bb0947e167eaf85"
+    }
+   ]
+  },
+  {
+   "apa": "§ 56",
+   "file": "par-0056.md",
+   "versions": [
+    {
+     "id": "NOR40167004",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "2610aed8621095a995527c3ac336b95575a66524df2316c160f8c8d8903fe8e8"
+    },
+    {
+     "id": "NOR40234670",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "ce9e502efa5c66bbe4eae98f00915b48759a1a4d8df03bc0a841636eb6215eb8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 57",
+   "file": "par-0057.md",
+   "versions": [
+    {
+     "id": "NOR40167005",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "855df64004921c2e54e02bea5e14086c9e399b6521186f4fe113f966c6cc8214"
+    },
+    {
+     "id": "NOR40234671",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "e403e8850be594e2c5aef39903aa0b58295e805f17f028b743f64acf6c05dd01"
+    }
+   ]
+  },
+  {
+   "apa": "§ 58",
+   "file": "par-0058.md",
+   "versions": [
+    {
+     "id": "NOR40167006",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "b2ed8d29d3845d2d6c05ec422985be1abccc51ea8c8bd05c2745bf9c608327ad"
+    },
+    {
+     "id": "NOR40177865",
+     "from": "2015-12-29",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "c5b77e645eee352a5987eb94cfcef4cb6eddf150da5487fa1b0189bd6fad1555"
+    },
+    {
+     "id": "NOR40195711",
+     "from": "2018-01-03",
+     "to": "2018-06-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "65898a1c8b433d80abd24759efc08bfc322c8c80045ee73a903a76ebf17c64fd"
+    },
+    {
+     "id": "NOR40203213",
+     "from": "2018-06-15",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "87da67ab10a732bc9991cf171f749bd636daaaea32207981143678ed04e0eb52"
+    },
+    {
+     "id": "NOR40234672",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "1cac56023fe4fe30af22ee90173a63d78f177a75f09389e9225a26461e0d7842"
+    }
+   ]
+  },
+  {
+   "apa": "§ 59",
+   "file": "par-0059.md",
+   "versions": [
+    {
+     "id": "NOR40167007",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "1cc7cf897de757d0d6827b058df6a0136a40bab798487224e617be8b037784bc"
+    },
+    {
+     "id": "NOR40177866",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "1d9ca4b1edfbddc708aebddf2afe7c61f8ad984da15f9a95d1818c438fce04e1"
+    }
+   ]
+  },
+  {
+   "apa": "§ 60",
+   "file": "par-0060.md",
+   "versions": [
+    {
+     "id": "NOR40167008",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "da5bbedc74f4e607f4df9f3499ecfb6d82878f273e5cacb9c623df2bcd86c3b5"
+    },
+    {
+     "id": "NOR40177867",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "f47cda5b6c1765725b410ed21d8772d8f7f7cfbc73ec157a4e8df798b99a611a"
+    }
+   ]
+  },
+  {
+   "apa": "§ 61",
+   "file": "par-0061.md",
+   "versions": [
+    {
+     "id": "NOR40167009",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "12fa4b7977fb4381b7385104cc180d6c795467cce45fbf59b6b699b5b962d62b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 62",
+   "file": "par-0062.md",
+   "versions": [
+    {
+     "id": "NOR40167010",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "21a8f981013d3598b835348f87fd2d764e6e3e62173d3d6a2b852f28da808a62"
+    }
+   ]
+  },
+  {
+   "apa": "§ 63",
+   "file": "par-0063.md",
+   "versions": [
+    {
+     "id": "NOR40167011",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "1c9ff2afb574eb2d0db19c6187dd14bc7395be86c82d1f02374fdf411a92ace2"
+    },
+    {
+     "id": "NOR40234673",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "f3f5a16f46146b8c35e570e565bf858a56efb24ccf34055ed4f48ae05cc5ad26"
+    }
+   ]
+  },
+  {
+   "apa": "§ 64",
+   "file": "par-0064.md",
+   "versions": [
+    {
+     "id": "NOR40167012",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "6b142553e8bb68019dea5fc055421462b44a4325d5cb95c4843b2cf8b82adf2c"
+    },
+    {
+     "id": "NOR40234674",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "19775ab7128fd027ed4a540ac3576c02e1f1f6b0cdf99006328aaf5c0a6ec477"
+    }
+   ]
+  },
+  {
+   "apa": "§ 65",
+   "file": "par-0065.md",
+   "versions": [
+    {
+     "id": "NOR40167013",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "6d41e70118b976a2d34fba6816e3b443432e8f779080ffc416eb94c120ccc1a0"
+    },
+    {
+     "id": "NOR40234675",
+     "from": "2021-05-29",
+     "to": "2022-08-11",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "de75e19b2d2f65ab79e9707832adca89ea3e59a2efb15e31bfd2d72f556ac3dc"
+    },
+    {
+     "id": "NOR40243234",
+     "from": "2022-08-12",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 57/2022",
+     "sha256": "722fb932a4b63c7bb0e87ed00ba7c8d0a1894f2e81c91d0b8ca797d60a33a930"
+    }
+   ]
+  },
+  {
+   "apa": "§ 66",
+   "file": "par-0066.md",
+   "versions": [
+    {
+     "id": "NOR40167014",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "0ef22f7e23aa6b06a31c0ae59bfebd4f0fedc78bce93b06340c506c0825eb5bd"
+    },
+    {
+     "id": "NOR40234676",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "c55377a8ff43b0a57a031ca04a42265e28ba8ef22bcb9bb6e47c1c4ed53d2e86"
+    }
+   ]
+  },
+  {
+   "apa": "§ 66a",
+   "file": "par-0066a.md",
+   "versions": [
+    {
+     "id": "NOR40234710",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "71ece13618cae38e8350645468dca6bda669ed77b2f00080a289e1c6e7663453"
+    }
+   ]
+  },
+  {
+   "apa": "§ 67",
+   "file": "par-0067.md",
+   "versions": [
+    {
+     "id": "NOR40167015",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "02bd76b723cea1f86a883e43ab5cbf36d655c3516632f936dace00620bf633ac"
+    }
+   ]
+  },
+  {
+   "apa": "§ 67a",
+   "file": "par-0067a.md",
+   "versions": [
+    {
+     "id": "NOR40177893",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "504bbe3d4955a77a096611197b409867cea2a315b63ddc3f32bf6094a76cf160"
+    }
+   ]
+  },
+  {
+   "apa": "§ 68",
+   "file": "par-0068.md",
+   "versions": [
+    {
+     "id": "NOR40167016",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "32c3628feffde9f0602c3a9c9f70e51f9a92f3d6f8ff8460cc80d3f1d1a24dba"
+    }
+   ]
+  },
+  {
+   "apa": "§ 69",
+   "file": "par-0069.md",
+   "versions": [
+    {
+     "id": "NOR40167017",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "f63f1e7aeac7798e1b1b8850f3a04f298cfb25c4dcdd3650545978354da6e6e7"
+    }
+   ]
+  },
+  {
+   "apa": "§ 70",
+   "file": "par-0070.md",
+   "versions": [
+    {
+     "id": "NOR40167018",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "dfb2cad4f1ac12df55789fe38924906fa18072de59dba235f8fa2ce5550d0802"
+    },
+    {
+     "id": "NOR40234677",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "7ea0cb4e3266d74098ae0f37982ddfa190dee1df725841e22792d842980d3def"
+    }
+   ]
+  },
+  {
+   "apa": "§ 71",
+   "file": "par-0071.md",
+   "versions": [
+    {
+     "id": "NOR40167019",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "b58db8f06b0bf3f47aa8793e7495cb525391d9f91e684deea3a88021d1ae1845"
+    },
+    {
+     "id": "NOR40234678",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "133b0d6d5ae01f933193d9f5a27422b32350afe97fda5c992664bcec1cca6fa3"
+    }
+   ]
+  },
+  {
+   "apa": "§ 72",
+   "file": "par-0072.md",
+   "versions": [
+    {
+     "id": "NOR40167020",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a9ead6499f09df19b00ca1557ee4b65c769502824336dd9c786f31065499a40b"
+    },
+    {
+     "id": "NOR40234679",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "f1857161c1d3868f91409b0824c14fd9ec119ff6347b3ce94064cbb817bcbff3"
+    }
+   ]
+  },
+  {
+   "apa": "§ 73",
+   "file": "par-0073.md",
+   "versions": [
+    {
+     "id": "NOR40167021",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "2af767574c380a1baa5db002581986c0bf885d8710f358231c0b1c2b8b68a6b5"
+    },
+    {
+     "id": "NOR40234680",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "6dce9c108c9bff28c4770514b4a52c55b343e396b89cd5c89333bff674b16f6b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 74",
+   "file": "par-0074.md",
+   "versions": [
+    {
+     "id": "NOR40167022",
+     "from": "2015-01-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "bd2fc651de026276c984605fab2c296a527b6947944066067a411182acff5fc3"
+    },
+    {
+     "id": "NOR40175670",
+     "from": "2015-07-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "6085cdf62280d0abaa2c2d77286ff754a5b18d8cf3a133897236142fc7519fcd"
+    },
+    {
+     "id": "NOR40234681",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "5cf425fc48c35e2557242a133c0edc0c6421e99ec15a891b6a060e60e5f02450"
+    }
+   ]
+  },
+  {
+   "apa": "§ 75",
+   "file": "par-0075.md",
+   "versions": [
+    {
+     "id": "NOR40167023",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "868e63f4658cdd850b9b17283ffe65b394464f94d82ad33778538dd07d72b7a7"
+    },
+    {
+     "id": "NOR40195712",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "59fbd74c85887674469d19754e6a20ec06df6b7762edc5e72e39c9a092dd1a0d"
+    }
+   ]
+  },
+  {
+   "apa": "§ 76",
+   "file": "par-0076.md",
+   "versions": [
+    {
+     "id": "NOR40167024",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ae77e2abc62024e4cccc8ab540ca42fb4b37f27d536b423412a12af8991e8125"
+    }
+   ]
+  },
+  {
+   "apa": "§ 77",
+   "file": "par-0077.md",
+   "versions": [
+    {
+     "id": "NOR40167025",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "b2eccde55914d80a4927c25fb1398823e7138bddc34dac3bae2ffa53e1a78f05"
+    }
+   ]
+  },
+  {
+   "apa": "§ 78",
+   "file": "par-0078.md",
+   "versions": [
+    {
+     "id": "NOR40167026",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "52d7127f76e4e33bcd59ea7f97e020690f74de36ae6969fc18395680355029f7"
+    },
+    {
+     "id": "NOR40234682",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "7bc134918821885077b976e87d8c6ed4402bc71a3cc6051e9d9f135854ce3cdc"
+    }
+   ]
+  },
+  {
+   "apa": "§ 79",
+   "file": "par-0079.md",
+   "versions": [
+    {
+     "id": "NOR40167027",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "640a69d6f8ac9de07be4a94fae081a646e2aeea19dd45de65274ff4eae5a7922"
+    },
+    {
+     "id": "NOR40234683",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "9c6924aa64fe345d2a017399b7eb45fd45e73429059197f37983e36a442b0056"
+    }
+   ]
+  },
+  {
+   "apa": "§ 80",
+   "file": "par-0080.md",
+   "versions": [
+    {
+     "id": "NOR40167028",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "bc9cacf4ef4bc2f6edd14187a7b570c5e72cb8058d493261decc85266a381827"
+    },
+    {
+     "id": "NOR40177868",
+     "from": "2015-12-29",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "97d20ca5309aafafcb0146b91bb09c81fedbced4a58ac7bccf0e1d8a61e98c5a"
+    },
+    {
+     "id": "NOR40195713",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "ecc8a3f83fc8a6f5826ad40b320029ceac1c186bbef24754dc1b6f89db6146ee"
+    }
+   ]
+  },
+  {
+   "apa": "§ 81",
+   "file": "par-0081.md",
+   "versions": [
+    {
+     "id": "NOR40167029",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ad4e669e085bfd45ecb3128a3544f435409643bd85843b9595ef7f60e0aa6c65"
+    },
+    {
+     "id": "NOR40195714",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "4a97e7d383d78f7e49cfd963c4711141c8f63bfc0f8602a3f6ed9407757e61b0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 82",
+   "file": "par-0082.md",
+   "versions": [
+    {
+     "id": "NOR40167030",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "295a5f5348059b268dad58e1e726f83df140d2854e569c6bb966d795678d71af"
+    }
+   ]
+  },
+  {
+   "apa": "§ 83",
+   "file": "par-0083.md",
+   "versions": [
+    {
+     "id": "NOR40167031",
+     "from": "2015-01-01",
+     "to": "2015-11-06",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c8264a0cd6ec7282491caa00d7564f7b4ce0ea994a674a3bd97542be480e2cb1"
+    },
+    {
+     "id": "NOR40175671",
+     "from": "2015-11-07",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "def091ca0f722fa251ee07e117f25de231edf358ab19dbc5df70823143347bcd"
+    },
+    {
+     "id": "NOR40234684",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "3b3ad1cafcae0add80f6a8cc0e61360af68e974cd24cd4fece0b45ae112805d4"
+    }
+   ]
+  },
+  {
+   "apa": "§ 84",
+   "file": "par-0084.md",
+   "versions": [
+    {
+     "id": "NOR40167032",
+     "from": "2015-01-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "45cd8ead2cebe112f2018954824742b6083fd78fb561cd01afe2ab4e80e614f2"
+    },
+    {
+     "id": "NOR40175672",
+     "from": "2015-07-01",
+     "to": "2016-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "fbafc503f2c1053357314f2e67ac9cd7c7e49c5ffd116218391e81437f1cd69f"
+    },
+    {
+     "id": "NOR40190077",
+     "from": "2017-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 118/2016",
+     "sha256": "e656d7b0d20184ec9ab6e34113e483541277428f7f2e35a2f1af5fc647fecd3f"
+    },
+    {
+     "id": "NOR40195715",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "e22f72dea5152bc24442a15cd7fe0b99368b9be0a05418aa28c67dbe93565998"
+    }
+   ]
+  },
+  {
+   "apa": "§ 85",
+   "file": "par-0085.md",
+   "versions": [
+    {
+     "id": "NOR40167033",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "1743b41305193434b70e789f889094d51f866e4c0d21e6720e058e4aa8c12112"
+    }
+   ]
+  },
+  {
+   "apa": "§ 86",
+   "file": "par-0086.md",
+   "versions": [
+    {
+     "id": "NOR40167034",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "77914eca840fe8cba2b800487b6c05eb1adf5b1f767378d676358b9da0f16503"
+    },
+    {
+     "id": "NOR40234685",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "f7bf67c212b39ad0c0fcac6f071e961173159f4430da56827b79ac61f7b9633e"
+    }
+   ]
+  },
+  {
+   "apa": "§ 86a",
+   "file": "par-0086a.md",
+   "versions": [
+    {
+     "id": "NOR40234711",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "b6f0f5ff6578627836ca920327769181c52700a89837a765cd029a602ec78082"
+    }
+   ]
+  },
+  {
+   "apa": "§ 87",
+   "file": "par-0087.md",
+   "versions": [
+    {
+     "id": "NOR40167035",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "54f6e070acfff3180a9e480170051268000b939e02df94a2a0ddc43fd57d8b18"
+    },
+    {
+     "id": "NOR40234686",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "711de941293a757b3801555b758a114ddbc57cb1b7c0508e8979dfeb4b35b37c"
+    }
+   ]
+  },
+  {
+   "apa": "§ 88",
+   "file": "par-0088.md",
+   "versions": [
+    {
+     "id": "NOR40167036",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "10a2d725aa97131a3b452be6c23c606e66668d256f59d95f67e627e3434afb26"
+    },
+    {
+     "id": "NOR40177869",
+     "from": "2015-12-29",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "4ce6f86a15ecc84a6afffb25d839b431cf752c26d256fb8271ff9b1080c6368e"
+    },
+    {
+     "id": "NOR40195716",
+     "from": "2018-01-03",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "74696eec0c217214645467a9d7b0d06304d59fdbe7b819c5a5a8280e6b0fdf39"
+    },
+    {
+     "id": "NOR40234687",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "fc618fbe6786351b205c84c21f230d4bc13bf09a0093088913662fa5ca83aea5"
+    }
+   ]
+  },
+  {
+   "apa": "§ 89",
+   "file": "par-0089.md",
+   "versions": [
+    {
+     "id": "NOR40167037",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "19667c2700a390c8e278ffad5a567fa7b2fbbb10a71c30ce8a708fd767fa009f"
+    },
+    {
+     "id": "NOR40195717",
+     "from": "2018-01-03",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "e886d960bfd49e9ce192c4565601973b703449c1eea7d44a919224ab0e53aba0"
+    },
+    {
+     "id": "NOR40234688",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "b7a7886ad544ac10e22995c8a75b23732b0cfe3bd52933fe093936ba88b2f06f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 90",
+   "file": "par-0090.md",
+   "versions": [
+    {
+     "id": "NOR40167038",
+     "from": "2015-01-01",
+     "to": "2018-06-29",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c31da87b91e3fdd0df1e784888731cab884fc29c06ce5e5a024592af265ba8d1"
+    },
+    {
+     "id": "NOR40203214",
+     "from": "2018-06-30",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "8de32da942c34205e79b3429683dd1a2819828a6d65b0733c7c9b2fe56b1241c"
+    },
+    {
+     "id": "NOR40234689",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "8e83799db8de01b1997f1c6efa59b9f93269615906015b5618c436b65f4f2de1"
+    }
+   ]
+  },
+  {
+   "apa": "§ 91",
+   "file": "par-0091.md",
+   "versions": [
+    {
+     "id": "NOR40167039",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c85fbc8a9883d8544f3d296d2bd8f056c9a74b7b785a8ecc61e377f587ceff18"
+    },
+    {
+     "id": "NOR40177870",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "f2dd1598f4e317e5548a5b4e1452c90409cbfce9485407171fc0f4b965d2db99"
+    }
+   ]
+  },
+  {
+   "apa": "§ 92",
+   "file": "par-0092.md",
+   "versions": [
+    {
+     "id": "NOR40167040",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "8ed94375b2ff2c8225f7a418679aecb92182cd404d8bc1ed81993e5c03261746"
+    }
+   ]
+  },
+  {
+   "apa": "§ 93",
+   "file": "par-0093.md",
+   "versions": [
+    {
+     "id": "NOR40167041",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "fe5d696a37139b5ad0c7e70f35bc436a937a667d5cab9d07864bf4150053d2e2"
+    },
+    {
+     "id": "NOR40177871",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "ec1231131ee6e85f822d164fb39f7c15cb442d61dc68a8b7814a4cea8024c606"
+    }
+   ]
+  },
+  {
+   "apa": "§ 94",
+   "file": "par-0094.md",
+   "versions": [
+    {
+     "id": "NOR40167042",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "4418d6188bc9f7088982868b63cc773c0cf3137dd4e803e6bc6939a736b0bc84"
+    }
+   ]
+  },
+  {
+   "apa": "§ 95",
+   "file": "par-0095.md",
+   "versions": [
+    {
+     "id": "NOR40167043",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "14f2bcda40dbf7803e172b62d2dd627268ddb23787fc1274c09c4815a8b33be2"
+    },
+    {
+     "id": "NOR40177872",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "becc67cd231253de6962ad75b376a059c494138bedfb641bcd359eea54b0d96d"
+    }
+   ]
+  },
+  {
+   "apa": "§ 96",
+   "file": "par-0096.md",
+   "versions": [
+    {
+     "id": "NOR40167044",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "1e135dcf2cbae153198e31ff74248d75961e5e18a55f40f2874cda1df5cbf105"
+    },
+    {
+     "id": "NOR40195718",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "e5705aa9e6302797c2f8c8882cd76ca66960a656736936c5eb8b60774f128ef0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 97",
+   "file": "par-0097.md",
+   "versions": [
+    {
+     "id": "NOR40167045",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "342da7eed32f789f6d8df6af28c750f916adcc23e4960f227c730b426d9f4b97"
+    },
+    {
+     "id": "NOR40195719",
+     "from": "2018-01-03",
+     "to": "2019-07-20",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "1948cf7c2221ec00d18191289fef144e404c6998dab2157bc4d362681c3d44f8"
+    },
+    {
+     "id": "NOR40216201",
+     "from": "2019-07-21",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 62/2019",
+     "sha256": "6f1f68e3d203fba88658839ad3614736cba408d29bf5ff369e9c2ba44a28a9bf"
+    }
+   ]
+  },
+  {
+   "apa": "§ 97a",
+   "file": "par-0097a.md",
+   "versions": [
+    {
+     "id": "NOR40177894",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "3125789746da7b1fe50c58c8c634f55665233fd0360157e067fc3d53c0152969"
+    }
+   ]
+  },
+  {
+   "apa": "§ 98",
+   "file": "par-0098.md",
+   "versions": [
+    {
+     "id": "NOR40167046",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "7d6173a58d98499aaa246b75c4d15ccf5c4f01d685ab9daa71ab37f6d4a311b1"
+    },
+    {
+     "id": "NOR40234690",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "2f723a16634253d3078811d9ffa900e4d065d5906e2142cba30b2ef5aae4905f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 99",
+   "file": "par-0099.md",
+   "versions": [
+    {
+     "id": "NOR40167047",
+     "from": "2015-01-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "cdacb722247784c3d6de9929a725a7191461d75f79a608dbfa8e70ffcc35bc3e"
+    },
+    {
+     "id": "NOR40175673",
+     "from": "2015-07-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "d37ca2bc153efd844408a5fb6d7fe8ad5925c1d97d621db8e137b0979b6318bf"
+    }
+   ]
+  },
+  {
+   "apa": "§ 100",
+   "file": "par-0100.md",
+   "versions": [
+    {
+     "id": "NOR40167048",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "d24428ec5172b7471b55aed97eff69cd7d7966c5ad3eb4f6e21fb84c7f03a525"
+    },
+    {
+     "id": "NOR40234691",
+     "from": "2021-05-29",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "fac0f03d94a060a210c6ac7ed4be20fc006d38c3afcb416775b936b8b2e74b4a"
+    },
+    {
+     "id": "NOR40250085",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "da18b2843c1d8cc3cf037e80573acb8b82a11f075174fa20ff21cfa6ab2a2d23"
+    }
+   ]
+  },
+  {
+   "apa": "§ 101",
+   "file": "par-0101.md",
+   "versions": [
+    {
+     "id": "NOR40167049",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "754a2c4827dd53f20bd0793cda4f250228c2e0dc69e10439a1ca8b8c9c41b41f"
+    },
+    {
+     "id": "NOR40234692",
+     "from": "2021-05-29",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "e489a00e861366fa653dfb615816d509e121298d21c64b92ca7e733448debfa0"
+    },
+    {
+     "id": "NOR40239165",
+     "from": "2021-12-11",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 199/2021",
+     "sha256": "b6abb200384f9a9f66785e734074fa8304afc61e246f0cfc3355f36503b18d0c"
+    }
+   ]
+  },
+  {
+   "apa": "§ 102",
+   "file": "par-0102.md",
+   "versions": [
+    {
+     "id": "NOR40167050",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "bd2d39487cb4e2387438d73d46b02ecff7820a63c956703cf6e1a59e423168a9"
+    },
+    {
+     "id": "NOR40234693",
+     "from": "2021-05-29",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "0b555e79dd655e9071b914b57d2b3d4e3375002256930e52d6dc3dcae938db89"
+    },
+    {
+     "id": "NOR40270428",
+     "from": "2025-07-24",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "5a7c1296705d3039f8e8eebf1fd710dae4210354b6133bc42474f1f24b35cf13"
+    }
+   ]
+  },
+  {
+   "apa": "§ 103",
+   "file": "par-0103.md",
+   "versions": [
+    {
+     "id": "NOR40167051",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "3e1ff1713b17b2dd559c5d8497270d0359d1328361517a37ad8e20727d20f62b"
+    },
+    {
+     "id": "NOR40234694",
+     "from": "2021-05-29",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "316030c926cf39b04f7687145314bee9f853dbcf244bb9775ffdb81981d620be"
+    },
+    {
+     "id": "NOR40270429",
+     "from": "2025-07-24",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "71c7d31a6c904ed733caec8ed3260dc9995be836980055431c0e825c52c02cbd"
+    }
+   ]
+  },
+  {
+   "apa": "§ 104",
+   "file": "par-0104.md",
+   "versions": [
+    {
+     "id": "NOR40167052",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "6ec8587d809f21f4e619962c169990f3bcabb762c8fd4a9be1e825ab2a933dc9"
+    },
+    {
+     "id": "NOR40234695",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "4268b9a69d89be18d4562699cd148e4e66e100c446357132b34a1629df341309"
+    }
+   ]
+  },
+  {
+   "apa": "§ 105",
+   "file": "par-0105.md",
+   "versions": [
+    {
+     "id": "NOR40167053",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "42d3872bdc86a43142ca921cf1dcd986e730aed66182ee214e3cae9b1cfc5e91"
+    },
+    {
+     "id": "NOR40177873",
+     "from": "2015-12-29",
+     "to": "2016-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "e96c389853f36d9a0a0ccd0e0afc29466b95259b442525ff31137efd649784bd"
+    },
+    {
+     "id": "NOR40190078",
+     "from": "2017-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 118/2016",
+     "sha256": "42526eae0380e4d5a8a49861fc7e49b800c19cee75ebc088d7ebd093cc037341"
+    },
+    {
+     "id": "NOR40234696",
+     "from": "2021-05-29",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "38a67c38f84542b8e6a7d37276913d5ad85c64b1058367bafc1550bf3e7c0a9a"
+    },
+    {
+     "id": "NOR40270430",
+     "from": "2025-07-24",
+     "to": "2026-02-18",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "b42bfccb899d1aa7ec67bb8e707543979e75fe1ea2cf27cde034cee9db5fab2f"
+    },
+    {
+     "id": "NOR40275801",
+     "from": "2026-02-19",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 5/2026",
+     "sha256": "05386f29ee60b00156b8a93d63d11042844ec7d275455612db4d27792a3fc148"
+    }
+   ]
+  },
+  {
+   "apa": "§ 105a",
+   "file": "par-0105a.md",
+   "versions": [
+    {
+     "id": "NOR40234712",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "13baf5e20279c9a69140916172a151d585718d8345ee1678966d32e11dfaa443"
+    }
+   ]
+  },
+  {
+   "apa": "§ 105b",
+   "file": "par-0105b.md",
+   "versions": [
+    {
+     "id": "NOR40234713",
+     "from": "2021-05-29",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "de4af7796142de8b13cb19964514b9af12c052d1ab7acbcf5269d0394187b898"
+    },
+    {
+     "id": "NOR40270431",
+     "from": "2025-07-24",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "5907e7fb5edc1ae82dc65efa4c70538dc9afbfe6d266611ae98f085e1d9afc9d"
+    }
+   ]
+  },
+  {
+   "apa": "§ 105c",
+   "file": "par-0105c.md",
+   "versions": [
+    {
+     "id": "NOR40234714",
+     "from": "2021-05-29",
+     "to": "2023-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "16d35c605fab73e0d7e20c59146b1c9a48c48a6a8cd1cc960a4fec75a32912a3"
+    },
+    {
+     "id": "NOR40234716",
+     "from": "2024-01-01",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "f4f3b36280b0af221901c0db3875c59feb80d6e304f230be3b2e54b578d8a87c"
+    },
+    {
+     "id": "NOR40270432",
+     "from": "2025-07-24",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "7a7ae542167fd60647d6499f6c4cb745219655e7d05a7935a1b091965beef843"
+    }
+   ]
+  },
+  {
+   "apa": "§ 105d",
+   "file": "par-0105d.md",
+   "versions": [
+    {
+     "id": "NOR40234715",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "207a27b020d6a28a47a823240e7e30a48a720a603a8f3b5fa70ad6d9f7884af9"
+    }
+   ]
+  },
+  {
+   "apa": "§ 106",
+   "file": "par-0106.md",
+   "versions": [
+    {
+     "id": "NOR40167054",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ed20cc37485c5b0f9018674ebb93c3a015e4f3422a888c24ad8f8422eeed9d69"
+    }
+   ]
+  },
+  {
+   "apa": "§ 107",
+   "file": "par-0107.md",
+   "versions": [
+    {
+     "id": "NOR40167055",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a29f552d4017146eb2d8a084561078def0e092bea962d9b08af2cd7bd5f49569"
+    }
+   ]
+  },
+  {
+   "apa": "§ 108",
+   "file": "par-0108.md",
+   "versions": [
+    {
+     "id": "NOR40167056",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "b8cd81a7d185e5b563936f0d56e4bc723f334ce01df907891c551010d559e6e4"
+    }
+   ]
+  },
+  {
+   "apa": "§ 109",
+   "file": "par-0109.md",
+   "versions": [
+    {
+     "id": "NOR40167057",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "cd805ae0bdf03536a83c6bf7a87d4adbf4cdf1676b46d333f4375c0a73890228"
+    }
+   ]
+  },
+  {
+   "apa": "§ 110",
+   "file": "par-0110.md",
+   "versions": [
+    {
+     "id": "NOR40167058",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "3d716405e6ada9f9b36216f8134f8079b79480782a07dc6794d5639fe01ba7d0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 111",
+   "file": "par-0111.md",
+   "versions": [
+    {
+     "id": "NOR40167059",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ac02fba536709502baf1159d3381c6e2465f7f12abe12b529a782cf738bef9c3"
+    },
+    {
+     "id": "NOR40177874",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "d72c9e627062716221eb56249b269c951adddcbfc9e3129ba1bb7687017a6d2f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 112",
+   "file": "par-0112.md",
+   "versions": [
+    {
+     "id": "NOR40167060",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "0955b99c69f6ff3edb522d741972cf36c2a968553c92b867ebc9274f0997cae1"
+    },
+    {
+     "id": "NOR40177875",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "9569912088461aa8071c9ae914b15740bdb76ecdffa186a5b7bb52cbc227a864"
+    }
+   ]
+  },
+  {
+   "apa": "§ 113",
+   "file": "par-0113.md",
+   "versions": [
+    {
+     "id": "NOR40167061",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "7b94c16741c16fae22789e57bda0c668f9adbd15f712d6466dc47b86072201b4"
+    },
+    {
+     "id": "NOR40177876",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "2a854a9bd934ea3e800caaeb3acb5492a91d1dd892de489974eeb7d2c6c85fc0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 113a",
+   "file": "par-0113a.md",
+   "versions": [
+    {
+     "id": "NOR40177895",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "36e7db9a0005d428be5456f1df5a7ae12d5064c9869f33c85d0eaecac91024e5"
+    }
+   ]
+  },
+  {
+   "apa": "§ 114",
+   "file": "par-0114.md",
+   "versions": [
+    {
+     "id": "NOR40167062",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "6e3f227c61a88389dc812372feb122009c1f4b7a2411175abe5ad5dcbbc3acfb"
+    },
+    {
+     "id": "NOR40178130",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "73a48ba582702c55173133f107719918dc50c19fff493ccc961858349d141ec4"
+    }
+   ]
+  },
+  {
+   "apa": "§ 115",
+   "file": "par-0115.md",
+   "versions": [
+    {
+     "id": "NOR40167063",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "67638d13f6e7c4d90f23fd765c8a0ffb4c5c9419eac6269463a00545334d264b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 116",
+   "file": "par-0116.md",
+   "versions": [
+    {
+     "id": "NOR40167064",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "65fbebc9b3c88dca60370525c8b08cc67fcf449c5f97aa4a90437b1e04c62779"
+    },
+    {
+     "id": "NOR40177877",
+     "from": "2015-12-29",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "f4779a9540b7ba46464aaac774ee6a30e2efe8ca022f6aa04545a8f8f1de8949"
+    },
+    {
+     "id": "NOR40195720",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "4396a57d16f74856baac4bf83f931abf0a2924ec57712c262113f5ced383d9b5"
+    }
+   ]
+  },
+  {
+   "apa": "§ 116a",
+   "file": "par-0116a.md",
+   "versions": [
+    {
+     "id": "NOR40177896",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "ce0b85911656393cd6b3baf0486f19e117909fba16a1d5b04a3c4bdf389f4377"
+    }
+   ]
+  },
+  {
+   "apa": "§ 117",
+   "file": "par-0117.md",
+   "versions": [
+    {
+     "id": "NOR40167065",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c8220b61b095c42f1036e94f325cf34ce5cf288467e9f61b992b7f47ce416c78"
+    }
+   ]
+  },
+  {
+   "apa": "§ 118",
+   "file": "par-0118.md",
+   "versions": [
+    {
+     "id": "NOR40167066",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "7614adf298bede6a18f01f742b65eb93c8a35b440e98b7f0bbc5703f37074789"
+    },
+    {
+     "id": "NOR40234697",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "303c8c6aa0a46da7240c1ec996bf25db132963441f9340d75ae4d5c47758e322"
+    }
+   ]
+  },
+  {
+   "apa": "§ 119",
+   "file": "par-0119.md",
+   "versions": [
+    {
+     "id": "NOR40167067",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "30f70a3dd296f652ee9cbe4c9166ad95c3119ed8dba76be09530971090faa66a"
+    }
+   ]
+  },
+  {
+   "apa": "§ 119a",
+   "file": "par-0119a.md",
+   "versions": [
+    {
+     "id": "NOR40177897",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "5d0fbe47473822534e08ec39611b13ccba527d743498f6d049ec219207c0d9bc"
+    }
+   ]
+  },
+  {
+   "apa": "§ 120",
+   "file": "par-0120.md",
+   "versions": [
+    {
+     "id": "NOR40167068",
+     "from": "2015-01-01",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "54258674e8ad269571992a83e9f0263890334b928f07dad8b68f1e178ce20cd4"
+    },
+    {
+     "id": "NOR40174409",
+     "from": "2015-08-15",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 117/2015",
+     "sha256": "b9df32ce05df1fb47f2a3faa56fc51b56a7e4857cef90d573475911b662acdee"
+    },
+    {
+     "id": "NOR40195721",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "0b20c9b8502f6ebcd1af156fe317dae879725bc0434308eb01f0fd490bbeeb1f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 121",
+   "file": "par-0121.md",
+   "versions": [
+    {
+     "id": "NOR40167069",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "0b3553ecde710950bee001050520fd1ec47d1d28020c0a182382b4b22b738c9e"
+    },
+    {
+     "id": "NOR40177878",
+     "from": "2015-12-29",
+     "to": "2018-06-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "64785daf7f85e6b9be8fa5d59076ce2f6656b4b0c540be1fdd0bd3aa1dc7e5c0"
+    },
+    {
+     "id": "NOR40203215",
+     "from": "2018-06-15",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "6ec9a1759b1a8c23e7fbf95e1afb1a691eb604ab9f4a4af97c2f63890db69946"
+    }
+   ]
+  },
+  {
+   "apa": "§ 122",
+   "file": "par-0122.md",
+   "versions": [
+    {
+     "id": "NOR40167070",
+     "from": "2015-01-01",
+     "to": "2018-06-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "18f9e6ecbc091689da5eb4a97b16950b619da4a5eae486e959d409099c79339a"
+    },
+    {
+     "id": "NOR40203216",
+     "from": "2018-06-15",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "cd5c58dab4c9dfcb1496133a59d1ddf7abce52f9e7a034846afcc18596d6c453"
+    }
+   ]
+  },
+  {
+   "apa": "§ 123",
+   "file": "par-0123.md",
+   "versions": [
+    {
+     "id": "NOR40167071",
+     "from": "2015-01-01",
+     "to": "2015-11-06",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "67302c55cf3dba14bb79940bcc9179bded1a1d88c6dec48923b3bc08e9bfc691"
+    },
+    {
+     "id": "NOR40175674",
+     "from": "2015-11-07",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "dba88741c9a88661bd9ff58c910dbae5b8a74c3dc062ec0dced2bc43df32557d"
+    },
+    {
+     "id": "NOR40177879",
+     "from": "2015-12-29",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "3fc7210c2e8e5ba4498dc791b89174e26951b509ca9aa6299ddfeee7c03700f8"
+    },
+    {
+     "id": "NOR40250086",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "6f9087ec4d68ca67bf1cc36084416ff9fa06d719681b62bf403670b42d2899f6"
+    }
+   ]
+  },
+  {
+   "apa": "§ 123a",
+   "file": "par-0123a.md",
+   "versions": [
+    {
+     "id": "NOR40177898",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "ad8d9e8ef1354b3d68e469e7365079ae4657b41c92493b2d8bf8894285fc07b0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 123b",
+   "file": "par-0123b.md",
+   "versions": [
+    {
+     "id": "NOR40177899",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "01b708375d80cd86d7bbab1ae3239aaa47a02e92d7e4aea6080661ca68b46432"
+    }
+   ]
+  },
+  {
+   "apa": "§ 123c",
+   "file": "par-0123c.md",
+   "versions": [
+    {
+     "id": "NOR40177900",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "8cefb39b74ae916eee0b00bf831a1f18c2c40c6a5b7dce89e2ae95caa41359cc"
+    }
+   ]
+  },
+  {
+   "apa": "§ 123d",
+   "file": "par-0123d.md",
+   "versions": [
+    {
+     "id": "NOR40177901",
+     "from": "2015-12-29",
+     "to": "2015-12-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "2f4d9e8234c5ebd63fdf650b2a5ebf90d4b181cc7b39e33be224b38fe204044d"
+    },
+    {
+     "id": "NOR40177902",
+     "from": "2015-12-31",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 123/2015",
+     "sha256": "1f395e23d1244c9154df5915f406560367986746560d56d64bc2a789257aa27b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 124",
+   "file": "par-0124.md",
+   "versions": [
+    {
+     "id": "NOR40167072",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "baef0ffdb8063260853cd80d019b6d3db82a7338aa4c4b74234eea0d13737d53"
+    },
+    {
+     "id": "NOR40177880",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "ec833c1fc606daa20b00dcd38e996bc13c535ce6536d16fcf7653a0d28f7b0fd"
+    }
+   ]
+  },
+  {
+   "apa": "§ 125",
+   "file": "par-0125.md",
+   "versions": [
+    {
+     "id": "NOR40167073",
+     "from": "2015-01-01",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "b9ac3e71b69205115ca40cb6196ce92e28be352c5bfb25bc3f64ab1aa41c4936"
+    },
+    {
+     "id": "NOR40174410",
+     "from": "2015-08-15",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 117/2015",
+     "sha256": "847a31e865d42c3816de9a497a237fea9a882c312bd98a9efeb5f3152c1b08d0"
+    },
+    {
+     "id": "NOR40177881",
+     "from": "2015-12-29",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "8472bb0459b774ef4e53b730215e2a91826f8fa7784d43cc4abacb5de0682503"
+    },
+    {
+     "id": "NOR40250087",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "67e12b27609bef80471ee7c2243ec26212b616ea3e571d432df45e22504844df"
+    }
+   ]
+  },
+  {
+   "apa": "§ 126",
+   "file": "par-0126.md",
+   "versions": [
+    {
+     "id": "NOR40167074",
+     "from": "2015-01-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a40743ba5a3b33323e2e956d7d00785d64cd770fb5abd748b750ed9ec36d1d90"
+    },
+    {
+     "id": "NOR40175675",
+     "from": "2015-07-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "a9c17d83e93b3206955bcf0ab8c84b1cf887bd2500a7a0177ad314244739ec3a"
+    },
+    {
+     "id": "NOR40177882",
+     "from": "2015-12-29",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "6e9cf6bae1140ecd64e0ca3273ca03be0b98629461b4f7e3680f05c55bfc56e2"
+    },
+    {
+     "id": "NOR40250088",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "ef50b63baee1a7ecef16bc01bf0ec3363dc7e680b2a6699d63fc336a52f93b22"
+    }
+   ]
+  },
+  {
+   "apa": "§ 127",
+   "file": "par-0127.md",
+   "versions": [
+    {
+     "id": "NOR40167075",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "04073e16120226b42d9dc294ef3129853a13ddb555bd2675cb36c22ba7250a60"
+    },
+    {
+     "id": "NOR40177883",
+     "from": "2015-12-29",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "0e11af43777e844654c20803e0db484bafc88789042593c08832a8d7915a5314"
+    },
+    {
+     "id": "NOR40250089",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "e08b08426a47e046f0db8fe44a5e24db57a3a09f1156605fc19eb7f380a16575"
+    }
+   ]
+  },
+  {
+   "apa": "§ 128",
+   "file": "par-0128.md",
+   "versions": [
+    {
+     "id": "NOR40167076",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "983e92d8e04c05e5a128bc4a0ffe870d83c25475779f43907b3821b9faca4ca5"
+    },
+    {
+     "id": "NOR40177884",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "f4661882c5a3b0811fea5f5bf3d3588943bd4fcb49266897174a6f25adceaa33"
+    }
+   ]
+  },
+  {
+   "apa": "§ 129",
+   "file": "par-0129.md",
+   "versions": [
+    {
+     "id": "NOR40167077",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "0b1847c0e65b8cb4e4cf8b4c429927c1b19e3bedf9cc4321cad266f32656be72"
+    },
+    {
+     "id": "NOR40177885",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "6de5e04e873bdad6f2204469a3470b9dff3da1e013c8932dcfa503d1459d323f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 130",
+   "file": "par-0130.md",
+   "versions": [
+    {
+     "id": "NOR40167078",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "758bc96d7f5498cbc3978cebebb9841a640bc8894c0b4ebb4710e0b9378ad824"
+    },
+    {
+     "id": "NOR40177886",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "717f1f12dd8cd6b4578c98162e83acd7b31ab6bafae95d7de9fbf6a2296e101a"
+    }
+   ]
+  },
+  {
+   "apa": "§ 131",
+   "file": "par-0131.md",
+   "versions": [
+    {
+     "id": "NOR40167079",
+     "from": "2015-01-01",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c4f5e6d497f3b4796f4bab59d0c4ab47135e3a46028048a9405cfbead0549628"
+    },
+    {
+     "id": "NOR40174411",
+     "from": "2015-08-15",
+     "to": "2018-06-29",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 117/2015",
+     "sha256": "80167336ab6a91e32eea54955da143355d2d2640df4d444c3f0a806321a4c8f8"
+    },
+    {
+     "id": "NOR40203217",
+     "from": "2018-06-30",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "f1a3626e72f031ac25b61cfc1b5e5378f7d45ce32433b7144cec3705fe21091d"
+    },
+    {
+     "id": "NOR40234698",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "57932f6b2dc8246be8ed3c50de8ccfd56879e478f112a0488345b4290bc41579"
+    }
+   ]
+  },
+  {
+   "apa": "§ 132",
+   "file": "par-0132.md",
+   "versions": [
+    {
+     "id": "NOR40167080",
+     "from": "2015-01-01",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "be45b2509b41c913d3de2814b259683154d5bc32a2f6297f71a81d568d1802f4"
+    },
+    {
+     "id": "NOR40174412",
+     "from": "2015-08-15",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 117/2015",
+     "sha256": "876c57ca729b1c413b4f60c1793459442203892f8b0acdfe9fb23bb72552fe21"
+    }
+   ]
+  },
+  {
+   "apa": "§ 133",
+   "file": "par-0133.md",
+   "versions": [
+    {
+     "id": "NOR40167081",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "2a66bb8d3731419555446810031bf9f2443bcb357249cc705c39f56815d49913"
+    },
+    {
+     "id": "NOR40177887",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "494eb19769b459298734aef8c3f82ec86734ac5c7ffa73b81b94e076558e37f0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 134",
+   "file": "par-0134.md",
+   "versions": [
+    {
+     "id": "NOR40167082",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "21213879f638756ab4fd8c908161d14707d51aab652b402627f0140c5b03aaf1"
+    },
+    {
+     "id": "NOR40234699",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "363d79cc687c21cacb7107280da1e7510dbffcd1ef42570c00aa853bb1fbb3c8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 135",
+   "file": "par-0135.md",
+   "versions": [
+    {
+     "id": "NOR40167083",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "610f35e3a8440d7726b27b0ff2688206e95b2eeadf679006f29456fdca288a81"
+    }
+   ]
+  },
+  {
+   "apa": "§ 136",
+   "file": "par-0136.md",
+   "versions": [
+    {
+     "id": "NOR40167084",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "f4f8a35df39882f34ec3593dd30e1eaad08c1222149fa0433ee37e3c8e88085c"
+    }
+   ]
+  },
+  {
+   "apa": "§ 137",
+   "file": "par-0137.md",
+   "versions": [
+    {
+     "id": "NOR40167085",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "90320d790a5cb98c4e25e7358ce742619c29c9c97b992f2b7e7596aac0260499"
+    },
+    {
+     "id": "NOR40234700",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "12880c32e74c9bfdf996406d61cb970827709c2f34563dc97bd1effd5bfa4e82"
+    }
+   ]
+  },
+  {
+   "apa": "§ 138",
+   "file": "par-0138.md",
+   "versions": [
+    {
+     "id": "NOR40167086",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ccc6a517bc990975752ba05e069e270ab77cc9fbd11257589c250718cb2245e7"
+    }
+   ]
+  },
+  {
+   "apa": "§ 139",
+   "file": "par-0139.md",
+   "versions": [
+    {
+     "id": "NOR40167087",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "3f915876fcaf45401e55d4f82b3e5fbbe686c3978704b43829c84c17585da189"
+    }
+   ]
+  },
+  {
+   "apa": "§ 140",
+   "file": "par-0140.md",
+   "versions": [
+    {
+     "id": "NOR40167088",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "9cf6fa2e62b375138f413b22129a7c7f16a98d7917d5c7f13fccfe41dca5e1a0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 141",
+   "file": "par-0141.md",
+   "versions": [
+    {
+     "id": "NOR40167089",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "50d81ce17675a2aafe508da6d5dc2b5355dc503f4bf16aa94dbb711e6d3474ff"
+    }
+   ]
+  },
+  {
+   "apa": "§ 142",
+   "file": "par-0142.md",
+   "versions": [
+    {
+     "id": "NOR40167090",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "9fca9baed52b9bb3d018162abb4da5a932a8060d4ae11cadc797171872697684"
+    }
+   ]
+  },
+  {
+   "apa": "§ 143",
+   "file": "par-0143.md",
+   "versions": [
+    {
+     "id": "NOR40167091",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "49bd9fef79d5974a318da9facb5a8eb6d3f61196a74b5ac06590b2edb7dcb272"
+    }
+   ]
+  },
+  {
+   "apa": "§ 144",
+   "file": "par-0144.md",
+   "versions": [
+    {
+     "id": "NOR40167092",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a88078a55a4de70092a66db06477691e3532c5962760265679a7b0a0730d8d87"
+    }
+   ]
+  },
+  {
+   "apa": "§ 145",
+   "file": "par-0145.md",
+   "versions": [
+    {
+     "id": "NOR40167093",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "812ad9262e1c97812fd0c6a72b83d0d7823afc69427a11cff15ea009468c400b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 146",
+   "file": "par-0146.md",
+   "versions": [
+    {
+     "id": "NOR40167094",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "b5b7b08e1e177d786b4757d30819f7223b6b2cb7b5615ae866b2d7685fb2e703"
+    }
+   ]
+  },
+  {
+   "apa": "§ 147",
+   "file": "par-0147.md",
+   "versions": [
+    {
+     "id": "NOR40167095",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "9ae54c6292fdd018b84d910356cf5ea6a050c1b5eec6a930b3ab87bd10bf3f1f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 148",
+   "file": "par-0148.md",
+   "versions": [
+    {
+     "id": "NOR40167096",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "fffbe9d0cb8defbbe033be88076a531c677596e6f8acddf0c4b30f5db8b96578"
+    }
+   ]
+  },
+  {
+   "apa": "§ 149",
+   "file": "par-0149.md",
+   "versions": [
+    {
+     "id": "NOR40167097",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "6b49d4d5a472bdf2f219be41d9260a53519b5d6c028f563f44ac30bd64cfd969"
+    }
+   ]
+  },
+  {
+   "apa": "§ 150",
+   "file": "par-0150.md",
+   "versions": [
+    {
+     "id": "NOR40167098",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "0c36e428cd8edcc9db200d0f42d273aaf3fefc6cab94e116cd637b07b5e2a342"
+    }
+   ]
+  },
+  {
+   "apa": "§ 151",
+   "file": "par-0151.md",
+   "versions": [
+    {
+     "id": "NOR40167099",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "e90763ce06fde1200d0c410157284c0b043bdb682ac0e95ce35d589f21bdc091"
+    }
+   ]
+  },
+  {
+   "apa": "§ 152",
+   "file": "par-0152.md",
+   "versions": [
+    {
+     "id": "NOR40167100",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "61b8094b715b49a7740a45d203430413a75d0c8a3d6dbcb3f98a67e546796246"
+    },
+    {
+     "id": "NOR40195722",
+     "from": "2018-01-03",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "bf01b91bb2f77b83e1b819f9d5796ad0a34bd343889d0330765bfff9784d7b5d"
+    },
+    {
+     "id": "NOR40234701",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "cd961bd19606d61235a9d01abf4889bb5b9530b4c02a01f6f3c289149c7374d8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 153",
+   "file": "par-0153.md",
+   "versions": [
+    {
+     "id": "NOR40167101",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "d813ba40ab62ea4c6d9097eac065e39e9d737ee54f9277a670faf86691b947dc"
+    },
+    {
+     "id": "NOR40195723",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "58eb08add85e41b3da7af3c7411d8dde9de8c78d896b23cb49830d3105cbfb05"
+    }
+   ]
+  },
+  {
+   "apa": "§ 154",
+   "file": "par-0154.md",
+   "versions": [
+    {
+     "id": "NOR40167102",
+     "from": "2015-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 aufgehoben durch BGBl. I Nr. 107/2017",
+     "sha256": "ed76cbb8b5f6fb54ae250ee9b4d7a88b1a881f088919b9d36686802c24780072"
+    }
+   ]
+  },
+  {
+   "apa": "§ 155",
+   "file": "par-0155.md",
+   "versions": [
+    {
+     "id": "NOR40167103",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "d9aa0053b3d61a9e4fb0adc36da2c2eaf27d1716667faee8f4c3a120183d8046"
+    }
+   ]
+  },
+  {
+   "apa": "§ 156",
+   "file": "par-0156.md",
+   "versions": [
+    {
+     "id": "NOR40167104",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "a3062aa1709fbbdab7e02e6f33b49f30388e86cfadd6a147e76377a9d835caac"
+    }
+   ]
+  },
+  {
+   "apa": "§ 157",
+   "file": "par-0157.md",
+   "versions": [
+    {
+     "id": "NOR40167105",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "ab251262a9a6f688d8f87c8193006a1a9a8e5706a6bfd321ebdb33ca1090675a"
+    }
+   ]
+  },
+  {
+   "apa": "§ 158",
+   "file": "par-0158.md",
+   "versions": [
+    {
+     "id": "NOR40167106",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "f124b441d22de653c2278e952345af99efba905c2fb3b675144b2c73e72e8f91"
+    }
+   ]
+  },
+  {
+   "apa": "§ 158a",
+   "file": "par-0158a.md",
+   "versions": [
+    {
+     "id": "NOR40177903",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "d4430a8b681a3483024194b5ebaacfa5432ea33c4dbbfa98e21b4efd454b9b7d"
+    }
+   ]
+  },
+  {
+   "apa": "§ 158b",
+   "file": "par-0158b.md",
+   "versions": [
+    {
+     "id": "NOR40177904",
+     "from": "2015-12-29",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "ec18eda5f4faaadedb455e5cd3d2b15c3991496329e8d8deec67e40ccb323c60"
+    },
+    {
+     "id": "NOR40195724",
+     "from": "2018-01-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "c8ea7baa72caa152bc3edaabffac554a5a17db267309958d70dbae1b6eb60661"
+    }
+   ]
+  },
+  {
+   "apa": "§ 159",
+   "file": "par-0159.md",
+   "versions": [
+    {
+     "id": "NOR40167107",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "58ae15fefabf3b33b0a95c6c68637d9360ec8d3ecb3a2efa57d7822c815df26e"
+    },
+    {
+     "id": "NOR40177888",
+     "from": "2015-12-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "5fa580f329fec2a162ef99dcfc47a002d2b4366f7bba740730e285a0ecb9525b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 160",
+   "file": "par-0160.md",
+   "versions": [
+    {
+     "id": "NOR40167108",
+     "from": "2015-01-01",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "5f1df186afb7ca28b3e433b98553201a100e11d999a5b6e760a397df08493700"
+    },
+    {
+     "id": "NOR40250090",
+     "from": "2023-02-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "b0194fb3ba0fe5ab6832a0e094f8c17f8acdb32e4109c2b2ac98f31f3ace8849"
+    }
+   ]
+  },
+  {
+   "apa": "§ 161",
+   "file": "par-0161.md",
+   "versions": [
+    {
+     "id": "NOR40167109",
+     "from": "2015-01-01",
+     "to": "2015-11-06",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "b1956a20dacc2a7b4f218379098d9492866f971e193e12dcfac53a7952a6b552"
+    },
+    {
+     "id": "NOR40175676",
+     "from": "2015-11-07",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "b6c994dc59676d400ac8fcd79ee02c80dfe07057d8c7087ae90a81d1c5a9e5e8"
+    },
+    {
+     "id": "NOR40234702",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "a935974cf426bb09c2e782a9c011608bb753ab1a38f36b278b940461a07d4aa6"
+    }
+   ]
+  },
+  {
+   "apa": "§ 162",
+   "file": "par-0162.md",
+   "versions": [
+    {
+     "id": "NOR40167110",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "4cbfb034740bc222b5e8b3c836101a9d98d49ec0e1c9e50870764cfd0c1e9057"
+    }
+   ]
+  },
+  {
+   "apa": "§ 162a",
+   "file": "par-0162a.md",
+   "versions": [
+    {
+     "id": "NOR40275805",
+     "from": "2026-02-19",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 5/2026",
+     "sha256": "85f5cd4d00208a92b5d3893ecf370196f90f79cc2d52111446c2e3cd9cf57abb"
+    }
+   ]
+  },
+  {
+   "apa": "§ 163",
+   "file": "par-0163.md",
+   "versions": [
+    {
+     "id": "NOR40167111",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "d103495e9b02374cbf2bbf215048f4c4882515f08183d79a741e1ce44a611d9f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 164",
+   "file": "par-0164.md",
+   "versions": [
+    {
+     "id": "NOR40167112",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "f9617da8a5a9fd75a110bb4ce7bf68ce70bb5e70e350553baf8de6fd037aa6f3"
+    },
+    {
+     "id": "NOR40234703",
+     "from": "2021-05-29",
+     "to": "2022-08-11",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "e4b0e71d89299c26a76d3495219d619b0fb6c13568898b64ee0460a3b4f69dd7"
+    },
+    {
+     "id": "NOR40243235",
+     "from": "2022-08-12",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 57/2022",
+     "sha256": "65eae575c803134b203eec2336d0d64a65e0994de8377f9a36c3b2ba62f62d92"
+    },
+    {
+     "id": "NOR40250091",
+     "from": "2023-02-01",
+     "to": "2024-07-19",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "4d5db4bd2dd6b527705fda62ec3ef12614541c496f119fa97df67b7902858d33"
+    },
+    {
+     "id": "NOR40263608",
+     "from": "2024-07-20",
+     "to": "2025-01-16",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "1f57a7573b594a30fce5e5194f7ef7a0c5ea777110fd1280c444a4588c4d539b"
+    },
+    {
+     "id": "NOR40263614",
+     "from": "2025-01-17",
+     "to": "2026-02-18",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "dea05b2113d83af572d822255d7e609f09d87b7ca7bb7c6d6c77be1a077fc9bd"
+    },
+    {
+     "id": "NOR40275802",
+     "from": "2026-02-19",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 5/2026",
+     "sha256": "896527b1f0db73a52319b3f29999fd2d350b66b5e3df91011229502232e0bcbb"
+    }
+   ]
+  },
+  {
+   "apa": "§ 165",
+   "file": "par-0165.md",
+   "versions": [
+    {
+     "id": "NOR40167113",
+     "from": "2015-01-01",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "1bf65be8268f6c6b794feac6343713a08c84a4ac32dcb7653f23827ac3c06f30"
+    },
+    {
+     "id": "NOR40177889",
+     "from": "2015-12-29",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "405d1b510e60ed3427479dbf04dedc7ef9fcaa84974141b0d2e18250770892fa"
+    },
+    {
+     "id": "NOR40234704",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "12aac7b35892b556aac02c7e2d04f566fe4b65d694d3f687988034a793289d35"
+    }
+   ]
+  },
+  {
+   "apa": "§ 166",
+   "file": "par-0166.md",
+   "versions": [
+    {
+     "id": "NOR40167114",
+     "from": "2015-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "37a69300d8556a469251ce15871264b413efebf9d889be8d9f7a957fe90edb73"
+    }
+   ]
+  },
+  {
+   "apa": "§ 167",
+   "file": "par-0167.md",
+   "versions": [
+    {
+     "id": "NOR40167115",
+     "from": "2015-01-01",
+     "to": "2015-11-06",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "82a3d41020086cadfe198d11f7256d80b6378a8ffc8fba0f5bd6fce0405dffc4"
+    },
+    {
+     "id": "NOR40175677",
+     "from": "2015-11-07",
+     "to": "2015-12-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 127/2015",
+     "sha256": "df300f30cb0caf380dd5b835742f304cce02bc9f12f59078f8b4a42b9512834d"
+    },
+    {
+     "id": "NOR40177890",
+     "from": "2015-12-29",
+     "to": "2016-12-30",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 159/2015",
+     "sha256": "65272f76b96c27b93cb682c449ecb152492e584c5a6cb5a29ac58efa29585c89"
+    },
+    {
+     "id": "NOR40190079",
+     "from": "2016-12-31",
+     "to": "2017-07-26",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 118/2016",
+     "sha256": "7c2e2aa985891fdf68d15694d114d6b90eb84fc48f6e099736696feaae165d9a"
+    },
+    {
+     "id": "NOR40195725",
+     "from": "2017-07-27",
+     "to": "2018-06-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "c6ec9e2f82e41b56184b19044d296e6b5637f047d13ff2eaef0b27bd191b24a8"
+    },
+    {
+     "id": "NOR40203218",
+     "from": "2018-06-15",
+     "to": "2019-07-22",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 37/2018",
+     "sha256": "87d20f365e9c40dcee65776c76d9000af34f5d806bd8902c0ca7378c97746383"
+    },
+    {
+     "id": "NOR40216202",
+     "from": "2019-07-23",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 62/2019",
+     "sha256": "3687facada068a1197d45296ab825d189417ab7224b13f4463b6ac95eb10e264"
+    },
+    {
+     "id": "NOR40234705",
+     "from": "2021-05-29",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "877d6a715a9e24bb91bef9aa4973a9fe324214d7cc048d50c8f5f2cf50450d00"
+    },
+    {
+     "id": "NOR40239166",
+     "from": "2021-12-11",
+     "to": "2022-04-14",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 199/2021",
+     "sha256": "4b21e051c34055c677532244a9be0ffd38263e1ed21a65c195c053356cb9e1a9"
+    },
+    {
+     "id": "NOR40243236",
+     "from": "2022-04-15",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 57/2022",
+     "sha256": "0bb3503a2cb3eae476ae6b2d309b6afbd23388608d54efe2c27db5538f65f057"
+    },
+    {
+     "id": "NOR40250094",
+     "from": "2023-02-01",
+     "to": "2024-07-19",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "6ce7d99d45c373b7c26e4c8d1053747f1b60f0f999eabb6c7893ac0edcc5e929"
+    },
+    {
+     "id": "NOR40263609",
+     "from": "2024-07-20",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "96b96c7ee3a2e34e057f8303a2f5dd3fec4eae4c39b924ad87b11cc3cc4aa157"
+    },
+    {
+     "id": "NOR40270433",
+     "from": "2025-07-24",
+     "to": "2026-02-18",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "10aac3017fa3e661e8ce62b879d3b59c745d8cae6309144d7fd2d226de26df61"
+    },
+    {
+     "id": "NOR40275803",
+     "from": "2026-02-19",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 5/2026",
+     "sha256": "8f3077e3d79c410200467f54470cb12ac665c10136fa2d4a0705a1d5fd962ee3"
+    }
+   ]
+  },
+  {
+   "apa": "§ 168",
+   "file": "par-0168.md",
+   "versions": [
+    {
+     "id": "NOR40234717",
+     "from": "2021-05-29",
+     "to": "2023-01-31",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "9803d5e7ce9729d4eb817c5c56343355edbd4f26a3200231a85d413ec38d9db3"
+    },
+    {
+     "id": "NOR40250093",
+     "from": "2023-02-01",
+     "to": "2025-01-16",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 237/2022",
+     "sha256": "4e641abbb37b02b6efeeb92b85841b87d929588e8308a5f0070cc54808207c46"
+    },
+    {
+     "id": "NOR40263610",
+     "from": "2025-01-17",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "207bd30ece78896291fe5f5e8f1f4c12d512867bb1d11b83e9ff48e8696197a5"
+    },
+    {
+     "id": "NOR40270434",
+     "from": "2025-07-24",
+     "to": "2026-02-18",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "2ad1e03b05ebe4ee44d312edc2d67b12097070723a1f19c1db2fe31772cdfaac"
+    },
+    {
+     "id": "NOR40275804",
+     "from": "2026-02-19",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 5/2026",
+     "sha256": "8942289f0128d2deb0b42b6cc8587fab1dc736a96b12189d8a4ef9ccd648b374"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 1",
+   "file": "anl-1.md",
+   "versions": [
+    {
+     "id": "NOR40167116",
+     "from": "2015-01-01",
+     "to": "2025-01-16",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "230435f0785862b8c1622a46eeb608c6d2a5b63373c18ba5556a5058ead772b6"
+    },
+    {
+     "id": "NOR40263611",
+     "from": "2025-01-17",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "b2998319a976025e1d6a6c281bc7b7fd26e2bc5dea5a04d33c97f3b053477dae"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 2",
+   "file": "anl-2.md",
+   "versions": [
+    {
+     "id": "NOR40167117",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "c843d2f764679212a4ca0ca5d598a3f00ed2ea7fec561bc5ae9dbc8f26b4300f"
+    },
+    {
+     "id": "NOR40234706",
+     "from": "2021-05-29",
+     "to": "2025-01-16",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "e58ec75ffd14f0906c426dfd4a8d45bff0b2d21b2fdee6a9d74a8eabae57e5c3"
+    },
+    {
+     "id": "NOR40263612",
+     "from": "2025-01-17",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "2e2f930ca9fe7666349a0248c7965d0cba7843b2230a150a5f64e4129b5b1400"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 3",
+   "file": "anl-3.md",
+   "versions": [
+    {
+     "id": "NOR40167118",
+     "from": "2015-01-01",
+     "to": "2021-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014",
+     "sha256": "27b30d373062e8a60af56453e4466183b0af81cc665ee251627643ead1824f2e"
+    },
+    {
+     "id": "NOR40234707",
+     "from": "2021-05-29",
+     "to": "2025-01-16",
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "3e94a5480cafca6901f877c7f2ccdbeec254c96a89032d74a2b53f75f9bb185a"
+    },
+    {
+     "id": "NOR40263613",
+     "from": "2025-01-17",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 112/2024",
+     "sha256": "56d22428e03098ff3158d7580278658b849fc0b0276356300efce74d936705f0"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 4",
+   "file": "anl-4.md",
+   "versions": [
+    {
+     "id": "NOR40234718",
+     "from": "2021-05-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 98/2014 zuletzt geändert durch BGBl. I Nr. 98/2021",
+     "sha256": "b3cca2447b6af90d0cd264f8590339a8270444d90d0dbf913d0cfa58ef78e9ae"
+    }
+   ]
+  }
+ ],
+ "data_notes": [
+  "Art. 1: NOR40166948 (2015-01-01..None) overlaps NOR40174407 from 2015-08-15; the later version is used from its first day",
+  "Art. 1: NOR40174407 (2015-08-15..None) overlaps NOR40177891 from 2015-12-29; the later version is used from its first day",
+  "Art. 1: NOR40177891 (2015-12-29..None) overlaps NOR40190081 from 2016-12-31; the later version is used from its first day",
+  "Art. 1: NOR40190081 (2016-12-31..None) overlaps NOR40195726 from 2017-07-27; the later version is used from its first day"
+ ]
+}
