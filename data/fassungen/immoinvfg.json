@@ -1,0 +1,1587 @@
+{
+ "gesetzesnummer": "20002870",
+ "slug": "immoinvfg",
+ "abk": "ImmoInvFG",
+ "kurztitel": "Immobilien-Investmentfondsgesetz",
+ "titel": "",
+ "stamm": "BGBl. I Nr. 80/2003",
+ "documents": 180,
+ "provisions": [
+  {
+   "apa": "§ 0",
+   "file": "titel.md",
+   "versions": [
+    {
+     "id": "NOR30003121",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "2080b6630bb142af1c66358a126d855f9778caed5120157c6e053ee28b1ca1b0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 1",
+   "file": "par-0001.md",
+   "versions": [
+    {
+     "id": "NOR40043676",
+     "from": "2003-09-01",
+     "to": "2005-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "872c1916d8e3f8bc4010935ab0bb24d4b13e904bd539b04cb7907331761b77dd"
+    },
+    {
+     "id": "NOR40064744",
+     "from": "2005-07-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 37/2005",
+     "sha256": "00e1d86faaeab27b2fe543d42d72330b3e7dee24bdc98ba2791a5ea020fcd273"
+    },
+    {
+     "id": "NOR40080872",
+     "from": "2006-08-03",
+     "to": "2013-07-21",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "8215e1c5e9ea1c74e4294efe5bf4f8c7dea2050168c46a0fcea419b210dce27f"
+    },
+    {
+     "id": "NOR40153748",
+     "from": "2013-07-22",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "b5c3a32a8b8f8cf4463988de32a8d22849d64a9594228d6a09e23d8c6b41d137"
+    },
+    {
+     "id": "NOR40204793",
+     "from": "2018-08-21",
+     "to": "2022-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "7038c6f8dc88e67eb11b4a9e6127e3be0be5de3cf43a38aa993ad0d6bf1d6cb3"
+    },
+    {
+     "id": "NOR40239626",
+     "from": "2023-01-01",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "7a11b65cc0422ae4f4f3105c8a328dbd08cf306a4231b6431292007f8ff96958"
+    },
+    {
+     "id": "NOR40279096",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "365a54d225f6c160fe9e25912db9e44ad24449797211a803b8a2022b132008f7"
+    }
+   ]
+  },
+  {
+   "apa": "Art. 1",
+   "file": "art-001.md",
+   "versions": [
+    {
+     "id": "NOR40097993",
+     "from": "2008-05-08",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 69/2008",
+     "sha256": "9da1febd1f4dededba00ef4039c31b3cfedbf0b5caafc65cdd58823e62d1544c"
+    },
+    {
+     "id": "NOR40130323",
+     "from": "2011-08-02",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 77/2011",
+     "sha256": "b344a0ca1ba6bec94f9e69e50b56617d54a77e6ecf5610767092859a80184846"
+    },
+    {
+     "id": "NOR40153756",
+     "from": "2013-07-30",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 135/2013",
+     "sha256": "dd97373fa98c72b9b9453281e8a630a8805835bc55a253b15b47f2863f974820"
+    },
+    {
+     "id": "NOR40155668",
+     "from": "2013-08-08",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 184/2013",
+     "sha256": "3761ff1623c3fb36467a5758b2ce684636109ad54793fed2992bf12d69bacd4f"
+    },
+    {
+     "id": "NOR40163785",
+     "from": "2014-08-12",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 70/2014",
+     "sha256": "edee0405cc7f6a8ea84efa97f65e3ebdc39d8227ea400a7948f15d7566de4b43"
+    },
+    {
+     "id": "NOR40173505",
+     "from": "2015-08-15",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 115/2015",
+     "sha256": "64cc6e101f9b8fd1fef05f89405236b88bb63abe586db80ced0dc1bc38fc7e8f"
+    },
+    {
+     "id": "NOR40195249",
+     "from": "2017-07-27",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 107/2017",
+     "sha256": "79eb93603d54b7a1625340bc5c2458faf44568117b8450316d5db72f0f729bb8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 2",
+   "file": "par-0002.md",
+   "versions": [
+    {
+     "id": "NOR40043677",
+     "from": "2003-09-01",
+     "to": "2013-07-21",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "f53992a383f91f9017d7a61a04c97609cc7b48b8884277a7d9716f7c504d5da7"
+    },
+    {
+     "id": "NOR40153749",
+     "from": "2013-07-22",
+     "to": "2013-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "45548941e67cac0abc8b67fa0c7b21f635a53c0308a9e7f778d1f0caddd593d4"
+    },
+    {
+     "id": "NOR40153754",
+     "from": "2014-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "c49970a50f9a22d21dad8f3bc0df3aa2c956c08d2b328ac48cf8b5b9d95dc441"
+    },
+    {
+     "id": "NOR40195250",
+     "from": "2018-01-03",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "439cb7fe0b4b7ad0fc58fb1724ee5b08ce7847a41f06f7858b923e8b2d39d1f0"
+    },
+    {
+     "id": "NOR40279097",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "9e8fb799b7a14ab16ff3e98abbb09a902c36cc616e95e19660b899b85897412f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 3",
+   "file": "par-0003.md",
+   "versions": [
+    {
+     "id": "NOR40043678",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "1215cb26647712f710116014ae81d68e6876bcf7eb35da5fe5d76a6dd02583e6"
+    },
+    {
+     "id": "NOR40080873",
+     "from": "2006-08-03",
+     "to": "2011-08-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "60dab610ddd5f3bf94512cdd980471a39cffbc442fe24b9354be2800f1e98d4b"
+    },
+    {
+     "id": "NOR40130315",
+     "from": "2011-09-01",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "b6a5e5522388d3b3bd079e5325f97e04738c00961cee873871221fbb72057d53"
+    },
+    {
+     "id": "NOR40204794",
+     "from": "2018-08-21",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "f10d59745fd67cbf9ffaea7abaf94fac7e6de3120cef5f28804b41a8d9799daa"
+    },
+    {
+     "id": "NOR40279098",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "3f845ec4ea997ebf266028764817793ab4ede524849039a73da47f9c94516d03"
+    }
+   ]
+  },
+  {
+   "apa": "§ 4",
+   "file": "par-0004.md",
+   "versions": [
+    {
+     "id": "NOR40043679",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "c16764846900b802f63ba219582f739c0ac8f1c680bf9d157b7c1b095940bc5d"
+    },
+    {
+     "id": "NOR40080874",
+     "from": "2006-08-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "b62865c5718ae6e363271cdcff70a5cc4dea35dabcc1d333bb79066c3c5ad643"
+    }
+   ]
+  },
+  {
+   "apa": "§ 5",
+   "file": "par-0005.md",
+   "versions": [
+    {
+     "id": "NOR40043680",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "8c7d0d1f603003b5c246366709d46abef86d2ee0d10cce63e2f0e5845d1d2b84"
+    },
+    {
+     "id": "NOR40080875",
+     "from": "2006-08-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "a9f16c2bc3fae4da9fa4561c0f1e930bb1c7e55c68b44e234663068d2701a690"
+    }
+   ]
+  },
+  {
+   "apa": "§ 6",
+   "file": "par-0006.md",
+   "versions": [
+    {
+     "id": "NOR40043681",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "a6b8fb1e2d2bc7afff583b568f9877ae999df8496c76abc6abe3c1fe901d7fe2"
+    },
+    {
+     "id": "NOR40080876",
+     "from": "2006-08-03",
+     "to": "2011-08-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "0b00441d0d84f8b80ea25e54eda6f80b1362d476a445787cd59b9db5c36b39c4"
+    },
+    {
+     "id": "NOR40130316",
+     "from": "2011-09-01",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "cf5a9df114e91b330daff37c93883bb0953a7d3ee3d123b555342b5add28e502"
+    },
+    {
+     "id": "NOR40204795",
+     "from": "2018-08-21",
+     "to": "2022-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "42098b7b9fe9183868710083397f431ceab12767f0fb2630d7f66c78c9f4af78"
+    },
+    {
+     "id": "NOR40239627",
+     "from": "2023-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "f7907fecaa4e4b3891345be6e4d0130c899c0867602eddb7c6136706d5abb795"
+    }
+   ]
+  },
+  {
+   "apa": "§ 7",
+   "file": "par-0007.md",
+   "versions": [
+    {
+     "id": "NOR40043682",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "0fa29d4887627c1f948602cce7a15a5a96b4d81f7c5ab5280870eeee7670610d"
+    },
+    {
+     "id": "NOR40080877",
+     "from": "2006-08-03",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "39d65a028d4811cafcfb19efa4db7775c7d7edadc4fdddd561df082a53f7ef46"
+    },
+    {
+     "id": "NOR40097983",
+     "from": "2008-05-08",
+     "to": "2017-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "1496f395ae289530c688bd03498035bcbaa7c3c77ad3c6e18fa2e0d9766859a5"
+    },
+    {
+     "id": "NOR40195251",
+     "from": "2018-01-01",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "1ad91b735fedf3d9a0c11cf5e78a34966f6d4a9ad62b9afbc96677e25c433400"
+    },
+    {
+     "id": "NOR40204796",
+     "from": "2018-08-21",
+     "to": "2019-07-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "3824ee08a0eb17b37f94166f5b58cb769de6a94e73cbb2d6c6d462ff382c78f4"
+    },
+    {
+     "id": "NOR40216187",
+     "from": "2019-07-21",
+     "to": "2022-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 62/2019",
+     "sha256": "a59f1b4ccd132e153fb445306b4954b5dbbdf816b46f5dc6fc11620c9bbb6af3"
+    },
+    {
+     "id": "NOR40245931",
+     "from": "2023-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 112/2022",
+     "sha256": "380874a101ca2da85d4f4e8410625f4ff910f6fc6af40b9984fafcf09ca455e8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 8",
+   "file": "par-0008.md",
+   "versions": [
+    {
+     "id": "NOR40043683",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "4b507748c92e8ad27828345c532a04b9f83848286caba38d8ccd5dbafe3434df"
+    },
+    {
+     "id": "NOR40080878",
+     "from": "2006-08-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "09c97b7798ac6a98f47b8e395dea90d617b4b3589737745e1a599edbb2449a43"
+    }
+   ]
+  },
+  {
+   "apa": "§ 9",
+   "file": "par-0009.md",
+   "versions": [
+    {
+     "id": "NOR40043684",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "e57738505bf30064031c05d9a72ca99ae7dfc8bfd9e89d171e6b195d9db85119"
+    },
+    {
+     "id": "NOR40080879",
+     "from": "2006-08-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "babdb5fe2389cf9e2feafa7974cec881b92f98a80d8ba00110af3e5a684bc928"
+    }
+   ]
+  },
+  {
+   "apa": "§ 10",
+   "file": "par-0010.md",
+   "versions": [
+    {
+     "id": "NOR40043685",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "92a82eb1d98f28dd09f876a3eccb354663464018641b00645a037e1118b3a739"
+    }
+   ]
+  },
+  {
+   "apa": "§ 11",
+   "file": "par-0011.md",
+   "versions": [
+    {
+     "id": "NOR40043686",
+     "from": "2003-09-01",
+     "to": "2011-08-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "5b9a0cc82bbc5f0ceb34523ad6b339a40dcfd8aed6010fc0ffa6d4e68634ff4e"
+    },
+    {
+     "id": "NOR40130317",
+     "from": "2011-09-01",
+     "to": "2021-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "28544abe3273b6cb3c81f46fab17930f1fea3557a3b1d2fd6c29b5fed99880ff"
+    },
+    {
+     "id": "NOR40239628",
+     "from": "2022-01-01",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "2c4194acf06815e9b7d54db4ab17613aacfb37c1f9ceb58b50c693d1b9fc98bc"
+    },
+    {
+     "id": "NOR40279099",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "25240690500cfeb3faac0b01902d3b1cb0090e554a2a629a135e0b7892b9ef73"
+    }
+   ]
+  },
+  {
+   "apa": "§ 12",
+   "file": "par-0012.md",
+   "versions": [
+    {
+     "id": "NOR40043687",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "06b29d094528546273a959ced131caf4451819ba611545471daff1cb88efc69b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 13",
+   "file": "par-0013.md",
+   "versions": [
+    {
+     "id": "NOR40043688",
+     "from": "2003-09-01",
+     "to": "2005-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "b48483f715bea73a7889228ec5ccf617d88147ae670f699bc58403ae03a6b9e6"
+    },
+    {
+     "id": "NOR40064745",
+     "from": "2005-07-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 37/2005",
+     "sha256": "62f1d87871b15821ff613d7213a5d9f511a66907b23b749e85f20dc5362a852f"
+    },
+    {
+     "id": "NOR40080880",
+     "from": "2006-08-03",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "54487e3ebad36440e2dfda6bb2cb61eeeea6975ff1efbcaa8f58cdf878efec4f"
+    },
+    {
+     "id": "NOR40097984",
+     "from": "2008-05-08",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "f6fd1afe192f87543df5b1c766a50b75536b6b457a89fb96ce77b462c07294cb"
+    },
+    {
+     "id": "NOR40279100",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "8abeaf5e3a33d34ad95ff68d351e0f7346219117ef3ba3e01cfff7645e881caa"
+    }
+   ]
+  },
+  {
+   "apa": "§ 14",
+   "file": "par-0014.md",
+   "versions": [
+    {
+     "id": "NOR40043689",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "69f2e3778e60b740cdc797c661d7df9136061d10ac80f6fc54b130706776fc75"
+    },
+    {
+     "id": "NOR40080881",
+     "from": "2006-08-03",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "e2c1fceb2c82b3628f018e47eb49003177102ff65d154e6a4fd07ded915c2a71"
+    },
+    {
+     "id": "NOR40097985",
+     "from": "2008-05-08",
+     "to": "2010-12-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "e19f6760e6226470a99a4f66bacc3fd2e3e3e94df18b3a8447812dc81b380bf0"
+    },
+    {
+     "id": "NOR40124277",
+     "from": "2010-12-31",
+     "to": "2024-07-19",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 111/2010",
+     "sha256": "0227cc9cc0cee279ee55b5559a4882caf87087f914af91892f06747344584b4c"
+    },
+    {
+     "id": "NOR40263488",
+     "from": "2024-07-20",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 113/2024",
+     "sha256": "5cc384f6c1ddcdfbb8c765ddf7c9847ed8469d86d72bca73e0ea6d5d98a8bb6b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 15",
+   "file": "par-0015.md",
+   "versions": [
+    {
+     "id": "NOR40043690",
+     "from": "2003-09-01",
+     "to": "2007-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "4685c4836193bb39c7f488df37e7eea4787889e1e39d6af6a571f52d67f5c86b"
+    },
+    {
+     "id": "NOR40080882",
+     "from": "2007-07-01",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "57e548032193c34dabe3f2b89626adcde3316eac9810519dffefeff6c21a6a54"
+    },
+    {
+     "id": "NOR40097986",
+     "from": "2008-05-08",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "137a46a20e8c1153af46d1a3e8d37d87c949089e7c32cfad7c1e95f736c0a477"
+    }
+   ]
+  },
+  {
+   "apa": "§ 16",
+   "file": "par-0016.md",
+   "versions": [
+    {
+     "id": "NOR40043691",
+     "from": "2003-09-01",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "5f30c38394077d6c3638b0d2edc46076d0ac79e4c77ac9e053d7f30da0cf48dc"
+    },
+    {
+     "id": "NOR40239629",
+     "from": "2021-12-11",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "ce79f49d372d045c5532ab5b4bd2a5894c5a282cc2260ebe94b05b2bac9691d3"
+    }
+   ]
+  },
+  {
+   "apa": "§ 17",
+   "file": "par-0017.md",
+   "versions": [
+    {
+     "id": "NOR40043692",
+     "from": "2003-09-01",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "416917b69ee87a42d5652318bb50c65f5aad85bfb1ae8e6f4ef662c255313c17"
+    },
+    {
+     "id": "NOR40239630",
+     "from": "2021-12-11",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "87fc0669331e581b0f96e7f23ab072f3a8a3565cd91b394168815a561640a69b"
+    },
+    {
+     "id": "NOR40279101",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "e14c3946bcdb30640c8575ce8717f8e4bb6f646bd161db36e51e294d47f35324"
+    }
+   ]
+  },
+  {
+   "apa": "§ 18",
+   "file": "par-0018.md",
+   "versions": [
+    {
+     "id": "NOR40043693",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "8a309f1271afbe1b6d5b83a175df029b653e3323c08bb035c89650c3b376da6b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 19",
+   "file": "par-0019.md",
+   "versions": [
+    {
+     "id": "NOR40043694",
+     "from": "2003-09-01",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "b465baae5e4b82431a5542b43c05268dfe1101fe727d2152b9c7656ff0799e20"
+    },
+    {
+     "id": "NOR40097987",
+     "from": "2008-05-08",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "33ae04f58e746f3608b39e4f147dbbf2477c21b9e9f0057169c294fd9672a845"
+    },
+    {
+     "id": "NOR40173500",
+     "from": "2015-08-15",
+     "to": "2019-07-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 115/2015",
+     "sha256": "3ec4cbc48b4a47f72db855c93055d84f5771028036fdc7831605c568f7c03a86"
+    },
+    {
+     "id": "NOR40216188",
+     "from": "2019-07-21",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 62/2019",
+     "sha256": "5d411403a385c13e557c8d40716040d3c264a3b4abc0a5f1b3ce8e06787258ae"
+    }
+   ]
+  },
+  {
+   "apa": "§ 20",
+   "file": "par-0020.md",
+   "versions": [
+    {
+     "id": "NOR40043695",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "0483cba094fbc76b0e700dcb6bdcf1c8fa974afd4e28785e9b3701a99890e43b"
+    }
+   ]
+  },
+  {
+   "apa": "§ 21",
+   "file": "par-0021.md",
+   "versions": [
+    {
+     "id": "NOR40043696",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "10282bfa2901ec267ee1b8dbc3fde51946bdabd82d833a9dc56b8de980c8a393"
+    },
+    {
+     "id": "NOR40080883",
+     "from": "2006-08-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "57d282a0dcf81ac8bda32d5536de209dd54901f36c378c035610a9ec44e590ac"
+    }
+   ]
+  },
+  {
+   "apa": "§ 22",
+   "file": "par-0022.md",
+   "versions": [
+    {
+     "id": "NOR40043697",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "3f460007d15315fcfb46118094552066f391efc829e69d5ea192f8b63fd71b4e"
+    },
+    {
+     "id": "NOR40080884",
+     "from": "2006-08-03",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "8b60d626165be495ae477e9eb5554cbbdbe037c3c037bbafe843d7c1ed607342"
+    },
+    {
+     "id": "NOR40097988",
+     "from": "2008-05-08",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "ca1d9a16bf09403cc8018adbd3cf00ce123750ef7bb5ee0377b79b4371318754"
+    },
+    {
+     "id": "NOR40279102",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "0f5014a486b9fd1ccc283690aae6ec31234eab12d9c3153f08841ba5154cd87e"
+    }
+   ]
+  },
+  {
+   "apa": "§ 23",
+   "file": "par-0023.md",
+   "versions": [
+    {
+     "id": "NOR40043698",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "d930144f47f7a18ff003bd5e0ac8223409c6168fa56964ee5f62989bc3d5a5bb"
+    },
+    {
+     "id": "NOR40080885",
+     "from": "2006-08-03",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "b6153ff9ec60601d1cea25421b6df37c7959a762ef034555ddf107dafecaaf38"
+    },
+    {
+     "id": "NOR40097989",
+     "from": "2008-05-08",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "7054054e35bfcde0bdbeff9c1fce4d0488fd991f9c359837041d6d5b2bbe0567"
+    },
+    {
+     "id": "NOR40204797",
+     "from": "2018-08-21",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "154c33dfe12897360785764ca7392be8dbb4766fd7e17fa785c6899353c29ac0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 24",
+   "file": "par-0024.md",
+   "versions": [
+    {
+     "id": "NOR40043699",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "a40ffd27b8ae1b47f37691528c0fa5771d0959e97206b9a3d659062c6bde76c2"
+    },
+    {
+     "id": "NOR40080886",
+     "from": "2006-08-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "35cd66b249f579b46731839551d565dee67effb666646ad6867e892e3c3a32e9"
+    }
+   ]
+  },
+  {
+   "apa": "§ 25",
+   "file": "par-0025.md",
+   "versions": [
+    {
+     "id": "NOR40043700",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "538f605f343887b3c8b86ffbf1d3e2ee93855e13880637b5d7db167b8b7876a7"
+    }
+   ]
+  },
+  {
+   "apa": "§ 26",
+   "file": "par-0026.md",
+   "versions": [
+    {
+     "id": "NOR40043701",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "edfe2359569affd4c52df0af845a621fde712831eece1be2220d5eac0098d426"
+    }
+   ]
+  },
+  {
+   "apa": "§ 27",
+   "file": "par-0027.md",
+   "versions": [
+    {
+     "id": "NOR40043702",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "6b5752a0290eec2ad5866c96a8552676a5b05eed0b3b72a7e8e484d90057dfb0"
+    }
+   ]
+  },
+  {
+   "apa": "§ 28",
+   "file": "par-0028.md",
+   "versions": [
+    {
+     "id": "NOR40043703",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "389609932ccdc0258d3970494198b4b89a6f41af34225aa3d805dc2f73c544a8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 29",
+   "file": "par-0029.md",
+   "versions": [
+    {
+     "id": "NOR40043704",
+     "from": "2003-09-01",
+     "to": "2005-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "eddf30c3cedb14928147226c5b2ebc8f3afbb9cf860ca56e54d8975fc96e5371"
+    },
+    {
+     "id": "NOR40064746",
+     "from": "2005-07-01",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 37/2005",
+     "sha256": "e84a68a002ccb2848ecd0174e6aca83ad99612ada809a3bbf3b4cce4ef807f7c"
+    },
+    {
+     "id": "NOR40279103",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "5b81872581b0a81935ee2e0be6d7512ba9a454613e0116a08f270f3e22f90b3a"
+    }
+   ]
+  },
+  {
+   "apa": "§ 30",
+   "file": "par-0030.md",
+   "versions": [
+    {
+     "id": "NOR40043705",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "203459375e88a97e71bc5e7dca8a514ba048b427fe53882e8707397edcc381b8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 31",
+   "file": "par-0031.md",
+   "versions": [
+    {
+     "id": "NOR40043706",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "fdc816292d54f392dfc06c737c35230c589927af2c555b731ebe50995e84113e"
+    }
+   ]
+  },
+  {
+   "apa": "§ 32",
+   "file": "par-0032.md",
+   "versions": [
+    {
+     "id": "NOR40043707",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "a082bba28ba4c92e4a11270ea8033c6b345bfff5bd5c6257f2d29d87a477524a"
+    },
+    {
+     "id": "NOR40080887",
+     "from": "2006-08-03",
+     "to": "2011-08-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "d34c928bc8632b09f2b83cb725577084211f6e80e2f24683ed11ad53b63db75a"
+    },
+    {
+     "id": "NOR40130318",
+     "from": "2011-09-01",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "bb3fa938f4cd8dc56fb83b4c71922b0df9be278930d39d48cc0e1834cad86048"
+    },
+    {
+     "id": "NOR40204798",
+     "from": "2018-08-21",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "137be1d08be5f1df8a60cacbd9164e0c876f79320f60c23ebd9bb8cdb08e71f9"
+    }
+   ]
+  },
+  {
+   "apa": "§ 33",
+   "file": "par-0033.md",
+   "versions": [
+    {
+     "id": "NOR40043708",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "e466e1e6e0f1310d823cafacbd6e95ee955cb0edeadd36f484bb489df9aa1f55"
+    },
+    {
+     "id": "NOR40080888",
+     "from": "2006-08-03",
+     "to": "2011-08-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "35c0a0ec71028618c25bb3a7cdca7312a113ae0d82456d65d72a026d15fad564"
+    },
+    {
+     "id": "NOR40130319",
+     "from": "2011-09-01",
+     "to": "2013-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "a448e00df0139a25809e583265a2701d9d2974264242903e020a817e81b1e752"
+    },
+    {
+     "id": "NOR40155665",
+     "from": "2013-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 184/2013",
+     "sha256": "12f86a5a3ac6e67dcfa91b6a716afac30db16504ca71a4d73a81edd5d808e377"
+    }
+   ]
+  },
+  {
+   "apa": "§ 34",
+   "file": "par-0034.md",
+   "versions": [
+    {
+     "id": "NOR40043709",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "74632e5b42dabc7bd3ed905a6d5529e4384c57df0e685aabd7e40b4efdc397e6"
+    },
+    {
+     "id": "NOR40080889",
+     "from": "2006-08-03",
+     "to": "2009-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "a6a5c823e6e479b7018039bcb0c0a227a11c2751f02d1d3a736ec343b894316e"
+    },
+    {
+     "id": "NOR40115444",
+     "from": "2010-01-01",
+     "to": "2011-08-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 152/2009",
+     "sha256": "be64bed6b07624e721f81ed085b335a7160984d3ded7071157f002218aba6e65"
+    },
+    {
+     "id": "NOR40130320",
+     "from": "2011-09-01",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "ee98445da0dd8a2022e2465328595553e4f591f7275dde7c2bd092a784165051"
+    },
+    {
+     "id": "NOR40173501",
+     "from": "2015-08-15",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 115/2015",
+     "sha256": "a63293534b3b8cb8a7858176713f8ba1cf3bbee62495aafad39cd5aa86023d99"
+    },
+    {
+     "id": "NOR40204799",
+     "from": "2018-08-21",
+     "to": "2019-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "2281c015c9540cf1799fd37ba5d05c245a4669286a6c0e8a70e7844829e3b1cf"
+    },
+    {
+     "id": "NOR40214232",
+     "from": "2019-07-01",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 46/2019",
+     "sha256": "f31111c3e877110c13e8d4e58dd7601523f29c2f26f4093b23bb5c56a83bd1a2"
+    },
+    {
+     "id": "NOR40279104",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "130990a61ed3fd660d588f7292ebf3c010f9d5462605cf2df3afb2e83efeec56"
+    }
+   ]
+  },
+  {
+   "apa": "§ 35",
+   "file": "par-0035.md",
+   "versions": [
+    {
+     "id": "NOR40043710",
+     "from": "2003-09-01",
+     "to": "2012-06-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "b96705c7ec8f39d86d415756f21934199b3ea48ff73ac4d340088cef5c408b4a"
+    },
+    {
+     "id": "NOR40141299",
+     "from": "2012-07-01",
+     "to": "2013-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 83/2012",
+     "sha256": "c964d042e5bb2cf2602c9a1b63fafb92dfb025d4ba96bea3c6fc32bf2532d47f"
+    },
+    {
+     "id": "NOR40155666",
+     "from": "2013-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 184/2013",
+     "sha256": "5dd8403cf4f1802b00806a6f792ccf47454d0fe3c47fb98dd7a0f8b5978a155f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 36",
+   "file": "par-0036.md",
+   "versions": [
+    {
+     "id": "NOR40043711",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "4e3e510f0092218b23fd2c83e790b3a46adee8cb78cc33286670c933ed9ccc2d"
+    },
+    {
+     "id": "NOR40080890",
+     "from": "2006-08-03",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "f0bff6f81d370cf018b7f350d68629d52d227c023ccd07edfa98da8e1074ca1d"
+    },
+    {
+     "id": "NOR40097990",
+     "from": "2008-05-08",
+     "to": "2019-07-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "2808a8fe07d6d75aa7aeab1bac9dfd33b72001c68839abbd87b0c0f5e326fe8e"
+    },
+    {
+     "id": "NOR40216189",
+     "from": "2019-07-21",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 62/2019",
+     "sha256": "dc4cd36bc152dadf844e81aa8bd21f948b37c09cd93260d7ea3f253721f63db0"
+    },
+    {
+     "id": "NOR40239631",
+     "from": "2021-12-11",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "fbc95844041b7c7f356fde561c329f6f5138f8a5bbf0a08005ba44ff2f202571"
+    }
+   ]
+  },
+  {
+   "apa": "§ 37",
+   "file": "par-0037.md",
+   "versions": [
+    {
+     "id": "NOR40043712",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "caeb66618a65ed5375cb16b47642aa15f788da6f43eee15d9e174347bf530c76"
+    }
+   ]
+  },
+  {
+   "apa": "§ 38",
+   "file": "par-0038.md",
+   "versions": [
+    {
+     "id": "NOR40043713",
+     "from": "2003-09-01",
+     "to": "2006-03-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "ee5516e48e2a29b2bb04fcdbff15908cd3ff1a54134bdd8f303ce941d2659493"
+    },
+    {
+     "id": "NOR40076249",
+     "from": "2006-03-31",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 48/2006",
+     "sha256": "aaaa7686a95a319e7729f3138c64306be47d92fc68c0f95ba22d9943cbfaa64a"
+    },
+    {
+     "id": "NOR40097991",
+     "from": "2008-05-08",
+     "to": "2011-08-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "a9c83b4195d75fe603d7656dfa54368ac819de0bf8c61298b5470a4d3abe7c69"
+    },
+    {
+     "id": "NOR40130321",
+     "from": "2011-09-01",
+     "to": "2012-04-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "d35dd8004001949304c2f7c9cffc7c0120d8e643250a9ff194cbdb6f3b4685e2"
+    },
+    {
+     "id": "NOR40137827",
+     "from": "2012-05-01",
+     "to": "2013-12-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 35/2012",
+     "sha256": "ce3184e48a05199bfb816bcd6fcdf5580738d78fe4125925313032fdeb99a685"
+    },
+    {
+     "id": "NOR40149131",
+     "from": "2014-01-01",
+     "to": "2018-01-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 70/2013",
+     "sha256": "5e5e9f32da65c54ac268029d913dc6d7fc5c98e88554cd1de7f0c525346a12d9"
+    },
+    {
+     "id": "NOR40195252",
+     "from": "2018-01-03",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "0a977c8ebdbe7fe208e0d92505126eea1b8854166081e374027ad1a2c366ba36"
+    },
+    {
+     "id": "NOR40204800",
+     "from": "2018-08-21",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "68f2c276cd7b42b119474d30fc40668006e83024eb29598393273834088ff99d"
+    },
+    {
+     "id": "NOR40239632",
+     "from": "2021-12-11",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "ce59867926a0de3dfcea9637d9c9847f6af21afdfd2b96f14be07845819f1f82"
+    }
+   ]
+  },
+  {
+   "apa": "§ 39",
+   "file": "par-0039.md",
+   "versions": [
+    {
+     "id": "NOR40043714",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "5883bf0a9d23b0e21d5d3b7c9b99f0bddc09522a3a5b8c6ccac3e2e25925c78f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 40",
+   "file": "par-0040.md",
+   "versions": [
+    {
+     "id": "NOR40043715",
+     "from": "2003-09-01",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "2da2461a63e725b587d9fffb6f420a7a38eb256a271d33852b2edb5cce47cb4d"
+    },
+    {
+     "id": "NOR40080891",
+     "from": "2006-08-03",
+     "to": "2012-03-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "4a87544d4848b97d31f0c874a70e785a85728341b18307f773d6db577d5e7072"
+    },
+    {
+     "id": "NOR40124278",
+     "from": "2012-04-01",
+     "to": "2013-07-29",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 111/2010",
+     "sha256": "600d4242ad99e7c805210361e01109d9f7d69ac0b9bde75c531efa2eb91a2ea6"
+    },
+    {
+     "id": "NOR40153750",
+     "from": "2013-07-30",
+     "to": "2014-08-11",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "dd3ce8cde0abf1061ff88d1edaa0e6d95b0e1f733088e9cfce5317f01f9d4857"
+    },
+    {
+     "id": "NOR40163796",
+     "from": "2014-08-12",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 70/2014",
+     "sha256": "c59cbba0a448f5828f80757c2508303ff3a47c40923383586f7e322ce2243233"
+    },
+    {
+     "id": "NOR40173502",
+     "from": "2015-08-15",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 115/2015",
+     "sha256": "8fb34cfc832f83f902cfb333520911ae036f9b9a748f1e0f33d6b202604efab2"
+    },
+    {
+     "id": "NOR40204801",
+     "from": "2018-08-21",
+     "to": "2018-11-22",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "db811a65c8e6f8eab5b027cf893cf117984cc837f76ac9df1e1e180159804244"
+    },
+    {
+     "id": "NOR40208817",
+     "from": "2018-11-23",
+     "to": "2019-07-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 76/2018",
+     "sha256": "9a69b73cf4cdb35e9349a464a0bbad4b247163f08839d3a8a6475c0264ecf32a"
+    },
+    {
+     "id": "NOR40216190",
+     "from": "2019-07-21",
+     "to": "2024-07-19",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 62/2019",
+     "sha256": "af9cd0b5ced107f817222908d3323f77f364291b3b5e464e21cc4d402c2b91bc"
+    },
+    {
+     "id": "NOR40263489",
+     "from": "2024-07-20",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 113/2024",
+     "sha256": "448615b2d490d96fbff9d1e682bb959f0a5b9d4e6b0b0dcc5870683835c00777"
+    }
+   ]
+  },
+  {
+   "apa": "§ 41",
+   "file": "par-0041.md",
+   "versions": [
+    {
+     "id": "NOR40043716",
+     "from": "2003-09-01",
+     "to": "2013-07-29",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "d41d6ed95c64cb0dafaf4dbd80864d39ce2c14b2df25d40731d46e65283b1d58"
+    },
+    {
+     "id": "NOR40153751",
+     "from": "2013-07-30",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "7245d5bff8dcc02abbf7cab2888e965b39bbb30567190ec6b53c0251c238c0f6"
+    },
+    {
+     "id": "NOR40173503",
+     "from": "2015-08-15",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 115/2015",
+     "sha256": "204cc54dea507df02192b930b99845b39271251ca3cf9e2b1ac9be5d14ed5ac1"
+    }
+   ]
+  },
+  {
+   "apa": "§ 42",
+   "file": "par-0042.md",
+   "versions": [
+    {
+     "id": "NOR40043717",
+     "from": "2003-09-01",
+     "to": "2012-03-31",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "16109fbe07349ad07b2f1031216ec8b38ac2fc7e727cb908839b591e1956f6dd"
+    },
+    {
+     "id": "NOR40124279",
+     "from": "2012-04-01",
+     "to": "2013-07-29",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 111/2010",
+     "sha256": "834265a0c5d620395dd796fb5ed33357b974a9454ce1264fbc4da77e253c6d28"
+    },
+    {
+     "id": "NOR40153752",
+     "from": "2013-07-30",
+     "to": "2014-08-11",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "9260a73cbc6917f72c2dbc7a82e8d84bb0a18145ca4bbfa4c2d894b302791407"
+    },
+    {
+     "id": "NOR40163797",
+     "from": "2014-08-12",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 70/2014",
+     "sha256": "738686e146cd6c53ce0b68160d2b6ca33762d71099904e1b41b3c49bf3629fa7"
+    }
+   ]
+  },
+  {
+   "apa": "§ 43",
+   "file": "par-0043.md",
+   "versions": [
+    {
+     "id": "NOR40043718",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "61e45aa3a01cd5d2e3aba8c832eef677babd7f59e0b8eb7b1d76c1a96aa25aae"
+    }
+   ]
+  },
+  {
+   "apa": "§ 43a",
+   "file": "par-0043a.md",
+   "versions": [
+    {
+     "id": "NOR40153755",
+     "from": "2013-07-22",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "ae31001260331e1baa835cbc0e4c1db8a49823f642bbcea161ce483db734e448"
+    },
+    {
+     "id": "NOR40239635",
+     "from": "2021-12-11",
+     "to": "2025-07-23",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "9d1932afcd48488dea7404bcf5f98d9cfbec3bd2fa9c90ba5bb452c304aedcac"
+    },
+    {
+     "id": "NOR40270426",
+     "from": "2025-07-24",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 34/2025",
+     "sha256": "3ca0164bdd7c6755cd56d8d07d861f1389831808b23ff3f5abf5053cf199dee3"
+    },
+    {
+     "id": "NOR40279105",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "d1919b4e687a40813994544c79665eec94430a5d9435563fe272c7b946fc8605"
+    }
+   ]
+  },
+  {
+   "apa": "§ 43b",
+   "file": "par-0043b.md",
+   "versions": [
+    {
+     "id": "NOR40245933",
+     "from": "2022-07-20",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 112/2022",
+     "sha256": "2763d36ce58bd091aa8fec33dced51968abfd5b8d6a9027899273623721bee48"
+    }
+   ]
+  },
+  {
+   "apa": "§ 44",
+   "file": "par-0044.md",
+   "versions": [
+    {
+     "id": "NOR40043719",
+     "from": "2003-09-01",
+     "to": "2005-06-09",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "f60ec4a73ac7b7e088ca980798e23e34d2784eac21fd6b72593bd62ce8d8ce4f"
+    },
+    {
+     "id": "NOR40064747",
+     "from": "2005-06-10",
+     "to": "2006-08-02",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 37/2005",
+     "sha256": "f00a6a5c0add75a13d73b5e127c9d12a405d5a6e2d1c72b3006c512c2a032b3d"
+    },
+    {
+     "id": "NOR40080892",
+     "from": "2006-08-03",
+     "to": "2008-05-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "83671a2045b8b37d1f9f0c30abf1efac61a0e324b6ded591d3f0ace1f29b2648"
+    },
+    {
+     "id": "NOR40097992",
+     "from": "2008-05-08",
+     "to": "2009-12-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 69/2008",
+     "sha256": "4d26143e0e2000c7c104ce251ace18ea9a389712cb993cb830283456c296dc37"
+    },
+    {
+     "id": "NOR40115445",
+     "from": "2009-12-31",
+     "to": "2010-12-30",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 152/2009",
+     "sha256": "1bf75c13ad66497b05b06bedccf335e584a50d5753296ba701b2088bcf40bd98"
+    },
+    {
+     "id": "NOR40124280",
+     "from": "2010-12-31",
+     "to": "2011-08-01",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 111/2010",
+     "sha256": "acfb04c647a88990e684c2fb9d6bc380793f29b564a3f858e436b453e426f4db"
+    },
+    {
+     "id": "NOR40130322",
+     "from": "2011-08-02",
+     "to": "2011-12-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 77/2011",
+     "sha256": "d1d86f274f0606d61594d4bdc1ad7ee454dee92687d4732fbc21ff1084806b84"
+    },
+    {
+     "id": "NOR40133325",
+     "from": "2011-12-08",
+     "to": "2012-04-24",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 112/2011",
+     "sha256": "7b2176dacef9cbfc829903e71c036836b166e144eacaee4344b7b94ced7e94de"
+    },
+    {
+     "id": "NOR40137828",
+     "from": "2012-04-25",
+     "to": "2012-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 35/2012",
+     "sha256": "dbde518af43fada731ed84666283b0ba4494975f8b1ddddc76c23edd53bdaed6"
+    },
+    {
+     "id": "NOR40141300",
+     "from": "2012-08-15",
+     "to": "2013-04-17",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 83/2012",
+     "sha256": "635ff58b194a2e1935f6e2e5d9d81666e6e424e91de36137df8188b2905ba806"
+    },
+    {
+     "id": "NOR40149132",
+     "from": "2013-04-18",
+     "to": "2013-07-29",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 70/2013",
+     "sha256": "bb92df679480388d59964a95781e04eef0aad7bf2ff7f232bb4cc614a5a41237"
+    },
+    {
+     "id": "NOR40153753",
+     "from": "2013-07-30",
+     "to": "2013-08-07",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 135/2013",
+     "sha256": "c11f797823089ea7b929e209f0b3429d56efa807cc376207ce942905af1d741a"
+    },
+    {
+     "id": "NOR40155667",
+     "from": "2013-08-08",
+     "to": "2014-08-11",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 184/2013",
+     "sha256": "f419b97bc7b0de1007ef95b373242b56ba02cdc5464c3601765b2e0b34ed8689"
+    },
+    {
+     "id": "NOR40163798",
+     "from": "2014-08-12",
+     "to": "2015-08-14",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 70/2014",
+     "sha256": "b26b8e30fe134c160e02e05ec30c6f87682eb7ecbd7912dad95ed9b56c18741c"
+    },
+    {
+     "id": "NOR40173504",
+     "from": "2015-08-15",
+     "to": "2017-07-26",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 115/2015",
+     "sha256": "00e66872f6124a0a101794fd65c2cbe36e66a38d5a6ff71110d14bda5139243b"
+    },
+    {
+     "id": "NOR40195253",
+     "from": "2017-07-27",
+     "to": "2018-08-20",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 107/2017",
+     "sha256": "bf6d86952431a3718838912ca8dd9766e399bfda9fe16bd5ab2f77bf1f24ba54"
+    },
+    {
+     "id": "NOR40204802",
+     "from": "2018-08-21",
+     "to": "2018-11-22",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 67/2018",
+     "sha256": "9596a97f5e8bd18792eb6740b1c29b82881b99d2ad91e8fa435cde9912d1a80c"
+    },
+    {
+     "id": "NOR40208818",
+     "from": "2018-11-23",
+     "to": "2019-05-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 76/2018",
+     "sha256": "d6cd46f6bcafd9067cfa2159c1f44bcde3362496a7e6d7d47a5dfc8953ff12bb"
+    },
+    {
+     "id": "NOR40214233",
+     "from": "2019-05-29",
+     "to": "2019-07-22",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 46/2019",
+     "sha256": "b6d8cda2317e910cd6220377f02a7ebd2c78dd29beeee544cec38077756ab215"
+    },
+    {
+     "id": "NOR40216191",
+     "from": "2019-07-23",
+     "to": "2021-12-10",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 62/2019",
+     "sha256": "21f0aa604e0e2fc57683956a57a5b45a973fda43a45ac0f2c6ccbe59220eb6a7"
+    },
+    {
+     "id": "NOR40239634",
+     "from": "2021-12-11",
+     "to": "2022-07-19",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 198/2021",
+     "sha256": "e373e7e4d566d95087c9808d373dd46b915152a8f2451dff5837c23108072e22"
+    },
+    {
+     "id": "NOR40245932",
+     "from": "2022-07-20",
+     "to": "2026-07-28",
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 112/2022",
+     "sha256": "9e8af736c07b8c3a68a6e633779e8a285740a02a9e6f39caaa587bc99e44c343"
+    },
+    {
+     "id": "NOR40279106",
+     "from": "2026-07-29",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 57/2026",
+     "sha256": "6198a0212a86b7e8f5147fad716164d7b1903763ba8fd1830eaf2e39f40362b6"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 1",
+   "file": "anl-1.md",
+   "versions": [
+    {
+     "id": "NOR40043720",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "4b97679b4a8956ecc8b524a1e34c91f44eca533669b8eb3309c93c0d98d329fd"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 2",
+   "file": "anl-2.md",
+   "versions": [
+    {
+     "id": "NOR40043721",
+     "from": "2003-09-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003",
+     "sha256": "93039694a74e9f330571e47f295b2e30c1254b52e3a39c732bcd5a8d4423dd35"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 3",
+   "file": "anl-3.md",
+   "versions": [
+    {
+     "id": "NOR40080894",
+     "from": "2007-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. I Nr. 80/2003 zuletzt geändert durch BGBl. I Nr. 134/2006",
+     "sha256": "f30348b3996ff01b52e3b4bb8bb8262d5e009bada9aaa79f95a69d855b4baaf1"
+    }
+   ]
+  }
+ ],
+ "data_notes": [
+  "§ 33: NOR40130319 (2011-09-01..2013-12-31) overlaps NOR40155665 from 2013-01-01; the later version is used from its first day",
+  "§ 35: NOR40141299 (2012-07-01..2013-12-31) overlaps NOR40155666 from 2013-01-01; the later version is used from its first day",
+  "Art. 1: NOR40097993 (2008-05-08..None) overlaps NOR40130323 from 2011-08-02; the later version is used from its first day",
+  "Art. 1: NOR40130323 (2011-08-02..None) overlaps NOR40153756 from 2013-07-30; the later version is used from its first day",
+  "Art. 1: NOR40153756 (2013-07-30..None) overlaps NOR40155668 from 2013-08-08; the later version is used from its first day",
+  "Art. 1: NOR40155668 (2013-08-08..None) overlaps NOR40163785 from 2014-08-12; the later version is used from its first day",
+  "Art. 1: NOR40163785 (2014-08-12..None) overlaps NOR40173505 from 2015-08-15; the later version is used from its first day",
+  "Art. 1: NOR40173505 (2015-08-15..None) overlaps NOR40195249 from 2017-07-27; the later version is used from its first day"
+ ]
+}
