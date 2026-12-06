@@ -6,12 +6,17 @@
 
 Each commit carries the day its change took effect in an `In-force:` trailer (git cannot store dates before 1970, so
 the trailer, not the commit date, is the source of truth). The text in force on a day is the last commit on or before
-it. Changes published but not yet in force are on the branch `future`; a date after today reads from there.
-Standard library only.
+it. Changes published but not yet in force are on the branch `future`, where there is one; a date after today reads
+from there.
+
+An act is named by its short name (`azg`) or by its folder (`bundesgesetze/1969/azg`). data/ordner.json gives each
+short name its folder; before the folders were sorted by kind and year (2026-12-06) each act was at the top level under
+its short name, so both places are read. Standard library only.
 """
 from __future__ import annotations
 
 import datetime as dt
+import json
 import re
 import subprocess
 import sys
@@ -35,15 +40,35 @@ def natural_key(path: str) -> tuple:
     return tuple(out)
 
 
-def commit_on(day: str, act: str) -> str:
+def act_folders(act: str) -> list[str]:
+    """The act's folder now and, for the history before the folders were sorted, its old top-level folder."""
+    try:
+        ordner = json.loads(git('show', 'main:data/ordner.json'))
+    except (subprocess.CalledProcessError, ValueError):
+        ordner = {}
+    slug = act.rsplit('/', 1)[-1]
+    folder = ordner.get(slug) or act
+    return list(dict.fromkeys([folder, slug]))
+
+
+def commit_on(day: str, folders: list[str]) -> str:
     future = day > dt.date.today().isoformat() and git('branch', '--list', 'future').strip()
     out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', 'future' if future else 'main',
-              '--', f'{act}/')
+              '--', *(f'{f}/' for f in folders))
     for line in out.splitlines():
         h, _, d = line.partition('\t')
         if d.strip() and d.strip() <= day:
             return h
     return ''
+
+
+def files_at(commit: str, folders: list[str]) -> tuple[str, list[str]]:
+    """The folder the act was in at the commit, and its text files there."""
+    for folder in folders:
+        files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{folder}/').split('\n') if f.endswith('.md')]
+        if files:
+            return folder, files
+    return folders[0], []
 
 
 def candidates(key: str) -> list[str]:
@@ -68,14 +93,15 @@ def main():
         sys.exit(__doc__)
     day, act = sys.argv[1], sys.argv[2].strip('/')
     dt.date.fromisoformat(day)
-    commit = commit_on(day, act)
+    folders = act_folders(act)
+    commit = commit_on(day, folders)
     if not commit:
         sys.exit(f'{act} is not in the record on {day}.')
-    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{act}/').split('\n') if f.endswith('.md')]
+    folder, files = files_at(commit, folders)
     if len(sys.argv) > 3:
         key = ' '.join(sys.argv[3:])
         names = candidates(key)
-        hits = [f for f in files if f[len(act) + 1:] in names or any(f.endswith('/' + nm) for nm in names)]
+        hits = [f for f in files if f[len(folder) + 1:] in names or any(f.endswith('/' + nm) for nm in names)]
         if not hits:
             sys.exit(f'{act} {key} was not in the text on {day}.')
         sys.stdout.write(git('show', f'{commit}:{sorted(hits, key=natural_key)[0]}'))

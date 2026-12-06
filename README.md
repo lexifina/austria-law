@@ -11,9 +11,9 @@ Das Bundesrecht Österreichs als Git-Historie: eine Datei je Bestimmung (jeder P
 
 Teil von [lexifina/global-law](https://github.com/lexifina/global-law), einer Git-Historie für das Recht aller Länder: Dies ist das Bundesrecht Österreichs, das global-law unter `austria/bund/acts/` liest.
 
-**Was es jetzt enthält:** das Bundes-Verfassungsgesetz (B-VG) und 99 weitere Bundesgesetze und Verordnungen aus dem RIS, darunter ABGB, UGB, StGB, ZPO und ASVG, mit 16.703 Bestimmungen in 46.113 Fassungen, in 4.513 datierten Commits von 1812 bis 2026-11-02. [`REPRODUCE.md`](REPRODUCE.md) führt jedes Gesetz mit Gesetzesnummer, Bestimmungen und Fassungen an; [`gesetze.csv`](gesetze.csv) führt jedes Gesetz, das eine Änderung vorgenommen hat, mit dem Tag seines Inkrafttretens an.
+**Was es jetzt enthält:** 1.706 Bundesgesetze und Verordnungen aus dem RIS (das Bundes-Verfassungsgesetz (B-VG) und 44 weitere Bundesverfassungsgesetze, 1.649 Bundesgesetze und 12 Verordnungen), darunter ABGB, UGB, StGB, ZPO und ASVG, mit 52.848 Bestimmungen in 114.957 Fassungen, in 16.348 datierten Commits von 1812 bis 2026-12-03. [`data/fassungen.json`](data/fassungen.json) und [`data/fassungen/`](data/fassungen/) führen jedes Gesetz mit Gesetzesnummer, Bestimmungen und Fassungen an; [`gesetze.csv`](gesetze.csv) führt jedes Gesetz, das eine Änderung vorgenommen hat, mit dem Tag seines Inkrafttretens an.
 
-Jedes Gesetz ist ein Ordner und jede Bestimmung eine Datei, benannt nach ihrer Bezeichnung im RIS (`azg/par-0009.md` ist § 9 Arbeitszeitgesetz; `b-vg/art-010.md` ist Art. 10 B-VG); Paragraphen innerhalb eines Artikels liegen in dessen Ordner (`dsg/art-002/par-0024.md`). Jeder Absatz ist eine Zeile.
+Jedes Gesetz liegt in `<Art>/<Jahr>/<Kurzname>/`: die Art, wie das RIS sie angibt (`bundesverfassungsgesetze/`, `bundesgesetze/`, `verordnungen/`, `kundmachungen/`), das Jahr der Stammfassung und die Abkürzung ([STRUCTURE.md](STRUCTURE.md)). Jede Bestimmung ist eine Datei, benannt nach ihrer Bezeichnung im RIS (`bundesgesetze/1969/azg/par-0009.md` ist § 9 Arbeitszeitgesetz, BGBl. Nr. 461/1969; `bundesverfassungsgesetze/1930/b-vg/art-010.md` ist Art. 10 B-VG); Paragraphen innerhalb eines Artikels liegen in dessen Ordner (`bundesgesetze/1999/dsg/art-002/par-0024.md`). Jeder Absatz ist eine Zeile. Bis 2026-12-06 lag der Ordner jedes Gesetzes auf oberster Ebene (`azg/`); [`data/ordner.json`](data/ordner.json) ordnet jedem Kurznamen seinen Ordner zu, und `git log --follow`, `git blame` und `tools/stand_am.py` lesen über die Verschiebung hinweg.
 
 Der Text ist auf Deutsch, so wie ihn das RIS veröffentlicht. Eine englische Übersetzung ist nicht Teil dieses Bestands.
 
@@ -21,9 +21,9 @@ Der Text ist auf Deutsch, so wie ihn das RIS veröffentlicht. Eine englische Üb
 
 | Frage | Befehl |
 | --- | --- |
-| Jede Änderung von § 9 Arbeitszeitgesetz | `git log -p --word-diff -- azg/par-0009.md` |
-| Welches Gesetz hat jeden Absatz von § 9 geschrieben? | `git blame azg/par-0009.md` |
-| Jede Fassung des Arbeitszeitgesetzes, mit dem Tag ihres Inkrafttretens | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- azg` |
+| Jede Änderung von § 9 Arbeitszeitgesetz | `git log --follow -p --word-diff -- bundesgesetze/1969/azg/par-0009.md` |
+| Welches Gesetz hat jeden Absatz von § 9 geschrieben? | `git blame bundesgesetze/1969/azg/par-0009.md` |
+| Jede Fassung des Arbeitszeitgesetzes, mit dem Tag ihres Inkrafttretens | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- bundesgesetze/1969/azg azg` |
 | § 9 in der am 1. Jänner 2018 geltenden Fassung | `python tools/stand_am.py 2018-01-01 azg 9` |
 
 **Außerhalb von Git** stellen wir diesen Bestand auch öffentlich und kostenlos bereit:
@@ -40,7 +40,7 @@ Beide Assistenten lesen den Bestand über den kostenlosen Connector Global law (
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add austria/bund/acts
-python3 tools/law.py show 2026-01-01 austria/bund/acts/azg/par-0009.md
+python3 tools/law.py show 2026-01-01 austria/bund/acts/bundesgesetze/1969/azg/par-0009.md
 ```
 
 In Claude Code, Cursor, VS Code oder Codex geöffnet, startet der Klon auch einen lokalen MCP-Server mit denselben Werkzeugen ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -51,7 +51,7 @@ Jeder Commit ist mit 12 Uhr Wiener Zeit (Europe/Vienna) des Tages datiert, an de
 
 - bei jeder Fassung ihr erster Tag im RIS (Inkrafttretensdatum); endet die letzte Fassung einer Bestimmung (Außerkrafttretensdatum) und folgt keine neue, wird ihre Datei am Tag danach entfernt;
 - Git kann keine Daten vor 1970 speichern, daher sind die 212 früheren Commits ab 1970-01-01 datiert, jeweils eine Sekunde auseinander, mit dem tatsächlichen Tag in `In-force:`. Fragen Sie nach einem Datum mit `tools/stand_am.py`, nicht mit `git log --before`;
-- kundgemachte, aber noch nicht in Kraft getretene Änderungen stehen im Zweig `future`, nie in `main`.
+- kundgemachte, aber noch nicht in Kraft getretene Änderungen stehen nie vor dem Tag ihres Inkrafttretens in `main`.
 
 Jede Änderung wird dem Gesetz zugeschrieben, das das RIS für die Fassung nennt („zuletzt geändert durch“, etwa `BGBl. I Nr. 53/2018`), mit einer Adresse, die auf `@ris.invalid` endet. Nennt das RIS kein Gesetz, wird die Änderung nach dem Datum dem einen Gesetz zugeschrieben, das es für die an diesem Tag beginnenden Fassungen des Gesetzes nennt (`Evidence: date only`). Andernfalls, etwa bei einer Fassung, für die das RIS dasselbe Gesetz nennt wie für die vorherige, wird kein Gesetz zugeschrieben: Der Commit stammt von `RIS (Bundeskanzleramt)` (585 von 4.513 Commits) und nennt meist die in Frage kommenden Gesetze in `Candidate:`-Trailern.
 
@@ -65,7 +65,7 @@ Jede Änderung wird dem Gesetz zugeschrieben, das das RIS für die Fassung nennt
 
 ## Was es nicht zeigt
 
-- **Den Großteil des Bundesrechts.** Die 100 Gesetze und Verordnungen sind die Verfassung, die großen Kodifikationen und die wichtigsten Gesetze von Bereichen wie Verwaltungs-, Arbeits-, Sozial-, Steuer-, Energie-, Umwelt- und Verkehrsrecht; das übrige konsolidierte Bundesrecht des RIS ist noch nicht hier (`tools/build.py` nimmt jedes Gesetz über seine Gesetzesnummer auf).
+- **Den Großteil des Bundesrechts.** Die 1.706 Gesetze und Verordnungen sind etwa ein Viertel der 7.139 geltenden Bundesgesetze, Bundesverfassungsgesetze, Verordnungen und Kundmachungen (ohne Staatsverträge); das übrige konsolidierte Bundesrecht des RIS wird Gesetz für Gesetz angefügt, Verfassungsgesetze und Gesetze zuerst (`tools/build.py` nimmt jedes Gesetz über seine Gesetzesnummer auf).
 - **Texte, die älter sind als die Historie des RIS.** Eine Bestimmung beginnt mit ihrer ersten Fassung im RIS, oft später als das Gesetz (§ 9 AZG ab 1994, das Gesetz von 1969); davor fehlt ihre Datei, was nicht bedeutet, dass sie nicht gegolten hat.
 - **Welches von zwei Gesetzen desselben Tages** eine Änderung vorgenommen hat, wo das RIS es nicht sagt: Diese Commits stammen von `RIS (Bundeskanzleramt)`.
 - **Landesrecht.** Das burgenländische Landesrecht liegt in [austria-burgenland-law](https://github.com/lexifina/austria-burgenland-law); die anderen acht Länder sind nicht enthalten.

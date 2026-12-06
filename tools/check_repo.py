@@ -74,6 +74,13 @@ class Repo:
         self.history: dict[tuple[str, str], tuple[list[str], list[str]]] = {}
         branches = subprocess.run(['git', 'branch', '--list', 'future'], cwd=path, capture_output=True, text=True).stdout
         self.has_future = bool(branches.strip())
+        # data/ordner.json: each act's folder (kind/year/short name) since the folders were sorted on 2026-12-06; the
+        # history before that has the act at the top level under its short name, so both are read.
+        shown = subprocess.run(['git', 'show', 'main:data/ordner.json'], cwd=path, capture_output=True)
+        self.ordner = json.loads(shown.stdout.decode('utf-8')) if shown.returncode == 0 else {}
+
+    def folders(self, slug: str) -> list[str]:
+        return list(dict.fromkeys([self.ordner.get(slug, slug), slug]))
 
     def git(self, *args) -> str:
         out = subprocess.run(['git', *args], cwd=self.path, capture_output=True, text=True, encoding='utf-8')
@@ -87,7 +94,7 @@ class Repo:
         if key not in self.history:
             rows = []
             for line in self.git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--',
-                                 f'{slug}/').splitlines():
+                                 *(f'{f}/' for f in self.folders(slug))).splitlines():
                 h, _, d = line.partition('\t')
                 if d.strip():
                     rows.append((d.strip(), h))
@@ -103,9 +110,12 @@ class Repo:
         key = (commit, slug)
         if key not in self.trees:
             t = {}
-            for line in self.git('ls-tree', '-r', commit, f'{slug}/').splitlines():
-                info, f = line.split('\t', 1)
-                t[f[len(slug) + 1:]] = info.split()[2]
+            for folder in self.folders(slug):
+                for line in self.git('ls-tree', '-r', commit, f'{folder}/').splitlines():
+                    info, f = line.split('\t', 1)
+                    t[f[len(folder) + 1:]] = info.split()[2]
+                if t:
+                    break
             self.trees[key] = t
         return self.trees[key]
 

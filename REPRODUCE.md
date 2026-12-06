@@ -12,6 +12,8 @@ python3 -X utf8 tools/test_repo.py --repo .
 
 `data/fassungen.json` lists every RIS document (`NOR...` / `LBG...`) used, with the SHA-256 of its XML (sha256 of `data/fassungen.json`: `bf2cc88bda75b556dda9ea86c74eba2484eb95c38069a04965278a59ec67ac47`).
 
+The build writes each act at the top level under its short name, as the history up to 2026-12-06 has it. The layout commit of that day moved every act, unchanged, into `<kind>/<year>/<short name>/` ([STRUCTURE.en.md](STRUCTURE.en.md)); [`data/ordner.json`](data/ordner.json) gives each short name its folder, and the acts appended since are written there directly.
+
 ## Coverage (100 acts, 16703 provisions, 46113 versions in force)
 
 | Act | Slug | Gesetzesnummer | RIS documents | Provisions | Versions in force | Data notes |

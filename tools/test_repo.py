@@ -33,18 +33,19 @@ def is_doc_file(path):
 
 def doc_commit_problems(repo, rows):
     """rows: (sha, In-force value) of each commit authored by Lexifina. Every one is a documentation commit (README,
-    charts, tools): no In-force trailer and no law text file (one git log --no-walk --name-only for all of them)."""
+    charts, tools): no In-force trailer and no law text file (one git log --no-walk --name-status for all of them). A
+    law text file it moves unchanged (an exact rename, as when the folders were sorted by kind and year) is allowed."""
     if not rows:
         return []
-    out = subprocess.run(['git', '-c', 'core.quotePath=false', 'log', '--no-walk=unsorted', '--stdin', '--name-only',
-                          '--format=%x00%H'], cwd=repo, input=''.join(h + '\n' for h, _ in rows), capture_output=True,
-                         text=True, encoding='utf-8')
+    out = subprocess.run(['git', '-c', 'core.quotePath=false', 'log', '--no-walk=unsorted', '--stdin', '--name-status',
+                          '--find-renames=100%', '-l0', '--format=%x00%H'], cwd=repo,
+                         input=''.join(h + '\n' for h, _ in rows), capture_output=True, text=True, encoding='utf-8')
     if out.returncode:
         raise AssertionError(f'git log --no-walk: {out.stderr.strip()}')
     files = {}
     for block in out.stdout.split('\x00')[1:]:
         lines = [l for l in block.splitlines() if l]
-        files[lines[0]] = lines[1:]
+        files[lines[0]] = [l.split('\t')[-1] for l in lines[1:] if not l.startswith('R100\t')]
     bad = []
     for h, day in rows:
         law = [f for f in files.get(h, []) if not is_doc_file(f)]
@@ -59,6 +60,33 @@ class Smoke:
         self.repo = repo
         self.results: list[tuple[str, bool, str]] = []
         self._busy: list[str] | None = None
+        # data/ordner.json: short name -> folder (kind/year/short name) since the folders were sorted on 2026-12-06;
+        # before that each act was at the top level under its short name. Absent in a repository never sorted.
+        shown = subprocess.run(['git', 'show', 'main:data/ordner.json'], cwd=repo, capture_output=True)
+        self.ordner = json.loads(shown.stdout.decode('utf-8')) if shown.returncode == 0 else {}
+        self.folder_of = {v: k for k, v in self.ordner.items()}
+
+    def moved(self, path: str) -> str:
+        """A path as it is now: an act's old top-level folder replaced by its folder in data/ordner.json."""
+        top, _, rest = path.partition('/')
+        return f'{self.ordner[top]}/{rest}' if top in self.ordner and rest else path
+
+    def split(self, path: str) -> tuple[str, str]:
+        """(act folder, path inside it) of a file's current path."""
+        parts = path.split('/')
+        for i in range(len(parts) - 1, 0, -1):
+            if '/'.join(parts[:i]) in self.folder_of:
+                return '/'.join(parts[:i]), '/'.join(parts[i:])
+        return parts[0], '/'.join(parts[1:])
+
+    def show_at(self, commit: str, path: str) -> str:
+        """The file at a commit, under the path it had then (before the sort, its short name's top-level folder)."""
+        folder, inner = self.split(path)
+        for p in dict.fromkeys([path, f'{self.folder_of.get(folder, folder)}/{inner}']):
+            out = subprocess.run(['git', 'show', f'{commit}:{p}'], cwd=self.repo, capture_output=True)
+            if out.returncode == 0:
+                return out.stdout.decode('utf-8')
+        raise AssertionError(f'{path} is not in {commit[:10]}')
 
     def git(self, *args: str) -> str:
         out = subprocess.run(['git', *args], cwd=self.repo, capture_output=True, text=True, encoding='utf-8')
@@ -86,7 +114,7 @@ class Smoke:
             print(f'FAIL {name}: {type(exc).__name__}: {exc}')
 
     def law_commits(self, path: str) -> list[tuple[str, str, str, str]]:
-        out = self.git('log', '--format=%H%x09%an%x09%ae%x09%(trailers:key=In-force,valueonly,separator=)',
+        out = self.git('log', '--follow', '--format=%H%x09%an%x09%ae%x09%(trailers:key=In-force,valueonly,separator=)',
                        'main', '--', path)
         rows = [tuple(x.strip() for x in l.split('\t')) for l in out.splitlines() if l]
         return [r for r in rows if LAW_EMAIL.match(r[2]) and r[2] != 'ris@ris-bka.invalid']
@@ -101,6 +129,7 @@ class Smoke:
                     continue
                 for f in lines[1:]:
                     if f.endswith('.md') and '/' in f and not f.endswith(('README.md', 'REPRODUCE.md', 'SOURCES.md')):
+                        f = self.moved(f)
                         counts[f] = counts.get(f, 0) + 1
             present = set()
             for line in self.git('ls-tree', '-r', '-l', 'main').splitlines():
@@ -113,7 +142,7 @@ class Smoke:
             for f, n in sorted(counts.items()):
                 if f not in present:
                     continue
-                act = f.split('/', 1)[0]
+                act = self.split(f)[0]
                 if n > best.get(act, (0, ''))[0]:
                     best[act] = (n, f)
             self._busy = [f for _, f in sorted(best.values(), key=lambda x: x[1])]
@@ -134,20 +163,19 @@ class Smoke:
     def on_date(self):
         done = []
         for path in self.busy():
-            act = path.split('/', 1)[0]
+            act, spec = self.split(path)
             rows = self.law_commits(path)
             for h, _, _, day in rows:
                 before = self.git('log', '-1', '--format=%(trailers:key=In-force,valueonly,separator=)', f'{h}~1').strip()
                 if not before or before >= day:
                     continue
                 prev_day = (dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat()
-                spec = path.split('/', 1)[1]
                 b = self.tool(day, act, spec)
-                want_b = self.git('show', f'{h}:{path}')
+                want_b = self.show_at(h, path)
                 assert b.strip() == want_b.strip(), f'{path} on {day} is not the file at {h[:10]}'
                 done.append(f'{path} checked on {day}')
                 break
-        first_act = self.busy()[0].split('/', 1)[0]
+        first_act = self.split(self.busy()[0])[0]
         whole = self.tool(dt.date.today().isoformat(), first_act)
         assert whole.strip(), f'the whole {first_act} today is empty'
         return '; '.join(done)

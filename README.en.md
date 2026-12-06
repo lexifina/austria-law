@@ -11,9 +11,9 @@ The federal law of Austria as a git history: one file per provision (each §, ar
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Austria's federal law, which global-law reads at `austria/bund/acts/`.
 
-**What is in it now:** the Federal Constitutional Law (B-VG) and 99 other federal acts and ordinances from the RIS, among them the ABGB, UGB, StGB, ZPO and ASVG, with 16,703 provisions in 46,113 versions, in 4,513 dated commits from 1812 to 2026-11-02. [`REPRODUCE.md`](REPRODUCE.md) lists every act with its Gesetzesnummer, provisions and versions; [`gesetze.csv`](gesetze.csv) lists every law that made a change, with the day it took effect.
+**What is in it now:** 1,706 federal laws and ordinances from the RIS (the Federal Constitutional Law (B-VG) and 44 other federal constitutional laws, 1,649 federal acts and 12 ordinances), among them the ABGB, UGB, StGB, ZPO and ASVG, with 52,848 provisions in 114,957 versions, in 16,348 dated commits from 1812 to 2026-12-03. [`data/fassungen.json`](data/fassungen.json) and [`data/fassungen/`](data/fassungen/) list every act with its Gesetzesnummer, provisions and versions; [`gesetze.csv`](gesetze.csv) lists every law that made a change, with the day it took effect.
 
-Each act is a folder and each provision a file named after its RIS designation (`azg/par-0009.md` is § 9 of the Arbeitszeitgesetz, the Working Time Act; `b-vg/art-010.md` is Art. 10 B-VG); sections inside an article sit in its folder (`dsg/art-002/par-0024.md`). Each paragraph (Absatz) is one line.
+Each act is in `<kind>/<year>/<short name>/`: the kind as the RIS types it (`bundesverfassungsgesetze/`, `bundesgesetze/`, `verordnungen/`, `kundmachungen/`), the year of its original publication, and its abbreviation ([STRUCTURE.en.md](STRUCTURE.en.md)). Each provision is a file named after its RIS designation (`bundesgesetze/1969/azg/par-0009.md` is § 9 of the Arbeitszeitgesetz, the Working Time Act, BGBl. Nr. 461/1969; `bundesverfassungsgesetze/1930/b-vg/art-010.md` is Art. 10 B-VG); sections inside an article sit in its folder (`bundesgesetze/1999/dsg/art-002/par-0024.md`). Each paragraph (Absatz) is one line. Until 2026-12-06 each act's folder was at the top level (`azg/`); [`data/ordner.json`](data/ordner.json) maps each short name to its folder, and `git log --follow`, `git blame` and `tools/stand_am.py` read across the move.
 
 The text is in German, as the RIS publishes it. An English translation is not part of this record.
 
@@ -21,9 +21,9 @@ The text is in German, as the RIS publishes it. An English translation is not pa
 
 | Question | Command |
 | --- | --- |
-| Every change to § 9 of the Working Time Act | `git log -p --word-diff -- azg/par-0009.md` |
-| Which law wrote each paragraph of § 9? | `git blame azg/par-0009.md` |
-| Every version of the Working Time Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- azg` |
+| Every change to § 9 of the Working Time Act | `git log --follow -p --word-diff -- bundesgesetze/1969/azg/par-0009.md` |
+| Which law wrote each paragraph of § 9? | `git blame bundesgesetze/1969/azg/par-0009.md` |
+| Every version of the Working Time Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- bundesgesetze/1969/azg azg` |
 | § 9 as in force on 1 January 2018 | `python tools/stand_am.py 2018-01-01 azg 9` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add austria/bund/acts
-python3 tools/law.py show 2026-01-01 austria/bund/acts/azg/par-0009.md
+python3 tools/law.py show 2026-01-01 austria/bund/acts/bundesgesetze/1969/azg/par-0009.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -51,7 +51,7 @@ Each commit is dated at noon, Europe/Vienna, on the day the change took effect, 
 
 - for every version, its first day in the RIS (Inkrafttretensdatum); where a provision's last version ends (Ausserkrafttretensdatum) and no new one follows, its file is removed the next day;
 - git cannot store dates before 1970, so the 212 earlier commits are dated from 1970-01-01, one second apart, with the real day in `In-force:`. Ask for a date with `tools/stand_am.py`, not `git log --before`;
-- changes promulgated but not yet in force are on the branch `future`, never on `main`.
+- changes promulgated but not yet in force are never on `main` before the day they take effect.
 
 Each change is credited to the law the RIS names for the version ("zuletzt geändert durch", e.g. `BGBl. I Nr. 53/2018`), at an address ending `@ris.invalid`. Where the RIS names no law, the change is credited by date to the one law it names for versions of that act beginning that day (`Evidence: date only`). Otherwise, as for a version for which the RIS names the same law as for the one before, no law is credited: the commit is by `RIS (Bundeskanzleramt)` (585 of 4,513 commits), mostly naming the possible laws in `Candidate:` trailers.
 
@@ -65,7 +65,7 @@ Each change is credited to the law the RIS names for the version ("zuletzt geän
 
 ## What it does not show
 
-- **Most federal law.** The 100 acts and ordinances are the Constitution, the main codes and the main acts of fields such as administrative, labour, social, tax, energy, environmental and transport law; the rest of the RIS's consolidated federal law is not here yet (`tools/build.py` takes any act by its Gesetzesnummer).
+- **Most federal law.** The 1,706 laws and ordinances are about a quarter of the 7,139 federal laws, constitutional laws, ordinances and announcements in force (treaties excluded); the rest of the RIS's consolidated federal law is being appended act by act, constitutional laws and acts first (`tools/build.py` takes any act by its Gesetzesnummer).
 - **Text older than the RIS's history.** A provision starts with its first version in the RIS, often later than the act (§ 9 AZG from 1994, the act from 1969); before that its file is absent, which does not mean it was not law.
 - **Which of two laws of one day** made a change, where the RIS does not say: those commits are by `RIS (Bundeskanzleramt)`.
 - **Land law.** Burgenland's is in [austria-burgenland-law](https://github.com/lexifina/austria-burgenland-law); the other eight Länder are not held.
