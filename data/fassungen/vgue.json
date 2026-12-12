@@ -1,0 +1,918 @@
+{
+ "gesetzesnummer": "10009034",
+ "slug": "vgue",
+ "abk": "VGÜ",
+ "kurztitel": "Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2025",
+ "titel": "",
+ "stamm": "BGBl. II Nr. 27/1997",
+ "documents": 115,
+ "provisions": [
+  {
+   "apa": "§ 0",
+   "file": "titel.md",
+   "versions": [
+    {
+     "id": "NOR11009206",
+     "from": "1997-02-01",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "514b51b473e2c167bfe032e771513a096f9305947021a40b7445f9d53771ebed"
+    },
+    {
+     "id": "NOR30006008",
+     "from": "2008-03-01",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "6481992238e6413e93f74e8ae2caeade22d820888442da06492c91193582580f"
+    },
+    {
+     "id": "NOR40161228",
+     "from": "2014-03-01",
+     "to": "2017-09-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "2c1f6078952c34451a3ebc9c9862f63816b846c1227aba9bf907dd833897f1dc"
+    },
+    {
+     "id": "NOR40197709",
+     "from": "2017-10-01",
+     "to": "2020-12-09",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 253/2017",
+     "sha256": "65ae9393202a7053d1087825a46a4d8cd2be61fa555a28dd05660437c956d911"
+    },
+    {
+     "id": "NOR40228271",
+     "from": "2020-12-10",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "0f16e1b158ada65615b5f5cc691dfdce881804ff04daac00c2d6af402158c29f"
+    },
+    {
+     "id": "NOR40266583",
+     "from": "2024-12-03",
+     "to": "2025-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "6e261b80267c9a7355457f70fc062fec1cb474412f458d3e4827a2c5537ab84d"
+    },
+    {
+     "id": "NOR40274793",
+     "from": "2026-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 325/2025",
+     "sha256": "bdafe3afe2b0dfd846b10fae3b6f05c7b79301569d53d5a346361096c8a57f16"
+    }
+   ]
+  },
+  {
+   "apa": "§ 1",
+   "file": "par-0001.md",
+   "versions": [
+    {
+     "id": "NOR12112419",
+     "from": "1997-03-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "76fa027389361ea4966c72183b436972de3835f622b0d1378ef8fb09b5a7a50c"
+    }
+   ]
+  },
+  {
+   "apa": "§ 2",
+   "file": "par-0002.md",
+   "versions": [
+    {
+     "id": "NOR12112420",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "08c454ac7af0f727fcde021be577ca52c2388be9423cbc59985a6b8824a8516c"
+    },
+    {
+     "id": "NOR40001623",
+     "from": "2000-01-01",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "d21f4c6e6c3abe1f183c82b71e708f61ef55c9ed11fb31fb980a9f41b59638c5"
+    },
+    {
+     "id": "NOR40090961",
+     "from": "2008-03-01",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "6680880aa2726d6c3ba867acaf482c2f1a6f6580d4105fe19ee7fe92bc1166c7"
+    },
+    {
+     "id": "NOR40161229",
+     "from": "2014-03-01",
+     "to": "2020-09-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "59f7302231dd19f54bd365ecf4359337565df814e3af06d3cd1c44a3051da252"
+    },
+    {
+     "id": "NOR40226241",
+     "from": "2020-09-03",
+     "to": "2020-12-09",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 382/2020",
+     "sha256": "802c09dc955d9991087e875f5a7630adc74ce9bece0cf3681651b8fab5f482a0"
+    },
+    {
+     "id": "NOR40228272",
+     "from": "2020-12-10",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "62ebb68ca81352377df8731c679bb4df2e8d786b0d59a3f34e5686cc9dd35825"
+    },
+    {
+     "id": "NOR40266596",
+     "from": "2024-12-03",
+     "to": "2026-04-08",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "332d4044fab65a03b81531394e0e6cd0f185feb0708a24765e4b44989265d71f"
+    },
+    {
+     "id": "NOR40274800",
+     "from": "2026-04-09",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 339/2025",
+     "sha256": "1975fad1a6c8d8a3220affed831697916788f40facdb1781f418b347a29b1d97"
+    }
+   ]
+  },
+  {
+   "apa": "§ 3",
+   "file": "par-0003.md",
+   "versions": [
+    {
+     "id": "NOR12112421",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "8deb0f2ea17892fbfd86025ad0d21ce02bc9f07c684a11a4ffd4df75e609be97"
+    },
+    {
+     "id": "NOR40001624",
+     "from": "2000-01-01",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "6a780476641e876b3b5646864554c04a25c060c4b0900bf3587cd55a9a06f2f2"
+    },
+    {
+     "id": "NOR40090962",
+     "from": "2008-03-01",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "f095e77fc72b71d9cab3a3045b5252e0f960ad750102200db753f0b9b3dd7a89"
+    },
+    {
+     "id": "NOR40161230",
+     "from": "2014-03-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "be943385c6b3cba51d038430c94ec79a6d91da158cd58a1a574b439592be3581"
+    }
+   ]
+  },
+  {
+   "apa": "§ 3a",
+   "file": "par-0003a.md",
+   "versions": [
+    {
+     "id": "NOR40035721",
+     "from": "2002-10-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 343/2002",
+     "sha256": "804b5460343cbff4d685486ecdc0ebc5e2abcaf0fae3e37f7f0b2feea44c17e1"
+    }
+   ]
+  },
+  {
+   "apa": "§ 3b",
+   "file": "par-0003b.md",
+   "versions": [
+    {
+     "id": "NOR40090963",
+     "from": "2008-03-01",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "7111ab2ac620f08f79e5a1894bd841bc231716e77de572f20ca7e211fd62dfd9"
+    },
+    {
+     "id": "NOR40161231",
+     "from": "2014-03-01",
+     "to": "2020-12-09",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "dcd6482e50815695a9c6bf4be5b06f1e7e89310d31aa5c80842342c35beac570"
+    },
+    {
+     "id": "NOR40228273",
+     "from": "2020-12-10",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "d3fcab0f65499a9d9748f008579564045fbbe94a3048b16480012efa3bd47210"
+    },
+    {
+     "id": "NOR40266597",
+     "from": "2024-12-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "e8df21b347ba47a0574d21bdcc783faa265ab0686e331ca1d800e3f9531ff222"
+    }
+   ]
+  },
+  {
+   "apa": "§ 4",
+   "file": "par-0004.md",
+   "versions": [
+    {
+     "id": "NOR12112422",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "70851c03c5110f6933817a1da272d92a3350dd91c5638a05e2123c288c3008fe"
+    },
+    {
+     "id": "NOR40001625",
+     "from": "2000-01-01",
+     "to": "2006-01-25",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "bd7cd259a8e327932ec1cf7e46a049e86eebf696a31e93d5da59e5f30acda487"
+    },
+    {
+     "id": "NOR40075181",
+     "from": "2006-01-26",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 22/2006",
+     "sha256": "0c52d99068cb706bcfbf368e2f2e92cbe8e94900bf427f5b8e2c9c1fb2be55da"
+    },
+    {
+     "id": "NOR40161232",
+     "from": "2014-03-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "fd5e2de754c1244b1bf9c0ce8a48ae1f298ff869a91789b5ae2ff8d153e590fd"
+    }
+   ]
+  },
+  {
+   "apa": "§ 5",
+   "file": "par-0005.md",
+   "versions": [
+    {
+     "id": "NOR12112423",
+     "from": "1997-02-01",
+     "to": "1997-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "87cac204ba62c9360df785fc0791279cf1124c1d73fa31337efd70568a8edc23"
+    },
+    {
+     "id": "NOR40036387",
+     "from": "1997-03-01",
+     "to": "1998-10-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "2e4c1976cefebd0d3c859d41b4b1b03441b273aeee35dea4d4e1a515df66cf65"
+    },
+    {
+     "id": "NOR12112424",
+     "from": "1998-11-01",
+     "to": "2002-07-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "260b8555f021b3de3bacafd5a09dc58c6075a32e8ec8bdea485aeed1080391e0"
+    },
+    {
+     "id": "NOR40035722",
+     "from": "2002-08-01",
+     "to": "2002-09-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 343/2002",
+     "sha256": "62149a16dc685d51a14b2bbeffc638ea522a223452e30d693f7a6a648de39b9a"
+    },
+    {
+     "id": "NOR40035723",
+     "from": "2002-10-01",
+     "to": "2006-01-25",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 343/2002",
+     "sha256": "0cd00342663e5f60770aecd125be95ce465912e616baae645b86ce21b2240f0c"
+    },
+    {
+     "id": "NOR40075183",
+     "from": "2006-01-26",
+     "to": "2010-07-08",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 22/2006",
+     "sha256": "02a78e22b671ac4319ae6eb2a7c8246cac21fd92df1d0a9f6e61660bb0656e5c"
+    },
+    {
+     "id": "NOR40119777",
+     "from": "2010-07-09",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 221/2010",
+     "sha256": "bc1b86cde0afab8d7143c0e9d5c8e455f031c7a75eed9fa89587db069c05d9d5"
+    },
+    {
+     "id": "NOR40161233",
+     "from": "2014-03-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "d80376b2c1705023d9aa8390517e08df4641050dd4e88bb09d7f10b415341cc3"
+    },
+    {
+     "id": "NOR40172376",
+     "from": "2015-07-01",
+     "to": "2016-07-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 186/2015",
+     "sha256": "03f2bd3b5a80b9a7c9420b49712987c8f26ae976f4a0ea1d1c5b64d03fbefda0"
+    },
+    {
+     "id": "NOR40184875",
+     "from": "2016-08-01",
+     "to": "2020-09-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 179/2016",
+     "sha256": "5feb7f1647b56c14342ecfb4f3377b54c829b442299a070534b80655434178c4"
+    },
+    {
+     "id": "NOR40226242",
+     "from": "2020-09-03",
+     "to": "2020-12-09",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 382/2020",
+     "sha256": "f4ff40399a82113cd8d6994c89fd049759d4778c5f65445bdce3c4bd65263948"
+    },
+    {
+     "id": "NOR40228274",
+     "from": "2020-12-10",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "7952c83da9d2c6fd38b5c64f04db75f9c3abfd0cff9973679012faee944492c1"
+    },
+    {
+     "id": "NOR40266598",
+     "from": "2024-12-03",
+     "to": "2025-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "a4609d0867d5a2a69a13388715e6c1b27abe971434abb587c10ff51fc429a7ef"
+    },
+    {
+     "id": "NOR40274797",
+     "from": "2026-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 325/2025",
+     "sha256": "4a54404c505aa83190f6f2a612820446238142a296e5a94721ec4429849e1102"
+    }
+   ]
+  },
+  {
+   "apa": "§ 6",
+   "file": "par-0006.md",
+   "versions": [
+    {
+     "id": "NOR12112425",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "e2d97149e35473aa4e8d833d015b591d6564c75625795bb4b60d23359024eeee"
+    },
+    {
+     "id": "NOR40001626",
+     "from": "2000-01-01",
+     "to": "2004-07-23",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "9e3b603c06f5af3827bc0a6284fb9316b45ca2744ce744492ba19e7d9323a8a3"
+    },
+    {
+     "id": "NOR40054470",
+     "from": "2004-07-24",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 306/2004",
+     "sha256": "deb4bffec55be8d5b6240b0b42e573fb9966f8ced2b217344d6ceb63f601c413"
+    },
+    {
+     "id": "NOR40090964",
+     "from": "2008-03-01",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "c19141c6bc47bd46e3ec70fb436d6850bffe79e7dfebdc5b9175984947943057"
+    },
+    {
+     "id": "NOR40161234",
+     "from": "2014-03-01",
+     "to": "2017-09-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "f7e40e6879d40987fa1979d45b53d950c66e17bc0cb71a6a6d71fe68f8ab415d"
+    },
+    {
+     "id": "NOR40197710",
+     "from": "2017-10-01",
+     "to": "2018-09-24",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 253/2017",
+     "sha256": "6d33ac61d3c8f5c9d3d2fe74e36b139042d9d9093669c5385b48c8e7eab8e1be"
+    },
+    {
+     "id": "NOR40208138",
+     "from": "2018-09-25",
+     "to": "2020-03-14",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 254/2018",
+     "sha256": "938c1b0dc89f8417d1c93d828c29c5142ecff15115acf2ec8280f94d1a986193"
+    },
+    {
+     "id": "NOR40228275",
+     "from": "2020-03-15",
+     "to": "2020-12-09",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "8eefb289cf3ac15a0939837f2fe421b1367552a4849d5aafa63a8fb46c87d71a"
+    },
+    {
+     "id": "NOR40228279",
+     "from": "2020-12-10",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "4ee60e3fbd5a19310c8a4abf57a140d66451fca5ed7e832a2f38d3668212da27"
+    },
+    {
+     "id": "NOR40266599",
+     "from": "2024-12-03",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "65d44019b541411befc12769e5ef5279504bb1024c50c3d5e4c47e9f1747ca57"
+    }
+   ]
+  },
+  {
+   "apa": "§ 6a",
+   "file": "par-0006a.md",
+   "versions": [
+    {
+     "id": "NOR40090965",
+     "from": "2008-03-01",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "877f98798c60ed3e0597d17f71f1a41cbe2380d57b6484ad02259c5d7bfc1134"
+    },
+    {
+     "id": "NOR40161235",
+     "from": "2014-03-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "2eea8e6ee64a1616bc20e2208bb52978743eb90ad321266402a2dff50ac59d97"
+    }
+   ]
+  },
+  {
+   "apa": "§ 7",
+   "file": "par-0007.md",
+   "versions": [
+    {
+     "id": "NOR12112426",
+     "from": "1997-03-01",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "dad0b7d810dde0bbf3b74594849e5255bf28a39862f3e79152910f7a3894cf8c"
+    },
+    {
+     "id": "NOR40090966",
+     "from": "2008-03-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "f31be847dbdc93cf073dceae37049d36ac6c4ec77cd493005b7d8d1925667ab5"
+    }
+   ]
+  },
+  {
+   "apa": "§ 8",
+   "file": "par-0008.md",
+   "versions": [
+    {
+     "id": "NOR12112427",
+     "from": "1997-03-01",
+     "to": "2006-01-25",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "f98335d5f5769e2b5c57398bebc6b10d795559b815acd4025f7b72eccfc95802"
+    },
+    {
+     "id": "NOR40075184",
+     "from": "2006-01-26",
+     "to": "2010-07-08",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 22/2006",
+     "sha256": "34644057c6d1cf15e1ee7567b4b84053bb1a93f81079d489591f6e45871d9088"
+    },
+    {
+     "id": "NOR40119778",
+     "from": "2010-07-09",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 221/2010",
+     "sha256": "ae22ce11d22239bfb7a9adb137970e298e8c1d5abf49effbdd28294265f852ce"
+    },
+    {
+     "id": "NOR40161236",
+     "from": "2014-03-01",
+     "to": "2016-07-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "40a632972ac02f03f95eb3c5806c773ab01c54a3143bff8628324498bfc2ea71"
+    },
+    {
+     "id": "NOR40184876",
+     "from": "2016-08-01",
+     "to": "2025-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 179/2016",
+     "sha256": "dd4d0acc4c910affa2ab6929962d04f7d7891db26c6b7d3ba768e69b52148178"
+    },
+    {
+     "id": "NOR40274798",
+     "from": "2026-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 325/2025",
+     "sha256": "ad5c76b671ee4e19ce0b10f9bd25fdf0a16fdece11aa18c359a6522bf0fee31f"
+    }
+   ]
+  },
+  {
+   "apa": "§ 9",
+   "file": "par-0009.md",
+   "versions": [
+    {
+     "id": "NOR12112428",
+     "from": "1997-03-01",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "b1886c8c0b087ca9d64f260ebf29b58b583610d62769beccec85b49230c29497"
+    },
+    {
+     "id": "NOR40090967",
+     "from": "2008-03-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "d844e6fd6e3bba0e2d3cebc61a16ff4f77cfcd8e04c73758c1599823f437f420"
+    }
+   ]
+  },
+  {
+   "apa": "§ 10",
+   "file": "par-0010.md",
+   "versions": [
+    {
+     "id": "NOR12112429",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "be263c4cc64cf1947c6ba6968a088f02eb41a6e16eec76b726308c3bfcda7a21"
+    },
+    {
+     "id": "NOR40001627",
+     "from": "2000-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "91cfe5c00d3d78bc314dff5da945c74532da4a2242e1f33a83e6ac609deeea66"
+    }
+   ]
+  },
+  {
+   "apa": "§ 11",
+   "file": "par-0011.md",
+   "versions": [
+    {
+     "id": "NOR12112430",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "5b7433f3f5caa9d02c84728b3fb2ce0993d8a0767b4a31d96d723f4b0ae82236"
+    },
+    {
+     "id": "NOR40001628",
+     "from": "2000-01-01",
+     "to": "2002-09-20",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "3f4c4f7f42b25f2050d9c7a4cf34ab0fe95ba08470167e64d93e029b2c655d15"
+    },
+    {
+     "id": "NOR40035724",
+     "from": "2002-09-21",
+     "to": "2004-07-23",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 343/2002",
+     "sha256": "8d83240ad01eb4d5e0d38292d591cff4b54ad25430cc3d1d8a9142ce1d444084"
+    },
+    {
+     "id": "NOR40054471",
+     "from": "2004-07-24",
+     "to": "2006-01-25",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 306/2004",
+     "sha256": "71731b0a99ae62b7c647d0c1b8e3724b5ff709d9461127861b98ba6e17f77a85"
+    },
+    {
+     "id": "NOR40075187",
+     "from": "2006-01-26",
+     "to": "2007-08-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 22/2006",
+     "sha256": "7fff1a3145096be97bd9a48dc6ac1e8dc8e36c4446c7714d938cf80269213ef9"
+    },
+    {
+     "id": "NOR40090968",
+     "from": "2007-08-31",
+     "to": "2014-02-18",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "afe3faf1f8912f2bfe7b92d7c8195aedd0ea86ff6ae908123d1b3ac0cdbd4db7"
+    },
+    {
+     "id": "NOR40161237",
+     "from": "2014-02-19",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "e3f8c39e97497d580d8370760f2999efb3ff864956f93a8204dc26fa95b17182"
+    },
+    {
+     "id": "NOR40172377",
+     "from": "2015-07-01",
+     "to": "2015-08-18",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 186/2015",
+     "sha256": "ced34a42315d603285e70e47809e83ac148c07146150ae52b291d09f3ff508c7"
+    },
+    {
+     "id": "NOR40174526",
+     "from": "2015-08-19",
+     "to": "2016-07-07",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 230/2015",
+     "sha256": "c39f25feca89b3e8918cbf86bd6661eead96f08829ca6ec978aa647990fbd5b7"
+    },
+    {
+     "id": "NOR40184877",
+     "from": "2016-07-08",
+     "to": "2017-09-19",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 179/2016",
+     "sha256": "39747f57d144163d1cfa407cecf0341767d5834f8eb66078ad2b0d34a1ced08a"
+    },
+    {
+     "id": "NOR40197711",
+     "from": "2017-09-20",
+     "to": "2018-09-17",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 253/2017",
+     "sha256": "4cd8aaca1879c7035a2c253e89d3f01e19c5647b868da1d7c41194befa8cb879"
+    },
+    {
+     "id": "NOR40207638",
+     "from": "2018-09-18",
+     "to": "2020-09-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 246/2018",
+     "sha256": "41d513000bfaf1412726ec82d610a5141373d15d9bc7ab0c3542d84a85d116b1"
+    },
+    {
+     "id": "NOR40226243",
+     "from": "2020-09-03",
+     "to": "2020-12-09",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 382/2020",
+     "sha256": "fb667f71fe9eb8f65615d8be20b4f0e83176879691dfbfeb31637f3776702141"
+    },
+    {
+     "id": "NOR40228276",
+     "from": "2020-12-10",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "2b83c649cc93a37c6d19c734b05b3a2b402724ea60517983e45483e5da6925e3"
+    },
+    {
+     "id": "NOR40266600",
+     "from": "2024-12-03",
+     "to": "2025-12-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "e72c059cde8a270bb5cb25dfe0c74418e5b64cab1a3647d3931bb5026793f4ff"
+    },
+    {
+     "id": "NOR40274805",
+     "from": "2025-12-30",
+     "to": "2026-04-08",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 325/2025",
+     "sha256": "ce3d58e8e2f31c022cd77aca3d0bbc5c8eed40ddd652f8aedc7dcf704e1285a7"
+    },
+    {
+     "id": "NOR40274854",
+     "from": "2026-04-09",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 339/2025",
+     "sha256": "0a32b03ecca7a343bf6a71b4fc32a2064bd802a7febfba12f2c9b5069ab159f8"
+    }
+   ]
+  },
+  {
+   "apa": "§ 12",
+   "file": "par-0012.md",
+   "versions": [
+    {
+     "id": "NOR40274853",
+     "from": "2026-04-09",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 339/2025",
+     "sha256": "06bd4d157a61f513f8788d9386a3b602d6351fcd83726316d26e76a30e09d7a7"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 1",
+   "file": "anl-1.md",
+   "versions": [
+    {
+     "id": "NOR12112431",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "01d6660a863a911ea27c6fa49d59ce4c140115669f0e402c434fd03fefcdf0f0"
+    },
+    {
+     "id": "NOR40001630",
+     "from": "2000-01-01",
+     "to": "2002-07-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "2b60cbcded96dd47ddebaa538a9e5399d228bc2514ec3f5d687c629d631ac6af"
+    },
+    {
+     "id": "NOR40035725",
+     "from": "2002-08-01",
+     "to": "2006-01-25",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 343/2002",
+     "sha256": "75f2d0035823297a230c206e24a3cf462a1e396ee5d86476c8c8bfd7d8acf4f3"
+    },
+    {
+     "id": "NOR40075252",
+     "from": "2006-01-26",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 22/2006",
+     "sha256": "10c094f9cdb5a2b16454027c1b3731e1e633589a79a520455e8dd8c69716863b"
+    },
+    {
+     "id": "NOR40090969",
+     "from": "2008-03-01",
+     "to": "2010-07-08",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "42feea1e7672a9cd1f7c13d9c6e6055a2a796044d6da11342c4571eda7f5b947"
+    },
+    {
+     "id": "NOR40119779",
+     "from": "2010-07-09",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 221/2010",
+     "sha256": "5a9390d6aa4c16f36af3626b10160baae190943b3d34b5356a9d997338c6f881"
+    },
+    {
+     "id": "NOR40161238",
+     "from": "2014-03-01",
+     "to": "2016-07-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "ea8ea91ce5fd72c12af586b50d51a3709684813de41105f9c037052228fc5b60"
+    },
+    {
+     "id": "NOR40184878",
+     "from": "2016-08-01",
+     "to": "2020-03-14",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 179/2016",
+     "sha256": "90f5af81d4abe2a86572c833efc7d17f31bd981ef79d94ec0814239f6b40a43c"
+    },
+    {
+     "id": "NOR40228277",
+     "from": "2020-03-15",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "318e0297abf038da03af86aa8cac5100a9e0f93dc979d2b174d64f696b312743"
+    },
+    {
+     "id": "NOR40266601",
+     "from": "2024-12-03",
+     "to": "2025-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "4664d02774359c05343a5f1cf14244880187af5aa6afe06e318f977a942c66a2"
+    },
+    {
+     "id": "NOR40274799",
+     "from": "2026-01-01",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 325/2025",
+     "sha256": "4402079dbbde59923d7736e225dfd07509171a18740d6e1d9e622ced60a63462"
+    }
+   ]
+  },
+  {
+   "apa": "Anl. 2",
+   "file": "anl-2.md",
+   "versions": [
+    {
+     "id": "NOR12112432",
+     "from": "1997-03-01",
+     "to": "1999-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997",
+     "sha256": "9a4c2f1f1b2020bdf3e4da127493ee21f173297bade4412dc0090b7764132adc"
+    },
+    {
+     "id": "NOR40001633",
+     "from": "2000-01-01",
+     "to": "2002-09-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 412/1999",
+     "sha256": "f0e3f56810bfe908dc3c816cd342d8dcb2de64fbfa1afa59b22716ea3b2266ec"
+    },
+    {
+     "id": "NOR40035726",
+     "from": "2002-10-01",
+     "to": "2004-07-23",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 343/2002",
+     "sha256": "1d5df5e81431d074a5df2baf24a07fe1338591bb34436a633c7edc8246932e5d"
+    },
+    {
+     "id": "NOR40054472",
+     "from": "2004-07-24",
+     "to": "2006-01-25",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 306/2004",
+     "sha256": "d9d9bd8353e6366bb1d414134455725a3890d92d9a2589a6ba070cec4ee3722b"
+    },
+    {
+     "id": "NOR40075254",
+     "from": "2006-01-26",
+     "to": "2008-02-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 22/2006",
+     "sha256": "5d47458d60f3a2f13dc3cfe0ae8f906012d788483c54cadec40b1eee30c2fe48"
+    },
+    {
+     "id": "NOR40090970",
+     "from": "2008-03-01",
+     "to": "2010-07-08",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 224/2007",
+     "sha256": "b5b490163f47a73ca1b40621f266a8a574ed7d39f292dd38834eb9fff5ccfb25"
+    },
+    {
+     "id": "NOR40121834",
+     "from": "2010-07-09",
+     "to": "2014-02-28",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 221/2010",
+     "sha256": "794fa73eb9158903b2ec667427acd94a69f15bc9298a2c5464f8b14d7cf77f23"
+    },
+    {
+     "id": "NOR40161239",
+     "from": "2014-03-01",
+     "to": "2015-06-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 26/2014",
+     "sha256": "9c7096eaf53a691f72c75d447712f613a0b77c42e2fa9256a073417f5118c779"
+    },
+    {
+     "id": "NOR40172378",
+     "from": "2015-07-01",
+     "to": "2015-08-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 186/2015",
+     "sha256": "358863fbf6b897be430b64920822d70de7f14fbd8efff1b9063564bd75c3d5e4"
+    },
+    {
+     "id": "NOR40174527",
+     "from": "2015-09-01",
+     "to": "2016-07-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 230/2015",
+     "sha256": "6873834319dd7b717bc522b7b1520364ab518f649a1e76560745d0cac9b7a718"
+    },
+    {
+     "id": "NOR40184879",
+     "from": "2016-08-01",
+     "to": "2020-03-14",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 179/2016",
+     "sha256": "14acc8cdac8084bbc25a182df3f5f6e44595bdcf06cda712fbfe8d1e37574428"
+    },
+    {
+     "id": "NOR40228278",
+     "from": "2020-03-15",
+     "to": "2024-12-02",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 550/2020",
+     "sha256": "b8c34c2a20bb3579e82b065846b0256781e6f3d90739cc386b29de749003e1c0"
+    },
+    {
+     "id": "NOR40266602",
+     "from": "2024-12-03",
+     "to": "2025-12-20",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 330/2024",
+     "sha256": "b25d67b1c38fceed1be18f36797b2644755648ab20951f8a41eb1445a1252454"
+    },
+    {
+     "id": "NOR40274816",
+     "from": "2025-12-21",
+     "to": "2025-12-29",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 339/2025",
+     "sha256": "0e57efa4c47b0600620635541299a2d75c9c71c8e256447c08029d563626a1f9"
+    },
+    {
+     "id": "NOR40274817",
+     "from": "2025-12-30",
+     "to": "2025-12-30",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 325/2025",
+     "sha256": "b7236ce470a1217c07026566932388a08d64c73a72fdd30c49086c42b81063c1"
+    },
+    {
+     "id": "NOR40274818",
+     "from": "2025-12-31",
+     "to": "2025-12-31",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 339/2025",
+     "sha256": "6aa15fbee3735f0e6dcc42713d722127d32eb763816c309dee66f21f348913a5"
+    },
+    {
+     "id": "NOR40274819",
+     "from": "2026-01-01",
+     "to": "2026-04-08",
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 325/2025",
+     "sha256": "775bfce304ac448f1d85ee4086784362aeb46904332c58ec50ca79ea9a01e7a6"
+    },
+    {
+     "id": "NOR40274986",
+     "from": "2026-04-09",
+     "to": null,
+     "kundmachungsorgan": "BGBl. II Nr. 27/1997 zuletzt geändert durch BGBl. II Nr. 339/2025",
+     "sha256": "4a172c2ef273ae9a06764d2c62bda34c0952b2a007f826cfaffbbae982f895ba"
+    }
+   ]
+  }
+ ],
+ "data_notes": []
+}
